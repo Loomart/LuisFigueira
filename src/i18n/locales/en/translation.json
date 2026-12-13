@@ -243,6 +243,10 @@
       "chores": {
         "title": "House Chores",
         "description": "Look at the clues and learn the chores around the house."
+      },
+      "vowels": {
+        "title": "Vowels",
+        "description": "Listen and find which vowel each picture starts with: A, E, I, O, U."
       }
     },
     "ticTacToe": {
@@ -320,6 +324,77 @@
       "tryAgain": "Try again!",
       "wellDone": "Well done!",
       "listen": "Listen again"
+    },
+    "vowels": {
+      "question": "What letter does {{word}} start with?",
+      "correct": "{{vowel}} is for {{word}}",
+      "progress": "Question {{round}} of {{total}}",
+      "playAgain": "Play again",
+      "listen": "Listen again",
+      "tryAgain": "Try again!",
+      "wellDone": "Well done!",
+      "items": [
+        {
+          "emoji": "🍎",
+          "word": "apple"
+        },
+        {
+          "emoji": "🐜",
+          "word": "ant"
+        },
+        {
+          "emoji": "✈️",
+          "word": "airplane"
+        },
+        {
+          "emoji": "🐘",
+          "word": "elephant"
+        },
+        {
+          "emoji": "🥚",
+          "word": "egg"
+        },
+        {
+          "emoji": "✉️",
+          "word": "envelope"
+        },
+        {
+          "emoji": "🧊",
+          "word": "ice"
+        },
+        {
+          "emoji": "🐛",
+          "word": "insect"
+        },
+        {
+          "emoji": "🍦",
+          "word": "ice cream"
+        },
+        {
+          "emoji": "🍊",
+          "word": "orange"
+        },
+        {
+          "emoji": "🐙",
+          "word": "octopus"
+        },
+        {
+          "emoji": "🦉",
+          "word": "owl"
+        },
+        {
+          "emoji": "☂️",
+          "word": "umbrella"
+        },
+        {
+          "emoji": "🦄",
+          "word": "unicorn"
+        },
+        {
+          "emoji": "⬆️",
+          "word": "up"
+        }
+      ]
     }
   },
   "projects": {

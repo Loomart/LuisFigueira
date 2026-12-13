@@ -243,6 +243,10 @@
       "chores": {
         "title": "Tarefas de casa",
         "description": "Veja as pistas e aprenda as tarefas da casa."
+      },
+      "vowels": {
+        "title": "As vogais",
+        "description": "Ouve e descobre com que vogal começa cada desenho: A, E, I, O, U."
       }
     },
     "ticTacToe": {
@@ -320,6 +324,77 @@
       "tryAgain": "Tente de novo!",
       "wellDone": "Muito bem!",
       "listen": "Ouvir de novo"
+    },
+    "vowels": {
+      "question": "Com que letra começa {{word}}?",
+      "correct": "{{vowel}} de {{word}}",
+      "progress": "Pergunta {{round}} de {{total}}",
+      "playAgain": "Jogar de novo",
+      "listen": "Ouvir de novo",
+      "tryAgain": "Tenta outra vez!",
+      "wellDone": "Muito bem!",
+      "items": [
+        {
+          "emoji": "✈️",
+          "word": "avião"
+        },
+        {
+          "emoji": "🐝",
+          "word": "abelha"
+        },
+        {
+          "emoji": "🌳",
+          "word": "árvore"
+        },
+        {
+          "emoji": "🐘",
+          "word": "elefante"
+        },
+        {
+          "emoji": "🪜",
+          "word": "escada"
+        },
+        {
+          "emoji": "⭐",
+          "word": "estrela"
+        },
+        {
+          "emoji": "🏝️",
+          "word": "ilha"
+        },
+        {
+          "emoji": "⛪",
+          "word": "igreja"
+        },
+        {
+          "emoji": "🧲",
+          "word": "ímã"
+        },
+        {
+          "emoji": "🥚",
+          "word": "ovo"
+        },
+        {
+          "emoji": "👁️",
+          "word": "olho"
+        },
+        {
+          "emoji": "🐑",
+          "word": "ovelha"
+        },
+        {
+          "emoji": "🍇",
+          "word": "uvas"
+        },
+        {
+          "emoji": "🦄",
+          "word": "unicórnio"
+        },
+        {
+          "emoji": "🐻",
+          "word": "urso"
+        }
+      ]
     }
   },
   "projects": {
