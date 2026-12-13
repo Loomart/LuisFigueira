@@ -239,6 +239,10 @@
       "numbers": {
         "title": "Count Along",
         "description": "Count the objects and learn numbers from 0 to 10."
+      },
+      "chores": {
+        "title": "House Chores",
+        "description": "Look at the clues and learn the chores around the house."
       }
     },
     "ticTacToe": {
@@ -291,6 +295,32 @@
         "8": "eight",
         "9": "nine",
         "10": "ten"
+      }
+    },
+    "chores": {
+      "question": "Which chore is this?",
+      "clueLabel": "Clue pictures for a house chore",
+      "progress": "Question {{round}} of {{total}}",
+      "score": "Score: {{score}}",
+      "correct": "Yes! {{chore}}",
+      "wrong": "Not quite. It was: {{chore}}",
+      "next": "Next",
+      "finish": "See result",
+      "result": "You got {{score}} out of {{total}}!",
+      "playAgain": "Play again",
+      "names": {
+        "washDishes": "Wash the dishes",
+        "sweep": "Sweep the floor",
+        "laundry": "Do the laundry",
+        "makeBed": "Make the bed",
+        "trash": "Take out the trash",
+        "vacuum": "Vacuum",
+        "cook": "Cook dinner",
+        "water": "Water the plants",
+        "dust": "Dust the shelves",
+        "setTable": "Set the table",
+        "mop": "Mop the floor",
+        "toys": "Tidy the toys"
       }
     }
   },
