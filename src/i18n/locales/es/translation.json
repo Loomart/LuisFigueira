@@ -546,5 +546,10 @@
   },
   "nav": {
     "menu": "Menú"
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "text": "La página que buscas no existe o ha sido movida.",
+    "home": "Volver al inicio"
   }
 }

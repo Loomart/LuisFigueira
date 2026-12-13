@@ -28,30 +28,6 @@ export const AuthProvider = ({ children }) => {
     }
   };
 
-  // Función temporal para crear un usuario admin (solo para desarrollo)
-  const createAdminUser = async () => {
-    try {
-      const { data: { user } } = await supabase.auth.getUser();
-      if (user) {
-        // Actualizar el perfil del usuario actual a admin
-        const { error } = await supabase
-          .from('profiles')
-          .update({ role: 'admin' })
-          .eq('id', user.id);
-        
-        if (error) {
-          logger.error('Error updating user to admin:', error);
-          return false;
-        }
-        logger.info('User updated to admin successfully');
-        return true;
-      }
-    } catch (error) {
-      logger.error('Error creating admin user:', error);
-      return false;
-    }
-  };
-
   // Helper to fetch profile
   const getProfile = async (userId) => {
     if (!userId) return null;
@@ -176,7 +152,6 @@ export const AuthProvider = ({ children }) => {
     signUp: (data) => supabase.auth.signUp(data),
     signIn: (data) => supabase.auth.signInWithPassword(data),
     signOut: () => supabase.auth.signOut(),
-    createAdminUser,
     user,
     profile,
     loading
