@@ -1,45 +1,66 @@
 .num { display: flex; flex-direction: column; align-items: center; gap: 1rem; text-align: center; }
-.num-progress { margin: 0; opacity: 0.8; font-size: 0.9rem; }
-.num-question, .num-status { margin: 0; font-weight: 600; font-size: 1.1rem; }
-.num-items {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.25rem;
-  font-size: 2rem;
-  min-height: 5.5rem;
-  max-width: 320px;
-  align-content: center;
-}
-.num-empty { font-size: 3rem; opacity: 0.5; }
-.num-options {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(64px, 96px));
-  gap: 0.75rem;
-}
-.num-option {
-  font: inherit;
-  font-size: 2rem;
-  font-weight: 700;
-  padding: 0.75rem 0;
-  color: var(--text-color);
+.num-stars { display: flex; gap: 0.35rem; font-size: 1.6rem; }
+.num-stars span { filter: grayscale(1); opacity: 0.35; transition: all 0.3s ease; }
+.num-stars span.on { filter: none; opacity: 1; transform: scale(1.15); }
+
+.num-round-btn {
+  width: 4rem; height: 4rem; font-size: 2rem;
+  border-radius: 50%;
   background: var(--card-bg);
   border: 2px solid var(--border-color);
+  cursor: pointer;
+}
+.num-round-btn:hover, .num-round-btn:focus-visible { border-color: var(--primary-color); }
+.num-trophy { font-size: 6rem; }
+
+/* Objetos: filas de 5 (como un "ten frame") para contar fácil */
+.num-items {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 3.6rem));
+  gap: 0.4rem;
+  justify-content: center;
+  min-height: 7.5rem;
+  align-content: center;
+}
+.num-plate { font-size: 4rem; grid-column: 1 / -1; opacity: 0.8; }
+.num-item {
+  position: relative;
+  aspect-ratio: 1;
+  padding: 0;
+  font-size: 2.2rem;
+  background: var(--card-bg);
+  border: 2px dashed var(--border-color);
   border-radius: 12px;
   cursor: pointer;
 }
-.num-option:hover:not(:disabled), .num-option:focus-visible { border-color: var(--primary-color); }
-.num-option:disabled { cursor: default; color: var(--text-color); opacity: 1; }
-.num-right { border-color: #2ecc71; background: rgba(46, 204, 113, 0.25); }
-.num-wrong { border-color: #e74c3c; background: rgba(231, 76, 60, 0.25); }
-.num-feedback { margin: 0; min-height: 1.5em; font-weight: 600; }
-.num-btn {
-  font: inherit;
-  padding: 0.5rem 1.25rem;
-  color: var(--text-color);
-  background: var(--card-bg);
-  border: 1px solid var(--border-color);
-  border-radius: 8px;
-  cursor: pointer;
+.num-item.next { border-color: var(--primary-color); animation: num-pulse 1s infinite; }
+.num-item.counted { border-style: solid; border-color: #2ecc71; cursor: default; }
+.num-badge {
+  position: absolute; top: -6px; right: -6px;
+  min-width: 1.5rem; height: 1.5rem; line-height: 1.5rem;
+  font-size: 0.95rem; font-weight: 700; color: #fff;
+  background: #2ecc71; border-radius: 999px;
 }
-.num-btn:hover, .num-btn:focus-visible { border-color: var(--primary-color); }
+
+.num-options { display: flex; gap: 0.9rem; justify-content: center; flex-wrap: wrap; }
+.num-option {
+  width: 5rem; height: 5rem;
+  font: inherit; font-size: 2.6rem; font-weight: 800; color: #fff;
+  background: var(--dot);
+  border: 4px solid rgba(255, 255, 255, 0.6);
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 4px 10px var(--shadow-color);
+}
+.num-option:hover:not(:disabled), .num-option:focus-visible { transform: scale(1.08); }
+.num-right { border-color: #2ecc71; box-shadow: 0 0 0 6px rgba(46, 204, 113, 0.5); transform: scale(1.15); }
+.num-faded { opacity: 0.25; cursor: default; }
+.num-hint { animation: num-pulse 0.9s infinite; }
+.num-shake { animation: num-shake 0.4s; }
+.num-celebrate { font-size: 3rem; min-height: 3.5rem; }
+
+@keyframes num-pulse { 50% { transform: scale(1.1); } }
+@keyframes num-shake { 25% { transform: translateX(-8px); } 75% { transform: translateX(8px); } }
+@media (prefers-reduced-motion: reduce) {
+  .num-item.next, .num-hint, .num-shake { animation: none; }
+}

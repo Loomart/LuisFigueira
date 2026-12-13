@@ -271,13 +271,7 @@
     "numbers": {
       "question": "Quantos há?",
       "progress": "Pergunta {{round}} de {{total}}",
-      "score": "Pontos: {{score}}",
       "itemsLabel": "{{count}} objetos",
-      "correct": "Sim! {{n}} – {{word}}",
-      "wrong": "Quase. Eram {{n}} – {{word}}",
-      "next": "Próxima",
-      "finish": "Ver resultado",
-      "result": "Você acertou {{score}} de {{total}}!",
       "playAgain": "Jogar de novo",
       "words": {
         "0": "zero",
@@ -291,7 +285,10 @@
         "8": "oito",
         "9": "nove",
         "10": "dez"
-      }
+      },
+      "listen": "Ouvir de novo",
+      "tryAgain": "Tente de novo!",
+      "wellDone": "Muito bem!"
     }
   },
   "projects": {

@@ -271,13 +271,7 @@
     "numbers": {
       "question": "How many are there?",
       "progress": "Question {{round}} of {{total}}",
-      "score": "Score: {{score}}",
       "itemsLabel": "{{count}} objects",
-      "correct": "Yes! {{n}} – {{word}}",
-      "wrong": "Not quite. It was {{n}} – {{word}}",
-      "next": "Next",
-      "finish": "See result",
-      "result": "You got {{score}} out of {{total}}!",
       "playAgain": "Play again",
       "words": {
         "0": "zero",
@@ -291,7 +285,10 @@
         "8": "eight",
         "9": "nine",
         "10": "ten"
-      }
+      },
+      "listen": "Listen again",
+      "tryAgain": "Try again!",
+      "wellDone": "Well done!"
     }
   },
   "projects": {
