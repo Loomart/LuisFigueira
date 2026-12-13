@@ -231,6 +231,10 @@
       "ticTacToe": {
         "title": "Jogo da velha",
         "description": "Dois jogadores se alternam. Faça três em linha!"
+      },
+      "shapeSorter": {
+        "title": "Separador de formas",
+        "description": "Arraste cada forma colorida para o lugar certo."
       }
     },
     "ticTacToe": {
@@ -240,6 +244,25 @@
       "restart": "Reiniciar",
       "cell": "Casa {{n}}: {{value}}",
       "empty": "vazia"
+    },
+    "shapeSorter": {
+      "hint": "Arraste cada forma para o contorno certo.",
+      "done": "Muito bem! Todas as formas encaixadas!",
+      "playAgain": "Jogar de novo",
+      "shapes": {
+        "circle": "Círculo",
+        "square": "Quadrado",
+        "triangle": "Triângulo",
+        "star": "Estrela",
+        "hexagon": "Hexágono",
+        "pentagon": "Pentágono",
+        "diamond": "Losango",
+        "octagon": "Octógono",
+        "cross": "Cruz",
+        "heart": "Coração",
+        "oval": "Oval",
+        "trapezoid": "Trapézio"
+      }
     }
   },
   "projects": {

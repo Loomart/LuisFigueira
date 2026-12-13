@@ -231,6 +231,10 @@
       "ticTacToe": {
         "title": "Tic Tac Toe",
         "description": "Two players take turns. Get three in a row!"
+      },
+      "shapeSorter": {
+        "title": "Shape Sorter",
+        "description": "Drag each colored shape to its matching spot."
       }
     },
     "ticTacToe": {
@@ -240,6 +244,25 @@
       "restart": "Restart",
       "cell": "Cell {{n}}: {{value}}",
       "empty": "empty"
+    },
+    "shapeSorter": {
+      "hint": "Drag each shape to its matching outline.",
+      "done": "Great job! All shapes sorted!",
+      "playAgain": "Play again",
+      "shapes": {
+        "circle": "Circle",
+        "square": "Square",
+        "triangle": "Triangle",
+        "star": "Star",
+        "hexagon": "Hexagon",
+        "pentagon": "Pentagon",
+        "diamond": "Diamond",
+        "octagon": "Octagon",
+        "cross": "Cross",
+        "heart": "Heart",
+        "oval": "Oval",
+        "trapezoid": "Trapezoid"
+      }
     }
   },
   "projects": {

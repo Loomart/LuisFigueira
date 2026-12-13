@@ -231,6 +231,10 @@
       "ticTacToe": {
         "title": "Tres en raya",
         "description": "Dos jugadores por turnos. ¡Consigue tres en línea!"
+      },
+      "shapeSorter": {
+        "title": "Clasificador de formas",
+        "description": "Arrastra cada forma de color a su sitio."
       }
     },
     "ticTacToe": {
@@ -240,6 +244,25 @@
       "restart": "Reiniciar",
       "cell": "Casilla {{n}}: {{value}}",
       "empty": "vacía"
+    },
+    "shapeSorter": {
+      "hint": "Arrastra cada forma a su contorno.",
+      "done": "¡Muy bien! ¡Todas las formas colocadas!",
+      "playAgain": "Jugar de nuevo",
+      "shapes": {
+        "circle": "Círculo",
+        "square": "Cuadrado",
+        "triangle": "Triángulo",
+        "star": "Estrella",
+        "hexagon": "Hexágono",
+        "pentagon": "Pentágono",
+        "diamond": "Rombo",
+        "octagon": "Octógono",
+        "cross": "Cruz",
+        "heart": "Corazón",
+        "oval": "Óvalo",
+        "trapezoid": "Trapecio"
+      }
     }
   },
   "projects": {
