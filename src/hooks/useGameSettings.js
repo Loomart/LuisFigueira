@@ -1,27 +1,49 @@
 import { useCallback, useEffect, useState } from 'react';
 import { supabase } from '../lib/supabase';
 import { logger } from '../lib/logger';
-import { DEFAULT_SETTINGS, LIMITS } from '../data/whatIsIt';
-
-const SETTINGS_ID = 'whatIsIt';
-
-const clamp = (n, [min, max], fallback) => {
-  const v = Math.round(Number(n));
-  return Number.isFinite(v) ? Math.min(max, Math.max(min, v)) : fallback;
-};
-
-const fromRow = (row) => ({
-  seconds: clamp(row?.seconds_per_item, LIMITS.seconds, DEFAULT_SETTINGS.seconds),
-  rounds: clamp(row?.items_per_game, LIMITS.rounds, DEFAULT_SETTINGS.rounds),
-});
+import { GAME_SETTINGS, defaultsFor, sanitizeSettings } from '../data/gameSettings';
 
 /**
- * Ajustes del juego "¿Qué es?" (tabla `game_settings`). La lectura es pública;
- * la escritura la impone RLS (permiso `edit_content`). Si Supabase falla o no
- * está configurado, se usan los valores por defecto para que el juego funcione.
+ * Ajustes de los juegos (tabla `game_settings`: una fila por juego con un jsonb).
+ * La lectura es pública; la escritura la impone RLS (permiso `edit_content`).
+ * Si Supabase falla o no está configurado, se usan los valores por defecto para
+ * que los juegos funcionen igualmente.
  */
-export const useGameSettings = () => {
-  const [settings, setSettings] = useState(DEFAULT_SETTINGS);
+
+/** Ajustes de un juego (usado por los propios juegos). */
+export const useGameSettings = (gameId) => {
+  const [settings, setSettings] = useState(() => defaultsFor(gameId));
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    let cancelled = false;
+    (async () => {
+      try {
+        const { data, error } = await supabase
+          .from('game_settings')
+          .select('settings')
+          .eq('id', gameId)
+          .single();
+        // Sin fila todavía (PGRST116) = valores por defecto, no es un error.
+        if (error && error.code !== 'PGRST116') throw error;
+        if (!cancelled) setSettings(sanitizeSettings(gameId, data?.settings));
+      } catch (err) {
+        logger.error(`Error fetching settings for ${gameId}:`, err);
+      } finally {
+        if (!cancelled) setLoading(false);
+      }
+    })();
+    return () => { cancelled = true; };
+  }, [gameId]);
+
+  return { settings, loading };
+};
+
+/** Ajustes de todos los juegos + guardado (usado por el panel admin). */
+export const useAllGameSettings = () => {
+  const [all, setAll] = useState(() =>
+    Object.fromEntries(Object.keys(GAME_SETTINGS).map((id) => [id, defaultsFor(id)]))
+  );
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
 
@@ -29,13 +51,11 @@ export const useGameSettings = () => {
     let cancelled = false;
     (async () => {
       try {
-        const { data, error: err } = await supabase
-          .from('game_settings')
-          .select('seconds_per_item, items_per_game')
-          .eq('id', SETTINGS_ID)
-          .single();
+        const { data, error: err } = await supabase.from('game_settings').select('id, settings');
         if (err) throw err;
-        if (!cancelled) setSettings(fromRow(data));
+        if (cancelled) return;
+        const byId = Object.fromEntries((data || []).map((r) => [r.id, r.settings]));
+        setAll(Object.fromEntries(Object.keys(GAME_SETTINGS).map((id) => [id, sanitizeSettings(id, byId[id])])));
       } catch (err) {
         logger.error('Error fetching game settings:', err);
         if (!cancelled) setError('admin.gameSettings.loadError');
@@ -46,33 +66,24 @@ export const useGameSettings = () => {
     return () => { cancelled = true; };
   }, []);
 
-  /** Returns true on success. */
-  const save = useCallback(async (next) => {
-    const clean = {
-      seconds: clamp(next.seconds, LIMITS.seconds, DEFAULT_SETTINGS.seconds),
-      rounds: clamp(next.rounds, LIMITS.rounds, DEFAULT_SETTINGS.rounds),
-    };
+  /** Guarda los ajustes de un juego. Devuelve true si todo fue bien. */
+  const save = useCallback(async (gameId, values) => {
+    const clean = sanitizeSettings(gameId, values);
     try {
-      // .select().single() falla si RLS no deja actualizar ninguna fila.
+      // .select().single() falla si RLS no deja escribir ninguna fila.
       const { data, error: err } = await supabase
         .from('game_settings')
-        .update({
-          seconds_per_item: clean.seconds,
-          items_per_game: clean.rounds,
-          updated_at: new Date().toISOString(),
-        })
-        .eq('id', SETTINGS_ID)
-        .select('seconds_per_item, items_per_game')
+        .upsert({ id: gameId, settings: clean, updated_at: new Date().toISOString() })
+        .select('settings')
         .single();
       if (err) throw err;
-      setSettings(fromRow(data));
-      setError('');
+      setAll((prev) => ({ ...prev, [gameId]: sanitizeSettings(gameId, data.settings) }));
       return true;
     } catch (err) {
-      logger.error('Error saving game settings:', err);
+      logger.error(`Error saving settings for ${gameId}:`, err);
       return false;
     }
   }, []);
 
-  return { settings, loading, error, save };
+  return { all, loading, error, save };
 };

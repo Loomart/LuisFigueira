@@ -53,7 +53,7 @@ const Visual = ({ item }) => {
 const WhatIsIt = () => {
   const { t } = useTranslation();
   const speak = useSpeech();
-  const { settings, loading } = useGameSettings();
+  const { settings, loading } = useGameSettings('whatIsIt');
 
   const [category, setCategory] = useState(null); // null = menú
   const [deck, setDeck] = useState([]);

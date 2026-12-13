@@ -1,12 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
+import GameSettingsGate from '../../components/GameSettingsGate';
 import './Numbers.css';
 
 // Pensado para niños de 3-5 años que aún no leen: todo es visual y se
 // refuerza con voz (Web Speech API). El texto solo sirve para accesibilidad.
-const ROUNDS = 5;
-const OPTIONS = 3;
 const ITEMS = ['🍎', '⭐', '🐟', '🎈', '🐥', '🚗', '🍪', '🌼'];
 const DOT_COLORS = ['#e74c3c', '#3498db', '#2ecc71', '#f1c40f', '#9b59b6', '#e67e22'];
 
@@ -21,12 +20,12 @@ const shuffle = (arr) => {
   return a;
 };
 
-const newQuestion = (prev) => {
-  let answer = rand(11);
-  while (answer === prev) answer = rand(11);
+const newQuestion = (prev, { options, maxNumber }) => {
+  let answer = rand(maxNumber + 1);
+  while (answer === prev) answer = rand(maxNumber + 1);
   // Opciones cercanas a la respuesta para que haya que contar de verdad.
-  const near = [...Array(11).keys()].filter((n) => n !== answer && Math.abs(n - answer) <= 3);
-  const distractors = shuffle(near).slice(0, OPTIONS - 1);
+  const near = [...Array(maxNumber + 1).keys()].filter((n) => n !== answer && Math.abs(n - answer) <= 3);
+  const distractors = shuffle(near).slice(0, options - 1);
   return {
     answer,
     item: ITEMS[rand(ITEMS.length)],
@@ -34,9 +33,10 @@ const newQuestion = (prev) => {
   };
 };
 
-const Numbers = () => {
+const Numbers = ({ settings }) => {
   const { t } = useTranslation();
-  const [q, setQ] = useState(() => newQuestion(-1));
+  const ROUNDS = settings.rounds;
+  const [q, setQ] = useState(() => newQuestion(-1, settings));
   const [round, setRound] = useState(1);
   const [counted, setCounted] = useState(0);
   const [solved, setSolved] = useState(false);
@@ -70,7 +70,7 @@ const Numbers = () => {
       return;
     }
     setRound((r) => r + 1);
-    setQ(newQuestion(q.answer));
+    setQ(newQuestion(q.answer, settings));
     setCounted(0);
     setSolved(false);
     setWrongs([]);
@@ -92,7 +92,7 @@ const Numbers = () => {
 
   const restart = () => {
     clearTimeout(timer.current);
-    setQ(newQuestion(-1));
+    setQ(newQuestion(-1, settings));
     setRound(1);
     setCounted(0);
     setSolved(false);
@@ -182,4 +182,8 @@ const Numbers = () => {
   );
 };
 
-export default Numbers;
+const NumbersWithSettings = () => (
+  <GameSettingsGate gameId="numbers">{(settings) => <Numbers settings={settings} />}</GameSettingsGate>
+);
+
+export default NumbersWithSettings;

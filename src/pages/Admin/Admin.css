@@ -52,7 +52,7 @@
 
 /* ---------- Dashboard ---------- */
 .admin-dashboard {
-  max-width: 1000px;
+  max-width: 1200px;
   margin: 0 auto;
   width: 100%;
   justify-content: flex-start;
@@ -122,6 +122,10 @@
 .dashboard-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.5rem; width: 100%; }
 
 .dashboard-section {
+  /* Anula la regla global `section` (100vh, flex centrado, fuente enorme). */
+  display: block;
+  min-height: 0;
+  font-size: 1rem;
   background: var(--card-bg);
   border: 1px solid var(--border-color);
   padding: 1.5rem;
@@ -181,5 +185,74 @@
 .users-table th { background: var(--bg-alt); font-weight: 600; font-size: 0.85rem; }
 .self-tag { margin-left: 0.5rem; font-size: 0.7rem; color: var(--text-muted); border: 1px solid var(--border-color); padding: 1px 6px; border-radius: 999px; }
 
-.game-settings-form { display: grid; gap: 0.8rem; max-width: 24rem; }
-.game-settings-form label { display: block; font-weight: 600; }
+/* ---------- Menú + contenido ---------- */
+.admin-layout {
+  display: grid;
+  grid-template-columns: 14rem minmax(0, 1fr);
+  gap: 1.5rem;
+  width: 100%;
+  align-items: start;
+}
+.admin-content { min-width: 0; }
+
+.admin-nav {
+  position: sticky;
+  top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 0.6rem;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius, 12px);
+}
+.admin-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.7rem 0.8rem;
+  font: inherit;
+  font-weight: 600;
+  text-align: left;
+  color: var(--text-color);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.admin-nav-item:hover { background: var(--bg-alt); }
+.admin-nav-item:focus-visible { outline: 2px solid var(--primary-color); outline-offset: 1px; }
+.admin-nav-item.active { background: var(--bg-alt); border-color: var(--primary-color); color: var(--primary-color); }
+.admin-nav-icon { font-size: 1.2rem; }
+.admin-nav-label { flex: 1; }
+
+@media (max-width: 760px) {
+  .admin-layout { grid-template-columns: minmax(0, 1fr); }
+  .admin-nav { position: static; flex-direction: row; overflow-x: auto; }
+  .admin-nav-item { flex: 0 0 auto; white-space: nowrap; }
+  .admin-nav-label { flex: none; }
+}
+
+/* ---------- Parámetros de juegos ---------- */
+.game-tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.25rem; }
+.game-tab {
+  padding: 0.45rem 0.9rem;
+  font: inherit;
+  font-size: 0.9rem;
+  color: var(--text-color);
+  background: var(--bg-alt);
+  border: 1px solid var(--border-color);
+  border-radius: 999px;
+  cursor: pointer;
+}
+.game-tab:hover { border-color: var(--primary-color); }
+.game-tab:focus-visible { outline: 2px solid var(--primary-color); outline-offset: 1px; }
+.game-tab.active { background: var(--primary-color); border-color: var(--primary-color); color: #fff; }
+
+.game-settings-card {
+  display: flex; flex-direction: column; gap: 0.6rem;
+  max-width: 28rem;
+}
+.game-settings-card h3 { font-size: 1.1rem; }
+.game-settings-card label { display: flex; flex-direction: column; font-weight: 600; }
+.game-settings-card small { font-weight: 400; }

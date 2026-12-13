@@ -741,14 +741,50 @@
       "empty": "No users found."
     },
     "gameSettings": {
-      "title": "“What Is It?” game",
-      "subtitle": "Game settings for the children.",
-      "seconds": "Seconds per item",
-      "rounds": "Items per game",
+      "title": "Game settings",
+      "subtitle": "Adjust the difficulty and length of each game.",
       "save": "Save",
       "saved": "Settings saved.",
       "saveError": "The settings could not be saved.",
-      "loadError": "The settings could not be loaded."
+      "loadError": "The settings could not be loaded.",
+      "range": "Between {{min}} and {{max}} (default {{def}})",
+      "params": {
+        "ticTacToe": {
+          "blockChance": "Chance the computer blocks",
+          "computerDelay": "Pause before the computer plays"
+        },
+        "shapeSorter": {
+          "shapesPerRound": "Shapes per round"
+        },
+        "numbers": {
+          "rounds": "Rounds per game",
+          "options": "Answer options",
+          "maxNumber": "Highest number"
+        },
+        "drawNumbers": {
+          "rounds": "Rounds per game",
+          "minCoverage": "Minimum stroke coverage",
+          "brushSize": "Brush size"
+        },
+        "whatIsIt": {
+          "seconds": "Seconds per item",
+          "rounds": "Items per game"
+        },
+        "chores": {
+          "rounds": "Rounds per game",
+          "options": "Answer options"
+        },
+        "vowels": {
+          "rounds": "Rounds per game"
+        }
+      },
+      "pick": "Pick a game"
+    },
+    "nav": {
+      "label": "Admin menu",
+      "messages": "Messages",
+      "users": "Users",
+      "games": "Games"
     }
   }
 }

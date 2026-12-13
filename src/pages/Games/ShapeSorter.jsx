@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
+import GameSettingsGate from '../../components/GameSettingsGate';
 import './ShapeSorter.css';
 
 const SHAPES = [
@@ -19,7 +20,6 @@ const SHAPES = [
 ];
 
 const COLORS = ['#e74c3c', '#3498db', '#2ecc71', '#f1c40f', '#9b59b6', '#e67e22', '#1abc9c', '#e84393', '#34495e', '#8d6e63'];
-const ROUND_SIZE = 6;
 
 const shuffle = (arr) => {
   const a = arr.slice();
@@ -30,9 +30,9 @@ const shuffle = (arr) => {
   return a;
 };
 
-const newRound = () => {
+const newRound = (size) => {
   const colors = shuffle(COLORS);
-  return shuffle(SHAPES).slice(0, ROUND_SIZE).map((sh, i) => ({ ...sh, color: colors[i] }));
+  return shuffle(SHAPES).slice(0, size).map((sh, i) => ({ ...sh, color: colors[i] }));
 };
 
 const Svg = ({ shape, filled }) => (
@@ -43,10 +43,10 @@ const Svg = ({ shape, filled }) => (
   </svg>
 );
 
-const ShapeSorter = () => {
+const ShapeSorter = ({ settings }) => {
   const { t } = useTranslation();
   const speak = useSpeech();
-  const [shapes, setShapes] = useState(newRound);
+  const [shapes, setShapes] = useState(() => newRound(settings.shapesPerRound));
   const [order, setOrder] = useState(() => shuffle(shapes));
   const [slotOrder, setSlotOrder] = useState(() => shuffle(shapes));
   const [placed, setPlaced] = useState([]);
@@ -96,7 +96,7 @@ const ShapeSorter = () => {
   };
 
   const reset = () => {
-    const next = newRound();
+    const next = newRound(settings.shapesPerRound);
     setShapes(next);
     setOrder(shuffle(next));
     setSlotOrder(shuffle(next));
@@ -169,4 +169,8 @@ const ShapeSorter = () => {
   );
 };
 
-export default ShapeSorter;
+const ShapeSorterWithSettings = () => (
+  <GameSettingsGate gameId="shapeSorter">{(settings) => <ShapeSorter settings={settings} />}</GameSettingsGate>
+);
+
+export default ShapeSorterWithSettings;

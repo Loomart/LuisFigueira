@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { supabase } from '../lib/supabase';
 import { logger } from '../lib/logger';
 import { AuthContext } from './AuthContextBase';
@@ -103,49 +103,52 @@ export const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);
   const [profile, setProfile] = useState(null);
   const [loading, setLoading] = useState(true);
+  const userIdRef = useRef(null); // para ignorar eventos que no cambian de usuario
 
   useEffect(() => {
-    // 1. Check active session on startup
-    const checkSession = async () => {
-      try {
-        const { data: { session } } = await supabase.auth.getSession();
-        
-        const currentUser = session?.user ?? null;
-        setUser(currentUser);
-        
-        if (currentUser) {
-            const userProfile = await getProfile(currentUser.id);
-            setProfile(userProfile);
-        } else {
-            setProfile(null);
-        }
+    let active = true;
 
-      } catch {
-        logger.error('Error checking session');
-      } finally {
-        setLoading(false);
-      }
+    const apply = async (session) => {
+      const currentUser = session?.user ?? null;
+      userIdRef.current = currentUser?.id ?? null;
+      const userProfile = currentUser ? await getProfile(currentUser.id) : null;
+      if (!active) return;
+      setUser(currentUser);
+      setProfile(userProfile);
     };
 
-    checkSession();
+    // 1. Sesión activa al arrancar
+    supabase.auth.getSession()
+      .then(({ data: { session } }) => apply(session))
+      .catch(() => logger.error('Error checking session'))
+      .finally(() => { if (active) setLoading(false); });
 
-    // 2. Listen for auth changes (login, logout, etc.)
-    const { data: { subscription } } = supabase.auth.onAuthStateChange(async (_event, session) => {
+    // 2. Cambios de sesión (login, logout...).
+    // IMPORTANTE: este callback NO puede esperar consultas a Supabase: mientras
+    // se ejecuta, supabase-js mantiene su bloqueo interno de la sesión y cualquier
+    // consulta (que necesita ese bloqueo para leer el token) se queda colgada para
+    // siempre. Por eso es síncrono y el trabajo se difiere con setTimeout.
+    const { data: { subscription } } = supabase.auth.onAuthStateChange((event, session) => {
+      // INITIAL_SESSION ya lo cubre getSession(); TOKEN_REFRESHED y los SIGNED_IN
+      // repetidos (al volver a la pestaña) no cambian de usuario: no recargar nada.
+      if (event === 'INITIAL_SESSION' || event === 'TOKEN_REFRESHED') return;
+      if (event === 'SIGNED_IN' && session?.user?.id === userIdRef.current) return;
       setLoading(true);
-      const currentUser = session?.user ?? null;
-      setUser(currentUser);
-      
-      if (currentUser) {
-          const userProfile = await getProfile(currentUser.id);
-          setProfile(userProfile);
-      } else {
-          setProfile(null);
-      }
-      
-      setLoading(false);
+      setTimeout(async () => {
+        try {
+          await apply(session);
+        } catch {
+          logger.error('Error updating session');
+        } finally {
+          if (active) setLoading(false);
+        }
+      }, 0);
     });
 
-    return () => subscription.unsubscribe();
+    return () => {
+      active = false;
+      subscription.unsubscribe();
+    };
   }, []);
 
   const value = {

@@ -1,0 +1,51 @@
+/**
+ * Registro de parámetros de los juegos. Es la única fuente de verdad:
+ *  - los juegos leen sus valores (con estos límites) vía useGameSettings(id)
+ *  - el panel admin genera el formulario a partir de este registro
+ * Etiquetas: admin.gameSettings.params.<juego>.<parámetro>
+ * Para añadir un parámetro basta con declararlo aquí y usarlo en el juego.
+ */
+export const GAME_SETTINGS = {
+  ticTacToe: {
+    blockChance: { default: 40, min: 0, max: 100, step: 5, unit: '%' },
+    computerDelay: { default: 700, min: 200, max: 3000, step: 100, unit: 'ms' },
+  },
+  shapeSorter: {
+    shapesPerRound: { default: 6, min: 2, max: 10, step: 1 },
+  },
+  numbers: {
+    rounds: { default: 5, min: 1, max: 20, step: 1 },
+    options: { default: 3, min: 2, max: 4, step: 1 },
+    maxNumber: { default: 10, min: 1, max: 10, step: 1 },
+  },
+  drawNumbers: {
+    rounds: { default: 5, min: 1, max: 20, step: 1 },
+    minCoverage: { default: 50, min: 20, max: 90, step: 5, unit: '%' },
+    brushSize: { default: 26, min: 10, max: 50, step: 2, unit: 'px' },
+  },
+  whatIsIt: {
+    seconds: { default: 5, min: 1, max: 60, step: 1, unit: 's' },
+    rounds: { default: 10, min: 1, max: 60, step: 1 },
+  },
+  chores: {
+    rounds: { default: 5, min: 1, max: 20, step: 1 },
+    options: { default: 3, min: 2, max: 5, step: 1 },
+  },
+  vowels: {
+    rounds: { default: 5, min: 1, max: 20, step: 1 },
+  },
+};
+
+const clamp = (value, { default: def, min, max }) => {
+  const v = Math.round(Number(value));
+  return Number.isFinite(v) ? Math.min(max, Math.max(min, v)) : def;
+};
+
+export const defaultsFor = (gameId) =>
+  Object.fromEntries(Object.entries(GAME_SETTINGS[gameId] || {}).map(([k, spec]) => [k, spec.default]));
+
+/** Valida/recorta un objeto de ajustes: claves desconocidas fuera, valores dentro de límites. */
+export const sanitizeSettings = (gameId, raw) =>
+  Object.fromEntries(
+    Object.entries(GAME_SETTINGS[gameId] || {}).map(([k, spec]) => [k, clamp(raw?.[k], spec)])
+  );

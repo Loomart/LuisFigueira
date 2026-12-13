@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
+import GameSettingsGate from '../../components/GameSettingsGate';
 import './TicTacToe.css';
 
 // Para niños de 3-5 años: piezas con animales en vez de X/O, rival
@@ -32,17 +33,17 @@ const findLineMove = (board, who) => {
   return null;
 };
 
-const computerMove = (board) => {
+const computerMove = (board, blockChance) => {
   const win = findLineMove(board, 'B');
   if (win !== null) return win;
   // Bloquea solo a veces, para que el niño pueda ganar.
   const block = findLineMove(board, 'A');
-  if (block !== null && Math.random() < 0.4) return block;
+  if (block !== null && Math.random() < blockChance) return block;
   const empty = board.map((v, i) => (v ? null : i)).filter((i) => i !== null);
   return empty[Math.floor(Math.random() * empty.length)];
 };
 
-const TicTacToe = () => {
+const TicTacToe = ({ settings }) => {
   const { t } = useTranslation();
   const speak = useSpeech();
   const [board, setBoard] = useState(Array(9).fill(null));
@@ -75,9 +76,9 @@ const TicTacToe = () => {
   // Turno del ordenador, con una pequeña pausa para que se vea.
   useEffect(() => {
     if (!computerTurn) return undefined;
-    const id = setTimeout(() => place(computerMove(board)), 700);
+    const id = setTimeout(() => place(computerMove(board, settings.blockChance / 100)), settings.computerDelay);
     return () => clearTimeout(id);
-  }, [computerTurn, board, place]);
+  }, [computerTurn, board, place, settings.blockChance, settings.computerDelay]);
 
   const play = (i) => {
     if (board[i] || over || computerTurn) return;
@@ -142,4 +143,8 @@ const TicTacToe = () => {
   );
 };
 
-export default TicTacToe;
+const TicTacToeWithSettings = () => (
+  <GameSettingsGate gameId="ticTacToe">{(settings) => <TicTacToe settings={settings} />}</GameSettingsGate>
+);
+
+export default TicTacToeWithSettings;

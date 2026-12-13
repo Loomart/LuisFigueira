@@ -741,14 +741,50 @@
       "empty": "Nenhum utilizador encontrado."
     },
     "gameSettings": {
-      "title": "Jogo «O que é?»",
-      "subtitle": "Definições do jogo para as crianças.",
-      "seconds": "Segundos por elemento",
-      "rounds": "Número de elementos por jogo",
+      "title": "Parâmetros dos jogos",
+      "subtitle": "Ajusta a dificuldade e a duração de cada jogo.",
       "save": "Guardar",
       "saved": "Definições guardadas.",
       "saveError": "Não foi possível guardar as definições.",
-      "loadError": "Não foi possível carregar as definições."
+      "loadError": "Não foi possível carregar as definições.",
+      "range": "Entre {{min}} e {{max}} (por defeito {{def}})",
+      "params": {
+        "ticTacToe": {
+          "blockChance": "Probabilidade de o computador bloquear",
+          "computerDelay": "Pausa antes de o computador jogar"
+        },
+        "shapeSorter": {
+          "shapesPerRound": "Formas por ronda"
+        },
+        "numbers": {
+          "rounds": "Rondas por jogo",
+          "options": "Opções de resposta",
+          "maxNumber": "Número máximo"
+        },
+        "drawNumbers": {
+          "rounds": "Rondas por jogo",
+          "minCoverage": "Cobertura mínima do traço",
+          "brushSize": "Espessura do pincel"
+        },
+        "whatIsIt": {
+          "seconds": "Segundos por elemento",
+          "rounds": "Elementos por jogo"
+        },
+        "chores": {
+          "rounds": "Rondas por jogo",
+          "options": "Opções de resposta"
+        },
+        "vowels": {
+          "rounds": "Rondas por jogo"
+        }
+      },
+      "pick": "Escolhe um jogo"
+    },
+    "nav": {
+      "label": "Menu de administração",
+      "messages": "Mensagens",
+      "users": "Utilizadores",
+      "games": "Jogos"
     }
   }
 }

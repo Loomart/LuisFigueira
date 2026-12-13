@@ -741,14 +741,50 @@
       "empty": "No se encontraron usuarios."
     },
     "gameSettings": {
-      "title": "Juego «¿Qué es?»",
-      "subtitle": "Ajustes del juego para los niños.",
-      "seconds": "Segundos por elemento",
-      "rounds": "Número de elementos por partida",
+      "title": "Parámetros de los juegos",
+      "subtitle": "Ajusta la dificultad y la duración de cada juego.",
       "save": "Guardar",
       "saved": "Ajustes guardados.",
       "saveError": "No se pudieron guardar los ajustes.",
-      "loadError": "No se pudieron cargar los ajustes."
+      "loadError": "No se pudieron cargar los ajustes.",
+      "range": "Entre {{min}} y {{max}} (por defecto {{def}})",
+      "params": {
+        "ticTacToe": {
+          "blockChance": "Probabilidad de que el ordenador bloquee",
+          "computerDelay": "Pausa antes de que juegue el ordenador"
+        },
+        "shapeSorter": {
+          "shapesPerRound": "Formas por ronda"
+        },
+        "numbers": {
+          "rounds": "Rondas por partida",
+          "options": "Opciones de respuesta",
+          "maxNumber": "Número máximo"
+        },
+        "drawNumbers": {
+          "rounds": "Rondas por partida",
+          "minCoverage": "Cobertura mínima del trazo",
+          "brushSize": "Grosor del pincel"
+        },
+        "whatIsIt": {
+          "seconds": "Segundos por elemento",
+          "rounds": "Elementos por partida"
+        },
+        "chores": {
+          "rounds": "Rondas por partida",
+          "options": "Opciones de respuesta"
+        },
+        "vowels": {
+          "rounds": "Rondas por partida"
+        }
+      },
+      "pick": "Elige un juego"
+    },
+    "nav": {
+      "label": "Menú de administración",
+      "messages": "Mensajes",
+      "users": "Usuarios",
+      "games": "Juegos"
     }
   }
 }

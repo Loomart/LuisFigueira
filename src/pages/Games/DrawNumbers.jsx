@@ -1,16 +1,14 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
+import GameSettingsGate from '../../components/GameSettingsGate';
 import './DrawNumbers.css';
 
 // Juego para 3-6 años: se muestra un número punteado y el niño lo dibuja
 // encima con el dedo o el ratón. Al pulsar ✔ se comprueba, de forma
 // generosa, que haya cubierto el número sin pintar fuera de él.
-const ROUNDS = 5;
 const SIZE = 400;
-const BRUSH = 26;
 const COLORS = ['#e74c3c', '#3498db', '#2ecc71', '#f1c40f', '#9b59b6'];
-const MIN_COVERAGE = 0.5;
 const MAX_OUTSIDE = 0.45;
 
 const SETS = {
@@ -31,7 +29,7 @@ const nextSymbol = (mode, prev) => {
 
 const FONT = `bold 340px "Arial Rounded MT Bold", "Trebuchet MS", Arial, sans-serif`;
 
-const drawGlyph = (ctx, digit, mode) => {
+const drawGlyph = (ctx, digit, mode, brush) => {
   ctx.clearRect(0, 0, SIZE, SIZE);
   ctx.font = FONT;
   ctx.textAlign = 'center';
@@ -51,19 +49,19 @@ const drawGlyph = (ctx, digit, mode) => {
     ctx.fillStyle = '#000';
     ctx.strokeStyle = '#000';
     ctx.lineJoin = 'round';
-    ctx.lineWidth = BRUSH;
+    ctx.lineWidth = brush;
     ctx.fillText(String(digit), SIZE / 2, y);
     ctx.strokeText(String(digit), SIZE / 2, y);
   }
 };
 
 // Devuelve true si el dibujo cubre el número sin salirse demasiado.
-const checkDrawing = (digit, drawCanvas) => {
+const checkDrawing = (digit, drawCanvas, brush, minCoverage) => {
   const mask = document.createElement('canvas');
   mask.width = SIZE;
   mask.height = SIZE;
   const mctx = mask.getContext('2d');
-  drawGlyph(mctx, digit, 'mask');
+  drawGlyph(mctx, digit, 'mask', brush);
   const m = mctx.getImageData(0, 0, SIZE, SIZE).data;
   const d = drawCanvas.getContext('2d').getImageData(0, 0, SIZE, SIZE).data;
 
@@ -98,11 +96,13 @@ const checkDrawing = (digit, drawCanvas) => {
     }
   }
   if (!target || !ink) return false;
-  return hit / target >= MIN_COVERAGE && outside / ink <= MAX_OUTSIDE;
+  return hit / target >= minCoverage && outside / ink <= MAX_OUTSIDE;
 };
 
-const DrawNumbers = () => {
+const DrawNumbers = ({ settings }) => {
   const { t } = useTranslation();
+  const ROUNDS = settings.rounds;
+  const BRUSH = settings.brushSize;
   const speak = useSpeech();
   const guideRef = useRef(null);
   const drawRef = useRef(null);
@@ -130,7 +130,7 @@ const DrawNumbers = () => {
   useEffect(() => {
     if (finished) return;
     const g = guideRef.current?.getContext('2d');
-    if (g) drawGlyph(g, digit, 'guide');
+    if (g) drawGlyph(g, digit, 'guide', BRUSH);
     speak(promptText());
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [digit, mode, finished, speak, t]);
@@ -197,7 +197,7 @@ const DrawNumbers = () => {
 
   const check = () => {
     if (!hasInk || status === 'ok') return;
-    if (checkDrawing(digit, drawRef.current)) {
+    if (checkDrawing(digit, drawRef.current, BRUSH, settings.minCoverage / 100)) {
       setStatus('ok');
       speak(`${word(digit)}! ${t('games.drawNumbers.wellDone')}`);
       timer.current = setTimeout(advance, 2200);
@@ -313,4 +313,8 @@ const DrawNumbers = () => {
   );
 };
 
-export default DrawNumbers;
+const DrawNumbersWithSettings = () => (
+  <GameSettingsGate gameId="drawNumbers">{(settings) => <DrawNumbers settings={settings} />}</GameSettingsGate>
+);
+
+export default DrawNumbersWithSettings;

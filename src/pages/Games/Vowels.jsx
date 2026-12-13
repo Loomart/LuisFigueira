@@ -1,11 +1,11 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
+import GameSettingsGate from '../../components/GameSettingsGate';
 import './Vowels.css';
 
 // Para niños que empiezan con las letras: se ve el dibujo, se oye la palabra
 // y hay que elegir la vocal con la que empieza.
-const ROUNDS = 5;
 const VOWELS = ['A', 'E', 'I', 'O', 'U'];
 const COLORS = { A: '#e74c3c', E: '#3498db', I: '#2ecc71', O: '#e67e22', U: '#9b59b6' };
 
@@ -21,8 +21,9 @@ const shuffle = (arr) => {
 // Primera letra sin tilde: "árbol" → A, "ímã" → I.
 const vowelOf = (word) => word.normalize('NFD').charAt(0).toUpperCase();
 
-const Vowels = () => {
+const Vowels = ({ settings }) => {
   const { t, i18n } = useTranslation();
+  const ROUNDS = settings.rounds;
   const speak = useSpeech();
 
   const deck = useRef([]);
@@ -167,4 +168,8 @@ const Vowels = () => {
   );
 };
 
-export default Vowels;
+const VowelsWithSettings = () => (
+  <GameSettingsGate gameId="vowels">{(settings) => <Vowels settings={settings} />}</GameSettingsGate>
+);
+
+export default VowelsWithSettings;

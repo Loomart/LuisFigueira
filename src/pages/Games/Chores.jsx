@@ -1,12 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
+import GameSettingsGate from '../../components/GameSettingsGate';
 import './Chores.css';
 
 // Para niños de 3-5 años que aún no leen: la voz dice la tarea y el niño
 // elige la imagen correcta (sin texto que leer).
-const ROUNDS = 5;
-const OPTIONS = 3;
 
 // Each chore: id (i18n key games.chores.names.<id>) and a clue made of emojis.
 const CHORES = [
@@ -35,17 +34,18 @@ const shuffle = (arr) => {
   return a;
 };
 
-const newQuestion = (prevId) => {
+const newQuestion = (prevId, options) => {
   const pool = CHORES.filter((c) => c.id !== prevId);
   const chore = pool[rand(pool.length)];
-  const distractors = shuffle(CHORES.filter((c) => c.id !== chore.id)).slice(0, OPTIONS - 1);
+  const distractors = shuffle(CHORES.filter((c) => c.id !== chore.id)).slice(0, options - 1);
   return { chore, options: shuffle([chore, ...distractors]) };
 };
 
-const Chores = () => {
+const Chores = ({ settings }) => {
   const { t } = useTranslation();
+  const ROUNDS = settings.rounds;
   const speak = useSpeech();
-  const [q, setQ] = useState(() => newQuestion(null));
+  const [q, setQ] = useState(() => newQuestion(null, settings.options));
   const [round, setRound] = useState(1);
   const [solved, setSolved] = useState(false);
   const [wrongs, setWrongs] = useState([]);
@@ -70,7 +70,7 @@ const Chores = () => {
       return;
     }
     setRound((r) => r + 1);
-    setQ(newQuestion(q.chore.id));
+    setQ(newQuestion(q.chore.id, settings.options));
     setSolved(false);
     setWrongs([]);
   };
@@ -91,7 +91,7 @@ const Chores = () => {
 
   const restart = () => {
     clearTimeout(timer.current);
-    setQ(newQuestion(null));
+    setQ(newQuestion(null, settings.options));
     setRound(1);
     setSolved(false);
     setWrongs([]);
@@ -160,4 +160,8 @@ const Chores = () => {
   );
 };
 
-export default Chores;
+const ChoresWithSettings = () => (
+  <GameSettingsGate gameId="chores">{(settings) => <Chores settings={settings} />}</GameSettingsGate>
+);
+
+export default ChoresWithSettings;

@@ -54,6 +54,3 @@ export const CATEGORIES = [
     ],
   },
 ];
-
-export const DEFAULT_SETTINGS = { seconds: 5, rounds: 10 };
-export const LIMITS = { seconds: [1, 60], rounds: [1, 60] };
