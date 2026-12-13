@@ -1,6 +1,7 @@
 .contact-page {
     min-height: 100vh;
     padding: 6rem 2rem 4rem;
+    min-height: 100svh;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -20,7 +21,7 @@
 /* Sección Izquierda: Info */
 .contact-info {
     flex: 1;
-    min-width: 300px;
+    min-width: min(100%, 300px);
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -46,6 +47,7 @@
 }
 
 .contact-item {
+    word-break: break-word;
     display: flex;
     align-items: center;
     gap: 1rem;
@@ -70,7 +72,8 @@
 
 .social-links {
     display: flex;
-    gap: 1rem;
+    flex-wrap: wrap;
+    gap: 0.75rem;
 }
 
 .social-links a {
@@ -93,7 +96,7 @@
 /* Sección Derecha: Formulario */
 .contact-form-wrapper {
     flex: 1;
-    min-width: 300px;
+    min-width: min(100%, 300px);
     background-color: var(--card-bg);
     padding: 2rem;
     border-radius: 12px;
@@ -168,4 +171,11 @@
     .contact-details {
         align-items: center;
     }
+}
+
+@media (max-width: 480px) {
+    .contact-page { padding: 5rem 1rem 3rem; }
+    .contact-info h1 { font-size: 2rem; }
+    .contact-form-wrapper { padding: 1.25rem; }
+    .social-links { justify-content: center; }
 }

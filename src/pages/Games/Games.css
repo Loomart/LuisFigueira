@@ -4,6 +4,7 @@
   display: flex;
   justify-content: center;
   min-height: 100vh;
+  min-height: 100svh;
   background-color: var(--bg-color);
 }
 
@@ -23,7 +24,7 @@
   padding: 0;
   display: grid;
   gap: 1.5rem;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr));
 }
 
 .game-card {
@@ -56,3 +57,9 @@
 .game-title { font-size: 1.2rem; font-weight: 600; }
 .game-description { font-size: 0.9rem; opacity: 0.85; }
 .game-coming-soon { text-align: center; padding: 2rem 0; }
+
+@media (max-width: 480px) {
+  .games { padding: 1rem; padding-top: 5rem; }
+  .games-list { gap: 1rem; }
+  .game-emoji { font-size: 2.5rem; }
+}

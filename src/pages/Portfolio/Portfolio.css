@@ -13,7 +13,7 @@
   max-width: 1200px;
   width: 100%;
   /* Grid responsivo mejorado */
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
   align-items: start; /* IMPORTANTE: Alinea al inicio para que no se estiren */
   padding-bottom: 3rem;
 }

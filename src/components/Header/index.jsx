@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, NavLink } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import './Header.css';
 import LanguageSelector from '../LanguageSelector';
@@ -39,26 +39,27 @@ const Header = () => {
 
         {/* Navigation Wrapper (Burger Menu + Links) */}
         <div className="nav-wrapper">
-          <button className="burger" onClick={toggleMenu} aria-label="Menu">
-            ☰
-          </button>
+          <Link to="/" className="brand" onClick={handleClose}>Luis Figueira</Link>
 
           <nav className={`nav ${menuOpen ? 'open' : ''}`}>
             <ul>
-              <li><Link to="/" onClick={handleClose}>{t('about')}</Link></li>
-              <li><Link to="/portfolio" onClick={handleClose}>{t('portfolio')}</Link></li>
-              <li><Link to="/cv" onClick={handleClose}>{t('cv.title')}</Link></li>
-              <li><Link to="/certificaciones" onClick={handleClose}>{t('certifications.title')}</Link></li>
-              <li><Link to="/contacto" onClick={handleClose}>{t('contact.title')}</Link></li>
-              <li><Link to="/games" onClick={handleClose}>{t('games.title')}</Link></li>
+              <li><NavLink to="/" end onClick={handleClose}>{t('about')}</NavLink></li>
+              <li><NavLink to="/portfolio" onClick={handleClose}>{t('portfolio')}</NavLink></li>
+              <li><NavLink to="/cv" onClick={handleClose}>{t('cv.title')}</NavLink></li>
+              <li><NavLink to="/certificaciones" onClick={handleClose}>{t('certifications.title')}</NavLink></li>
+              <li><NavLink to="/contacto" onClick={handleClose}>{t('contact.title')}</NavLink></li>
+              <li><NavLink to="/games" onClick={handleClose}>{t('games.title')}</NavLink></li>
             </ul>
           </nav>
         </div>
 
         {/* Right Side Actions: Theme & Language */}
-        <div className="header-actions" style={{ display: 'flex', gap: '1rem', alignItems: 'center' }}>
+        <div className="header-actions">
           <ThemeToggle />
           <LanguageSelector />
+          <button className="burger" onClick={toggleMenu} aria-label={t('nav.menu')} aria-expanded={menuOpen}>
+            ☰
+          </button>
         </div>
 
       </div>

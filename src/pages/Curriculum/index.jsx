@@ -1,109 +1,89 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { useTranslation } from 'react-i18next';
 import './Curriculum.css';
-import '../../styles/card-theme.css';
-import ExperienceCard from '../../components/ExperienceCard';
-import EducationCard from '../../components/EducationCard';
-import LanguageCard from '../../components/LanguageCard';
-import SkillCard from '../../components/SkillCard';
+import useReveal from '../../hooks/useReveal';
+
+const asArray = (v) => (Array.isArray(v) ? v : []);
 
 const Curriculum = () => {
-    const { t } = useTranslation();
-    const [sectionsOpen, setSectionsOpen] = useState({
-        profile: false,
-        experience: false,
-        education: false,
-        languages: false,
-        skills: false
-    });
-    const toggle = (key) => setSectionsOpen(prev => ({ ...prev, [key]: !prev[key] }));
+  const { t } = useTranslation();
+  const rootRef = useReveal();
 
-    const experience = t('cv.items', { returnObjects: true });
-    const education = t('cv.education', { returnObjects: true });
-    const languages = t('cv.languages', { returnObjects: true });
-    const skills = t('cv.skills', { returnObjects: true });
+  const experience = asArray(t('cv.items', { returnObjects: true }));
+  const education = asArray(t('cv.education', { returnObjects: true }));
+  const languages = asArray(t('cv.languages', { returnObjects: true }));
+  const skills = t('cv.skills', { returnObjects: true });
 
-    return (
-        <section className="curriculum">
-            {/* Perfil Profesional */}
-            <div className="cv-block">
-                <div className="cv-section-toggle" onClick={() => toggle('profile')}>
-                    <h3>{t('cv.profileTitle')}</h3>
-                    <span className={`toggle-icon ${sectionsOpen.profile ? 'rotated' : ''}`}>▼</span>
-                </div>
-                <div className={`cv-section-details ${sectionsOpen.profile ? 'open' : ''}`}>
-                    <p>{t('cv.profile')}</p>
-                </div>
-            </div>
+  return (
+    <div className="cv" ref={rootRef}>
+      <div className="cv-hero">
+        <h1>{t('cv.title')}</h1>
+        <p className="cv-profile">{t('cv.profile')}</p>
+      </div>
 
-            {/* Experiencia */}
-            <div className="cv-block">
-                <div className="cv-section-toggle" onClick={() => toggle('experience')}>
-                    <h3>{t('cv.experienceTitle')}</h3>
-                    <span className={`toggle-icon ${sectionsOpen.experience ? 'rotated' : ''}`}>▼</span>
+      <div className="cv-layout">
+        <section className="cv-main reveal">
+          <h2 className="cv-heading">{t('cv.experienceTitle')}</h2>
+          <ol className="timeline">
+            {experience.map((item, i) => (
+              <li key={i} className="tl-item">
+                <div className="tl-head">
+                  <h3>{item.role}</h3>
+                  <span className="tl-period">{item.period}</span>
                 </div>
-                <div className={`cv-section-details ${sectionsOpen.experience ? 'open' : ''}`}>
-                    <div className="cv-card-grid">
-                        {experience.map((item, idx) => (
-                            <ExperienceCard key={idx} {...item} />
-                        ))}
-                    </div>
-                </div>
-            </div>
-
-            {/* Educación */}
-            <div className="cv-block">
-                <div className="cv-section-toggle" onClick={() => toggle('education')}>
-                    <h3>{t('cv.educationTitle')}</h3>
-                    <span className={`toggle-icon ${sectionsOpen.education ? 'rotated' : ''}`}>▼</span>
-                </div>
-                <div className={`cv-section-details ${sectionsOpen.education ? 'open' : ''}`}>
-                    <div className="cv-card-grid">
-                        {education.map((item, idx) => (
-                            <EducationCard key={idx} {...item} />
-                        ))}
-                    </div>
-                </div>
-            </div>
-
-
-            {/* Idiomas */}
-            <div className="cv-block">
-                <div className="cv-section-toggle" onClick={() => toggle('languages')}>
-                    <h3>{t('cv.languagesTitle')}</h3>
-                    <span className={`toggle-icon ${sectionsOpen.languages ? 'rotated' : ''}`}>▼</span>
-                </div>
-                <div className={`cv-section-details ${sectionsOpen.languages ? 'open' : ''}`}>
-                    <div className="cv-card-grid">
-                        {languages.map((lang, idx) => (
-                            <LanguageCard key={idx} {...lang} />
-                        ))}
-                    </div>
-                </div>
-            </div>
-
-
-            {/* Habilidades Técnicas */}
-            <div className="cv-block">
-                <div className="cv-section-toggle" onClick={() => toggle('skills')}>
-                    <h3>{t('cv.skillsTitle')}</h3>
-                    <span className={`toggle-icon ${sectionsOpen.skills ? 'rotated' : ''}`}>▼</span>
-                </div>
-                <div className={`cv-section-details ${sectionsOpen.skills ? 'open' : ''}`}>
-                    <div className="cv-card-grid">
-                        {Object.entries(skills).map(([key, items], idx) => (
-                            <SkillCard
-                                key={idx}
-                                category={t(`cv.skillsLabels.${key}`)}
-                                items={items}
-                            />
-                        ))}
-                    </div>
-                </div>
-            </div>
-
+                <p className="tl-company">{item.company}</p>
+                {item.description && <p className="tl-desc">{item.description}</p>}
+                {asArray(item.technologies).length > 0 && (
+                  <ul className="tags">
+                    {item.technologies.map((tech) => <li key={tech}>{tech}</li>)}
+                  </ul>
+                )}
+              </li>
+            ))}
+          </ol>
         </section>
-    );
+
+        <aside className="cv-side">
+          <section className="cv-card reveal">
+            <h2 className="cv-heading">{t('cv.educationTitle')}</h2>
+            <ul className="plain-list">
+              {education.map((ed, i) => (
+                <li key={i}>
+                  <strong>{ed.title}</strong>
+                  <span>{ed.school}</span>
+                  <small>{ed.period}</small>
+                </li>
+              ))}
+            </ul>
+          </section>
+
+          <section className="cv-card reveal">
+            <h2 className="cv-heading">{t('cv.languagesTitle')}</h2>
+            <ul className="plain-list lang-list">
+              {languages.map((l, i) => (
+                <li key={i}>
+                  <strong>{l.language}</strong>
+                  <span className="level">{l.level}</span>
+                </li>
+              ))}
+            </ul>
+          </section>
+
+          <section className="cv-card reveal">
+            <h2 className="cv-heading">{t('cv.skillsTitle')}</h2>
+            {Object.entries(skills || {}).map(([key, items]) => (
+              <div key={key} className="skill-group">
+                <h4>{t(`cv.skillsLabels.${key}`)}</h4>
+                <ul className="tags">
+                  {asArray(items).map((s) => <li key={s}>{s}</li>)}
+                </ul>
+              </div>
+            ))}
+          </section>
+        </aside>
+      </div>
+    </div>
+  );
 };
 
 export default Curriculum;

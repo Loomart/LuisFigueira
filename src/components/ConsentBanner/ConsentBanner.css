@@ -7,7 +7,7 @@
   justify-content: space-between;
   align-items: center;
   gap: 1rem;
-  padding: 1rem 1.5rem;
+  padding: 1rem 1.5rem calc(1rem + env(safe-area-inset-bottom));
   background: var(--header-bg);
   color: var(--text-color);
   border-top: 1px solid var(--border-color);
@@ -43,3 +43,10 @@
   color: var(--text-color);
 }
 
+
+@media (max-width: 640px) {
+  .consent-banner { flex-direction: column; align-items: stretch; padding: 0.9rem 1rem calc(0.9rem + env(safe-area-inset-bottom)); }
+  .consent-text { font-size: 0.88rem; }
+  .consent-actions { flex-direction: column; }
+  .consent-btn { padding: 0.7rem 0.9rem; }
+}

@@ -476,5 +476,31 @@
     "message": "We use technical and preference cookies to remember language/theme. We do not use tracking or advertising cookies.",
     "onlyNecessary": "Accept only necessary",
     "acceptAll": "Accept all"
+  },
+  "hero": {
+    "eyebrow": "Hi, I'm",
+    "role": "Full Stack Developer",
+    "tagline": "I build robust, scalable software — from Spring microservices and Kubernetes pipelines to polished React interfaces.",
+    "ctaCv": "View my resume",
+    "ctaContact": "Get in touch",
+    "scroll": "Scroll"
+  },
+  "home": {
+    "statYears": "Years of experience",
+    "statCerts": "Certifications",
+    "statLangs": "Languages spoken",
+    "statProjects": "Featured projects",
+    "stackTitle": "Core stack",
+    "stackSub": "The tools I reach for every day",
+    "experienceTitle": "Career highlights",
+    "experienceSub": "A decade of shipping enterprise software",
+    "projectsTitle": "Selected work",
+    "projectsSub": "Side projects, games and tools",
+    "viewCv": "Full resume",
+    "viewPortfolio": "All projects",
+    "present": "Present"
+  },
+  "nav": {
+    "menu": "Menu"
   }
 }

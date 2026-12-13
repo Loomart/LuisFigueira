@@ -17,7 +17,7 @@
 
 .certifications-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr));
   gap: 2rem;
 }
 
@@ -106,15 +106,15 @@
 
 .cert-modal-close {
   position: absolute;
-  top: -15px;
-  right: -15px;
+  top: -12px;
+  right: -12px;
   background: var(--card-bg);
   color: var(--text-color);
   font-size: 1.2rem;
   border: none;
   border-radius: 50%;
-  width: 32px;
-  height: 32px;
+  width: 40px;
+  height: 40px;
   cursor: pointer;
   box-shadow: 0 0 6px rgba(0,0,0,0.25);
 }
@@ -134,4 +134,11 @@
     transform: scale(1);
     opacity: 1;
   }
+}
+
+@media (max-width: 480px) {
+  .certifications-section { padding: 2rem 1rem; }
+  .certifications-grid { gap: 1.25rem; }
+  .cert-modal-content { max-width: 92%; }
+  .cert-modal-close { top: 6px; right: 6px; }
 }
