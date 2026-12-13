@@ -4,37 +4,31 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Commands
 
-### Development
-- `npm run dev`: Start the Vite frontend development server (port 5173).
-- `node server.js`: Start the local Express backend server (port 3001).
-- **Note**: For full local development, you should run both the backend and the frontend in separate terminals.
+- `npm run dev`: Vite dev server (port 5173).
+- `npm run build`: Production build to `dist/`; also copies `dist/index.html` to `dist/404.html` (SPA fallback for GitHub Pages).
+- `npm run preview`: Preview the production build.
+- `npm run lint`: ESLint.
+- There is no test framework or test files.
 
-### Build & Production
-- `npm run build`: Build the frontend for production.
-- `npm run preview`: Preview the production build locally.
+### Environment variables (Vite, `import.meta.env`)
+- `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`: if missing, `src/lib/supabase.js` exports a stub client that returns "Servicio no disponible" errors, so the app still runs without Supabase.
+- `VITE_ALLOW_SIGNUP`: set to `'true'` to allow sign-up on the Admin page.
 
-### Linting
-- `npm run lint`: Run ESLint to check for code quality and style issues.
+## Architecture
 
-## Project Architecture
+React 19 + Vite static SPA (React Router, i18next, CSS variables). **There is no backend in this repo.** The browser talks to Supabase directly (contact form insert into `messages`, auth, `profiles`, message listing in Admin). `supabase_schema.sql` holds the schema.
 
-This is a professional portfolio web application built with **React** and **Vite**. It features a modern, responsive design with support for dark/light modes and internationalization (i18n).
+Deployment: GitHub Pages via `.github/workflows/deploy.yml` (Node 20, `npm ci`, build with the two Supabase vars) and Vercel via `vercel.json` (SPA rewrite and a strict CSP; `connect-src` only allows `'self'` and `https://*.supabase.co`, so new external origins need a CSP update).
 
-### Tech Stack
-- **Frontend**: React, Vite, React Router (navigation), i18next (internationalization), CSS Variables (theming).
-- **Backend (Production)**: Vercel Serverless Functions interacting with a **Supabase** (PostgreSQL) database.
-- **Backend (Development)**: A local **Node.js/Express** server (`server.js`) that simulates the production API and uses the local file system for data storage.
+### Key flows
+- **Providers** (`src/main.jsx`): `ConsentProvider` → `AuthProvider` → `App`. Routes are in `src/App.jsx` and use Spanish paths (`/cv`, `/certificaciones`, `/contacto`), plus a hidden admin route `/panel-privado-8743` and `/games`. `ProtectedRoute` deliberately does not redirect: `pages/Admin` renders its own login and "limited access" states.
+- **Auth/RBAC**: `AuthContext` resolves (or creates) the user's row in `profiles`; `useRBAC` reads `role`/`permissions`. Roles (`admin`, `support`, `editor`, `user`) and their permissions are defined in `src/config/rbac.js`.
+- **Contact form** (`src/hooks/useContactForm.js`): honeypot field `hp`, client-side rate limiting in localStorage (`RATE_LIMITS`, `STORAGE_KEYS` in `src/config/constants.js`), then a direct Supabase insert.
+- **Theme**: `useTheme` sets `data-theme` on `<html>`. CSS variables live in `src/styles/global.css` and `card-theme.css`. Using the system preference or persisting the theme depends on cookie consent (`ConsentContext`).
+- **i18n**: `src/i18n/i18n.js` loads `es`, `en` and `pt` from `src/i18n/locales/*/translation.json`, with fallback `en`. Any user-facing string must be added to all three files.
 
-### Directory Structure
-- `api/`: Vercel Serverless Functions used in production.
-- `src/`: Main frontend source code.
-  - `components/`: Reusable UI components.
-  - `config/`: Global configuration and constants.
-  - `context/`: React Context providers for state management (e.g., Theme).
-  - `data/`: Static data and assets.
-  - `hooks/`: Custom React hooks.
-  - `i18n/`: Translation files and i18n configuration.
-  - `pages/`: Main page components (views).
-  - `styles/`: Global styles and theme definitions.
-- `server.js`: Local backend server for development.
-- `supabase_schema.sql`: Database schema for Supabase setup.
+## Gotchas
+
+- `src/pages/Games/` is mid-refactor. `Games/index.jsx` imports ShapeSorter from `../Games.original/ShapeSorter`. The directory also holds a stray nested Vite project (own `package.json`, `src/ShapeSorter.jsx`) that is not part of the app. `npm run lint` currently reports errors in the Games code.
+- `server.js` and `api/` no longer exist. Don't reintroduce `express`, `cors`, `dotenv` or `create-react-app`; they were removed to clear `npm audit` findings.
+- Comments and UI strings mix Spanish and English.

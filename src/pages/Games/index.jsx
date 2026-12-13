@@ -1,14 +1,13 @@
-import { useState } from 'react';
-import ShapeSorter from './src/ShapeSorter';
+import { useTranslation } from 'react-i18next';
 
 const Games = () => {
-    const [game, setGame] = useState(1);
+  const { t } = useTranslation();
+
   return (
-    <>
-      <div>
-      {game === 1 && <ShapeSorter/>}
+    <div className="games-container">
+      <h1>{t('games.title')}</h1>
+      <p>{t('games.subtitle')}</p>
     </div>
-    </>
   );
 };
 

@@ -223,8 +223,7 @@
   },
   "games": {
     "title": "Games",
-    "subtitle": "Fun games for little learners!",
-    "playGame": "🎮 Play Game"
+    "subtitle": "Fun games for little learners!"
   },
   "projects": {
     "defragg": {
