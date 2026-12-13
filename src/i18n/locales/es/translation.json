@@ -239,6 +239,10 @@
       "numbers": {
         "title": "Cuenta conmigo",
         "description": "Cuenta los objetos y aprende los números del 0 al 10."
+      },
+      "chores": {
+        "title": "Tareas del hogar",
+        "description": "Mira las pistas y aprende las tareas de la casa."
       }
     },
     "ticTacToe": {
@@ -289,6 +293,32 @@
       "listen": "Escuchar otra vez",
       "tryAgain": "¡Inténtalo otra vez!",
       "wellDone": "¡Muy bien!"
+    },
+    "chores": {
+      "question": "¿Qué tarea es esta?",
+      "clueLabel": "Imágenes de pista de una tarea del hogar",
+      "progress": "Pregunta {{round}} de {{total}}",
+      "score": "Puntos: {{score}}",
+      "correct": "¡Sí! {{chore}}",
+      "wrong": "No exactamente. Era: {{chore}}",
+      "next": "Siguiente",
+      "finish": "Ver resultado",
+      "result": "¡Acertaste {{score}} de {{total}}!",
+      "playAgain": "Jugar de nuevo",
+      "names": {
+        "washDishes": "Lavar los platos",
+        "sweep": "Barrer el suelo",
+        "laundry": "Hacer la colada",
+        "makeBed": "Hacer la cama",
+        "trash": "Sacar la basura",
+        "vacuum": "Pasar la aspiradora",
+        "cook": "Preparar la cena",
+        "water": "Regar las plantas",
+        "dust": "Quitar el polvo",
+        "setTable": "Poner la mesa",
+        "mop": "Fregar el suelo",
+        "toys": "Recoger los juguetes"
+      }
     }
   },
   "projects": {
