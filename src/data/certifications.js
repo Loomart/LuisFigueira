@@ -1,14 +1,14 @@
-import img01 from '../assets/certifications/01_theoryBehindProgramming.png';
-import img02 from '../assets/certifications/02_docker4beginners.png';
-import img03 from '../assets/certifications/03_devOpsCICD.png';
-import img04 from '../assets/certifications/04_gitComplete.png';
-import img05 from '../assets/certifications/05_jiraWorkflows.png';
-import img06 from '../assets/certifications/06_jenkinsMaster.png';
-import img07 from '../assets/certifications/07_mavenGuru.png';
-import img08 from '../assets/certifications/08_LinuxBashShellScripting.png';
-import img09 from '../assets/certifications/09_ScrumAndKanban.png';
-import img10 from '../assets/certifications/10_accountManagement.png';
-import img11 from '../assets/certifications/11_drawCuteCartoons.png';
+import img01 from '../assets/certifications/01_theoryBehindProgramming.webp';
+import img02 from '../assets/certifications/02_docker4beginners.webp';
+import img03 from '../assets/certifications/03_devOpsCICD.webp';
+import img04 from '../assets/certifications/04_gitComplete.webp';
+import img05 from '../assets/certifications/05_jiraWorkflows.webp';
+import img06 from '../assets/certifications/06_jenkinsMaster.webp';
+import img07 from '../assets/certifications/07_mavenGuru.webp';
+import img08 from '../assets/certifications/08_LinuxBashShellScripting.webp';
+import img09 from '../assets/certifications/09_ScrumAndKanban.webp';
+import img10 from '../assets/certifications/10_accountManagement.webp';
+import img11 from '../assets/certifications/11_drawCuteCartoons.webp';
 
 export const certifications = [
   { img: img04, key: 'gitComplete' },

@@ -289,6 +289,10 @@
       "vowels": {
         "title": "Vowels",
         "description": "Listen and find which vowel each picture starts with: A, E, I, O, U."
+      },
+      "drawNumbers": {
+        "title": "Draw Numbers & Vowels",
+        "description": "Trace dotted numbers and vowels with your finger or mouse."
       }
     },
     "ticTacToe": {
@@ -497,6 +501,24 @@
           "word": "UFO"
         }
       ]
+    },
+    "drawNumbers": {
+      "prompt": "Draw the number {{number}}",
+      "listen": "Listen again",
+      "canvas": "Drawing area for the number {{number}}",
+      "colors": "Colors",
+      "clear": "Erase",
+      "check": "Done",
+      "tryAgain": "Try again! Follow the dots.",
+      "wellDone": "Well done!",
+      "playAgain": "Play again",
+      "promptVowel": "Draw the vowel {{letter}}",
+      "canvasVowel": "Drawing area for the vowel {{letter}}",
+      "mode": "Game mode",
+      "modes": {
+        "numbers": "Numbers",
+        "vowels": "Vowels"
+      }
     }
   },
   "projects": {

@@ -289,6 +289,10 @@
       "vowels": {
         "title": "As vogais",
         "description": "Ouve e descobre com que vogal começa cada desenho: A, E, I, O, U."
+      },
+      "drawNumbers": {
+        "title": "Desenha números e vogais",
+        "description": "Segue os números e as vogais a tracejado com o dedo ou o rato."
       }
     },
     "ticTacToe": {
@@ -497,6 +501,24 @@
           "word": "unha"
         }
       ]
+    },
+    "drawNumbers": {
+      "prompt": "Desenha o número {{number}}",
+      "listen": "Ouvir outra vez",
+      "canvas": "Área de desenho do número {{number}}",
+      "colors": "Cores",
+      "clear": "Apagar",
+      "check": "Pronto",
+      "tryAgain": "Tenta outra vez! Segue os pontos.",
+      "wellDone": "Muito bem!",
+      "playAgain": "Jogar outra vez",
+      "promptVowel": "Desenha a vogal {{letter}}",
+      "canvasVowel": "Área de desenho da vogal {{letter}}",
+      "mode": "Modo de jogo",
+      "modes": {
+        "numbers": "Números",
+        "vowels": "Vogais"
+      }
     }
   },
   "projects": {

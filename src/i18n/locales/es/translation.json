@@ -289,6 +289,10 @@
       "vowels": {
         "title": "Las vocales",
         "description": "Escucha y descubre con qué vocal empieza cada dibujo: A, E, I, O, U."
+      },
+      "drawNumbers": {
+        "title": "Dibuja números y vocales",
+        "description": "Sigue los números y las vocales punteadas con el dedo o el ratón."
       }
     },
     "ticTacToe": {
@@ -497,6 +501,24 @@
           "word": "uniforme"
         }
       ]
+    },
+    "drawNumbers": {
+      "prompt": "Dibuja el número {{number}}",
+      "listen": "Escuchar otra vez",
+      "canvas": "Zona de dibujo del número {{number}}",
+      "colors": "Colores",
+      "clear": "Borrar",
+      "check": "Listo",
+      "tryAgain": "¡Inténtalo otra vez! Sigue los puntos.",
+      "wellDone": "¡Muy bien!",
+      "playAgain": "Jugar de nuevo",
+      "promptVowel": "Dibuja la vocal {{letter}}",
+      "canvasVowel": "Zona de dibujo de la vocal {{letter}}",
+      "mode": "Modo de juego",
+      "modes": {
+        "numbers": "Números",
+        "vowels": "Vocales"
+      }
     }
   },
   "projects": {
