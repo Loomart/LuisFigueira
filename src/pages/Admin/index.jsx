@@ -9,6 +9,8 @@ import LoginForm from './components/LoginForm';
 import AdminHeader from './components/AdminHeader';
 import MessagesPanel from './components/MessagesPanel';
 import UsersPanel from './components/UsersPanel';
+import GameSettingsPanel from './components/GameSettingsPanel';
+import { useGameSettings } from '../../hooks/useGameSettings';
 import { useAdminPermissions } from './hooks/useAdminPermissions';
 import { useMessages } from './hooks/useMessages';
 import { useUsers } from './hooks/useUsers';
@@ -30,6 +32,7 @@ const Admin = () => {
   const { can, realCan, activeRole } = perms;
 
   const messagesData = useMessages(Boolean(user) && realCan(PERMISSIONS.VIEW_MESSAGES));
+  const gameSettings = useGameSettings();
   const usersData = useUsers(Boolean(user) && realCan(PERMISSIONS.MANAGE_USERS));
 
   const handleDeleteMessage = async (id) => {
@@ -44,6 +47,13 @@ const Admin = () => {
     setNotice(ok
       ? { type: 'success', message: t('admin.users.updated') }
       : { type: 'error', message: t('admin.users.updateError') });
+  };
+
+  const handleSaveGameSettings = async (values) => {
+    const ok = await gameSettings.save(values);
+    setNotice(ok
+      ? { type: 'success', message: t('admin.gameSettings.saved') }
+      : { type: 'error', message: t('admin.gameSettings.saveError') });
   };
 
   const handleSignOut = async () => {
@@ -64,6 +74,7 @@ const Admin = () => {
 
   const showMessages = can(PERMISSIONS.VIEW_MESSAGES);
   const showUsers = can(PERMISSIONS.MANAGE_USERS);
+  const showGameSettings = can(PERMISSIONS.EDIT_CONTENT);
   const hasAccess = can(PERMISSIONS.ACCESS_ADMIN_PANEL);
 
   return (
@@ -104,7 +115,15 @@ const Admin = () => {
               onChangeRole={handleChangeRole}
             />
           )}
-          {!showMessages && !showUsers && <p className="admin-muted">{t('admin.noModules')}</p>}
+          {showGameSettings && (
+            <GameSettingsPanel
+              settings={gameSettings.settings}
+              loading={gameSettings.loading}
+              error={gameSettings.error}
+              onSave={handleSaveGameSettings}
+            />
+          )}
+          {!showMessages && !showUsers && !showGameSettings && <p className="admin-muted">{t('admin.noModules')}</p>}
         </div>
       )}
     </div>

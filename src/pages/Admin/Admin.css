@@ -180,3 +180,6 @@
 .users-table td { padding: 0.65rem 0.75rem; text-align: left; border-bottom: 1px solid var(--border-color); }
 .users-table th { background: var(--bg-alt); font-weight: 600; font-size: 0.85rem; }
 .self-tag { margin-left: 0.5rem; font-size: 0.7rem; color: var(--text-muted); border: 1px solid var(--border-color); padding: 1px 6px; border-radius: 999px; }
+
+.game-settings-form { display: grid; gap: 0.8rem; max-width: 24rem; }
+.game-settings-form label { display: block; font-weight: 600; }

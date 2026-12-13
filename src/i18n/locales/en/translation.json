@@ -293,6 +293,10 @@
       "drawNumbers": {
         "title": "Draw Numbers & Vowels",
         "description": "Trace dotted numbers and vowels with your finger or mouse."
+      },
+      "whatIsIt": {
+        "title": "What Is It?",
+        "description": "Look at the picture, wait for the countdown and check the answer with a grown-up."
       }
     },
     "ticTacToe": {
@@ -519,6 +523,108 @@
         "numbers": "Numbers",
         "vowels": "Vowels"
       }
+    },
+    "whatIsIt": {
+      "pick": "Pick a category",
+      "progress": "{{n}} of {{total}}",
+      "finished": "Well done!",
+      "playAgain": "Play again",
+      "menu": "Menu",
+      "next": "Next",
+      "listen": "Listen",
+      "secondsLeft": "{{count}} seconds",
+      "categories": {
+        "animals": "Animals",
+        "shapes": "Shapes",
+        "colors": "Colors",
+        "vehicles": "Vehicles",
+        "places": "Places",
+        "fruits": "Fruits",
+        "mix": "Mix"
+      },
+      "questions": {
+        "animals": "What animal is it?",
+        "shapes": "What shape is it?",
+        "colors": "What color is it?",
+        "vehicles": "What vehicle is it?",
+        "places": "What place is it?",
+        "fruits": "What fruit is it?"
+      },
+      "items": {
+        "animals": {
+          "dog": "dog",
+          "cat": "cat",
+          "cow": "cow",
+          "pig": "pig",
+          "frog": "frog",
+          "lion": "lion",
+          "elephant": "elephant",
+          "monkey": "monkey",
+          "horse": "horse",
+          "chicken": "chicken"
+        },
+        "shapes": {
+          "circle": "circle",
+          "square": "square",
+          "triangle": "triangle",
+          "rectangle": "rectangle",
+          "star": "star",
+          "heart": "heart",
+          "diamond": "diamond",
+          "oval": "oval",
+          "hexagon": "hexagon",
+          "pentagon": "pentagon"
+        },
+        "colors": {
+          "red": "red",
+          "blue": "blue",
+          "yellow": "yellow",
+          "green": "green",
+          "orange": "orange",
+          "purple": "purple",
+          "pink": "pink",
+          "brown": "brown",
+          "black": "black",
+          "white": "white"
+        },
+        "vehicles": {
+          "car": "car",
+          "bus": "bus",
+          "bicycle": "bicycle",
+          "motorcycle": "motorcycle",
+          "train": "train",
+          "plane": "plane",
+          "helicopter": "helicopter",
+          "ship": "ship",
+          "firetruck": "fire truck",
+          "ambulance": "ambulance"
+        },
+        "places": {
+          "school": "school",
+          "park": "park",
+          "beach": "beach",
+          "hospital": "hospital",
+          "supermarket": "supermarket",
+          "library": "library",
+          "pool": "swimming pool",
+          "zoo": "zoo",
+          "cinema": "cinema",
+          "bakery": "bakery"
+        },
+        "fruits": {
+          "apple": "apple",
+          "banana": "banana",
+          "grapes": "grapes",
+          "strawberry": "strawberry",
+          "orange": "orange",
+          "watermelon": "watermelon",
+          "pear": "pear",
+          "cherry": "cherry",
+          "pineapple": "pineapple",
+          "kiwi": "kiwi"
+        }
+      },
+      "skip": "Skip the wait"
     }
   },
   "projects": {
@@ -633,6 +739,16 @@
       "updated": "Role updated.",
       "you": "you",
       "empty": "No users found."
+    },
+    "gameSettings": {
+      "title": "“What Is It?” game",
+      "subtitle": "Game settings for the children.",
+      "seconds": "Seconds per item",
+      "rounds": "Items per game",
+      "save": "Save",
+      "saved": "Settings saved.",
+      "saveError": "The settings could not be saved.",
+      "loadError": "The settings could not be loaded."
     }
   }
 }

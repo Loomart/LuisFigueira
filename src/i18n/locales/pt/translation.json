@@ -293,6 +293,10 @@
       "drawNumbers": {
         "title": "Desenha números e vogais",
         "description": "Segue os números e as vogais a tracejado com o dedo ou o rato."
+      },
+      "whatIsIt": {
+        "title": "O que é?",
+        "description": "Olha para a imagem, espera pela contagem decrescente e confirma a resposta com um adulto."
       }
     },
     "ticTacToe": {
@@ -519,6 +523,108 @@
         "numbers": "Números",
         "vowels": "Vogais"
       }
+    },
+    "whatIsIt": {
+      "pick": "Escolhe uma categoria",
+      "progress": "{{n}} de {{total}}",
+      "finished": "Muito bem!",
+      "playAgain": "Jogar outra vez",
+      "menu": "Menu",
+      "next": "Seguinte",
+      "listen": "Ouvir",
+      "secondsLeft": "{{count}} segundos",
+      "categories": {
+        "animals": "Animais",
+        "shapes": "Formas",
+        "colors": "Cores",
+        "vehicles": "Veículos",
+        "places": "Lugares",
+        "fruits": "Frutas",
+        "mix": "Mistura"
+      },
+      "questions": {
+        "animals": "Que animal é?",
+        "shapes": "Que forma é?",
+        "colors": "Que cor é?",
+        "vehicles": "Que veículo é?",
+        "places": "Que lugar é?",
+        "fruits": "Que fruta é?"
+      },
+      "items": {
+        "animals": {
+          "dog": "cão",
+          "cat": "gato",
+          "cow": "vaca",
+          "pig": "porco",
+          "frog": "rã",
+          "lion": "leão",
+          "elephant": "elefante",
+          "monkey": "macaco",
+          "horse": "cavalo",
+          "chicken": "galinha"
+        },
+        "shapes": {
+          "circle": "círculo",
+          "square": "quadrado",
+          "triangle": "triângulo",
+          "rectangle": "retângulo",
+          "star": "estrela",
+          "heart": "coração",
+          "diamond": "losango",
+          "oval": "oval",
+          "hexagon": "hexágono",
+          "pentagon": "pentágono"
+        },
+        "colors": {
+          "red": "vermelho",
+          "blue": "azul",
+          "yellow": "amarelo",
+          "green": "verde",
+          "orange": "laranja",
+          "purple": "roxo",
+          "pink": "rosa",
+          "brown": "castanho",
+          "black": "preto",
+          "white": "branco"
+        },
+        "vehicles": {
+          "car": "carro",
+          "bus": "autocarro",
+          "bicycle": "bicicleta",
+          "motorcycle": "mota",
+          "train": "comboio",
+          "plane": "avião",
+          "helicopter": "helicóptero",
+          "ship": "barco",
+          "firetruck": "camião de bombeiros",
+          "ambulance": "ambulância"
+        },
+        "places": {
+          "school": "escola",
+          "park": "parque",
+          "beach": "praia",
+          "hospital": "hospital",
+          "supermarket": "supermercado",
+          "library": "biblioteca",
+          "pool": "piscina",
+          "zoo": "jardim zoológico",
+          "cinema": "cinema",
+          "bakery": "padaria"
+        },
+        "fruits": {
+          "apple": "maçã",
+          "banana": "banana",
+          "grapes": "uvas",
+          "strawberry": "morango",
+          "orange": "laranja",
+          "watermelon": "melancia",
+          "pear": "pêra",
+          "cherry": "cereja",
+          "pineapple": "ananás",
+          "kiwi": "quivi"
+        }
+      },
+      "skip": "Saltar a espera"
     }
   },
   "projects": {
@@ -633,6 +739,16 @@
       "updated": "Perfil atualizado.",
       "you": "você",
       "empty": "Nenhum utilizador encontrado."
+    },
+    "gameSettings": {
+      "title": "Jogo «O que é?»",
+      "subtitle": "Definições do jogo para as crianças.",
+      "seconds": "Segundos por elemento",
+      "rounds": "Número de elementos por jogo",
+      "save": "Guardar",
+      "saved": "Definições guardadas.",
+      "saveError": "Não foi possível guardar as definições.",
+      "loadError": "Não foi possível carregar as definições."
     }
   }
 }

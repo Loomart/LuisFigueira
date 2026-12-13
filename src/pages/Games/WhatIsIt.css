@@ -1,0 +1,47 @@
+.wii { display: flex; flex-direction: column; align-items: center; gap: 1rem; text-align: center; }
+.wii-hint { font-size: 1.1rem; }
+
+.wii-menu { display: grid; grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr)); gap: 0.8rem; width: 100%; }
+.wii-cat {
+  display: flex; flex-direction: column; align-items: center; gap: 0.3rem;
+  padding: 1rem 0.5rem; font: inherit; font-weight: 600;
+  background: var(--card-bg); color: inherit;
+  border: 2px solid var(--border-color); border-radius: 14px; cursor: pointer;
+}
+.wii-cat:hover:not(:disabled), .wii-cat:focus-visible { border-color: var(--primary-color); }
+.wii-cat:disabled { opacity: 0.5; cursor: wait; }
+.wii-cat-icon { font-size: 2.4rem; }
+
+.wii-top { display: flex; align-items: center; justify-content: space-between; width: 100%; gap: 0.5rem; }
+.wii-progress { font-weight: 600; }
+
+.wii-btn {
+  width: 3.8rem; height: 3.8rem; font-size: 1.8rem;
+  border-radius: 50%; background: var(--card-bg);
+  border: 2px solid var(--border-color); cursor: pointer;
+}
+.wii-btn:hover, .wii-btn:focus-visible { border-color: var(--primary-color); }
+.wii-small { width: 2.8rem; height: 2.8rem; font-size: 1.3rem; }
+.wii-next { border-color: #2ecc71; animation: wii-pulse 1s infinite; }
+.wii-actions { display: flex; gap: 1rem; min-height: 3.8rem; }
+.wii-trophy { font-size: 6rem; }
+
+.wii-card {
+  display: flex; align-items: center; justify-content: center;
+  width: min(100%, 17rem); aspect-ratio: 1;
+  background: var(--card-bg); border: 3px solid var(--border-color); border-radius: 22px;
+}
+.wii-emoji { font-size: 8rem; line-height: 1; }
+.wii-color { width: 70%; aspect-ratio: 1; border-radius: 50%; border: 3px solid var(--border-color); }
+.wii-shape { width: 75%; height: 75%; }
+
+.wii-question { font-size: 1.3rem; font-weight: 600; }
+.wii-answer { font-size: 2.4rem; font-weight: 800; color: var(--primary-color); }
+.wii-count { font-size: 2rem; font-weight: 800; }
+
+.wii-timer { width: min(100%, 17rem); height: 0.8rem; background: var(--border-color); border-radius: 999px; overflow: hidden; }
+.wii-bar { height: 100%; width: 100%; background: var(--primary-color); transform-origin: left; animation: wii-shrink linear forwards; }
+
+@keyframes wii-shrink { from { transform: scaleX(1); } to { transform: scaleX(0); } }
+@keyframes wii-pulse { 50% { transform: scale(1.1); } }
+@media (prefers-reduced-motion: reduce) { .wii-next { animation: none; } }

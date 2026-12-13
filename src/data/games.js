@@ -12,6 +12,7 @@ export const games = [
   { id: 'shapeSorter', emoji: '🔷', component: lazy(() => import('../pages/Games/ShapeSorter')) },
   { id: 'numbers', emoji: '🔢', component: lazy(() => import('../pages/Games/Numbers')) },
   { id: 'drawNumbers', emoji: '✏️', component: lazy(() => import('../pages/Games/DrawNumbers')) },
+  { id: 'whatIsIt', emoji: '❓', component: lazy(() => import('../pages/Games/WhatIsIt')) },
   { id: 'chores', emoji: '🧹', component: lazy(() => import('../pages/Games/Chores')) },
   { id: 'vowels', emoji: '🔤', component: lazy(() => import('../pages/Games/Vowels')) },
 ];
