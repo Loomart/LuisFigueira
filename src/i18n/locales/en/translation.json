@@ -12,35 +12,47 @@
         "role": "Full Stack Developer",
         "company": "Profile (Consultancy)",
         "period": "2022 - Present",
-        "description": "Technology consulting with involvement in backend and frontend projects. Design and development of APIs and UIs, continuous integration and Kubernetes deployments. Collaboration with cross-functional teams using agile methodologies.",
+        "description": "Technology consulting across backend and frontend projects. Design and development of APIs, UIs and enterprise integrations, continuous integration and Kubernetes deployments, working with cross-functional agile teams.",
+        "highlights": [
+          "Built asynchronous messaging flows with ActiveMQ (AMQ broker) and Java JMS: queues, topics and reliable message delivery between services.",
+          "Designed enterprise integration routes with Apache Camel (routing, transformation and orchestration between systems).",
+          "Developed Spring-based microservices and REST APIs, plus React interfaces consuming them.",
+          "Managed source code and pull-request workflows in Bitbucket, with Jenkins CI/CD pipelines and Kubernetes deployments.",
+          "Monitored services with Grafana and worked in Scrum teams using Jira and Confluence."
+        ],
         "technologies": [
           "Java",
-          "JavaScript",
           "Spring Boot",
           "Spring Data",
           "Spring Cloud",
           "Spring Batch",
-          "Spring Web",
           "Spring Security",
-          "React.js",
+          "Spring Web",
+          "Microservices",
+          "REST APIs",
+          "Apache Camel",
+          "Enterprise Integration Patterns",
+          "ActiveMQ",
+          "Java JMS",
+          "JavaScript",
+          "React",
           "Node.js",
           "Express.js",
           "HTML5",
           "CSS3",
-          "Responsive design",
-          "Consuming REST APIs",
-          "Microsoft 365",
-          "DB2",
+          "Responsive Design",
           "SQL",
-          "Jenkins",
-          "Bitbucket",
-          "Jira",
-          "Confluence",
+          "DB2",
           "Git",
-          "Gradle",
+          "Bitbucket",
+          "Jenkins",
+          "CI/CD",
           "Maven",
+          "Gradle",
           "Kubernetes",
           "Grafana",
+          "Jira",
+          "Confluence",
           "Agile/Scrum"
         ]
       },
@@ -48,24 +60,39 @@
         "role": "Software Engineer",
         "company": "Mercury-TFS",
         "period": "2017 - 2022",
-        "description": "Full-stack development for enterprise-grade solutions. Applied TDD, continuous integration, and Scrum teamwork.",
+        "description": "Full-stack development of enterprise-grade solutions in agile teams, with a strong focus on code quality, automation and reliable system integration.",
+        "highlights": [
+          "Developed Spring Boot and Spring Cloud microservices exchanging messages through IBM MQ.",
+          "Applied test-driven development to keep business-critical code reliable and easy to evolve.",
+          "Automated builds and delivery with Jenkins pipelines and Docker containers.",
+          "Contributed to Scrum ceremonies, code reviews and technical decisions."
+        ],
         "technologies": [
+          "Java",
           "Spring Boot",
           "Spring Cloud",
+          "Microservices",
           "IBM MQ",
-          "Java",
+          "TDD",
           "Docker",
-          "Jenkins"
+          "Jenkins",
+          "CI/CD",
+          "Agile/Scrum"
         ]
       },
       {
         "role": "Software Developer",
         "company": "Triskell Software",
         "period": "2014 - 2017",
-        "description": "Maintained and evolved a project portfolio management application. Bug fixing and technical analysis.",
+        "description": "Maintenance and evolution of an enterprise project portfolio management (PPM) application, combining Java back-end work with a rich ExtJS interface.",
+        "highlights": [
+          "Delivered new features and improvements on a commercial PPM product used by enterprise customers.",
+          "Performed root-cause analysis and resolved defects across back-end, database and UI layers.",
+          "Wrote technical analyses to estimate and scope change requests."
+        ],
         "technologies": [
-          "Spring Boot",
           "Java",
+          "Spring Boot",
           "ExtJS",
           "SQL"
         ]
@@ -74,19 +101,36 @@
         "role": "Software Developer",
         "company": "Artemis International Solutions Corporation",
         "period": "2013 - 2014",
-        "description": "Participated in the Leonardo da Vinci programme. Supported feature development and bug resolution."
+        "description": "Joined the company through the European Leonardo da Vinci mobility programme, working on the development and support of enterprise software.",
+        "highlights": [
+          "Implemented features and fixed defects in the company's software products.",
+          "First professional experience in an international, multicultural development team."
+        ]
       },
       {
         "role": "Intern",
         "company": "Seimas (Parliament of Lithuania)",
         "period": "2010",
-        "description": "Managed information systems and monitored networks."
+        "description": "Internship in the IT department of the Lithuanian Parliament, supporting the institution's information systems and network infrastructure.",
+        "highlights": [
+          "Administered and supported internal information systems.",
+          "Monitored network health and helped troubleshoot incidents."
+        ]
       },
       {
         "role": "IT Technician Level 3",
         "company": "FJL Figueira, Unipessoal Lda.",
         "period": "2004 - 2005",
-        "description": "Customer support, hardware/software repair and Visual Studio development (VB and C#)."
+        "description": "First professional role in IT: end-user support, hardware and software maintenance, and desktop application development.",
+        "highlights": [
+          "Provided first- and second-line support to customers, diagnosing and repairing hardware and software issues.",
+          "Developed small Windows applications with Visual Studio in Visual Basic and C#."
+        ],
+        "technologies": [
+          "Visual Basic",
+          "C#",
+          "Visual Studio"
+        ]
       }
     ],
     "educationTitle": "Education",

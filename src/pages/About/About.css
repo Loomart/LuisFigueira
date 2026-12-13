@@ -98,7 +98,8 @@
 
 .hero-name {
   font-size: clamp(2rem, 10vw, 5.2rem);
-  line-height: 1.02;
+  line-height: 1.15;
+  padding-bottom: 0.1em; /* keep descenders (g, q) from being clipped by background-clip:text */
   letter-spacing: -0.04em;
   font-weight: 800;
   background: var(--gradient);

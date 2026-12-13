@@ -33,6 +33,11 @@ const Curriculum = () => {
                 </div>
                 <p className="tl-company">{item.company}</p>
                 {item.description && <p className="tl-desc">{item.description}</p>}
+                {asArray(item.highlights).length > 0 && (
+                  <ul className="tl-highlights">
+                    {item.highlights.map((h, j) => <li key={j}>{h}</li>)}
+                  </ul>
+                )}
                 {asArray(item.technologies).length > 0 && (
                   <ul className="tags">
                     {item.technologies.map((tech) => <li key={tech}>{tech}</li>)}

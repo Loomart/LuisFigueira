@@ -31,6 +31,8 @@
   background-clip: text;
   color: transparent;
   white-space: nowrap;
+  line-height: 1.3;
+  padding-bottom: 0.1em;
 }
 
 .nav-wrapper {

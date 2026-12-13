@@ -32,6 +32,11 @@ const Header = () => {
    * Used when a navigation link is clicked to improve UX.
    */
   const handleClose = () => setMenuOpen(false);
+  // Clicking the brand always returns to the top, even when already on "/" (where <Link> alone would not scroll).
+  const handleBrandClick = () => {
+    handleClose();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
 
   return (
     <header className="site-header">
@@ -39,7 +44,7 @@ const Header = () => {
 
         {/* Navigation Wrapper (Burger Menu + Links) */}
         <div className="nav-wrapper">
-          <Link to="/" className="brand" onClick={handleClose}>Luis Figueira</Link>
+          <Link to="/" className="brand" onClick={handleBrandClick}>Luis Figueira</Link>
 
           <nav className={`nav ${menuOpen ? 'open' : ''}`}>
             <ul>

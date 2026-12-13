@@ -12,35 +12,47 @@
         "role": "Desenvolvedor Full Stack",
         "company": "Profile (Consultora)",
         "period": "2022 - Presente",
-        "description": "Consultoria tecnológica com participação em projetos de backend e frontend. Conceção e desenvolvimento de APIs e UIs, integração contínua e deploys em Kubernetes. Colaboração com equipas multidisciplinares utilizando metodologias ágeis.",
+        "description": "Consultoria tecnológica em projetos de backend e frontend. Conceção e desenvolvimento de APIs, UIs e integrações empresariais, integração contínua e deploys em Kubernetes, em equipas ágeis multidisciplinares.",
+        "highlights": [
+          "Desenvolvimento de fluxos de mensagens assíncronas com ActiveMQ (AMQ broker) e Java JMS: filas, tópicos e entrega fiável de mensagens entre serviços.",
+          "Conceção de rotas de integração empresarial com Apache Camel (roteamento, transformação e orquestração entre sistemas).",
+          "Desenvolvimento de microserviços com Spring e APIs REST, além de interfaces React que as consomem.",
+          "Gestão de código e fluxos de pull request no Bitbucket, com pipelines CI/CD no Jenkins e deploys em Kubernetes.",
+          "Monitorização de serviços com Grafana e trabalho em equipas Scrum com Jira e Confluence."
+        ],
         "technologies": [
           "Java",
-          "JavaScript",
           "Spring Boot",
           "Spring Data",
           "Spring Cloud",
           "Spring Batch",
-          "Spring Web",
           "Spring Security",
-          "React.js",
+          "Spring Web",
+          "Microservices",
+          "REST APIs",
+          "Apache Camel",
+          "Enterprise Integration Patterns",
+          "ActiveMQ",
+          "Java JMS",
+          "JavaScript",
+          "React",
           "Node.js",
           "Express.js",
           "HTML5",
           "CSS3",
           "Design responsivo",
-          "Consumo de APIs REST",
-          "Microsoft 365",
-          "DB2",
           "SQL",
-          "Jenkins",
-          "Bitbucket",
-          "Jira",
-          "Confluence",
+          "DB2",
           "Git",
-          "Gradle",
+          "Bitbucket",
+          "Jenkins",
+          "CI/CD",
           "Maven",
+          "Gradle",
           "Kubernetes",
           "Grafana",
+          "Jira",
+          "Confluence",
           "Agile/Scrum"
         ]
       },
@@ -48,24 +60,39 @@
         "role": "Engenheiro de Software",
         "company": "Mercury-TFS",
         "period": "2017 - 2022",
-        "description": "Desenvolvimento full-stack para soluções empresariais. Aplicação de TDD, integração contínua e trabalho em equipa Scrum.",
+        "description": "Desenvolvimento full-stack de soluções empresariais em equipas ágeis, com foco na qualidade do código, na automatização e na integração fiável de sistemas.",
+        "highlights": [
+          "Desenvolvimento de microserviços com Spring Boot e Spring Cloud que trocam mensagens através do IBM MQ.",
+          "Aplicação de desenvolvimento orientado a testes (TDD) para manter fiável e evolutivo o código crítico de negócio.",
+          "Automatização de builds e entregas com pipelines Jenkins e contentores Docker.",
+          "Participação em cerimónias Scrum, revisões de código e decisões técnicas."
+        ],
         "technologies": [
+          "Java",
           "Spring Boot",
           "Spring Cloud",
+          "Microserviços",
           "IBM MQ",
-          "Java",
+          "TDD",
           "Docker",
-          "Jenkins"
+          "Jenkins",
+          "CI/CD",
+          "Agile/Scrum"
         ]
       },
       {
         "role": "Desenvolvedor de Software",
         "company": "Triskell Software",
         "period": "2014 - 2017",
-        "description": "Manutenção e evolução de uma aplicação de gestão de portfólios. Correção de bugs e análise técnica.",
+        "description": "Manutenção e evolução de uma aplicação empresarial de gestão de portefólio de projetos (PPM), combinando backend em Java com uma interface rica em ExtJS.",
+        "highlights": [
+          "Entrega de novas funcionalidades e melhorias num produto PPM comercial utilizado por clientes empresariais.",
+          "Análise de causa raiz e resolução de erros nas camadas de backend, base de dados e interface.",
+          "Elaboração de análises técnicas para estimar e delimitar pedidos de alteração."
+        ],
         "technologies": [
-          "Spring Boot",
           "Java",
+          "Spring Boot",
           "ExtJS",
           "SQL"
         ]
@@ -74,19 +101,36 @@
         "role": "Desenvolvedor de Software",
         "company": "Artemis International Solutions Corporation",
         "period": "2013 - 2014",
-        "description": "Participação no programa Leonardo da Vinci. Apoio no desenvolvimento de funcionalidades e correções."
+        "description": "Integração na empresa através do programa europeu de mobilidade Leonardo da Vinci, trabalhando no desenvolvimento e suporte de software empresarial.",
+        "highlights": [
+          "Implementação de funcionalidades e correção de erros nos produtos de software da empresa.",
+          "Primeira experiência profissional numa equipa de desenvolvimento internacional e multicultural."
+        ]
       },
       {
         "role": "Estágio",
         "company": "Seimas (Parlamento da Lituânia)",
         "period": "2010",
-        "description": "Gestão de sistemas de informação e monitorização de redes."
+        "description": "Estágio no departamento de TI do Parlamento da Lituânia, apoiando os sistemas de informação e a infraestrutura de rede da instituição.",
+        "highlights": [
+          "Administração e suporte de sistemas de informação internos.",
+          "Monitorização do estado da rede e apoio na resolução de incidentes."
+        ]
       },
       {
         "role": "Técnico de Informática Nível 3",
         "company": "FJL Figueira, Unipessoal Lda.",
         "period": "2004 - 2005",
-        "description": "Apoio ao cliente, reparação de hardware/software e desenvolvimento com Visual Studio (VB e C#)."
+        "description": "Primeira função profissional em TI: apoio a utilizadores, manutenção de hardware e software, e desenvolvimento de aplicações desktop.",
+        "highlights": [
+          "Atendimento a clientes de primeiro e segundo nível, diagnosticando e reparando problemas de hardware e software.",
+          "Desenvolvimento de pequenas aplicações Windows com Visual Studio em Visual Basic e C#."
+        ],
+        "technologies": [
+          "Visual Basic",
+          "C#",
+          "Visual Studio"
+        ]
       }
     ],
     "educationTitle": "Formação Académica",
