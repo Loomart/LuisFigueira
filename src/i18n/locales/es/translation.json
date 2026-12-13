@@ -228,18 +228,18 @@
     "loading": "Cargando…",
     "comingSoon": "¡Próximamente!",
     "items": {
-      "shapeSorter": {
-        "title": "Clasificador de formas",
-        "description": "Arrastra cada forma a su hueco."
-      },
-      "memory": {
-        "title": "Memoria",
-        "description": "Encuentra todas las parejas."
-      },
-      "colors": {
-        "title": "Diversión de colores",
-        "description": "Aprende y combina colores."
+      "ticTacToe": {
+        "title": "Tres en raya",
+        "description": "Dos jugadores por turnos. ¡Consigue tres en línea!"
       }
+    },
+    "ticTacToe": {
+      "turn": "Turno: {{player}}",
+      "wins": "¡Gana {{player}}!",
+      "draw": "¡Empate!",
+      "restart": "Reiniciar",
+      "cell": "Casilla {{n}}: {{value}}",
+      "empty": "vacía"
     }
   },
   "projects": {

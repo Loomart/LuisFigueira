@@ -228,18 +228,18 @@
     "loading": "Carregando…",
     "comingSoon": "Em breve!",
     "items": {
-      "shapeSorter": {
-        "title": "Separador de formas",
-        "description": "Arraste cada forma para o encaixe certo."
-      },
-      "memory": {
-        "title": "Jogo da memória",
-        "description": "Encontre todos os pares."
-      },
-      "colors": {
-        "title": "Diversão com cores",
-        "description": "Aprenda e combine cores."
+      "ticTacToe": {
+        "title": "Jogo da velha",
+        "description": "Dois jogadores se alternam. Faça três em linha!"
       }
+    },
+    "ticTacToe": {
+      "turn": "Vez de: {{player}}",
+      "wins": "{{player}} venceu!",
+      "draw": "Empate!",
+      "restart": "Reiniciar",
+      "cell": "Casa {{n}}: {{value}}",
+      "empty": "vazia"
     }
   },
   "projects": {

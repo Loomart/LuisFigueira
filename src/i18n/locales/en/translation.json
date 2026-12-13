@@ -228,18 +228,18 @@
     "loading": "Loading…",
     "comingSoon": "Coming soon!",
     "items": {
-      "shapeSorter": {
-        "title": "Shape Sorter",
-        "description": "Drag each shape to its matching slot."
-      },
-      "memory": {
-        "title": "Memory Match",
-        "description": "Find all the matching pairs."
-      },
-      "colors": {
-        "title": "Color Fun",
-        "description": "Learn and match colors."
+      "ticTacToe": {
+        "title": "Tic Tac Toe",
+        "description": "Two players take turns. Get three in a row!"
       }
+    },
+    "ticTacToe": {
+      "turn": "Turn: {{player}}",
+      "wins": "{{player}} wins!",
+      "draw": "It's a draw!",
+      "restart": "Restart",
+      "cell": "Cell {{n}}: {{value}}",
+      "empty": "empty"
     }
   },
   "projects": {

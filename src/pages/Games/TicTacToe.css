@@ -1,0 +1,34 @@
+.ttt { display: flex; flex-direction: column; align-items: center; gap: 1rem; }
+.ttt-status { font-size: 1.1rem; font-weight: 600; margin: 0; }
+.ttt-board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+  width: min(300px, 100%);
+}
+.ttt-cell {
+  aspect-ratio: 1;
+  font: inherit;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--text-color);
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+.ttt-cell:hover:not(:disabled),
+.ttt-cell:focus-visible { border-color: var(--primary-color); }
+.ttt-X { color: var(--primary-color); }
+.ttt-win { border-color: var(--primary-color); box-shadow: 0 0 0 2px var(--primary-color); }
+.ttt-reset {
+  font: inherit;
+  padding: 0.5rem 1.25rem;
+  color: var(--text-color);
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  cursor: pointer;
+}
+.ttt-reset:hover, .ttt-reset:focus-visible { border-color: var(--primary-color); }
