@@ -1,0 +1,58 @@
+.games {
+  padding: 2rem;
+  padding-top: 6rem; /* espacio por el header fijo */
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: var(--bg-color);
+}
+
+.games-content {
+  max-width: 1000px;
+  width: 100%;
+}
+
+.games-subtitle {
+  opacity: 0.85;
+  margin-bottom: 2rem;
+}
+
+.games-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+}
+
+.game-card {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1.5rem 1rem;
+  text-align: center;
+  font: inherit;
+  color: var(--text-color);
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  box-shadow: 0 4px 10px var(--shadow-color);
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.game-card:hover,
+.game-card:focus-visible {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px var(--shadow-color);
+  border-color: var(--primary-color);
+}
+
+.game-emoji { font-size: 3rem; }
+.game-title { font-size: 1.2rem; font-weight: 600; }
+.game-description { font-size: 0.9rem; opacity: 0.85; }
+.game-coming-soon { text-align: center; padding: 2rem 0; }

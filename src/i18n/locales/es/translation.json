@@ -223,7 +223,24 @@
   },
   "games": {
     "title": "Juegos",
-    "subtitle": "¡Juegos divertidos para pequeños aprendices!"
+    "subtitle": "¡Juegos divertidos para pequeños aprendices!",
+    "close": "Cerrar",
+    "loading": "Cargando…",
+    "comingSoon": "¡Próximamente!",
+    "items": {
+      "shapeSorter": {
+        "title": "Clasificador de formas",
+        "description": "Arrastra cada forma a su hueco."
+      },
+      "memory": {
+        "title": "Memoria",
+        "description": "Encuentra todas las parejas."
+      },
+      "colors": {
+        "title": "Diversión de colores",
+        "description": "Aprende y combina colores."
+      }
+    }
   },
   "projects": {
     "defragg": {
