@@ -235,6 +235,10 @@
       "shapeSorter": {
         "title": "Shape Sorter",
         "description": "Drag each colored shape to its matching spot."
+      },
+      "numbers": {
+        "title": "Count Along",
+        "description": "Count the objects and learn numbers from 0 to 10."
       }
     },
     "ticTacToe": {
@@ -262,6 +266,31 @@
         "heart": "Heart",
         "oval": "Oval",
         "trapezoid": "Trapezoid"
+      }
+    },
+    "numbers": {
+      "question": "How many are there?",
+      "progress": "Question {{round}} of {{total}}",
+      "score": "Score: {{score}}",
+      "itemsLabel": "{{count}} objects",
+      "correct": "Yes! {{n}} – {{word}}",
+      "wrong": "Not quite. It was {{n}} – {{word}}",
+      "next": "Next",
+      "finish": "See result",
+      "result": "You got {{score}} out of {{total}}!",
+      "playAgain": "Play again",
+      "words": {
+        "0": "zero",
+        "1": "one",
+        "2": "two",
+        "3": "three",
+        "4": "four",
+        "5": "five",
+        "6": "six",
+        "7": "seven",
+        "8": "eight",
+        "9": "nine",
+        "10": "ten"
       }
     }
   },

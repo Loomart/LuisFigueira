@@ -10,4 +10,5 @@ import { lazy } from 'react';
 export const games = [
   { id: 'ticTacToe', emoji: '❌⭕', component: lazy(() => import('../pages/Games/TicTacToe')) },
   { id: 'shapeSorter', emoji: '🔷', component: lazy(() => import('../pages/Games/ShapeSorter')) },
+  { id: 'numbers', emoji: '🔢', component: lazy(() => import('../pages/Games/Numbers')) },
 ];

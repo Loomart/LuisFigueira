@@ -235,6 +235,10 @@
       "shapeSorter": {
         "title": "Clasificador de formas",
         "description": "Arrastra cada forma de color a su sitio."
+      },
+      "numbers": {
+        "title": "Cuenta conmigo",
+        "description": "Cuenta los objetos y aprende los números del 0 al 10."
       }
     },
     "ticTacToe": {
@@ -262,6 +266,31 @@
         "heart": "Corazón",
         "oval": "Óvalo",
         "trapezoid": "Trapecio"
+      }
+    },
+    "numbers": {
+      "question": "¿Cuántos hay?",
+      "progress": "Pregunta {{round}} de {{total}}",
+      "score": "Puntos: {{score}}",
+      "itemsLabel": "{{count}} objetos",
+      "correct": "¡Sí! {{n}} – {{word}}",
+      "wrong": "Casi. Eran {{n}} – {{word}}",
+      "next": "Siguiente",
+      "finish": "Ver resultado",
+      "result": "¡Has acertado {{score}} de {{total}}!",
+      "playAgain": "Jugar de nuevo",
+      "words": {
+        "0": "cero",
+        "1": "uno",
+        "2": "dos",
+        "3": "tres",
+        "4": "cuatro",
+        "5": "cinco",
+        "6": "seis",
+        "7": "siete",
+        "8": "ocho",
+        "9": "nueve",
+        "10": "diez"
       }
     }
   },
