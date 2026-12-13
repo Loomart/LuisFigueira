@@ -1,5 +1,6 @@
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import useSpeech from '../../hooks/useSpeech';
 import './ShapeSorter.css';
 
 const SHAPES = [
@@ -44,6 +45,7 @@ const Svg = ({ shape, filled }) => (
 
 const ShapeSorter = () => {
   const { t } = useTranslation();
+  const speak = useSpeech();
   const [shapes, setShapes] = useState(newRound);
   const [order, setOrder] = useState(() => shuffle(shapes));
   const [slotOrder, setSlotOrder] = useState(() => shuffle(shapes));
@@ -51,8 +53,16 @@ const ShapeSorter = () => {
   const [drag, setDrag] = useState(null); // { id, x, y }
   const [wrong, setWrong] = useState(null);
   const start = useRef({ x: 0, y: 0 });
+  const misses = useRef({});
+  const [hintId, setHintId] = useState(null);
 
   const done = placed.length === shapes.length;
+  const name = (id) => t(`games.shapeSorter.shapes.${id}`);
+
+  // Instrucción hablada al empezar cada ronda.
+  useEffect(() => {
+    speak(t('games.shapeSorter.hint'));
+  }, [shapes, speak, t]);
 
   const onDown = (e, id) => {
     e.currentTarget.setPointerCapture(e.pointerId);
@@ -72,8 +82,15 @@ const ShapeSorter = () => {
       .find((el) => el.dataset?.slot);
     if (slot && slot.dataset.slot === drag.id) {
       setPlaced((p) => [...p, drag.id]);
+      setHintId(null);
+      speak(placed.length + 1 === shapes.length
+        ? `${name(drag.id)}! ${t('games.shapeSorter.wellDone')}`
+        : `${name(drag.id)}!`);
     } else if (slot) {
       setWrong(drag.id);
+      misses.current[drag.id] = (misses.current[drag.id] || 0) + 1;
+      if (misses.current[drag.id] >= 2) setHintId(drag.id); // el hueco correcto pulsa
+      speak(t('games.shapeSorter.tryAgain'));
     }
     setDrag(null);
   };
@@ -85,17 +102,31 @@ const ShapeSorter = () => {
     setSlotOrder(shuffle(next));
     setPlaced([]);
     setWrong(null);
+    setHintId(null);
+    misses.current = {};
   };
 
   return (
     <div className="ss">
-      <p className="ss-status" role="status" aria-live="polite">
-        {done ? t('games.shapeSorter.done') : t('games.shapeSorter.hint')}
-      </p>
+      <div className="ss-top">
+        <button
+          type="button"
+          className="ss-round-btn"
+          onClick={() => speak(t('games.shapeSorter.hint'))}
+          aria-label={t('games.shapeSorter.listen')}
+        >
+          🔊
+        </button>
+        <div className="ss-stars" role="status" aria-label={`${placed.length}/${shapes.length}`}>
+          {shapes.map((sh, i) => (
+            <span key={sh.id} className={i < placed.length ? 'on' : ''}>⭐</span>
+          ))}
+        </div>
+      </div>
 
       <div className="ss-slots">
         {slotOrder.map((s) => (
-          <div key={s.id} className="ss-slot" data-slot={s.id}>
+          <div key={s.id} className={`ss-slot ${hintId === s.id ? 'ss-hint' : ''}`} data-slot={s.id}>
             <Svg shape={s} filled={placed.includes(s.id)} />
           </div>
         ))}
@@ -127,9 +158,12 @@ const ShapeSorter = () => {
       </div>
 
       {done && (
-        <button type="button" className="ss-reset" onClick={reset}>
-          {t('games.shapeSorter.playAgain')}
-        </button>
+        <div className="ss-done">
+          <span className="ss-trophy" role="img" aria-label={t('games.shapeSorter.wellDone')}>🏆</span>
+          <button type="button" className="ss-round-btn" onClick={reset} aria-label={t('games.shapeSorter.playAgain')}>
+            🔄
+          </button>
+        </div>
       )}
     </div>
   );

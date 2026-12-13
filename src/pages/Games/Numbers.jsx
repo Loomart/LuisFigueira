@@ -1,5 +1,6 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import useSpeech from '../../hooks/useSpeech';
 import './Numbers.css';
 
 // Pensado para niños de 3-5 años que aún no leen: todo es visual y se
@@ -8,7 +9,6 @@ const ROUNDS = 5;
 const OPTIONS = 3;
 const ITEMS = ['🍎', '⭐', '🐟', '🎈', '🐥', '🚗', '🍪', '🌼'];
 const DOT_COLORS = ['#e74c3c', '#3498db', '#2ecc71', '#f1c40f', '#9b59b6', '#e67e22'];
-const SPEECH_LANG = { es: 'es-ES', en: 'en-US', pt: 'pt-PT' };
 
 const rand = (n) => Math.floor(Math.random() * n);
 
@@ -35,7 +35,7 @@ const newQuestion = (prev) => {
 };
 
 const Numbers = () => {
-  const { t, i18n } = useTranslation();
+  const { t } = useTranslation();
   const [q, setQ] = useState(() => newQuestion(-1));
   const [round, setRound] = useState(1);
   const [counted, setCounted] = useState(0);
@@ -45,18 +45,7 @@ const Numbers = () => {
   const [finished, setFinished] = useState(false);
   const timer = useRef(null);
 
-  const speak = useCallback((text) => {
-    try {
-      if (!('speechSynthesis' in window)) return;
-      window.speechSynthesis.cancel();
-      const u = new SpeechSynthesisUtterance(text);
-      u.lang = SPEECH_LANG[i18n.language?.slice(0, 2)] || 'en-US';
-      u.rate = 0.85;
-      window.speechSynthesis.speak(u);
-    } catch {
-      /* sin voz: el juego sigue funcionando visualmente */
-    }
-  }, [i18n.language]);
+  const speak = useSpeech();
 
   const word = (n) => t(`games.numbers.words.${n}`);
 
@@ -66,10 +55,7 @@ const Numbers = () => {
     speak(t('games.numbers.question'));
   }, [q, finished, speak, t]);
 
-  useEffect(() => () => {
-    clearTimeout(timer.current);
-    try { window.speechSynthesis?.cancel(); } catch { /* noop */ }
-  }, []);
+  useEffect(() => () => clearTimeout(timer.current), []);
 
   const countItem = (i) => {
     if (solved || i !== counted) return; // se cuenta en orden: 1, 2, 3…

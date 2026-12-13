@@ -1,7 +1,11 @@
-import { useState } from 'react';
+import { useCallback, useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import useSpeech from '../../hooks/useSpeech';
 import './TicTacToe.css';
 
+// Para niños de 3-5 años: piezas con animales en vez de X/O, rival
+// automático (modo fácil), y resultados con iconos + voz.
+const PIECES = { A: '🐱', B: '🐶' };
 const LINES = [
   [0, 1, 2], [3, 4, 5], [6, 7, 8],
   [0, 3, 6], [1, 4, 7], [2, 5, 8],
@@ -17,51 +21,123 @@ const getWinner = (board) => {
   return null;
 };
 
+// Busca una casilla que complete una línea para `who`.
+const findLineMove = (board, who) => {
+  for (const line of LINES) {
+    const vals = line.map((i) => board[i]);
+    if (vals.filter((v) => v === who).length === 2 && vals.includes(null)) {
+      return line[vals.indexOf(null)];
+    }
+  }
+  return null;
+};
+
+const computerMove = (board) => {
+  const win = findLineMove(board, 'B');
+  if (win !== null) return win;
+  // Bloquea solo a veces, para que el niño pueda ganar.
+  const block = findLineMove(board, 'A');
+  if (block !== null && Math.random() < 0.4) return block;
+  const empty = board.map((v, i) => (v ? null : i)).filter((i) => i !== null);
+  return empty[Math.floor(Math.random() * empty.length)];
+};
+
 const TicTacToe = () => {
   const { t } = useTranslation();
+  const speak = useSpeech();
   const [board, setBoard] = useState(Array(9).fill(null));
-  const [xIsNext, setXIsNext] = useState(true);
+  const [turn, setTurn] = useState('A');
+  const [vsComputer, setVsComputer] = useState(true);
 
   const result = getWinner(board);
   const isDraw = !result && board.every(Boolean);
+  const over = Boolean(result) || isDraw;
+  const computerTurn = vsComputer && turn === 'B' && !over;
+
+  // Voz al terminar la partida.
+  useEffect(() => {
+    if (result) {
+      speak(vsComputer && result.player === 'B' ? t('games.ticTacToe.lose') : t('games.ticTacToe.win'));
+    } else if (isDraw) {
+      speak(t('games.ticTacToe.draw'));
+    }
+  }, [result, isDraw, vsComputer, speak, t]);
+
+  const place = useCallback((i) => {
+    setBoard((b) => {
+      const next = b.slice();
+      next[i] = turn;
+      return next;
+    });
+    setTurn((p) => (p === 'A' ? 'B' : 'A'));
+  }, [turn]);
+
+  // Turno del ordenador, con una pequeña pausa para que se vea.
+  useEffect(() => {
+    if (!computerTurn) return undefined;
+    const id = setTimeout(() => place(computerMove(board)), 700);
+    return () => clearTimeout(id);
+  }, [computerTurn, board, place]);
 
   const play = (i) => {
-    if (board[i] || result) return;
-    const next = board.slice();
-    next[i] = xIsNext ? 'X' : 'O';
-    setBoard(next);
-    setXIsNext(!xIsNext);
+    if (board[i] || over || computerTurn) return;
+    place(i);
   };
 
-  const reset = () => {
+  const reset = (mode = vsComputer) => {
     setBoard(Array(9).fill(null));
-    setXIsNext(true);
+    setTurn('A');
+    setVsComputer(mode);
   };
 
-  let status;
-  if (result) status = t('games.ticTacToe.wins', { player: result.player });
-  else if (isDraw) status = t('games.ticTacToe.draw');
-  else status = t('games.ticTacToe.turn', { player: xIsNext ? 'X' : 'O' });
+  let banner;
+  if (result) banner = <span className="ttt-big">{PIECES[result.player]}🎉</span>;
+  else if (isDraw) banner = <span className="ttt-big">🤝</span>;
+  else banner = <span className={`ttt-big ttt-turn ${computerTurn ? 'wait' : ''}`}>{PIECES[turn]}</span>;
 
   return (
     <div className="ttt">
-      <p className="ttt-status" role="status" aria-live="polite">{status}</p>
+      <div className="ttt-banner" role="status" aria-live="polite">{banner}</div>
+
       <div className="ttt-board">
         {board.map((cell, i) => (
           <button
             key={i}
             type="button"
-            className={`ttt-cell ${cell ? `ttt-${cell}` : ''} ${result?.line.includes(i) ? 'ttt-win' : ''}`}
+            className={`ttt-cell ${result?.line.includes(i) ? 'ttt-win' : ''}`}
             onClick={() => play(i)}
-            aria-label={t('games.ticTacToe.cell', { n: i + 1, value: cell || t('games.ticTacToe.empty') })}
+            aria-label={t('games.ticTacToe.cell', { n: i + 1, value: cell ? PIECES[cell] : t('games.ticTacToe.empty') })}
           >
-            {cell}
+            {cell && PIECES[cell]}
           </button>
         ))}
       </div>
-      <button type="button" className="ttt-reset" onClick={reset}>
-        {t('games.ticTacToe.restart')}
-      </button>
+
+      <div className="ttt-actions">
+        <button type="button" className="ttt-round-btn" onClick={() => reset()} aria-label={t('games.ticTacToe.restart')}>
+          🔄
+        </button>
+        <div className="ttt-modes" role="group" aria-label={t('games.ticTacToe.mode')}>
+          <button
+            type="button"
+            className={`ttt-mode ${vsComputer ? 'active' : ''}`}
+            onClick={() => !vsComputer && reset(true)}
+            aria-pressed={vsComputer}
+            aria-label={t('games.ticTacToe.vsComputer')}
+          >
+            🤖
+          </button>
+          <button
+            type="button"
+            className={`ttt-mode ${!vsComputer ? 'active' : ''}`}
+            onClick={() => vsComputer && reset(false)}
+            aria-pressed={!vsComputer}
+            aria-label={t('games.ticTacToe.twoPlayers')}
+          >
+            👥
+          </button>
+        </div>
+      </div>
     </div>
   );
 };

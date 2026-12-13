@@ -246,16 +246,18 @@
       }
     },
     "ticTacToe": {
-      "turn": "Turn: {{player}}",
-      "wins": "{{player}} wins!",
-      "draw": "It's a draw!",
-      "restart": "Restart",
+      "win": "Well done!",
+      "lose": "Good try!",
+      "draw": "A tie!",
+      "restart": "Play again",
       "cell": "Cell {{n}}: {{value}}",
-      "empty": "empty"
+      "empty": "empty",
+      "twoPlayers": "Two players",
+      "vsComputer": "Play against the computer",
+      "mode": "Game mode"
     },
     "shapeSorter": {
       "hint": "Drag each shape to its matching outline.",
-      "done": "Great job! All shapes sorted!",
       "playAgain": "Play again",
       "shapes": {
         "circle": "Circle",
@@ -270,7 +272,10 @@
         "heart": "Heart",
         "oval": "Oval",
         "trapezoid": "Trapezoid"
-      }
+      },
+      "tryAgain": "Try again!",
+      "wellDone": "Well done!",
+      "listen": "Listen again"
     },
     "numbers": {
       "question": "How many are there?",
@@ -295,15 +300,7 @@
       "wellDone": "Well done!"
     },
     "chores": {
-      "question": "Which chore is this?",
-      "clueLabel": "Clue pictures for a house chore",
       "progress": "Question {{round}} of {{total}}",
-      "score": "Score: {{score}}",
-      "correct": "Yes! {{chore}}",
-      "wrong": "Not quite. It was: {{chore}}",
-      "next": "Next",
-      "finish": "See result",
-      "result": "You got {{score}} out of {{total}}!",
       "playAgain": "Play again",
       "names": {
         "washDishes": "Wash the dishes",
@@ -318,7 +315,11 @@
         "setTable": "Set the table",
         "mop": "Mop the floor",
         "toys": "Tidy the toys"
-      }
+      },
+      "prompt": "Which one is: {{chore}}?",
+      "tryAgain": "Try again!",
+      "wellDone": "Well done!",
+      "listen": "Listen again"
     }
   },
   "projects": {

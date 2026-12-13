@@ -246,16 +246,18 @@
       }
     },
     "ticTacToe": {
-      "turn": "Turno: {{player}}",
-      "wins": "¡Gana {{player}}!",
+      "win": "¡Muy bien!",
+      "lose": "¡Buen intento!",
       "draw": "¡Empate!",
-      "restart": "Reiniciar",
+      "restart": "Jugar de nuevo",
       "cell": "Casilla {{n}}: {{value}}",
-      "empty": "vacía"
+      "empty": "vacía",
+      "twoPlayers": "Dos jugadores",
+      "vsComputer": "Jugar contra el ordenador",
+      "mode": "Modo de juego"
     },
     "shapeSorter": {
       "hint": "Arrastra cada forma a su contorno.",
-      "done": "¡Muy bien! ¡Todas las formas colocadas!",
       "playAgain": "Jugar de nuevo",
       "shapes": {
         "circle": "Círculo",
@@ -270,7 +272,10 @@
         "heart": "Corazón",
         "oval": "Óvalo",
         "trapezoid": "Trapecio"
-      }
+      },
+      "tryAgain": "¡Inténtalo otra vez!",
+      "wellDone": "¡Muy bien!",
+      "listen": "Escuchar otra vez"
     },
     "numbers": {
       "question": "¿Cuántos hay?",
@@ -295,15 +300,7 @@
       "wellDone": "¡Muy bien!"
     },
     "chores": {
-      "question": "¿Qué tarea es esta?",
-      "clueLabel": "Imágenes de pista de una tarea del hogar",
       "progress": "Pregunta {{round}} de {{total}}",
-      "score": "Puntos: {{score}}",
-      "correct": "¡Sí! {{chore}}",
-      "wrong": "No exactamente. Era: {{chore}}",
-      "next": "Siguiente",
-      "finish": "Ver resultado",
-      "result": "¡Acertaste {{score}} de {{total}}!",
       "playAgain": "Jugar de nuevo",
       "names": {
         "washDishes": "Lavar los platos",
@@ -318,7 +315,11 @@
         "setTable": "Poner la mesa",
         "mop": "Fregar el suelo",
         "toys": "Recoger los juguetes"
-      }
+      },
+      "prompt": "¿Cuál es: {{chore}}?",
+      "tryAgain": "¡Inténtalo otra vez!",
+      "wellDone": "¡Muy bien!",
+      "listen": "Escuchar otra vez"
     }
   },
   "projects": {

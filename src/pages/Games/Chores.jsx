@@ -1,8 +1,12 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import useSpeech from '../../hooks/useSpeech';
 import './Chores.css';
 
-const ROUNDS = 10;
+// Para niños de 3-5 años que aún no leen: la voz dice la tarea y el niño
+// elige la imagen correcta (sin texto que leer).
+const ROUNDS = 5;
+const OPTIONS = 3;
 
 // Each chore: id (i18n key games.chores.names.<id>) and a clue made of emojis.
 const CHORES = [
@@ -34,99 +38,124 @@ const shuffle = (arr) => {
 const newQuestion = (prevId) => {
   const pool = CHORES.filter((c) => c.id !== prevId);
   const chore = pool[rand(pool.length)];
-  const distractors = shuffle(CHORES.filter((c) => c.id !== chore.id)).slice(0, 3);
+  const distractors = shuffle(CHORES.filter((c) => c.id !== chore.id)).slice(0, OPTIONS - 1);
   return { chore, options: shuffle([chore, ...distractors]) };
 };
 
 const Chores = () => {
   const { t } = useTranslation();
+  const speak = useSpeech();
   const [q, setQ] = useState(() => newQuestion(null));
   const [round, setRound] = useState(1);
-  const [score, setScore] = useState(0);
-  const [picked, setPicked] = useState(null);
+  const [solved, setSolved] = useState(false);
+  const [wrongs, setWrongs] = useState([]);
+  const [shake, setShake] = useState(null);
   const [finished, setFinished] = useState(false);
+  const timer = useRef(null);
 
-  const answered = picked !== null;
   const name = (id) => t(`games.chores.names.${id}`);
+  const prompt = t('games.chores.prompt', { chore: name(q.chore.id) });
 
-  const choose = (id) => {
-    if (answered) return;
-    setPicked(id);
-    if (id === q.chore.id) setScore((s) => s + 1);
-  };
+  // La voz dice qué tarea buscar al empezar cada ronda.
+  useEffect(() => {
+    if (!finished) speak(prompt);
+  }, [q, finished, prompt, speak]);
 
-  const next = () => {
+  useEffect(() => () => clearTimeout(timer.current), []);
+
+  const advance = () => {
     if (round >= ROUNDS) {
       setFinished(true);
+      speak(t('games.chores.wellDone'));
       return;
     }
     setRound((r) => r + 1);
     setQ(newQuestion(q.chore.id));
-    setPicked(null);
+    setSolved(false);
+    setWrongs([]);
+  };
+
+  const choose = (id) => {
+    if (solved) return;
+    if (id === q.chore.id) {
+      setSolved(true);
+      speak(`${name(id)}! ${t('games.chores.wellDone')}`);
+      timer.current = setTimeout(advance, 2400);
+    } else {
+      setWrongs((w) => (w.includes(id) ? w : [...w, id]));
+      setShake(id);
+      speak(t('games.chores.tryAgain'));
+      setTimeout(() => setShake(null), 400);
+    }
   };
 
   const restart = () => {
+    clearTimeout(timer.current);
     setQ(newQuestion(null));
     setRound(1);
-    setScore(0);
-    setPicked(null);
+    setSolved(false);
+    setWrongs([]);
     setFinished(false);
   };
+
+  const stars = (
+    <div className="chores-stars" aria-label={t('games.chores.progress', { round: Math.min(round, ROUNDS), total: ROUNDS })}>
+      {Array.from({ length: ROUNDS }, (_, i) => (
+        <span key={i} className={i < round - 1 || finished || (solved && i === round - 1) ? 'on' : ''}>⭐</span>
+      ))}
+    </div>
+  );
 
   if (finished) {
     return (
       <div className="chores">
-        <p className="chores-status" role="status">
-          {t('games.chores.result', { score, total: ROUNDS })}
-        </p>
-        <button type="button" className="chores-btn" onClick={restart}>
-          {t('games.chores.playAgain')}
+        {stars}
+        <div className="chores-trophy" role="img" aria-label={t('games.chores.wellDone')}>🏆</div>
+        <button type="button" className="chores-round-btn" onClick={restart} aria-label={t('games.chores.playAgain')}>
+          🔄
         </button>
       </div>
     );
   }
 
+  const hint = wrongs.length >= 2;
+
   return (
     <div className="chores">
-      <p className="chores-progress">
-        {t('games.chores.progress', { round, total: ROUNDS })} · {t('games.chores.score', { score })}
-      </p>
-      <p className="chores-question">{t('games.chores.question')}</p>
+      {stars}
 
-      <div className="chores-clue" role="img" aria-label={t('games.chores.clueLabel')}>
-        {q.chore.clue}
-      </div>
+      <button
+        type="button"
+        className="chores-round-btn"
+        onClick={() => speak(prompt)}
+        aria-label={t('games.chores.listen')}
+      >
+        🔊
+      </button>
 
       <div className="chores-options">
         {q.options.map((c) => {
-          let state = '';
-          if (answered && c.id === q.chore.id) state = 'chores-right';
-          else if (answered && c.id === picked) state = 'chores-wrong';
+          const classes = ['chores-option'];
+          if (solved && c.id === q.chore.id) classes.push('chores-right');
+          if (wrongs.includes(c.id)) classes.push('chores-faded');
+          if (shake === c.id) classes.push('chores-shake');
+          if (hint && !solved && c.id === q.chore.id) classes.push('chores-hint');
           return (
             <button
               key={c.id}
               type="button"
-              className={`chores-option ${state}`}
+              className={classes.join(' ')}
               onClick={() => choose(c.id)}
-              disabled={answered}
+              disabled={wrongs.includes(c.id)}
+              aria-label={name(c.id)}
             >
-              {name(c.id)}
+              {c.clue}
             </button>
           );
         })}
       </div>
 
-      <p className="chores-feedback" role="status" aria-live="polite">
-        {answered && (picked === q.chore.id
-          ? t('games.chores.correct', { chore: name(q.chore.id) })
-          : t('games.chores.wrong', { chore: name(q.chore.id) }))}
-      </p>
-
-      {answered && (
-        <button type="button" className="chores-btn" onClick={next}>
-          {round >= ROUNDS ? t('games.chores.finish') : t('games.chores.next')}
-        </button>
-      )}
+      <div className="chores-celebrate" aria-live="polite">{solved ? '🎉' : ''}</div>
     </div>
   );
 };

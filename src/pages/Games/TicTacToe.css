@@ -1,5 +1,8 @@
 .ttt { display: flex; flex-direction: column; align-items: center; gap: 1rem; }
-.ttt-status { font-size: 1.1rem; font-weight: 600; margin: 0; }
+.ttt-banner { min-height: 4.5rem; display: flex; align-items: center; }
+.ttt-big { font-size: 3.5rem; line-height: 1; }
+.ttt-turn { animation: ttt-pulse 1s infinite; }
+.ttt-turn.wait { opacity: 0.5; animation: none; }
 .ttt-board {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -9,26 +12,36 @@
 .ttt-cell {
   aspect-ratio: 1;
   font: inherit;
-  font-size: 2.5rem;
-  font-weight: 700;
+  font-size: 3rem;
+  line-height: 1;
+  padding: 0;
   color: var(--text-color);
   background: var(--card-bg);
-  border: 1px solid var(--border-color);
+  border: 2px solid var(--border-color);
   border-radius: 12px;
   cursor: pointer;
-  transition: border-color 0.2s ease, background-color 0.2s ease;
 }
-.ttt-cell:hover:not(:disabled),
-.ttt-cell:focus-visible { border-color: var(--primary-color); }
-.ttt-X { color: var(--primary-color); }
-.ttt-win { border-color: var(--primary-color); box-shadow: 0 0 0 2px var(--primary-color); }
-.ttt-reset {
-  font: inherit;
-  padding: 0.5rem 1.25rem;
-  color: var(--text-color);
+.ttt-cell:hover, .ttt-cell:focus-visible { border-color: var(--primary-color); }
+.ttt-win { border-color: #2ecc71; background: rgba(46, 204, 113, 0.25); animation: ttt-pulse 0.8s infinite; }
+.ttt-actions { display: flex; gap: 1rem; }
+.ttt-round-btn {
+  width: 4rem; height: 4rem; font-size: 2rem;
+  border-radius: 50%;
   background: var(--card-bg);
-  border: 1px solid var(--border-color);
-  border-radius: 8px;
+  border: 2px solid var(--border-color);
   cursor: pointer;
 }
-.ttt-reset:hover, .ttt-reset:focus-visible { border-color: var(--primary-color); }
+.ttt-round-btn:hover, .ttt-round-btn:focus-visible { border-color: var(--primary-color); }
+@keyframes ttt-pulse { 50% { transform: scale(1.1); } }
+@media (prefers-reduced-motion: reduce) { .ttt-turn, .ttt-win { animation: none; } }
+.ttt-modes { display: flex; border: 2px solid var(--border-color); border-radius: 999px; overflow: hidden; }
+.ttt-mode {
+  height: 4rem; padding: 0 1.1rem; font-size: 1.8rem;
+  color: var(--text-color);
+  background: var(--card-bg);
+  border: 0;
+  cursor: pointer;
+  opacity: 0.45;
+}
+.ttt-mode.active { opacity: 1; background: var(--primary-color); }
+.ttt-mode:focus-visible { outline: 2px solid var(--primary-color); outline-offset: -4px; }
