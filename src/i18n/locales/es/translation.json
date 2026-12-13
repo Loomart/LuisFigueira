@@ -1,10 +1,8 @@
 {
   "about": "Acerca de mí",
-  "about_text": "Soy un desarrollador de software con pasión por crear soluciones elegantes y eficientes. Me especializo en aplicaciones web modernas y siempre estoy en busca de nuevos desafíos y tecnologías.",
   "portfolio": "Portfolio",
   "cv": {
     "title": "CV / Resumen",
-    "profileTitle": "Perfil Profesional",
     "profile": "Desarrollador de software en la consultora Profile, con asignaciones tanto de backend como de frontend. Trabajo en soluciones full‑stack usando Java/JavaScript, el ecosistema Spring (Boot, Data, Cloud, Batch, Web, Security), CI/CD y despliegues en Kubernetes, siempre en entornos ágiles (Scrum).",
     "experienceTitle": "Experiencia Profesional",
     "items": [
@@ -526,8 +524,7 @@
     "role": "Desarrollador Full Stack",
     "tagline": "Construyo software robusto y escalable: desde microservicios Spring y pipelines en Kubernetes hasta interfaces React cuidadas.",
     "ctaCv": "Ver mi CV",
-    "ctaContact": "Contactar",
-    "scroll": "Desplazar"
+    "ctaContact": "Contactar"
   },
   "home": {
     "statYears": "Años de experiencia",
@@ -541,8 +538,7 @@
     "projectsTitle": "Trabajos destacados",
     "projectsSub": "Proyectos personales, juegos y herramientas",
     "viewCv": "CV completo",
-    "viewPortfolio": "Todos los proyectos",
-    "present": "Actualidad"
+    "viewPortfolio": "Todos los proyectos"
   },
   "nav": {
     "menu": "Menú"
@@ -551,5 +547,70 @@
     "title": "Página no encontrada",
     "text": "La página que buscas no existe o ha sido movida.",
     "home": "Volver al inicio"
+  },
+  "admin": {
+    "login": {
+      "title": "Iniciar sesión",
+      "registerTitle": "Crear cuenta",
+      "submit": "Entrar",
+      "register": "Registrarme",
+      "processing": "Procesando…",
+      "email": "Correo electrónico",
+      "password": "Contraseña",
+      "noAccount": "¿No tienes cuenta? Regístrate aquí",
+      "haveAccount": "¿Ya tienes cuenta? Inicia sesión",
+      "signupDisabled": "El registro está deshabilitado.",
+      "signupSuccess": "Registro correcto. Ya puedes iniciar sesión.",
+      "authError": "Error de autenticación"
+    },
+    "loading": "Cargando…",
+    "header": {
+      "title": "Panel de control",
+      "user": "Usuario",
+      "role": "Rol",
+      "viewAs": "Ver como",
+      "viewAsReal": "Admin (real)",
+      "signOut": "Cerrar sesión"
+    },
+    "limited": {
+      "title": "Acceso limitado",
+      "text": "Tu rol actual ({{role}}) no tiene permisos para ver el panel de administración. Pide a un administrador que actualice tu cuenta."
+    },
+    "noModules": "Todavía no hay módulos disponibles para este rol.",
+    "roles": {
+      "admin": "Admin",
+      "support": "Soporte",
+      "editor": "Editor",
+      "user": "Usuario"
+    },
+    "messages": {
+      "title": "Mensajes",
+      "search": "Buscar por nombre, email o texto",
+      "empty": "Todavía no hay mensajes.",
+      "noResults": "Ningún mensaje coincide con la búsqueda.",
+      "reply": "Responder",
+      "delete": "Eliminar",
+      "loadError": "No se pudieron cargar los mensajes. Revisa tu conexión y tus permisos.",
+      "deleteError": "No se pudo eliminar el mensaje.",
+      "deleted": "Mensaje eliminado.",
+      "confirmTitle": "Eliminar mensaje",
+      "confirmText": "El mensaje de {{name}} se eliminará de forma permanente. Esta acción no se puede deshacer.",
+      "cancel": "Cancelar",
+      "confirm": "Eliminar",
+      "replySubject": "Re: Contacto desde Portfolio",
+      "replyBody": "Hola {{name}},\n\nGracias por tu mensaje.\n\n"
+    },
+    "users": {
+      "title": "Gestión de usuarios",
+      "subtitle": "Administra los roles de los usuarios registrados.",
+      "email": "Email",
+      "role": "Rol",
+      "created": "Registro",
+      "loadError": "No se pudieron cargar los usuarios.",
+      "updateError": "No se pudo actualizar el rol.",
+      "updated": "Rol actualizado.",
+      "you": "tú",
+      "empty": "No se encontraron usuarios."
+    }
   }
 }

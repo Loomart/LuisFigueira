@@ -11,12 +11,11 @@ import './ProjectCard.css';
  * @param {string} props.title - Project title
  * @param {string} props.image - Path to project thumbnail image
  * @param {string} props.descriptionKey - i18n key for the project description
- * @param {string} [props.link] - Optional URL to the live project
  * @param {string[]} [props.tech] - Array of technology names used
  * @param {boolean} props.isOpen - Whether the card is currently expanded
  * @param {Function} props.onToggle - Handler to toggle expanded state
  */
-const ProjectCard = ({ title, image, descriptionKey, link, tech, isOpen, onToggle }) => {
+const ProjectCard = ({ title, image, descriptionKey, tech, isOpen, onToggle }) => {
   const { t } = useTranslation();
   const [loaded, setLoaded] = useState(false);
 

@@ -1,3 +1,5 @@
+-- !!! WARNING: DESTRUCTIVE. This file DROPs and recreates messages, profiles and app_roles.
+-- !!! Use it only on a NEW project. On an existing one run supabase/security_fix.sql instead.
 -- ==========================================
 -- ESQUEMA COMPLETO DE SUPABASE
 -- Incluye tablas, RLS, políticas, funciones, vistas y triggers

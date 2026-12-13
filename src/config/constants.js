@@ -3,9 +3,6 @@
  * Centralizes configuration to avoid hardcoded values across the codebase.
  */
 
-export const API_ENDPOINTS = {
-};
-
 export const STORAGE_KEYS = {
   THEME: 'theme',
   LANGUAGE: 'i18nextLng',

@@ -1,10 +1,8 @@
 {
   "about": "Sobre mim",
-  "about_text": "Sou um programador de software com paixão por criar soluções elegantes e eficientes. Especializo-me em aplicações web modernas e procuro sempre novos desafios e tecnologias.",
   "portfolio": "Portfólio",
   "cv": {
     "title": "Currículo",
-    "profileTitle": "Perfil Profissional",
     "profile": "Programador de software na consultora Profile, com atribuições tanto de backend como de frontend. Trabalho full‑stack com Java/JavaScript, o ecossistema Spring (Boot, Data, Cloud, Batch, Web, Security), CI/CD e deploys em Kubernetes, sempre em equipas ágeis (Scrum).",
     "experienceTitle": "Experiência Profissional",
     "items": [
@@ -526,8 +524,7 @@
     "role": "Desenvolvedor Full Stack",
     "tagline": "Construo software robusto e escalável: de microsserviços Spring e pipelines em Kubernetes a interfaces React cuidadas.",
     "ctaCv": "Ver o meu currículo",
-    "ctaContact": "Entrar em contacto",
-    "scroll": "Deslizar"
+    "ctaContact": "Entrar em contacto"
   },
   "home": {
     "statYears": "Anos de experiência",
@@ -541,8 +538,7 @@
     "projectsTitle": "Trabalhos selecionados",
     "projectsSub": "Projetos pessoais, jogos e ferramentas",
     "viewCv": "Currículo completo",
-    "viewPortfolio": "Todos os projetos",
-    "present": "Atualidade"
+    "viewPortfolio": "Todos os projetos"
   },
   "nav": {
     "menu": "Menu"
@@ -551,5 +547,70 @@
     "title": "Página não encontrada",
     "text": "A página que procura não existe ou foi movida.",
     "home": "Voltar ao início"
+  },
+  "admin": {
+    "login": {
+      "title": "Iniciar sessão",
+      "registerTitle": "Criar conta",
+      "submit": "Entrar",
+      "register": "Registar",
+      "processing": "A processar…",
+      "email": "Endereço de email",
+      "password": "Palavra-passe",
+      "noAccount": "Não tem conta? Registe-se aqui",
+      "haveAccount": "Já tem conta? Inicie sessão",
+      "signupDisabled": "O registo está desativado.",
+      "signupSuccess": "Registo concluído. Já pode iniciar sessão.",
+      "authError": "Erro de autenticação"
+    },
+    "loading": "A carregar…",
+    "header": {
+      "title": "Painel de controlo",
+      "user": "Utilizador",
+      "role": "Perfil",
+      "viewAs": "Ver como",
+      "viewAsReal": "Admin (real)",
+      "signOut": "Terminar sessão"
+    },
+    "limited": {
+      "title": "Acesso limitado",
+      "text": "O seu perfil atual ({{role}}) não tem permissões para ver o painel de administração. Peça a um administrador que atualize a sua conta."
+    },
+    "noModules": "Ainda não há módulos disponíveis para este perfil.",
+    "roles": {
+      "admin": "Admin",
+      "support": "Suporte",
+      "editor": "Editor",
+      "user": "Utilizador"
+    },
+    "messages": {
+      "title": "Mensagens",
+      "search": "Pesquisar por nome, email ou texto",
+      "empty": "Ainda não há mensagens.",
+      "noResults": "Nenhuma mensagem corresponde à pesquisa.",
+      "reply": "Responder",
+      "delete": "Eliminar",
+      "loadError": "Não foi possível carregar as mensagens. Verifique a ligação e as permissões.",
+      "deleteError": "Não foi possível eliminar a mensagem.",
+      "deleted": "Mensagem eliminada.",
+      "confirmTitle": "Eliminar mensagem",
+      "confirmText": "A mensagem de {{name}} será eliminada de forma permanente. Esta ação não pode ser revertida.",
+      "cancel": "Cancelar",
+      "confirm": "Eliminar",
+      "replySubject": "Re: Contacto a partir do Portfolio",
+      "replyBody": "Olá {{name}},\n\nObrigado pela sua mensagem.\n\n"
+    },
+    "users": {
+      "title": "Gestão de utilizadores",
+      "subtitle": "Gira os perfis dos utilizadores registados.",
+      "email": "Email",
+      "role": "Perfil",
+      "created": "Registo",
+      "loadError": "Não foi possível carregar os utilizadores.",
+      "updateError": "Não foi possível atualizar o perfil.",
+      "updated": "Perfil atualizado.",
+      "you": "você",
+      "empty": "Nenhum utilizador encontrado."
+    }
   }
 }

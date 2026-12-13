@@ -48,13 +48,18 @@ sequenceDiagram
 ```text
 /
 ├── src/
-│   ├── config/           # Constantes globales
-│   ├── components/       # Componentes reutilizables
+│   ├── components/       # Componentes reutilizables (Header, Modal, Notification...)
+│   ├── config/           # Constantes globales y definición de roles (RBAC)
+│   ├── context/          # Auth y consentimiento de cookies
+│   ├── data/             # Datos estáticos (proyectos, certificaciones, juegos)
 │   ├── hooks/            # Custom Hooks
-│   ├── pages/            # Vistas principales (incluye Admin)
-│   ├── i18n/             # Traducciones
-│   └── styles/           # Estilos globales
-└── supabase_schema.sql   # SQL para configurar la DB
+│   ├── i18n/             # Traducciones (es, en, pt)
+│   ├── lib/              # Cliente de Supabase y logger
+│   ├── pages/            # Vistas (Admin tiene components/ y hooks/ propios)
+│   └── styles/           # Estilos globales y variables de tema
+└── supabase/
+    ├── schema.sql        # Esquema inicial (DESTRUCTIVO: borra y recrea tablas)
+    └── security_fix.sql  # Migración de seguridad (idempotente, se puede repetir)
 ```
 
 ## 💻 Instalación y Ejecución
@@ -76,7 +81,7 @@ VITE_SUPABASE_ANON_KEY=<tu-anon-key>
 # Opcional: permite registrarse desde el panel de administración
 VITE_ALLOW_SIGNUP=false
 ```
-Para preparar la base de datos, ejecuta el contenido de `supabase_schema.sql` en el SQL Editor de Supabase.
+Para preparar la base de datos, ejecuta `supabase/schema.sql` en el SQL Editor de Supabase **solo en un proyecto nuevo** (borra y recrea las tablas) y después `supabase/security_fix.sql`, que es idempotente. En un proyecto existente ejecuta únicamente `supabase/security_fix.sql`.
 
 ### 3. Iniciar en desarrollo
 ```bash

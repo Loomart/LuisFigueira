@@ -1,10 +1,8 @@
 {
   "about": "About Me",
-  "about_text": "I am a software developer with a passion for building elegant and efficient solutions. I specialize in modern web applications and I'm always looking for new challenges and technologies.",
   "portfolio": "Portfolio",
   "cv": {
     "title": "Resume",
-    "profileTitle": "Professional Profile",
     "profile": "Software developer at Profile (consultancy), with assignments across backend and frontend. Full‑stack work with Java/JavaScript, the Spring ecosystem (Boot, Data, Cloud, Batch, Web, Security), CI/CD and Kubernetes deployments, within agile Scrum teams.",
     "experienceTitle": "Professional Experience",
     "items": [
@@ -526,8 +524,7 @@
     "role": "Full Stack Developer",
     "tagline": "I build robust, scalable software — from Spring microservices and Kubernetes pipelines to polished React interfaces.",
     "ctaCv": "View my resume",
-    "ctaContact": "Get in touch",
-    "scroll": "Scroll"
+    "ctaContact": "Get in touch"
   },
   "home": {
     "statYears": "Years of experience",
@@ -541,8 +538,7 @@
     "projectsTitle": "Selected work",
     "projectsSub": "Side projects, games and tools",
     "viewCv": "Full resume",
-    "viewPortfolio": "All projects",
-    "present": "Present"
+    "viewPortfolio": "All projects"
   },
   "nav": {
     "menu": "Menu"
@@ -551,5 +547,70 @@
     "title": "Page not found",
     "text": "The page you're looking for doesn't exist or has been moved.",
     "home": "Back to home"
+  },
+  "admin": {
+    "login": {
+      "title": "Sign in",
+      "registerTitle": "Create account",
+      "submit": "Sign in",
+      "register": "Register",
+      "processing": "Processing…",
+      "email": "Email address",
+      "password": "Password",
+      "noAccount": "No account? Register here",
+      "haveAccount": "Already registered? Sign in",
+      "signupDisabled": "Registration is disabled.",
+      "signupSuccess": "Registration successful. You can now sign in.",
+      "authError": "Authentication error"
+    },
+    "loading": "Loading…",
+    "header": {
+      "title": "Control panel",
+      "user": "User",
+      "role": "Role",
+      "viewAs": "View as",
+      "viewAsReal": "Admin (real)",
+      "signOut": "Sign out"
+    },
+    "limited": {
+      "title": "Limited access",
+      "text": "Your current role ({{role}}) has no permission to view the admin panel. Ask an administrator to upgrade your account."
+    },
+    "noModules": "There are no modules available for this role yet.",
+    "roles": {
+      "admin": "Admin",
+      "support": "Support",
+      "editor": "Editor",
+      "user": "User"
+    },
+    "messages": {
+      "title": "Messages",
+      "search": "Search by name, email or text",
+      "empty": "No messages yet.",
+      "noResults": "No messages match your search.",
+      "reply": "Reply",
+      "delete": "Delete",
+      "loadError": "Messages could not be loaded. Check your connection and your permissions.",
+      "deleteError": "The message could not be deleted.",
+      "deleted": "Message deleted.",
+      "confirmTitle": "Delete message",
+      "confirmText": "This message from {{name}} will be permanently deleted. This cannot be undone.",
+      "cancel": "Cancel",
+      "confirm": "Delete",
+      "replySubject": "Re: Portfolio contact",
+      "replyBody": "Hi {{name}},\n\nThank you for your message.\n\n"
+    },
+    "users": {
+      "title": "User management",
+      "subtitle": "Manage the roles of registered users.",
+      "email": "Email",
+      "role": "Role",
+      "created": "Registered",
+      "loadError": "Users could not be loaded.",
+      "updateError": "The role could not be updated.",
+      "updated": "Role updated.",
+      "you": "you",
+      "empty": "No users found."
+    }
   }
 }

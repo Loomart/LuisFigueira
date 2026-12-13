@@ -8,28 +8,24 @@ export const projects = [
     title: 'Defragg',
     image: defraggImg,
     descriptionKey: 'projects.defragg.description',
-    tech: ['Unity', 'C#'],
-    link: '#'
+    tech: ['Unity', 'C#']
   },
   {
     title: 'Gxup Site',
     image: gxupWebsiteImg,
     descriptionKey: 'projects.gxupsite.description',
-    tech: ['HTML', 'CSS', 'JavaScript'],
-    link: '#'
+    tech: ['HTML', 'CSS', 'JavaScript']
   },
   {
     title: 'Gxup Vr',
     image: gxupVrImg,
     descriptionKey: 'projects.gxupvr.description',
-    tech: ['Unity', 'C#', '3D'],
-    link: '#'
+    tech: ['Unity', 'C#', '3D']
   },
   {
     title: 'Ncc Soc Gest',
     image: nccSocGest,
     descriptionKey: 'projects.nccsocgest.description',
-    tech: ['Visual Basic'],
-    link: '#'
+    tech: ['Visual Basic']
   }
 ];
