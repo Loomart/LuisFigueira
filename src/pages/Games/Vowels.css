@@ -1,0 +1,41 @@
+.vow { display: flex; flex-direction: column; align-items: center; gap: 1rem; text-align: center; }
+.vow-stars { display: flex; gap: 0.35rem; font-size: 1.6rem; }
+.vow-stars span { filter: grayscale(1); opacity: 0.35; transition: all 0.3s ease; }
+.vow-stars span.on { filter: none; opacity: 1; transform: scale(1.15); }
+
+.vow-round-btn {
+  width: 4rem; height: 4rem; font-size: 2rem;
+  border-radius: 50%;
+  background: var(--card-bg);
+  border: 2px solid var(--border-color);
+  cursor: pointer;
+}
+.vow-round-btn:hover, .vow-round-btn:focus-visible { border-color: var(--primary-color); }
+.vow-trophy { font-size: 6rem; }
+
+.vow-picture { font-size: 6.5rem; line-height: 1.1; }
+.vow-word { font-size: 2rem; font-weight: 600; min-height: 2.6rem; }
+.vow-first { font-size: 2.6rem; }
+
+.vow-options { display: flex; gap: 0.7rem; justify-content: center; flex-wrap: wrap; }
+.vow-option {
+  width: 4.2rem; height: 4.2rem;
+  font: inherit; font-size: 2.3rem; font-weight: 800; color: #fff;
+  background: var(--dot);
+  border: 4px solid rgba(255, 255, 255, 0.6);
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 4px 10px var(--shadow-color);
+}
+.vow-option:hover:not(:disabled), .vow-option:focus-visible { transform: scale(1.08); }
+.vow-right { border-color: #2ecc71; box-shadow: 0 0 0 6px rgba(46, 204, 113, 0.5); transform: scale(1.15); }
+.vow-faded { opacity: 0.25; cursor: default; }
+.vow-hint { animation: vow-pulse 0.9s infinite; }
+.vow-shake { animation: vow-shake 0.4s; }
+.vow-celebrate { font-size: 3rem; min-height: 3.5rem; }
+
+@keyframes vow-pulse { 50% { transform: scale(1.12); } }
+@keyframes vow-shake { 25% { transform: translateX(-8px); } 75% { transform: translateX(8px); } }
+@media (prefers-reduced-motion: reduce) {
+  .vow-hint, .vow-shake { animation: none; }
+}

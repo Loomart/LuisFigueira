@@ -347,6 +347,18 @@
           "word": "árvore"
         },
         {
+          "emoji": "💍",
+          "word": "anel"
+        },
+        {
+          "emoji": "🕷️",
+          "word": "aranha"
+        },
+        {
+          "emoji": "⚓",
+          "word": "âncora"
+        },
+        {
           "emoji": "🐘",
           "word": "elefante"
         },
@@ -357,6 +369,18 @@
         {
           "emoji": "⭐",
           "word": "estrela"
+        },
+        {
+          "emoji": "🪥",
+          "word": "escova"
+        },
+        {
+          "emoji": "🪞",
+          "word": "espelho"
+        },
+        {
+          "emoji": "🛡️",
+          "word": "escudo"
         },
         {
           "emoji": "🏝️",
@@ -371,6 +395,18 @@
           "word": "ímã"
         },
         {
+          "emoji": "🦎",
+          "word": "iguana"
+        },
+        {
+          "emoji": "🐛",
+          "word": "inseto"
+        },
+        {
+          "emoji": "🥛",
+          "word": "iogurte"
+        },
+        {
           "emoji": "🥚",
           "word": "ovo"
         },
@@ -383,6 +419,18 @@
           "word": "ovelha"
         },
         {
+          "emoji": "👂",
+          "word": "orelha"
+        },
+        {
+          "emoji": "🦪",
+          "word": "ostra"
+        },
+        {
+          "emoji": "🚌",
+          "word": "ônibus"
+        },
+        {
           "emoji": "🍇",
           "word": "uvas"
         },
@@ -393,6 +441,18 @@
         {
           "emoji": "🐻",
           "word": "urso"
+        },
+        {
+          "emoji": "🥋",
+          "word": "uniforme"
+        },
+        {
+          "emoji": "🌌",
+          "word": "universo"
+        },
+        {
+          "emoji": "💅",
+          "word": "unha"
         }
       ]
     }

@@ -12,4 +12,5 @@ export const games = [
   { id: 'shapeSorter', emoji: '🔷', component: lazy(() => import('../pages/Games/ShapeSorter')) },
   { id: 'numbers', emoji: '🔢', component: lazy(() => import('../pages/Games/Numbers')) },
   { id: 'chores', emoji: '🧹', component: lazy(() => import('../pages/Games/Chores')) },
+  { id: 'vowels', emoji: '🔤', component: lazy(() => import('../pages/Games/Vowels')) },
 ];

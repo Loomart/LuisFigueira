@@ -347,6 +347,18 @@
           "word": "airplane"
         },
         {
+          "emoji": "🐊",
+          "word": "alligator"
+        },
+        {
+          "emoji": "🧑‍🚀",
+          "word": "astronaut"
+        },
+        {
+          "emoji": "⚓",
+          "word": "anchor"
+        },
+        {
           "emoji": "🐘",
           "word": "elephant"
         },
@@ -357,6 +369,18 @@
         {
           "emoji": "✉️",
           "word": "envelope"
+        },
+        {
+          "emoji": "🦅",
+          "word": "eagle"
+        },
+        {
+          "emoji": "🧝",
+          "word": "elf"
+        },
+        {
+          "emoji": "🍆",
+          "word": "eggplant"
         },
         {
           "emoji": "🧊",
@@ -371,6 +395,18 @@
           "word": "ice cream"
         },
         {
+          "emoji": "🦎",
+          "word": "iguana"
+        },
+        {
+          "emoji": "🖋️",
+          "word": "ink"
+        },
+        {
+          "emoji": "🏝️",
+          "word": "island"
+        },
+        {
           "emoji": "🍊",
           "word": "orange"
         },
@@ -383,6 +419,18 @@
           "word": "owl"
         },
         {
+          "emoji": "🦦",
+          "word": "otter"
+        },
+        {
+          "emoji": "🫒",
+          "word": "olive"
+        },
+        {
+          "emoji": "🧅",
+          "word": "onion"
+        },
+        {
           "emoji": "☂️",
           "word": "umbrella"
         },
@@ -393,6 +441,18 @@
         {
           "emoji": "⬆️",
           "word": "up"
+        },
+        {
+          "emoji": "🎸",
+          "word": "ukulele"
+        },
+        {
+          "emoji": "🥋",
+          "word": "uniform"
+        },
+        {
+          "emoji": "🛸",
+          "word": "UFO"
         }
       ]
     }
