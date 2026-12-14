@@ -297,6 +297,10 @@
       "whatIsIt": {
         "title": "¿Qué es?",
         "description": "Mira la imagen, espera la cuenta atrás y comprueba la respuesta con un adulto."
+      },
+      "polarGangsters": {
+        "title": "Polar Gangsters",
+        "description": "¡Mueve tu pingüino para atrapar monedas y esquivar las sierras!"
       }
     },
     "ticTacToe": {
@@ -625,6 +629,26 @@
         }
       },
       "skip": "Saltar la espera"
+    },
+    "polarGangsters": {
+      "pick": "Elige tu pingüino",
+      "hint": "Toca un carril o usa las flechas para moverte. ¡Atrapa monedas y esquiva las sierras!",
+      "win": "¡Has ganado!",
+      "lose": "¡Buen intento!",
+      "again": "Jugar otra vez",
+      "left": "Mover a la izquierda",
+      "right": "Mover a la derecha",
+      "lane": "Carril {{n}}",
+      "lives_one": "Te queda {{count}} vida",
+      "lives_other": "Te quedan {{count}} vidas",
+      "heroes": {
+        "p1": "Rookie",
+        "p2": "Wacko Afro",
+        "p3": "Mr. Maviosso",
+        "p4": "Stryker Fist",
+        "p5": "Genius Lee",
+        "p6": "Lady Beachy"
+      }
     }
   },
   "projects": {
@@ -776,6 +800,11 @@
         },
         "vowels": {
           "rounds": "Rondas por partida"
+        },
+        "polarGangsters": {
+          "goal": "Monedas para ganar",
+          "lives": "Vidas",
+          "speed": "Velocidad de caída"
         }
       },
       "pick": "Elige un juego"

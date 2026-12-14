@@ -15,4 +15,5 @@ export const games = [
   { id: 'whatIsIt', emoji: '❓', component: lazy(() => import('../pages/Games/WhatIsIt')) },
   { id: 'chores', emoji: '🧹', component: lazy(() => import('../pages/Games/Chores')) },
   { id: 'vowels', emoji: '🔤', component: lazy(() => import('../pages/Games/Vowels')) },
+  { id: 'polarGangsters', emoji: '🐧', component: lazy(() => import('../pages/Games/PolarGangsters')) },
 ];

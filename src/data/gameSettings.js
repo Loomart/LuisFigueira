@@ -31,6 +31,11 @@ export const GAME_SETTINGS = {
     rounds: { default: 5, min: 1, max: 20, step: 1 },
     options: { default: 3, min: 2, max: 5, step: 1 },
   },
+  polarGangsters: {
+    goal: { default: 15, min: 5, max: 50, step: 5 },
+    lives: { default: 3, min: 1, max: 5, step: 1 },
+    speed: { default: 32, min: 15, max: 70, step: 1, unit: '%/s' },
+  },
   vowels: {
     rounds: { default: 5, min: 1, max: 20, step: 1 },
   },
