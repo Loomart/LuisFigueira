@@ -301,6 +301,10 @@
       "polarGangsters": {
         "title": "Polar Gangsters",
         "description": "¡Mueve tu pingüino para atrapar monedas y esquivar las sierras!"
+      },
+      "polarGangstersAdventure": {
+        "title": "Polar Gangsters: Aventura",
+        "description": "¡Corre y salta por el hielo! Pisa a los osos, esquiva sierras y balas de cañón, encuentra la llave y abre el cofre."
       }
     },
     "ticTacToe": {
@@ -649,6 +653,18 @@
         "p5": "Genius Lee",
         "p6": "Lady Beachy"
       }
+    },
+    "polarGangstersAdventure": {
+      "pick": "Elige tu pingüino",
+      "controls": "Flechas o A/D para moverte, Espacio o W para saltar. ¡Pisa a los osos, esquiva sierras y balas, coge la llave y abre el cofre!",
+      "level": "Nivel {{n}}",
+      "needKey": "¡Primero busca la llave!",
+      "orbShield": "¡Escudo!",
+      "orbHeal": "¡+1 vida!",
+      "orbDouble": "¡Doble salto!",
+      "win": "¡Has superado todos los niveles!",
+      "lose": "Fin del juego",
+      "again": "Jugar otra vez"
     }
   },
   "projects": {
@@ -805,6 +821,11 @@
           "goal": "Monedas para ganar",
           "lives": "Vidas",
           "speed": "Velocidad de caída"
+        },
+        "polarGangstersAdventure": {
+          "lives": "Vidas",
+          "jumpPower": "Fuerza de salto",
+          "enemySpeed": "Velocidad de los enemigos"
         }
       },
       "pick": "Elige un juego"

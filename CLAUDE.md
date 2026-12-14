@@ -33,3 +33,4 @@ Deployment: GitHub Pages via `.github/workflows/deploy.yml` (Node 20, `npm ci`, 
 - `npm run lint` is clean; keep it that way.
 - `server.js` and `api/` no longer exist. Don't reintroduce `express`, `cors`, `dotenv` or `create-react-app`; they were removed to clear `npm audit` findings.
 - Comments and UI strings mix Spanish and English.
+- **Polar Gangsters: Adventure** (Phaser, `src/games/polarGangsters/`): read `src/games/polarGangsters/GAME.md` before touching it, and update that file (including its changelog) with every change to the game.

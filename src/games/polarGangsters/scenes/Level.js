@@ -1,0 +1,354 @@
+import Phaser from 'phaser';
+import { LEVELS, TILE, ROWS } from '../levels';
+import { FONT } from './Menu';
+
+const RUN = 210;
+const COYOTE_MS = 110;
+const fit = (obj, h) => obj.setScale(h / obj.height);
+
+export default class Level extends Phaser.Scene {
+  constructor() { super('Level'); }
+
+  init(data) { this.d = { level: 0, coins: 0, lives: 3, ...data }; }
+
+  create() {
+    this.settings = this.registry.get('settings');
+    this.tx = this.registry.get('tx');
+    this.reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    this.rows = LEVELS[this.d.level].rows;
+    this.coins = this.d.coins;
+    this.lives = this.d.lives;
+    this.maxLives = Math.max(this.settings.lives, this.lives);
+    this.hasKey = false;
+    this.shield = false;
+    this.canDouble = false;
+    this.usedDouble = false;
+    this.finished = false;
+    this.invulUntil = 0;
+    this.stunUntil = 0;
+    this.lastGround = 0;
+    this.hintAt = 0;
+    this.touch = { left: false, right: false, jump: false };
+    this.prevJump = false;
+    this.bears = [];
+
+    const W = this.rows[0].length * TILE;
+    const H = ROWS * TILE;
+    this.worldW = W;
+
+    this.buildBackground(W, H);
+    this.physics.world.setBounds(0, -200, W, H + 600);
+    this.physics.world.setBoundsCollision(true, true, false, false);
+
+    this.ground = this.physics.add.staticGroup();
+    this.coinsGrp = this.physics.add.staticGroup();
+    this.orbs = this.physics.add.staticGroup();
+    this.keys = this.physics.add.staticGroup();
+    this.chests = this.physics.add.staticGroup();
+    this.hazards = this.physics.add.group({ allowGravity: false, immovable: true });
+    this.balls = this.physics.add.group({ allowGravity: false });
+    this.enemies = this.physics.add.group();
+    this.cannons = [];
+
+    this.buildMap();
+    this.buildPlayer();
+    this.buildHud();
+    this.buildTouch();
+
+    this.physics.add.collider(this.player, this.ground);
+    this.physics.add.collider(this.enemies, this.ground);
+    this.physics.add.collider(this.balls, this.ground, (ball) => ball.destroy());
+    this.physics.add.overlap(this.player, this.coinsGrp, (_, c) => this.pickCoin(c));
+    this.physics.add.overlap(this.player, this.orbs, (_, o) => this.pickOrb(o));
+    this.physics.add.overlap(this.player, this.keys, (_, k) => this.pickKey(k));
+    this.physics.add.overlap(this.player, this.chests, (_, c) => this.touchChest(c));
+    this.physics.add.overlap(this.player, this.hazards, (p, h) => this.hurt(Math.sign(p.x - h.x)));
+    this.physics.add.overlap(this.player, this.balls, (p, b) => { b.destroy(); this.hurt(1); });
+    this.physics.add.overlap(this.player, this.enemies, (p, e) => this.touchBear(p, e));
+
+    const cam = this.cameras.main;
+    cam.setBounds(0, 0, W, H);
+    cam.startFollow(this.player, true, 0.12, 0.12);
+
+    this.cursors = this.input.keyboard.createCursorKeys();
+    this.keysWasd = this.input.keyboard.addKeys('W,A,D,SPACE');
+    this.input.addPointer(2);
+
+    this.title(this.tx.level.replace('{{n}}', this.d.level + 1));
+    this.events.once('shutdown', () => this.time.removeAllEvents());
+  }
+
+  // ---------- construcción ----------
+  buildBackground(W, H) {
+    this.add.image(0, 0, 'bg').setOrigin(0).setScrollFactor(0).setDepth(-30);
+    this.hills = this.add.tileSprite(0, H, this.scale.width, 180, 'hills').setOrigin(0, 1).setScrollFactor(0).setDepth(-20);
+    if (this.reduced) return;
+    for (let i = 0; i < 30; i += 1) {
+      const f = this.add.image(Math.random() * this.scale.width, 0, 'flake').setScrollFactor(0).setDepth(-10).setAlpha(0.5 + Math.random() * 0.5);
+      this.tweens.add({ targets: f, y: H + 10, x: f.x + (Math.random() * 60 - 30), duration: 4000 + Math.random() * 5000, delay: Math.random() * 4000, repeat: -1 });
+    }
+  }
+
+  buildMap() {
+    this.spawn = { x: TILE * 2, y: TILE * 8 };
+    const solid = (c, r) => this.rows[r]?.[c] === '#';
+    this.solid = solid;
+    this.rows.forEach((row, r) => {
+      [...row].forEach((ch, c) => {
+        const x = c * TILE + TILE / 2;
+        const bottom = (r + 1) * TILE;
+        const y = r * TILE + TILE / 2;
+        switch (ch) {
+          case '#': this.ground.create(x, y, 'tile'); break;
+          case 'P': this.spawn = { x, y: bottom - 26 }; break;
+          case 'c': {
+            const s = fit(this.coinsGrp.create(x, y, 'coin'), 22).refreshBody();
+            this.tweens.add({ targets: s, scaleX: s.scaleX * 0.75, yoyo: true, repeat: -1, duration: 500 + (c % 5) * 60 });
+            break;
+          }
+          case 'r': case 'g': case 'b': {
+            const s = this.orbs.create(x, y, { r: 'orbR', g: 'orbG', b: 'orbB' }[ch]);
+            fit(s, 26).refreshBody().setData('kind', ch);
+            break;
+          }
+          case 'K': fit(this.keys.create(x, y, 'key'), 32).refreshBody(); break;
+          case 'X': {
+            const s = fit(this.chests.create(x, bottom - 28, 'chest'), 56);
+            s.refreshBody();
+            this.chest = s;
+            break;
+          }
+          case 'S': case 'W': this.addSaw(x, bottom - 18, ch === 'W'); break;
+          case 'B': this.addBear(x, bottom - 26); break;
+          case 'C': this.addCannon(x, bottom - 21); break;
+          default: break;
+        }
+      });
+    });
+  }
+
+  addSaw(x, y, slides) {
+    const saw = this.hazards.create(x, y, Math.random() < 0.5 ? 'saw1' : 'saw2');
+    fit(saw, 36);
+    saw.body.setCircle(saw.width * 0.4, saw.width * 0.1, saw.height * 0.1);
+    this.sawsSpin = true;
+    if (slides) this.tweens.add({ targets: saw, x: x + 80, duration: 1400, yoyo: true, repeat: -1, ease: 'Sine.easeInOut' });
+  }
+
+  addBear(x, y) {
+    const key = ['b1', 'b2', 'b3', 'b4', 'b5', 'b6'][Math.floor(Math.random() * 6)];
+    const bear = this.enemies.create(x, y, key);
+    fit(bear, 48);
+    bear.body.setSize(bear.width * 0.6, bear.height * 0.85);
+    bear.body.setOffset(bear.width * 0.2, bear.height * 0.12);
+    bear.dir = -1;
+    bear.setVelocityX(-this.settings.enemySpeed);
+    this.bears.push(bear);
+  }
+
+  addCannon(x, y) {
+    const cannon = fit(this.add.image(x, y, 'cannon'), 40);
+    this.cannons.push(cannon);
+    this.time.addEvent({
+      delay: 2600, startAt: Math.random() * 2000, loop: true,
+      callback: () => this.fire(cannon),
+    });
+  }
+
+  fire(cannon) {
+    if (this.finished || !this.player) return;
+    const dx = cannon.x - this.player.x;
+    if (dx < -20 || dx > 520) return;
+    const ball = this.balls.create(cannon.x - 28, cannon.y - 2, 'cannonball');
+    ball.setFlipX(true);
+    ball.setScale(36 / ball.width);
+    ball.body.setSize(ball.width * 0.5, ball.height * 0.6);
+    ball.setVelocityX(-this.settings.enemySpeed * 4);
+    this.time.delayedCall(4500, () => ball.active && ball.destroy());
+  }
+
+  buildPlayer() {
+    this.player = this.physics.add.sprite(this.spawn.x, this.spawn.y, this.d.hero).setDepth(5);
+    fit(this.player, 46);
+    this.player.body.setSize(this.player.width * 0.6, this.player.height * 0.82);
+    this.player.body.setOffset(this.player.width * 0.2, this.player.height * 0.16);
+    this.player.setCollideWorldBounds(true);
+    this.shieldFx = this.add.circle(0, 0, 30, 0x4fd8ff, 0.3).setStrokeStyle(3, 0xffffff, 0.8).setVisible(false).setDepth(6);
+  }
+
+  buildHud() {
+    const fix = (o) => o.setScrollFactor(0).setDepth(100);
+    fix(this.add.rectangle(8, 8, 150, 34, 0x0d3b56, 0.7).setOrigin(0));
+    const coinIcon = fix(this.add.image(26, 25, 'coin'));
+    fit(coinIcon, 22);
+    this.coinText = fix(this.add.text(44, 25, '', { ...FONT, fontSize: '18px', color: '#ffd84a' }).setOrigin(0, 0.5));
+    this.heartText = fix(this.add.text(this.scale.width - 12, 8, '', { ...FONT, fontSize: '26px', color: '#ff3b5c', stroke: '#0d3b56', strokeThickness: 4 }).setOrigin(1, 0));
+    this.keyIcon = fix(this.add.image(130, 25, 'key')).setVisible(false);
+    fit(this.keyIcon, 24);
+    this.refreshHud();
+  }
+
+  refreshHud() {
+    this.coinText.setText(String(this.coins));
+    this.heartText.setText('♥'.repeat(Math.max(0, this.lives)));
+  }
+
+  buildTouch() {
+    if (!this.sys.game.device.input.touch) return;
+    const H = this.scale.height;
+    const mk = (x, label, flag) => {
+      const c = this.add.circle(x, H - 52, 38, 0xffffff, 0.28).setStrokeStyle(3, 0xffffff, 0.6)
+        .setScrollFactor(0).setDepth(200).setInteractive();
+      this.add.text(x, H - 52, label, { ...FONT, fontSize: '30px', color: '#fff' }).setOrigin(0.5).setScrollFactor(0).setDepth(201);
+      const set = (v) => () => { this.touch[flag] = v; };
+      c.on('pointerdown', set(true)); c.on('pointerup', set(false)); c.on('pointerout', set(false));
+    };
+    mk(56, '◀', 'left'); mk(146, '▶', 'right'); mk(this.scale.width - 60, '▲', 'jump');
+  }
+
+  // ---------- efectos / mensajes ----------
+  title(text) {
+    const t = this.add.text(this.scale.width / 2, 60, text, { ...FONT, fontSize: '30px', color: '#fff', stroke: '#0d3b56', strokeThickness: 6 })
+      .setOrigin(0.5).setScrollFactor(0).setDepth(150);
+    this.tweens.add({ targets: t, alpha: 0, delay: 1200, duration: 600, onComplete: () => t.destroy() });
+  }
+
+  popup(x, y, text, color = '#fff') {
+    const t = this.add.text(x, y, text, { ...FONT, fontSize: '16px', color, stroke: '#0d3b56', strokeThickness: 4 }).setOrigin(0.5).setDepth(50);
+    this.tweens.add({ targets: t, y: y - 34, alpha: 0, duration: 800, onComplete: () => t.destroy() });
+  }
+
+  // ---------- interacción ----------
+  pickCoin(c) { c.destroy(); this.coins += 1; this.refreshHud(); }
+
+  pickOrb(o) {
+    const kind = o.getData('kind');
+    const { x, y } = o;
+    o.destroy();
+    this.coins += 3;
+    if (kind === 'r') { this.shield = true; this.popup(x, y, this.tx.orbShield, '#ff9fb2'); }
+    if (kind === 'g') { this.lives = Math.min(this.maxLives, this.lives + 1); this.popup(x, y, this.tx.orbHeal, '#9dffb0'); }
+    if (kind === 'b') { this.canDouble = true; this.popup(x, y, this.tx.orbDouble, '#9fe7ff'); }
+    this.refreshHud();
+  }
+
+  pickKey(k) { k.destroy(); this.hasKey = true; this.keyIcon.setVisible(true); this.popup(this.player.x, this.player.y - 30, '🔑'); }
+
+  touchChest(chest) {
+    if (this.finished) return;
+    if (!this.hasKey) {
+      if (this.time.now > this.hintAt) {
+        this.hintAt = this.time.now + 1800;
+        this.popup(chest.x, chest.y - 50, this.tx.needKey, '#ffd84a');
+      }
+      return;
+    }
+    this.finished = true;
+    chest.setTexture('chestOpen');
+    fit(chest, 62);
+    this.player.setVelocityX(0);
+    for (let i = 0; i < 8; i += 1) {
+      const c = this.add.image(chest.x, chest.y - 10, 'coin').setDepth(40);
+      fit(c, 18);
+      this.tweens.add({ targets: c, x: chest.x + (i - 3.5) * 22, y: chest.y - 70 - (i % 3) * 14, alpha: 0, duration: 800, ease: 'Cubic.easeOut' });
+    }
+    this.coins += 10;
+    this.refreshHud();
+    this.time.delayedCall(1100, () => {
+      const next = this.d.level + 1;
+      if (next >= LEVELS.length) this.scene.start('End', { win: true, hero: this.d.hero, coins: this.coins });
+      else this.scene.start('Level', { level: next, hero: this.d.hero, coins: this.coins, lives: this.lives });
+    });
+  }
+
+  touchBear(p, bear) {
+    if (!bear.active || this.finished) return;
+    const stomp = p.body.velocity.y > 40 && p.body.bottom - bear.body.top < 22;
+    if (stomp) {
+      bear.disableBody(true, false);
+      this.bears = this.bears.filter((b) => b !== bear);
+      this.tweens.add({ targets: bear, scaleY: 0, alpha: 0, duration: 220, onComplete: () => bear.destroy() });
+      p.setVelocityY(-340);
+      this.coins += 2;
+      this.refreshHud();
+      this.popup(bear.x, bear.y - 20, '+2', '#ffd84a');
+    } else {
+      this.hurt(Math.sign(p.x - bear.x) || 1);
+    }
+  }
+
+  hurt(dir = 0, force = false) {
+    const now = this.time.now;
+    if (this.finished || now < this.invulUntil) return;
+    if (this.shield && !force) {
+      this.shield = false;
+      this.invulUntil = now + 700;
+      return;
+    }
+    this.lives -= 1;
+    this.refreshHud();
+    if (!this.reduced) this.cameras.main.shake(140, 0.006);
+    if (this.lives <= 0) {
+      this.finished = true;
+      this.player.setTint(0xff6666).setVelocity(0, -200);
+      this.time.delayedCall(700, () => this.scene.start('End', { win: false, hero: this.d.hero, coins: this.coins }));
+      return;
+    }
+    this.invulUntil = now + 1400;
+    this.stunUntil = now + 250;
+    this.player.setVelocity(dir * 190, -270);
+    this.tweens.add({ targets: this.player, alpha: 0.3, yoyo: true, repeat: 5, duration: 110, onComplete: () => this.player.setAlpha(1) });
+  }
+
+  // ---------- bucle ----------
+  update(time, delta) {
+    if (this.hills) this.hills.tilePositionX = this.cameras.main.scrollX * 0.3;
+    if (this.finished) return;
+    const p = this.player;
+    const body = p.body;
+
+    // Caída al vacío
+    if (p.y > ROWS * TILE + 60) {
+      this.hurt(0, true);
+      if (!this.finished) { p.setPosition(this.spawn.x, this.spawn.y); p.setVelocity(0, 0); }
+      return;
+    }
+
+    // Movimiento
+    const left = this.cursors.left.isDown || this.keysWasd.A.isDown || this.touch.left;
+    const right = this.cursors.right.isDown || this.keysWasd.D.isDown || this.touch.right;
+    if (time >= this.stunUntil) {
+      p.setVelocityX(left === right ? 0 : (left ? -RUN : RUN));
+      if (left !== right) p.setFlipX(left);
+    }
+
+    const onGround = body.blocked.down;
+    if (onGround) { this.lastGround = time; this.usedDouble = false; }
+    const jumpHeld = this.cursors.up.isDown || this.cursors.space.isDown || this.keysWasd.W.isDown || this.keysWasd.SPACE.isDown || this.touch.jump;
+    const jumpPressed = jumpHeld && !this.prevJump;
+    this.prevJump = jumpHeld;
+    if (jumpPressed) {
+      if (time - this.lastGround < COYOTE_MS) { p.setVelocityY(-this.settings.jumpPower); this.lastGround = -1e6; }
+      else if (this.canDouble && !this.usedDouble) { p.setVelocityY(-this.settings.jumpPower * 0.9); this.usedDouble = true; }
+    }
+    if (!jumpHeld && body.velocity.y < -220) p.setVelocityY(-220); // salto corto al soltar
+
+    // Escudo pegado al pingüino
+    this.shieldFx.setVisible(this.shield).setPosition(p.x, p.y);
+
+    // Sierras girando
+    this.hazards.getChildren().forEach((s) => { s.angle += 0.4 * delta; });
+
+    // Osos: dan la vuelta ante paredes y bordes
+    this.bears.forEach((b) => {
+      if (!b.active) return;
+      const ahead = Math.floor((b.x + b.dir * (b.displayWidth / 2 + 4)) / TILE);
+      const below = Math.floor((b.body.bottom + 4) / TILE);
+      if (b.body.blocked.left || b.body.blocked.right || (b.body.blocked.down && !this.solid(ahead, below))) {
+        b.dir *= -1;
+      }
+      b.setVelocityX(b.dir * this.settings.enemySpeed);
+      b.setFlipX(b.dir > 0);
+    });
+  }
+}
