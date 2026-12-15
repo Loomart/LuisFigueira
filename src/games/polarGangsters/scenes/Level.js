@@ -621,20 +621,9 @@ export default class Level extends Phaser.Scene {
     const big = window.matchMedia?.('(pointer: coarse)').matches;
     const x = this.scale.width - (big ? 30 : 26);
     const y = big ? 72 : 66;
-    const fix = (o) => o.setScrollFactor(0).setDepth(150);
-    const btn = fix(this.add.circle(x, y, big ? 22 : 16, 0x0d3b56, 0.7)).setStrokeStyle(2, 0xe8fff4, 0.6).setInteractive({ useHandCursor: true });
-    const note = fix(this.add.text(x, y, '♪', { ...FONT, fontSize: '20px', color: '#fff' }).setOrigin(0.5));
-    const strike = fix(this.add.rectangle(x, y, 26, 3, 0xd6294f)).setAngle(-45);
-    const prefs = this.registry.get('prefs');
-    const paint = () => { strike.setVisible(prefs.get('musicMuted')); note.setAlpha(prefs.get('musicMuted') ? 0.5 : 1); };
-    paint();
-    btn.on('pointerup', () => { // ♪ silencia SOLO la música
-      prefs.set('musicMuted', !prefs.get('musicMuted'));
-      if (!prefs.get('musicMuted')) music.start('game');
-      paint();
-    });
-    openSettingsButton(this, x, y + (big ? 52 : 42), big ? 22 : 16, 'Level', true);
-    this.buildHomeButton(x, y + (big ? 104 : 84), big ? 22 : 16);
+    // El silencio de la música está en Ajustes (☰), así que aquí solo van ajustes e inicio.
+    openSettingsButton(this, x, y, big ? 22 : 16, 'Level', true);
+    this.buildHomeButton(x, y + (big ? 52 : 42), big ? 22 : 16);
   }
 
   /** Efecto de sonido (síntesis en sfx.js). */
