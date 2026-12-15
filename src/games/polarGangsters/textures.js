@@ -34,6 +34,16 @@ export const makeTextures = (scene, tile, viewW, viewH) => {
     });
   });
 
+  // Cronómetro del HUD (la hoja no trae reloj): mismo estilo que la llave y las monedas (dorado con sombra).
+  canvasTexture(scene, 'hudClock', 64, 64, (ctx) => {
+    ctx.fillStyle = '#e0a21a'; ctx.beginPath(); ctx.arc(32, 36, 25, 0, Math.PI * 2); ctx.fill(); // sombra
+    ctx.fillStyle = '#ffd84a'; ctx.beginPath(); ctx.arc(32, 34, 25, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#fff6d2'; ctx.beginPath(); ctx.arc(32, 34, 18, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#ffd84a'; ctx.fillRect(27, 4, 10, 7); ctx.fillRect(24, 2, 16, 4); // botón superior
+    ctx.strokeStyle = '#0b2f4b'; ctx.lineWidth = 4; ctx.lineCap = 'round';
+    ctx.beginPath(); ctx.moveTo(32, 34); ctx.lineTo(32, 22); ctx.moveTo(32, 34); ctx.lineTo(41, 39); ctx.stroke();
+  });
+
   canvasTexture(scene, 'flake', 8, 8, (ctx) => {
     ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(4, 4, 3, 0, Math.PI * 2); ctx.fill();
   });

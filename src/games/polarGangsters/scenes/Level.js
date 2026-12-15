@@ -254,7 +254,7 @@ export default class Level extends Phaser.Scene {
     this.tweens.add({ targets: b, angle: 360, scale: 0, alpha: 0, duration: 900, onComplete: () => b.destroy() });
     this.coins += 20;
     this.hasKey = true; // el cofre ya se abre al tocarlo
-    this.keyIcon.setVisible(true);
+    this.keyPill.forEach((o) => o.setVisible(true));
     this.refreshHud();
     this.popup(b.x, b.y - 60, '+20', '#ffd84a');
     // El cofre cae del cielo.
@@ -345,24 +345,76 @@ export default class Level extends Phaser.Scene {
     this.shieldFx = this.add.circle(0, 0, 30, 0x4fd8ff, 0.3).setStrokeStyle(3, 0xffffff, 0.8).setVisible(false).setDepth(6);
   }
 
+  /** HUD con el estilo de «Infos» y «Life Bar» de la hoja: píldoras azules con borde marino, barra de vida con corazón. */
   buildHud() {
+    const W = this.scale.width;
     const fix = (o) => o.setScrollFactor(0).setDepth(100);
-    fix(this.add.rectangle(8, 8, 150, 34, 0x0d3b56, 0.7).setOrigin(0));
-    const coinIcon = fix(this.add.image(26, 25, 'coin'));
-    fit(coinIcon, 22);
-    this.coinText = fix(this.add.text(44, 25, '', { ...FONT, fontSize: '18px', color: '#ffd84a' }).setOrigin(0, 0.5));
-    this.heartText = fix(this.add.text(this.scale.width - 12, 8, '', { ...FONT, fontSize: '26px', color: '#ff3b5c', stroke: '#0d3b56', strokeThickness: 4 }).setOrigin(1, 0));
+    const NAVY = 0x0b2f4b;
+    const SHADE = 0x07243a;
+    const BLUE = 0x2f7aa8;
+    // Píldora: borde marino con sombra, interior azul y (opcional) separador entre el icono y el valor.
+    const pill = (x, y, w, h, divX) => {
+      const g = fix(this.add.graphics());
+      g.fillStyle(SHADE, 1).fillRoundedRect(x, y + 3, w, h, h / 2);
+      g.fillStyle(NAVY, 1).fillRoundedRect(x, y, w, h, h / 2);
+      g.fillStyle(BLUE, 1).fillRoundedRect(x + 4, y + 4, w - 8, h - 8, (h - 8) / 2);
+      if (divX) g.fillStyle(NAVY, 1).fillRect(x + divX, y + 8, 3, h - 16);
+      return g;
+    };
+    const num = (x, y, size = 22) => fix(this.add.text(x, y, '', { ...FONT, fontSize: `${size}px`, color: '#fff' })).setOrigin(0, 0.5);
+
+    // Monedas (arriba a la izquierda).
+    const PH = 38;
+    pill(8, 6, 132, PH, 46);
+    fit(fix(this.add.image(8 + 25, 6 + PH / 2, 'hudCoin')), 28);
+    this.coinText = num(8 + 58, 6 + PH / 2);
+
+    // Llave: aparece al cogerla.
+    this.keyPill = [pill(148, 6, 70, PH, 46), fit(fix(this.add.image(148 + 25, 6 + PH / 2, 'hudKey')), 26), num(148 + 56, 6 + PH / 2).setText('1')];
+    this.keyPill.forEach((o) => o.setVisible(false));
+
     // Temporizador (cuenta atrás) arriba en el centro.
-    fix(this.add.rectangle(this.scale.width / 2, 8, 96, 34, 0x0d3b56, 0.7).setOrigin(0.5, 0));
-    this.timeText = fix(this.add.text(this.scale.width / 2, 25, formatTime(this.remaining), { ...FONT, fontSize: '20px', color: '#fff' }).setOrigin(0.5));
-    this.keyIcon = fix(this.add.image(130, 25, 'key')).setVisible(false);
-    fit(this.keyIcon, 24);
+    pill(W / 2 - 72, 6, 144, PH, 46);
+    fit(fix(this.add.image(W / 2 - 72 + 25, 6 + PH / 2, 'hudClock')), 26);
+    this.timeText = fix(this.add.text(W / 2 - 72 + 46 + 47, 6 + PH / 2, formatTime(this.remaining), { ...FONT, fontSize: '21px', color: '#fff' })).setOrigin(0.5);
+
+    // Barra de vida (arriba a la derecha): pista marino/azul, relleno rojo con brillo y corazón con el número.
+    const BX = W - 196;
+    const BY = 17;
+    this.lifeBar = { x: BX + 22, y: BY, w: 162, h: 20 };
+    const g = fix(this.add.graphics());
+    g.fillStyle(SHADE, 1).fillRoundedRect(BX + 14, BY + 2, 176, 22, 11);
+    g.fillStyle(NAVY, 1).fillRoundedRect(BX + 14, BY - 1, 176, 22, 11);
+    g.fillStyle(BLUE, 1).fillRoundedRect(BX + 18, BY + 3, 168, 14, 7);
+    this.lifeFill = fix(this.add.graphics());
+    this.heart = fit(fix(this.add.image(BX + 14, BY + 10, 'hudHeart')), 40);
+    this.heartBase = this.heart.scaleX;
+    this.heartText = fix(this.add.text(BX + 14, BY + 11, '', { ...FONT, fontSize: '17px', color: '#fff' })).setOrigin(0.5);
+    this.shownLives = this.lives;
     this.refreshHud();
   }
 
   refreshHud() {
     this.coinText.setText(String(this.coins));
-    this.heartText.setText('♥'.repeat(Math.max(0, this.lives)));
+    const lives = Math.max(0, this.lives);
+    this.heartText.setText(String(lives));
+    // Relleno de la barra: proporcional a las vidas (mínimo 1 px de rojo si queda alguna).
+    const { x, y, w, h } = this.lifeBar;
+    const frac = Math.min(1, lives / this.maxLives);
+    const fw = Math.round((w - 8) * frac);
+    this.lifeFill.clear();
+    if (fw > 0) {
+      const fx = x + 0;
+      const fy = y + 4;
+      this.lifeFill.fillStyle(0xb51e42, 1).fillRoundedRect(fx, fy, fw + 4, h - 8, (h - 8) / 2);
+      this.lifeFill.fillStyle(0xe52d55, 1).fillRoundedRect(fx, fy, fw + 4, (h - 8) * 0.55, { tl: (h - 8) / 2, tr: (h - 8) / 2, bl: 0, br: 0 });
+      this.lifeFill.fillStyle(0xff7a95, 0.9).fillEllipse(fx + Math.max(8, fw - 4), fy + 3, 8, 3);
+    }
+    if (lives < this.shownLives && !this.reduced) { // el corazón late al perder vida
+      this.tweens.add({ targets: this.heart, scale: { from: this.heartBase * 1.3, to: this.heartBase }, duration: 260 });
+      this.tweens.add({ targets: this.heartText, scale: { from: 1.3, to: 1 }, duration: 260 });
+    }
+    this.shownLives = lives;
   }
 
   buildTouch() {
@@ -448,7 +500,7 @@ export default class Level extends Phaser.Scene {
     this.refreshHud();
   }
 
-  pickKey(k) { this.sfx('key'); k.destroy(); this.hasKey = true; this.keyIcon.setVisible(true); this.popup(this.player.x, this.player.y - 30, '🔑'); }
+  pickKey(k) { this.sfx('key'); k.destroy(); this.hasKey = true; this.keyPill.forEach((o) => o.setVisible(true)); this.popup(this.player.x, this.player.y - 30, '🔑'); }
 
   touchChest(chest) {
     if (this.finished) return;

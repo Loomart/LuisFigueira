@@ -117,7 +117,7 @@ La hoja trae cada personaje como **una sola imagen**, así que `rig.js` (`Pengui
 - **Sin archivos de audio**: se sintetiza con osciladores y ruido (marimba, bajo, acordes cortos y una batería sencilla: bombo, caja y hi-hat; filtro paso bajo, volumen maestro 0,5). Así no hay licencias ni cambios de CSP.
 - **Pistas** (`TRACKS` en `music.js`, 8 compases en bucle con un redoble al final): `menu` (132 bpm, C–Am–F–G, batería llena) y `game` (116 bpm, Am–F–C–G, más aventurera y con la batería más ligera para no cansar jugando). Para cambiar una melodía edita `bars` (`[paso 0-7, nota MIDI, duración]`); el ritmo, en `bpm`/`swing`/`drums`; el bajo y los acordes, en `schedule`. Para añadir una pista, nueva entrada en `TRACKS` y `music.start('nombre')`.
 - **Quién la controla**: `Menu` pide `start()` (= `'menu'`) y de nuevo tras el primer clic (política de autoplay); `Level` pide `start('game')` al crearse (si ya suena esa pista no hace nada, así no se corta al pasar de nivel; al cambiar de pista hay un fundido de ~1 s); `End` llama a `stop()` (fade-out de 0,4 s). **`Menu` no para la música al salir**: si lo hiciera, `stop()` podría llegar después del `start('game')` de `Level` y dejar el nivel sin música.
-- Botón ♪ para silenciar **solo la música**, arriba a la derecha en el menú y bajo los corazones en `Level`; el volumen y el silencio los gestiona `prefs.js` (ver Ajustes del jugador). Se pausa con la pestaña oculta.
+- Botón ♪ para silenciar **solo la música**, arriba a la derecha en el menú y bajo la barra de vida en `Level`; el volumen y el silencio los gestiona `prefs.js` (ver Ajustes del jugador). Se pausa con la pestaña oculta.
 - `index.js` mantiene `audio: { noAudio: true }`: **Phaser no gestiona audio**; todo el sonido pasa por `music.js` y `sfx.js`. Si algún día se añaden efectos con archivos, hay que quitar eso y revisar la CSP.
 
 ## Móvil / táctil
@@ -143,6 +143,13 @@ No confundir con los **ajustes del panel admin** (`settings`, más abajo): estos
 - **Código**: `prefs.js` (`createPrefs`) guarda el estado (`musicVol`, `musicMuted`, `sfxVol`, `sfxMuted`, `timeBase`), lo aplica a `music`/`sfx` (`setVolume`, `setMuted`) y lo guarda con `store.save`. Se crea en `Boot` y vive en `registry.get('prefs')`; cambia valores con `prefs.set(clave, valor)` (nunca llamando a `music.setMuted` directamente, o el estado se desincroniza). `openSettingsButton` (en `Menu.js`) es el botón reutilizable.
 - **Persistencia**: solo con consentimiento de cookies de **preferencias** (igual que el tema, ver `ConsentContext`): el wrapper pasa `prefsStore` a `createGame` y guarda en `localStorage` (`STORAGE_KEYS.GAME_PREFS`); sin consentimiento duran la sesión. Comprobado: se recuerdan tras recargar.
 - Textos (i18n): `settings`, `music`, `effects`, `timePerLevel`, `timeHint`, `done`, `seconds` en `games.polarGangstersAdventure.*`.
+
+## HUD (`buildHud` / `refreshHud` en `Level.js`)
+
+Estilo de «Infos» y «Life Bar» de la hoja. Las **píldoras** (borde marino `0x0b2f4b` con sombra, interior azul `0x2f7aa8`, separador) y la **barra de vida** se dibujan con `Graphics` para adaptarse al valor; los **iconos** son recortes de la hoja: `hudCoin` (pila de monedas), `hudKey` (llave) y `hudHeart` (corazón **sin el número**: se borró el dígito pintando encima el color del interior). El cronómetro `hudClock` se dibuja por código en `textures.js` (la hoja no trae reloj). Todo es `scrollFactor 0`, `depth 100`.
+- Arriba a la izquierda: píldora de **monedas** (`coinText`); a su derecha, la píldora de la **llave** (`keyPill`, oculta hasta cogerla). Centro: píldora del **temporizador** (`timeText`, rojo y latido en los últimos 10 s). Derecha: **barra de vida** (relleno = `vidas / maxLives`, `lifeFill` se redibuja en `refreshHud`) con el corazón y el número de vidas; el corazón late al perder una vida (no con `prefers-reduced-motion`).
+- Si cambian las medidas, ojo con las posiciones fijas (800×440): las píldoras miden 38 px de alto y el botón ♪/⚙ está justo debajo, a partir de y = 66.
+- Los recortes se hicieron con Pillow (el script no está en el repo): iconos sobre el azul → alfa por el canal rojo; corazón → máscara rojiza, relleno de huecos y recorte por simetría (arrastraba un trozo de la barra roja).
 
 ## Efectos de sonido
 
@@ -203,13 +210,14 @@ Las cadenas nuevas se pasan a Phaser añadiéndolas al objeto `tx` del wrapper (
 - Los efectos son sintéticos y sencillos; si se quiere más calidad, sustituir por archivos (hay que revisar la CSP y la licencia) o afinar `SOUNDS`.
 - Los niveles no se han balanceado con jugadores reales.
 - Los términos de uso del pack de sprites deben revisarse antes de publicar.
-- Sin habilidades extra de los iconos de "Skills" de la hoja ni barra de vida con sprite (se usan corazones de texto).
+- Sin habilidades extra de los iconos de "Skills" de la hoja.
 
 ## Registro de cambios
 
 Añade una línea nueva arriba por cada cambio: `AAAA-MM-DD — qué cambió y por qué (archivos clave)`.
 
 - 2026-12-14 — Fix definitivo del atasco bajo plataformas: se revierte la subida de plataformas (filas 7/5/3 otra vez, `jumpPower` 520, 480–700) y se reducen pingüino y osos a 38 px (`CHAR_H`) para que quepan en el hueco de 40 px. Se elimina el salto corto al soltar la tecla, que impedía subir (`Level.js`, `levels.js`, `data/gameSettings.js`).
+- 2026-12-15 — HUD nuevo con el estilo de la hoja: píldoras de monedas, llave y cronómetro, y barra de vida con corazón (relleno según las vidas, el corazón late al perder una); nuevos assets `hudCoin`, `hudKey`, `hudHeart` y `hudClock` (por código). Sustituye a los rectángulos con texto y a los corazones ♥ de texto (`scenes/Level.js`, `textures.js`, 3 `.webp`).
 - 2026-12-15 — Cañones y explosiones: los cañones son cuerpos estáticos que se pisan para destruirlos (explotan, +3, rebote; de lado dañan); disparos animados con `fire1-3` (bola de fuego con cola, hitbox solo en la cabeza) y fogonazo + retroceso; explosiones `exp1-5` al pisar osos, destruir cañones, chocar las bolas y golpear/derrotar al jefe; sonido nuevo `boom`. Se elimina `cannonball.webp` (sustituido por `fire1-3`). Nuevos assets recortados de la hoja grande (`Polar Gangsters.png`, que no se empaqueta) (`scenes/Boot.js`, `scenes/Level.js`, `sfx.js`, 8 `.webp`).
 - 2026-12-15 — **20 niveles**: jefe en el 10 (oso `b2`, 5 pisotones) y jefe final en el 20 (oso `b4`, 8 pisotones, ×1,25 de velocidad, arena de 36 columnas). Generados: 4-9 (n = 1..6) y 11-19 (n = 7..15; dificultad con tope). `bossArena()` y `bossCfg` parametrizan el jefe; nueva clave i18n `boss1`; el menú dev muestra 20 botones (`levels.js`, `scenes/Level.js`, `scenes/Menu.js`, wrapper, 3 `translation.json`). Los niveles 10-12 anteriores (n = 7..9) ahora son 11-13. Sin jugar de principio a fin: la dificultad de 11-19 está sin ajustar.
 - 2026-12-15 — Fantasma/temblor «después del bloque 10» (= cuando la cámara empieza a seguir al pingüino, a x > 400): la física arcade iba a 60 Hz y, en pantallas de 120-240 Hz, el mundo se movía a saltos al seguirlo la cámara y se veía doble. Ahora `physics.arcade.fps: 240` en `index.js` (con 60 Hz y ~4 frames de render por paso no hay interpolación). Alturas de salto medidas tras el cambio: 33/65/86/98/112 px (toques de 1/60/100/150/250 ms), casi iguales que antes. Para pantallas de más de 240 Hz habría que subirlo o interpolar. Pendiente de confirmar en una pantalla rápida.
