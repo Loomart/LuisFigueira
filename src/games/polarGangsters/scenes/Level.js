@@ -75,6 +75,7 @@ export default class Level extends Phaser.Scene {
     this.enemies = this.physics.add.group();
     this.bossGrp = this.physics.add.group();
     this.cannons = [];
+    this.cannonGrp = this.physics.add.staticGroup(); // los cañones se pueden pisar y destruir
 
     this.buildMap();
     this.buildPlayer();
@@ -86,13 +87,14 @@ export default class Level extends Phaser.Scene {
     this.physics.add.collider(this.enemies, this.ground);
     this.physics.add.collider(this.bossGrp, this.ground);
     this.physics.add.overlap(this.player, this.bossGrp, (p, b) => this.touchBoss(p, b));
-    this.physics.add.collider(this.balls, this.ground, (ball) => ball.destroy());
+    this.physics.add.collider(this.balls, this.ground, (ball) => { this.boom(ball.x, ball.y, 30); ball.destroy(); });
+    this.physics.add.overlap(this.player, this.cannonGrp, (p, c) => this.touchCannon(p, c));
     this.physics.add.overlap(this.player, this.coinsGrp, (_, c) => this.pickCoin(c));
     this.physics.add.overlap(this.player, this.orbs, (_, o) => this.pickOrb(o));
     this.physics.add.overlap(this.player, this.keys, (_, k) => this.pickKey(k));
     this.physics.add.overlap(this.player, this.chests, (_, c) => this.touchChest(c));
     this.physics.add.overlap(this.player, this.hazards, (p, h) => this.hurt(Math.sign(p.x - h.x)));
-    this.physics.add.overlap(this.player, this.balls, (p, b) => { b.destroy(); this.hurt(1); });
+    this.physics.add.overlap(this.player, this.balls, (p, b) => { this.boom(b.x, b.y, 38); b.destroy(); this.hurt(1); });
     this.physics.add.overlap(this.player, this.enemies, (p, e) => this.touchBear(p, e));
 
     const cam = this.cameras.main;
@@ -226,6 +228,7 @@ export default class Level extends Phaser.Scene {
       boss.invulUntil = now + 1500;
       this.bossFill.width = (216 * Math.max(0, boss.hp)) / this.bossCfg.hp;
       this.popup(boss.x, boss.y - BOSS_H / 2 - 10, '💥');
+      this.boom(boss.x, boss.y - 20, 70);
       if (!this.reduced) this.cameras.main.shake(180, 0.008);
       if (boss.hp <= 0) { this.defeatBoss(); return; }
       this.tweens.add({ targets: boss, alpha: 0.35, yoyo: true, repeat: 6, duration: 110, onComplete: () => boss.setAlpha(1) });
@@ -238,11 +241,7 @@ export default class Level extends Phaser.Scene {
     const b = this.boss;
     const dir = Math.sign(this.player.x - b.x) || 1;
     this.sfx('bossShot');
-    const ball = this.balls.create(b.x + dir * (b.displayWidth / 2 + 10), GROUND_ROW * TILE - 18, 'cannonball');
-    ball.setFlipX(dir < 0);
-    ball.setScale(36 / ball.width);
-    ball.body.setSize(ball.width * 0.5, ball.height * 0.6);
-    ball.setVelocityX(dir * this.settings.enemySpeed * 4);
+    const ball = this.spawnBall(b.x + dir * (b.displayWidth / 2 + 30), GROUND_ROW * TILE - 18, dir, 84, this.settings.enemySpeed * 4);
     this.time.delayedCall(4000, () => ball.active && ball.destroy());
   }
 
@@ -251,6 +250,7 @@ export default class Level extends Phaser.Scene {
     this.bossDead = true;
     b.body.enable = false;
     this.balls.clear(true, true);
+    [[0, 0], [-26, -20], [24, 14], [-10, 26], [18, -30]].forEach(([dx, dy], i) => this.boom(b.x + dx, b.y + dy, 110, i * 140)); // varias explosiones
     this.tweens.add({ targets: b, angle: 360, scale: 0, alpha: 0, duration: 900, onComplete: () => b.destroy() });
     this.coins += 20;
     this.hasKey = true; // el cofre ya se abre al tocarlo
@@ -268,25 +268,69 @@ export default class Level extends Phaser.Scene {
   }
 
   addCannon(x, y) {
-    const cannon = fit(this.add.image(x, y, 'cannon'), 40);
+    const cannon = fit(this.cannonGrp.create(x, y, 'cannon'), 40).setDepth(4);
+    cannon.refreshBody(); // cuerpo estático del tamaño visible
     this.cannons.push(cannon);
-    this.time.addEvent({
+    cannon.timer = this.time.addEvent({
       delay: 2600, startAt: Math.random() * 2000, loop: true,
       callback: () => this.fire(cannon),
     });
   }
 
+  /** Bola de fuego animada (fire1-3, la cabeza va delante). `width`: ancho en pantalla con la cola; solo la cabeza hace daño. */
+  spawnBall(x, y, dir, width, speed) {
+    const ball = this.balls.create(x, y, 'fire1').setDepth(4);
+    ball.play('fireball');
+    ball.setScale(width / ball.width);
+    ball.setFlipX(dir < 0);
+    // El cuerpo no se voltea con flipX: la cabeza está a la derecha del fotograma (dir > 0) o a la izquierda (dir < 0).
+    ball.body.setSize(ball.width * 0.3, ball.height * 0.45);
+    ball.body.setOffset(dir < 0 ? 0 : ball.width * 0.7, ball.height * 0.275);
+    ball.setVelocityX(dir * speed);
+    return ball;
+  }
+
+  /** Explosión (exp1-5). `size`: diámetro aprox. en px; `delay`: ms. */
+  boom(x, y, size = 60, delay = 0) {
+    const make = () => {
+      if (!this.sys.isActive()) return;
+      const s = this.add.sprite(x, y, 'exp1').setDepth(45);
+      s.setScale(size / 330);
+      s.play('explode');
+      s.once('animationcomplete', () => s.destroy());
+    };
+    if (delay) this.time.delayedCall(delay, make); else make();
+  }
+
   fire(cannon) {
-    if (this.finished || !this.player) return;
+    if (this.finished || !this.player || !cannon.active) return;
     const dx = cannon.x - this.player.x;
     if (dx < -20 || dx > 520) return;
     this.sfx('cannon');
-    const ball = this.balls.create(cannon.x - 28, cannon.y - 2, 'cannonball');
-    ball.setFlipX(true);
-    ball.setScale(36 / ball.width);
-    ball.body.setSize(ball.width * 0.5, ball.height * 0.6);
-    ball.setVelocityX(-this.settings.enemySpeed * 4);
+    this.boom(cannon.x - 24, cannon.y - 2, 30); // fogonazo
+    if (!this.reduced) this.tweens.add({ targets: cannon, x: cannon.x + 5, duration: 70, yoyo: true }); // retroceso
+    const ball = this.spawnBall(cannon.x - 36, cannon.y - 2, -1, 72, this.settings.enemySpeed * 4);
     this.time.delayedCall(4500, () => ball.active && ball.destroy());
+  }
+
+  /** Igual que los osos: pisarlo desde arriba lo destruye (rebote y monedas); de lado hace daño. */
+  touchCannon(p, cannon) {
+    if (!cannon.active || this.finished) return;
+    const stomp = p.body.velocity.y > 40 && p.body.bottom - cannon.body.top < 22;
+    if (stomp) {
+      cannon.timer?.remove();
+      this.cannons = this.cannons.filter((c) => c !== cannon);
+      this.boom(cannon.x, cannon.y - 4, 72);
+      this.sfx('boom');
+      cannon.destroy();
+      p.setVelocityY(-340);
+      this.jumpCuttable = false;
+      this.coins += 3;
+      this.refreshHud();
+      this.popup(cannon.x, cannon.y - 26, '+3', '#ffd84a');
+    } else {
+      this.hurt(Math.sign(p.x - cannon.x) || -1);
+    }
   }
 
   buildPlayer() {
@@ -440,7 +484,9 @@ export default class Level extends Phaser.Scene {
     if (stomp) {
       bear.disableBody(true, false);
       this.bears = this.bears.filter((b) => b !== bear);
-      this.tweens.add({ targets: bear, scaleY: 0, alpha: 0, duration: 220, onComplete: () => bear.destroy() });
+      this.boom(bear.x, bear.y - 4, 60);
+      bear.destroy();
+      this.sfx('boom');
       p.setVelocityY(-340);
       this.jumpCuttable = false;
       this.sfx('stomp');

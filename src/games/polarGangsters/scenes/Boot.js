@@ -21,6 +21,11 @@ export default class Boot extends Phaser.Scene {
     // La música vive en el registry para conservar el silencio entre escenas.
     const music = createMusic();
     this.registry.set('music', music);
+    // Animaciones de efectos (fotogramas recortados de la hoja: fire1-3 y exp1-5).
+    if (!this.anims.exists('fireball')) {
+      this.anims.create({ key: 'fireball', frames: ['fire1', 'fire2', 'fire3'].map((key) => ({ key })), frameRate: 14, repeat: -1 });
+      this.anims.create({ key: 'explode', frames: ['exp1', 'exp2', 'exp3', 'exp4', 'exp5'].map((key) => ({ key })), frameRate: 18, repeat: 0 });
+    }
     const sfx = createSfx();
     this.registry.set('sfx', sfx);
     // Volúmenes, silencios y tiempo base: los cambia la escena Settings.

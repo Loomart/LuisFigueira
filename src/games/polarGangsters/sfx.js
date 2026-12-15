@@ -85,6 +85,7 @@ export const createSfx = () => {
     bossIntro: () => { tone('sawtooth', 90, 55, 0.7, 0.15); noise(0.5, 0.07, 'lowpass', 300, 120); },
     bossShot: () => tone('square', 700, 180, 0.18, 0.09),
     cannon: () => { noise(0.25, 0.2, 'lowpass', 900, 150); tone('sine', 110, 45, 0.22, 0.25); },
+    boom: () => { noise(0.45, 0.22, 'lowpass', 1800, 120); tone('sine', 140, 40, 0.35, 0.22); },
     pit: () => tone('sine', 900, 90, 0.7, 0.12),
     tick: () => tone('square', 1100, 1100, 0.03, 0.04),
     win: () => { seq('triangle', [67, 72, 76, 79, 84], 0.1, 0.22, 0.14); [72, 76, 79, 84].forEach((m) => tone('triangle', hz(m), hz(m), 0.5, 0.07, 0.5)); },

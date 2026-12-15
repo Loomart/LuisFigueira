@@ -40,7 +40,8 @@ Plataformas lateral hecho con **Phaser 4** (`phaser@^4.3`, arcade physics). Es u
 - **Daño** (`hurt`): 1 vida, 1,4 s de invulnerabilidad, retroceso, sacudida de cámara (no con `prefers-reduced-motion`). El escudo (orbe rojo) absorbe un golpe. Caer al vacío (`y > 500`) resta vida y reaparece en `spawn` **con `body.reset(x, y)`**: nunca teletransportes un cuerpo con `setPosition`, porque conserva la posición previa de la caída y la colisión lo deja hundido en el suelo. Sin vidas → `End` (derrota).
 - **Osos** (`B`): patrullan, giran ante paredes y bordes (consulta `solid(col,row)`), velocidad `settings.enemySpeed`. Se pisan (cayendo y a <22 px de la cabeza): +2 monedas y rebote; si no, dañan.
 - **Sierras** (`S` fija, `W` se desliza ±80 px): giran, dañan al contacto.
-- **Cañones** (`C`): disparan hacia la izquierda cada 2,6 s solo si el jugador está a ≤520 px a su izquierda. Bala a `enemySpeed × 4` px/s, se destruye al chocar con el suelo o a los 4,5 s.
+- **Cañones** (`C`): **cuerpo estático** (`cannonGrp`) que se pisa igual que un oso (`touchCannon`: cayendo y a <22 px de su parte superior): explota (`boom`), +3 monedas y rebote, y su temporizador de disparo se cancela; **de lado hace daño**. Disparan hacia la izquierda cada 2,6 s solo si el jugador está a ≤520 px a su izquierda, con retroceso y un fogonazo (explosión pequeña). La bola es `spawnBall`: sprite animado `fireball` de 72 px (el jefe, 84 px) a `enemySpeed × 4` px/s; **solo la cabeza hace daño** (cuerpo de 30 % × 45 % del fotograma; el cuerpo físico no se voltea con `flipX`, por eso el offset depende de la dirección). Explota al chocar con el suelo o con el jugador y se destruye a los 4,5 s. No hay cañones bajo plataformas de la fila 7: si se añade uno, dejar sitio para saltarlo.
+- **Explosiones** (`boom(x, y, size, delay)` en `Level.js`): sprite `exp1`→`exp5` que se autodestruye. Se usan al pisar un oso (+ `stomp` y `boom`), al destruir un cañón, en el fogonazo, al estallar una bola, al golpear al jefe y en su derrota (5 explosiones escalonadas).
 - **Monedas** `c` (+1), **orbes** (+3 y efecto), **llave** `K`, **cofre** `X` (sin llave muestra pista; con llave: +10 monedas, pasa de nivel; tras el nivel 3 → `End` victoria).
 - Las vidas y monedas se arrastran entre niveles. El orbe verde cura 1 (máximo `max(settings.lives, vidas actuales)`).
 
@@ -85,7 +86,8 @@ Nombres (clave Phaser = nombre del archivo sin extensión; se cargan automática
 
 - `p1`–`p6`: pingüinos (Rookie, Wacko Afro, Mr. Maviosso, Stryker Fist, Genius Lee, Lady Beachy).
 - `b1`–`b6`: osos polares (enemigos y pantalla de derrota).
-- `coin`, `orbR`, `orbG`, `orbB`, `saw1`, `saw2`, `cannon`, `cannonball` (mira a la derecha; se voltea en el juego), `key`, `chest`, `chestOpen`.
+- `coin`, `orbR`, `orbG`, `orbB`, `saw1`, `saw2`, `cannon`, `key`, `chest`, `chestOpen`.
+- **Efectos animados** (recortados de la sección «Explosions» y «Cannon Ball» de la hoja grande `Polar Gangsters.png`; ese PNG de 2,7 MB se queda en la carpeta como fuente pero **no se empaqueta**, el glob solo coge `*.webp`; no lo subas al repo sin pensarlo): `fire1`–`fire3` (bola de fuego de 640×330, cabeza a la derecha, la cola cambia en cada fotograma; los tres comparten lienzo) y `exp1`–`exp5` (explosión en 5 fases, lienzos de 440×440 con el efecto centrado). Las animaciones `fireball` (14 fps, en bucle) y `explode` (18 fps, una vez) se crean en `Boot.create`. Se recortan con un script de Pillow (no está en el repo): rojo del fondo → alfa y se des-mezcla el color del fondo.
 - Generadas por código (`textures.js`): `tile`, `bg`, `hills`, `flake`.
 
 Los sprites `p*`, `coin`, `orb*`, `saw*` y `b*` también los usa el juego sencillo `polarGangsters`: **no los renombres ni borres sin revisar ambos juegos**.
@@ -158,6 +160,7 @@ No confundir con los **ajustes del panel admin** (`settings`, más abajo): estos
 | `stomp` | pisar un oso |
 | `bossIntro` / `bossHit` / `bossDown` / `bossShot` | jefe: rugido al empezar el nivel, pisotón, derrota (bossDown sustituye a bossHit en el último) y disparo |
 | `cannon` | disparo de cañón |
+| `boom` | explosión: oso pisado y cañón destruido |
 | `tick` | cada segundo de los últimos 10 s |
 | `win` | abrir el cofre |
 | `lose` | perder la partida (sin vidas o sin tiempo; no suena `hurt` en la última vida) |
@@ -207,6 +210,7 @@ Las cadenas nuevas se pasan a Phaser añadiéndolas al objeto `tx` del wrapper (
 Añade una línea nueva arriba por cada cambio: `AAAA-MM-DD — qué cambió y por qué (archivos clave)`.
 
 - 2026-12-14 — Fix definitivo del atasco bajo plataformas: se revierte la subida de plataformas (filas 7/5/3 otra vez, `jumpPower` 520, 480–700) y se reducen pingüino y osos a 38 px (`CHAR_H`) para que quepan en el hueco de 40 px. Se elimina el salto corto al soltar la tecla, que impedía subir (`Level.js`, `levels.js`, `data/gameSettings.js`).
+- 2026-12-15 — Cañones y explosiones: los cañones son cuerpos estáticos que se pisan para destruirlos (explotan, +3, rebote; de lado dañan); disparos animados con `fire1-3` (bola de fuego con cola, hitbox solo en la cabeza) y fogonazo + retroceso; explosiones `exp1-5` al pisar osos, destruir cañones, chocar las bolas y golpear/derrotar al jefe; sonido nuevo `boom`. Se elimina `cannonball.webp` (sustituido por `fire1-3`). Nuevos assets recortados de la hoja grande (`Polar Gangsters.png`, que no se empaqueta) (`scenes/Boot.js`, `scenes/Level.js`, `sfx.js`, 8 `.webp`).
 - 2026-12-15 — **20 niveles**: jefe en el 10 (oso `b2`, 5 pisotones) y jefe final en el 20 (oso `b4`, 8 pisotones, ×1,25 de velocidad, arena de 36 columnas). Generados: 4-9 (n = 1..6) y 11-19 (n = 7..15; dificultad con tope). `bossArena()` y `bossCfg` parametrizan el jefe; nueva clave i18n `boss1`; el menú dev muestra 20 botones (`levels.js`, `scenes/Level.js`, `scenes/Menu.js`, wrapper, 3 `translation.json`). Los niveles 10-12 anteriores (n = 7..9) ahora son 11-13. Sin jugar de principio a fin: la dificultad de 11-19 está sin ajustar.
 - 2026-12-15 — Fantasma/temblor «después del bloque 10» (= cuando la cámara empieza a seguir al pingüino, a x > 400): la física arcade iba a 60 Hz y, en pantallas de 120-240 Hz, el mundo se movía a saltos al seguirlo la cámara y se veía doble. Ahora `physics.arcade.fps: 240` en `index.js` (con 60 Hz y ~4 frames de render por paso no hay interpolación). Alturas de salto medidas tras el cambio: 33/65/86/98/112 px (toques de 1/60/100/150/250 ms), casi iguales que antes. Para pantallas de más de 240 Hz habría que subirlo o interpolar. Pendiente de confirmar en una pantalla rápida.
 - 2026-12-15 — Al recibir daño (el «primer objeto» que tocaba el jugador) el pingüino parpadeaba entre alpha 0,3 y 1 durante 1,4 s y la cámara temblaba: se leía como efecto fantasma/temblor. Ahora `hurt` hace un destello rojo de 220 ms (`rig.setTint`/`clearTint`) y la sacudida de cámara es menor (90 ms, 0,003); la invulnerabilidad (1,4 s) no tiene señal visual. El `alpha` del sprite físico ya no se toca (`Level.js`, `rig.js`).
