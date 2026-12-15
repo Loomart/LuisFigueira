@@ -1,4 +1,5 @@
 import Phaser from 'phaser';
+import { VIEW_W, VIEW_H, RES } from './levels';
 import Boot from './scenes/Boot';
 import Menu from './scenes/Menu';
 import Level from './scenes/Level';
@@ -11,8 +12,8 @@ import Level from './scenes/Level';
 export const createGame = ({ parent, assets, tx, settings }) => new Phaser.Game({
   type: Phaser.AUTO,
   parent,
-  width: 800,
-  height: 440,
+  width: VIEW_W * RES,
+  height: VIEW_H * RES,
   backgroundColor: '#2b5d34',
   banner: false,
   audio: { noAudio: true },

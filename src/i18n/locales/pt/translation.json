@@ -690,7 +690,9 @@
     },
     "scoutBoy": {
       "play": "Jogar",
-      "controls": "Setas ou A/D: andar (e correr se mantiveres). Espaço/W: saltar. ↑/↓: escadas. J/X: atacar. ↓ a correr: deslizar."
+      "controls": "Setas ou A/D: andar (e correr se mantiveres). Espaço/W: saltar. ↑/↓: escadas. J/X: atacar. ↓ a correr: deslizar.",
+      "rotate": "Vira o telemóvel na horizontal para jogar",
+      "controlsTouch": "Usa os botões: ◀ ▶ mover, ▲ ▼ escadas, ✊ atacar, ⤒ saltar."
     }
   },
   "projects": {

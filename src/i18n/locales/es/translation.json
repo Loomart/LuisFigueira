@@ -690,7 +690,9 @@
     },
     "scoutBoy": {
       "play": "Jugar",
-      "controls": "Flechas o A/D: andar (y correr si mantienes). Espacio/W: saltar. ↑/↓: escaleras. J/X: atacar. ↓ corriendo: deslizarse."
+      "controls": "Flechas o A/D: andar (y correr si mantienes). Espacio/W: saltar. ↑/↓: escaleras. J/X: atacar. ↓ corriendo: deslizarse.",
+      "rotate": "Gira el móvil en horizontal para jugar",
+      "controlsTouch": "Toca los botones: ◀ ▶ moverse, ▲ ▼ escaleras, ✊ atacar, ⤒ saltar."
     }
   },
   "projects": {

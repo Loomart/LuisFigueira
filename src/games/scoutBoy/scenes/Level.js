@@ -1,6 +1,7 @@
 import Phaser from 'phaser';
-import { LEVELS, TILE, ROWS } from '../levels';
-import { FONT } from './Menu';
+import { LEVELS, TILE, TILE_PX, ROWS, VIEW_W, VIEW_H, RES } from '../levels';
+import { FONT, setupView } from './Menu';
+import { addBackground, scrollLayers } from '../backgrounds';
 
 const WALK = 110;
 const RUN = 230;
@@ -8,8 +9,8 @@ const RUN_AFTER_MS = 350; // tiempo andando antes de echar a correr
 const CLIMB = 120;
 const COYOTE_MS = 110;
 const JUMP_BUFFER_MS = 150;
-const CHAR_H = 80; // altura visual del scout
-const SCALE = CHAR_H / 619; // una única escala para todos los fotogramas (sus lienzos miden distinto)
+// Los PNG del scout están reducidos a 160 px de alto (619 px originales × 160/619); 80 unidades lógicas = 160 px del lienzo.
+const SCALE = 1 / RES; // una única escala para todos los fotogramas (sus lienzos miden distinto)
 const BODY_W = 26;
 const BODY_H = 76;
 const ATTACK_MS = 300;
@@ -44,11 +45,12 @@ export default class Level extends Phaser.Scene {
     this.invulUntil = 0;
     this.dead = false;
     this.ladders = [];
+    this.hearts = null; // la escena se reutiliza al reiniciar: el HUD se vuelve a crear
     this.curAnim = '';
 
     const W = this.rows[0].length * TILE;
     const H = ROWS * TILE;
-    this.add.rectangle(0, 0, W, H, 0x8fd3ff).setOrigin(0).setScrollFactor(0.1);
+    this.layers = addBackground(this, H);
     this.physics.world.setBounds(0, -200, W, H + 600);
     this.physics.world.setBoundsCollision(true, true, false, false);
 
@@ -60,8 +62,9 @@ export default class Level extends Phaser.Scene {
     this.rows.forEach((row, r) => [...row].forEach((ch, c) => {
       const x = c * TILE + TILE / 2;
       const y = r * TILE + TILE / 2;
-      if (ch === '#') this.ground.create(x, y, 'tile');
-      else if (ch === 'c') this.coinsGrp.add(this.add.circle(x, y, 9, 0xffd23f).setStrokeStyle(3, 0xc08a00));
+      if (ch === '#') this.ground.create(x, y, 'tiles', this.rows[r - 1]?.[c] === '#' ? 'dirt' : 'top').setScale(TILE / TILE_PX).refreshBody();
+      else if (ch === 'B') this.ground.create(x, y, 'tiles', 'crate').setScale(TILE / TILE_PX).refreshBody();
+      else if (ch === 'c') this.coinsGrp.create(x, y, 'tiles', 'coin0').setScale(0.4 * 80 / TILE_PX).refreshBody().anims.play({ key: 'coin', startFrame: (c * 2) % 6 });
       else if (ch === 'P') start = { x, y: (r + 1) * TILE };
       else if (ch === 'S') this.addSpikes(x, (r + 1) * TILE);
       else if (ch === 'H') this.addLadderCell(c, r);
@@ -83,9 +86,11 @@ export default class Level extends Phaser.Scene {
     this.physics.add.overlap(p, this.coinsGrp, (_, c) => { c.destroy(); this.coins += 1; this.paintHud(); });
     this.physics.add.overlap(p, this.hazards, (pl, h) => this.hurt(Math.sign(pl.x - h.x) || -this.facing));
 
-    this.cameras.main.setBounds(0, 0, W, H).startFollow(this.spr, true, 1, 1);
-    this.hud = this.add.text(12, 10, '', { ...FONT, fontSize: '22px', color: '#fff', stroke: '#000', strokeThickness: 4 }).setScrollFactor(0).setDepth(100);
+    setupView(this);
+    this.viewW = W;
+    this.hud = this.add.text(12, 10, '', { ...FONT, fontSize: '24px', color: '#ffe9a8', stroke: '#4a2210', strokeThickness: 5 }).setScrollFactor(0).setDepth(100);
     this.paintHud();
+    this.buildTouch();
 
     this.cursors = this.input.keyboard.createCursorKeys();
     this.keys = this.input.keyboard.addKeys('W,A,S,D,J,X');
@@ -102,12 +107,57 @@ export default class Level extends Phaser.Scene {
     this.input.keyboard.on('keyup', (e) => this.jumpKeys.delete(e.code));
   }
 
-  paintHud() { this.hud.setText(`♥ ${this.lives}   ★ ${this.coins}`); }
+  /** Controles táctiles (solo con puntero "grueso"): ◀ ▶ a la izquierda, ▲ ▼ de escalera, atacar y saltar a la derecha. */
+  buildTouch() {
+    this.touch = { left: false, right: false, up: false, down: false, jump: false, attack: false };
+    this.touchBtns = null;
+    if (!window.matchMedia?.('(pointer: coarse)').matches) return;
+    const W = VIEW_W;
+    const H = VIEW_H;
+    const y = H - 58;
+    this.touchBtns = [
+      { x: 58, y, r: 40, flag: 'left', label: '◀' },
+      { x: 152, y, r: 40, flag: 'right', label: '▶' },
+      { x: 250, y: y - 34, r: 28, flag: 'up', label: '▲' },
+      { x: 250, y: y + 32, r: 28, flag: 'down', label: '▼' },
+      { x: W - 160, y: y + 8, r: 38, flag: 'attack', label: '✊' },
+      { x: W - 66, y: y - 6, r: 48, flag: 'jump', label: '⤒' },
+    ].map((b) => ({
+      ...b,
+      circle: this.add.circle(b.x, b.y, b.r, 0xffffff, 0.25).setStrokeStyle(3, 0xffffff, 0.6).setScrollFactor(0).setDepth(200),
+      text: this.add.text(b.x, b.y, b.label, { ...FONT, fontSize: `${Math.round(b.r * 0.8)}px`, color: '#fff' }).setOrigin(0.5).setScrollFactor(0).setDepth(201),
+    }));
+  }
+
+  /** Lee los dedos apoyados (cada uno puede pulsar un botón) y genera los toques de salto/ataque por flanco. */
+  readTouch(time) {
+    if (!this.touchBtns) return;
+    const prev = this.touch;
+    const t = { left: false, right: false, up: false, down: false, jump: false, attack: false };
+    this.input.manager.pointers.forEach((ptr) => {
+      if (!ptr.isDown) return;
+      this.touchBtns.forEach((b) => { if (Phaser.Math.Distance.Between(ptr.x / RES, ptr.y / RES, b.x, b.y) <= b.r + 10) t[b.flag] = true; });
+    });
+    if (t.jump && !prev.jump) this.jumpAt = time;
+    if (t.attack && !prev.attack) this.attack();
+    this.touchBtns.forEach((b) => b.circle.setFillStyle(0xffffff, t[b.flag] ? 0.55 : 0.25));
+    this.touch = t;
+  }
+
+  /** HUD: corazones (llenos/vacíos) + estrella con el contador de monedas. */
+  paintHud() {
+    if (!this.hearts) {
+      const max = Math.max(3, this.lives);
+      this.hearts = Array.from({ length: max }, (_, i) => this.add.image(12 + i * 32, 10, 'tiles', 'heart').setOrigin(0).setScale(0.36 * 80 / TILE_PX).setScrollFactor(0).setDepth(100));
+      this.add.image(24 + max * 32, 10, 'tiles', 'star').setOrigin(0).setScale(0.36 * 80 / TILE_PX).setScrollFactor(0).setDepth(100);
+      this.hud.setPosition(24 + max * 32 + 34, 8);
+    }
+    this.hearts.forEach((h, i) => h.setFrame(i < this.lives ? 'heart' : 'heartEmpty'));
+    this.hud.setText(String(this.coins));
+  }
 
   addSpikes(x, bottom) {
-    const g = this.add.graphics({ x: x - TILE / 2, y: bottom - 20 });
-    g.fillStyle(0xcfd8dc).lineStyle(2, 0x455a64);
-    for (let i = 0; i < 4; i += 1) g.fillTriangle(i * 10, 20, i * 10 + 5, 0, i * 10 + 10, 20);
+    this.add.image(x, bottom, 'tiles', 'spikes').setOrigin(0.5, 1).setScale(TILE / TILE_PX).setTint(0xd8cfc0);
     const z = this.add.zone(x, bottom - 10, 32, 18);
     this.hazards.add(z);
   }
@@ -115,10 +165,7 @@ export default class Level extends Phaser.Scene {
   addLadderCell(c, r) {
     const x = c * TILE;
     const y = r * TILE;
-    const g = this.add.graphics().setDepth(1);
-    g.lineStyle(4, 0x8a5a2b);
-    g.lineBetween(x + 8, y, x + 8, y + TILE).lineBetween(x + TILE - 8, y, x + TILE - 8, y + TILE);
-    g.lineBetween(x + 8, y + 10, x + TILE - 8, y + 10).lineBetween(x + 8, y + 30, x + TILE - 8, y + 30);
+    this.add.image(x, y, 'tiles', 'ladder').setOrigin(0).setScale(TILE / TILE_PX).setDepth(1);
     this.ladders.push({ x, y, w: TILE, h: TILE });
     // Cima: si encima no hay otra celda de escalera, se puede pisar.
     if (this.rows[r - 1]?.[c] !== 'H') this.ladderTops.add(this.add.zone(x + TILE / 2, y + 4, TILE, 8));
@@ -164,6 +211,7 @@ export default class Level extends Phaser.Scene {
   }
 
   update(time) {
+    this.readTouch(time);
     const p = this.player;
     const b = p.body;
     const onGround = b.blocked.down;
@@ -176,10 +224,10 @@ export default class Level extends Phaser.Scene {
       return;
     }
 
-    const left = this.cursors.left.isDown || this.keys.A.isDown;
-    const right = this.cursors.right.isDown || this.keys.D.isDown;
-    const up = this.cursors.up.isDown || this.keys.W.isDown;
-    const down = this.cursors.down.isDown || this.keys.S.isDown;
+    const left = this.cursors.left.isDown || this.keys.A.isDown || this.touch.left;
+    const right = this.cursors.right.isDown || this.keys.D.isDown || this.touch.right;
+    const up = this.cursors.up.isDown || this.keys.W.isDown || this.touch.up;
+    const down = this.cursors.down.isDown || this.keys.S.isDown || this.touch.down;
     const dir = (right ? 1 : 0) - (left ? 1 : 0);
     const hurting = time < this.hurtUntil;
     const attacking = time < this.attackUntil;
@@ -199,6 +247,10 @@ export default class Level extends Phaser.Scene {
         b.allowGravity = false;
         b.setVelocity(0, 0);
         b.x = l.x + l.w / 2 - b.width / 2;
+        // Extremos de la escalera entera (todas las celdas de su columna), para saber cuándo se sale por arriba o por abajo.
+        const col = this.ladders.filter((q) => q.x === l.x);
+        this.climbTop = Math.min(...col.map((q) => q.y));
+        this.climbBottom = Math.max(...col.map((q) => q.y + q.h));
       }
     }
     if (this.climbing) {
@@ -208,11 +260,12 @@ export default class Level extends Phaser.Scene {
         this.climbing = false;
         b.allowGravity = true;
         if (jumped) { b.setVelocity(dir * WALK, -this.settings.jumpPower * 0.8); this.jumpAt = -1e9; this.jumpCuttable = false; }
-        else if (b.bottom <= this.ladders.reduce((m, q) => Math.min(m, q.y), 1e9) + 1) b.setVelocityY(-120);
+        else if (b.bottom <= this.climbTop + 1) b.setVelocityY(-120); // salida por arriba: pequeño salto a la cima
       } else {
         const vy = ((down ? 1 : 0) - (up ? 1 : 0)) * CLIMB;
         b.setVelocity(0, vy);
-        if (down && onGround) { this.climbing = false; b.allowGravity = true; }
+        // Salida por abajo: solo al llegar al pie de la escalera (`onGround` no sirve: al bajar desde la cima aún es true del frame anterior).
+        if (down && b.bottom >= this.climbBottom - 1) { this.climbing = false; b.allowGravity = true; }
         if (vy) this.spr.anims.resume(); else this.spr.anims.pause();
         this.show('climb');
         this.sync(time);
@@ -239,7 +292,7 @@ export default class Level extends Phaser.Scene {
       this.lastGround = -1e9;
       this.jumpCuttable = true;
     }
-    if (this.jumpCuttable && b.velocity.y < 0 && this.jumpKeys.size === 0) {
+    if (this.jumpCuttable && b.velocity.y < 0 && this.jumpKeys.size === 0 && !this.touch.jump) {
       b.setVelocityY(b.velocity.y * 0.5);
       this.jumpCuttable = false;
     }
@@ -263,6 +316,11 @@ export default class Level extends Phaser.Scene {
     const b = this.player.body;
     this.spr.setPosition(b.center.x, b.bottom);
     this.spr.setFlipX(this.facing < 0);
+    // Cámara rígida centrada en el scout (sin startFollow: con zoom y origen 0 es más fiable hacerlo a mano).
+    const cam = this.cameras.main;
+    cam.scrollX = Phaser.Math.Clamp(this.spr.x - VIEW_W / 2, 0, this.viewW - VIEW_W);
+    cam.scrollY = 0;
+    scrollLayers(this.layers, cam.scrollX);
     this.spr.setAlpha(!this.dead && time < this.invulUntil ? (Math.floor(time / 90) % 2 ? 0.35 : 1) : 1);
   }
 }

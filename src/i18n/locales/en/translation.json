@@ -690,7 +690,9 @@
     },
     "scoutBoy": {
       "play": "Play",
-      "controls": "Arrows or A/D: walk (keep holding to run). Space/W: jump. Up/Down: ladders. J/X: attack. Down while running: slide."
+      "controls": "Arrows or A/D: walk (keep holding to run). Space/W: jump. Up/Down: ladders. J/X: attack. Down while running: slide.",
+      "rotate": "Turn your phone sideways to play",
+      "controlsTouch": "Use the buttons: ◀ ▶ move, ▲ ▼ ladders, ✊ attack, ⤒ jump."
     }
   },
   "projects": {
