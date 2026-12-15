@@ -477,7 +477,12 @@ export default class Level extends Phaser.Scene {
     // Caída al vacío
     if (p.y > ROWS * TILE + 60) {
       this.hurt(0, true);
-      if (!this.finished) { p.setPosition(this.spawn.x, this.spawn.y); p.setVelocity(0, 0); }
+      if (!this.finished) {
+        // body.reset (no setPosition): si no, el cuerpo conserva su posición previa de la caída
+        // y la colisión lo atraviesa hasta quedar hundido en el suelo.
+        p.body.reset(this.spawn.x, this.spawn.y);
+        p.setFlipX(false);
+      }
       return;
     }
 
