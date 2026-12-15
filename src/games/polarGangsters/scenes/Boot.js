@@ -2,6 +2,8 @@ import Phaser from 'phaser';
 import { makeTextures } from '../textures';
 import { TILE } from '../levels';
 import { createMusic } from '../music';
+import { createSfx } from '../sfx';
+import { createPrefs } from '../prefs';
 
 export default class Boot extends Phaser.Scene {
   constructor() { super('Boot'); }
@@ -19,7 +21,16 @@ export default class Boot extends Phaser.Scene {
     // La música vive en el registry para conservar el silencio entre escenas.
     const music = createMusic();
     this.registry.set('music', music);
-    this.game.events.once('destroy', () => music.destroy());
+    const sfx = createSfx();
+    this.registry.set('sfx', sfx);
+    // Volúmenes, silencios y tiempo base: los cambia la escena Settings.
+    this.registry.set('prefs', createPrefs({
+      store: this.registry.get('prefsStore'),
+      music,
+      sfx,
+      defaultTime: this.registry.get('settings').timeLimit,
+    }));
+    this.game.events.once('destroy', () => { music.destroy(); sfx.destroy(); });
     this.scene.start('Menu');
   }
 }

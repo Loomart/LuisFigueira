@@ -52,11 +52,16 @@ export class PenguinRig {
     this.wasAir = false;
     this.landT = 0;
     this.angle = 0;
+    this.sx = 1;
+    this.sy = 1;
+    this.wa = [2, -2]; // ángulos suavizados de las alas
     this.reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 
     const feetL = [0, cfg.feetY, 0.5, 1];
     const feetR = [0.5, cfg.feetY, 1, 1];
-    const holes = [feetL, feetR, cfg.wl, cfg.wr].filter(Boolean);
+    // El cuerpo se queda ENTERO: las alas y los pies sueltos se dibujan encima. Si se les hacía un hueco,
+    // al moverlos se veía el fondo a través del pingüino (efecto fantasma).
+    const holes = [];
     this.c = scene.add.container(0, 0).setDepth(depth);
 
     const add = (key, pivot) => {
@@ -80,6 +85,8 @@ export class PenguinRig {
   }
 
   setTint(color) { this.parts.forEach((p) => p.setTint(color)); }
+
+  clearTint() { this.parts.forEach((p) => p.clearTint()); }
 
   setVisible(v) { this.c.setVisible(v); }
 
@@ -109,6 +116,12 @@ export class PenguinRig {
     if (!onGround) { sy = vy < 0 ? 1.1 : 1.04; sx = vy < 0 ? 0.93 : 0.97; }
     else if (!moving) { sy = 1 + 0.015 * breathe; sx = 1 - 0.01 * breathe; }
     sy -= 0.13 * this.landT; sx += 0.1 * this.landT;
+    // Suavizado (sin saltos bruscos al cambiar de subida a bajada, que se veían como temblor).
+    const kk = Math.min(1, dt * 16);
+    this.sx = lerp(this.sx, sx, kk);
+    this.sy = lerp(this.sy, sy, kk);
+    sx = this.sx;
+    sy = this.sy;
     const bob = moving ? -Math.abs(s) * 2.5 * motion : 0;
 
     this.c.setPosition(sprite.x, sprite.y + bob + (sprite.displayHeight * (1 - sy)) / 2);
@@ -117,29 +130,32 @@ export class PenguinRig {
     this.c.setAlpha(sprite.alpha);
 
     // Pies: se levantan alternándose al andar (en px de pantalla / escala = px de textura).
-    const lift = 3.2 / k;
+    const lift = 2.2 / k;
     this.fl.y = this.footBase(this.fl) - (moving ? Math.max(0, s) * lift * motion : 0);
     this.fr.y = this.footBase(this.fr) - (moving ? Math.max(0, -s) * lift * motion : 0);
-    this.fl.angle = moving ? Math.max(0, s) * -8 * motion : 0;
-    this.fr.angle = moving ? Math.max(0, -s) * 8 * motion : 0;
+    this.fl.angle = moving ? Math.max(0, s) * -5 * motion : 0;
+    this.fr.angle = moving ? Math.max(0, -s) * 5 * motion : 0;
 
     // Alas: se abren al andar, suben al saltar y se mueven despacio al respirar.
     let wl;
     let wr;
     if (!onGround) {
-      const flutter = Math.sin(performance.now() / 45) * 6 * motion;
-      const up = vy < 0 ? 32 : 14;
+      const flutter = Math.sin(performance.now() / 130) * 3 * motion;
+      const up = vy < 0 ? 14 : 8;
       wl = up + flutter;
       wr = -(up + flutter);
     } else if (moving) {
-      wl = 6 + Math.max(0, s) * 18 * motion;
-      wr = -(6 + Math.max(0, -s) * 18 * motion);
+      wl = 3 + Math.max(0, s) * 6 * motion;
+      wr = -(3 + Math.max(0, -s) * 6 * motion);
     } else {
-      wl = 2 + breathe * 3;
-      wr = -(2 - breathe * 3);
+      wl = 1 + breathe * 2;
+      wr = -(1 - breathe * 2);
     }
-    if (this.wl) this.wl.angle = wl;
-    if (this.wr) this.wr.angle = wr;
+    const wk = Math.min(1, dt * 14);
+    this.wa[0] = lerp(this.wa[0], wl, wk);
+    this.wa[1] = lerp(this.wa[1], wr, wk);
+    if (this.wl) this.wl.angle = this.wa[0];
+    if (this.wr) this.wr.angle = this.wa[1];
   }
 
   footBase(img) {

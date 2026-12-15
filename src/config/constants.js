@@ -8,6 +8,7 @@ export const STORAGE_KEYS = {
   LANGUAGE: 'i18nextLng',
   CONSENT: 'consent.preferences',
   CONTACT_RATE: 'contact.rate',
+  GAME_PREFS: 'game.polarGangsters.prefs', // volumen/tiempo del juego (solo con consentimiento de preferencias)
 };
 
 export const THEMES = {

@@ -15,6 +15,8 @@ Plataformas lateral hecho con **Phaser 4** (`phaser@^4.3`, arcade physics). Es u
 | `src/games/polarGangsters/textures.js` | Texturas generadas en canvas 2D: `tile`, `bg`, `hills`, `flake`. |
 | `src/games/polarGangsters/scenes/Boot.js` | Carga sprites (barra de progreso), genera texturas, crea la música (`registry.music`) y salta a `Menu`. |
 | `src/games/polarGangsters/rig.js` | `PenguinRig`: trocea el sprite del pingüino en cuerpo, alas y pies y los anima (ver [Animación](#animación-de-los-personajes)). |
+| `src/games/polarGangsters/prefs.js` + `scenes/Settings.js` | Preferencias del jugador (volúmenes, silencios, tiempo base) y su menú de ajustes (ver [Ajustes del jugador](#ajustes-del-jugador-menú-)). |
+| `src/games/polarGangsters/sfx.js` | Efectos de sonido sintetizados (ver [Efectos de sonido](#efectos-de-sonido)). |
 | `src/games/polarGangsters/music.js` | Música de fondo (pistas `menu` y `game`) sintetizada con Web Audio (ver [Música](#música)). |
 | `scenes/Menu.js` | Selección de pingüino (con animaciones idle/hover/selección, pivote en los pies). Exporta `HEROES`, `VILLAINS`, `FONT`. |
 | `scenes/Level.js` | Toda la jugabilidad (ver abajo). |
@@ -99,7 +101,7 @@ Para probar un nivel concreto (p. ej. el jefe) sin pasar los anteriores. Se acti
 
 ## Animación de los personajes
 
-La hoja trae cada personaje como **una sola imagen**, así que `rig.js` (`PenguinRig`) la trocea al crear el nivel, con canvas 2D, en 5 texturas: cuerpo (con huecos), ala izquierda, ala derecha, pie izquierdo y pie derecho (`<hero>_body`, `_wl`, `_wr`, `_fl`, `_fr`). Las regiones son fracciones `[x0, y0, x1, y1]` de la imagen, ajustadas a ojo en `REGIONS` (`p5`: sin ala izquierda, la trenza ocupa ese lado; `p6`: sin alas, las coletas y la falda estorban; solo se animan los pies).
+La hoja trae cada personaje como **una sola imagen**, así que `rig.js` (`PenguinRig`) la trocea al crear el nivel, con canvas 2D, en 5 texturas: cuerpo (entero, sin huecos: alas y pies sueltos se dibujan encima; un hueco dejaba ver el fondo al moverlos), ala izquierda, ala derecha, pie izquierdo y pie derecho (`<hero>_body`, `_wl`, `_wr`, `_fl`, `_fr`). Las regiones son fracciones `[x0, y0, x1, y1]` de la imagen, ajustadas a ojo en `REGIONS` (`p5`: sin ala izquierda, la trenza ocupa ese lado; `p6`: sin alas, las coletas y la falda estorban; solo se animan los pies).
 
 - En `Level`, el sprite físico del jugador (`this.player`) está **invisible** (`setVisible(false)`) y lo que se ve es el rig, que lo sigue cada frame (`rig.update(delta, player)`, también al terminar la partida). **El rig copia `alpha` del sprite** (el parpadeo al ser golpeado sigue funcionando sobre `player.alpha`) y el `flipX`; el tinte rojo al perder se aplica con `rig.setTint` (no `player.setTint`). Si añades un efecto visual al jugador, aplícalo al rig.
 - Animaciones: **andar** (bamboleo ±6°, rebote, pies que se levantan alternándose, alas que se abren), **parado** (respira y mueve las alas), **saltar** (estirado, alas arriba que aletean), **aterrizar** (aplastado breve). Con `prefers-reduced-motion` las amplitudes bajan al 35 %.
@@ -108,13 +110,13 @@ La hoja trae cada personaje como **una sola imagen**, así que `rig.js` (`Pengui
 
 ## Música
 
-`music.js` → `createMusic()` devuelve `{start(pista), stop, setMuted, isMuted, destroy}`. Se crea una vez en `Boot` y vive en `registry.get('music')` (así el silenciado se conserva entre escenas); se destruye (cierra el `AudioContext`) con el evento `destroy` del juego.
+`music.js` → `createMusic()` devuelve `{start(pista), stop, setMuted, setVolume, isMuted, destroy}`. Se crea una vez en `Boot` y vive en `registry.get('music')` (así el silenciado se conserva entre escenas); se destruye (cierra el `AudioContext`) con el evento `destroy` del juego.
 
 - **Sin archivos de audio**: se sintetiza con osciladores y ruido (marimba, bajo, acordes cortos y una batería sencilla: bombo, caja y hi-hat; filtro paso bajo, volumen maestro 0,5). Así no hay licencias ni cambios de CSP.
 - **Pistas** (`TRACKS` en `music.js`, 8 compases en bucle con un redoble al final): `menu` (132 bpm, C–Am–F–G, batería llena) y `game` (116 bpm, Am–F–C–G, más aventurera y con la batería más ligera para no cansar jugando). Para cambiar una melodía edita `bars` (`[paso 0-7, nota MIDI, duración]`); el ritmo, en `bpm`/`swing`/`drums`; el bajo y los acordes, en `schedule`. Para añadir una pista, nueva entrada en `TRACKS` y `music.start('nombre')`.
 - **Quién la controla**: `Menu` pide `start()` (= `'menu'`) y de nuevo tras el primer clic (política de autoplay); `Level` pide `start('game')` al crearse (si ya suena esa pista no hace nada, así no se corta al pasar de nivel; al cambiar de pista hay un fundido de ~1 s); `End` llama a `stop()` (fade-out de 0,4 s). **`Menu` no para la música al salir**: si lo hiciera, `stop()` podría llegar después del `start('game')` de `Level` y dejar el nivel sin música.
-- Botón ♪ para silenciar, arriba a la derecha en el menú y bajo los corazones en `Level`. El estado solo vive en memoria, no se guarda (guardarlo requeriría el consentimiento de cookies/`ConsentContext`). Se pausa con la pestaña oculta.
-- `index.js` mantiene `audio: { noAudio: true }`: **Phaser no gestiona audio**; todo el sonido pasa por `music.js`. Si algún día se añaden efectos con archivos, hay que quitar eso y revisar la CSP.
+- Botón ♪ para silenciar **solo la música**, arriba a la derecha en el menú y bajo los corazones en `Level`; el volumen y el silencio los gestiona `prefs.js` (ver Ajustes del jugador). Se pausa con la pestaña oculta.
+- `index.js` mantiene `audio: { noAudio: true }`: **Phaser no gestiona audio**; todo el sonido pasa por `music.js` y `sfx.js`. Si algún día se añaden efectos con archivos, hay que quitar eso y revisar la CSP.
 
 ## Móvil / táctil
 
@@ -126,9 +128,41 @@ Se detecta con `matchMedia('(pointer: coarse)')` (wrapper y `Level.js`). En escr
 
 ## Temporizador
 
-Cuenta atrás **por nivel**, arriba en el centro del HUD (`mm:ss`, `formatTime` en `Level.js`). Empieza en `settings.timeLimit` segundos (60 por defecto) al crearse cada `Level` (no se arrastra entre niveles). En los últimos 10 s se pone rojo y late (sin latido con `prefers-reduced-motion`). Si llega a 0 antes de abrir el cofre → `lose('time')`: el pingüino se queda quieto y `End` muestra «¡Se acabó el tiempo!» (clave i18n `timeUp`) en lugar de «Fin del juego». Se detiene al abrir el cofre o perder (`finished`). `lose(reason)` en `Level.js` es el único punto de derrota (`'lives'` | `'time'`); `End` recibe `reason` en los datos de escena.
+Cuenta atrás **por nivel**, arriba en el centro del HUD (`mm:ss`, `formatTime` en `Level.js`). Empieza en `prefs.timeBase()` segundos (el tiempo base del jugador; por defecto el ajuste admin `timeLimit`, 60) × `timeScale` del nivel, al crearse cada `Level` (no se arrastra entre niveles). En los últimos 10 s se pone rojo y late (sin latido con `prefers-reduced-motion`). Si llega a 0 antes de abrir el cofre → `lose('time')`: el pingüino se queda quieto y `End` muestra «¡Se acabó el tiempo!» (clave i18n `timeUp`) en lugar de «Fin del juego». Se detiene al abrir el cofre o perder (`finished`). `lose(reason)` en `Level.js` es el único punto de derrota (`'lives'` | `'time'`); `End` recibe `reason` en los datos de escena.
 
 Al diseñar o alargar niveles, comprueba que 60 s bastan: a `RUN = 210` px/s el nivel 3 (4400 px) son ~21 s corriendo sin parar, más saltos, huecos y la subida a la llave.
+
+## Ajustes del jugador (menú ⚙)
+
+No confundir con los **ajustes del panel admin** (`settings`, más abajo): estos son del jugador y se cambian dentro del juego con el botón de **tres rayas** (junto al ♪, arriba a la derecha, en el menú y en los niveles). Abre la escena `Settings` encima de la actual, que queda **en pausa** (el tiempo no corre) y se reanuda al pulsar «Hecho»/Enter.
+- **Música** y **Efectos**: botón de silencio y deslizador de volumen (pasos del 5 %; mover el deslizador reactiva el sonido; al soltar el de efectos suena una moneda de muestra).
+- **Tiempo por nivel**: − / + de 10 s (30–180 s). Es el **tiempo base**; cada nivel lo multiplica por su `timeScale` (los niveles largos y el jefe tienen más, ver Temporizador). El valor por defecto es el ajuste admin `timeLimit`.
+- El botón **♪** de arriba solo silencia la **música** (antes silenciaba todo); los efectos se silencian en este menú.
+- **Código**: `prefs.js` (`createPrefs`) guarda el estado (`musicVol`, `musicMuted`, `sfxVol`, `sfxMuted`, `timeBase`), lo aplica a `music`/`sfx` (`setVolume`, `setMuted`) y lo guarda con `store.save`. Se crea en `Boot` y vive en `registry.get('prefs')`; cambia valores con `prefs.set(clave, valor)` (nunca llamando a `music.setMuted` directamente, o el estado se desincroniza). `openSettingsButton` (en `Menu.js`) es el botón reutilizable.
+- **Persistencia**: solo con consentimiento de cookies de **preferencias** (igual que el tema, ver `ConsentContext`): el wrapper pasa `prefsStore` a `createGame` y guarda en `localStorage` (`STORAGE_KEYS.GAME_PREFS`); sin consentimiento duran la sesión. Comprobado: se recuerdan tras recargar.
+- Textos (i18n): `settings`, `music`, `effects`, `timePerLevel`, `timeHint`, `done`, `seconds` en `games.polarGangstersAdventure.*`.
+
+## Efectos de sonido
+
+`sfx.js` → `createSfx()` devuelve `{ play(nombre), setVolume, setMuted, isMuted, destroy }`. Se crea en `Boot` junto a la música y vive en `registry.get('sfx')`; en `Level` se usa con `this.sfx('nombre')`. Como la música, **se sintetiza con Web Audio** (sin archivos). Tiene volumen y silencio propios (`setVolume`, `setMuted`, gestionados por `prefs.js`; **el ♪ ya no los silencia**). Cada sonido tiene un hueco mínimo de 30 ms para no saturar.
+
+| Sonido | Cuándo suena |
+|---|---|
+| `select` | elegir pingüino en el menú |
+| `jump` / `jump2` | salto / doble salto |
+| `land` | aterrizar tras ≥ 0,18 s en el aire |
+| `coin` / `orb` / `key` | coger moneda / orbe / llave |
+| `hurt` | perder una vida (oso, sierra, bala, jefe, caída) |
+| `shield` | el escudo absorbe un golpe |
+| `pit` | silbido al caer por un agujero (una vez por caída, al pasar `y > 440`) |
+| `stomp` | pisar un oso |
+| `bossIntro` / `bossHit` / `bossDown` / `bossShot` | jefe: rugido al empezar el nivel, pisotón, derrota (bossDown sustituye a bossHit en el último) y disparo |
+| `cannon` | disparo de cañón |
+| `tick` | cada segundo de los últimos 10 s |
+| `win` | abrir el cofre |
+| `lose` | perder la partida (sin vidas o sin tiempo; no suena `hurt` en la última vida) |
+
+Para añadir un sonido: nueva entrada en `SOUNDS` (`tone`, `noise` y `seq` son los bloques) y llamarlo con `this.sfx('nombre')`. Los sonidos solo se crean tras un gesto del usuario (política de autoplay), que ya ocurre al elegir pingüino.
 
 ## Ajustes (panel admin)
 
@@ -139,7 +173,7 @@ Declarados en `src/data/gameSettings.js` → `polarGangstersAdventure` (única f
 | `lives` | 3 | 1–5 | Vidas iniciales |
 | `jumpPower` | 520 | 480–700 | Velocidad inicial del salto (el mínimo garantiza alcanzar las plataformas) |
 | `enemySpeed` | 60 | 30–120 | Velocidad de osos; las balas van ×4 |
-| `timeLimit` | 60 | 20–180 | Segundos para llegar al cofre en cada nivel; si no, se pierde |
+| `timeLimit` | 60 | 20–180 | Tiempo base por defecto (el jugador puede cambiarlo en su menú de ajustes) para llegar al cofre; cada nivel lo multiplica por su `timeScale` |
 
 Para añadir un ajuste: declararlo ahí, usarlo vía `this.settings.<clave>`, y añadir su etiqueta en `admin.gameSettings.params.polarGangstersAdventure.<clave>` en los 3 idiomas. No hace falta tocar SQL (JSONB).
 
@@ -163,7 +197,7 @@ Las cadenas nuevas se pasan a Phaser añadiéndolas al objeto `tx` del wrapper (
 
 ## Pendiente / ideas
 
-- No hay efectos de sonido (salto, monedas, daño); solo música (menú y partida).
+- Los efectos son sintéticos y sencillos; si se quiere más calidad, sustituir por archivos (hay que revisar la CSP y la licencia) o afinar `SOUNDS`.
 - Los niveles no se han balanceado con jugadores reales.
 - Los términos de uso del pack de sprites deben revisarse antes de publicar.
 - Sin habilidades extra de los iconos de "Skills" de la hoja ni barra de vida con sprite (se usan corazones de texto).
@@ -173,6 +207,12 @@ Las cadenas nuevas se pasan a Phaser añadiéndolas al objeto `tx` del wrapper (
 Añade una línea nueva arriba por cada cambio: `AAAA-MM-DD — qué cambió y por qué (archivos clave)`.
 
 - 2026-12-14 — Fix definitivo del atasco bajo plataformas: se revierte la subida de plataformas (filas 7/5/3 otra vez, `jumpPower` 520, 480–700) y se reducen pingüino y osos a 38 px (`CHAR_H`) para que quepan en el hueco de 40 px. Se elimina el salto corto al soltar la tecla, que impedía subir (`Level.js`, `levels.js`, `data/gameSettings.js`).
+- 2026-12-15 — Fantasma/temblor «después del bloque 10» (= cuando la cámara empieza a seguir al pingüino, a x > 400): la física arcade iba a 60 Hz y, en pantallas de 120-240 Hz, el mundo se movía a saltos al seguirlo la cámara y se veía doble. Ahora `physics.arcade.fps: 240` en `index.js` (con 60 Hz y ~4 frames de render por paso no hay interpolación). Alturas de salto medidas tras el cambio: 33/65/86/98/112 px (toques de 1/60/100/150/250 ms), casi iguales que antes. Para pantallas de más de 240 Hz habría que subirlo o interpolar. Pendiente de confirmar en una pantalla rápida.
+- 2026-12-15 — Al recibir daño (el «primer objeto» que tocaba el jugador) el pingüino parpadeaba entre alpha 0,3 y 1 durante 1,4 s y la cámara temblaba: se leía como efecto fantasma/temblor. Ahora `hurt` hace un destello rojo de 220 ms (`rig.setTint`/`clearTint`) y la sacudida de cámara es menor (90 ms, 0,003); la invulnerabilidad (1,4 s) no tiene señal visual. El `alpha` del sprite físico ya no se toca (`Level.js`, `rig.js`).
+- 2026-12-15 — Efecto fantasma y temblor al saltar: el cuerpo tenía huecos transparentes donde van los pies y las alas, y se veía el fondo al moverlos. Ahora el cuerpo queda entero (alas y pies sueltos se dibujan encima, con giros pequeños de ≤ 10° en las alas); aleteo en el aire más lento (÷130 en vez de ÷45) y suavizado (`lerp`) de escala y alas para que no salten al pasar de subida a bajada (`rig.js`).
+- 2026-12-15 — Temblor del personaje en pantallas de alta frecuencia (120/144 Hz): la cámara seguía con `lerp 0.12` por frame de render mientras la física va a 60 Hz; ahora `startFollow(player, true, 1, 1)` (seguimiento rígido) en `Level.js`. No se pudo reproducir en el navegador headless (60 Hz): **pendiente de confirmar en una pantalla rápida**; si persiste, mirar la animación del `rig.js` (bamboleo, alas, pies) y el redondeo de píxeles.
+- 2026-12-15 — Menú de ajustes del jugador (botón de tres rayas, escena `Settings`, pausa el juego): volumen y silencio **separados** de música y efectos, y tiempo base por nivel (30–180 s, × `timeScale` de cada nivel); el ♪ ahora solo silencia la música; las preferencias se guardan con consentimiento de cookies (`prefs.js`, `scenes/Settings.js`, `music.js`, `sfx.js`, `Boot/Menu/Level.js`, wrapper, `config/constants.js`, 3 `translation.json`).
+- 2026-12-15 — Efectos de sonido sintetizados (`sfx.js`): salto, doble salto, aterrizaje, monedas, orbes, llave, daño, escudo, caída al agujero, pisotón, jefe (intro/golpe/derrota/disparo), cañón, tic de los últimos 10 s, victoria y derrota; el botón ♪ silencia música y efectos (`sfx.js`, `scenes/Boot.js`, `Menu.js`, `Level.js`).
 - 2026-12-15 — Modo dev: con `npm run dev` o `?dev` el menú permite elegir el nivel de salida (1-13, `B` = jefe) y activar GOD (inmortal, sin tiempo) (`index.js`, wrapper, `scenes/Menu.js`, `scenes/Level.js`).
 - 2026-12-15 — Fix: el jefe se quedaba parado (no cabía bajo las plataformas de la fila 7 de la arena y chocaba contra ellas). Arena rediseñada (fila 7 solo a la izquierda, fila 5 y 3 sobre su recorrido), `bossMin` = columna 12 y vuelta atrás si choca (`levels.js`, `scenes/Level.js`).
 - 2026-12-15 — Salto variable: pulsar más tiempo salta más (32 → 108 px entre un toque y ≥ 0,2 s), con `JUMP_MIN = 0,55`, `jumpKeys` y `jumpCuttable`; el despegue sigue registrándose por evento (`scenes/Level.js`).

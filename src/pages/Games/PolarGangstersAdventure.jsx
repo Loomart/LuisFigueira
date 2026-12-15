@@ -2,6 +2,8 @@ import { useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
 import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
+import { useConsent } from '../../context/useConsent';
+import { STORAGE_KEYS } from '../../config/constants';
 import GameSettingsGate from '../../components/GameSettingsGate';
 import { createGame } from '../../games/polarGangsters';
 import './PolarGangstersAdventure.css';
@@ -29,6 +31,10 @@ const Adventure = ({ settings, onClose }) => {
   const ref = useRef(null);
   const gameRef = useRef(null);
   const touch = isTouch();
+  const { consent } = useConsent() || { consent: { preferences: false } };
+  // Las preferencias del juego solo se guardan con consentimiento (como el tema). El almacén lee el consentimiento al guardar.
+  const consentRef = useRef(consent);
+  consentRef.current = consent;
 
   useEffect(() => {
     const k = (key) => t(`games.polarGangstersAdventure.${key}`);
@@ -46,9 +52,24 @@ const Adventure = ({ settings, onClose }) => {
       lose: k('lose'),
       again: k('again'),
       timeUp: k('timeUp'),
+      settings: k('settings'),
+      music: k('music'),
+      effects: k('effects'),
+      timePerLevel: k('timePerLevel'),
+      timeHint: k('timeHint'),
+      done: k('done'),
+      seconds: k('seconds'),
       heroes: Object.fromEntries(HERO_KEYS.map((h) => [h, t(`games.polarGangsters.heroes.${h}`)])),
     };
-    const game = createGame({ parent: ref.current, assets: ASSETS, tx, speak, settings, dev: isDev() });
+    const prefsStore = {
+      load: () => {
+        try { return consentRef.current.preferences ? JSON.parse(localStorage.getItem(STORAGE_KEYS.GAME_PREFS)) : null; } catch { return null; }
+      },
+      save: (prefs) => {
+        try { if (consentRef.current.preferences) localStorage.setItem(STORAGE_KEYS.GAME_PREFS, JSON.stringify(prefs)); } catch { /* no-op */ }
+      },
+    };
+    const game = createGame({ parent: ref.current, assets: ASSETS, tx, speak, settings, dev: isDev(), prefsStore });
     gameRef.current = game;
     return () => { gameRef.current = null; game.destroy(true); };
   }, [settings, t, speak]);

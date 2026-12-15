@@ -5,6 +5,17 @@ export const HEROES = ['p1', 'p2', 'p3', 'p4', 'p5', 'p6'];
 export const VILLAINS = ['b1', 'b2', 'b3', 'b4', 'b5', 'b6'];
 export const FONT = { fontFamily: 'system-ui, sans-serif', fontStyle: 'bold' };
 
+/** Botón de ajustes (tres rayas): pausa la escena y abre `Settings` encima. */
+export const openSettingsButton = (scene, x, y, r, from, fixed = false) => {
+  const objs = [
+    scene.add.circle(x, y, r, from === 'Menu' ? 0x17304a : 0x0d3b56, from === 'Menu' ? 0.6 : 0.7).setStrokeStyle(2, 0xe8fff4, 0.6).setInteractive({ useHandCursor: true }),
+    ...[-6, 0, 6].map((dy) => scene.add.rectangle(x, y + dy * (r / 22 + 0.2), r * 0.9, 3, 0xffffff)),
+  ];
+  if (fixed) objs.forEach((o) => o.setScrollFactor(0).setDepth(150));
+  objs[0].on('pointerup', () => { scene.scene.pause(); scene.scene.launch('Settings', { from }); });
+  return objs;
+};
+
 export default class Menu extends Phaser.Scene {
   constructor() { super('Menu'); }
 
@@ -22,16 +33,18 @@ export default class Menu extends Phaser.Scene {
     music.start();
     this.input.once('pointerdown', () => music.start());
     // No se para al salir: Level pide la pista 'game' y la cambia con un fundido.
+    const prefs = this.registry.get('prefs');
     const btn = this.add.circle(W - 34, 30, 22, 0x17304a, 0.6).setStrokeStyle(2, 0xe8fff4, 0.6).setInteractive({ useHandCursor: true });
     const note = this.add.text(W - 34, 30, '♪', { ...FONT, fontSize: '28px', color: '#fff' }).setOrigin(0.5);
-    const strike = this.add.rectangle(W - 34, 30, 34, 4, 0xd6294f).setAngle(-45).setVisible(music.isMuted());
-    note.setAlpha(music.isMuted() ? 0.5 : 1);
-    btn.on('pointerup', () => {
-      music.setMuted(!music.isMuted());
-      strike.setVisible(music.isMuted());
-      note.setAlpha(music.isMuted() ? 0.5 : 1);
-      if (!music.isMuted()) music.start();
+    const strike = this.add.rectangle(W - 34, 30, 34, 4, 0xd6294f).setAngle(-45);
+    const paint = () => { strike.setVisible(prefs.get('musicMuted')); note.setAlpha(prefs.get('musicMuted') ? 0.5 : 1); };
+    paint();
+    btn.on('pointerup', () => { // ♪ silencia SOLO la música (los efectos se ajustan en ajustes)
+      prefs.set('musicMuted', !prefs.get('musicMuted'));
+      if (!prefs.get('musicMuted')) music.start();
+      paint();
     });
+    openSettingsButton(this, W - 86, 30, 22, 'Menu');
 
     const dev = this.registry.get('dev');
     if (dev) this.buildDev(dev);
@@ -77,6 +90,7 @@ export default class Menu extends Phaser.Scene {
       card.on('pointerout', () => card.setStrokeStyle(3, 0xe8fff4, 0.5));
       card.on('pointerup', () => {
         card.disableInteractive();
+        this.registry.get('sfx').play('select');
         const start = () => this.scene.start('Level', { level: dev ? dev.level : 0, hero: key, coins: 0, lives: settings.lives });
         if (reduced) { start(); return; }
         this.tweens.killTweensOf(img);

@@ -667,7 +667,14 @@
       "again": "Jogar outra vez",
       "timeUp": "Acabou o tempo!",
       "rotate": "Vira o telemóvel na horizontal para jogar",
-      "boss": "Chefe final!"
+      "boss": "Chefe final!",
+      "settings": "Definições",
+      "music": "Música",
+      "effects": "Efeitos",
+      "timePerLevel": "Tempo por nível",
+      "timeHint": "Os níveis longos e o chefe têm tempo extra automaticamente.",
+      "done": "Feito",
+      "seconds": "s"
     }
   },
   "projects": {

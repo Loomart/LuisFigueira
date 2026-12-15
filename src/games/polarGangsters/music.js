@@ -4,7 +4,7 @@
 //  - menu: 132 bpm, C-Am-F-G, batería llena.
 //  - game: 116 bpm, Am-F-C-G (más aventurera), batería más ligera para no cansar jugando.
 
-const LEVEL = 0.5; // volumen maestro (suave)
+const LEVEL = 0.5; // volumen maestro con el slider al 100 % (suave)
 const LOOKAHEAD = 0.25; // s por delante que se programan
 const TICK_MS = 80;
 
@@ -53,6 +53,7 @@ export const createMusic = () => {
   let track = TRACKS.menu; // pista que suena
   let eighth = 0;
   let muted = false;
+  let volume = 1; // 0..1, ajustable por el jugador
   let step = 0; // 0..63
   let nextTime = 0;
 
@@ -160,7 +161,7 @@ export const createMusic = () => {
     nextTime = ctx.currentTime + 0.1;
     master.gain.cancelScheduledValues(ctx.currentTime);
     master.gain.setValueAtTime(master.gain.value, ctx.currentTime); // parte del volumen actual (cambio de pista suave)
-    master.gain.linearRampToValueAtTime(LEVEL, ctx.currentTime + 1.2); // entrada suave
+    master.gain.linearRampToValueAtTime(LEVEL * volume, ctx.currentTime + 1.2); // entrada suave
     timer = setInterval(tick, TICK_MS);
   };
 
@@ -199,6 +200,15 @@ export const createMusic = () => {
     setMuted(m) {
       muted = m;
       if (m) halt(); else run();
+    },
+    /** Volumen 0..1 (efecto inmediato si está sonando). */
+    setVolume(v) {
+      volume = v;
+      if (timer && ctx) {
+        master.gain.cancelScheduledValues(ctx.currentTime);
+        master.gain.setValueAtTime(master.gain.value, ctx.currentTime);
+        master.gain.linearRampToValueAtTime(LEVEL * volume, ctx.currentTime + 0.08);
+      }
     },
     isMuted: () => muted,
     destroy() {

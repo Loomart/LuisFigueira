@@ -667,7 +667,14 @@
       "again": "Play again",
       "timeUp": "Time's up!",
       "rotate": "Turn your phone sideways to play",
-      "boss": "Final boss!"
+      "boss": "Final boss!",
+      "settings": "Settings",
+      "music": "Music",
+      "effects": "Effects",
+      "timePerLevel": "Time per level",
+      "timeHint": "Long levels and the boss get extra time automatically.",
+      "done": "Done",
+      "seconds": "s"
     }
   },
   "projects": {

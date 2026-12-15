@@ -1,6 +1,6 @@
 import Phaser from 'phaser';
 import { LEVELS, TILE, ROWS, GROUND_ROW } from '../levels';
-import { FONT } from './Menu';
+import { FONT, openSettingsButton } from './Menu';
 import { PenguinRig } from '../rig';
 
 const RUN = 210;
@@ -36,8 +36,8 @@ export default class Level extends Phaser.Scene {
     this.bossShootAt = 0;
     this.chestSpot = null;
     this.coins = this.d.coins;
-    // Cuenta atrás por nivel (ms); los niveles largos y el jefe tienen `timeScale` > 1.
-    this.remaining = this.settings.timeLimit * 1000 * (cfg.timeScale || 1);
+    // Cuenta atrás por nivel (ms): tiempo base del jugador (o del admin) × `timeScale` del nivel (largos y jefe > 1).
+    this.remaining = this.registry.get('prefs').timeBase() * 1000 * (cfg.timeScale || 1);
     this.shownSecs = -1;
     this.lives = this.d.lives;
     this.maxLives = Math.max(this.settings.lives, this.lives);
@@ -52,6 +52,8 @@ export default class Level extends Phaser.Scene {
     this.hintAt = 0;
     this.touch = { left: false, right: false, jump: false };
     this.jumpAt = -1e9; // instante del último toque de salto sin consumir
+    this.airTime = 0; // s en el aire (para el sonido de aterrizaje)
+    this.fellSfx = false; // ya sonó el silbido de caída al vacío
     this.jumpKeys = new Set(); // teclas de salto pulsadas ahora
     this.jumpCuttable = false; // el salto en curso se acorta si se suelta el botón
     this.bears = [];
@@ -96,7 +98,9 @@ export default class Level extends Phaser.Scene {
 
     const cam = this.cameras.main;
     cam.setBounds(0, 0, W, H);
-    cam.startFollow(this.player, true, 0.12, 0.12);
+    // Seguimiento rígido (lerp 1): la física va a 60 Hz y, en pantallas de 120/144 Hz, un lerp por frame de render
+    // hace vibrar al personaje en pantalla (el cuerpo avanza a saltos y la cámara lo persigue entre saltos).
+    cam.startFollow(this.player, true, 1, 1);
 
     this.cursors = this.input.keyboard.createCursorKeys();
     this.keysWasd = this.input.keyboard.addKeys('W,A,D,SPACE');
@@ -116,6 +120,7 @@ export default class Level extends Phaser.Scene {
       if (b && Math.hypot(p.x - b.x, p.y - b.y) < b.r * 1.35) this.jumpAt = this.time.now;
     });
 
+    if (this.bossLevel) this.sfx('bossIntro');
     this.title(this.bossLevel ? this.tx.boss : this.tx.level.replace('{{n}}', this.d.level + 1));
     if (this.bossLevel) this.buildBossBar();
     this.events.once('shutdown', () => this.time.removeAllEvents());
@@ -218,6 +223,7 @@ export default class Level extends Phaser.Scene {
       this.jumpCuttable = false;
       if (now < boss.invulUntil) return;
       boss.hp -= 1;
+      this.sfx(boss.hp <= 0 ? 'bossDown' : 'bossHit');
       boss.invulUntil = now + 1500;
       this.bossFill.width = (216 * Math.max(0, boss.hp)) / BOSS_HP;
       this.popup(boss.x, boss.y - BOSS_H / 2 - 10, '💥');
@@ -232,6 +238,7 @@ export default class Level extends Phaser.Scene {
   fireBoss() {
     const b = this.boss;
     const dir = Math.sign(this.player.x - b.x) || 1;
+    this.sfx('bossShot');
     const ball = this.balls.create(b.x + dir * (b.displayWidth / 2 + 10), GROUND_ROW * TILE - 18, 'cannonball');
     ball.setFlipX(dir < 0);
     ball.setScale(36 / ball.width);
@@ -274,6 +281,7 @@ export default class Level extends Phaser.Scene {
     if (this.finished || !this.player) return;
     const dx = cannon.x - this.player.x;
     if (dx < -20 || dx > 520) return;
+    this.sfx('cannon');
     const ball = this.balls.create(cannon.x - 28, cannon.y - 2, 'cannonball');
     ball.setFlipX(true);
     ball.setScale(36 / ball.width);
@@ -356,14 +364,19 @@ export default class Level extends Phaser.Scene {
     const btn = fix(this.add.circle(x, y, big ? 22 : 16, 0x0d3b56, 0.7)).setStrokeStyle(2, 0xe8fff4, 0.6).setInteractive({ useHandCursor: true });
     const note = fix(this.add.text(x, y, '♪', { ...FONT, fontSize: '20px', color: '#fff' }).setOrigin(0.5));
     const strike = fix(this.add.rectangle(x, y, 26, 3, 0xd6294f)).setAngle(-45);
-    const paint = () => { strike.setVisible(music.isMuted()); note.setAlpha(music.isMuted() ? 0.5 : 1); };
+    const prefs = this.registry.get('prefs');
+    const paint = () => { strike.setVisible(prefs.get('musicMuted')); note.setAlpha(prefs.get('musicMuted') ? 0.5 : 1); };
     paint();
-    btn.on('pointerup', () => {
-      music.setMuted(!music.isMuted());
-      if (!music.isMuted()) music.start('game');
+    btn.on('pointerup', () => { // ♪ silencia SOLO la música
+      prefs.set('musicMuted', !prefs.get('musicMuted'));
+      if (!prefs.get('musicMuted')) music.start('game');
       paint();
     });
+    openSettingsButton(this, x, y + (big ? 52 : 42), big ? 22 : 16, 'Level', true);
   }
+
+  /** Efecto de sonido (síntesis en sfx.js). */
+  sfx(name) { this.registry.get('sfx')?.play(name); }
 
   // ---------- efectos / mensajes ----------
   title(text) {
@@ -378,10 +391,11 @@ export default class Level extends Phaser.Scene {
   }
 
   // ---------- interacción ----------
-  pickCoin(c) { c.destroy(); this.coins += 1; this.refreshHud(); }
+  pickCoin(c) { c.destroy(); this.coins += 1; this.refreshHud(); this.sfx('coin'); }
 
   pickOrb(o) {
     const kind = o.getData('kind');
+    this.sfx('orb');
     const { x, y } = o;
     o.destroy();
     this.coins += 3;
@@ -391,7 +405,7 @@ export default class Level extends Phaser.Scene {
     this.refreshHud();
   }
 
-  pickKey(k) { k.destroy(); this.hasKey = true; this.keyIcon.setVisible(true); this.popup(this.player.x, this.player.y - 30, '🔑'); }
+  pickKey(k) { this.sfx('key'); k.destroy(); this.hasKey = true; this.keyIcon.setVisible(true); this.popup(this.player.x, this.player.y - 30, '🔑'); }
 
   touchChest(chest) {
     if (this.finished) return;
@@ -403,6 +417,7 @@ export default class Level extends Phaser.Scene {
       return;
     }
     this.finished = true;
+    this.sfx('win');
     chest.setTexture('chestOpen');
     fit(chest, 62);
     this.player.setVelocityX(0);
@@ -429,6 +444,7 @@ export default class Level extends Phaser.Scene {
       this.tweens.add({ targets: bear, scaleY: 0, alpha: 0, duration: 220, onComplete: () => bear.destroy() });
       p.setVelocityY(-340);
       this.jumpCuttable = false;
+      this.sfx('stomp');
       this.coins += 2;
       this.refreshHud();
       this.popup(bear.x, bear.y - 20, '+2', '#ffd84a');
@@ -440,6 +456,7 @@ export default class Level extends Phaser.Scene {
   /** Fin de partida por derrota. reason: 'lives' | 'time' (cambia el mensaje de End). */
   lose(reason) {
     this.finished = true;
+    this.sfx('lose');
     this.rig.setTint(0xff6666);
     this.player.setVelocity(0, reason === 'time' ? 0 : -200);
     this.time.delayedCall(700, () => this.scene.start('End', { win: false, reason, hero: this.d.hero, coins: this.coins }));
@@ -451,12 +468,14 @@ export default class Level extends Phaser.Scene {
     if (this.finished || now < this.invulUntil) return;
     if (this.shield && !force) {
       this.shield = false;
+      this.sfx('shield');
       this.invulUntil = now + 700;
       return;
     }
     this.lives -= 1;
+    if (this.lives > 0) this.sfx('hurt'); // al morir suena 'lose'
     this.refreshHud();
-    if (!this.reduced) this.cameras.main.shake(140, 0.006);
+    if (!this.reduced) this.cameras.main.shake(90, 0.003);
     if (this.lives <= 0) {
       this.lose('lives');
       return;
@@ -464,7 +483,10 @@ export default class Level extends Phaser.Scene {
     this.invulUntil = now + 1400;
     this.stunUntil = now + 250;
     this.player.setVelocity(dir * 190, -270);
-    this.tweens.add({ targets: this.player, alpha: 0.3, yoyo: true, repeat: 5, duration: 110, onComplete: () => this.player.setAlpha(1) });
+    // Destello rojo corto. NO parpadeo de alpha: con alas y pies sueltos sobre el cuerpo las zonas solapadas se
+    // veían más opacas (efecto fantasma) y el parpadeo se leía como temblor.
+    this.rig.setTint(0xff6666);
+    this.time.delayedCall(220, () => { if (!this.finished) this.rig.clearTint(); });
   }
 
   // ---------- bucle ----------
@@ -483,7 +505,8 @@ export default class Level extends Phaser.Scene {
     if (secs !== this.shownSecs) {
       this.shownSecs = secs;
       this.timeText.setText(formatTime(secs * 1000));
-      if (secs <= 10) { // últimos segundos: rojo y un latido
+      if (secs <= 10) { // últimos segundos: rojo, un latido y un tic
+        this.sfx('tick');
         this.timeText.setColor('#ff6b81');
         if (!this.reduced) this.tweens.add({ targets: this.timeText, scale: 1.25, yoyo: true, duration: 120 });
       }
@@ -492,7 +515,9 @@ export default class Level extends Phaser.Scene {
     const body = p.body;
 
     // Caída al vacío
+    if (!this.fellSfx && p.y > ROWS * TILE) { this.fellSfx = true; this.sfx('pit'); }
     if (p.y > ROWS * TILE + 60) {
+      this.fellSfx = false;
       this.hurt(0, true);
       if (!this.finished) {
         // body.reset (no setPosition): si no, el cuerpo conserva su posición previa de la caída
@@ -512,11 +537,16 @@ export default class Level extends Phaser.Scene {
     }
 
     const onGround = body.blocked.down;
-    if (onGround) { this.lastGround = time; this.usedDouble = false; }
+    if (onGround) {
+      if (this.airTime > 0.18) this.sfx('land');
+      this.airTime = 0;
+      this.lastGround = time;
+      this.usedDouble = false;
+    } else this.airTime += delta / 1000;
     const jumpPressed = time - this.jumpAt < JUMP_BUFFER_MS;
     if (jumpPressed) {
-      if (time - this.lastGround < COYOTE_MS) { p.setVelocityY(-this.settings.jumpPower); this.lastGround = -1e9; this.jumpAt = -1e9; this.jumpCuttable = true; }
-      else if (this.canDouble && !this.usedDouble) { p.setVelocityY(-this.settings.jumpPower * 0.9); this.usedDouble = true; this.jumpAt = -1e9; this.jumpCuttable = true; }
+      if (time - this.lastGround < COYOTE_MS) { p.setVelocityY(-this.settings.jumpPower); this.lastGround = -1e9; this.jumpAt = -1e9; this.jumpCuttable = true; this.sfx('jump'); }
+      else if (this.canDouble && !this.usedDouble) { p.setVelocityY(-this.settings.jumpPower * 0.9); this.usedDouble = true; this.jumpAt = -1e9; this.jumpCuttable = true; this.sfx('jump2'); }
     }
     // Salto variable: cuanto más tiempo se mantiene pulsado, más sube. Al soltar mientras sube, se frena
     // la subida (sin bajar de JUMP_MIN). Un toque rápido da un saltito; mantener pulsado ~0,2 s da el salto completo.
