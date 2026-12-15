@@ -18,6 +18,9 @@ const ASSETS = Object.fromEntries(
 const HERO_KEYS = ['p1', 'p2', 'p3', 'p4', 'p5', 'p6'];
 
 // Móvil/tablet (puntero táctil): el juego ocupa toda la pantalla, en horizontal.
+// Modo desarrollo (elegir nivel, inmortal): con `npm run dev` o añadiendo `?dev` a la URL (/games?dev).
+const isDev = () => import.meta.env.DEV || new URLSearchParams(window.location.search).has('dev');
+
 const isTouch = () => window.matchMedia?.('(pointer: coarse)').matches ?? false;
 
 const Adventure = ({ settings, onClose }) => {
@@ -45,7 +48,7 @@ const Adventure = ({ settings, onClose }) => {
       timeUp: k('timeUp'),
       heroes: Object.fromEntries(HERO_KEYS.map((h) => [h, t(`games.polarGangsters.heroes.${h}`)])),
     };
-    const game = createGame({ parent: ref.current, assets: ASSETS, tx, speak, settings });
+    const game = createGame({ parent: ref.current, assets: ASSETS, tx, speak, settings, dev: isDev() });
     gameRef.current = game;
     return () => { gameRef.current = null; game.destroy(true); };
   }, [settings, t, speak]);

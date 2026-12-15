@@ -68,7 +68,8 @@ Niveles actuales (13): 1-3 hechos a mano (70/90/110 columnas); **4-12 generados*
 
 ### Jefe final (nivel 13, `Level.js`)
 - Es el oso `b2` (rastas) a 72 px (`BOSS_KEY`, `BOSS_H`). Si se cambia por otro, probar que se puede pisar: debe medir menos que el salto (~108 px).
-- Va y viene por la arena (`bossMin/bossMax`), a `enemySpeed × 1,4` + 14 px/s por cada vida perdida, y **dispara bolas a ras de suelo** hacia el jugador cada 2,4 s (hasta 1,1 s según su vida): hay que saltarlas.
+- **Mide 72 px y no cabe bajo plataformas de la fila 7** (hueco de 40 px): se quedaba parado empujando contra una. Por eso en la arena las plataformas de la fila 7 solo están a la izquierda (columnas < 12, `bossMin`), fuera de su recorrido; sobre su recorrido solo puede haber plataformas de la fila 5 o más altas. Además da la vuelta si choca con algo (`blocked.left/right`).
+- Va y viene por la arena (`bossMin/bossMax`, columnas 12 a 29), a `enemySpeed × 1,4` + 14 px/s por cada vida perdida, y **dispara bolas a ras de suelo** hacia el jugador cada 2,4 s (hasta 1,1 s según su vida): hay que saltarlas.
 - **Se derrota pisándolo 5 veces** (`BOSS_HP`); tras cada pisotón parpadea 1,5 s sin poder ser dañado (el pisotón rebota igualmente). Tocarlo de lado hace daño. Barra de vida roja arriba en el centro (`buildBossBar`).
 - Al morir: +20 monedas, las bolas desaparecen, `hasKey = true` y **el cofre cae del cielo** (`chestSpot`; el `X` del mapa no crea el cofre en niveles de jefe). Abrir el cofre → `End` (victoria). No hay `K` en este nivel.
 - El título del nivel es `games.polarGangstersAdventure.boss` («¡Jefe final!»).
@@ -88,6 +89,13 @@ Nombres (clave Phaser = nombre del archivo sin extensión; se cargan automática
 Los sprites `p*`, `coin`, `orb*`, `saw*` y `b*` también los usa el juego sencillo `polarGangsters`: **no los renombres ni borres sin revisar ambos juegos**.
 
 Restricción CSP (`vercel.json`): `connect-src` solo permite `'self'` y Supabase, por eso `index.js` usa `loader.imageLoadType: 'HTMLImageElement'` (no XHR/blob). No cargues recursos de otros orígenes ni audio/fuentes externas sin actualizar la CSP.
+
+## Modo desarrollo (dev)
+
+Para probar un nivel concreto (p. ej. el jefe) sin pasar los anteriores. Se activa con **`npm run dev`** (siempre) o añadiendo **`?dev`** a la URL en cualquier build (`/games?dev`); sin eso no aparece nada (comprobado en el build de producción).
+- En el menú sale una franja inferior: `DEV`, botones **1–13** (el del jefe se muestra como `B`) para elegir el **nivel de salida** y un botón **GOD** (inmortal: no se pierden vidas, no corre el tiempo; caer al vacío sí te devuelve al inicio). Al elegir un pingüino empieza en ese nivel y el flujo normal continúa (siguiente nivel, fin). En modo dev se oculta el texto de controles para dejar sitio.
+- Implementación: `isDev()` en el wrapper → `createGame({ dev })` → `registry.dev = { level, god }` (o `null`). `Menu.buildDev` pinta la franja y `Level` consulta `registry.dev?.god` en `hurt` y en el temporizador. Si se añaden más opciones (p. ej. empezar con orbes), van en ese objeto.
+- Las etiquetas de dev están **solo en inglés a propósito**: no son texto de usuario y no hay que añadirlas a los 3 `translation.json`.
 
 ## Animación de los personajes
 
@@ -165,6 +173,8 @@ Las cadenas nuevas se pasan a Phaser añadiéndolas al objeto `tx` del wrapper (
 Añade una línea nueva arriba por cada cambio: `AAAA-MM-DD — qué cambió y por qué (archivos clave)`.
 
 - 2026-12-14 — Fix definitivo del atasco bajo plataformas: se revierte la subida de plataformas (filas 7/5/3 otra vez, `jumpPower` 520, 480–700) y se reducen pingüino y osos a 38 px (`CHAR_H`) para que quepan en el hueco de 40 px. Se elimina el salto corto al soltar la tecla, que impedía subir (`Level.js`, `levels.js`, `data/gameSettings.js`).
+- 2026-12-15 — Modo dev: con `npm run dev` o `?dev` el menú permite elegir el nivel de salida (1-13, `B` = jefe) y activar GOD (inmortal, sin tiempo) (`index.js`, wrapper, `scenes/Menu.js`, `scenes/Level.js`).
+- 2026-12-15 — Fix: el jefe se quedaba parado (no cabía bajo las plataformas de la fila 7 de la arena y chocaba contra ellas). Arena rediseñada (fila 7 solo a la izquierda, fila 5 y 3 sobre su recorrido), `bossMin` = columna 12 y vuelta atrás si choca (`levels.js`, `scenes/Level.js`).
 - 2026-12-15 — Salto variable: pulsar más tiempo salta más (32 → 108 px entre un toque y ≥ 0,2 s), con `JUMP_MIN = 0,55`, `jumpKeys` y `jumpCuttable`; el despegue sigue registrándose por evento (`scenes/Level.js`).
 - 2026-12-15 — Animación de pies y alas: nuevo `rig.js` (`PenguinRig`) que trocea el pingüino en cuerpo/alas/pies y los anima al andar, saltar, aterrizar y en reposo; el sprite físico pasa a ser invisible y el rig lo sigue; osos y jefe se bambolean (`rig.js`, `scenes/Level.js`).
 - 2026-12-15 — Fix: al caer por un agujero el pingüino reaparecía hundido en el suelo (se usaba `setPosition`; ahora `body.reset` en `scenes/Level.js`). Verificado: tras caer vuelve a `y=342`, apoyado en el suelo.

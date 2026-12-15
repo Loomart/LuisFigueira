@@ -161,15 +161,17 @@ for (let n = 1; n <= 9; n += 1) LEVELS.push(generateLevel(n));
 
 // Nivel 13: jefe final. Arena cerrada de 32 columnas. `Z` = jefe. El cofre (`X`) no aparece
 // hasta derrotarlo (ver Level.js: se pisa 5 veces, cada vez más rápido, y dispara bolas).
+// OJO: el jefe mide 72 px y NO cabe bajo una plataforma de la fila 7 (hueco de 40 px). Las plataformas
+// de la fila 7 van solo en la zona del jugador (columnas < 12, fuera del recorrido del jefe, que va de
+// la columna 12 a la 29); sobre su recorrido solo puede haber plataformas de la fila 5 o más altas.
 LEVELS.push({
   boss: true,
   timeScale: 1.5,
   rows: build(32, [], (put) => {
-    put(8, 2, 'P'); put(8, 4, 'cc');
-    put(7, 8, '####'); put(6, 8, 'cc');
-    put(5, 14, '####'); put(4, 14, 'cc');
-    put(7, 20, '####'); put(6, 21, 'cc');
-    put(8, 12, 'S');
+    put(8, 2, 'P');
+    put(7, 4, '####'); put(6, 4, 'cc');
+    put(5, 9, '####'); put(4, 9, 'cc');
+    put(3, 14, '###'); put(2, 14, 'cc');
     put(8, 27, 'Z');
     put(8, 30, 'X');
   }),

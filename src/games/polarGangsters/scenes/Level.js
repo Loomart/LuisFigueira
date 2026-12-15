@@ -198,7 +198,7 @@ export default class Level extends Phaser.Scene {
     b.dir = -1;
     b.invulUntil = 0;
     this.boss = b;
-    this.bossMin = 7 * TILE;
+    this.bossMin = 12 * TILE; // la zona de la izquierda (plataformas bajas) es del jugador
     this.bossMax = (this.rows[0].length - 3) * TILE;
   }
 
@@ -446,6 +446,7 @@ export default class Level extends Phaser.Scene {
   }
 
   hurt(dir = 0, force = false) {
+    if (this.registry.get('dev')?.god) return; // modo dev inmortal
     const now = this.time.now;
     if (this.finished || now < this.invulUntil) return;
     if (this.shield && !force) {
@@ -472,7 +473,7 @@ export default class Level extends Phaser.Scene {
     if (this.hills) this.hills.tilePositionX = this.cameras.main.scrollX * 0.3;
     this.rig.update(delta, this.player); // también al terminar (cae y se tiñe de rojo)
     if (this.finished) return;
-    this.remaining -= delta;
+    if (!this.registry.get('dev')?.god) this.remaining -= delta; // inmortal también para el tiempo
     if (this.remaining <= 0) {
       this.timeText.setText(formatTime(0));
       this.lose('time');
@@ -535,8 +536,8 @@ export default class Level extends Phaser.Scene {
     // Jefe: va y viene por la arena, cada vez más rápido, y dispara bolas hacia el jugador.
     if (this.boss?.active && !this.bossDead) {
       const bs = this.boss;
-      if (bs.x < this.bossMin) bs.dir = 1;
-      else if (bs.x > this.bossMax) bs.dir = -1;
+      if (bs.x < this.bossMin || bs.body.blocked.left) bs.dir = 1;
+      else if (bs.x > this.bossMax || bs.body.blocked.right) bs.dir = -1;
       const lost = BOSS_HP - bs.hp;
       bs.setVelocityX(bs.dir * (this.settings.enemySpeed * 1.4 + lost * 14));
       bs.setFlipX(bs.dir > 0);

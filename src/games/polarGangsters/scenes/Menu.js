@@ -1,4 +1,5 @@
 import Phaser from 'phaser';
+import { LEVELS } from '../levels';
 
 export const HEROES = ['p1', 'p2', 'p3', 'p4', 'p5', 'p6'];
 export const VILLAINS = ['b1', 'b2', 'b3', 'b4', 'b5', 'b6'];
@@ -31,6 +32,9 @@ export default class Menu extends Phaser.Scene {
       note.setAlpha(music.isMuted() ? 0.5 : 1);
       if (!music.isMuted()) music.start();
     });
+
+    const dev = this.registry.get('dev');
+    if (dev) this.buildDev(dev);
 
     const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 
@@ -73,7 +77,7 @@ export default class Menu extends Phaser.Scene {
       card.on('pointerout', () => card.setStrokeStyle(3, 0xe8fff4, 0.5));
       card.on('pointerup', () => {
         card.disableInteractive();
-        const start = () => this.scene.start('Level', { level: 0, hero: key, coins: 0, lives: settings.lives });
+        const start = () => this.scene.start('Level', { level: dev ? dev.level : 0, hero: key, coins: 0, lives: settings.lives });
         if (reduced) { start(); return; }
         this.tweens.killTweensOf(img);
         img.setAngle(0).setScale(base).setY(baseY);
@@ -81,8 +85,31 @@ export default class Menu extends Phaser.Scene {
       });
     });
 
-    this.add.text(W / 2, H - 28, tx.controls, {
-      ...FONT, fontSize: '14px', color: '#e8fff4', align: 'center', wordWrap: { width: W - 60 },
-    }).setOrigin(0.5);
+    if (!dev) { // en modo dev el hueco lo ocupa el selector de nivel
+      this.add.text(W / 2, H - 28, tx.controls, {
+        ...FONT, fontSize: '14px', color: '#e8fff4', align: 'center', wordWrap: { width: W - 60 },
+      }).setOrigin(0.5);
+    }
+  }
+
+  /** Modo desarrollo: elegir el nivel de salida (y ser inmortal) para no tener que pasarlos todos. Solo en inglés a propósito. */
+  buildDev(dev) {
+    const y = 396;
+    this.add.text(14, y, 'DEV', { ...FONT, fontSize: '14px', color: '#ffd84a' }).setOrigin(0, 0.5);
+    const paint = [];
+    LEVELS.forEach((lv, i) => {
+      const x = 70 + i * 36;
+      const box = this.add.rectangle(x, y, 32, 26, 0x17304a, 0.9).setStrokeStyle(2, 0xe8fff4, 0.6).setInteractive({ useHandCursor: true });
+      this.add.text(x, y, lv.boss ? 'B' : String(i + 1), { ...FONT, fontSize: '13px', color: '#fff' }).setOrigin(0.5);
+      box.on('pointerup', () => { dev.level = i; paint.forEach((f) => f()); });
+      paint.push(() => box.setFillStyle(dev.level === i ? 0xd6294f : 0x17304a, 0.9));
+    });
+    const gx = 70 + LEVELS.length * 36 + 40;
+    const god = this.add.rectangle(gx, y, 76, 26, 0x17304a, 0.9).setStrokeStyle(2, 0xe8fff4, 0.6).setInteractive({ useHandCursor: true });
+    const godText = this.add.text(gx, y, '', { ...FONT, fontSize: '12px', color: '#fff' }).setOrigin(0.5);
+    const paintGod = () => { god.setFillStyle(dev.god ? 0x2e9d5a : 0x17304a, 0.9); godText.setText(dev.god ? 'GOD: ON' : 'GOD: off'); };
+    god.on('pointerup', () => { dev.god = !dev.god; paintGod(); });
+    paint.push(paintGod);
+    paint.forEach((f) => f());
   }
 }
