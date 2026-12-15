@@ -675,7 +675,8 @@
       "timeHint": "Los niveles largos y el jefe tienen tiempo extra automáticamente.",
       "done": "Hecho",
       "seconds": "s",
-      "boss1": "¡Jefe!"
+      "boss1": "¡Jefe!",
+      "resume": "Continuar partida"
     }
   },
   "projects": {

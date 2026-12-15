@@ -46,6 +46,7 @@ const Adventure = ({ settings, onClose }) => {
       needKey: k('needKey'),
       boss: k('boss'),
       boss1: k('boss1'),
+      resume: k('resume'),
       orbShield: k('orbShield'),
       orbHeal: k('orbHeal'),
       orbDouble: k('orbDouble'),

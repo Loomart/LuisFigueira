@@ -19,6 +19,9 @@ export const openSettingsButton = (scene, x, y, r, from, fixed = false) => {
 export default class Menu extends Phaser.Scene {
   constructor() { super('Menu'); }
 
+  /** `resume`: true si se llega desde una partida en pausa (botón de casa de `Level`): se ofrece «Continuar». */
+  init(data) { this.resuming = Boolean(data?.resume); }
+
   create() {
     const tx = this.registry.get('tx');
     const settings = this.registry.get('settings');
@@ -91,7 +94,10 @@ export default class Menu extends Phaser.Scene {
       card.on('pointerup', () => {
         card.disableInteractive();
         this.registry.get('sfx').play('select');
-        const start = () => this.scene.start('Level', { level: dev ? dev.level : 0, hero: key, coins: 0, lives: settings.lives });
+        const start = () => {
+          this.scene.stop('Level'); // descarta la partida en pausa, si la había
+          this.scene.start('Level', { level: dev ? dev.level : 0, hero: key, coins: 0, lives: settings.lives });
+        };
         if (reduced) { start(); return; }
         this.tweens.killTweensOf(img);
         img.setAngle(0).setScale(base).setY(baseY);
@@ -99,11 +105,31 @@ export default class Menu extends Phaser.Scene {
       });
     });
 
-    if (!dev) { // en modo dev el hueco lo ocupa el selector de nivel
+    if (this.resuming) this.buildResume(tx, music, dev);
+
+    if (!dev && !this.resuming) { // en modo dev el hueco lo ocupa el selector de nivel; con «Continuar» también
       this.add.text(W / 2, H - 28, tx.controls, {
         ...FONT, fontSize: '14px', color: '#e8fff4', align: 'center', wordWrap: { width: W - 60 },
       }).setOrigin(0.5);
     }
+  }
+
+  /** Botón «Continuar»: cierra el menú y reanuda la partida en pausa justo donde estaba. */
+  buildResume(tx, music, dev) {
+    const { width: W, height: H } = this.scale;
+    const y = dev ? H - 14 : H - 30;
+    const h = dev ? 26 : 36;
+    const btn = this.add.rectangle(W / 2, y, 260, h, 0x2e9d5a).setStrokeStyle(3, 0xffffff).setInteractive({ useHandCursor: true });
+    this.add.text(W / 2, y, `▶  ${tx.resume}`, { ...FONT, fontSize: dev ? '16px' : '20px', color: '#fff' }).setOrigin(0.5);
+    btn.on('pointerover', () => btn.setFillStyle(0x38b86a));
+    btn.on('pointerout', () => btn.setFillStyle(0x2e9d5a));
+    const go = () => {
+      music.start('game');
+      this.scene.stop();
+      this.scene.resume('Level');
+    };
+    btn.on('pointerup', go);
+    this.input.keyboard.once('keydown-ENTER', go);
   }
 
   /** Modo desarrollo: elegir el nivel de salida (y ser inmortal) para no tener que pasarlos todos. Solo en inglés a propósito. */

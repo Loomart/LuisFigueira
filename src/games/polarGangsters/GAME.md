@@ -31,7 +31,7 @@ Plataformas lateral hecho con **Phaser 4** (`phaser@^4.3`, arcade physics). Es u
 1. `games.js` carga el wrapper con `lazy()`, así Phaser queda en su propio chunk (~1,97 MB, 448 KB gzip). **No importes Phaser fuera de `src/games/polarGangsters/`.**
 2. El wrapper crea el juego en un `useEffect` y lo destruye al desmontar (`game.destroy(true)`). Las dependencias del efecto son `[settings, t, speak]`: si cambia el idioma, el juego se reinicia.
 3. Los datos pasan a Phaser por el **registry** (se rellena en `callbacks.preBoot`): `assets` (`{nombre: url}`), `tx`, `speak`, `settings`. Las escenas los leen con `this.registry.get(...)`.
-4. Escenas: `Boot → Menu → Level (×20, con datos {level, hero, coins, lives}) → End → Menu`.
+4. Escenas: `Boot → Menu → Level (×20, con datos {level, hero, coins, lives}) → End → Menu`. Además `Settings` (se abre encima) y el **menú de pausa**: desde `Level`, el botón de casa pausa la partida y lanza `Menu` con `{resume: true}` (ver «Volver al menú»).
 
 ## Escena `Level` (jugabilidad)
 
@@ -43,6 +43,7 @@ Plataformas lateral hecho con **Phaser 4** (`phaser@^4.3`, arcade physics). Es u
 - **Cañones** (`C`): **cuerpo estático** (`cannonGrp`) que se pisa igual que un oso (`touchCannon`: cayendo y a <22 px de su parte superior): explota (`boom`), +3 monedas y rebote, y su temporizador de disparo se cancela; **de lado hace daño**. Disparan hacia la izquierda cada 2,6 s solo si el jugador está a ≤520 px a su izquierda, con retroceso y un fogonazo (explosión pequeña). La bola es `spawnBall`: sprite animado `fireball` de 72 px (el jefe, 84 px) a `enemySpeed × 4` px/s; **solo la cabeza hace daño** (cuerpo de 30 % × 45 % del fotograma; el cuerpo físico no se voltea con `flipX`, por eso el offset depende de la dirección). Explota al chocar con el suelo o con el jugador y se destruye a los 4,5 s. No hay cañones bajo plataformas de la fila 7: si se añade uno, dejar sitio para saltarlo.
 - **Explosiones** (`boom(x, y, size, delay)` en `Level.js`): sprite `exp1`→`exp5` que se autodestruye. Se usan al pisar un oso (+ `stomp` y `boom`), al destruir un cañón, en el fogonazo, al estallar una bola, al golpear al jefe y en su derrota (5 explosiones escalonadas).
 - **Monedas** `c` (+1), **orbes** (+3 y efecto), **llave** `K`, **cofre** `X` (sin llave muestra pista; con llave: +10 monedas, pasa de nivel; tras el nivel 3 → `End` victoria).
+- **Vida por monedas**: cada **100 monedas** acumuladas (`COINS_PER_LIFE` en `Level.js`; se cuentan entre niveles) dan **1 vida**, sin superar `maxLives` (`coinLife()`, llamado desde `refreshHud`, así vale para cualquier fuente de monedas: moneda, orbe, pisotón, cañón, cofre, jefe). Si ya se está al máximo, esa centena **se pierde** (no se guarda en reserva); si se saltan varias centenas de golpe se suman hasta el tope. `coinTier` guarda las centenas ya premiadas y se inicializa con las monedas que llegan del nivel anterior, así no se premia dos veces. Sale «♥ +1» y suena `life`.
 - Las vidas y monedas se arrastran entre niveles. El orbe verde cura 1 (máximo `max(settings.lives, vidas actuales)`).
 
 ## Niveles (`levels.js`)
@@ -86,7 +87,8 @@ Nombres (clave Phaser = nombre del archivo sin extensión; se cargan automática
 
 - `p1`–`p6`: pingüinos (Rookie, Wacko Afro, Mr. Maviosso, Stryker Fist, Genius Lee, Lady Beachy).
 - `b1`–`b6`: osos polares (enemigos y pantalla de derrota).
-- `coin`, `orbR`, `orbG`, `orbB`, `saw1`, `saw2`, `cannon`, `key`, `chest`, `chestOpen`.
+- `coin` (estática; la usa el juego sencillo `polarGangsters`), `orbR`, `orbG`, `orbB`, `saw1`, `saw2`, `cannon`, `key`, `chest`, `chestOpen`.
+- **Moneda giratoria**: `coin1`–`coin5` (80×80, recortadas de la fila «Coins» de la hoja: de frente, girando, de canto, girando al otro lado y de frente; `coin1` y `coin5` son iguales, así el frente se mantiene un instante). Animación `coinSpin` (10 fps, en bucle) creada en `Boot.create`; cada moneda del nivel arranca en un punto distinto del giro (`anims.setProgress`) y la pantalla final también la usa. Sustituye al falso giro con un tween de `scaleX`.
 - **Efectos animados** (recortados de la sección «Explosions» y «Cannon Ball» de la hoja grande `Polar Gangsters.png`; ese PNG de 2,7 MB se queda en la carpeta como fuente pero **no se empaqueta**, el glob solo coge `*.webp`; no lo subas al repo sin pensarlo): `fire1`–`fire3` (bola de fuego de 640×330, cabeza a la derecha, la cola cambia en cada fotograma; los tres comparten lienzo) y `exp1`–`exp5` (explosión en 5 fases, lienzos de 440×440 con el efecto centrado). Las animaciones `fireball` (14 fps, en bucle) y `explode` (18 fps, una vez) se crean en `Boot.create`. Se recortan con un script de Pillow (no está en el repo): rojo del fondo → alfa y se des-mezcla el color del fondo.
 - Generadas por código (`textures.js`): `tile`, `bg`, `hills`, `flake`.
 
@@ -144,6 +146,13 @@ No confundir con los **ajustes del panel admin** (`settings`, más abajo): estos
 - **Persistencia**: solo con consentimiento de cookies de **preferencias** (igual que el tema, ver `ConsentContext`): el wrapper pasa `prefsStore` a `createGame` y guarda en `localStorage` (`STORAGE_KEYS.GAME_PREFS`); sin consentimiento duran la sesión. Comprobado: se recuerdan tras recargar.
 - Textos (i18n): `settings`, `music`, `effects`, `timePerLevel`, `timeHint`, `done`, `seconds` en `games.polarGangstersAdventure.*`.
 
+## Volver al menú y continuar (`goMenu` en `Level.js`, `buildResume` en `Menu.js`)
+
+- En `Level`, bajo el ♪ y el ⚙, hay un botón de **casa** (`buildHomeButton`). `goMenu()` hace `scene.pause()` en `Level` (la partida queda congelada con todo su estado: tiempo, vidas, monedas, llave, enemigos), `scene.launch('Menu', { resume: true })` y `bringToTop('Menu')` (el orden de escenas pone `Level` por encima de `Menu` y, sin esto, el menú se dibuja tapado). Se ignora si el nivel ya terminó (`finished`).
+- Con `resume: true` el menú muestra un botón verde **«Continuar partida»** abajo (también con Enter) y oculta el texto de controles: `scene.stop()` del menú + `scene.resume('Level')` + `music.start('game')`. Al reanudar, `Level` limpia las teclas y botones táctiles «pegados» (evento `resume`).
+- Si en lugar de continuar se elige un pingüino, el menú hace `scene.stop('Level')` y empieza una partida nueva desde el nivel 1 (o el del selector dev); solo queda un `Level` activo.
+- Solo se guarda **una** partida en pausa y solo mientras la pestaña/modal sigue abierta (no se persiste en `localStorage`; al cerrar el modal el juego se destruye).
+
 ## HUD (`buildHud` / `refreshHud` en `Level.js`)
 
 Estilo de «Infos» y «Life Bar» de la hoja. Las **píldoras** (borde marino `0x0b2f4b` con sombra, interior azul `0x2f7aa8`, separador) y la **barra de vida** se dibujan con `Graphics` para adaptarse al valor; los **iconos** son recortes de la hoja: `hudCoin` (pila de monedas), `hudKey` (llave) y `hudHeart` (corazón **sin el número**: se borró el dígito pintando encima el color del interior). El cronómetro `hudClock` se dibuja por código en `textures.js` (la hoja no trae reloj). Todo es `scrollFactor 0`, `depth 100`.
@@ -161,6 +170,7 @@ Estilo de «Infos» y «Life Bar» de la hoja. Las **píldoras** (borde marino `
 | `jump` / `jump2` | salto / doble salto |
 | `land` | aterrizar tras ≥ 0,18 s en el aire |
 | `coin` / `orb` / `key` | coger moneda / orbe / llave |
+| `life` | vida ganada al llegar a 100 monedas |
 | `hurt` | perder una vida (oso, sierra, bala, jefe, caída) |
 | `shield` | el escudo absorbe un golpe |
 | `pit` | silbido al caer por un agujero (una vez por caída, al pasar `y > 440`) |
@@ -191,7 +201,7 @@ Para añadir un ajuste: declararlo ahí, usarlo vía `this.settings.<clave>`, y 
 
 Toda cadena visible va en **los tres** `translation.json` (`en`, `es`, `pt`):
 - `games.items.polarGangstersAdventure.{title,description}` (tarjeta y título del modal; el título también se usa dentro del juego).
-- `games.polarGangstersAdventure.*`: `rotate` (aviso de girar el móvil), `pick`, `controls`, `level` (contiene `{{n}}`, lo sustituye `Level.js` con `.replace`, no i18next), `needKey`, `boss`, `boss1`, `orbShield`, `orbHeal`, `orbDouble`, `win`, `lose`, `timeUp`, `again`.
+- `games.polarGangstersAdventure.*`: `rotate` (aviso de girar el móvil), `pick`, `controls`, `level` (contiene `{{n}}`, lo sustituye `Level.js` con `.replace`, no i18next), `needKey`, `boss`, `boss1`, `resume`, `orbShield`, `orbHeal`, `orbDouble`, `win`, `lose`, `timeUp`, `again`.
 - Nombres de héroes: se reutiliza `games.polarGangsters.heroes.p1..p6`.
 - Ajustes admin: `admin.gameSettings.params.polarGangstersAdventure.*`.
 
@@ -217,6 +227,9 @@ Las cadenas nuevas se pasan a Phaser añadiéndolas al objeto `tx` del wrapper (
 Añade una línea nueva arriba por cada cambio: `AAAA-MM-DD — qué cambió y por qué (archivos clave)`.
 
 - 2026-12-14 — Fix definitivo del atasco bajo plataformas: se revierte la subida de plataformas (filas 7/5/3 otra vez, `jumpPower` 520, 480–700) y se reducen pingüino y osos a 38 px (`CHAR_H`) para que quepan en el hueco de 40 px. Se elimina el salto corto al soltar la tecla, que impedía subir (`Level.js`, `levels.js`, `data/gameSettings.js`).
+- 2026-12-15 — Vida extra cada 100 monedas (acumuladas entre niveles), con tope en `maxLives`; la centena se consume aunque no quepa; aviso «♥ +1» y sonido `life` (`scenes/Level.js`, `sfx.js`).
+- 2026-12-15 — Botón de casa en la partida: pausa el nivel y abre el menú principal, que ofrece «Continuar partida» para reanudar exactamente donde se dejó (o empezar otra de cero). Nueva clave i18n `resume` (`scenes/Level.js`, `scenes/Menu.js`, wrapper, 3 `translation.json`).
+- 2026-12-15 — Monedas con giro real: 5 fotogramas de la hoja (`coin1-5`) y animación `coinSpin` (con desfase por moneda) en lugar del tween de `scaleX`; también gira la de la pantalla final (`scenes/Boot.js`, `Level.js`, `End.js`, 5 `.webp`).
 - 2026-12-15 — HUD nuevo con el estilo de la hoja: píldoras de monedas, llave y cronómetro, y barra de vida con corazón (relleno según las vidas, el corazón late al perder una); nuevos assets `hudCoin`, `hudKey`, `hudHeart` y `hudClock` (por código). Sustituye a los rectángulos con texto y a los corazones ♥ de texto (`scenes/Level.js`, `textures.js`, 3 `.webp`).
 - 2026-12-15 — Cañones y explosiones: los cañones son cuerpos estáticos que se pisan para destruirlos (explotan, +3, rebote; de lado dañan); disparos animados con `fire1-3` (bola de fuego con cola, hitbox solo en la cabeza) y fogonazo + retroceso; explosiones `exp1-5` al pisar osos, destruir cañones, chocar las bolas y golpear/derrotar al jefe; sonido nuevo `boom`. Se elimina `cannonball.webp` (sustituido por `fire1-3`). Nuevos assets recortados de la hoja grande (`Polar Gangsters.png`, que no se empaqueta) (`scenes/Boot.js`, `scenes/Level.js`, `sfx.js`, 8 `.webp`).
 - 2026-12-15 — **20 niveles**: jefe en el 10 (oso `b2`, 5 pisotones) y jefe final en el 20 (oso `b4`, 8 pisotones, ×1,25 de velocidad, arena de 36 columnas). Generados: 4-9 (n = 1..6) y 11-19 (n = 7..15; dificultad con tope). `bossArena()` y `bossCfg` parametrizan el jefe; nueva clave i18n `boss1`; el menú dev muestra 20 botones (`levels.js`, `scenes/Level.js`, `scenes/Menu.js`, wrapper, 3 `translation.json`). Los niveles 10-12 anteriores (n = 7..9) ahora son 11-13. Sin jugar de principio a fin: la dificultad de 11-19 está sin ajustar.

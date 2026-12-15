@@ -675,7 +675,8 @@
       "timeHint": "Long levels and the boss get extra time automatically.",
       "done": "Done",
       "seconds": "s",
-      "boss1": "Boss!"
+      "boss1": "Boss!",
+      "resume": "Continue game"
     }
   },
   "projects": {

@@ -21,7 +21,7 @@ export default class End extends Phaser.Scene {
 
     const msg = win ? tx.win : (reason === 'time' ? tx.timeUp : tx.lose);
     this.add.text(W / 2, 250, msg, { ...FONT, fontSize: '34px', color: '#fff', stroke: '#d6294f', strokeThickness: 7 }).setOrigin(0.5);
-    const coin = this.add.image(W / 2 - 46, 298, 'coin');
+    const coin = this.add.sprite(W / 2 - 46, 298, 'coin1').play('coinSpin');
     coin.setScale(30 / coin.height);
     this.add.text(W / 2 - 24, 298, String(coins), { ...FONT, fontSize: '26px', color: '#ffd84a' }).setOrigin(0, 0.5);
 

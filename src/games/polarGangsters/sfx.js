@@ -76,6 +76,7 @@ export const createSfx = () => {
     land: () => tone('sine', 140, 60, 0.09, 0.18),
     coin: () => { tone('triangle', 988, 988, 0.07, 0.12); tone('triangle', 1319, 1319, 0.16, 0.12, 0.06); },
     orb: () => seq('triangle', [72, 76, 79, 84], 0.06, 0.16, 0.12),
+    life: () => seq('triangle', [76, 80, 83, 88, 95], 0.07, 0.2, 0.13),
     key: () => seq('square', [79, 84, 88], 0.08, 0.14, 0.07),
     hurt: () => { tone('sawtooth', 420, 90, 0.28, 0.13); noise(0.15, 0.12, 'lowpass', 2000, 300); },
     shield: () => { tone('sine', 1500, 2500, 0.1, 0.1); noise(0.1, 0.07, 'highpass', 3000, 5000); },

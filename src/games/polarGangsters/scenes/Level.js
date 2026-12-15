@@ -6,6 +6,7 @@ import { PenguinRig } from '../rig';
 const RUN = 210;
 const COYOTE_MS = 110;
 const BOSS_H = 72;
+const COINS_PER_LIFE = 100; // cada 100 monedas, una vida extra (sin pasar del máximo)
 const JUMP_BUFFER_MS = 150; // un toque justo antes de aterrizar también salta
 const JUMP_MIN = 0.55; // un toque rápido salta con esta fracción de la velocidad; mantener pulsado llega al 100 %
 // Altura visual de pingüino y osos. Debe ser < TILE (40): las plataformas más bajas
@@ -40,6 +41,7 @@ export default class Level extends Phaser.Scene {
     this.shownSecs = -1;
     this.lives = this.d.lives;
     this.maxLives = Math.max(this.settings.lives, this.lives);
+    this.coinTier = Math.floor(this.d.coins / COINS_PER_LIFE); // centenas ya premiadas (las monedas se arrastran entre niveles)
     this.hasKey = false;
     this.shield = false;
     this.canDouble = false;
@@ -151,8 +153,9 @@ export default class Level extends Phaser.Scene {
           case '#': this.ground.create(x, y, 'tile'); break;
           case 'P': this.spawn = { x, y: bottom - 26 }; break;
           case 'c': {
-            const s = fit(this.coinsGrp.create(x, y, 'coin'), 22).refreshBody();
-            this.tweens.add({ targets: s, scaleX: s.scaleX * 0.75, yoyo: true, repeat: -1, duration: 500 + (c % 5) * 60 });
+            const s = fit(this.coinsGrp.create(x, y, 'coin1'), 22).refreshBody();
+            s.play('coinSpin'); // giro real de 5 fotogramas; cada moneda empieza en un punto distinto del giro
+            s.anims.setProgress(((c * 7) % 10) / 10);
             break;
           }
           case 'r': case 'g': case 'b': {
@@ -394,7 +397,20 @@ export default class Level extends Phaser.Scene {
     this.refreshHud();
   }
 
+  /** Cada 100 monedas (acumuladas entre niveles) da una vida, sin superar `maxLives`. La centena se consume aunque no quepa. */
+  coinLife() {
+    const tier = Math.floor(this.coins / COINS_PER_LIFE);
+    if (tier <= this.coinTier) return;
+    const gained = tier - this.coinTier;
+    this.coinTier = tier;
+    if (this.lives >= this.maxLives || this.lives <= 0 || !this.player) return;
+    this.lives = Math.min(this.maxLives, this.lives + gained);
+    this.sfx('life');
+    this.popup(this.player.x, this.player.y - 34, '♥ +1', '#ff9fb2');
+  }
+
   refreshHud() {
+    this.coinLife();
     this.coinText.setText(String(this.coins));
     const lives = Math.max(0, this.lives);
     this.heartText.setText(String(lives));
@@ -448,6 +464,30 @@ export default class Level extends Phaser.Scene {
     this.touchBtns.forEach((b) => b.circle.setFillStyle(0xffffff, t[b.flag] ? 0.55 : 0.25));
   }
 
+  /** Botón de casa: pausa la partida y abre el menú principal, que ofrece «Continuar» (ver Menu.js). */
+  buildHomeButton(x, y, r) {
+    const fix = (o) => o.setScrollFactor(0).setDepth(150);
+    const btn = fix(this.add.circle(x, y, r, 0x0d3b56, 0.7)).setStrokeStyle(2, 0xe8fff4, 0.6).setInteractive({ useHandCursor: true });
+    const k = r / 16;
+    const g = fix(this.add.graphics());
+    g.fillStyle(0xffffff, 1);
+    g.fillTriangle(x - 10 * k, y - 1 * k, x, y - 10 * k, x + 10 * k, y - 1 * k); // tejado
+    g.fillRect(x - 6.5 * k, y - 1 * k, 13 * k, 9.5 * k); // paredes
+    g.fillStyle(0x0d3b56, 1).fillRect(x - 2 * k, y + 3 * k, 4 * k, 5.5 * k); // puerta
+    btn.on('pointerup', () => this.goMenu());
+    // Al volver con «Continuar» no deben quedar teclas ni botones táctiles «pegados».
+    const onResume = () => { this.jumpKeys.clear(); if (this.touch) Object.keys(this.touch).forEach((f) => { this.touch[f] = false; }); };
+    this.events.on('resume', onResume);
+    this.events.once('shutdown', () => this.events.off('resume', onResume));
+  }
+
+  goMenu() {
+    if (this.finished) return;
+    this.scene.pause();
+    this.scene.launch('Menu', { resume: true });
+    this.scene.bringToTop('Menu'); // el orden de escenas pone Level por encima de Menu: sin esto el menú queda tapado
+  }
+
   buildMusic() {
     const music = this.registry.get('music');
     music.start('game');
@@ -468,6 +508,7 @@ export default class Level extends Phaser.Scene {
       paint();
     });
     openSettingsButton(this, x, y + (big ? 52 : 42), big ? 22 : 16, 'Level', true);
+    this.buildHomeButton(x, y + (big ? 104 : 84), big ? 22 : 16);
   }
 
   /** Efecto de sonido (síntesis en sfx.js). */
@@ -517,7 +558,7 @@ export default class Level extends Phaser.Scene {
     fit(chest, 62);
     this.player.setVelocityX(0);
     for (let i = 0; i < 8; i += 1) {
-      const c = this.add.image(chest.x, chest.y - 10, 'coin').setDepth(40);
+      const c = this.add.image(chest.x, chest.y - 10, 'coin1').setDepth(40);
       fit(c, 18);
       this.tweens.add({ targets: c, x: chest.x + (i - 3.5) * 22, y: chest.y - 70 - (i % 3) * 14, alpha: 0, duration: 800, ease: 'Cubic.easeOut' });
     }
