@@ -456,14 +456,14 @@ export default class Level extends Phaser.Scene {
     const SHADE = 0x07243a;
     const BLUE = 0x2f7aa8;
     // Píldora: borde marino con sombra, interior azul y (opcional) separador entre el icono y el valor.
-    const pill = (x, y, w, h, divX) => {
-      const g = fix(this.add.graphics());
+    const drawPill = (g, x, y, w, h, divX) => {
       g.fillStyle(SHADE, 1).fillRoundedRect(x, y + 3, w, h, h / 2);
       g.fillStyle(NAVY, 1).fillRoundedRect(x, y, w, h, h / 2);
       g.fillStyle(BLUE, 1).fillRoundedRect(x + 4, y + 4, w - 8, h - 8, (h - 8) / 2);
       if (divX) g.fillStyle(NAVY, 1).fillRect(x + divX, y + 8, 3, h - 16);
       return g;
     };
+    const pill = (x, y, w, h, divX) => drawPill(fix(this.add.graphics()), x, y, w, h, divX);
     const num = (x, y, size = 22) => fix(this.add.text(x, y, '', { ...FONT, fontSize: `${size}px`, color: '#fff' })).setOrigin(0, 0.5);
 
     // Monedas (arriba a la izquierda).
@@ -476,6 +476,17 @@ export default class Level extends Phaser.Scene {
     this.keyPill = [pill(148, 6, 70, PH, 46), fit(fix(this.add.image(148 + 25, 6 + PH / 2, 'hudKey')), 26), num(148 + 56, 6 + PH / 2).setText('1')];
     this.keyPill.forEach((o) => o.setVisible(false));
 
+    // Poderes activos, debajo de las monedas: escudo (hasta que absorbe un golpe) y doble salto (todo el nivel; el rayo
+    // se atenúa mientras el segundo salto ya está gastado en el aire). Iconos de «Skills» de la hoja.
+    const SY = 6 + PH + 6;
+    const skill = (key) => {
+      const c = this.add.container(0, SY).setScrollFactor(0).setDepth(100).setVisible(false);
+      const g = drawPill(this.add.graphics().setScrollFactor(0), 0, 0, 52, 32, 0);
+      const icon = fit(this.add.image(26, 16, key).setScrollFactor(0), 22);
+      c.add([g, icon]);
+      return { c, icon, base: icon.scaleX };
+    };
+    this.skills = { shield: skill('hudShield'), double: skill('hudBolt') };
     // Temporizador (cuenta atrás) arriba en el centro.
     pill(W / 2 - 72, 6, 144, PH, 46);
     fit(fix(this.add.image(W / 2 - 72 + 25, 6 + PH / 2, 'hudClock')), 26);
@@ -507,6 +518,18 @@ export default class Level extends Phaser.Scene {
     this.lives = Math.min(this.maxLives, this.lives + gained);
     this.sfx('life');
     this.popup(this.player.x, this.player.y - 34, '♥ +1', '#ff9fb2');
+  }
+
+  /** Muestra u oculta el indicador de un poder (`shield` | `double`) y recoloca los visibles de izquierda a derecha. */
+  setSkill(name, on) {
+    const sk = this.skills[name];
+    if (sk.c.visible === on) return;
+    sk.c.setVisible(on);
+    if (on && !this.reduced) {
+      this.tweens.add({ targets: sk.icon, scale: { from: sk.base * 1.8, to: sk.base }, duration: 320, ease: 'Back.easeOut' });
+    }
+    let x = 8;
+    ['shield', 'double'].forEach((k) => { if (this.skills[k].c.visible) { this.skills[k].c.x = x; x += 60; } });
   }
 
   refreshHud() {
@@ -635,9 +658,9 @@ export default class Level extends Phaser.Scene {
     const { x, y } = o;
     o.destroy();
     this.coins += 3;
-    if (kind === 'r') { this.shield = true; this.popup(x, y, this.tx.orbShield, '#ff9fb2'); }
+    if (kind === 'r') { this.shield = true; this.setSkill('shield', true); this.popup(x, y, this.tx.orbShield, '#ff9fb2'); }
     if (kind === 'g') { this.lives = Math.min(this.maxLives, this.lives + 1); this.popup(x, y, this.tx.orbHeal, '#9dffb0'); }
-    if (kind === 'b') { this.canDouble = true; this.popup(x, y, this.tx.orbDouble, '#9fe7ff'); }
+    if (kind === 'b') { this.canDouble = true; this.setSkill('double', true); this.popup(x, y, this.tx.orbDouble, '#9fe7ff'); }
     this.refreshHud();
   }
 
@@ -706,6 +729,7 @@ export default class Level extends Phaser.Scene {
     if (this.finished || now < this.invulUntil) return;
     if (this.shield && !force) {
       this.shield = false;
+      this.setSkill('shield', false);
       this.sfx('shield');
       this.invulUntil = now + 700;
       return;
@@ -781,6 +805,7 @@ export default class Level extends Phaser.Scene {
       this.lastGround = time;
       this.usedDouble = false;
     } else this.airTime += delta / 1000;
+    if (this.canDouble) this.skills.double.icon.setAlpha(this.usedDouble ? 0.35 : 1); // gastado hasta volver a tocar suelo
     const jumpPressed = time - this.jumpAt < JUMP_BUFFER_MS;
     if (jumpPressed) {
       if (time - this.lastGround < COYOTE_MS) { p.setVelocityY(-this.settings.jumpPower); this.lastGround = -1e9; this.jumpAt = -1e9; this.jumpCuttable = true; this.sfx('jump'); }
