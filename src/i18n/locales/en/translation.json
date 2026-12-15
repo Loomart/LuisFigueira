@@ -305,6 +305,10 @@
       "polarGangstersAdventure": {
         "title": "Polar Gangsters: Adventure",
         "description": "Run and jump across the ice! Stomp bears, dodge saws and cannonballs, find the key and open the chest."
+      },
+      "scoutBoy": {
+        "title": "Scout Boy",
+        "description": "Run and jump around the camp collecting stars!"
       }
     },
     "ticTacToe": {
@@ -683,6 +687,10 @@
       "creditsSound": "Music & effects",
       "creditsSynth": "Synthesized live in your browser",
       "creditsThanks": "Made with love in the snow. Thanks for playing!"
+    },
+    "scoutBoy": {
+      "play": "Play",
+      "controls": "Arrows or A/D: walk (keep holding to run). Space/W: jump. Up/Down: ladders. J/X: attack. Down while running: slide."
     }
   },
   "projects": {
@@ -845,6 +853,9 @@
           "jumpPower": "Jump strength",
           "enemySpeed": "Enemy speed",
           "timeLimit": "Time limit (per level)"
+        },
+        "scoutBoy": {
+          "jumpPower": "Jump power"
         }
       },
       "pick": "Pick a game"

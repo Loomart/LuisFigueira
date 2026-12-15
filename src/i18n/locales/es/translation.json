@@ -305,6 +305,10 @@
       "polarGangstersAdventure": {
         "title": "Polar Gangsters: Aventura",
         "description": "¡Corre y salta por el hielo! Pisa a los osos, esquiva sierras y balas de cañón, encuentra la llave y abre el cofre."
+      },
+      "scoutBoy": {
+        "title": "Scout Boy",
+        "description": "¡Corre y salta por el campamento recogiendo estrellas!"
       }
     },
     "ticTacToe": {
@@ -683,6 +687,10 @@
       "creditsSound": "Música y efectos",
       "creditsSynth": "Sintetizados en directo en tu navegador",
       "creditsThanks": "Hecho con cariño en la nieve. ¡Gracias por jugar!"
+    },
+    "scoutBoy": {
+      "play": "Jugar",
+      "controls": "Flechas o A/D: andar (y correr si mantienes). Espacio/W: saltar. ↑/↓: escaleras. J/X: atacar. ↓ corriendo: deslizarse."
     }
   },
   "projects": {
@@ -845,6 +853,9 @@
           "jumpPower": "Fuerza de salto",
           "enemySpeed": "Velocidad de los enemigos",
           "timeLimit": "Tiempo límite (por nivel)"
+        },
+        "scoutBoy": {
+          "jumpPower": "Fuerza de salto"
         }
       },
       "pick": "Elige un juego"
