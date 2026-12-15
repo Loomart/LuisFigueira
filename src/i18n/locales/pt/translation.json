@@ -690,9 +690,9 @@
     },
     "scoutBoy": {
       "play": "Jogar",
-      "controls": "Setas ou A/D: andar (e correr se mantiveres). Espaço/W: saltar. ↑/↓: escadas. J/X: atacar. ↓ a correr: deslizar.",
+      "controls": "Setas ou A/D: mover (Shift: passo lento). Espaço/W: saltar (toque = curto, manter = alto). ↑/↓: escadas. J/X: atacar. ↓ em movimento: deslizar.",
       "rotate": "Vira o telemóvel na horizontal para jogar",
-      "controlsTouch": "Usa os botões: ◀ ▶ mover, ▲ ▼ escadas, ✊ atacar, ⤒ saltar."
+      "controlsTouch": "Stick esquerdo: mover (cima/baixo em escadas; baixo em movimento: deslizar). Botões: punho = atacar, seta = saltar."
     }
   },
   "projects": {
@@ -857,7 +857,8 @@
           "timeLimit": "Tempo limite (por nível)"
         },
         "scoutBoy": {
-          "jumpPower": "Força do salto"
+          "jumpPower": "Força do salto",
+          "enemySpeed": "Velocidade dos inimigos"
         }
       },
       "pick": "Escolhe um jogo"

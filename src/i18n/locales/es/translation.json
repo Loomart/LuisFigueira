@@ -690,9 +690,9 @@
     },
     "scoutBoy": {
       "play": "Jugar",
-      "controls": "Flechas o A/D: andar (y correr si mantienes). Espacio/W: saltar. ↑/↓: escaleras. J/X: atacar. ↓ corriendo: deslizarse.",
+      "controls": "Flechas o A/D: moverse (Mayús: paso lento). Espacio/W: saltar (toque = salto corto, mantener = salto alto). ↑/↓: escaleras. J/X: atacar. ↓ en movimiento: deslizarse.",
       "rotate": "Gira el móvil en horizontal para jugar",
-      "controlsTouch": "Toca los botones: ◀ ▶ moverse, ▲ ▼ escaleras, ✊ atacar, ⤒ saltar."
+      "controlsTouch": "Stick izquierdo: moverse (arriba/abajo en escaleras; abajo en movimiento: deslizarse). Botones: puño = atacar, flecha = saltar."
     }
   },
   "projects": {
@@ -857,7 +857,8 @@
           "timeLimit": "Tiempo límite (por nivel)"
         },
         "scoutBoy": {
-          "jumpPower": "Fuerza de salto"
+          "jumpPower": "Fuerza de salto",
+          "enemySpeed": "Velocidad de los enemigos"
         }
       },
       "pick": "Elige un juego"

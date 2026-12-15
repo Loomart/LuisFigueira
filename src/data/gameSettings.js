@@ -43,7 +43,8 @@ export const GAME_SETTINGS = {
     timeLimit: { default: 60, min: 20, max: 180, step: 5, unit: 's' },
   },
   scoutBoy: {
-    jumpPower: { default: 560, min: 480, max: 700, step: 10 },
+    jumpPower: { default: 520, min: 480, max: 700, step: 10 },
+    enemySpeed: { default: 60, min: 30, max: 120, step: 5, unit: 'px/s' },
   },
   vowels: {
     rounds: { default: 5, min: 1, max: 20, step: 1 },

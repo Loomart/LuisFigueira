@@ -1,6 +1,6 @@
 import Phaser from 'phaser';
 import { addBackground, scrollLayers } from '../backgrounds';
-import { TILE, TILE_PX, VIEW_W, VIEW_H, RES } from '../levels';
+import { TILE, VIEW_W, VIEW_H, RES } from '../levels';
 
 /** Doble resolución: la cámara hace zoom RES con origen arriba a la izquierda, así las escenas siguen usando coordenadas lógicas (800×440). */
 export const setupView = (scene) => scene.cameras.main.setOrigin(0, 0).setZoom(RES);
@@ -18,8 +18,8 @@ export default class Menu extends Phaser.Scene {
     scrollLayers(addBackground(this, H), 0);
     // Suelo de desierto con los tiles del juego.
     for (let c = 0; c * TILE < W; c += 1) {
-      this.add.image(c * TILE, H - 80, 'tiles', 'top').setOrigin(0).setScale(TILE / TILE_PX);
-      this.add.image(c * TILE, H - 40, 'tiles', 'dirt').setOrigin(0).setScale(TILE / TILE_PX);
+      this.add.image(c * TILE, H - 80, 'world', 'top').setOrigin(0).setScale(1 / RES);
+      this.add.image(c * TILE, H - 40, 'world', 'dirt').setOrigin(0).setScale(1 / RES);
     }
 
     this.add.text(W / 2, 50, tx.title, { ...FONT, fontSize: '46px', color: '#ffe9a8', stroke: '#4a2210', strokeThickness: 9 }).setOrigin(0.5);

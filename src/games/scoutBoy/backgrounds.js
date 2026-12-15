@@ -5,14 +5,19 @@ import { RES } from './levels';
 
 export const BG_W = 800;
 export const GROUND_Y = 360; // = GROUND_ROW * TILE
-export const LAYERS = [['bgMesaFar', 0.08], ['bgMesaNear', 0.22], ['bgCacti', 0.45]]; // [textura, factor de parallax]
+export const LAYERS = [['bgClouds', 0.04], ['bgMesaFar', 0.08], ['bgMesaNear', 0.22], ['bgCacti', 0.45]]; // [textura, factor de parallax]
 
-const mesa = (g, x, w, h, base, color, strata) => {
+const mesa = (g, x, w, h, base, color, strata, outline) => {
   g.fillStyle(color);
   g.fillPoints([
     { x, y: base }, { x: x + w * 0.08, y: base - h * 0.72 }, { x: x + w * 0.13, y: base - h },
     { x: x + w * 0.87, y: base - h }, { x: x + w * 0.92, y: base - h * 0.72 }, { x: x + w, y: base },
   ].map((p) => ({ x: p.x * RES, y: p.y * RES })), true);
+  g.lineStyle(2 * RES, outline, 1);
+  g.strokePoints([
+    { x, y: base }, { x: x + w * 0.08, y: base - h * 0.72 }, { x: x + w * 0.13, y: base - h },
+    { x: x + w * 0.87, y: base - h }, { x: x + w * 0.92, y: base - h * 0.72 }, { x: x + w, y: base },
+  ].map((p) => ({ x: p.x * RES, y: p.y * RES })), false);
   g.fillStyle(strata);
   [0.3, 0.55, 0.8].forEach((f) => g.fillRect((x + w * 0.06 * (1 + f)) * RES, (base - h * f * 0.95) * RES, w * (1 - 0.12 * (1 + f)) * RES, 3 * RES));
 };
@@ -43,12 +48,23 @@ export const makeDesert = (scene, H) => {
   [[70, 0.25], [50, 0.45], [34, 1]].forEach(([r, a]) => g.fillStyle(a === 1 ? 0xfffbe6 : 0xfff3c4, a).fillCircle(610 * RES, 100 * RES, r * RES));
   done('bgSky');
 
+  // Nubes: racimos de círculos blancos con sombra inferior y contorno suave (capa transparente).
+  const cloud = (cx, cy, sc) => {
+    const puffs = [[-34, 6, 20], [-12, -6, 26], [16, -2, 24], [38, 8, 18], [0, 10, 24]];
+    g.fillStyle(0xd7e6f2, 0.9);
+    puffs.forEach(([dx, dy, r]) => g.fillCircle((cx + dx * sc) * RES, (cy + dy * sc + 4 * sc) * RES, r * sc * RES));
+    g.fillStyle(0xffffff, 0.95);
+    puffs.forEach(([dx, dy, r]) => g.fillCircle((cx + dx * sc) * RES, (cy + dy * sc) * RES, r * sc * RES));
+  };
+  [[120, 70, 1.1], [330, 130, 0.8], [520, 55, 0.9], [740, 150, 1.0], [70, 190, 0.7]].forEach(([x, y, sc]) => cloud(x, y, sc));
+  done('bgClouds');
+
   // Mesas lejanas y cercanas; se rellena por debajo para no dejar huecos en los pozos.
   g.fillStyle(0xc98a68).fillRect(0, (GROUND_Y - 30) * RES, BG_W * RES, H * RES);
-  [[30, 170, 110], [250, 120, 80], [420, 210, 130], [680, 100, 70]].forEach(([x, w, h]) => mesa(g, x, w, h, GROUND_Y - 30, 0xc98a68, 0xb77a5a));
+  [[30, 170, 110], [250, 120, 80], [420, 210, 130], [680, 100, 70]].forEach(([x, w, h]) => mesa(g, x, w, h, GROUND_Y - 30, 0xc98a68, 0xb77a5a, 0xa8694a));
   done('bgMesaFar');
   g.fillStyle(0xa8512f).fillRect(0, (GROUND_Y - 6) * RES, BG_W * RES, H * RES);
-  [[90, 140, 90], [330, 190, 120], [600, 130, 75]].forEach(([x, w, h]) => mesa(g, x, w, h, GROUND_Y - 6, 0xa8512f, 0x8f4326));
+  [[90, 140, 90], [330, 190, 120], [600, 130, 75]].forEach(([x, w, h]) => mesa(g, x, w, h, GROUND_Y - 6, 0xa8512f, 0x8f4326, 0x6e2f18));
   done('bgMesaNear');
 
   [[60, 1], [250, 0.8], [430, 1.1], [610, 0.9], [740, 0.75]].forEach(([x, s]) => cactus(g, x, GROUND_Y + 4, s, 0x3f7a3a, 0x5fa053));

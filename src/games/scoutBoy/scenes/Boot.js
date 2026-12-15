@@ -1,5 +1,6 @@
 import Phaser from 'phaser';
-import { ROWS, TILE, TILE_PX } from '../levels';
+import { ROWS, TILE } from '../levels';
+import { WORLD_FRAMES } from '../worldFrames';
 import { makeDesert } from '../backgrounds';
 
 // Fotogramas por animación (nombre-000N.png) y su velocidad. Los sueltos (idle, jump, hurt, slide) llevan un solo frame.
@@ -13,15 +14,34 @@ const ANIMS = {
   fall: { n: 3, fps: 10, loop: true },
 };
 
-// Frames de la hoja `tiles` (rejilla de 80 px, reducida de Platform-Tiles160): [columna, fila].
-export const TILE_FRAMES = {
-  top: [1, 0], dirt: [1, 1], spikes: [6, 1], crate: [7, 1], ladder: [9, 2], chest: [6, 3], chestOpen: [7, 3], key: [8, 3], star: [6, 4],
-  coin0: [0, 4], coin1: [1, 4], coin2: [2, 4], coin3: [3, 4], coin4: [4, 4], coin5: [5, 4],
-  heart: [0, 5], heartHalf: [7, 5], heartEmpty: [8, 5],
-};
-
 export default class Boot extends Phaser.Scene {
   constructor() { super('Boot'); }
+
+  /**
+   * Mide, para cada fotograma de `key`, la altura de la cabeza sobre el borde inferior del lienzo y el hueco bajo los pies, y devuelve
+   * los datos con los que `Level` calcula el desplazamiento vertical que mantiene la cabeza casi quieta (`BOB_STRENGTH`)
+   * y apoya el pie más bajo en el suelo. Los lienzos de cada animación miden igual y se anclan por abajo, así que el vaivén
+   * viene de que el propio ciclo sube/baja el cuerpo (fases con los pies en el aire).
+   */
+  measureBob(key, n) {
+    const rows = Array.from({ length: n }, (_, i) => {
+      const img = this.textures.get(`${key}-${String(i + 1).padStart(4, '0')}`).getSourceImage();
+      const c = document.createElement('canvas');
+      c.width = img.width;
+      c.height = img.height;
+      const ctx = c.getContext('2d', { willReadFrequently: true });
+      ctx.drawImage(img, 0, 0);
+      const a = ctx.getImageData(0, 0, c.width, c.height).data;
+      const rowHas = (y) => { for (let x = 0; x < c.width; x += 1) if (a[(y * c.width + x) * 4 + 3] > 40) return true; return false; };
+      let top = 0;
+      while (top < c.height && !rowHas(top)) top += 1;
+      let bottom = c.height - 1;
+      while (bottom > top && !rowHas(bottom)) bottom -= 1;
+      return { head: c.height - top, gap: c.height - 1 - bottom };
+    });
+    const mean = rows.reduce((s, r) => s + r.head, 0) / n;
+    return { rows, mean };
+  }
 
   preload() {
     const { width, height } = this.scale;
@@ -31,11 +51,14 @@ export default class Boot extends Phaser.Scene {
   }
 
   create() {
-    // Hoja `tiles` (Platform Tiles 64 px recoloreada a desierto): se definen sus frames por nombre [columna, fila].
-    const tiles = this.textures.get('tiles');
-    Object.entries(TILE_FRAMES).forEach(([name, [c, r]]) => tiles.add(name, 0, c * TILE_PX, r * TILE_PX, TILE_PX, TILE_PX));
+    // Atlas `world` (suelo, plataformas, props, monedas, HUD): sus frames están en worldFrames.js.
+    const world = this.textures.get('world');
+    Object.entries(WORLD_FRAMES).forEach(([name, [x, y, w, h]]) => world.add(name, 0, x, y, w, h));
     makeDesert(this, ROWS * TILE);
-    this.anims.create({ key: 'coin', frames: ['coin0', 'coin1', 'coin2', 'coin3', 'coin4', 'coin5'].map((frame) => ({ key: 'tiles', frame })), frameRate: 10, repeat: -1 });
+    this.anims.create({ key: 'coin', frames: ['coin0', 'coin1', 'coin2', 'coin3', 'coin4', 'coin5'].map((frame) => ({ key: 'world', frame })), frameRate: 10, repeat: -1 });
+
+    // Compensación del vaivén vertical de las animaciones (ver `measureBob`): el ciclo de correr sube y baja la cabeza ~5 u.
+    this.registry.set('bob', { walk: this.measureBob('walk', ANIMS.walk.n), run: this.measureBob('run', ANIMS.run.n) });
 
     Object.entries(ANIMS).forEach(([key, { n, fps, loop }]) => {
       this.anims.create({

@@ -690,9 +690,9 @@
     },
     "scoutBoy": {
       "play": "Play",
-      "controls": "Arrows or A/D: walk (keep holding to run). Space/W: jump. Up/Down: ladders. J/X: attack. Down while running: slide.",
+      "controls": "Arrows or A/D: move (Shift: slow walk). Space/W: jump (tap = short, hold = high). Up/Down: ladders. J/X: attack. Down while moving: slide.",
       "rotate": "Turn your phone sideways to play",
-      "controlsTouch": "Use the buttons: ◀ ▶ move, ▲ ▼ ladders, ✊ attack, ⤒ jump."
+      "controlsTouch": "Left stick: move (up/down on ladders; down while moving: slide). Buttons: fist = attack, arrow = jump."
     }
   },
   "projects": {
@@ -857,7 +857,8 @@
           "timeLimit": "Time limit (per level)"
         },
         "scoutBoy": {
-          "jumpPower": "Jump power"
+          "jumpPower": "Jump power",
+          "enemySpeed": "Enemy speed"
         }
       },
       "pick": "Pick a game"

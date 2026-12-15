@@ -1,11 +1,13 @@
 import Phaser from 'phaser';
-import { LEVELS, TILE, TILE_PX, ROWS, VIEW_W, VIEW_H, RES } from '../levels';
+import { LEVELS, TILE, GROUND_ROW, ROWS, VIEW_W, VIEW_H, RES } from '../levels';
 import { FONT, setupView } from './Menu';
 import { addBackground, scrollLayers } from '../backgrounds';
+import Enemies, { ENEMY_TYPES } from '../enemies';
 
-const WALK = 110;
-const RUN = 230;
-const RUN_AFTER_MS = 350; // tiempo andando antes de echar a correr
+// Movimiento portado de polarGangsters: velocidad constante al instante (sin rampa) y salto variable por recorte.
+const RUN = 210;
+const WALK = 110; // solo con Mayús pulsada (paso lento de precisión)
+const JUMP_MIN = 0.55; // al soltar el salto subiendo, la velocidad se fija en esta fracción de `jumpPower`: toque = saltito, mantener = salto completo
 const CLIMB = 120;
 const COYOTE_MS = 110;
 const JUMP_BUFFER_MS = 150;
@@ -17,6 +19,17 @@ const ATTACK_MS = 300;
 const SLIDE_MS = 420;
 const HURT_MS = 450;
 const INVUL_MS = 1600;
+
+// Compensación del vaivén vertical al andar/correr: 1 = cabeza totalmente quieta, 0 = sin compensar (ver Boot.measureBob).
+const BOB_STRENGTH = 0.8;
+const bobOffsets = ({ rows, mean }) => {
+  const o = rows.map((r) => BOB_STRENGTH * (r.head - mean)); // px de textura, + = bajar (si la cabeza va más alta que la media, se baja)
+  const d = Math.min(...rows.map((r, i) => r.gap - o[i])); // el pie más bajo queda justo en el suelo
+  return o.map((v) => v + d);
+};
+
+// Bloques sólidos de un carácter del mapa → frame del atlas.
+const SOLID_BLOCKS = { B: 'crate', R: 'brick', Q: 'qblock', M: 'brickMoss' };
 
 /**
  * El cuerpo físico (`player`, una zona de tamaño fijo) va separado del sprite (`spr`): cada animación tiene un lienzo
@@ -37,7 +50,6 @@ export default class Level extends Phaser.Scene {
     this.jumpAt = -1e9;
     this.jumpCuttable = false;
     this.facing = 1;
-    this.walkT = 0;
     this.climbing = false;
     this.attackUntil = 0;
     this.slideUntil = 0;
@@ -47,6 +59,8 @@ export default class Level extends Phaser.Scene {
     this.ladders = [];
     this.hearts = null; // la escena se reutiliza al reiniciar: el HUD se vuelve a crear
     this.curAnim = '';
+    this.bobY = 0; // desplazamiento objetivo del sprite (px de textura) según el fotograma
+    this.bobCur = 0; // el que se aplica este frame
 
     const W = this.rows[0].length * TILE;
     const H = ROWS * TILE;
@@ -58,17 +72,20 @@ export default class Level extends Phaser.Scene {
     this.coinsGrp = this.physics.add.staticGroup();
     this.hazards = this.physics.add.staticGroup();
     this.ladderTops = this.physics.add.staticGroup();
+    this.enemies = new Enemies(this);
     let start = { x: 80, y: 360 };
     this.rows.forEach((row, r) => [...row].forEach((ch, c) => {
       const x = c * TILE + TILE / 2;
       const y = r * TILE + TILE / 2;
-      if (ch === '#') this.ground.create(x, y, 'tiles', this.rows[r - 1]?.[c] === '#' ? 'dirt' : 'top').setScale(TILE / TILE_PX).refreshBody();
-      else if (ch === 'B') this.ground.create(x, y, 'tiles', 'crate').setScale(TILE / TILE_PX).refreshBody();
-      else if (ch === 'c') this.coinsGrp.create(x, y, 'tiles', 'coin0').setScale(0.4 * 80 / TILE_PX).refreshBody().anims.play({ key: 'coin', startFrame: (c * 2) % 6 });
+      if (ch === '#') this.ground.create(x, y, 'world', this.groundFrame(r, c)).setScale(1 / RES).refreshBody();
+      else if (SOLID_BLOCKS[ch]) this.ground.create(x, y, 'world', SOLID_BLOCKS[ch]).setScale(1 / RES).refreshBody();
+      else if (ch === 'c') this.coinsGrp.create(x, y, 'world', 'coin0').setScale(1 / RES).refreshBody().anims.play({ key: 'coin', startFrame: (c * 2) % 6 });
       else if (ch === 'P') start = { x, y: (r + 1) * TILE };
       else if (ch === 'S') this.addSpikes(x, (r + 1) * TILE);
+      else if (ENEMY_TYPES[ch]) this.enemies.add(ch, x, (r + 1) * TILE);
       else if (ch === 'H') this.addLadderCell(c, r);
     }));
+    this.addDecor(LEVELS[this.d.level].decor || []);
     this.coinsGrp.refresh();
     this.hazards.refresh();
     this.ladderTops.refresh();
@@ -79,6 +96,11 @@ export default class Level extends Phaser.Scene {
     p.body.setCollideWorldBounds(true);
     this.player = p;
     this.spr = this.add.sprite(p.x, start.y, 'idle').setOrigin(0.5, 1).setScale(SCALE).setDepth(10);
+    const bob = this.registry.get('bob');
+    this.bobTable = { walk: bobOffsets(bob.walk), run: bobOffsets(bob.run) };
+    const setBob = (anim, frame) => { this.bobY = this.bobTable[anim.key]?.[frame.index - 1] ?? 0; };
+    this.spr.on(Phaser.Animations.Events.ANIMATION_START, (anim, frame) => setBob(anim, frame));
+    this.spr.on(Phaser.Animations.Events.ANIMATION_UPDATE, (anim, frame) => setBob(anim, frame));
 
     this.physics.add.collider(p, this.ground);
     // Cima de las escaleras: solo se pisa desde arriba y si no se está trepando.
@@ -93,7 +115,7 @@ export default class Level extends Phaser.Scene {
     this.buildTouch();
 
     this.cursors = this.input.keyboard.createCursorKeys();
-    this.keys = this.input.keyboard.addKeys('W,A,S,D,J,X');
+    this.keys = this.input.keyboard.addKeys('W,A,S,D,J,X,SHIFT');
     // El salto se registra por evento: un toque rápido dura menos de un frame.
     const JUMP_CODES = ['ArrowUp', 'Space', 'KeyW'];
     this.jumpKeys = new Set();
@@ -105,38 +127,84 @@ export default class Level extends Phaser.Scene {
       if ((e.code === 'KeyJ' || e.code === 'KeyX') && !e.repeat) this.attack();
     });
     this.input.keyboard.on('keyup', (e) => this.jumpKeys.delete(e.code));
+    const clearKeys = () => this.jumpKeys.clear(); // evita teclas «pegadas» al cambiar de ventana
+    this.game.events.on('blur', clearKeys);
+    this.events.once('shutdown', () => this.game.events.off('blur', clearKeys));
   }
 
-  /** Controles táctiles (solo con puntero "grueso"): ◀ ▶ a la izquierda, ▲ ▼ de escalera, atacar y saltar a la derecha. */
+  /**
+   * Controles táctiles (solo con puntero "grueso"), como un mando de consola: un **stick virtual** fijo a la izquierda
+   * (el pomo sigue al pulgar en cualquier dirección) y, a la derecha, ✊ atacar y ⤒ saltar.
+   * Stick → izquierda/derecha (andar), arriba (escaleras) y abajo (escaleras / deslizarse al moverse).
+   */
   buildTouch() {
     this.touch = { left: false, right: false, up: false, down: false, jump: false, attack: false };
     this.touchBtns = null;
+    this.stick = null;
     if (!window.matchMedia?.('(pointer: coarse)').matches) return;
     const W = VIEW_W;
     const H = VIEW_H;
-    const y = H - 58;
+    const fixed = (o, d) => o.setScrollFactor(0).setDepth(d);
+    const sx = 108;
+    const sy = H - 96;
+    const base = 64;
+    fixed(this.add.circle(sx, sy, base, 0x000000, 0.28).setStrokeStyle(4, 0xffffff, 0.6), 200);
+    fixed(this.add.circle(sx, sy, base * 0.62).setStrokeStyle(2, 0xffffff, 0.28), 200);
+    // Marcas de la cruceta (solo orientativas).
+    [['▲', 0, -1], ['▼', 0, 1], ['◀', -1, 0], ['▶', 1, 0]].forEach(([g, dx, dy]) => {
+      fixed(this.add.text(sx + dx * base * 0.8, sy + dy * base * 0.8, g, { ...FONT, fontSize: '14px', color: '#fff' }).setOrigin(0.5).setAlpha(0.55), 201);
+    });
+    const knob = fixed(this.add.circle(sx, sy, 30, 0xffffff, 0.55).setStrokeStyle(3, 0xffffff, 0.95), 202);
+    this.stick = { x: sx, y: sy, r: base, travel: base * 0.8, zone: base * 1.7, pid: null, knob };
     this.touchBtns = [
-      { x: 58, y, r: 40, flag: 'left', label: '◀' },
-      { x: 152, y, r: 40, flag: 'right', label: '▶' },
-      { x: 250, y: y - 34, r: 28, flag: 'up', label: '▲' },
-      { x: 250, y: y + 32, r: 28, flag: 'down', label: '▼' },
-      { x: W - 160, y: y + 8, r: 38, flag: 'attack', label: '✊' },
-      { x: W - 66, y: y - 6, r: 48, flag: 'jump', label: '⤒' },
-    ].map((b) => ({
-      ...b,
-      circle: this.add.circle(b.x, b.y, b.r, 0xffffff, 0.25).setStrokeStyle(3, 0xffffff, 0.6).setScrollFactor(0).setDepth(200),
-      text: this.add.text(b.x, b.y, b.label, { ...FONT, fontSize: `${Math.round(b.r * 0.8)}px`, color: '#fff' }).setOrigin(0.5).setScrollFactor(0).setDepth(201),
-    }));
+      { x: W - 160, y: H - 50, r: 38, flag: 'attack', icon: 'attack-0003' },
+      { x: W - 66, y: H - 64, r: 48, flag: 'jump', icon: 'jump' },
+    ].map((bt) => {
+      // Icono = fotograma del propio scout (puñetazo / salto): no depende de la fuente de emojis del dispositivo.
+      const src = this.textures.get(bt.icon).getSourceImage();
+      return {
+        ...bt,
+        circle: fixed(this.add.circle(bt.x, bt.y, bt.r, 0xffffff, 0.25).setStrokeStyle(3, 0xffffff, 0.6), 200),
+        image: fixed(this.add.image(bt.x, bt.y + bt.r * 0.08, bt.icon).setScale((bt.r * 1.35) / src.height).setAlpha(0.95), 201),
+      };
+    });
   }
 
-  /** Lee los dedos apoyados (cada uno puede pulsar un botón) y genera los toques de salto/ataque por flanco. */
+  /**
+   * Lee los dedos: uno "agarra" el stick al tocar dentro de su zona y lo conserva hasta soltar (aunque se salga);
+   * los demás pulsan botones. Salto y ataque se generan por flanco.
+   */
   readTouch(time) {
     if (!this.touchBtns) return;
     const prev = this.touch;
     const t = { left: false, right: false, up: false, down: false, jump: false, attack: false };
-    this.input.manager.pointers.forEach((ptr) => {
-      if (!ptr.isDown) return;
-      this.touchBtns.forEach((b) => { if (Phaser.Math.Distance.Between(ptr.x / RES, ptr.y / RES, b.x, b.y) <= b.r + 10) t[b.flag] = true; });
+    const st = this.stick;
+    const ptrs = this.input.manager.pointers;
+    let ptr = st.pid === null ? null : ptrs.find((q) => q.id === st.pid && q.isDown);
+    if (!ptr) {
+      st.pid = null;
+      ptr = ptrs.find((q) => q.isDown && Phaser.Math.Distance.Between(q.x / RES, q.y / RES, st.x, st.y) <= st.zone) || null;
+      if (ptr) st.pid = ptr.id;
+    }
+    let nx = 0;
+    let ny = 0;
+    if (ptr) {
+      const dx = ptr.x / RES - st.x;
+      const dy = ptr.y / RES - st.y;
+      const len = Math.hypot(dx, dy) || 1;
+      const k = Math.min(1, len / st.travel) / len; // vector acotado al radio de recorrido
+      nx = dx * k;
+      ny = dy * k;
+      t.left = nx < -0.35;
+      t.right = nx > 0.35;
+      t.up = ny < -0.5;
+      t.down = ny > 0.5;
+    }
+    st.knob.setPosition(st.x + nx * st.travel, st.y + ny * st.travel).setFillStyle(0xffffff, ptr ? 0.8 : 0.55);
+
+    ptrs.forEach((q) => {
+      if (!q.isDown || q.id === st.pid) return;
+      this.touchBtns.forEach((b) => { if (Phaser.Math.Distance.Between(q.x / RES, q.y / RES, b.x, b.y) <= b.r + 10) t[b.flag] = true; });
     });
     if (t.jump && !prev.jump) this.jumpAt = time;
     if (t.attack && !prev.attack) this.attack();
@@ -144,20 +212,43 @@ export default class Level extends Phaser.Scene {
     this.touch = t;
   }
 
+  /** Pieza de suelo según los vecinos: hierba arriba (con extremos redondeados junto a un hueco) o plataforma flotante con roca colgante. */
+  groundFrame(r, c) {
+    const at = (rr, cc) => this.rows[rr]?.[cc];
+    if (at(r - 1, c) === '#') return 'dirt';
+    const gapL = at(r, c - 1) === ' ';
+    const gapR = at(r, c + 1) === ' ';
+    if (at(r + 1, c) !== '#') { // flotante: no hay nada debajo
+      if (gapL && !gapR) return 'platL';
+      if (gapR && !gapL) return 'platR';
+      return 'platM';
+    }
+    if (gapL && !gapR) return 'capL';
+    if (gapR && !gapL) return 'capR';
+    return 'top';
+  }
+
+  /** Decoración sin colisión: [frame, columna, fila de la superficie (por defecto el suelo), escala, espejo]. */
+  addDecor(list) {
+    list.forEach(([key, col, row = GROUND_ROW, scale = 1, flip = false]) => {
+      this.add.image(col * TILE + TILE / 2, row * TILE + 2, 'world', key).setOrigin(0.5, 1).setScale(scale / RES).setFlipX(flip).setDepth(2);
+    });
+  }
+
   /** HUD: corazones (llenos/vacíos) + estrella con el contador de monedas. */
   paintHud() {
     if (!this.hearts) {
       const max = Math.max(3, this.lives);
-      this.hearts = Array.from({ length: max }, (_, i) => this.add.image(12 + i * 32, 10, 'tiles', 'heart').setOrigin(0).setScale(0.36 * 80 / TILE_PX).setScrollFactor(0).setDepth(100));
-      this.add.image(24 + max * 32, 10, 'tiles', 'star').setOrigin(0).setScale(0.36 * 80 / TILE_PX).setScrollFactor(0).setDepth(100);
-      this.hud.setPosition(24 + max * 32 + 34, 8);
+      this.hearts = Array.from({ length: max }, (_, i) => this.add.image(12 + i * 34, 8, 'world', 'heart').setOrigin(0).setScale(1 / RES).setScrollFactor(0).setDepth(100));
+      this.add.image(22 + max * 34, 8, 'world', 'star').setOrigin(0).setScale(1 / RES).setScrollFactor(0).setDepth(100);
+      this.hud.setPosition(22 + max * 34 + 34, 6);
     }
     this.hearts.forEach((h, i) => h.setFrame(i < this.lives ? 'heart' : 'heartEmpty'));
     this.hud.setText(String(this.coins));
   }
 
   addSpikes(x, bottom) {
-    this.add.image(x, bottom, 'tiles', 'spikes').setOrigin(0.5, 1).setScale(TILE / TILE_PX).setTint(0xd8cfc0);
+    this.add.image(x, bottom, 'world', 'spikes').setOrigin(0.5, 1).setScale(1 / RES).setDepth(3);
     const z = this.add.zone(x, bottom - 10, 32, 18);
     this.hazards.add(z);
   }
@@ -165,7 +256,7 @@ export default class Level extends Phaser.Scene {
   addLadderCell(c, r) {
     const x = c * TILE;
     const y = r * TILE;
-    this.add.image(x, y, 'tiles', 'ladder').setOrigin(0).setScale(TILE / TILE_PX).setDepth(1);
+    this.add.image(x, y, 'world', 'ladder').setOrigin(0).setScale(1 / RES).setDepth(1);
     this.ladders.push({ x, y, w: TILE, h: TILE });
     // Cima: si encima no hay otra celda de escalera, se puede pisar.
     if (this.rows[r - 1]?.[c] !== 'H') this.ladderTops.add(this.add.zone(x + TILE / 2, y + 4, TILE, 8));
@@ -207,11 +298,12 @@ export default class Level extends Phaser.Scene {
     if (this.curAnim === name) return;
     this.curAnim = name;
     if (this.anims.exists(name)) this.spr.anims.play(name, true);
-    else { this.spr.anims.stop(); this.spr.setTexture(name); }
+    else { this.spr.anims.stop(); this.spr.setTexture(name); this.bobY = 0; }
   }
 
   update(time) {
     this.readTouch(time);
+    this.enemies.update(time);
     const p = this.player;
     const b = p.body;
     const onGround = b.blocked.down;
@@ -273,17 +365,16 @@ export default class Level extends Phaser.Scene {
       }
     }
 
-    // Movimiento horizontal: anda y, tras un rato, corre.
+    // Movimiento horizontal: velocidad constante al instante (como polarGangsters); Mayús = paso lento.
     if (dir && !attacking && !sliding) this.facing = dir;
-    this.walkT = dir && onGround ? this.walkT + this.game.loop.delta : (dir ? this.walkT : 0);
-    const running = this.walkT > RUN_AFTER_MS;
-    let vx = dir * (running ? RUN : WALK);
+    const slow = this.keys.SHIFT.isDown;
+    let vx = dir * (slow ? WALK : RUN);
     if (attacking && onGround) vx = 0;
     if (sliding) vx = this.facing * RUN * 1.25;
     b.setVelocityX(vx);
 
-    // Deslizarse: abajo + dirección corriendo en el suelo.
-    if (down && onGround && running && !sliding && !attacking) this.slideUntil = time + SLIDE_MS;
+    // Deslizarse: abajo + dirección en el suelo.
+    if (down && dir && onGround && !slow && !sliding && !attacking) this.slideUntil = time + SLIDE_MS;
 
     // Salto (coyote time + buffer) y salto variable.
     if (!sliding && time - this.jumpAt <= JUMP_BUFFER_MS && time - this.lastGround <= COYOTE_MS) {
@@ -292,17 +383,18 @@ export default class Level extends Phaser.Scene {
       this.lastGround = -1e9;
       this.jumpCuttable = true;
     }
-    if (this.jumpCuttable && b.velocity.y < 0 && this.jumpKeys.size === 0 && !this.touch.jump) {
-      b.setVelocityY(b.velocity.y * 0.5);
-      this.jumpCuttable = false;
+    // Salto variable (igual que polarGangsters): al soltar subiendo, se fija la subida en JUMP_MIN × jumpPower.
+    if (this.jumpCuttable) {
+      const minV = this.settings.jumpPower * JUMP_MIN;
+      if (b.velocity.y >= -minV * 0.999) this.jumpCuttable = false;
+      else if (this.jumpKeys.size === 0 && !this.touch.jump) { b.setVelocityY(-minV); this.jumpCuttable = false; }
     }
-    if (b.velocity.y >= 0) this.jumpCuttable = false;
 
     let anim = 'idle';
     if (sliding) anim = 'slide';
     else if (attacking) anim = 'attack';
     else if (!onGround) anim = b.velocity.y < 0 ? 'jump' : 'fall';
-    else if (dir) anim = running ? 'run' : 'walk';
+    else if (dir) anim = slow ? 'walk' : 'run';
     // El ataque se reinicia en cada golpe.
     if (anim === 'attack' && this.curAnim !== 'attack') this.spr.anims.stop();
     this.show(anim);
@@ -314,7 +406,9 @@ export default class Level extends Phaser.Scene {
   /** Coloca el sprite con los pies en la base del cuerpo; parpadea mientras es invulnerable. */
   sync(time) {
     const b = this.player.body;
-    this.spr.setPosition(b.center.x, b.bottom);
+    // Compensación del vaivén, sincronizada con el fotograma (suavizarla en el tiempo la desfasa y empeora el resultado).
+    this.bobCur = this.bobY;
+    this.spr.setPosition(b.center.x, b.bottom + this.bobCur * SCALE);
     this.spr.setFlipX(this.facing < 0);
     // Cámara rígida centrada en el scout (sin startFollow: con zoom y origen 0 es más fiable hacerlo a mano).
     const cam = this.cameras.main;
