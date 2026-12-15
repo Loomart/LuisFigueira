@@ -12,7 +12,8 @@ Plataformas lateral hecho con **Phaser 4** (`phaser@^4.3`, arcade physics). Es u
 | `src/pages/Games/PolarGangstersAdventure.css` | Contenedor `.pga` (aspect-ratio 800/440, `touch-action: none`) y, en móvil, el overlay de pantalla completa (`.pga-overlay`, `.pga-close`, `.pga-rotate`). |
 | `src/games/polarGangsters/index.js` | `createGame({parent, assets, tx, speak, settings})`: configuración de Phaser (800×440, gravedad 1200, escala FIT, escenas). |
 | `src/games/polarGangsters/levels.js` | Niveles como mapas ASCII + constantes `TILE`, `ROWS`, `GROUND_ROW`. |
-| `src/games/polarGangsters/textures.js` | Texturas generadas en canvas 2D: `tile`, `bg`, `hills`, `flake`. |
+| `src/games/polarGangsters/textures.js` | Texturas generadas en canvas 2D: `tile`, `bg` (menú y fin), `hills` (ya sin uso en los niveles), `flake`, `hudClock`. |
+| `src/games/polarGangsters/backgrounds.js` | Fondos de los niveles: 7 temas de paisaje y ciclo día→noche por bloque de 10 niveles (ver [Fondos](#fondos-backgroundsjs)). |
 | `src/games/polarGangsters/scenes/Boot.js` | Carga sprites (barra de progreso), genera texturas, crea la música (`registry.music`) y salta a `Menu`. |
 | `src/games/polarGangsters/rig.js` | `PenguinRig`: trocea el sprite del pingüino en cuerpo, alas y pies y los anima (ver [Animación](#animación-de-los-personajes)). |
 | `src/games/polarGangsters/prefs.js` + `scenes/Settings.js` | Preferencias del jugador (volúmenes, silencios, tiempo base) y su menú de ajustes (ver [Ajustes del jugador](#ajustes-del-jugador-menú-)). |
@@ -31,7 +32,7 @@ Plataformas lateral hecho con **Phaser 4** (`phaser@^4.3`, arcade physics). Es u
 1. `games.js` carga el wrapper con `lazy()`, así Phaser queda en su propio chunk (~1,97 MB, 448 KB gzip). **No importes Phaser fuera de `src/games/polarGangsters/`.**
 2. El wrapper crea el juego en un `useEffect` y lo destruye al desmontar (`game.destroy(true)`). Las dependencias del efecto son `[settings, t, speak]`: si cambia el idioma, el juego se reinicia.
 3. Los datos pasan a Phaser por el **registry** (se rellena en `callbacks.preBoot`): `assets` (`{nombre: url}`), `tx`, `speak`, `settings`. Las escenas los leen con `this.registry.get(...)`.
-4. Escenas: `Boot → Menu → Level (×20, con datos {level, hero, coins, lives}) → End → Menu`. Además `Settings` (se abre encima) y el **menú de pausa**: desde `Level`, el botón de casa pausa la partida y lanza `Menu` con `{resume: true}` (ver «Volver al menú»).
+4. Escenas: `Boot → Menu → Level (×70, con datos {level, hero, coins, lives}) → End → Menu`. Además `Settings` (se abre encima) y el **menú de pausa**: desde `Level`, el botón de casa pausa la partida y lanza `Menu` con `{resume: true}` (ver «Volver al menú»).
 
 ## Escena `Level` (jugabilidad)
 
@@ -50,7 +51,7 @@ Plataformas lateral hecho con **Phaser 4** (`phaser@^4.3`, arcade physics). Es u
 
 Cada nivel se define con `build(ancho, huecos, place)`: genera las filas 9–10 como suelo (salvo `huecos = [[colIni, colFin], ...]`) y `place(put)` coloca elementos con `put(fila, columna, 'texto')`.
 
-Leyenda (filas 0–8): `P` inicio · `#` bloque · `c` moneda · `r` escudo · `g` +1 vida · `b` doble salto · `S` sierra · `W` sierra móvil · `B` oso · `C` cañón · `K` llave · `X` cofre · `Z` jefe (niveles 10 y 20).
+Leyenda (filas 0–8): `P` inicio · `#` bloque · `c` moneda · `r` escudo · `g` +1 vida · `b` doble salto · `S` sierra · `W` sierra móvil · `B` oso · `C` cañón · `K` llave · `X` cofre · `Z` jefe (niveles 10, 20, … 70).
 
 Reglas de diseño (con `jumpPower` entre 480 y 700 y `RUN = 210`):
 - Los personajes miden **38 px** (`CHAR_H` en `Level.js`; cuerpo físico ~31–32 px) para caber bajo las plataformas de la fila 7, que dejan 1 fila (40 px) libre sobre el suelo. Si se agrandan o se suben/bajan plataformas, los personajes se atascan (los osos giran en bucle). Con huecos de 1 fila, `CHAR_H` debe ser < 40.
@@ -64,14 +65,26 @@ Reglas de diseño (con `jumpPower` entre 480 y 700 y `RUN = 210`):
 
 Para **añadir un nivel**: añade un objeto a `LEVELS` (el orden es el de juego; `Level` lee `LEVELS.length` para saber cuándo termina) y, si quieres un nombre propio, el título actual es genérico `Nivel {{n}}` (clave `level`).
 
-Niveles actuales (**20**): 1-3 hechos a mano (70/90/110 columnas); **4-9 generados** (`generateLevel(1..6)`); **10 = jefe** (arena de 32 columnas); **11-19 generados** (`generateLevel(7..15)`; semilla fija, siempre salen iguales, cada vez más largos y peligrosos; la dificultad de los segmentos tiene tope en n = 9); **20 = jefe final** (arena de 36 columnas). El orden está al final de `levels.js`.
+Niveles actuales (**70**): 1-3 hechos a mano (70/90/110 columnas) y el resto **generados** con semilla fija (`generateLevel(n)` en `levels.js`: siempre salen iguales), con un **jefe cada 10 niveles** (10, 20, … 70; el **70 es el jefe final**). La lista se arma en un bucle al final de `levels.js` (`TOTAL_LEVELS`, tabla `BOSSES` por índice 9, 19, …, 69): los niveles que no son jefe llaman a `generateLevel(++genN)`, así que `n` = nº de nivel generado (el nivel 4 es n=1, el 11 es n=7, el 21 es n=16…). Hasta n = 15 (nivel 19) nada cambió respecto a antes. **Longitud**: `count = min(18, 4 + ceil(0,9·n))` segmentos, así que desde el nivel 20 miden ~230-260 columnas (no crecen más). **Dificultad creciente**: desde n = 16 los segmentos difíciles pesan más (`hard` sube de 0 en n = 15 a 1,5 en n = 60: el peso de un segmento con `d` = 1 se multiplica hasta por 4) y cada nivel lleva `speedMul` (1,02 en el nivel 4 → 1,4 en el 69) que multiplica la velocidad de **osos y cañones** (`this.enemySpeed` en `Level.js`; los jefes usan `settings.enemySpeed` sin multiplicar).
 
 **Niveles generados**: se componen con *segmentos* (`SEGMENTS` en `levels.js`: monedas, sierra, oso, huecos de 2-3, escaleras, cañón, sierra móvil, túnel, doble sierra, hueco+sierra…) más especiales (`orbR/G/B`, `keyStairs` con la llave hacia el 70 %). Cada segmento empieza y acaba en suelo llano y cumple las reglas de arriba, así que cualquier combinación es válida. Para añadir un segmento: nueva entrada con `w` (ancho), `d` (dificultad mínima 0-1), `wt` (peso), `gaps` relativos y `put(put, c)`; hay que respetar las reglas (huecos ≤ 3, plataformas de 2 en 2 filas, nada bajo un bloque). Para cambiar la dificultad/longitud: `diff` y `count` en `generateLevel`. Para regenerar con otra pinta, cambia la semilla (`1000 + n * 77`).
 
 **`timeScale`** (opcional por nivel): multiplica `settings.timeLimit` (los niveles largos no caben en 60 s: `max(1, ancho / 110)`, el jefe 1,5).
 
-### Jefes (niveles 10 y 20, `Level.js`)
-- Cada arena (`bossArena` en `levels.js`) configura su jefe con `bossKey`, `bossHp`, `bossSpeed` (multiplicador de velocidad), `bossVolley` (disparos por ráfaga) y `bossSlam` (ondas de choque desde el principio), leídos en `Level.js` como `this.bossCfg`; `final: true` marca el último (cambia el título y activa el texto «Jefe final»). **Nivel 10**: oso `b2` (rastas), **6 pisotones**, velocidad ×1, 1 disparo por ráfaga, `timeScale` 1,8. **Nivel 20 (final)**: oso `b4` (mirilla y cara furiosa), **10 pisotones**, velocidad ×1,25, ráfagas de 2, ondas de choque desde el principio, arena de 36 columnas, `timeScale` 2. Los jefes miden 72 px (`BOSS_H`).
+### Jefes (niveles 10, 20, 30, 40, 50, 60 y 70, `Level.js`)
+- Cada arena (`bossArena` en `levels.js`, parámetros en la tabla `BOSSES`) configura su jefe con `bossKey`, `bossHp`, `bossSpeed` (multiplicador de velocidad; **no pasar de ~1,35**: el jugador corre a 210 px/s), `bossVolley` (disparos por ráfaga), `bossSlam` (ondas de choque desde el principio) y `timeScale`; leídos en `Level.js` como `this.bossCfg`. `final: true` (solo el 70) cambia el título a «Jefe final». Los demás se titulan «¡Jefe!» (`boss1`).
+
+  | Nivel | Oso | Pisotones | Velocidad | Ráfaga | Ondas | Arena | `timeScale` |
+  |---|---|---|---|---|---|---|---|
+  | 10 | `b2` | 6 | ×1 | 1 | solo con ≥ 50 % de daño | 32 col. | 1,8 |
+  | 20 | `b3` | 10 | ×1,25 | 2 | sí | 36 | 2 |
+  | 30 | `b6` | 11 | ×1,25 | 2 | sí | 36 | 2 |
+  | 40 | `b1` | 12 | ×1,3 | 3 | sí | 36 | 2,1 |
+  | 50 | `b5` | 13 | ×1,3 | 3 | sí | 38 | 2,2 |
+  | 60 | `b2` | 14 | ×1,35 | 3 | sí | 38 | 2,3 |
+  | 70 (final) | `b4` | 16 | ×1,35 | 3 | sí | 40 | 2,5 |
+
+  Los jefes miden 72 px (`BOSS_H`).
 - **Mide 72 px y no cabe bajo plataformas de la fila 7** (hueco de 40 px): se quedaba parado empujando contra una. Por eso en la arena las plataformas de la fila 7 solo están a la izquierda (columnas < 8, el jefe no pasa de la columna 9, `bossMin`), fuera de su recorrido; sobre su recorrido solo puede haber plataformas de la fila 5 o más altas. Además da la vuelta si choca con algo (`blocked.left/right`).
 - **IA** (`updateBoss` en `Level.js`, máquina de estados en `boss.state`): `chase` persigue al jugador **mirándole siempre** (`flipX`) hasta ~150 px (distancia de tiro; velocidad `enemySpeed × 1,5 × bossSpeed`, +60 % según pierde vida); **salta hacia el jugador** cada 1,8–3 s (menos cuanto más enfadado; solo por temporizador: una versión que reaccionaba a que el jugador estuviera encima golpeaba en el aire y se sentía injusta). `aim`: se para, se tiñe de rojo y mira al jugador ~0,5 s (aviso), fijando la dirección (`aimDir`). `shoot`: dispara **en esa dirección** (`fireBoss(dir)`; una ráfaga de `bossVolley` bolas cada 230 ms) y espera. `air`: en el salto; al aterrizar (`bossLand`) sacude la cámara y, si `bossSlam` o ya perdió ≥ 50 % de vida, lanza **dos ondas de choque** a ras de suelo, una a cada lado. Límites `bossMin` (columna 9) / `bossMax` (3 antes del final). Para ajustar la dificultad: tiempos en `updateBoss`/`bossJump`/`bossShoot`, y `bossHp`/`bossSpeed`/`bossVolley` en `levels.js`.
 - **Se derrota pisándolo `bossHp` veces** (6 y 10); tras cada pisotón parpadea **2 s** sin poder ser dañado (el pisotón rebota igualmente) y **salta lejos del jugador** (`bossJump` en `touchBoss`), así que no se puede encadenar pisotones desde el mismo sitio. **Regla de pisotón** (`touchBoss`): usa la velocidad **relativa** jugador–jefe (`jugador.vy − jefe.vy > 40`) y `bottom − top < 30`, y tras un pisotón hay **450 ms de gracia** (`bossGraceUntil`) en los que el contacto con el jefe no hace daño: sin esto, al rebotar el jugador (subiendo) el jefe saltaba por debajo, le alcanzaba y le dañaba, parecía un hitbox mal (medido con un bot: 13 daños de ese tipo en 1485 contactos; ya no salen). Tocarlo de lado hace daño. Barra de vida roja arriba en el centro (`buildBossBar`). Medido con un «granjero» que se teletransporta a su cabeza cada 150 ms (imposible para una persona): 9 s y 15 s en tumbarlos.
@@ -90,7 +103,7 @@ Nombres (clave Phaser = nombre del archivo sin extensión; se cargan automática
 - `coin` (estática; la usa el juego sencillo `polarGangsters`), `orbR`, `orbG`, `orbB`, `saw1`, `saw2`, `cannon`, `key`, `chest`, `chestOpen`.
 - **Moneda giratoria**: `coin1`–`coin5` (80×80, recortadas de la fila «Coins» de la hoja: de frente, girando, de canto, girando al otro lado y de frente; `coin1` y `coin5` son iguales, así el frente se mantiene un instante). Animación `coinSpin` (10 fps, en bucle) creada en `Boot.create`; cada moneda del nivel arranca en un punto distinto del giro (`anims.setProgress`) y la pantalla final también la usa. Sustituye al falso giro con un tween de `scaleX`.
 - **Efectos animados** (recortados de la sección «Explosions» y «Cannon Ball» de la hoja grande `Polar Gangsters.png`; ese PNG de 2,7 MB se queda en la carpeta como fuente pero **no se empaqueta**, el glob solo coge `*.webp`; no lo subas al repo sin pensarlo): `fire1`–`fire3` (bola de fuego de 640×330, cabeza a la derecha, la cola cambia en cada fotograma; los tres comparten lienzo) y `exp1`–`exp5` (explosión en 5 fases, lienzos de 440×440 con el efecto centrado). Las animaciones `fireball` (14 fps, en bucle) y `explode` (18 fps, una vez) se crean en `Boot.create`. Se recortan con un script de Pillow (no está en el repo): rojo del fondo → alfa y se des-mezcla el color del fondo.
-- Generadas por código (`textures.js`): `tile`, `bg`, `hills`, `flake`.
+- Generadas por código: `textures.js` (`tile`, `bg`, `hills`, `flake`, `hudClock`) y `backgrounds.js` (cielos y capas de paisaje, ver Fondos).
 
 Los sprites `p*`, `coin`, `orb*`, `saw*` y `b*` también los usa el juego sencillo `polarGangsters`: **no los renombres ni borres sin revisar ambos juegos**.
 
@@ -99,7 +112,7 @@ Restricción CSP (`vercel.json`): `connect-src` solo permite `'self'` y Supabase
 ## Modo desarrollo (dev)
 
 Para probar un nivel concreto (p. ej. el jefe) sin pasar los anteriores. Se activa con **`npm run dev`** (siempre) o añadiendo **`?dev`** a la URL en cualquier build (`/games?dev`); sin eso no aparece nada (comprobado en el build de producción).
-- En el menú sale una franja inferior: `DEV`, botones **1–20** (los jefes se muestran como `B`) para elegir el **nivel de salida** y un botón **GOD** (inmortal: no se pierden vidas, no corre el tiempo; caer al vacío sí te devuelve al inicio). Al elegir un pingüino empieza en ese nivel y el flujo normal continúa (siguiente nivel, fin). En modo dev se oculta el texto de controles para dejar sitio.
+- En el menú salen **dos filas** abajo a la izquierda: `DEV` + una fila de **decenas** (`1+`, `11+`, … `61+`) y debajo los **10 niveles** de la decena elegida (los jefes se muestran como `B`), más un botón **GOD** (inmortal: no se pierden vidas, no corre el tiempo; caer al vacío sí te devuelve al inicio). Al elegir un pingüino empieza en ese nivel y el flujo normal continúa (siguiente nivel, fin). En modo dev se oculta el texto de controles; con una partida en pausa, el botón «Continuar» pasa abajo a la derecha.
 - Implementación: `isDev()` en el wrapper → `createGame({ dev })` → `registry.dev = { level, god }` (o `null`). `Menu.buildDev` pinta la franja y `Level` consulta `registry.dev?.god` en `hurt` y en el temporizador. Si se añaden más opciones (p. ej. empezar con orbes), van en ese objeto.
 - Las etiquetas de dev están **solo en inglés a propósito**: no son texto de usuario y no hay que añadirlas a los 3 `translation.json`.
 
@@ -152,6 +165,16 @@ No confundir con los **ajustes del panel admin** (`settings`, más abajo): estos
 - Con `resume: true` el menú muestra un botón verde **«Continuar partida»** abajo (también con Enter) y oculta el texto de controles: `scene.stop()` del menú + `scene.resume('Level')` + `music.start('game')`. Al reanudar, `Level` limpia las teclas y botones táctiles «pegados» (evento `resume`).
 - Si en lugar de continuar se elige un pingüino, el menú hace `scene.stop('Level')` y empieza una partida nueva desde el nivel 1 (o el del selector dev); solo queda un `Level` activo.
 - Solo se guarda **una** partida en pausa y solo mientras la pestaña/modal sigue abierta (no se persiste en `localStorage`; al cerrar el modal el juego se destruye).
+
+## Fondos (`backgrounds.js`)
+
+Todo por código (canvas 2D, sin imágenes): nada que licenciar y compatible con la CSP. `buildBackground(scene, L, viewW, viewH)` (llamado desde `Level.buildBackground`) devuelve `{ layers, ground, night, name }`.
+- **Bloques de 10 niveles = un tema** (`THEMES`, `blockOf(L)`): 1-10 **Ártico** (montañas nevadas), 11-20 **Bosque nevado** (pinos), 21-30 **Tundra con auroras**, 31-40 **Mar helado** (icebergs y olas), 41-50 **Cañón** (mesas rojizas), 51-60 **Pueblo nevado** (casas con ventanas que se encienden de noche) y 61-70 **Castillo de hielo** (torres con bandera). Cada tema define dos capas de paralaje (`far` y `near`, 480 px de ancho, empalme invisible: cada forma se dibuja 3 veces con `wrap`), un tono (`tint`, 10-14 % mezclado en el cielo) y extras (`aurora`, `lights`).
+- **Ciclo de día** (`dayPhase(L)` = posición del nivel en su bloque, 0 → 1): el primer nivel del bloque (justo después de un jefe) es **un amanecer luminoso**, luego mañana, tarde, **atardecer** y **noche cerrada en el nivel del jefe**. Controla el degradado del cielo (`SKY_TOP`/`SKY_BOTTOM`, listas `[t, color]` interpoladas con `ramp`), el **sol** (sale por la izquierda, cruza y se pone hacia el 80 % del ciclo), la **luna**, las **estrellas** (desde el 60 %), la aurora de la tundra y el **tinte** multiplicativo (`TINT`) de las capas y del suelo (`ground.setTint`). El primer bloque (1-10) también empieza de día y acaba de noche.
+- Texturas: las capas se dibujan **una vez por tema** (`bgFar{b}`, `bgNear{b}`, `bgLights{b}`); el **cielo** es una textura por nivel (`sky{L}`) que se elimina en `shutdown` (no queda ninguna tras salir; comprobado).
+- Posición: la capa cercana asienta en y = 372 y la lejana en 340 (el suelo empieza en y = 360); si se bajan, el suelo las tapa (pasó con las olas del mar).
+- `Level.update` mueve `layers[i].ts.tilePositionX = scrollX × f` (0,15 la lejana, 0,35 la cercana). Los copos de nieve se mantienen en todos los temas.
+- Para añadir un tema: nueva entrada en `THEMES` con `far`/`near` (funciones `(ctx, alto)`), `tint` y opcionales; el número de bloques sale de `THEMES.length` (el último tema sirve para cualquier nivel posterior). Para cambiar la hora de un nivel concreto, tocar `dayPhase`.
 
 ## HUD (`buildHud` / `refreshHud` en `Level.js`)
 
@@ -228,6 +251,7 @@ Añade una línea nueva arriba por cada cambio: `AAAA-MM-DD — qué cambió y p
 
 - 2026-12-14 — Fix definitivo del atasco bajo plataformas: se revierte la subida de plataformas (filas 7/5/3 otra vez, `jumpPower` 520, 480–700) y se reducen pingüino y osos a 38 px (`CHAR_H`) para que quepan en el hueco de 40 px. Se elimina el salto corto al soltar la tecla, que impedía subir (`Level.js`, `levels.js`, `data/gameSettings.js`).
 - 2026-12-15 — «Salto encima del jefe y me daña»: no era el hitbox. Tras un pisotón el jugador rebota (sube) y el jefe saltaba lejos justo en ese momento, así que su cabeza alcanzaba los pies del jugador mientras este subía, y como subía no contaba como pisotón. Ahora: velocidad relativa para detectar el pisotón, 450 ms de gracia tras un rebote y el jefe salta solo por temporizador (se quita el salto reactivo al jugador encima). Los osos se comprobaron con saltos reales (13 contactos, 13 pisotones) y no cambian (`scenes/Level.js`: `touchBoss`, `updateBoss`).
+- 2026-12-15 — **70 niveles y fondos por bloques**: +50 niveles generados (21-29, 31-39, …, 61-69) y jefes en 30, 40, 50, 60 y 70 (el 70 pasa a ser el jefe final; el 20 deja de serlo y se queda en 10 pisotones); dificultad creciente (`hard` y `speedMul`); 7 temas de fondo por código con ciclo amanecer→noche por cada bloque de 10 niveles (`backgrounds.js`, nuevo), fondos nuevos también para los niveles 1-20; suelo teñido según la hora; menú dev con decenas (`levels.js`, `scenes/Level.js`, `scenes/Menu.js`). Los niveles 4-19 solo cambian en que tienen un `speedMul` de 1,02-1,10. Sin jugar de principio a fin: la dificultad de 21-69 está sin ajustar.
 - 2026-12-15 — Jefes rediseñados (eran un vaivén aburrido y se tumbaban haciendo trampolín en su cabeza): ahora persiguen mirando al jugador, saltan hacia él, apuntan con aviso (tinte rojo) y disparan siempre hacia donde miran, y hacen ondas de choque al aterrizar (final desde el principio; el del 10 con la vida a la mitad). Si el jugador se sube a su cabeza salta al instante, y tras un pisotón saltan lejos y son invulnerables 2 s. Más vida (6 y 10 pisotones), el final dispara ráfagas de 2 y va ×1,25; `timeScale` 1,8 y 2; `bossMin` pasa a la columna 9 (`scenes/Level.js`: `updateBoss`, `bossJump`, `bossLand`, `bossShoot`; `levels.js`). Sin jugar de principio a fin: el equilibrio hay que probarlo a mano.
 - 2026-12-15 — Vida extra cada 100 monedas (acumuladas entre niveles), con tope en `maxLives`; la centena se consume aunque no quepa; aviso «♥ +1» y sonido `life` (`scenes/Level.js`, `sfx.js`).
 - 2026-12-15 — Botón de casa en la partida: pausa el nivel y abre el menú principal, que ofrece «Continuar partida» para reanudar exactamente donde se dejó (o empezar otra de cero). Nueva clave i18n `resume` (`scenes/Level.js`, `scenes/Menu.js`, wrapper, 3 `translation.json`).

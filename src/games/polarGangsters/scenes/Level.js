@@ -1,5 +1,6 @@
 import Phaser from 'phaser';
 import { LEVELS, TILE, ROWS, GROUND_ROW } from '../levels';
+import { buildBackground } from '../backgrounds';
 import { FONT, openSettingsButton } from './Menu';
 import { PenguinRig } from '../rig';
 
@@ -30,6 +31,7 @@ export default class Level extends Phaser.Scene {
     const cfg = LEVELS[this.d.level];
     this.rows = cfg.rows;
     this.bossLevel = Boolean(cfg.boss);
+    this.enemySpeed = this.settings.enemySpeed * (cfg.speedMul || 1); // osos y cañones van más rápido en los niveles altos (el jefe usa settings.enemySpeed)
     this.bossCfg = { key: cfg.bossKey || 'b2', hp: cfg.bossHp || 5, speed: cfg.bossSpeed || 1, volley: cfg.bossVolley || 1, slam: Boolean(cfg.bossSlam) }; // por jefe (ver levels.js)
     this.boss = null;
     this.bossDead = false;
@@ -131,8 +133,8 @@ export default class Level extends Phaser.Scene {
 
   // ---------- construcción ----------
   buildBackground(W, H) {
-    this.add.image(0, 0, 'bg').setOrigin(0).setScrollFactor(0).setDepth(-30);
-    this.hills = this.add.tileSprite(0, H, this.scale.width, 180, 'hills').setOrigin(0, 1).setScrollFactor(0).setDepth(-20);
+    // Fondo según el nivel: tema del bloque de 10 + hora del día (ver backgrounds.js).
+    this.bg = buildBackground(this, this.d.level, this.scale.width, this.scale.height);
     if (this.reduced) return;
     for (let i = 0; i < 30; i += 1) {
       const f = this.add.image(Math.random() * this.scale.width, 0, 'flake').setScrollFactor(0).setDepth(-10).setAlpha(0.5 + Math.random() * 0.5);
@@ -150,7 +152,7 @@ export default class Level extends Phaser.Scene {
         const bottom = (r + 1) * TILE;
         const y = r * TILE + TILE / 2;
         switch (ch) {
-          case '#': this.ground.create(x, y, 'tile'); break;
+          case '#': this.ground.create(x, y, 'tile').setTint(this.bg.ground); break;
           case 'P': this.spawn = { x, y: bottom - 26 }; break;
           case 'c': {
             const s = fit(this.coinsGrp.create(x, y, 'coin1'), 22).refreshBody();
@@ -193,7 +195,7 @@ export default class Level extends Phaser.Scene {
     bear.body.setSize(bear.width * 0.6, bear.height * 0.85);
     bear.body.setOffset(bear.width * 0.2, bear.height * 0.12);
     bear.dir = -1;
-    bear.setVelocityX(-this.settings.enemySpeed);
+    bear.setVelocityX(-this.enemySpeed);
     this.bears.push(bear);
   }
 
@@ -410,7 +412,7 @@ export default class Level extends Phaser.Scene {
     this.sfx('cannon');
     this.boom(cannon.x - 24, cannon.y - 2, 30); // fogonazo
     if (!this.reduced) this.tweens.add({ targets: cannon, x: cannon.x + 5, duration: 70, yoyo: true }); // retroceso
-    const ball = this.spawnBall(cannon.x - 36, cannon.y - 2, -1, 72, this.settings.enemySpeed * 4);
+    const ball = this.spawnBall(cannon.x - 36, cannon.y - 2, -1, 72, this.enemySpeed * 4);
     this.time.delayedCall(4500, () => ball.active && ball.destroy());
   }
 
@@ -728,7 +730,7 @@ export default class Level extends Phaser.Scene {
   // ---------- bucle ----------
   update(time, delta) {
     this.pollTouch();
-    if (this.hills) this.hills.tilePositionX = this.cameras.main.scrollX * 0.3;
+    if (this.bg) this.bg.layers.forEach(({ ts, f }) => { ts.tilePositionX = this.cameras.main.scrollX * f; });
     this.rig.update(delta, this.player); // también al terminar (cae y se tiñe de rojo)
     if (this.finished) return;
     if (!this.registry.get('dev')?.god) this.remaining -= delta; // inmortal también para el tiempo
@@ -809,7 +811,7 @@ export default class Level extends Phaser.Scene {
       if (b.body.blocked.left || b.body.blocked.right || (b.body.blocked.down && !this.solid(ahead, below))) {
         b.dir *= -1;
       }
-      b.setVelocityX(b.dir * this.settings.enemySpeed);
+      b.setVelocityX(b.dir * this.enemySpeed);
       b.setFlipX(b.dir > 0);
       b.setAngle(Math.sin(time * 0.012 + b.x * 0.05) * 5); // bamboleo (el cuerpo físico no rota)
     });

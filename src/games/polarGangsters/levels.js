@@ -115,15 +115,18 @@ const SEGMENTS = {
 const generateLevel = (n) => {
   const diff = Math.min(1, (n + 3) / 12); // n = 1..15 → 0,33 … 1 (tope desde n = 9)
   const rand = mulberry32(1000 + n * 77);
-  const count = 4 + Math.ceil(n * 0.9); // segmentos "normales" (5 → 18)
+  const count = Math.min(18, 4 + Math.ceil(n * 0.9)); // segmentos "normales" (5 → 18, tope desde n = 16: así los niveles no se alargan sin fin)
+  // Desde n = 16 (nivel 21+) los segmentos difíciles pesan más; para n <= 15 todo queda igual que antes.
+  const hard = Math.min(2, Math.max(0, (n - 15) / 30));
+  const weight = (seg) => seg.wt * (1 + (seg.d || 0) * hard * 2);
   const pool = Object.entries(SEGMENTS).filter(([, s]) => s.d !== undefined && s.d <= diff);
   const list = [];
   let last = '';
   for (let i = 0; i < count; i += 1) {
     let pick;
     do {
-      let r = rand() * pool.reduce((a, [, s]) => a + s.wt, 0);
-      [pick] = pool.find(([, s]) => (r -= s.wt) < 0) || pool[0];
+      let r = rand() * pool.reduce((a, [, s]) => a + weight(s), 0);
+      [pick] = pool.find(([, s]) => (r -= weight(s)) < 0) || pool[0];
     } while (pick === last && pool.length > 1);
     list.push(pick);
     last = pick;
@@ -157,7 +160,8 @@ const generateLevel = (n) => {
   return { rows, timeScale: Math.max(1, Math.round((width / 110) * 10) / 10) };
 };
 
-// Orden: 1-3 a mano · 4-9 generados (n = 1..6) · 10 JEFE · 11-19 generados (n = 7..15) · 20 JEFE FINAL.
+// Orden: 1-3 a mano · el resto generados, con un JEFE cada 10 niveles (10, 20, … 70; el 70 es el JEFE FINAL).
+// Cada bloque de 10 niveles tiene su propio fondo y un ciclo de día (ver backgrounds.js).
 const bossArena = (width, extra) => ({
   boss: true,
   ...extra,
@@ -172,11 +176,30 @@ const bossArena = (width, extra) => ({
 });
 
 // Jefes: arena cerrada. `Z` = jefe. El cofre (`X`) no aparece hasta derrotarlo (ver Level.js: se pisa
-// `bossHp` veces, cada vez más rápido, y dispara bolas). `bossKey`: sprite; `bossSpeed`: multiplicador de velocidad.
+// `bossHp` veces, cada vez más rápido, y dispara bolas). `bossKey`: sprite; `bossSpeed`: multiplicador de velocidad
+// (no pasar de ~1,35: el jugador corre a 210 px/s); `bossVolley`: bolas por ráfaga; `bossSlam`: ondas de choque.
 // OJO: el jefe mide 72 px y NO cabe bajo una plataforma de la fila 7 (hueco de 40 px). Las plataformas
-// de la fila 7 van solo en la zona del jugador (columnas < 12, fuera del recorrido del jefe, que va de
-// la columna 12 al final); sobre su recorrido solo puede haber plataformas de la fila 5 o más altas.
-for (let n = 1; n <= 6; n += 1) LEVELS.push(generateLevel(n));
-LEVELS.push(bossArena(32, { timeScale: 1.8, bossKey: 'b2', bossHp: 6, bossSpeed: 1, bossVolley: 1, bossSlam: false }));
-for (let n = 7; n <= 15; n += 1) LEVELS.push(generateLevel(n));
-LEVELS.push(bossArena(36, { timeScale: 2, bossKey: 'b4', bossHp: 10, bossSpeed: 1.25, bossVolley: 2, bossSlam: true, final: true }));
+// de la fila 7 van solo en la zona del jugador (columnas < 8); sobre su recorrido solo puede haber plataformas
+// de la fila 5 o más altas.
+const BOSSES = {
+  9: { width: 32, timeScale: 1.8, bossKey: 'b2', bossHp: 6, bossSpeed: 1, bossVolley: 1, bossSlam: false },
+  19: { width: 36, timeScale: 2, bossKey: 'b3', bossHp: 10, bossSpeed: 1.25, bossVolley: 2, bossSlam: true },
+  29: { width: 36, timeScale: 2, bossKey: 'b6', bossHp: 11, bossSpeed: 1.25, bossVolley: 2, bossSlam: true },
+  39: { width: 36, timeScale: 2.1, bossKey: 'b1', bossHp: 12, bossSpeed: 1.3, bossVolley: 3, bossSlam: true },
+  49: { width: 38, timeScale: 2.2, bossKey: 'b5', bossHp: 13, bossSpeed: 1.3, bossVolley: 3, bossSlam: true },
+  59: { width: 38, timeScale: 2.3, bossKey: 'b2', bossHp: 14, bossSpeed: 1.35, bossVolley: 3, bossSlam: true },
+  69: { width: 40, timeScale: 2.5, bossKey: 'b4', bossHp: 16, bossSpeed: 1.35, bossVolley: 3, bossSlam: true, final: true },
+};
+export const TOTAL_LEVELS = 70;
+
+let genN = 0; // nº de nivel generado (1, 2, 3…): da la semilla y la dificultad
+for (let idx = LEVELS.length; idx < TOTAL_LEVELS; idx += 1) {
+  const speedMul = Math.round((1 + Math.min(0.4, (idx / TOTAL_LEVELS) * 0.4)) * 100) / 100; // los osos y cañones van cada vez más rápido
+  if (BOSSES[idx]) {
+    const { width, ...cfg } = BOSSES[idx];
+    LEVELS.push(bossArena(width, cfg));
+  } else {
+    genN += 1;
+    LEVELS.push({ ...generateLevel(genN), speedMul });
+  }
+}

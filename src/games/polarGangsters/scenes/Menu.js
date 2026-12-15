@@ -117,10 +117,11 @@ export default class Menu extends Phaser.Scene {
   /** Botón «Continuar»: cierra el menú y reanuda la partida en pausa justo donde estaba. */
   buildResume(tx, music, dev) {
     const { width: W, height: H } = this.scale;
-    const y = dev ? H - 14 : H - 30;
+    const y = dev ? H - 16 : H - 30;
     const h = dev ? 26 : 36;
-    const btn = this.add.rectangle(W / 2, y, 260, h, 0x2e9d5a).setStrokeStyle(3, 0xffffff).setInteractive({ useHandCursor: true });
-    this.add.text(W / 2, y, `▶  ${tx.resume}`, { ...FONT, fontSize: dev ? '16px' : '20px', color: '#fff' }).setOrigin(0.5);
+    const cx = dev ? W - 140 : W / 2; // en modo dev el selector ocupa la izquierda
+    const btn = this.add.rectangle(cx, y, 260, h, 0x2e9d5a).setStrokeStyle(3, 0xffffff).setInteractive({ useHandCursor: true });
+    this.add.text(cx, y, `▶  ${tx.resume}`, { ...FONT, fontSize: dev ? '16px' : '20px', color: '#fff' }).setOrigin(0.5);
     btn.on('pointerover', () => btn.setFillStyle(0x38b86a));
     btn.on('pointerout', () => btn.setFillStyle(0x2e9d5a));
     const go = () => {
@@ -132,21 +133,40 @@ export default class Menu extends Phaser.Scene {
     this.input.keyboard.once('keydown-ENTER', go);
   }
 
-  /** Modo desarrollo: elegir el nivel de salida (y ser inmortal) para no tener que pasarlos todos. Solo en inglés a propósito. */
+  /** Modo desarrollo: elegir el nivel de salida (y ser inmortal) para no tener que pasarlos todos. Solo en inglés a propósito.
+   *  Con 70 niveles: una fila de decenas (1-10, 11-20…) y otra con los 10 niveles de la decena elegida (`B` = jefe). */
   buildDev(dev) {
-    const y = 396;
-    this.add.text(14, y, 'DEV', { ...FONT, fontSize: '14px', color: '#ffd84a' }).setOrigin(0, 0.5);
+    const y1 = 384;
+    const y2 = 412;
+    this.add.text(14, y1, 'DEV', { ...FONT, fontSize: '14px', color: '#ffd84a' }).setOrigin(0, 0.5);
+    const blocks = Math.ceil(LEVELS.length / 10);
+    let block = Math.floor(dev.level / 10);
     const paint = [];
-    LEVELS.forEach((lv, i) => {
-      const x = 66 + i * 30;
-      const box = this.add.rectangle(x, y, 28, 26, 0x17304a, 0.9).setStrokeStyle(2, 0xe8fff4, 0.6).setInteractive({ useHandCursor: true });
-      this.add.text(x, y, lv.boss ? 'B' : String(i + 1), { ...FONT, fontSize: '13px', color: '#fff' }).setOrigin(0.5);
-      box.on('pointerup', () => { dev.level = i; paint.forEach((f) => f()); });
-      paint.push(() => box.setFillStyle(dev.level === i ? 0xd6294f : 0x17304a, 0.9));
-    });
-    const gx = 66 + LEVELS.length * 30 + 22;
-    const god = this.add.rectangle(gx, y, 76, 26, 0x17304a, 0.9).setStrokeStyle(2, 0xe8fff4, 0.6).setInteractive({ useHandCursor: true });
-    const godText = this.add.text(gx, y, '', { ...FONT, fontSize: '12px', color: '#fff' }).setOrigin(0.5);
+    const rows = [];
+    const refreshRow = () => {
+      rows.forEach((o) => o.destroy());
+      rows.length = 0;
+      for (let k = 0; k < 10; k += 1) {
+        const i = block * 10 + k;
+        if (i >= LEVELS.length) break;
+        const x = 90 + k * 30;
+        const box = this.add.rectangle(x, y2, 28, 24, dev.level === i ? 0xd6294f : 0x17304a, 0.9).setStrokeStyle(2, 0xe8fff4, 0.6).setInteractive({ useHandCursor: true });
+        const t = this.add.text(x, y2, LEVELS[i].boss ? 'B' : String(i + 1), { ...FONT, fontSize: '12px', color: '#fff' }).setOrigin(0.5);
+        box.on('pointerup', () => { dev.level = i; refreshRow(); });
+        rows.push(box, t);
+      }
+    };
+    for (let k = 0; k < blocks; k += 1) {
+      const x = 90 + k * 44;
+      const box = this.add.rectangle(x, y1, 40, 22, 0x17304a, 0.9).setStrokeStyle(2, 0xe8fff4, 0.6).setInteractive({ useHandCursor: true });
+      this.add.text(x, y1, `${k * 10 + 1}+`, { ...FONT, fontSize: '11px', color: '#fff' }).setOrigin(0.5);
+      box.on('pointerup', () => { block = k; paint.forEach((f) => f()); refreshRow(); });
+      paint.push(() => box.setFillStyle(block === k ? 0xd6294f : 0x17304a, 0.9));
+    }
+    refreshRow();
+    const gx = 90 + blocks * 44 + 40;
+    const god = this.add.rectangle(gx, y1, 76, 22, 0x17304a, 0.9).setStrokeStyle(2, 0xe8fff4, 0.6).setInteractive({ useHandCursor: true });
+    const godText = this.add.text(gx, y1, '', { ...FONT, fontSize: '12px', color: '#fff' }).setOrigin(0.5);
     const paintGod = () => { god.setFillStyle(dev.god ? 0x2e9d5a : 0x17304a, 0.9); godText.setText(dev.god ? 'GOD: ON' : 'GOD: off'); };
     god.on('pointerup', () => { dev.god = !dev.god; paintGod(); });
     paint.push(paintGod);
