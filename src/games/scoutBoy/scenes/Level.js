@@ -17,6 +17,7 @@ const BODY_W = 26;
 const BODY_H = 76;
 const ATTACK_MS = 300;
 const SLIDE_MS = 420;
+const SLIDE_COOLDOWN_MS = 450; // pausa tras un slide antes de poder encadenar otro
 const HURT_MS = 450;
 const INVUL_MS = 1600;
 
@@ -53,6 +54,8 @@ export default class Level extends Phaser.Scene {
     this.climbing = false;
     this.attackUntil = 0;
     this.slideUntil = 0;
+    this.slideReadyAt = 0;
+    this.slideKeyWas = false;
     this.hurtUntil = 0;
     this.invulUntil = 0;
     this.dead = false;
@@ -321,6 +324,10 @@ export default class Level extends Phaser.Scene {
     const up = this.cursors.up.isDown || this.keys.W.isDown || this.touch.up;
     const down = this.cursors.down.isDown || this.keys.S.isDown || this.touch.down;
     const dir = (right ? 1 : 0) - (left ? 1 : 0);
+    // Deslizarse solo con una pulsación NUEVA de ↓ + dirección (flanco): mantenerlas no encadena slides sin fin.
+    const slideKey = down && dir !== 0;
+    const slidePressed = slideKey && !this.slideKeyWas;
+    this.slideKeyWas = slideKey;
     const hurting = time < this.hurtUntil;
     const attacking = time < this.attackUntil;
     const sliding = time < this.slideUntil;
@@ -373,8 +380,11 @@ export default class Level extends Phaser.Scene {
     if (sliding) vx = this.facing * RUN * 1.25;
     b.setVelocityX(vx);
 
-    // Deslizarse: abajo + dirección en el suelo.
-    if (down && dir && onGround && !slow && !sliding && !attacking) this.slideUntil = time + SLIDE_MS;
+    // Deslizarse: ↓ + dirección en el suelo, una vez por pulsación y con pausa entre slides.
+    if (slidePressed && onGround && !slow && !sliding && !attacking && time >= this.slideReadyAt) {
+      this.slideUntil = time + SLIDE_MS;
+      this.slideReadyAt = this.slideUntil + SLIDE_COOLDOWN_MS;
+    }
 
     // Salto (coyote time + buffer) y salto variable.
     if (!sliding && time - this.jumpAt <= JUMP_BUFFER_MS && time - this.lastGround <= COYOTE_MS) {
