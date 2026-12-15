@@ -674,7 +674,8 @@
       "timePerLevel": "Tempo por nível",
       "timeHint": "Os níveis longos e o chefe têm tempo extra automaticamente.",
       "done": "Feito",
-      "seconds": "s"
+      "seconds": "s",
+      "boss1": "Chefe!"
     }
   },
   "projects": {

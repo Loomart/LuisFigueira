@@ -31,7 +31,7 @@ Plataformas lateral hecho con **Phaser 4** (`phaser@^4.3`, arcade physics). Es u
 1. `games.js` carga el wrapper con `lazy()`, así Phaser queda en su propio chunk (~1,97 MB, 448 KB gzip). **No importes Phaser fuera de `src/games/polarGangsters/`.**
 2. El wrapper crea el juego en un `useEffect` y lo destruye al desmontar (`game.destroy(true)`). Las dependencias del efecto son `[settings, t, speak]`: si cambia el idioma, el juego se reinicia.
 3. Los datos pasan a Phaser por el **registry** (se rellena en `callbacks.preBoot`): `assets` (`{nombre: url}`), `tx`, `speak`, `settings`. Las escenas los leen con `this.registry.get(...)`.
-4. Escenas: `Boot → Menu → Level (×13, con datos {level, hero, coins, lives}) → End → Menu`.
+4. Escenas: `Boot → Menu → Level (×20, con datos {level, hero, coins, lives}) → End → Menu`.
 
 ## Escena `Level` (jugabilidad)
 
@@ -48,7 +48,7 @@ Plataformas lateral hecho con **Phaser 4** (`phaser@^4.3`, arcade physics). Es u
 
 Cada nivel se define con `build(ancho, huecos, place)`: genera las filas 9–10 como suelo (salvo `huecos = [[colIni, colFin], ...]`) y `place(put)` coloca elementos con `put(fila, columna, 'texto')`.
 
-Leyenda (filas 0–8): `P` inicio · `#` bloque · `c` moneda · `r` escudo · `g` +1 vida · `b` doble salto · `S` sierra · `W` sierra móvil · `B` oso · `C` cañón · `K` llave · `X` cofre · `Z` jefe (solo nivel 13).
+Leyenda (filas 0–8): `P` inicio · `#` bloque · `c` moneda · `r` escudo · `g` +1 vida · `b` doble salto · `S` sierra · `W` sierra móvil · `B` oso · `C` cañón · `K` llave · `X` cofre · `Z` jefe (niveles 10 y 20).
 
 Reglas de diseño (con `jumpPower` entre 480 y 700 y `RUN = 210`):
 - Los personajes miden **38 px** (`CHAR_H` en `Level.js`; cuerpo físico ~31–32 px) para caber bajo las plataformas de la fila 7, que dejan 1 fila (40 px) libre sobre el suelo. Si se agrandan o se suben/bajan plataformas, los personajes se atascan (los osos giran en bucle). Con huecos de 1 fila, `CHAR_H` debe ser < 40.
@@ -62,19 +62,19 @@ Reglas de diseño (con `jumpPower` entre 480 y 700 y `RUN = 210`):
 
 Para **añadir un nivel**: añade un objeto a `LEVELS` (el orden es el de juego; `Level` lee `LEVELS.length` para saber cuándo termina) y, si quieres un nombre propio, el título actual es genérico `Nivel {{n}}` (clave `level`).
 
-Niveles actuales (13): 1-3 hechos a mano (70/90/110 columnas); **4-12 generados** con semilla fija (`generateLevel(n)` en `levels.js`: siempre salen iguales; de 97 a ~176 columnas, cada vez más peligros); **13 = jefe final** (arena de 32 columnas).
+Niveles actuales (**20**): 1-3 hechos a mano (70/90/110 columnas); **4-9 generados** (`generateLevel(1..6)`); **10 = jefe** (arena de 32 columnas); **11-19 generados** (`generateLevel(7..15)`; semilla fija, siempre salen iguales, cada vez más largos y peligrosos; la dificultad de los segmentos tiene tope en n = 9); **20 = jefe final** (arena de 36 columnas). El orden está al final de `levels.js`.
 
 **Niveles generados**: se componen con *segmentos* (`SEGMENTS` en `levels.js`: monedas, sierra, oso, huecos de 2-3, escaleras, cañón, sierra móvil, túnel, doble sierra, hueco+sierra…) más especiales (`orbR/G/B`, `keyStairs` con la llave hacia el 70 %). Cada segmento empieza y acaba en suelo llano y cumple las reglas de arriba, así que cualquier combinación es válida. Para añadir un segmento: nueva entrada con `w` (ancho), `d` (dificultad mínima 0-1), `wt` (peso), `gaps` relativos y `put(put, c)`; hay que respetar las reglas (huecos ≤ 3, plataformas de 2 en 2 filas, nada bajo un bloque). Para cambiar la dificultad/longitud: `diff` y `count` en `generateLevel`. Para regenerar con otra pinta, cambia la semilla (`1000 + n * 77`).
 
 **`timeScale`** (opcional por nivel): multiplica `settings.timeLimit` (los niveles largos no caben en 60 s: `max(1, ancho / 110)`, el jefe 1,5).
 
-### Jefe final (nivel 13, `Level.js`)
-- Es el oso `b2` (rastas) a 72 px (`BOSS_KEY`, `BOSS_H`). Si se cambia por otro, probar que se puede pisar: debe medir menos que el salto (~108 px).
+### Jefes (niveles 10 y 20, `Level.js`)
+- Cada arena (`bossArena` en `levels.js`) configura su jefe con `bossKey`, `bossHp` y `bossSpeed` (multiplicador de velocidad), leídos en `Level.js` como `this.bossCfg`; `final: true` marca el último (cambia el título y activa el texto «Jefe final»). **Nivel 10**: oso `b2` (rastas), 5 pisotones, velocidad ×1. **Nivel 20 (final)**: oso `b4` (mirilla y cara furiosa), 8 pisotones, velocidad ×1,25, arena de 36 columnas, `timeScale` 1,7. Los jefes miden 72 px (`BOSS_H`). Si se cambia por otro, probar que se puede pisar: debe medir menos que el salto (~108 px).
 - **Mide 72 px y no cabe bajo plataformas de la fila 7** (hueco de 40 px): se quedaba parado empujando contra una. Por eso en la arena las plataformas de la fila 7 solo están a la izquierda (columnas < 12, `bossMin`), fuera de su recorrido; sobre su recorrido solo puede haber plataformas de la fila 5 o más altas. Además da la vuelta si choca con algo (`blocked.left/right`).
-- Va y viene por la arena (`bossMin/bossMax`, columnas 12 a 29), a `enemySpeed × 1,4` + 14 px/s por cada vida perdida, y **dispara bolas a ras de suelo** hacia el jugador cada 2,4 s (hasta 1,1 s según su vida): hay que saltarlas.
-- **Se derrota pisándolo 5 veces** (`BOSS_HP`); tras cada pisotón parpadea 1,5 s sin poder ser dañado (el pisotón rebota igualmente). Tocarlo de lado hace daño. Barra de vida roja arriba en el centro (`buildBossBar`).
+- Va y viene por la arena (`bossMin/bossMax`, columnas 12 hasta 3 antes del final), a `enemySpeed × 1,4` + 14 px/s por cada vida perdida, y **dispara bolas a ras de suelo** hacia el jugador cada 2,4 s (hasta 1,1 s según su vida): hay que saltarlas.
+- **Se derrota pisándolo `bossHp` veces** (5 y 8); tras cada pisotón parpadea 1,5 s sin poder ser dañado (el pisotón rebota igualmente). Tocarlo de lado hace daño. Barra de vida roja arriba en el centro (`buildBossBar`).
 - Al morir: +20 monedas, las bolas desaparecen, `hasKey = true` y **el cofre cae del cielo** (`chestSpot`; el `X` del mapa no crea el cofre en niveles de jefe). Abrir el cofre → `End` (victoria). No hay `K` en este nivel.
-- El título del nivel es `games.polarGangstersAdventure.boss` («¡Jefe final!»).
+- El título es `games.polarGangstersAdventure.boss1` («¡Jefe!») en el nivel 10 y `boss` («¡Jefe final!») en el 20. Tras vencer al del nivel 10 el juego continúa con el 11; solo al abrir el cofre del 20 sale la victoria.
 
 
 ## Sprites
@@ -95,7 +95,7 @@ Restricción CSP (`vercel.json`): `connect-src` solo permite `'self'` y Supabase
 ## Modo desarrollo (dev)
 
 Para probar un nivel concreto (p. ej. el jefe) sin pasar los anteriores. Se activa con **`npm run dev`** (siempre) o añadiendo **`?dev`** a la URL en cualquier build (`/games?dev`); sin eso no aparece nada (comprobado en el build de producción).
-- En el menú sale una franja inferior: `DEV`, botones **1–13** (el del jefe se muestra como `B`) para elegir el **nivel de salida** y un botón **GOD** (inmortal: no se pierden vidas, no corre el tiempo; caer al vacío sí te devuelve al inicio). Al elegir un pingüino empieza en ese nivel y el flujo normal continúa (siguiente nivel, fin). En modo dev se oculta el texto de controles para dejar sitio.
+- En el menú sale una franja inferior: `DEV`, botones **1–20** (los jefes se muestran como `B`) para elegir el **nivel de salida** y un botón **GOD** (inmortal: no se pierden vidas, no corre el tiempo; caer al vacío sí te devuelve al inicio). Al elegir un pingüino empieza en ese nivel y el flujo normal continúa (siguiente nivel, fin). En modo dev se oculta el texto de controles para dejar sitio.
 - Implementación: `isDev()` en el wrapper → `createGame({ dev })` → `registry.dev = { level, god }` (o `null`). `Menu.buildDev` pinta la franja y `Level` consulta `registry.dev?.god` en `hurt` y en el temporizador. Si se añaden más opciones (p. ej. empezar con orbes), van en ese objeto.
 - Las etiquetas de dev están **solo en inglés a propósito**: no son texto de usuario y no hay que añadirlas a los 3 `translation.json`.
 
@@ -181,7 +181,7 @@ Para añadir un ajuste: declararlo ahí, usarlo vía `this.settings.<clave>`, y 
 
 Toda cadena visible va en **los tres** `translation.json` (`en`, `es`, `pt`):
 - `games.items.polarGangstersAdventure.{title,description}` (tarjeta y título del modal; el título también se usa dentro del juego).
-- `games.polarGangstersAdventure.*`: `rotate` (aviso de girar el móvil), `pick`, `controls`, `level` (contiene `{{n}}`, lo sustituye `Level.js` con `.replace`, no i18next), `needKey`, `boss`, `orbShield`, `orbHeal`, `orbDouble`, `win`, `lose`, `timeUp`, `again`.
+- `games.polarGangstersAdventure.*`: `rotate` (aviso de girar el móvil), `pick`, `controls`, `level` (contiene `{{n}}`, lo sustituye `Level.js` con `.replace`, no i18next), `needKey`, `boss`, `boss1`, `orbShield`, `orbHeal`, `orbDouble`, `win`, `lose`, `timeUp`, `again`.
 - Nombres de héroes: se reutiliza `games.polarGangsters.heroes.p1..p6`.
 - Ajustes admin: `admin.gameSettings.params.polarGangstersAdventure.*`.
 
@@ -207,6 +207,7 @@ Las cadenas nuevas se pasan a Phaser añadiéndolas al objeto `tx` del wrapper (
 Añade una línea nueva arriba por cada cambio: `AAAA-MM-DD — qué cambió y por qué (archivos clave)`.
 
 - 2026-12-14 — Fix definitivo del atasco bajo plataformas: se revierte la subida de plataformas (filas 7/5/3 otra vez, `jumpPower` 520, 480–700) y se reducen pingüino y osos a 38 px (`CHAR_H`) para que quepan en el hueco de 40 px. Se elimina el salto corto al soltar la tecla, que impedía subir (`Level.js`, `levels.js`, `data/gameSettings.js`).
+- 2026-12-15 — **20 niveles**: jefe en el 10 (oso `b2`, 5 pisotones) y jefe final en el 20 (oso `b4`, 8 pisotones, ×1,25 de velocidad, arena de 36 columnas). Generados: 4-9 (n = 1..6) y 11-19 (n = 7..15; dificultad con tope). `bossArena()` y `bossCfg` parametrizan el jefe; nueva clave i18n `boss1`; el menú dev muestra 20 botones (`levels.js`, `scenes/Level.js`, `scenes/Menu.js`, wrapper, 3 `translation.json`). Los niveles 10-12 anteriores (n = 7..9) ahora son 11-13. Sin jugar de principio a fin: la dificultad de 11-19 está sin ajustar.
 - 2026-12-15 — Fantasma/temblor «después del bloque 10» (= cuando la cámara empieza a seguir al pingüino, a x > 400): la física arcade iba a 60 Hz y, en pantallas de 120-240 Hz, el mundo se movía a saltos al seguirlo la cámara y se veía doble. Ahora `physics.arcade.fps: 240` en `index.js` (con 60 Hz y ~4 frames de render por paso no hay interpolación). Alturas de salto medidas tras el cambio: 33/65/86/98/112 px (toques de 1/60/100/150/250 ms), casi iguales que antes. Para pantallas de más de 240 Hz habría que subirlo o interpolar. Pendiente de confirmar en una pantalla rápida.
 - 2026-12-15 — Al recibir daño (el «primer objeto» que tocaba el jugador) el pingüino parpadeaba entre alpha 0,3 y 1 durante 1,4 s y la cámara temblaba: se leía como efecto fantasma/temblor. Ahora `hurt` hace un destello rojo de 220 ms (`rig.setTint`/`clearTint`) y la sacudida de cámara es menor (90 ms, 0,003); la invulnerabilidad (1,4 s) no tiene señal visual. El `alpha` del sprite físico ya no se toca (`Level.js`, `rig.js`).
 - 2026-12-15 — Efecto fantasma y temblor al saltar: el cuerpo tenía huecos transparentes donde van los pies y las alas, y se veía el fondo al moverlos. Ahora el cuerpo queda entero (alas y pies sueltos se dibujan encima, con giros pequeños de ≤ 10° en las alas); aleteo en el aire más lento (÷130 en vez de ÷45) y suavizado (`lerp`) de escala y alas para que no salten al pasar de subida a bajada (`rig.js`).

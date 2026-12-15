@@ -45,6 +45,7 @@ const Adventure = ({ settings, onClose }) => {
       level: k('level'), // contiene {{n}}; lo rellena el juego
       needKey: k('needKey'),
       boss: k('boss'),
+      boss1: k('boss1'),
       orbShield: k('orbShield'),
       orbHeal: k('orbHeal'),
       orbDouble: k('orbDouble'),

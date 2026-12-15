@@ -113,9 +113,9 @@ const SEGMENTS = {
 };
 
 const generateLevel = (n) => {
-  const diff = (n + 3) / 12; // n = 1..9 → 0,33 … 1
+  const diff = Math.min(1, (n + 3) / 12); // n = 1..15 → 0,33 … 1 (tope desde n = 9)
   const rand = mulberry32(1000 + n * 77);
-  const count = 4 + Math.ceil(n * 0.9); // segmentos "normales" (5 → 13)
+  const count = 4 + Math.ceil(n * 0.9); // segmentos "normales" (5 → 18)
   const pool = Object.entries(SEGMENTS).filter(([, s]) => s.d !== undefined && s.d <= diff);
   const list = [];
   let last = '';
@@ -157,22 +157,26 @@ const generateLevel = (n) => {
   return { rows, timeScale: Math.max(1, Math.round((width / 110) * 10) / 10) };
 };
 
-for (let n = 1; n <= 9; n += 1) LEVELS.push(generateLevel(n));
-
-// Nivel 13: jefe final. Arena cerrada de 32 columnas. `Z` = jefe. El cofre (`X`) no aparece
-// hasta derrotarlo (ver Level.js: se pisa 5 veces, cada vez más rápido, y dispara bolas).
-// OJO: el jefe mide 72 px y NO cabe bajo una plataforma de la fila 7 (hueco de 40 px). Las plataformas
-// de la fila 7 van solo en la zona del jugador (columnas < 12, fuera del recorrido del jefe, que va de
-// la columna 12 a la 29); sobre su recorrido solo puede haber plataformas de la fila 5 o más altas.
-LEVELS.push({
+// Orden: 1-3 a mano · 4-9 generados (n = 1..6) · 10 JEFE · 11-19 generados (n = 7..15) · 20 JEFE FINAL.
+const bossArena = (width, extra) => ({
   boss: true,
-  timeScale: 1.5,
-  rows: build(32, [], (put) => {
+  ...extra,
+  rows: build(width, [], (put) => {
     put(8, 2, 'P');
     put(7, 4, '####'); put(6, 4, 'cc');
     put(5, 9, '####'); put(4, 9, 'cc');
     put(3, 14, '###'); put(2, 14, 'cc');
-    put(8, 27, 'Z');
-    put(8, 30, 'X');
+    put(8, width - 5, 'Z');
+    put(8, width - 2, 'X');
   }),
 });
+
+// Jefes: arena cerrada. `Z` = jefe. El cofre (`X`) no aparece hasta derrotarlo (ver Level.js: se pisa
+// `bossHp` veces, cada vez más rápido, y dispara bolas). `bossKey`: sprite; `bossSpeed`: multiplicador de velocidad.
+// OJO: el jefe mide 72 px y NO cabe bajo una plataforma de la fila 7 (hueco de 40 px). Las plataformas
+// de la fila 7 van solo en la zona del jugador (columnas < 12, fuera del recorrido del jefe, que va de
+// la columna 12 al final); sobre su recorrido solo puede haber plataformas de la fila 5 o más altas.
+for (let n = 1; n <= 6; n += 1) LEVELS.push(generateLevel(n));
+LEVELS.push(bossArena(32, { timeScale: 1.5, bossKey: 'b2', bossHp: 5, bossSpeed: 1 }));
+for (let n = 7; n <= 15; n += 1) LEVELS.push(generateLevel(n));
+LEVELS.push(bossArena(36, { timeScale: 1.7, bossKey: 'b4', bossHp: 8, bossSpeed: 1.25, final: true }));

@@ -674,7 +674,8 @@
       "timePerLevel": "Time per level",
       "timeHint": "Long levels and the boss get extra time automatically.",
       "done": "Done",
-      "seconds": "s"
+      "seconds": "s",
+      "boss1": "Boss!"
     }
   },
   "projects": {

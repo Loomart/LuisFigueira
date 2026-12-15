@@ -5,8 +5,6 @@ import { PenguinRig } from '../rig';
 
 const RUN = 210;
 const COYOTE_MS = 110;
-const BOSS_KEY = 'b2'; // oso con rastas: el de peor pinta
-const BOSS_HP = 5;
 const BOSS_H = 72;
 const JUMP_BUFFER_MS = 150; // un toque justo antes de aterrizar también salta
 const JUMP_MIN = 0.55; // un toque rápido salta con esta fracción de la velocidad; mantener pulsado llega al 100 %
@@ -31,6 +29,7 @@ export default class Level extends Phaser.Scene {
     const cfg = LEVELS[this.d.level];
     this.rows = cfg.rows;
     this.bossLevel = Boolean(cfg.boss);
+    this.bossCfg = { key: cfg.bossKey || 'b2', hp: cfg.bossHp || 5, speed: cfg.bossSpeed || 1 }; // por jefe (ver levels.js)
     this.boss = null;
     this.bossDead = false;
     this.bossShootAt = 0;
@@ -121,7 +120,7 @@ export default class Level extends Phaser.Scene {
     });
 
     if (this.bossLevel) this.sfx('bossIntro');
-    this.title(this.bossLevel ? this.tx.boss : this.tx.level.replace('{{n}}', this.d.level + 1));
+    this.title(this.bossLevel ? (LEVELS[this.d.level].final ? this.tx.boss : this.tx.boss1) : this.tx.level.replace('{{n}}', this.d.level + 1));
     if (this.bossLevel) this.buildBossBar();
     this.events.once('shutdown', () => this.time.removeAllEvents());
   }
@@ -195,11 +194,11 @@ export default class Level extends Phaser.Scene {
 
   // ---------- jefe final ----------
   addBoss(x, bottom) {
-    const b = this.bossGrp.create(x, bottom - BOSS_H / 2, BOSS_KEY).setDepth(4);
+    const b = this.bossGrp.create(x, bottom - BOSS_H / 2, this.bossCfg.key).setDepth(4);
     fit(b, BOSS_H);
     b.body.setSize(b.width * 0.62, b.height * 0.85);
     b.body.setOffset(b.width * 0.19, b.height * 0.12);
-    b.hp = BOSS_HP;
+    b.hp = this.bossCfg.hp;
     b.dir = -1;
     b.invulUntil = 0;
     this.boss = b;
@@ -225,7 +224,7 @@ export default class Level extends Phaser.Scene {
       boss.hp -= 1;
       this.sfx(boss.hp <= 0 ? 'bossDown' : 'bossHit');
       boss.invulUntil = now + 1500;
-      this.bossFill.width = (216 * Math.max(0, boss.hp)) / BOSS_HP;
+      this.bossFill.width = (216 * Math.max(0, boss.hp)) / this.bossCfg.hp;
       this.popup(boss.x, boss.y - BOSS_H / 2 - 10, '💥');
       if (!this.reduced) this.cameras.main.shake(180, 0.008);
       if (boss.hp <= 0) { this.defeatBoss(); return; }
@@ -568,8 +567,8 @@ export default class Level extends Phaser.Scene {
       const bs = this.boss;
       if (bs.x < this.bossMin || bs.body.blocked.left) bs.dir = 1;
       else if (bs.x > this.bossMax || bs.body.blocked.right) bs.dir = -1;
-      const lost = BOSS_HP - bs.hp;
-      bs.setVelocityX(bs.dir * (this.settings.enemySpeed * 1.4 + lost * 14));
+      const lost = this.bossCfg.hp - bs.hp;
+      bs.setVelocityX(bs.dir * (this.settings.enemySpeed * 1.4 + lost * 14) * this.bossCfg.speed);
       bs.setFlipX(bs.dir > 0);
       bs.setAngle(Math.sin(time * 0.01) * 4);
       if (time > this.bossShootAt) {

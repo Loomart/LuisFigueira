@@ -112,13 +112,13 @@ export default class Menu extends Phaser.Scene {
     this.add.text(14, y, 'DEV', { ...FONT, fontSize: '14px', color: '#ffd84a' }).setOrigin(0, 0.5);
     const paint = [];
     LEVELS.forEach((lv, i) => {
-      const x = 70 + i * 36;
-      const box = this.add.rectangle(x, y, 32, 26, 0x17304a, 0.9).setStrokeStyle(2, 0xe8fff4, 0.6).setInteractive({ useHandCursor: true });
+      const x = 66 + i * 30;
+      const box = this.add.rectangle(x, y, 28, 26, 0x17304a, 0.9).setStrokeStyle(2, 0xe8fff4, 0.6).setInteractive({ useHandCursor: true });
       this.add.text(x, y, lv.boss ? 'B' : String(i + 1), { ...FONT, fontSize: '13px', color: '#fff' }).setOrigin(0.5);
       box.on('pointerup', () => { dev.level = i; paint.forEach((f) => f()); });
       paint.push(() => box.setFillStyle(dev.level === i ? 0xd6294f : 0x17304a, 0.9));
     });
-    const gx = 70 + LEVELS.length * 36 + 40;
+    const gx = 66 + LEVELS.length * 30 + 22;
     const god = this.add.rectangle(gx, y, 76, 26, 0x17304a, 0.9).setStrokeStyle(2, 0xe8fff4, 0.6).setInteractive({ useHandCursor: true });
     const godText = this.add.text(gx, y, '', { ...FONT, fontSize: '12px', color: '#fff' }).setOrigin(0.5);
     const paintGod = () => { god.setFillStyle(dev.god ? 0x2e9d5a : 0x17304a, 0.9); godText.setText(dev.god ? 'GOD: ON' : 'GOD: off'); };
