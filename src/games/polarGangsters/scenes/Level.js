@@ -4,6 +4,7 @@ import { FONT } from './Menu';
 
 const RUN = 210;
 const COYOTE_MS = 110;
+const JUMP_BUFFER_MS = 150; // un toque justo antes de aterrizar también salta
 // Altura visual de pingüino y osos. Debe ser < TILE (40): las plataformas más bajas
 // dejan solo 1 fila libre sobre el suelo y, si no caben, se quedan atascados.
 const CHAR_H = 38;
@@ -38,7 +39,7 @@ export default class Level extends Phaser.Scene {
     this.lastGround = 0;
     this.hintAt = 0;
     this.touch = { left: false, right: false, jump: false };
-    this.prevJump = false;
+    this.jumpAt = -1e9; // instante del último toque de salto sin consumir
     this.bears = [];
 
     const W = this.rows[0].length * TILE;
@@ -83,6 +84,15 @@ export default class Level extends Phaser.Scene {
     this.cursors = this.input.keyboard.createCursorKeys();
     this.keysWasd = this.input.keyboard.addKeys('W,A,D,SPACE');
     this.input.addPointer(2);
+    // El salto se registra por EVENTO (no mirando si la tecla está pulsada en cada frame):
+    // un toque suave/rápido dura menos que un frame y, leyéndolo por estado, se perdía.
+    this.input.keyboard.on('keydown', (e) => {
+      if (!e.repeat && ['ArrowUp', 'Space', 'KeyW'].includes(e.code)) this.jumpAt = this.time.now;
+    });
+    this.input.on('pointerdown', (p) => {
+      const b = this.touchBtns?.find((btn) => btn.flag === 'jump');
+      if (b && Math.hypot(p.x - b.x, p.y - b.y) < b.r * 1.35) this.jumpAt = this.time.now;
+    });
 
     this.title(this.tx.level.replace('{{n}}', this.d.level + 1));
     this.events.once('shutdown', () => this.time.removeAllEvents());
@@ -396,12 +406,10 @@ export default class Level extends Phaser.Scene {
 
     const onGround = body.blocked.down;
     if (onGround) { this.lastGround = time; this.usedDouble = false; }
-    const jumpHeld = this.cursors.up.isDown || this.cursors.space.isDown || this.keysWasd.W.isDown || this.keysWasd.SPACE.isDown || this.touch.jump;
-    const jumpPressed = jumpHeld && !this.prevJump;
-    this.prevJump = jumpHeld;
+    const jumpPressed = time - this.jumpAt < JUMP_BUFFER_MS;
     if (jumpPressed) {
-      if (time - this.lastGround < COYOTE_MS) { p.setVelocityY(-this.settings.jumpPower); this.lastGround = -1e6; }
-      else if (this.canDouble && !this.usedDouble) { p.setVelocityY(-this.settings.jumpPower * 0.9); this.usedDouble = true; }
+      if (time - this.lastGround < COYOTE_MS) { p.setVelocityY(-this.settings.jumpPower); this.lastGround = -1e9; this.jumpAt = -1e9; }
+      else if (this.canDouble && !this.usedDouble) { p.setVelocityY(-this.settings.jumpPower * 0.9); this.usedDouble = true; this.jumpAt = -1e9; }
     }
 
     // Escudo pegado al pingüino

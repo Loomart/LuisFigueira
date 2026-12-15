@@ -10,8 +10,7 @@ import End from './scenes/End';
  * `speak`: función de voz; `settings`: ajustes del panel admin.
  * Devuelve la instancia (hay que llamar a game.destroy(true) al desmontar).
  */
-export const createGame = ({ parent, assets, tx, speak, settings }) =>
-  new Phaser.Game({
+export const createGame = ({ parent, assets, tx, speak, settings }) => new Phaser.Game({
     type: Phaser.AUTO,
     parent,
     width: 800,
@@ -30,4 +29,4 @@ export const createGame = ({ parent, assets, tx, speak, settings }) =>
         game.registry.set({ assets, tx, speak, settings });
       },
     },
-  });
+   });
