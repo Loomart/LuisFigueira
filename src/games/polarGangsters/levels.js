@@ -105,6 +105,15 @@ const SEGMENTS = {
   tunnel: { w: 12, d: 0.2, wt: 2, put: (put, c) => { put(7, c + 3, '######'); put(6, c + 4, 'cccc'); put(8, c + 10, 'B'); } },
   doubleSaw: { w: 11, d: 0.4, wt: 2, put: (put, c) => { put(8, c + 2, 'S'); put(8, c + 6, 'S'); put(7, c + 1, 'ccc'); put(7, c + 5, 'ccc'); } },
   gapSaw: { w: 13, d: 0.55, wt: 2, gaps: [[3, 5]], put: (put, c) => { put(7, c + 3, 'ccc'); put(8, c + 9, 'S'); put(7, c + 8, 'ccc'); } },
+  // Terreno y combinaciones nuevas (el suelo deja de ser plano). Nada de osos sobre bloques elevados salvo en `pen`.
+  hill: { w: 10, d: 0, wt: 2, put: (put, c) => { put(8, c + 3, '####'); put(7, c + 3, 'cccc'); } },
+  bigHill: { w: 12, d: 0.15, wt: 2, put: (put, c) => { put(8, c + 2, '########'); put(7, c + 4, '####'); put(6, c + 4, 'cccc'); } },
+  pillarGap: { w: 12, d: 0.3, wt: 2, gaps: [[2, 9]], put: (put, c) => { put(8, c + 4, '#'); put(8, c + 7, '#'); put(7, c + 4, 'c'); put(7, c + 7, 'c'); } },
+  sawTop: { w: 10, d: 0.35, wt: 2, put: (put, c) => { put(7, c + 2, '#####'); put(6, c + 4, 'S'); put(5, c + 3, 'ccc'); } },
+  cannonPed: { w: 13, d: 0.3, wt: 2, put: (put, c) => { put(8, c + 2, 'ccc'); put(8, c + 10, '#'); put(7, c + 10, 'C'); } },
+  pen: { w: 11, d: 0.3, wt: 2, put: (put, c) => { put(8, c + 2, '##'); put(8, c + 8, '##'); put(8, c + 5, 'B'); put(7, c + 2, 'cc'); } },
+  bearPair: { w: 14, d: 0.35, wt: 2, put: (put, c) => { put(8, c + 1, 'cc'); put(8, c + 6, 'B'); put(8, c + 11, 'B'); } },
+  skyCoins: { w: 14, d: 0, wt: 1, put: (put, c) => { put(7, c + 2, '##'); put(6, c + 2, 'cc'); put(5, c + 5, '##'); put(4, c + 5, 'cc'); put(3, c + 8, '##'); put(2, c + 8, 'ccc'); } },
   // Especiales: se insertan a propósito (una vez por nivel como mucho).
   keyStairs: { w: 16, put: (put, c) => { put(7, c + 3, '###'); put(5, c + 7, '###'); put(3, c + 11, '###'); put(2, c + 12, 'K'); put(6, c + 3, 'cc'); put(4, c + 7, 'cc'); } },
   orbR: { w: 6, put: (put, c) => { put(8, c + 2, 'r'); put(8, c + 4, 'cc'); } },
@@ -118,17 +127,24 @@ const generateLevel = (n) => {
   const count = Math.min(18, 4 + Math.ceil(n * 0.9)); // segmentos "normales" (5 → 18, tope desde n = 16: así los niveles no se alargan sin fin)
   // Desde n = 16 (nivel 21+) los segmentos difíciles pesan más; para n <= 15 todo queda igual que antes.
   const hard = Math.min(2, Math.max(0, (n - 15) / 30));
-  const weight = (seg) => seg.wt * (1 + (seg.d || 0) * hard * 2);
+  const weight = (seg, k) => seg.wt * (1 + (seg.d || 0) * hard * 2) * flavor(k);
   const pool = Object.entries(SEGMENTS).filter(([, s]) => s.d !== undefined && s.d <= diff);
+  // «Carácter» del nivel: favorece 2 piezas (×4) y evita 1 (×0,25), así cada nivel se juega distinto.
+  const names = pool.map(([k]) => k);
+  const fav = new Set([names[Math.floor(rand() * names.length)], names[Math.floor(rand() * names.length)]]);
+  const shun = names[Math.floor(rand() * names.length)];
+  const flavor = (k) => (fav.has(k) ? 4 : k === shun ? 0.25 : 1);
   const list = [];
   let last = '';
+  let last2 = '';
   for (let i = 0; i < count; i += 1) {
     let pick;
     do {
-      let r = rand() * pool.reduce((a, [, s]) => a + weight(s), 0);
-      [pick] = pool.find(([, s]) => (r -= weight(s)) < 0) || pool[0];
-    } while (pick === last && pool.length > 1);
+      let r = rand() * pool.reduce((a, [k, s]) => a + weight(s, k), 0);
+      [pick] = pool.find(([k, s]) => (r -= weight(s, k)) < 0) || pool[0];
+    } while ((pick === last || pick === last2) && pool.length > 2);
     list.push(pick);
+    last2 = last;
     last = pick;
   }
   // Especiales: orbes repartidos y la llave hacia el 70 %.
