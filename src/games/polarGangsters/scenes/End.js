@@ -43,9 +43,10 @@ export default class End extends Phaser.Scene {
     this.add.text(W / 2 - 24, 298, String(coins), { ...FONT, fontSize: '26px', color: '#ffd84a' }).setOrigin(0, 0.5).setDepth(5);
 
     const btn = this.add.rectangle(W / 2, H - 40, 220, 46, 0xd6294f).setStrokeStyle(3, 0xffffff).setInteractive({ useHandCursor: true }).setDepth(5);
-    this.add.text(W / 2, H - 40, tx.again, { ...FONT, fontSize: '20px', color: '#fff' }).setOrigin(0.5).setDepth(6);
-    btn.on('pointerup', () => this.scene.start('Menu'));
-    this.input.keyboard.once('keydown-ENTER', () => this.scene.start('Menu'));
+    this.add.text(W / 2, H - 40, win ? tx.credits : tx.again, { ...FONT, fontSize: '20px', color: '#fff' }).setOrigin(0.5).setDepth(6);
+    const go = () => this.scene.start(win ? 'Credits' : 'Menu'); // tras ganar: créditos
+    btn.on('pointerup', go);
+    this.input.keyboard.once('keydown-ENTER', go);
 
     speak?.(msg);
   }

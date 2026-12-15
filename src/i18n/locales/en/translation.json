@@ -676,7 +676,13 @@
       "done": "Done",
       "seconds": "s",
       "boss1": "Boss!",
-      "resume": "Continue game"
+      "resume": "Continue game",
+      "credits": "Credits",
+      "creditsDesign": "Game design & code",
+      "creditsArt": "Characters & art",
+      "creditsSound": "Music & effects",
+      "creditsSynth": "Synthesized live in your browser",
+      "creditsThanks": "Made with love in the snow. Thanks for playing!"
     }
   },
   "projects": {

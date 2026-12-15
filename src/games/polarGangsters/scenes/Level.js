@@ -221,8 +221,8 @@ export default class Level extends Phaser.Scene {
   buildBossBar() {
     const W = this.scale.width;
     const fix = (o) => o.setScrollFactor(0).setDepth(100);
-    fix(this.add.rectangle(W / 2, 86, 228, 18, 0x0d3b56, 0.85)).setStrokeStyle(2, 0xffffff, 0.7);
-    this.bossFill = fix(this.add.rectangle(W / 2 - 108, 86, 216, 10, 0xd6294f)).setOrigin(0, 0.5);
+    fix(this.add.rectangle(W / 2, 96, 228, 18, 0x0d3b56, 0.85)).setStrokeStyle(2, 0xffffff, 0.7);
+    this.bossFill = fix(this.add.rectangle(W / 2 - 108, 96, 216, 10, 0xd6294f)).setOrigin(0, 0.5);
   }
 
   touchBoss(p, boss) {
@@ -490,6 +490,9 @@ export default class Level extends Phaser.Scene {
     // Temporizador (cuenta atrás) arriba en el centro.
     pill(W / 2 - 72, 6, 144, PH, 46);
     fit(fix(this.add.image(W / 2 - 72 + 25, 6 + PH / 2, 'hudClock')), 26);
+    // Nivel actual, fijo bajo el reloj (jefe: «★ 10/70»).
+    drawPill(fix(this.add.graphics()), W / 2 - 52, 6 + PH + 4, 104, 26, 0);
+    this.add.text(W / 2, 6 + PH + 4 + 13, `${this.bossLevel ? '★ ' : ''}${this.d.level + 1} / ${LEVELS.length}`, { ...FONT, fontSize: '16px', color: this.bossLevel ? '#ffd84a' : '#fff' }).setOrigin(0.5).setScrollFactor(0).setDepth(100);
     this.timeText = fix(this.add.text(W / 2 - 72 + 46 + 47, 6 + PH / 2, formatTime(this.remaining), { ...FONT, fontSize: '21px', color: '#fff' })).setOrigin(0.5);
 
     // Barra de vida (arriba a la derecha): pista marino/azul, relleno rojo con brillo y corazón con el número.
@@ -639,7 +642,7 @@ export default class Level extends Phaser.Scene {
 
   // ---------- efectos / mensajes ----------
   title(text) {
-    const t = this.add.text(this.scale.width / 2, 60, text, { ...FONT, fontSize: '30px', color: '#fff', stroke: '#0d3b56', strokeThickness: 6 })
+    const t = this.add.text(this.scale.width / 2, 130, text, { ...FONT, fontSize: '30px', color: '#fff', stroke: '#0d3b56', strokeThickness: 6 })
       .setOrigin(0.5).setScrollFactor(0).setDepth(150);
     this.tweens.add({ targets: t, alpha: 0, delay: 1200, duration: 600, onComplete: () => t.destroy() });
   }

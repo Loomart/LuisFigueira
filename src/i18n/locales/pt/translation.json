@@ -676,7 +676,13 @@
       "done": "Feito",
       "seconds": "s",
       "boss1": "Chefe!",
-      "resume": "Continuar jogo"
+      "resume": "Continuar jogo",
+      "credits": "Créditos",
+      "creditsDesign": "Design do jogo e código",
+      "creditsArt": "Personagens e arte",
+      "creditsSound": "Música e efeitos",
+      "creditsSynth": "Sintetizados em direto no teu navegador",
+      "creditsThanks": "Feito com carinho na neve. Obrigado por jogares!"
     }
   },
   "projects": {

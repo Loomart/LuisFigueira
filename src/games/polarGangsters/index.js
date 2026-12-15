@@ -3,6 +3,7 @@ import Boot from './scenes/Boot';
 import Menu from './scenes/Menu';
 import Level from './scenes/Level';
 import End from './scenes/End';
+import Credits from './scenes/Credits';
 import Settings from './scenes/Settings';
 
 /**
@@ -26,7 +27,7 @@ export const createGame = ({ parent, assets, tx, speak, settings, dev = false, p
     // cámara y se veía doble (efecto fantasma). Ver GAME.md.
     physics: { default: 'arcade', arcade: { gravity: { y: 1200 }, debug: false, fps: 240 } },
     scale: { mode: Phaser.Scale.FIT, autoCenter: Phaser.Scale.CENTER_BOTH },
-    scene: [Boot, Menu, Level, End, Settings],
+    scene: [Boot, Menu, Level, End, Credits, Settings],
     callbacks: {
       preBoot: (game) => {
         // `dev`: null, o { level, god } (modo desarrollo: ver GAME.md).
