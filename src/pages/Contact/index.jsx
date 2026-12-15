@@ -74,6 +74,7 @@ const Contact = () => {
                                 name="name" 
                                 value={formData.name} 
                                 onChange={handleChange} 
+                                maxLength={100}
                                 required 
                                 placeholder={t('contact.namePlaceholder')}
                                 disabled={!supabaseConfigured}
@@ -88,6 +89,7 @@ const Contact = () => {
                                 name="email" 
                                 value={formData.email} 
                                 onChange={handleChange} 
+                                maxLength={254}
                                 required 
                                 placeholder={t('contact.emailPlaceholder')}
                                 disabled={!supabaseConfigured}
@@ -101,6 +103,7 @@ const Contact = () => {
                                 name="message" 
                                 value={formData.message} 
                                 onChange={handleChange} 
+                                maxLength={5000}
                                 required 
                                 rows="5"
                                 placeholder={t('contact.messagePlaceholder')}

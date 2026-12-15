@@ -6,6 +6,9 @@
 --   2. Missing read/delete policies on messages for staff
 --   3. users_with_permissions view exposed every profile to anon
 --   4. Last admin could be demoted
+--   5. messages: no length limits and the rate limit could be dodged by changing the email
+--   6. security definer functions without a fixed search_path; RPC open to anon
+--   (Run this file BEFORE game_settings.sql: that one uses has_permission().)
 -- ==========================================================
 
 -- ---------- Helpers (fixed search_path, SECURITY DEFINER) ----------
@@ -97,6 +100,68 @@ using (public.has_permission('delete_messages'));
 alter view public.users_with_permissions set (security_invoker = true);
 revoke all on public.users_with_permissions from anon;
 
+-- ---------- 4. messages: length limits ----------
+-- NOT VALID: checks only NEW rows, so old messages that break a limit cannot make this script fail.
+-- Keep in sync with maxLength in src/pages/Contact/index.jsx.
+alter table public.messages drop constraint if exists messages_name_len;
+alter table public.messages add constraint messages_name_len
+  check (char_length(btrim(name)) between 1 and 100) not valid;
+
+alter table public.messages drop constraint if exists messages_email_len;
+alter table public.messages add constraint messages_email_len
+  check (char_length(email) between 3 and 254 and position('@' in email) > 1) not valid;
+
+alter table public.messages drop constraint if exists messages_message_len;
+alter table public.messages add constraint messages_message_len
+  check (char_length(btrim(message)) between 1 and 5000) not valid;
+
+-- ---------- 5. contact rate limit: per email (as before) + GLOBAL, fixed search_path ----------
+-- The per-email limit is dodged by changing the email on every request, so also cap the total:
+-- at most 30 messages per hour in the whole table (a portfolio never gets that many legitimately).
+create or replace function public.enforce_contact_rate()
+returns trigger
+language plpgsql
+security definer
+set search_path = public
+as $$
+begin
+  if exists (
+    select 1 from public.messages m
+    where m.email = new.email and m.created_at > now() - interval '60 seconds'
+  ) then
+    raise exception 'Por favor espera 60s antes de enviar de nuevo.' using errcode = '22023';
+  end if;
+
+  if (
+    select count(*) from public.messages m
+    where m.email = new.email and m.created_at > now() - interval '1 day'
+  ) >= 5 then
+    raise exception 'Has alcanzado el límite diario de envíos.' using errcode = '22023';
+  end if;
+
+  if (
+    select count(*) from public.messages m
+    where m.created_at > now() - interval '1 hour'
+  ) >= 30 then
+    raise exception 'Demasiados mensajes en este momento. Inténtalo más tarde.' using errcode = '22023';
+  end if;
+
+  if coalesce(trim(new.hp), '') <> '' then
+    raise exception 'Protección anti-spam activada.' using errcode = '22023';
+  end if;
+
+  return new;
+end;
+$$;
+
+-- ---------- 6. get_current_permissions: fixed search_path, no anon access ----------
+-- (The front end does not call this RPC; it only returns the caller's own row anyway.)
+alter function public.get_current_permissions() set search_path = public;
+revoke execute on function public.get_current_permissions() from public, anon;
+grant execute on function public.get_current_permissions() to authenticated;
+
 -- ---------- Verify (run separately) ----------
 -- select policyname, cmd from pg_policies
 --   where tablename in ('profiles','messages') order by tablename, cmd;
+-- select conname from pg_constraint where conrelid = 'public.messages'::regclass and conname like 'messages_%_len';
+-- select proname, proconfig from pg_proc where proname in ('enforce_contact_rate','get_current_permissions');
