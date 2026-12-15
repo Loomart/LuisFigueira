@@ -1,6 +1,7 @@
 import Phaser from 'phaser';
 import { LEVELS, TILE, ROWS, GROUND_ROW } from '../levels';
 import { FONT } from './Menu';
+import { PenguinRig } from '../rig';
 
 const RUN = 210;
 const COYOTE_MS = 110;
@@ -8,6 +9,7 @@ const BOSS_KEY = 'b2'; // oso con rastas: el de peor pinta
 const BOSS_HP = 5;
 const BOSS_H = 72;
 const JUMP_BUFFER_MS = 150; // un toque justo antes de aterrizar también salta
+const JUMP_MIN = 0.55; // un toque rápido salta con esta fracción de la velocidad; mantener pulsado llega al 100 %
 // Altura visual de pingüino y osos. Debe ser < TILE (40): las plataformas más bajas
 // dejan solo 1 fila libre sobre el suelo y, si no caben, se quedan atascados.
 const CHAR_H = 38;
@@ -50,6 +52,8 @@ export default class Level extends Phaser.Scene {
     this.hintAt = 0;
     this.touch = { left: false, right: false, jump: false };
     this.jumpAt = -1e9; // instante del último toque de salto sin consumir
+    this.jumpKeys = new Set(); // teclas de salto pulsadas ahora
+    this.jumpCuttable = false; // el salto en curso se acorta si se suelta el botón
     this.bears = [];
 
     const W = this.rows[0].length * TILE;
@@ -99,9 +103,14 @@ export default class Level extends Phaser.Scene {
     this.input.addPointer(2);
     // El salto se registra por EVENTO (no mirando si la tecla está pulsada en cada frame):
     // un toque suave/rápido dura menos que un frame y, leyéndolo por estado, se perdía.
+    const JUMP_CODES = ['ArrowUp', 'Space', 'KeyW'];
     this.input.keyboard.on('keydown', (e) => {
-      if (!e.repeat && ['ArrowUp', 'Space', 'KeyW'].includes(e.code)) this.jumpAt = this.time.now;
+      if (!JUMP_CODES.includes(e.code)) return;
+      this.jumpKeys.add(e.code);
+      if (!e.repeat) this.jumpAt = this.time.now;
     });
+    this.input.keyboard.on('keyup', (e) => this.jumpKeys.delete(e.code));
+    this.game.events.on('blur', () => this.jumpKeys.clear()); // evita teclas "pegadas" al cambiar de ventana
     this.input.on('pointerdown', (p) => {
       const b = this.touchBtns?.find((btn) => btn.flag === 'jump');
       if (b && Math.hypot(p.x - b.x, p.y - b.y) < b.r * 1.35) this.jumpAt = this.time.now;
@@ -206,6 +215,7 @@ export default class Level extends Phaser.Scene {
     const now = this.time.now;
     if (stomp) {
       p.setVelocityY(-420);
+      this.jumpCuttable = false;
       if (now < boss.invulUntil) return;
       boss.hp -= 1;
       boss.invulUntil = now + 1500;
@@ -278,6 +288,9 @@ export default class Level extends Phaser.Scene {
     this.player.body.setSize(this.player.width * 0.6, this.player.height * 0.82);
     this.player.body.setOffset(this.player.width * 0.2, this.player.height * 0.16);
     this.player.setCollideWorldBounds(true);
+    // El sprite físico queda invisible; lo que se ve es el "títere" troceado que lo sigue.
+    this.rig = new PenguinRig(this, this.d.hero, CHAR_H, 5);
+    this.player.setVisible(false);
     this.shieldFx = this.add.circle(0, 0, 30, 0x4fd8ff, 0.3).setStrokeStyle(3, 0xffffff, 0.8).setVisible(false).setDepth(6);
   }
 
@@ -415,6 +428,7 @@ export default class Level extends Phaser.Scene {
       this.bears = this.bears.filter((b) => b !== bear);
       this.tweens.add({ targets: bear, scaleY: 0, alpha: 0, duration: 220, onComplete: () => bear.destroy() });
       p.setVelocityY(-340);
+      this.jumpCuttable = false;
       this.coins += 2;
       this.refreshHud();
       this.popup(bear.x, bear.y - 20, '+2', '#ffd84a');
@@ -426,7 +440,8 @@ export default class Level extends Phaser.Scene {
   /** Fin de partida por derrota. reason: 'lives' | 'time' (cambia el mensaje de End). */
   lose(reason) {
     this.finished = true;
-    this.player.setTint(0xff6666).setVelocity(0, reason === 'time' ? 0 : -200);
+    this.rig.setTint(0xff6666);
+    this.player.setVelocity(0, reason === 'time' ? 0 : -200);
     this.time.delayedCall(700, () => this.scene.start('End', { win: false, reason, hero: this.d.hero, coins: this.coins }));
   }
 
@@ -455,6 +470,7 @@ export default class Level extends Phaser.Scene {
   update(time, delta) {
     this.pollTouch();
     if (this.hills) this.hills.tilePositionX = this.cameras.main.scrollX * 0.3;
+    this.rig.update(delta, this.player); // también al terminar (cae y se tiñe de rojo)
     if (this.finished) return;
     this.remaining -= delta;
     if (this.remaining <= 0) {
@@ -498,8 +514,16 @@ export default class Level extends Phaser.Scene {
     if (onGround) { this.lastGround = time; this.usedDouble = false; }
     const jumpPressed = time - this.jumpAt < JUMP_BUFFER_MS;
     if (jumpPressed) {
-      if (time - this.lastGround < COYOTE_MS) { p.setVelocityY(-this.settings.jumpPower); this.lastGround = -1e9; this.jumpAt = -1e9; }
-      else if (this.canDouble && !this.usedDouble) { p.setVelocityY(-this.settings.jumpPower * 0.9); this.usedDouble = true; this.jumpAt = -1e9; }
+      if (time - this.lastGround < COYOTE_MS) { p.setVelocityY(-this.settings.jumpPower); this.lastGround = -1e9; this.jumpAt = -1e9; this.jumpCuttable = true; }
+      else if (this.canDouble && !this.usedDouble) { p.setVelocityY(-this.settings.jumpPower * 0.9); this.usedDouble = true; this.jumpAt = -1e9; this.jumpCuttable = true; }
+    }
+    // Salto variable: cuanto más tiempo se mantiene pulsado, más sube. Al soltar mientras sube, se frena
+    // la subida (sin bajar de JUMP_MIN). Un toque rápido da un saltito; mantener pulsado ~0,2 s da el salto completo.
+    const held = this.jumpKeys.size > 0 || this.touch.jump;
+    if (this.jumpCuttable) {
+      const minV = this.settings.jumpPower * JUMP_MIN;
+      if (body.velocity.y >= -minV * 0.999) this.jumpCuttable = false;
+      else if (!held) { p.setVelocityY(-minV); this.jumpCuttable = false; }
     }
 
     // Escudo pegado al pingüino
@@ -516,6 +540,7 @@ export default class Level extends Phaser.Scene {
       const lost = BOSS_HP - bs.hp;
       bs.setVelocityX(bs.dir * (this.settings.enemySpeed * 1.4 + lost * 14));
       bs.setFlipX(bs.dir > 0);
+      bs.setAngle(Math.sin(time * 0.01) * 4);
       if (time > this.bossShootAt) {
         if (this.bossShootAt > 0) this.fireBoss();
         this.bossShootAt = time + Math.max(1100, 2400 - lost * 280);
@@ -532,6 +557,7 @@ export default class Level extends Phaser.Scene {
       }
       b.setVelocityX(b.dir * this.settings.enemySpeed);
       b.setFlipX(b.dir > 0);
+      b.setAngle(Math.sin(time * 0.012 + b.x * 0.05) * 5); // bamboleo (el cuerpo físico no rota)
     });
   }
 }

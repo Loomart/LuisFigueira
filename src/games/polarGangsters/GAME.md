@@ -14,6 +14,7 @@ Plataformas lateral hecho con **Phaser 4** (`phaser@^4.3`, arcade physics). Es u
 | `src/games/polarGangsters/levels.js` | Niveles como mapas ASCII + constantes `TILE`, `ROWS`, `GROUND_ROW`. |
 | `src/games/polarGangsters/textures.js` | Texturas generadas en canvas 2D: `tile`, `bg`, `hills`, `flake`. |
 | `src/games/polarGangsters/scenes/Boot.js` | Carga sprites (barra de progreso), genera texturas, crea la música (`registry.music`) y salta a `Menu`. |
+| `src/games/polarGangsters/rig.js` | `PenguinRig`: trocea el sprite del pingüino en cuerpo, alas y pies y los anima (ver [Animación](#animación-de-los-personajes)). |
 | `src/games/polarGangsters/music.js` | Música de fondo (pistas `menu` y `game`) sintetizada con Web Audio (ver [Música](#música)). |
 | `scenes/Menu.js` | Selección de pingüino (con animaciones idle/hover/selección, pivote en los pies). Exporta `HEROES`, `VILLAINS`, `FONT`. |
 | `scenes/Level.js` | Toda la jugabilidad (ver abajo). |
@@ -33,7 +34,7 @@ Plataformas lateral hecho con **Phaser 4** (`phaser@^4.3`, arcade physics). Es u
 ## Escena `Level` (jugabilidad)
 
 - **Mundo**: `TILE = 40` px, 11 filas (440 px), ancho = columnas × 40. Cámara sigue al jugador con límites del mundo; el suelo del mundo está abierto (caer = pérdida de vida).
-- **Jugador**: `RUN = 210`, salto = `settings.jumpPower`, coyote time 110 ms, salto siempre completo e **idéntico sea cual sea la duración/fuerza de la pulsación**, doble salto si se cogió el orbe azul (`canDouble`, solo ese nivel). Controles: flechas/WASD/Espacio + botones táctiles (solo si el dispositivo es táctil).
+- **Jugador**: `RUN = 210`, salto = `settings.jumpPower`, coyote time 110 ms, **salto variable** (cuanto más se mantiene pulsado, más sube: de ~32 px con un toque a 108 px con ≥ 0,2 s; ver «Salto variable» en Niveles), doble salto si se cogió el orbe azul (`canDouble`, solo ese nivel). Controles: flechas/WASD/Espacio + botones táctiles (solo si el dispositivo es táctil).
 - **Daño** (`hurt`): 1 vida, 1,4 s de invulnerabilidad, retroceso, sacudida de cámara (no con `prefers-reduced-motion`). El escudo (orbe rojo) absorbe un golpe. Caer al vacío (`y > 500`) resta vida y reaparece en `spawn` **con `body.reset(x, y)`**: nunca teletransportes un cuerpo con `setPosition`, porque conserva la posición previa de la caída y la colisión lo deja hundido en el suelo. Sin vidas → `End` (derrota).
 - **Osos** (`B`): patrullan, giran ante paredes y bordes (consulta `solid(col,row)`), velocidad `settings.enemySpeed`. Se pisan (cayendo y a <22 px de la cabeza): +2 monedas y rebote; si no, dañan.
 - **Sierras** (`S` fija, `W` se desliza ±80 px): giran, dañan al contacto.
@@ -50,8 +51,8 @@ Leyenda (filas 0–8): `P` inicio · `#` bloque · `c` moneda · `r` escudo · `
 Reglas de diseño (con `jumpPower` entre 480 y 700 y `RUN = 210`):
 - Los personajes miden **38 px** (`CHAR_H` en `Level.js`; cuerpo físico ~31–32 px) para caber bajo las plataformas de la fila 7, que dejan 1 fila (40 px) libre sobre el suelo. Si se agrandan o se suben/bajan plataformas, los personajes se atascan (los osos giran en bucle). Con huecos de 1 fila, `CHAR_H` debe ser < 40.
 - Salto vertical máximo ≈ 2,4 bloques con 480 (2,8 con el valor por defecto 520) → las plataformas suben **de 2 en 2 filas** como máximo (fila 7 desde el suelo, luego 5, luego 3). No subir las plataformas a la fila 6: exigiría saltar 3 bloques y los personajes se frustran.
-- El salto no se corta al soltar la tecla (siempre es completo): un toque corto con salto recortado no alcanzaba ni 1 bloque.
-- **El salto se registra por evento, no por estado**: `keydown` (ArrowUp/Space/W, sin repeticiones) y `pointerdown` sobre el botón ▲ guardan `jumpAt`; `update` salta si `jumpAt` tiene menos de `JUMP_BUFFER_MS` (150 ms; sirve también de buffer: un toque justo antes de aterrizar salta al tocar suelo). No vuelvas a leer `isDown` para saltar: un toque suave o rápido dura menos que un frame y se perdía (parecía que «saltaba menos»).
+- **Salto variable**: la altura depende de **cuánto tiempo se mantiene pulsado** (teclado y táctil no dan fuerza de pulsación, solo duración). Al despegar se aplica `jumpPower`; si se suelta el botón mientras sube (`jumpCuttable`), la velocidad de subida se recorta a `jumpPower × JUMP_MIN` (0,55). Medido con el valor por defecto: 1 ms → 32 px, 60 ms → 63 px, 100 ms → 77 px, 150 ms → 95 px, ≥ 200 ms → 108 px (completo). Para llegar a una plataforma de la fila 7 (80 px) hay que mantener ≳ 0,12 s. Los rebotes (pisotón a oso/jefe) no se acortan (`jumpCuttable = false`). Para un salto mínimo mayor/menor, cambia `JUMP_MIN` en `Level.js`.
+- **El salto se registra por evento, no por estado**: `keydown` (ArrowUp/Space/W, sin repeticiones) y `pointerdown` sobre el botón ▲ guardan `jumpAt`; `update` salta si `jumpAt` tiene menos de `JUMP_BUFFER_MS` (150 ms; sirve también de buffer: un toque justo antes de aterrizar salta al tocar suelo). No vuelvas a leer `isDown` para saltar: un toque suave o rápido dura menos que un frame y se perdía (parecía que «saltaba menos»). El estado «pulsado» (`jumpKeys` + `touch.jump`) solo se usa para el salto variable, nunca para decidir si se salta.
 - Huecos de **hasta 3 columnas**.
 - Ningún `P`, `B`, `S`, `W`, `C` o `X` justo debajo de un bloque.
 - Cada nivel necesita exactamente un `P`, un `K` y un `X` y todas las filas con el mismo ancho (se puede comprobar con un script rápido importando `LEVELS`).
@@ -87,6 +88,15 @@ Nombres (clave Phaser = nombre del archivo sin extensión; se cargan automática
 Los sprites `p*`, `coin`, `orb*`, `saw*` y `b*` también los usa el juego sencillo `polarGangsters`: **no los renombres ni borres sin revisar ambos juegos**.
 
 Restricción CSP (`vercel.json`): `connect-src` solo permite `'self'` y Supabase, por eso `index.js` usa `loader.imageLoadType: 'HTMLImageElement'` (no XHR/blob). No cargues recursos de otros orígenes ni audio/fuentes externas sin actualizar la CSP.
+
+## Animación de los personajes
+
+La hoja trae cada personaje como **una sola imagen**, así que `rig.js` (`PenguinRig`) la trocea al crear el nivel, con canvas 2D, en 5 texturas: cuerpo (con huecos), ala izquierda, ala derecha, pie izquierdo y pie derecho (`<hero>_body`, `_wl`, `_wr`, `_fl`, `_fr`). Las regiones son fracciones `[x0, y0, x1, y1]` de la imagen, ajustadas a ojo en `REGIONS` (`p5`: sin ala izquierda, la trenza ocupa ese lado; `p6`: sin alas, las coletas y la falda estorban; solo se animan los pies).
+
+- En `Level`, el sprite físico del jugador (`this.player`) está **invisible** (`setVisible(false)`) y lo que se ve es el rig, que lo sigue cada frame (`rig.update(delta, player)`, también al terminar la partida). **El rig copia `alpha` del sprite** (el parpadeo al ser golpeado sigue funcionando sobre `player.alpha`) y el `flipX`; el tinte rojo al perder se aplica con `rig.setTint` (no `player.setTint`). Si añades un efecto visual al jugador, aplícalo al rig.
+- Animaciones: **andar** (bamboleo ±6°, rebote, pies que se levantan alternándose, alas que se abren), **parado** (respira y mueve las alas), **saltar** (estirado, alas arriba que aletean), **aterrizar** (aplastado breve). Con `prefers-reduced-motion` las amplitudes bajan al 35 %.
+- Los osos y el jefe solo se bambolean (`setAngle` en `update`; el cuerpo físico no rota).
+- Para un pingüino nuevo basta con ajustar `REGIONS` (alas y altura de los pies) y comprobarlo con un par de capturas ampliadas.
 
 ## Música
 
@@ -155,6 +165,8 @@ Las cadenas nuevas se pasan a Phaser añadiéndolas al objeto `tx` del wrapper (
 Añade una línea nueva arriba por cada cambio: `AAAA-MM-DD — qué cambió y por qué (archivos clave)`.
 
 - 2026-12-14 — Fix definitivo del atasco bajo plataformas: se revierte la subida de plataformas (filas 7/5/3 otra vez, `jumpPower` 520, 480–700) y se reducen pingüino y osos a 38 px (`CHAR_H`) para que quepan en el hueco de 40 px. Se elimina el salto corto al soltar la tecla, que impedía subir (`Level.js`, `levels.js`, `data/gameSettings.js`).
+- 2026-12-15 — Salto variable: pulsar más tiempo salta más (32 → 108 px entre un toque y ≥ 0,2 s), con `JUMP_MIN = 0,55`, `jumpKeys` y `jumpCuttable`; el despegue sigue registrándose por evento (`scenes/Level.js`).
+- 2026-12-15 — Animación de pies y alas: nuevo `rig.js` (`PenguinRig`) que trocea el pingüino en cuerpo/alas/pies y los anima al andar, saltar, aterrizar y en reposo; el sprite físico pasa a ser invisible y el rig lo sigue; osos y jefe se bambolean (`rig.js`, `scenes/Level.js`).
 - 2026-12-15 — Fix: al caer por un agujero el pingüino reaparecía hundido en el suelo (se usaba `setPosition`; ahora `body.reset` en `scenes/Level.js`). Verificado: tras caer vuelve a `y=342`, apoyado en el suelo.
 - 2026-12-15 — 10 niveles nuevos: 4-12 generados con segmentos y semilla fija, y nivel 13 con jefe final (oso `b2`, 5 pisotones, dispara bolas, el cofre aparece al vencerlo). `timeScale` por nivel para los largos y el jefe; nueva clave i18n `boss` (`levels.js`, `scenes/Level.js`, wrapper, 3 `translation.json`).
 - 2026-12-15 — Fix salto irregular (toques suaves/rápidos no saltaban): el salto pasa de leerse por estado (`isDown`) a registrarse por evento (`keydown`/`pointerdown` en ▲) con buffer de 150 ms; altura medida idéntica (108 px) con pulsaciones de 1 a 400 ms en teclado y táctil (`scenes/Level.js`).
