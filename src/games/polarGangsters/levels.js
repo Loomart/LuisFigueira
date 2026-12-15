@@ -177,6 +177,6 @@ const bossArena = (width, extra) => ({
 // de la fila 7 van solo en la zona del jugador (columnas < 12, fuera del recorrido del jefe, que va de
 // la columna 12 al final); sobre su recorrido solo puede haber plataformas de la fila 5 o más altas.
 for (let n = 1; n <= 6; n += 1) LEVELS.push(generateLevel(n));
-LEVELS.push(bossArena(32, { timeScale: 1.5, bossKey: 'b2', bossHp: 5, bossSpeed: 1 }));
+LEVELS.push(bossArena(32, { timeScale: 1.8, bossKey: 'b2', bossHp: 6, bossSpeed: 1, bossVolley: 1, bossSlam: false }));
 for (let n = 7; n <= 15; n += 1) LEVELS.push(generateLevel(n));
-LEVELS.push(bossArena(36, { timeScale: 1.7, bossKey: 'b4', bossHp: 8, bossSpeed: 1.25, final: true }));
+LEVELS.push(bossArena(36, { timeScale: 2, bossKey: 'b4', bossHp: 10, bossSpeed: 1.25, bossVolley: 2, bossSlam: true, final: true }));

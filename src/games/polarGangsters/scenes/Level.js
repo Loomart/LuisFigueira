@@ -30,11 +30,11 @@ export default class Level extends Phaser.Scene {
     const cfg = LEVELS[this.d.level];
     this.rows = cfg.rows;
     this.bossLevel = Boolean(cfg.boss);
-    this.bossCfg = { key: cfg.bossKey || 'b2', hp: cfg.bossHp || 5, speed: cfg.bossSpeed || 1 }; // por jefe (ver levels.js)
+    this.bossCfg = { key: cfg.bossKey || 'b2', hp: cfg.bossHp || 5, speed: cfg.bossSpeed || 1, volley: cfg.bossVolley || 1, slam: Boolean(cfg.bossSlam) }; // por jefe (ver levels.js)
     this.boss = null;
     this.bossDead = false;
-    this.bossShootAt = 0;
     this.chestSpot = null;
+    this.bossGraceUntil = 0;
     this.coins = this.d.coins;
     // Cuenta atrás por nivel (ms): tiempo base del jugador (o del admin) × `timeScale` del nivel (largos y jefe > 1).
     this.remaining = this.registry.get('prefs').timeBase() * 1000 * (cfg.timeScale || 1);
@@ -204,10 +204,15 @@ export default class Level extends Phaser.Scene {
     b.body.setSize(b.width * 0.62, b.height * 0.85);
     b.body.setOffset(b.width * 0.19, b.height * 0.12);
     b.hp = this.bossCfg.hp;
-    b.dir = -1;
     b.invulUntil = 0;
+    // IA (ver updateBoss): chase | aim | shoot | air
+    b.state = 'chase';
+    b.facing = -1;
+    b.aimDir = -1;
+    b.nextJump = this.time.now + 2200;
+    b.nextShot = this.time.now + 1800;
     this.boss = b;
-    this.bossMin = 12 * TILE; // la zona de la izquierda (plataformas bajas) es del jugador
+    this.bossMin = 9 * TILE; // la zona de la izquierda (plataformas de la fila 7, bajo las que no cabe) es del jugador
     this.bossMax = (this.rows[0].length - 3) * TILE;
   }
 
@@ -220,32 +225,125 @@ export default class Level extends Phaser.Scene {
 
   touchBoss(p, boss) {
     if (!boss.active || this.finished || this.bossDead) return;
-    const stomp = p.body.velocity.y > 40 && p.body.bottom - boss.body.top < 28;
     const now = this.time.now;
+    if (now < this.bossGraceUntil) return; // acaba de rebotar en su cabeza: ese contacto no puede hacer daño
+    // Velocidad RELATIVA: si el jefe sube hacia un jugador que cae, también es pisotón (antes solo contaba la del jugador).
+    const closing = p.body.velocity.y - boss.body.velocity.y;
+    const stomp = closing > 40 && p.body.bottom - boss.body.top < 30;
     if (stomp) {
+      this.bossGraceUntil = now + 450;
       p.setVelocityY(-420);
       this.jumpCuttable = false;
       if (now < boss.invulUntil) return;
       boss.hp -= 1;
       this.sfx(boss.hp <= 0 ? 'bossDown' : 'bossHit');
-      boss.invulUntil = now + 1500;
+      boss.invulUntil = now + 2000;
       this.bossFill.width = (216 * Math.max(0, boss.hp)) / this.bossCfg.hp;
       this.popup(boss.x, boss.y - BOSS_H / 2 - 10, '💥');
       this.boom(boss.x, boss.y - 20, 70);
       if (!this.reduced) this.cameras.main.shake(180, 0.008);
       if (boss.hp <= 0) { this.defeatBoss(); return; }
-      this.tweens.add({ targets: boss, alpha: 0.35, yoyo: true, repeat: 6, duration: 110, onComplete: () => boss.setAlpha(1) });
+      this.tweens.add({ targets: boss, alpha: 0.35, yoyo: true, repeat: 8, duration: 110, onComplete: () => boss.setAlpha(1) });
+      // Tras el golpe salta lejos del jugador: no se puede hacer de trampolín sobre su cabeza.
+      boss.clearTint();
+      boss.nextShot = now + 1500;
+      this.bossJump(now, -(Math.sign(p.x - boss.x) || 1) * this.settings.enemySpeed * 3, -520, (this.bossCfg.hp - boss.hp) / this.bossCfg.hp);
     } else {
       this.hurt(Math.sign(p.x - boss.x) || 1);
     }
   }
 
-  fireBoss() {
+  /** Dispara en `dir` (la dirección en la que el jefe ya está mirando, fijada al apuntar). */
+  fireBoss(dir) {
     const b = this.boss;
-    const dir = Math.sign(this.player.x - b.x) || 1;
     this.sfx('bossShot');
     const ball = this.spawnBall(b.x + dir * (b.displayWidth / 2 + 30), GROUND_ROW * TILE - 18, dir, 84, this.settings.enemySpeed * 4);
     this.time.delayedCall(4000, () => ball.active && ball.destroy());
+  }
+
+  /**
+   * IA del jefe. Estados: `chase` (persigue al jugador mirándole; salta hacia él, o para quitárselo de encima si se
+   * sube a su cabeza), `aim` (se para, se tiñe de rojo y mira al jugador: aviso antes de disparar), `shoot` (dispara
+   * en la dirección que fijó al apuntar y espera) y `air` (en un salto; al aterrizar sacude la pantalla y, ya
+   * enfadado o en el jefe final, lanza ondas de choque a ras de suelo a ambos lados).
+   */
+  updateBoss(time) {
+    const bs = this.boss;
+    if (!bs?.active || this.bossDead) return;
+    const p = this.player;
+    const rage = (this.bossCfg.hp - bs.hp) / this.bossCfg.hp; // 0 → 1 según pierde vida
+    const dx = p.x - bs.x;
+    const toward = Math.sign(dx) || 1;
+    const base = this.settings.enemySpeed * 1.5 * this.bossCfg.speed * (1 + rage * 0.6);
+    const grounded = bs.body.blocked.down;
+    const clampX = (vx) => ((bs.x <= this.bossMin && vx < 0) || (bs.x >= this.bossMax && vx > 0) ? 0 : vx);
+
+    if (bs.state === 'air') {
+      bs.setVelocityX(clampX(bs.body.velocity.x));
+      if (grounded && time > bs.airSince + 150) this.bossLand(time, rage);
+    } else if (bs.state === 'aim') {
+      bs.setVelocityX(0);
+      if (time >= bs.aimUntil) this.bossShoot(time, rage);
+    } else if (bs.state === 'shoot') {
+      bs.setVelocityX(0);
+      if (time >= bs.shootUntil) bs.state = 'chase';
+    } else { // chase
+      bs.facing = toward;
+      bs.setVelocityX(clampX(Math.abs(dx) > 150 ? toward * base : 0)); // mantiene distancia de tiro; los saltos son los que cierran la distancia
+      if (grounded) {
+        // Salta por temporizador (no «reaccionando» a que el jugador esté encima: golpeaba en el aire y se sentía injusto).
+        if (time > bs.nextJump) {
+          this.bossJump(time, toward * base * 1.7, -(500 + rage * 60), rage);
+        } else if (time > bs.nextShot && Math.abs(dx) > 90) {
+          bs.state = 'aim';
+          bs.aimDir = toward;
+          bs.aimUntil = time + 520 - rage * 160;
+          bs.setTint(0xff7a7a);
+        }
+      }
+    }
+    if (bs.state === 'aim' || bs.state === 'shoot') bs.facing = bs.aimDir;
+    bs.setFlipX(bs.facing > 0); // el sprite mira a la izquierda de serie
+    bs.setAngle(bs.state === 'chase' && grounded ? Math.sin(time * 0.012) * 3 : 0);
+  }
+
+  bossJump(time, vx, vy, rage) {
+    const bs = this.boss;
+    bs.clearTint();
+    bs.state = 'air';
+    bs.airSince = time;
+    bs.setVelocity(vx, vy);
+    bs.nextJump = time + (1800 + Math.random() * 1200) * (1 - rage * 0.35);
+    this.sfx('jump2');
+  }
+
+  bossLand(time, rage) {
+    const bs = this.boss;
+    bs.state = 'chase';
+    bs.setVelocityX(0);
+    bs.nextShot = Math.max(bs.nextShot, time + 700);
+    const slam = this.bossCfg.slam || rage >= 0.5;
+    this.boom(bs.x, bs.body.bottom - 8, slam ? 70 : 44);
+    if (!this.reduced) this.cameras.main.shake(slam ? 160 : 90, slam ? 0.007 : 0.003);
+    if (!slam) { this.sfx('land'); return; }
+    this.sfx('boom');
+    [-1, 1].forEach((dir) => {
+      const w = this.spawnBall(bs.x + dir * (bs.displayWidth / 2 + 24), GROUND_ROW * TILE - 14, dir, 60, this.settings.enemySpeed * 3);
+      this.time.delayedCall(1800, () => w.active && w.destroy());
+    });
+  }
+
+  bossShoot(time, rage) {
+    const bs = this.boss;
+    bs.clearTint();
+    const n = this.bossCfg.volley;
+    bs.state = 'shoot';
+    bs.shootUntil = time + (n - 1) * 230 + 350;
+    bs.nextShot = time + Math.max(1400, 2800 - rage * 1000) + Math.random() * 600;
+    const dir = bs.aimDir;
+    for (let i = 0; i < n; i += 1) {
+      this.time.delayedCall(i * 230, () => { if (bs.active && !this.bossDead && !this.finished) this.fireBoss(dir); });
+    }
   }
 
   defeatBoss() {
@@ -701,20 +799,7 @@ export default class Level extends Phaser.Scene {
     // Sierras girando
     this.hazards.getChildren().forEach((s) => { s.angle += 0.4 * delta; });
 
-    // Jefe: va y viene por la arena, cada vez más rápido, y dispara bolas hacia el jugador.
-    if (this.boss?.active && !this.bossDead) {
-      const bs = this.boss;
-      if (bs.x < this.bossMin || bs.body.blocked.left) bs.dir = 1;
-      else if (bs.x > this.bossMax || bs.body.blocked.right) bs.dir = -1;
-      const lost = this.bossCfg.hp - bs.hp;
-      bs.setVelocityX(bs.dir * (this.settings.enemySpeed * 1.4 + lost * 14) * this.bossCfg.speed);
-      bs.setFlipX(bs.dir > 0);
-      bs.setAngle(Math.sin(time * 0.01) * 4);
-      if (time > this.bossShootAt) {
-        if (this.bossShootAt > 0) this.fireBoss();
-        this.bossShootAt = time + Math.max(1100, 2400 - lost * 280);
-      }
-    }
+    this.updateBoss(time);
 
     // Osos: dan la vuelta ante paredes y bordes
     this.bears.forEach((b) => {
