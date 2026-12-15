@@ -16,16 +16,69 @@ export default class Menu extends Phaser.Scene {
     this.add.text(W / 2, 34, tx.title, { ...FONT, fontSize: '38px', color: '#fff', stroke: '#d6294f', strokeThickness: 8 }).setOrigin(0.5);
     this.add.text(W / 2, 80, tx.pick, { ...FONT, fontSize: '20px', color: '#e8fff4' }).setOrigin(0.5);
 
+    // Música de fondo (el navegador puede bloquearla hasta el primer gesto).
+    const music = this.registry.get('music');
+    music.start();
+    this.input.once('pointerdown', () => music.start());
+    // No se para al salir: Level pide la pista 'game' y la cambia con un fundido.
+    const btn = this.add.circle(W - 34, 30, 22, 0x17304a, 0.6).setStrokeStyle(2, 0xe8fff4, 0.6).setInteractive({ useHandCursor: true });
+    const note = this.add.text(W - 34, 30, '♪', { ...FONT, fontSize: '28px', color: '#fff' }).setOrigin(0.5);
+    const strike = this.add.rectangle(W - 34, 30, 34, 4, 0xd6294f).setAngle(-45).setVisible(music.isMuted());
+    note.setAlpha(music.isMuted() ? 0.5 : 1);
+    btn.on('pointerup', () => {
+      music.setMuted(!music.isMuted());
+      strike.setVisible(music.isMuted());
+      note.setAlpha(music.isMuted() ? 0.5 : 1);
+      if (!music.isMuted()) music.start();
+    });
+
+    const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+
     HEROES.forEach((key, i) => {
       const x = W / 2 + ((i % 3) - 1) * 170;
       const y = 175 + Math.floor(i / 3) * 135;
       const card = this.add.rectangle(x, y, 140, 120, 0x17304a, 0.75).setStrokeStyle(3, 0xe8fff4, 0.5).setInteractive({ useHandCursor: true });
-      const img = this.add.image(x, y - 8, key);
-      img.setScale(70 / img.height);
+      const baseY = y + 24;
+      const img = this.add.image(x, baseY, key).setOrigin(0.5, 1); // pivote en los pies
+      const base = 70 / img.height;
+      img.setScale(base);
       this.add.text(x, y + 46, tx.heroes[key], { ...FONT, fontSize: '13px', color: '#fff' }).setOrigin(0.5);
-      card.on('pointerover', () => { card.setStrokeStyle(3, 0xd6294f, 1); this.tweens.add({ targets: img, scale: img.scale * 1.12, duration: 120, yoyo: true }); });
+
+      // Reposo: respira (estira/encoge) y se balancea, cada uno con su ritmo.
+      if (!reduced) {
+        this.tweens.add({
+          targets: img, scaleY: base * 1.06, scaleX: base * 0.97,
+          duration: 700 + i * 90, yoyo: true, repeat: -1, ease: 'Sine.easeInOut', delay: i * 120,
+        });
+        this.tweens.add({
+          targets: img, angle: { from: -2.5, to: 2.5 },
+          duration: 1100 + i * 110, yoyo: true, repeat: -1, ease: 'Sine.easeInOut', delay: i * 80,
+        });
+      }
+
+      // Saltito al pasar el cursor (no se acumula si ya está saltando).
+      let hopping = false;
+      const hop = () => {
+        if (hopping) return;
+        hopping = true;
+        this.tweens.add({
+          targets: img, y: baseY - 14, duration: 160, yoyo: true, ease: 'Quad.easeOut',
+          onComplete: () => { hopping = false; },
+        });
+      };
+      card.on('pointerover', () => {
+        card.setStrokeStyle(3, 0xd6294f, 1);
+        if (!reduced) hop();
+      });
       card.on('pointerout', () => card.setStrokeStyle(3, 0xe8fff4, 0.5));
-      card.on('pointerup', () => this.scene.start('Level', { level: 0, hero: key, coins: 0, lives: settings.lives }));
+      card.on('pointerup', () => {
+        card.disableInteractive();
+        const start = () => this.scene.start('Level', { level: 0, hero: key, coins: 0, lives: settings.lives });
+        if (reduced) { start(); return; }
+        this.tweens.killTweensOf(img);
+        img.setAngle(0).setScale(base).setY(baseY);
+        this.tweens.add({ targets: img, y: baseY - 40, scaleX: base * 0.9, scaleY: base * 1.15, duration: 220, yoyo: true, ease: 'Quad.easeOut', onComplete: start });
+      });
     });
 
     this.add.text(W / 2, H - 28, tx.controls, {

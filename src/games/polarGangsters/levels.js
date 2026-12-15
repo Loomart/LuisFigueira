@@ -3,8 +3,10 @@
 //  P inicio · # bloque de hielo · c moneda · r/g/b orbe (escudo / +1 vida / doble salto)
 //  S sierra · W sierra que se desliza · B oso · C cañón (dispara a la izquierda)
 //  K llave · X cofre (necesita la llave)
-// Alcance del salto (por defecto): ~2 bloques de alto y ~4 de largo, así que las
-// plataformas suben de 2 en 2 filas y los huecos no pasan de 3 columnas.
+// Alcance del salto (jumpPower 480-700): ~2,4 bloques de alto y ~4 de largo, así que
+// las plataformas suben de 2 en 2 filas (fila 7 desde el suelo, luego 5, luego 3) y
+// los huecos no pasan de 3 columnas. Los personajes miden 38 px (CHAR_H en Level.js)
+// y caben bajo una plataforma de la fila 7 (1 fila = 40 px libre): no los hagas mayores.
 export const TILE = 40;
 export const ROWS = 11;
 export const GROUND_ROW = 9;

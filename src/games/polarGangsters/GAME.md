@@ -13,8 +13,9 @@ Plataformas lateral hecho con **Phaser 4** (`phaser@^4.3`, arcade physics). Es u
 | `src/games/polarGangsters/index.js` | `createGame({parent, assets, tx, speak, settings})`: configuración de Phaser (800×440, gravedad 1200, escala FIT, escenas). |
 | `src/games/polarGangsters/levels.js` | Niveles como mapas ASCII + constantes `TILE`, `ROWS`, `GROUND_ROW`. |
 | `src/games/polarGangsters/textures.js` | Texturas generadas en canvas 2D: `tile`, `bg`, `hills`, `flake`. |
-| `src/games/polarGangsters/scenes/Boot.js` | Carga sprites (barra de progreso), genera texturas, salta a `Menu`. |
-| `scenes/Menu.js` | Selección de pingüino. Exporta `HEROES`, `VILLAINS`, `FONT`. |
+| `src/games/polarGangsters/scenes/Boot.js` | Carga sprites (barra de progreso), genera texturas, crea la música (`registry.music`) y salta a `Menu`. |
+| `src/games/polarGangsters/music.js` | Música de fondo (pistas `menu` y `game`) sintetizada con Web Audio (ver [Música](#música)). |
+| `scenes/Menu.js` | Selección de pingüino (con animaciones idle/hover/selección, pivote en los pies). Exporta `HEROES`, `VILLAINS`, `FONT`. |
 | `scenes/Level.js` | Toda la jugabilidad (ver abajo). |
 | `scenes/End.js` | Pantalla de victoria/derrota, voz y botón de reintento. |
 | `src/data/games.js` | Registro: id `polarGangstersAdventure`, emoji `🐧🏔️`, `lazy()` del wrapper. |
@@ -32,7 +33,7 @@ Plataformas lateral hecho con **Phaser 4** (`phaser@^4.3`, arcade physics). Es u
 ## Escena `Level` (jugabilidad)
 
 - **Mundo**: `TILE = 40` px, 11 filas (440 px), ancho = columnas × 40. Cámara sigue al jugador con límites del mundo; el suelo del mundo está abierto (caer = pérdida de vida).
-- **Jugador**: `RUN = 210`, salto = `settings.jumpPower`, coyote time 110 ms, salto corto al soltar la tecla, doble salto si se cogió el orbe azul (`canDouble`, solo ese nivel). Controles: flechas/WASD/Espacio + botones táctiles (solo si el dispositivo es táctil).
+- **Jugador**: `RUN = 210`, salto = `settings.jumpPower`, coyote time 110 ms, salto siempre completo, doble salto si se cogió el orbe azul (`canDouble`, solo ese nivel). Controles: flechas/WASD/Espacio + botones táctiles (solo si el dispositivo es táctil).
 - **Daño** (`hurt`): 1 vida, 1,4 s de invulnerabilidad, retroceso, sacudida de cámara (no con `prefers-reduced-motion`). El escudo (orbe rojo) absorbe un golpe. Caer al vacío (`y > 500`) resta vida y reaparece en `spawn`. Sin vidas → `End` (derrota).
 - **Osos** (`B`): patrullan, giran ante paredes y bordes (consulta `solid(col,row)`), velocidad `settings.enemySpeed`. Se pisan (cayendo y a <22 px de la cabeza): +2 monedas y rebote; si no, dañan.
 - **Sierras** (`S` fija, `W` se desliza ±80 px): giran, dañan al contacto.
@@ -47,8 +48,11 @@ Cada nivel se define con `build(ancho, huecos, place)`: genera las filas 9–10 
 Leyenda (filas 0–8): `P` inicio · `#` bloque · `c` moneda · `r` escudo · `g` +1 vida · `b` doble salto · `S` sierra · `W` sierra móvil · `B` oso · `C` cañón · `K` llave · `X` cofre.
 
 Reglas de diseño (con `jumpPower` entre 480 y 700 y `RUN = 210`):
-- Salto vertical máximo ≈ 2,4 bloques con 480 → las plataformas suben **de 2 en 2 filas** como máximo (fila 7 desde el suelo, luego fila 5, luego 3…).
+- Los personajes miden **38 px** (`CHAR_H` en `Level.js`; cuerpo físico ~31–32 px) para caber bajo las plataformas de la fila 7, que dejan 1 fila (40 px) libre sobre el suelo. Si se agrandan o se suben/bajan plataformas, los personajes se atascan (los osos giran en bucle). Con huecos de 1 fila, `CHAR_H` debe ser < 40.
+- Salto vertical máximo ≈ 2,4 bloques con 480 (2,8 con el valor por defecto 520) → las plataformas suben **de 2 en 2 filas** como máximo (fila 7 desde el suelo, luego 5, luego 3). No subir las plataformas a la fila 6: exigiría saltar 3 bloques y los personajes se frustran.
+- El salto no se corta al soltar la tecla (siempre es completo): un toque corto con salto recortado no alcanzaba ni 1 bloque.
 - Huecos de **hasta 3 columnas**.
+- Ningún `P`, `B`, `S`, `W`, `C` o `X` justo debajo de un bloque.
 - Cada nivel necesita exactamente un `P`, un `K` y un `X` y todas las filas con el mismo ancho (se puede comprobar con un script rápido importando `LEVELS`).
 - `P`, `B`, `S`, `C`, `X` se colocan en la fila 8 (justo encima del suelo); las coordenadas verticales de los sprites se calculan desde la base del tile en `Level.buildMap`.
 
@@ -71,6 +75,22 @@ Los sprites `p*`, `coin`, `orb*`, `saw*` y `b*` también los usa el juego sencil
 
 Restricción CSP (`vercel.json`): `connect-src` solo permite `'self'` y Supabase, por eso `index.js` usa `loader.imageLoadType: 'HTMLImageElement'` (no XHR/blob). No cargues recursos de otros orígenes ni audio/fuentes externas sin actualizar la CSP.
 
+## Música
+
+`music.js` → `createMusic()` devuelve `{start(pista), stop, setMuted, isMuted, destroy}`. Se crea una vez en `Boot` y vive en `registry.get('music')` (así el silenciado se conserva entre escenas); se destruye (cierra el `AudioContext`) con el evento `destroy` del juego.
+
+- **Sin archivos de audio**: se sintetiza con osciladores y ruido (marimba, bajo, acordes cortos y una batería sencilla: bombo, caja y hi-hat; filtro paso bajo, volumen maestro 0,5). Así no hay licencias ni cambios de CSP.
+- **Pistas** (`TRACKS` en `music.js`, 8 compases en bucle con un redoble al final): `menu` (132 bpm, C–Am–F–G, batería llena) y `game` (116 bpm, Am–F–C–G, más aventurera y con la batería más ligera para no cansar jugando). Para cambiar una melodía edita `bars` (`[paso 0-7, nota MIDI, duración]`); el ritmo, en `bpm`/`swing`/`drums`; el bajo y los acordes, en `schedule`. Para añadir una pista, nueva entrada en `TRACKS` y `music.start('nombre')`.
+- **Quién la controla**: `Menu` pide `start()` (= `'menu'`) y de nuevo tras el primer clic (política de autoplay); `Level` pide `start('game')` al crearse (si ya suena esa pista no hace nada, así no se corta al pasar de nivel; al cambiar de pista hay un fundido de ~1 s); `End` llama a `stop()` (fade-out de 0,4 s). **`Menu` no para la música al salir**: si lo hiciera, `stop()` podría llegar después del `start('game')` de `Level` y dejar el nivel sin música.
+- Botón ♪ para silenciar, arriba a la derecha en el menú y bajo los corazones en `Level`. El estado solo vive en memoria, no se guarda (guardarlo requeriría el consentimiento de cookies/`ConsentContext`). Se pausa con la pestaña oculta.
+- `index.js` mantiene `audio: { noAudio: true }`: **Phaser no gestiona audio**; todo el sonido pasa por `music.js`. Si algún día se añaden efectos con archivos, hay que quitar eso y revisar la CSP.
+
+## Temporizador
+
+Cuenta atrás **por nivel**, arriba en el centro del HUD (`mm:ss`, `formatTime` en `Level.js`). Empieza en `settings.timeLimit` segundos (60 por defecto) al crearse cada `Level` (no se arrastra entre niveles). En los últimos 10 s se pone rojo y late (sin latido con `prefers-reduced-motion`). Si llega a 0 antes de abrir el cofre → `lose('time')`: el pingüino se queda quieto y `End` muestra «¡Se acabó el tiempo!» (clave i18n `timeUp`) en lugar de «Fin del juego». Se detiene al abrir el cofre o perder (`finished`). `lose(reason)` en `Level.js` es el único punto de derrota (`'lives'` | `'time'`); `End` recibe `reason` en los datos de escena.
+
+Al diseñar o alargar niveles, comprueba que 60 s bastan: a `RUN = 210` px/s el nivel 3 (4400 px) son ~21 s corriendo sin parar, más saltos, huecos y la subida a la llave.
+
 ## Ajustes (panel admin)
 
 Declarados en `src/data/gameSettings.js` → `polarGangstersAdventure` (única fuente de verdad; el panel admin genera el formulario y `useGameSettings` valida/recorta):
@@ -80,6 +100,7 @@ Declarados en `src/data/gameSettings.js` → `polarGangstersAdventure` (única f
 | `lives` | 3 | 1–5 | Vidas iniciales |
 | `jumpPower` | 520 | 480–700 | Velocidad inicial del salto (el mínimo garantiza alcanzar las plataformas) |
 | `enemySpeed` | 60 | 30–120 | Velocidad de osos; las balas van ×4 |
+| `timeLimit` | 60 | 20–180 | Segundos para llegar al cofre en cada nivel; si no, se pierde |
 
 Para añadir un ajuste: declararlo ahí, usarlo vía `this.settings.<clave>`, y añadir su etiqueta en `admin.gameSettings.params.polarGangstersAdventure.<clave>` en los 3 idiomas. No hace falta tocar SQL (JSONB).
 
@@ -87,7 +108,7 @@ Para añadir un ajuste: declararlo ahí, usarlo vía `this.settings.<clave>`, y 
 
 Toda cadena visible va en **los tres** `translation.json` (`en`, `es`, `pt`):
 - `games.items.polarGangstersAdventure.{title,description}` (tarjeta y título del modal; el título también se usa dentro del juego).
-- `games.polarGangstersAdventure.*`: `pick`, `controls`, `level` (contiene `{{n}}`, lo sustituye `Level.js` con `.replace`, no i18next), `needKey`, `orbShield`, `orbHeal`, `orbDouble`, `win`, `lose`, `again`.
+- `games.polarGangstersAdventure.*`: `pick`, `controls`, `level` (contiene `{{n}}`, lo sustituye `Level.js` con `.replace`, no i18next), `needKey`, `orbShield`, `orbHeal`, `orbDouble`, `win`, `lose`, `timeUp`, `again`.
 - Nombres de héroes: se reutiliza `games.polarGangsters.heroes.p1..p6`.
 - Ajustes admin: `admin.gameSettings.params.polarGangstersAdventure.*`.
 
@@ -103,7 +124,7 @@ Las cadenas nuevas se pasan a Phaser añadiéndolas al objeto `tx` del wrapper (
 
 ## Pendiente / ideas
 
-- Sin sonido (el pack no trae audio).
+- No hay efectos de sonido (salto, monedas, daño); solo música (menú y partida).
 - Los niveles no se han balanceado con jugadores reales.
 - Los términos de uso del pack de sprites deben revisarse antes de publicar.
 - Sin habilidades extra de los iconos de "Skills" de la hoja ni barra de vida con sprite (se usan corazones de texto).
@@ -112,4 +133,10 @@ Las cadenas nuevas se pasan a Phaser añadiéndolas al objeto `tx` del wrapper (
 
 Añade una línea nueva arriba por cada cambio: `AAAA-MM-DD — qué cambió y por qué (archivos clave)`.
 
+- 2026-12-14 — Fix definitivo del atasco bajo plataformas: se revierte la subida de plataformas (filas 7/5/3 otra vez, `jumpPower` 520, 480–700) y se reducen pingüino y osos a 38 px (`CHAR_H`) para que quepan en el hueco de 40 px. Se elimina el salto corto al soltar la tecla, que impedía subir (`Level.js`, `levels.js`, `data/gameSettings.js`).
+- 2026-12-14 — El temporizador pasa de cronómetro a **cuenta atrás de 60 s por nivel** (ajuste admin `timeLimit`, 20–180 s): si llega a 0 antes del cofre se pierde, con mensaje propio en `End` (`timeUp`); últimos 10 s en rojo con latido. Se elimina el tiempo acumulado y la línea «Tiempo» de `End` (`scenes/Level.js`, `End.js`, `Menu.js`, `data/gameSettings.js`, wrapper, 3 `translation.json`).
+- 2026-12-14 — Música de fondo también durante la partida (nueva pista `game`, 116 bpm, batería más ligera; `music.start(pista)` cambia de pista con fundido; botón ♪ en `Level`) y temporizador `mm:ss` arriba en el centro del HUD, con el tiempo total mostrado en `End` (nueva clave i18n `time`). `End` reorganizada para que quepa la línea de tiempo (`music.js`, `scenes/Level.js`, `scenes/End.js`, `scenes/Menu.js`, wrapper, 3 `translation.json`).
+- 2026-12-14 — Música más rápida y con más ritmo: 96 → 132 bpm, batería sintetizada (bombo, caja, hi-hat), bajo sincopado y redoble final (`music.js`).
+- 2026-12-14 — Música de fondo suave estilo cartoon en el menú, sintetizada con Web Audio, con botón para silenciar (`music.js`, `scenes/Boot.js`, `scenes/Menu.js`).
+- 2026-12-14 — Menú: los pingüinos se animan (respiran y se balancean en reposo, saltan al pasar el cursor, saltan al elegir antes de empezar); sin animación con `prefers-reduced-motion` (`scenes/Menu.js`).
 - 2026-12-14 — Versión inicial: Phaser 4, 3 niveles, 6 pingüinos, osos/sierras/cañones/orbes/llave/cofre, ajustes `lives`/`jumpPower`/`enemySpeed`, textos en en/es/pt.

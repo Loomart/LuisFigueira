@@ -4,7 +4,14 @@ import { FONT } from './Menu';
 
 const RUN = 210;
 const COYOTE_MS = 110;
+// Altura visual de pingüino y osos. Debe ser < TILE (40): las plataformas más bajas
+// dejan solo 1 fila libre sobre el suelo y, si no caben, se quedan atascados.
+const CHAR_H = 38;
 const fit = (obj, h) => obj.setScale(h / obj.height);
+const formatTime = (ms) => {
+  const t = Math.floor(ms / 1000);
+  return `${String(Math.floor(t / 60)).padStart(2, '0')}:${String(t % 60).padStart(2, '0')}`;
+};
 
 export default class Level extends Phaser.Scene {
   constructor() { super('Level'); }
@@ -17,6 +24,8 @@ export default class Level extends Phaser.Scene {
     this.reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
     this.rows = LEVELS[this.d.level].rows;
     this.coins = this.d.coins;
+    this.remaining = this.settings.timeLimit * 1000; // cuenta atrás por nivel (ms)
+    this.shownSecs = -1;
     this.lives = this.d.lives;
     this.maxLives = Math.max(this.settings.lives, this.lives);
     this.hasKey = false;
@@ -54,6 +63,7 @@ export default class Level extends Phaser.Scene {
     this.buildPlayer();
     this.buildHud();
     this.buildTouch();
+    this.buildMusic();
 
     this.physics.add.collider(this.player, this.ground);
     this.physics.add.collider(this.enemies, this.ground);
@@ -138,7 +148,7 @@ export default class Level extends Phaser.Scene {
   addBear(x, y) {
     const key = ['b1', 'b2', 'b3', 'b4', 'b5', 'b6'][Math.floor(Math.random() * 6)];
     const bear = this.enemies.create(x, y, key);
-    fit(bear, 48);
+    fit(bear, CHAR_H);
     bear.body.setSize(bear.width * 0.6, bear.height * 0.85);
     bear.body.setOffset(bear.width * 0.2, bear.height * 0.12);
     bear.dir = -1;
@@ -169,7 +179,7 @@ export default class Level extends Phaser.Scene {
 
   buildPlayer() {
     this.player = this.physics.add.sprite(this.spawn.x, this.spawn.y, this.d.hero).setDepth(5);
-    fit(this.player, 46);
+    fit(this.player, CHAR_H);
     this.player.body.setSize(this.player.width * 0.6, this.player.height * 0.82);
     this.player.body.setOffset(this.player.width * 0.2, this.player.height * 0.16);
     this.player.setCollideWorldBounds(true);
@@ -183,6 +193,9 @@ export default class Level extends Phaser.Scene {
     fit(coinIcon, 22);
     this.coinText = fix(this.add.text(44, 25, '', { ...FONT, fontSize: '18px', color: '#ffd84a' }).setOrigin(0, 0.5));
     this.heartText = fix(this.add.text(this.scale.width - 12, 8, '', { ...FONT, fontSize: '26px', color: '#ff3b5c', stroke: '#0d3b56', strokeThickness: 4 }).setOrigin(1, 0));
+    // Temporizador (cuenta atrás) arriba en el centro.
+    fix(this.add.rectangle(this.scale.width / 2, 8, 96, 34, 0x0d3b56, 0.7).setOrigin(0.5, 0));
+    this.timeText = fix(this.add.text(this.scale.width / 2, 25, formatTime(this.remaining), { ...FONT, fontSize: '20px', color: '#fff' }).setOrigin(0.5));
     this.keyIcon = fix(this.add.image(130, 25, 'key')).setVisible(false);
     fit(this.keyIcon, 24);
     this.refreshHud();
@@ -204,6 +217,25 @@ export default class Level extends Phaser.Scene {
       c.on('pointerdown', set(true)); c.on('pointerup', set(false)); c.on('pointerout', set(false));
     };
     mk(56, '◀', 'left'); mk(146, '▶', 'right'); mk(this.scale.width - 60, '▲', 'jump');
+  }
+
+  buildMusic() {
+    const music = this.registry.get('music');
+    music.start('game');
+    this.input.once('pointerdown', () => music.start('game')); // por si el navegador bloqueó el audio
+    const x = this.scale.width - 26;
+    const y = 66;
+    const fix = (o) => o.setScrollFactor(0).setDepth(150);
+    const btn = fix(this.add.circle(x, y, 16, 0x0d3b56, 0.7)).setStrokeStyle(2, 0xe8fff4, 0.6).setInteractive({ useHandCursor: true });
+    const note = fix(this.add.text(x, y, '♪', { ...FONT, fontSize: '20px', color: '#fff' }).setOrigin(0.5));
+    const strike = fix(this.add.rectangle(x, y, 26, 3, 0xd6294f)).setAngle(-45);
+    const paint = () => { strike.setVisible(music.isMuted()); note.setAlpha(music.isMuted() ? 0.5 : 1); };
+    paint();
+    btn.on('pointerup', () => {
+      music.setMuted(!music.isMuted());
+      if (!music.isMuted()) music.start('game');
+      paint();
+    });
   }
 
   // ---------- efectos / mensajes ----------
@@ -277,6 +309,13 @@ export default class Level extends Phaser.Scene {
     }
   }
 
+  /** Fin de partida por derrota. reason: 'lives' | 'time' (cambia el mensaje de End). */
+  lose(reason) {
+    this.finished = true;
+    this.player.setTint(0xff6666).setVelocity(0, reason === 'time' ? 0 : -200);
+    this.time.delayedCall(700, () => this.scene.start('End', { win: false, reason, hero: this.d.hero, coins: this.coins }));
+  }
+
   hurt(dir = 0, force = false) {
     const now = this.time.now;
     if (this.finished || now < this.invulUntil) return;
@@ -289,9 +328,7 @@ export default class Level extends Phaser.Scene {
     this.refreshHud();
     if (!this.reduced) this.cameras.main.shake(140, 0.006);
     if (this.lives <= 0) {
-      this.finished = true;
-      this.player.setTint(0xff6666).setVelocity(0, -200);
-      this.time.delayedCall(700, () => this.scene.start('End', { win: false, hero: this.d.hero, coins: this.coins }));
+      this.lose('lives');
       return;
     }
     this.invulUntil = now + 1400;
@@ -304,6 +341,21 @@ export default class Level extends Phaser.Scene {
   update(time, delta) {
     if (this.hills) this.hills.tilePositionX = this.cameras.main.scrollX * 0.3;
     if (this.finished) return;
+    this.remaining -= delta;
+    if (this.remaining <= 0) {
+      this.timeText.setText(formatTime(0));
+      this.lose('time');
+      return;
+    }
+    const secs = Math.ceil(this.remaining / 1000);
+    if (secs !== this.shownSecs) {
+      this.shownSecs = secs;
+      this.timeText.setText(formatTime(secs * 1000));
+      if (secs <= 10) { // últimos segundos: rojo y un latido
+        this.timeText.setColor('#ff6b81');
+        if (!this.reduced) this.tweens.add({ targets: this.timeText, scale: 1.25, yoyo: true, duration: 120 });
+      }
+    }
     const p = this.player;
     const body = p.body;
 
@@ -331,7 +383,6 @@ export default class Level extends Phaser.Scene {
       if (time - this.lastGround < COYOTE_MS) { p.setVelocityY(-this.settings.jumpPower); this.lastGround = -1e6; }
       else if (this.canDouble && !this.usedDouble) { p.setVelocityY(-this.settings.jumpPower * 0.9); this.usedDouble = true; }
     }
-    if (!jumpHeld && body.velocity.y < -220) p.setVelocityY(-220); // salto corto al soltar
 
     // Escudo pegado al pingüino
     this.shieldFx.setVisible(this.shield).setPosition(p.x, p.y);

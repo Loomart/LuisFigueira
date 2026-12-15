@@ -1,6 +1,7 @@
 import Phaser from 'phaser';
 import { makeTextures } from '../textures';
 import { TILE } from '../levels';
+import { createMusic } from '../music';
 
 export default class Boot extends Phaser.Scene {
   constructor() { super('Boot'); }
@@ -15,6 +16,10 @@ export default class Boot extends Phaser.Scene {
 
   create() {
     makeTextures(this, TILE, this.scale.width, this.scale.height);
+    // La música vive en el registry para conservar el silencio entre escenas.
+    const music = createMusic();
+    this.registry.set('music', music);
+    this.game.events.once('destroy', () => music.destroy());
     this.scene.start('Menu');
   }
 }

@@ -664,7 +664,8 @@
       "orbDouble": "Salto duplo!",
       "win": "Passaste todos os níveis!",
       "lose": "Fim do jogo",
-      "again": "Jogar outra vez"
+      "again": "Jogar outra vez",
+      "timeUp": "Acabou o tempo!"
     }
   },
   "projects": {
@@ -825,7 +826,8 @@
         "polarGangstersAdventure": {
           "lives": "Vidas",
           "jumpPower": "Força do salto",
-          "enemySpeed": "Velocidade dos inimigos"
+          "enemySpeed": "Velocidade dos inimigos",
+          "timeLimit": "Tempo limite (por nível)"
         }
       },
       "pick": "Escolhe um jogo"

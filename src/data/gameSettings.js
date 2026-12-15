@@ -40,6 +40,7 @@ export const GAME_SETTINGS = {
     lives: { default: 3, min: 1, max: 5, step: 1 },
     jumpPower: { default: 520, min: 480, max: 700, step: 10 },
     enemySpeed: { default: 60, min: 30, max: 120, step: 5, unit: 'px/s' },
+    timeLimit: { default: 60, min: 20, max: 180, step: 5, unit: 's' },
   },
   vowels: {
     rounds: { default: 5, min: 1, max: 20, step: 1 },

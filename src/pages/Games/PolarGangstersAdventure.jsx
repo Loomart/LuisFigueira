@@ -35,6 +35,7 @@ const Adventure = ({ settings }) => {
       win: k('win'),
       lose: k('lose'),
       again: k('again'),
+      timeUp: k('timeUp'),
       heroes: Object.fromEntries(HERO_KEYS.map((h) => [h, t(`games.polarGangsters.heroes.${h}`)])),
     };
     const game = createGame({ parent: ref.current, assets: ASSETS, tx, speak, settings });
