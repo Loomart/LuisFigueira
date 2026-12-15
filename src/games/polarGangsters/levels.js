@@ -93,6 +93,10 @@ const mulberry32 = (seed) => () => {
 
 // w: ancho en columnas · d: dificultad mínima (0-1) · wt: peso al sortear
 // gaps: huecos relativos al segmento · put(put, c): coloca elementos desde la columna c
+// Canal cerrado para una sierra vertical: paredes y tapa de bloques sobre el pozo del techo (filas 4-6), así su recorrido
+// queda acotado por bloques arriba y a los lados (y por el suelo abajo).
+const shaft = (put, col) => { put(6, col - 1, '#'); put(6, col + 1, '#'); put(5, col - 1, '#'); put(5, col + 1, '#'); put(4, col - 1, '###'); };
+
 const SEGMENTS = {
   coins: { w: 6, d: 0, wt: 2, put: (put, c) => put(8, c + 1, 'cccc') },
   saw: { w: 7, d: 0, wt: 3, put: (put, c) => { put(8, c + 3, 'S'); put(7, c + 2, 'ccc'); } },
@@ -114,6 +118,29 @@ const SEGMENTS = {
   pen: { w: 11, d: 0.3, wt: 2, put: (put, c) => { put(8, c + 2, '##'); put(8, c + 8, '##'); put(8, c + 5, 'B'); put(7, c + 2, 'cc'); } },
   bearPair: { w: 14, d: 0.35, wt: 2, put: (put, c) => { put(8, c + 1, 'cc'); put(8, c + 6, 'B'); put(8, c + 11, 'B'); } },
   skyCoins: { w: 14, d: 0, wt: 1, put: (put, c) => { put(7, c + 2, '##'); put(6, c + 2, 'cc'); put(5, c + 5, '##'); put(4, c + 5, 'cc'); put(3, c + 8, '##'); put(2, c + 8, 'ccc'); } },
+  // Túneles apretados con sierras verticales (V empieza abajo, v arriba): el techo (fila 7) deja 1 bloque de alto, no se
+  // puede saltar, y cada sierra sube por un pozo de 1 columna del techo. Hay que esperar a que se vaya arriba.
+  shaftTunnel: { w: 15, d: 0.45, wt: 1, put: (put, c) => {
+    put(7, c + 1, '###'); put(7, c + 5, '##'); put(7, c + 8, '##'); put(7, c + 11, '##'); put(7, c + 14, '#');
+    [4, 7, 10].forEach((k, i) => { shaft(put, c + k); put(8, c + k, i === 1 ? 'v' : 'V'); });
+    put(8, c + 2, 'c'); put(8, c + 12, 'cc');
+  } },
+  zipperTunnel: { w: 21, d: 0.65, wt: 1, put: (put, c) => {
+    put(7, c + 1, '###'); put(7, c + 5, '##'); put(7, c + 8, '##'); put(7, c + 11, '##'); put(7, c + 14, '##'); put(7, c + 17, '###');
+    [4, 7, 10, 13, 16].forEach((k, i) => { shaft(put, c + k); put(8, c + k, i % 2 ? 'v' : 'V'); });
+    put(8, c + 19, 'cc');
+  } },
+  // Túnel alto: techo en la fila 6 (2 bloques de alto libres). Las sierras H/h oscilan 1 bloque entre el suelo y el techo:
+  // se pasa por debajo cuando están arriba, o saltando cuando están abajo.
+  hallTunnel: { w: 17, d: 0.5, wt: 1, put: (put, c) => {
+    put(6, c + 2, '#############');
+    [4, 7, 10, 13].forEach((k, i) => put(8, c + k, i % 2 ? 'h' : 'H'));
+    put(8, c + 15, 'cc');
+  } },
+  pistons: { w: 12, d: 0.3, wt: 1, put: (put, c) => { put(8, c + 3, 'V'); put(8, c + 7, 'v'); put(8, c + 5, 'c'); put(8, c + 9, 'cc'); } },
+  gapPiston: { w: 11, d: 0.6, wt: 1, gaps: [[3, 5]], put: (put, c) => { put(8, c + 4, 'V'); put(6, c + 4, 'c'); } },
+  watchtower: { w: 13, d: 0.4, wt: 2, put: (put, c) => { put(7, c + 2, '###'); put(6, c + 2, 'ccc'); put(8, c + 10, '#'); put(7, c + 10, '#'); put(6, c + 10, 'C'); } },
+  gauntlet: { w: 14, d: 0.5, wt: 1, put: (put, c) => { put(8, c + 3, 'V'); put(8, c + 6, 'cc'); put(8, c + 8, 'S'); put(7, c + 7, 'ccc'); put(8, c + 12, 'C'); } },
   // Especiales: se insertan a propósito (una vez por nivel como mucho).
   keyStairs: { w: 16, put: (put, c) => { put(7, c + 3, '###'); put(5, c + 7, '###'); put(3, c + 11, '###'); put(2, c + 12, 'K'); put(6, c + 3, 'cc'); put(4, c + 7, 'cc'); } },
   orbR: { w: 6, put: (put, c) => { put(8, c + 2, 'r'); put(8, c + 4, 'cc'); } },

@@ -171,7 +171,7 @@ export default class Level extends Phaser.Scene {
             fit(this.chests.create(x, bottom - 28, 'chest'), 56).refreshBody();
             break;
           case 'Z': this.addBoss(x, bottom); break;
-          case 'S': case 'W': this.addSaw(x, bottom - 18, ch === 'W'); break;
+          case 'S': case 'W': case 'V': case 'v': case 'H': case 'h': this.addSaw(x, bottom - 18, ch); break;
           case 'B': this.addBear(x, bottom - 26); break;
           case 'C': this.addCannon(x, bottom - 21); break;
           default: break;
@@ -180,12 +180,23 @@ export default class Level extends Phaser.Scene {
     });
   }
 
-  addSaw(x, y, slides) {
+  /** kind: S fija · W va y viene en horizontal · H/h sube y baja 1 bloque (túnel alto) · V sube y baja (empieza abajo) · v igual pero empieza arriba (para alternar el ritmo). */
+  addSaw(x, y, kind) {
     const saw = this.hazards.create(x, y, Math.random() < 0.5 ? 'saw1' : 'saw2');
     fit(saw, 36);
     saw.body.setCircle(saw.width * 0.4, saw.width * 0.1, saw.height * 0.1);
     this.sawsSpin = true;
-    if (slides) this.tweens.add({ targets: saw, x: x + 80, duration: 1400, yoyo: true, repeat: -1, ease: 'Sine.easeInOut' });
+    if (kind === 'W') this.tweens.add({ targets: saw, x: x + 80, duration: 1400, yoyo: true, repeat: -1, ease: 'Sine.easeInOut' });
+    if (kind === 'H' || kind === 'h') { // recorrido corto (1 bloque) entre el suelo y el techo de un túnel de 2 de alto
+      const up = y - 44;
+      if (kind === 'h') saw.y = up;
+      this.tweens.add({ targets: saw, y: kind === 'h' ? y : up, duration: 700, yoyo: true, repeat: -1, ease: 'Sine.easeInOut' });
+    }
+    if (kind === 'V' || kind === 'v') {
+      const up = y - 130; // sube por un pozo del techo (3 bloques)
+      if (kind === 'v') saw.y = up;
+      this.tweens.add({ targets: saw, y: kind === 'v' ? y : up, duration: 950, yoyo: true, repeat: -1, ease: 'Sine.easeInOut' });
+    }
   }
 
   addBear(x, y) {
