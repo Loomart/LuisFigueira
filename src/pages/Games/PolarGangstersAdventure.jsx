@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react';
+import { createPortal } from 'react-dom';
 import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
 import GameSettingsGate from '../../components/GameSettingsGate';
@@ -16,10 +17,15 @@ const ASSETS = Object.fromEntries(
 );
 const HERO_KEYS = ['p1', 'p2', 'p3', 'p4', 'p5', 'p6'];
 
-const Adventure = ({ settings }) => {
+// Móvil/tablet (puntero táctil): el juego ocupa toda la pantalla, en horizontal.
+const isTouch = () => window.matchMedia?.('(pointer: coarse)').matches ?? false;
+
+const Adventure = ({ settings, onClose }) => {
   const { t } = useTranslation();
   const speak = useSpeech();
   const ref = useRef(null);
+  const gameRef = useRef(null);
+  const touch = isTouch();
 
   useEffect(() => {
     const k = (key) => t(`games.polarGangstersAdventure.${key}`);
@@ -39,14 +45,60 @@ const Adventure = ({ settings }) => {
       heroes: Object.fromEntries(HERO_KEYS.map((h) => [h, t(`games.polarGangsters.heroes.${h}`)])),
     };
     const game = createGame({ parent: ref.current, assets: ASSETS, tx, speak, settings });
-    return () => game.destroy(true);
+    gameRef.current = game;
+    return () => { gameRef.current = null; game.destroy(true); };
   }, [settings, t, speak]);
+
+  // En vertical se pausa el juego (se muestra "gira el móvil").
+  useEffect(() => {
+    if (!touch) return undefined;
+    const mq = window.matchMedia('(orientation: portrait)');
+    const sync = () => {
+      const g = gameRef.current;
+      if (!g?.isBooted) return;
+      if (mq.matches) g.pause(); else g.resume();
+    };
+    mq.addEventListener('change', sync);
+    sync();
+    return () => mq.removeEventListener('change', sync);
+  }, [touch]);
+
+  // Al salir, deja la pantalla completa (si se activó).
+  useEffect(() => () => {
+    if (document.fullscreenElement) document.exitFullscreen?.().catch(() => {});
+    screen.orientation?.unlock?.();
+  }, []);
+
+  // Primer toque (gesto del usuario): pantalla completa + bloqueo horizontal donde el navegador lo permita
+  // (Android/Chrome; iOS Safari lo ignora y basta con el aviso de girar el móvil).
+  const enterFullscreen = (e) => {
+    if (e.target.closest?.('.pga-close') || document.fullscreenElement) return;
+    e.currentTarget.requestFullscreen?.()
+      .then(() => screen.orientation?.lock?.('landscape'))
+      .catch(() => {});
+  };
+
+  if (touch) {
+    return createPortal(
+      // stopPropagation: los eventos de un portal burbujean por el árbol de React hasta el fondo del Modal, que cierra al hacer clic.
+      <div className="pga-overlay" onPointerDown={enterFullscreen} onClick={(e) => e.stopPropagation()}>
+        <div className="pga pga--full" ref={ref} role="application" aria-label={t('games.items.polarGangstersAdventure.title')} />
+        <button type="button" className="pga-close" onClick={onClose} aria-label={t('games.close')}>×</button>
+        <div className="pga-rotate" role="status">
+          <span className="pga-phone" aria-hidden="true" />
+          <p>{t('games.polarGangstersAdventure.rotate')}</p>
+        </div>
+      </div>,
+      document.body
+    );
+  }
+
 
   return <div className="pga" ref={ref} role="application" aria-label={t('games.items.polarGangstersAdventure.title')} />;
 };
 
-const PolarGangstersAdventure = () => (
-  <GameSettingsGate gameId="polarGangstersAdventure">{(settings) => <Adventure settings={settings} />}</GameSettingsGate>
+const PolarGangstersAdventure = ({ onClose }) => (
+  <GameSettingsGate gameId="polarGangstersAdventure">{(settings) => <Adventure settings={settings} onClose={onClose} />}</GameSettingsGate>
 );
 
 export default PolarGangstersAdventure;

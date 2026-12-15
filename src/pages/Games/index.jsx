@@ -35,7 +35,7 @@ const Games = () => {
         <Modal title={t(`games.items.${selected.id}.title`)} onClose={closeModal}>
           {GameComponent ? (
             <Suspense fallback={<p>{t('games.loading')}</p>}>
-              <GameComponent />
+              <GameComponent onClose={closeModal} />
             </Suspense>
           ) : (
             <p className="game-coming-soon">{t('games.comingSoon')}</p>

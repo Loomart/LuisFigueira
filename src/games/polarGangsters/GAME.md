@@ -9,7 +9,7 @@ Plataformas lateral hecho con **Phaser 4** (`phaser@^4.3`, arcade physics). Es u
 | Archivo | Qué hace |
 |---|---|
 | `src/pages/Games/PolarGangstersAdventure.jsx` | Wrapper React. `GameSettingsGate` → monta/destruye `Phaser.Game` en un `div`. Construye el objeto `tx` (textos traducidos) y el mapa de sprites `ASSETS`. |
-| `src/pages/Games/PolarGangstersAdventure.css` | Contenedor `.pga` (aspect-ratio 800/440, `touch-action: none`). |
+| `src/pages/Games/PolarGangstersAdventure.css` | Contenedor `.pga` (aspect-ratio 800/440, `touch-action: none`) y, en móvil, el overlay de pantalla completa (`.pga-overlay`, `.pga-close`, `.pga-rotate`). |
 | `src/games/polarGangsters/index.js` | `createGame({parent, assets, tx, speak, settings})`: configuración de Phaser (800×440, gravedad 1200, escala FIT, escenas). |
 | `src/games/polarGangsters/levels.js` | Niveles como mapas ASCII + constantes `TILE`, `ROWS`, `GROUND_ROW`. |
 | `src/games/polarGangsters/textures.js` | Texturas generadas en canvas 2D: `tile`, `bg`, `hills`, `flake`. |
@@ -85,6 +85,14 @@ Restricción CSP (`vercel.json`): `connect-src` solo permite `'self'` y Supabase
 - Botón ♪ para silenciar, arriba a la derecha en el menú y bajo los corazones en `Level`. El estado solo vive en memoria, no se guarda (guardarlo requeriría el consentimiento de cookies/`ConsentContext`). Se pausa con la pestaña oculta.
 - `index.js` mantiene `audio: { noAudio: true }`: **Phaser no gestiona audio**; todo el sonido pasa por `music.js`. Si algún día se añaden efectos con archivos, hay que quitar eso y revisar la CSP.
 
+## Móvil / táctil
+
+Se detecta con `matchMedia('(pointer: coarse)')` (wrapper y `Level.js`). En escritorio el juego va dentro del `Modal` como siempre; en móvil/tablet:
+- **Pantalla completa**: el wrapper renderiza el juego con `createPortal` en `document.body` (`.pga-overlay`, `position: fixed`, `100dvh`, respeta `safe-area-inset`) con un botón × (`.pga-close`, arriba a la izquierda, 44 px) que llama a `onClose`. `games/index.jsx` pasa `onClose={closeModal}` a todos los juegos (los demás lo ignoran). **El overlay hace `stopPropagation` en `onClick`**: los eventos de un portal burbujean por el árbol de React hasta `modal-backdrop`, que cierra al hacer clic.
+- **Horizontal obligatorio**: en vertical (`@media (orientation: portrait)`) se muestra `.pga-rotate` («Gira el móvil…», clave i18n `rotate`) y el juego se pausa (`game.pause()/resume()` al cambiar la orientación, así el temporizador no corre). Con el primer toque se intenta `requestFullscreen()` + `screen.orientation.lock('landscape')` (Android/Chrome; iOS Safari los ignora y vale el aviso). Al salir se sale de pantalla completa.
+- **Controles** (`Level.buildTouch/pollTouch`): ◀ ▶ abajo a la izquierda (r 46) y ▲ abajo a la derecha (r 52), con zona de pulsación ×1,35. Se leen **todos los dedos cada frame** (`input.manager.pointers`), así se puede deslizar de ◀ a ▶ y correr y saltar a la vez; los botones se iluminan al pulsarlos. Botón ♪ más grande (r 22). Si añades botones, ponlos en `touchBtns`.
+- `touch-action: none`, `overscroll-behavior: none` y `-webkit-touch-callout: none` en el overlay para que no haya scroll/zoom del navegador.
+
 ## Temporizador
 
 Cuenta atrás **por nivel**, arriba en el centro del HUD (`mm:ss`, `formatTime` en `Level.js`). Empieza en `settings.timeLimit` segundos (60 por defecto) al crearse cada `Level` (no se arrastra entre niveles). En los últimos 10 s se pone rojo y late (sin latido con `prefers-reduced-motion`). Si llega a 0 antes de abrir el cofre → `lose('time')`: el pingüino se queda quieto y `End` muestra «¡Se acabó el tiempo!» (clave i18n `timeUp`) en lugar de «Fin del juego». Se detiene al abrir el cofre o perder (`finished`). `lose(reason)` en `Level.js` es el único punto de derrota (`'lives'` | `'time'`); `End` recibe `reason` en los datos de escena.
@@ -108,7 +116,7 @@ Para añadir un ajuste: declararlo ahí, usarlo vía `this.settings.<clave>`, y 
 
 Toda cadena visible va en **los tres** `translation.json` (`en`, `es`, `pt`):
 - `games.items.polarGangstersAdventure.{title,description}` (tarjeta y título del modal; el título también se usa dentro del juego).
-- `games.polarGangstersAdventure.*`: `pick`, `controls`, `level` (contiene `{{n}}`, lo sustituye `Level.js` con `.replace`, no i18next), `needKey`, `orbShield`, `orbHeal`, `orbDouble`, `win`, `lose`, `timeUp`, `again`.
+- `games.polarGangstersAdventure.*`: `rotate` (aviso de girar el móvil), `pick`, `controls`, `level` (contiene `{{n}}`, lo sustituye `Level.js` con `.replace`, no i18next), `needKey`, `orbShield`, `orbHeal`, `orbDouble`, `win`, `lose`, `timeUp`, `again`.
 - Nombres de héroes: se reutiliza `games.polarGangsters.heroes.p1..p6`.
 - Ajustes admin: `admin.gameSettings.params.polarGangstersAdventure.*`.
 
@@ -134,6 +142,7 @@ Las cadenas nuevas se pasan a Phaser añadiéndolas al objeto `tx` del wrapper (
 Añade una línea nueva arriba por cada cambio: `AAAA-MM-DD — qué cambió y por qué (archivos clave)`.
 
 - 2026-12-14 — Fix definitivo del atasco bajo plataformas: se revierte la subida de plataformas (filas 7/5/3 otra vez, `jumpPower` 520, 480–700) y se reducen pingüino y osos a 38 px (`CHAR_H`) para que quepan en el hueco de 40 px. Se elimina el salto corto al soltar la tecla, que impedía subir (`Level.js`, `levels.js`, `data/gameSettings.js`).
+- 2026-12-15 — Adaptación a móvil: pantalla completa (overlay en portal con botón ×, aviso de girar y pausa en vertical, intento de fullscreen + bloqueo horizontal), controles táctiles más grandes leídos por polling multitáctil (correr + saltar a la vez, deslizar entre botones), `onClose` pasado a los juegos desde `games/index.jsx`, nueva clave i18n `rotate` (`PolarGangstersAdventure.jsx/.css`, `scenes/Level.js`, `pages/Games/index.jsx`, 3 `translation.json`).
 - 2026-12-14 — El temporizador pasa de cronómetro a **cuenta atrás de 60 s por nivel** (ajuste admin `timeLimit`, 20–180 s): si llega a 0 antes del cofre se pierde, con mensaje propio en `End` (`timeUp`); últimos 10 s en rojo con latido. Se elimina el tiempo acumulado y la línea «Tiempo» de `End` (`scenes/Level.js`, `End.js`, `Menu.js`, `data/gameSettings.js`, wrapper, 3 `translation.json`).
 - 2026-12-14 — Música de fondo también durante la partida (nueva pista `game`, 116 bpm, batería más ligera; `music.start(pista)` cambia de pista con fundido; botón ♪ en `Level`) y temporizador `mm:ss` arriba en el centro del HUD, con el tiempo total mostrado en `End` (nueva clave i18n `time`). `End` reorganizada para que quepa la línea de tiempo (`music.js`, `scenes/Level.js`, `scenes/End.js`, `scenes/Menu.js`, wrapper, 3 `translation.json`).
 - 2026-12-14 — Música más rápida y con más ritmo: 96 → 132 bpm, batería sintetizada (bombo, caja, hi-hat), bajo sincopado y redoble final (`music.js`).

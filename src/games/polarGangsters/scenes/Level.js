@@ -207,26 +207,45 @@ export default class Level extends Phaser.Scene {
   }
 
   buildTouch() {
-    if (!this.sys.game.device.input.touch) return;
-    const H = this.scale.height;
-    const mk = (x, label, flag) => {
-      const c = this.add.circle(x, H - 52, 38, 0xffffff, 0.28).setStrokeStyle(3, 0xffffff, 0.6)
-        .setScrollFactor(0).setDepth(200).setInteractive();
-      this.add.text(x, H - 52, label, { ...FONT, fontSize: '30px', color: '#fff' }).setOrigin(0.5).setScrollFactor(0).setDepth(201);
-      const set = (v) => () => { this.touch[flag] = v; };
-      c.on('pointerdown', set(true)); c.on('pointerup', set(false)); c.on('pointerout', set(false));
-    };
-    mk(56, '◀', 'left'); mk(146, '▶', 'right'); mk(this.scale.width - 60, '▲', 'jump');
+    // Controles táctiles solo en dispositivos con puntero "grueso" (móviles/tablets).
+    this.touchBtns = null;
+    if (!window.matchMedia?.('(pointer: coarse)').matches) return;
+    const { width: W, height: H } = this.scale;
+    const y = H - 62;
+    this.touchBtns = [
+      { x: 70, y, r: 46, flag: 'left', label: '◀' },
+      { x: 180, y, r: 46, flag: 'right', label: '▶' },
+      { x: W - 80, y, r: 52, flag: 'jump', label: '▲' },
+    ].map((b) => ({
+      ...b,
+      circle: this.add.circle(b.x, b.y, b.r, 0xffffff, 0.25).setStrokeStyle(3, 0xffffff, 0.6).setScrollFactor(0).setDepth(200),
+      text: this.add.text(b.x, b.y, b.label, { ...FONT, fontSize: '36px', color: '#fff' }).setOrigin(0.5).setScrollFactor(0).setDepth(201),
+    }));
+  }
+
+  /** Lee todos los dedos cada frame: deslizar de ◀ a ▶ cambia de botón y se puede saltar a la vez que se corre. */
+  pollTouch() {
+    if (!this.touchBtns) return;
+    const t = this.touch;
+    t.left = false; t.right = false; t.jump = false;
+    this.input.manager.pointers.forEach((p) => {
+      if (!p.isDown) return;
+      this.touchBtns.forEach((b) => {
+        if (Math.hypot(p.x - b.x, p.y - b.y) < b.r * 1.35) t[b.flag] = true;
+      });
+    });
+    this.touchBtns.forEach((b) => b.circle.setFillStyle(0xffffff, t[b.flag] ? 0.55 : 0.25));
   }
 
   buildMusic() {
     const music = this.registry.get('music');
     music.start('game');
     this.input.once('pointerdown', () => music.start('game')); // por si el navegador bloqueó el audio
-    const x = this.scale.width - 26;
-    const y = 66;
+    const big = window.matchMedia?.('(pointer: coarse)').matches;
+    const x = this.scale.width - (big ? 30 : 26);
+    const y = big ? 72 : 66;
     const fix = (o) => o.setScrollFactor(0).setDepth(150);
-    const btn = fix(this.add.circle(x, y, 16, 0x0d3b56, 0.7)).setStrokeStyle(2, 0xe8fff4, 0.6).setInteractive({ useHandCursor: true });
+    const btn = fix(this.add.circle(x, y, big ? 22 : 16, 0x0d3b56, 0.7)).setStrokeStyle(2, 0xe8fff4, 0.6).setInteractive({ useHandCursor: true });
     const note = fix(this.add.text(x, y, '♪', { ...FONT, fontSize: '20px', color: '#fff' }).setOrigin(0.5));
     const strike = fix(this.add.rectangle(x, y, 26, 3, 0xd6294f)).setAngle(-45);
     const paint = () => { strike.setVisible(music.isMuted()); note.setAlpha(music.isMuted() ? 0.5 : 1); };
@@ -339,6 +358,7 @@ export default class Level extends Phaser.Scene {
 
   // ---------- bucle ----------
   update(time, delta) {
+    this.pollTouch();
     if (this.hills) this.hills.tilePositionX = this.cameras.main.scrollX * 0.3;
     if (this.finished) return;
     this.remaining -= delta;

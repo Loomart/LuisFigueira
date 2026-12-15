@@ -665,7 +665,8 @@
       "win": "¡Has superado todos los niveles!",
       "lose": "Fin del juego",
       "again": "Jugar otra vez",
-      "timeUp": "¡Se acabó el tiempo!"
+      "timeUp": "¡Se acabó el tiempo!",
+      "rotate": "Gira el móvil en horizontal para jugar"
     }
   },
   "projects": {
