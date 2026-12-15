@@ -1,9 +1,12 @@
 import Phaser from 'phaser';
-import { LEVELS, TILE, ROWS } from '../levels';
+import { LEVELS, TILE, ROWS, GROUND_ROW } from '../levels';
 import { FONT } from './Menu';
 
 const RUN = 210;
 const COYOTE_MS = 110;
+const BOSS_KEY = 'b2'; // oso con rastas: el de peor pinta
+const BOSS_HP = 5;
+const BOSS_H = 72;
 const JUMP_BUFFER_MS = 150; // un toque justo antes de aterrizar también salta
 // Altura visual de pingüino y osos. Debe ser < TILE (40): las plataformas más bajas
 // dejan solo 1 fila libre sobre el suelo y, si no caben, se quedan atascados.
@@ -23,9 +26,16 @@ export default class Level extends Phaser.Scene {
     this.settings = this.registry.get('settings');
     this.tx = this.registry.get('tx');
     this.reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
-    this.rows = LEVELS[this.d.level].rows;
+    const cfg = LEVELS[this.d.level];
+    this.rows = cfg.rows;
+    this.bossLevel = Boolean(cfg.boss);
+    this.boss = null;
+    this.bossDead = false;
+    this.bossShootAt = 0;
+    this.chestSpot = null;
     this.coins = this.d.coins;
-    this.remaining = this.settings.timeLimit * 1000; // cuenta atrás por nivel (ms)
+    // Cuenta atrás por nivel (ms); los niveles largos y el jefe tienen `timeScale` > 1.
+    this.remaining = this.settings.timeLimit * 1000 * (cfg.timeScale || 1);
     this.shownSecs = -1;
     this.lives = this.d.lives;
     this.maxLives = Math.max(this.settings.lives, this.lives);
@@ -58,6 +68,7 @@ export default class Level extends Phaser.Scene {
     this.hazards = this.physics.add.group({ allowGravity: false, immovable: true });
     this.balls = this.physics.add.group({ allowGravity: false });
     this.enemies = this.physics.add.group();
+    this.bossGrp = this.physics.add.group();
     this.cannons = [];
 
     this.buildMap();
@@ -68,6 +79,8 @@ export default class Level extends Phaser.Scene {
 
     this.physics.add.collider(this.player, this.ground);
     this.physics.add.collider(this.enemies, this.ground);
+    this.physics.add.collider(this.bossGrp, this.ground);
+    this.physics.add.overlap(this.player, this.bossGrp, (p, b) => this.touchBoss(p, b));
     this.physics.add.collider(this.balls, this.ground, (ball) => ball.destroy());
     this.physics.add.overlap(this.player, this.coinsGrp, (_, c) => this.pickCoin(c));
     this.physics.add.overlap(this.player, this.orbs, (_, o) => this.pickOrb(o));
@@ -94,7 +107,8 @@ export default class Level extends Phaser.Scene {
       if (b && Math.hypot(p.x - b.x, p.y - b.y) < b.r * 1.35) this.jumpAt = this.time.now;
     });
 
-    this.title(this.tx.level.replace('{{n}}', this.d.level + 1));
+    this.title(this.bossLevel ? this.tx.boss : this.tx.level.replace('{{n}}', this.d.level + 1));
+    if (this.bossLevel) this.buildBossBar();
     this.events.once('shutdown', () => this.time.removeAllEvents());
   }
 
@@ -132,12 +146,11 @@ export default class Level extends Phaser.Scene {
             break;
           }
           case 'K': fit(this.keys.create(x, y, 'key'), 32).refreshBody(); break;
-          case 'X': {
-            const s = fit(this.chests.create(x, bottom - 28, 'chest'), 56);
-            s.refreshBody();
-            this.chest = s;
+          case 'X':
+            if (this.bossLevel) { this.chestSpot = { x, y: bottom - 28 }; break; } // aparece al vencer al jefe
+            fit(this.chests.create(x, bottom - 28, 'chest'), 56).refreshBody();
             break;
-          }
+          case 'Z': this.addBoss(x, bottom); break;
           case 'S': case 'W': this.addSaw(x, bottom - 18, ch === 'W'); break;
           case 'B': this.addBear(x, bottom - 26); break;
           case 'C': this.addCannon(x, bottom - 21); break;
@@ -164,6 +177,78 @@ export default class Level extends Phaser.Scene {
     bear.dir = -1;
     bear.setVelocityX(-this.settings.enemySpeed);
     this.bears.push(bear);
+  }
+
+  // ---------- jefe final ----------
+  addBoss(x, bottom) {
+    const b = this.bossGrp.create(x, bottom - BOSS_H / 2, BOSS_KEY).setDepth(4);
+    fit(b, BOSS_H);
+    b.body.setSize(b.width * 0.62, b.height * 0.85);
+    b.body.setOffset(b.width * 0.19, b.height * 0.12);
+    b.hp = BOSS_HP;
+    b.dir = -1;
+    b.invulUntil = 0;
+    this.boss = b;
+    this.bossMin = 7 * TILE;
+    this.bossMax = (this.rows[0].length - 3) * TILE;
+  }
+
+  buildBossBar() {
+    const W = this.scale.width;
+    const fix = (o) => o.setScrollFactor(0).setDepth(100);
+    fix(this.add.rectangle(W / 2, 86, 228, 18, 0x0d3b56, 0.85)).setStrokeStyle(2, 0xffffff, 0.7);
+    this.bossFill = fix(this.add.rectangle(W / 2 - 108, 86, 216, 10, 0xd6294f)).setOrigin(0, 0.5);
+  }
+
+  touchBoss(p, boss) {
+    if (!boss.active || this.finished || this.bossDead) return;
+    const stomp = p.body.velocity.y > 40 && p.body.bottom - boss.body.top < 28;
+    const now = this.time.now;
+    if (stomp) {
+      p.setVelocityY(-420);
+      if (now < boss.invulUntil) return;
+      boss.hp -= 1;
+      boss.invulUntil = now + 1500;
+      this.bossFill.width = (216 * Math.max(0, boss.hp)) / BOSS_HP;
+      this.popup(boss.x, boss.y - BOSS_H / 2 - 10, '💥');
+      if (!this.reduced) this.cameras.main.shake(180, 0.008);
+      if (boss.hp <= 0) { this.defeatBoss(); return; }
+      this.tweens.add({ targets: boss, alpha: 0.35, yoyo: true, repeat: 6, duration: 110, onComplete: () => boss.setAlpha(1) });
+    } else {
+      this.hurt(Math.sign(p.x - boss.x) || 1);
+    }
+  }
+
+  fireBoss() {
+    const b = this.boss;
+    const dir = Math.sign(this.player.x - b.x) || 1;
+    const ball = this.balls.create(b.x + dir * (b.displayWidth / 2 + 10), GROUND_ROW * TILE - 18, 'cannonball');
+    ball.setFlipX(dir < 0);
+    ball.setScale(36 / ball.width);
+    ball.body.setSize(ball.width * 0.5, ball.height * 0.6);
+    ball.setVelocityX(dir * this.settings.enemySpeed * 4);
+    this.time.delayedCall(4000, () => ball.active && ball.destroy());
+  }
+
+  defeatBoss() {
+    const b = this.boss;
+    this.bossDead = true;
+    b.body.enable = false;
+    this.balls.clear(true, true);
+    this.tweens.add({ targets: b, angle: 360, scale: 0, alpha: 0, duration: 900, onComplete: () => b.destroy() });
+    this.coins += 20;
+    this.hasKey = true; // el cofre ya se abre al tocarlo
+    this.keyIcon.setVisible(true);
+    this.refreshHud();
+    this.popup(b.x, b.y - 60, '+20', '#ffd84a');
+    // El cofre cae del cielo.
+    const { x, y } = this.chestSpot;
+    const chest = fit(this.chests.create(x, y - 200, 'chest'), 56).setAlpha(0);
+    chest.refreshBody();
+    this.tweens.add({
+      targets: chest, y, alpha: 1, duration: 600, ease: 'Bounce.easeOut',
+      onUpdate: () => chest.refreshBody(),
+    });
   }
 
   addCannon(x, y) {
@@ -417,6 +502,20 @@ export default class Level extends Phaser.Scene {
 
     // Sierras girando
     this.hazards.getChildren().forEach((s) => { s.angle += 0.4 * delta; });
+
+    // Jefe: va y viene por la arena, cada vez más rápido, y dispara bolas hacia el jugador.
+    if (this.boss?.active && !this.bossDead) {
+      const bs = this.boss;
+      if (bs.x < this.bossMin) bs.dir = 1;
+      else if (bs.x > this.bossMax) bs.dir = -1;
+      const lost = BOSS_HP - bs.hp;
+      bs.setVelocityX(bs.dir * (this.settings.enemySpeed * 1.4 + lost * 14));
+      bs.setFlipX(bs.dir > 0);
+      if (time > this.bossShootAt) {
+        if (this.bossShootAt > 0) this.fireBoss();
+        this.bossShootAt = time + Math.max(1100, 2400 - lost * 280);
+      }
+    }
 
     // Osos: dan la vuelta ante paredes y bordes
     this.bears.forEach((b) => {

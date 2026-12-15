@@ -666,7 +666,8 @@
       "lose": "Fim do jogo",
       "again": "Jogar outra vez",
       "timeUp": "Acabou o tempo!",
-      "rotate": "Vira o telemóvel na horizontal para jogar"
+      "rotate": "Vira o telemóvel na horizontal para jogar",
+      "boss": "Chefe final!"
     }
   },
   "projects": {

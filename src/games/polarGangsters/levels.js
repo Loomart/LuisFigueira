@@ -77,3 +77,100 @@ export const LEVELS = [
     }),
   },
 ];
+
+// ---------------------------------------------------------------------------
+// Niveles 4-12: generados con una semilla fija (siempre salen iguales) a partir
+// de "segmentos" probados a mano. Cada segmento empieza y acaba en suelo llano y
+// respeta las reglas de diseño de arriba, así que cualquier combinación es válida.
+// Niveles 4-12: cada vez más largos y con más peligros (ver `diff` y `count` abajo).
+// ---------------------------------------------------------------------------
+const mulberry32 = (seed) => () => {
+  let t = (seed += 0x6d2b79f5);
+  t = Math.imul(t ^ (t >>> 15), t | 1);
+  t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+  return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+};
+
+// w: ancho en columnas · d: dificultad mínima (0-1) · wt: peso al sortear
+// gaps: huecos relativos al segmento · put(put, c): coloca elementos desde la columna c
+const SEGMENTS = {
+  coins: { w: 6, d: 0, wt: 2, put: (put, c) => put(8, c + 1, 'cccc') },
+  saw: { w: 7, d: 0, wt: 3, put: (put, c) => { put(8, c + 3, 'S'); put(7, c + 2, 'ccc'); } },
+  bear: { w: 10, d: 0, wt: 3, put: (put, c) => { put(8, c + 6, 'B'); put(8, c + 1, 'cc'); } },
+  gap2: { w: 8, d: 0, wt: 2, gaps: [[3, 4]], put: (put, c) => put(7, c + 3, 'cc') },
+  gap3: { w: 9, d: 0.25, wt: 2, gaps: [[3, 5]], put: (put, c) => put(7, c + 3, 'ccc') },
+  stairs: { w: 14, d: 0, wt: 2, put: (put, c) => { put(7, c + 3, '###'); put(6, c + 3, 'cc'); put(5, c + 7, '###'); put(4, c + 7, 'cc'); } },
+  cannon: { w: 12, d: 0.15, wt: 2, put: (put, c) => { put(8, c + 2, 'ccc'); put(8, c + 10, 'C'); } },
+  movingSaw: { w: 10, d: 0.25, wt: 2, put: (put, c) => { put(8, c + 4, 'W'); put(7, c + 4, 'ccc'); } },
+  tunnel: { w: 12, d: 0.2, wt: 2, put: (put, c) => { put(7, c + 3, '######'); put(6, c + 4, 'cccc'); put(8, c + 10, 'B'); } },
+  doubleSaw: { w: 11, d: 0.4, wt: 2, put: (put, c) => { put(8, c + 2, 'S'); put(8, c + 6, 'S'); put(7, c + 1, 'ccc'); put(7, c + 5, 'ccc'); } },
+  gapSaw: { w: 13, d: 0.55, wt: 2, gaps: [[3, 5]], put: (put, c) => { put(7, c + 3, 'ccc'); put(8, c + 9, 'S'); put(7, c + 8, 'ccc'); } },
+  // Especiales: se insertan a propósito (una vez por nivel como mucho).
+  keyStairs: { w: 16, put: (put, c) => { put(7, c + 3, '###'); put(5, c + 7, '###'); put(3, c + 11, '###'); put(2, c + 12, 'K'); put(6, c + 3, 'cc'); put(4, c + 7, 'cc'); } },
+  orbR: { w: 6, put: (put, c) => { put(8, c + 2, 'r'); put(8, c + 4, 'cc'); } },
+  orbG: { w: 6, put: (put, c) => { put(8, c + 2, 'g'); put(8, c + 4, 'cc'); } },
+  orbB: { w: 6, put: (put, c) => { put(8, c + 2, 'b'); put(8, c + 4, 'cc'); } },
+};
+
+const generateLevel = (n) => {
+  const diff = (n + 3) / 12; // n = 1..9 → 0,33 … 1
+  const rand = mulberry32(1000 + n * 77);
+  const count = 4 + Math.ceil(n * 0.9); // segmentos "normales" (5 → 13)
+  const pool = Object.entries(SEGMENTS).filter(([, s]) => s.d !== undefined && s.d <= diff);
+  const list = [];
+  let last = '';
+  for (let i = 0; i < count; i += 1) {
+    let pick;
+    do {
+      let r = rand() * pool.reduce((a, [, s]) => a + s.wt, 0);
+      [pick] = pool.find(([, s]) => (r -= s.wt) < 0) || pool[0];
+    } while (pick === last && pool.length > 1);
+    list.push(pick);
+    last = pick;
+  }
+  // Especiales: orbes repartidos y la llave hacia el 70 %.
+  list.splice(Math.floor(count * 0.3), 0, 'orbR');
+  list.splice(Math.floor(count * 0.55), 0, n % 2 ? 'orbB' : 'orbG');
+  if (n >= 5) list.splice(Math.floor(count * 0.85), 0, 'orbG');
+  list.splice(Math.floor(list.length * 0.7), 0, 'keyStairs');
+
+  const START = 8;
+  const END = 8;
+  const width = START + list.reduce((a, name) => a + SEGMENTS[name].w, 0) + END;
+  const gaps = [];
+  const ops = [];
+  let c = START;
+  list.forEach((name) => {
+    const seg = SEGMENTS[name];
+    (seg.gaps || []).forEach(([a, b]) => gaps.push([c + a, c + b]));
+    const col = c;
+    ops.push((put) => seg.put(put, col));
+    c += seg.w;
+  });
+  const rows = build(width, gaps, (put) => {
+    put(8, 2, 'P');
+    put(8, 5, 'cc');
+    ops.forEach((op) => op(put));
+    put(8, width - 4, 'X');
+  });
+  // Los niveles largos necesitan más tiempo: 60 s alcanzan para ~110 columnas.
+  return { rows, timeScale: Math.max(1, Math.round((width / 110) * 10) / 10) };
+};
+
+for (let n = 1; n <= 9; n += 1) LEVELS.push(generateLevel(n));
+
+// Nivel 13: jefe final. Arena cerrada de 32 columnas. `Z` = jefe. El cofre (`X`) no aparece
+// hasta derrotarlo (ver Level.js: se pisa 5 veces, cada vez más rápido, y dispara bolas).
+LEVELS.push({
+  boss: true,
+  timeScale: 1.5,
+  rows: build(32, [], (put) => {
+    put(8, 2, 'P'); put(8, 4, 'cc');
+    put(7, 8, '####'); put(6, 8, 'cc');
+    put(5, 14, '####'); put(4, 14, 'cc');
+    put(7, 20, '####'); put(6, 21, 'cc');
+    put(8, 12, 'S');
+    put(8, 27, 'Z');
+    put(8, 30, 'X');
+  }),
+});

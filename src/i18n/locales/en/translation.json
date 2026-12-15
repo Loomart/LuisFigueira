@@ -666,7 +666,8 @@
       "lose": "Game over",
       "again": "Play again",
       "timeUp": "Time's up!",
-      "rotate": "Turn your phone sideways to play"
+      "rotate": "Turn your phone sideways to play",
+      "boss": "Final boss!"
     }
   },
   "projects": {
