@@ -7,6 +7,7 @@ import { openScroll, openLock } from '../puzzle';
 import LifeRunners from '../lifeRunner';
 import { play as sfx } from '../sfx';
 import Enemies, { ENEMY_TYPES } from '../enemies';
+import Boss from '../boss';
 
 // Movimiento portado de polarGangsters: velocidad constante al instante (sin rampa) y salto variable por recorte.
 const RUN = 210;
@@ -120,6 +121,7 @@ export default class Level extends Phaser.Scene {
     });
     let start = { x: 80, y: 360 };
     this.checkpoints = [];
+    this.boss = null;
     this.checkpoint = this.d.cp || null; // punto de control activado (sobrevive a las muertes dentro del nivel)
     // Progreso que se guarda con el punto de control: llave cogida y puerta abierta (no vuelven a aparecer/cerrarse).
     this.progress = { key: !!this.checkpoint?.key, door: !!this.checkpoint?.door };
@@ -141,6 +143,7 @@ export default class Level extends Phaser.Scene {
       else if (ch === 'D') { if (!this.progress.door) this.addDoor(x, (r + 1) * TILE); }
       else if (ch === 'K') { if (!this.progress.key) this.addKey(x, (r + 1) * TILE); }
       else if (ch === 'G') this.addGoal(x, (r + 1) * TILE);
+      else if (ch === 'X') this.boss = new Boss(this, x, (r + 1) * TILE);
       else if (ch === 'F') this.addCheckpoint(x, (r + 1) * TILE);
     }));
     this.addDecor(LEVELS[this.d.level].decor || []);
@@ -534,6 +537,16 @@ export default class Level extends Phaser.Scene {
     });
   }
 
+  /** Jefe vencido: aparece el cofre al final de la arena (la meta sigue pidiendo la llave si el nivel la tiene). */
+  onBossDefeated() {
+    this.boss = null;
+    const endCol = this.rows[0].length - 8;
+    this.addGoal(endCol * TILE + TILE / 2, (GROUND_ROW + 1) * TILE);
+    this.goalGrp.refresh();
+    sfx('chest');
+    this.showHint(this.settingsTx.bossDown);
+  }
+
   addGoal(x, bottom) {
     this.chest = this.add.image(x, bottom + 2, 'world', 'chest').setOrigin(0.5, 1).setScale(1 / RES).setDepth(3);
     this.goalGrp.add(this.add.zone(x, bottom - 16, 40, 32));
@@ -763,6 +776,7 @@ export default class Level extends Phaser.Scene {
     if (!tz) this.lockedOn = null;
     else if (!this.modal && !this.dead && !this.won && tz !== this.lockedOn) this.openPuzzle(tz);
     if (!this.modal) this.enemies.update(time);
+    if (!this.modal && this.boss) this.boss.update(time);
     if (!this.modal) this.runners.update(time, this.player.body, this.game.loop.delta / 1000); // con un panel abierto los enemigos se quedan quietos
     const p = this.player;
     const b = p.body;

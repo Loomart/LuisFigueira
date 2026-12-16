@@ -6,6 +6,7 @@ import { createMusic } from '../music';
 import { createSfx } from '../sfx';
 import { createPrefs } from '../prefs';
 import { makeProps } from '../props';
+import { makeBossArt } from '../boss';
 
 // Fotogramas por animación (nombre-000N.png) y su velocidad. Los sueltos (idle, jump, hurt, slide) llevan un solo frame.
 const ANIMS = {
@@ -60,6 +61,7 @@ export default class Boot extends Phaser.Scene {
     Object.entries(WORLD_FRAMES).forEach(([name, [x, y, w, h]]) => world.add(name, 0, x, y, w, h));
     makeDesert(this, ROWS * TILE);
     makeProps(this);
+    makeBossArt(this);
     this.anims.create({ key: 'coin', frames: ['coin0', 'coin1', 'coin2', 'coin3', 'coin4', 'coin5'].map((frame) => ({ key: 'world', frame })), frameRate: 10, repeat: -1 });
     // Música y efectos viven en el registro (el silencio se conserva entre escenas) y se cierran con el juego.
     const music = createMusic();

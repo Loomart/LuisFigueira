@@ -121,6 +121,18 @@ Como `End` de Polar Gangsters: una escena para **victoria** y **game over** (dat
 - **Game over** (`gameOver`: sin vidas por muerte o por tiempo agotado): «¡Game over!» con el scout en la animación `die`. «Reintentar» vuelve al nivel en el punto de control (o al inicio) con 5 vidas; «Menú» vuelve al menú.
 - Textos nuevos `gameOver`, `retry`, `menuBtn`, `livesLabel` en es/en/pt.
 
+## Niveles 1–20 y jefes
+- `LEVELS` (`levels.js`): 20 niveles (`LEVEL_COUNT`). Los dos primeros son los mapas hechos a mano; del 3 al 20 los genera `generatedLevel` (tramo de 60–80 columnas con semilla fija, duplicado: 120–160 columnas, 180–240 s).
+- Cada 10 niveles (**10 y 20**) hay un **jefe**: la última parte del mapa es una arena llana (`arena` en `extendLevel`) con el carácter `X`. No hay cofre hasta vencerlo; al caer aparece el cofre al final de la arena (`onBossDefeated`).
+- El resto de niveles generados tienen llave (`K`), punto de control (`F`) y cofre (`G`) como los demás.
+
+### Jefe (`boss.js`)
+- Estados: `sleep` (espera a que el scout se acerque a 360 u) → `active` (salta hacia el scout cada 1,5 s) → `defeat`.
+- **3 golpes** (`BOSS_HP`): pisotón, puño (J/X) o deslizamiento. Tras cada golpe se aturde 0,5 s y rebota. Tocarlo de lado quita un corazón al scout.
+- Animación con claves `boss-idle` (4 frames, bucle), `boss-hit` y `boss-defeat` (1 frame cada uno). Barra de vida sobre el jefe.
+- **Arte:** si existen `assets/images/scoutBoy/boss-idle-0001.png` … `boss-idle-0004.png`, `boss-hit-0001.png` y `boss-defeat-0001.png`, se usan. Si no, `makeBossArt` (llamado en `Boot`) dibuja un bandido de reemplazo con las mismas claves. Tamaño de referencia: 120 × 140 u (proporción 6:7), fondo transparente.
+- **Pendiente (Canva):** pedir 4 frames de `idle` (ciclo), 1 de `hit` y 1 de `defeat`. El jefe del nivel 20 usará el mismo juego de frames hasta que haya uno propio (ver `boss.js`: prefijo `boss-`).
+
 ## Ajustes
 `GAME_SETTINGS.scoutBoy` en `src/data/gameSettings.js`: `jumpPower`, `enemySpeed`. Textos: `games.items.scoutBoy`, `games.scoutBoy`, `admin.gameSettings.params.scoutBoy` en es/en/pt.
 
@@ -171,3 +183,4 @@ Más niveles, HUD y tiempo, música/sfx, ajustes, reducir el peso de los PNG (co
 - **Energía y muerte:** 3 corazones por vida (3 impactos); al agotarlos se pierde una vida. Caer al vacío también cuenta como muerte.
 - **HUD:** corazones más pequeños, bajo el contador de vidas, en una placa de dos filas.
 - **Pantalla final:** escena `End` para victoria (con celebración) y game over (con reintentar y menú), como en Polar Gangsters.
+- **Niveles 1–20 y primer jefe:** 20 niveles (generados del 3 al 20), jefes en los niveles 10 y 20 con animación de reemplazo y frames de Canva pendientes.

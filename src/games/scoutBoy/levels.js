@@ -101,36 +101,75 @@ const segment = (W, rand) => {
   return { rows: g.map((r) => r.join('')), decor };
 };
 
-const extendLevel = (level, index) => {
+/** Busca una columna donde cabe un objeto de pie (suelo sólido y 3 columnas libres), empezando por `target`. */
+const findFree = (rows, target) => {
+  const total = rows[0].length;
+  const free = (c) => c > 2 && c < total - 3 && rows[9][c] === '#' && [6, 7, 8].every((r) => [c - 1, c, c + 1].every((x) => rows[r][x] === ' '));
+  let c = target;
+  for (let d = 0; d < total && !free(c); d += 1) c = target + (d % 2 ? -(d + 1) : d + 1);
+  return free(c) ? c : -1;
+};
+
+/**
+ * Alarga un nivel: el tramo original + (mul - 1) tramos generados con semilla fija.
+ * opts: { mul, key (añade una llave en la segunda mitad), arena (acaba en una arena de jefe `X` en vez de cofre) }.
+ */
+const extendLevel = (level, index, opts = {}) => {
+  const mul = opts.mul ?? LENGTH_MUL;
   const W = level.rows[0].length;
   const rand = seeded(1000 + index * 97);
   const rows = level.rows.map((r) => r.replace(/G/g, ' ')); // se quita el cofre antiguo (se pondrá al final)
   const decor = [...(level.decor || [])];
-  for (let k = 1; k < LENGTH_MUL; k += 1) {
+  for (let k = 1; k < mul; k += 1) {
     const seg = segment(W, rand);
     seg.rows.forEach((r, i) => { rows[i] += r; });
     seg.decor.forEach(([frame, col]) => decor.push([frame, col + k * W]));
   }
-  // Punto de control a mitad del nivel: en el suelo, con 3 columnas libres (ver `F` en la leyenda).
   const total = rows[0].length;
-  let cp = Math.floor(total / 2);
-  const free = (c) => rows[9][c] === '#' && [6, 7, 8].every((r) => [c - 1, c, c + 1].every((x) => rows[r][x] === ' '));
-  for (let d = 0; d < total && !free(cp); d += 1) cp = cp + (d % 2 ? -(d + 1) : d + 1);
-  if (free(cp)) rows[8] = rows[8].slice(0, cp) + 'F' + rows[8].slice(cp + 1);
-  const endCol = rows[0].length - 8;
+  // Llave (si el nivel la pide) en la segunda mitad, y punto de control a mitad del nivel (ver la leyenda).
+  const put = (c, ch) => { if (c >= 0) rows[8] = rows[8].slice(0, c) + ch + rows[8].slice(c + 1); };
+  if (opts.key) put(findFree(rows, Math.floor(total * 0.6)), 'K');
+  put(findFree(rows, Math.floor(total / 2)), 'F');
+  const endCol = total - 8;
   const last = rows.map((r) => r.split(''));
-  // Despeja el aire alrededor del cofre: ni repisas ni cajas encima (un personaje no cabe bajo ellas y no se puede llegar).
-  for (let r = 0; r <= 8; r += 1) for (let x = endCol - 8; x < rows[0].length; x += 1) last[r][x] = ' ';
-  last[8][endCol] = 'G';
-  // Suelo continuo en la última zona (sin huecos ni adornos flotantes).
-  for (let x = endCol - 8; x < rows[0].length; x += 1) { last[9][x] = '#'; last[10][x] = '#'; }
+  if (opts.arena) {
+    // Arena de jefe: suelo llano en los últimos ARENA columnas, el jefe (X) a mitad y el cofre aparece al vencerlo.
+    const from = endCol - ARENA;
+    for (let r = 0; r <= 8; r += 1) for (let x = from; x < total; x += 1) last[r][x] = ' ';
+    for (let x = from; x < total; x += 1) { last[9][x] = '#'; last[10][x] = '#'; }
+    last[8][endCol - ARENA / 2] = 'X';
+  } else {
+    // Despeja el aire alrededor del cofre: ni repisas ni cajas encima (un personaje no cabe bajo ellas y no se puede llegar).
+    for (let r = 0; r <= 8; r += 1) for (let x = endCol - 8; x < total; x += 1) last[r][x] = ' ';
+    last[8][endCol] = 'G';
+    // Suelo continuo en la última zona (sin huecos ni adornos flotantes).
+    for (let x = endCol - 8; x < total; x += 1) { last[9][x] = '#'; last[10][x] = '#'; }
+  }
+  const cut = opts.arena ? endCol - ARENA : endCol - 8;
   return {
     ...level,
     rows: last.map((r) => r.join('')),
-    decor: decor.filter(([, c]) => c < endCol - 8 || c > rows[0].length - 2),
-    time: (level.time ?? 90) * LENGTH_MUL,
+    decor: decor.filter(([, c]) => c < cut || c > total - 2),
+    time: level.time ? level.time * mul : Math.round(total * 1.5),
+    boss: Boolean(opts.arena),
   };
 };
 
-export const LEVELS = BASE_LEVELS.map(extendLevel);
+const ARENA = 26; // columnas de la arena del jefe
+
+/** Nivel generado (3 a 20): tramo de 60–80 columnas con semilla fija, duplicado. Cada 10 niveles, arena de jefe. */
+const generatedLevel = (index) => {
+  const boss = (index + 1) % 10 === 0;
+  const W0 = 60 + (index % 3) * 10;
+  const seg = segment(W0, seeded(7000 + index * 53));
+  const rows = seg.rows.map((r) => r.split(''));
+  rows[8][2] = 'P'; // inicio: el tramo empieza con suelo en las primeras columnas
+  return extendLevel({ rows: rows.map((r) => r.join('')), decor: seg.decor }, index, { mul: 2, key: !boss, arena: boss });
+};
+
+export const LEVEL_COUNT = 20;
+export const LEVELS = [
+  ...BASE_LEVELS.map(extendLevel),
+  ...Array.from({ length: LEVEL_COUNT - BASE_LEVELS.length }, (_, i) => generatedLevel(i + BASE_LEVELS.length)),
+];
 

@@ -718,7 +718,8 @@
       "gameOver": "Fim de jogo!",
       "retry": "Tentar de novo",
       "menuBtn": "Menu",
-      "livesLabel": "Vidas"
+      "livesLabel": "Vidas",
+      "bossDown": "Chefe derrotado! Procura o baú"
     }
   },
   "projects": {

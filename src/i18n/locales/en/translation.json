@@ -718,7 +718,8 @@
       "gameOver": "Game over!",
       "retry": "Retry",
       "menuBtn": "Menu",
-      "livesLabel": "Lives"
+      "livesLabel": "Lives",
+      "bossDown": "Boss defeated! Find the chest"
     }
   },
   "projects": {

@@ -89,14 +89,14 @@ export default class Menu extends Phaser.Scene {
     const y = VIEW_H - 20;
     this.add.text(14, y, 'DEV', { ...FONT, fontSize: '14px', color: '#ffd84a' }).setOrigin(0, 0.5);
     const boxes = LEVELS.map((_, i) => {
-      const x = 90 + i * 44;
-      const box = this.add.rectangle(x, y, 38, 24, 0x4a2210, 0.9).setStrokeStyle(2, 0xffe9a8, 0.6).setInteractive({ useHandCursor: true });
-      this.add.text(x, y, String(i + 1), { ...FONT, fontSize: '13px', color: '#fff' }).setOrigin(0.5);
+      const x = 84 + i * 30; // 20 niveles caben en una fila
+      const box = this.add.rectangle(x, y, 26, 24, 0x4a2210, 0.9).setStrokeStyle(2, 0xffe9a8, 0.6).setInteractive({ useHandCursor: true });
+      this.add.text(x, y, String(i + 1), { ...FONT, fontSize: '11px', color: '#fff' }).setOrigin(0.5);
       box.on('pointerup', () => { dev.level = i; paint(); });
       return box;
     });
-    const gx = 90 + LEVELS.length * 44 + 30;
-    const god = this.add.rectangle(gx, y, 84, 24, 0x4a2210, 0.9).setStrokeStyle(2, 0xffe9a8, 0.6).setInteractive({ useHandCursor: true });
+    const gx = 84 + LEVELS.length * 30 + 22;
+    const god = this.add.rectangle(gx, y, 70, 24, 0x4a2210, 0.9).setStrokeStyle(2, 0xffe9a8, 0.6).setInteractive({ useHandCursor: true });
     const godText = this.add.text(gx, y, '', { ...FONT, fontSize: '12px', color: '#fff' }).setOrigin(0.5);
     god.on('pointerup', () => { dev.god = !dev.god; paint(); });
     const paint = () => {

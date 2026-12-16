@@ -718,7 +718,8 @@
       "gameOver": "¡Game over!",
       "retry": "Reintentar",
       "menuBtn": "Menú",
-      "livesLabel": "Vidas"
+      "livesLabel": "Vidas",
+      "bossDown": "¡Jefe derrotado! Busca el cofre"
     }
   },
   "projects": {
