@@ -8,10 +8,14 @@ import { FONT } from './scenes/Menu';
  *
  * Arte: si existen los PNG `boss-idle-0001…`, `boss-hit-0001` y `boss-defeat-0001` en `assets/images/scoutBoy/`
  * se usan tal cual. Si no, se dibuja un jefe de reemplazo por código con las mismas claves (ver `makeBossArt`).
- * Tamaño de los frames: BOSS_W × BOSS_H unidades lógicas (el PNG final debe tener esa proporción).
+ * Tamaño de los frames: BOSS_W × BOSS_H píxeles lógicos de dibujo; en pantalla se muestran a BOSS_SCALE (ver SHOW_W/SHOW_H):
+ * el jefe mide unos 84 u de alto, al alcance de un salto (ver el mapa de la arena: también tiene repisas).
  */
 export const BOSS_W = 120;
 export const BOSS_H = 140;
+const BOSS_SCALE = 0.6; // escala en pantalla
+const SHOW_W = BOSS_W * BOSS_SCALE;
+const SHOW_H = BOSS_H * BOSS_SCALE;
 export const BOSS_HP = 3;
 const BOSS_ANIMS = { idle: { n: 4, fps: 6, loop: true }, hit: { n: 1, fps: 1, loop: false }, defeat: { n: 1, fps: 1, loop: false } };
 const SENSE = 360; // distancia (unidades) a la que el jefe se despierta
@@ -100,14 +104,15 @@ export default class Boss {
     this.nextHop = 0;
     this.hitAt = 0;
     this.stunUntil = 0;
+    this.noHurtUntil = 0; // tras un pisotón, el rebote saca al scout de la cabeza: ese instante no cuenta como golpe
     this.prevBottom = bottom;
-    const bw = BOSS_W * 0.6;
-    const bh = BOSS_H * 0.9;
+    const bw = SHOW_W * 0.7;
+    const bh = SHOW_H * 0.9;
     this.zone = scene.add.zone(x, bottom - bh / 2, bw, bh);
     scene.physics.add.existing(this.zone);
     this.zone.body.setCollideWorldBounds(true);
     scene.physics.add.collider(this.zone, scene.ground);
-    this.spr = scene.add.sprite(x, bottom, 'boss-idle-0001').setOrigin(0.5, 1).setScale(1 / RES).setDepth(5);
+    this.spr = scene.add.sprite(x, bottom, 'boss-idle-0001').setOrigin(0.5, 1).setScale(BOSS_SCALE / RES).setDepth(5);
     this.spr.play('boss-idle');
     this.bar = scene.add.graphics().setDepth(70);
     this.drawBar();
@@ -118,7 +123,7 @@ export default class Boss {
     this.bar.clear();
     if (this.state === 'defeat') return;
     const x = this.spr.x - w / 2;
-    const y = this.spr.y - BOSS_H - 14;
+    const y = this.spr.y - SHOW_H - 14;
     this.bar.fillStyle(0x2a1408, 0.85).fillRoundedRect(x, y, w, 10, 4);
     this.bar.fillStyle(0xd6294f, 1).fillRoundedRect(x + 2, y + 2, Math.max(0, (w - 4) * (this.hp / BOSS_HP)), 6, 3);
   }
@@ -154,9 +159,12 @@ export default class Boss {
     const b = this.zone.body;
     const overlapY = p.top < b.bottom && p.bottom > b.top;
     const overlap = overlapY && p.left < b.right && p.right > b.left;
-    // Pisotón: cae sobre la cabeza del jefe.
-    if (overlap && !sc.climbing && p.velocity.y > 0 && (this.prevBottom <= b.top + 10 || p.bottom - b.top < 22)) {
+    // Pisotón: cae sobre la cabeza del jefe (con margen: a velocidad de caída alta, los pies pueden pasar del borde en un fotograma).
+    // Viene de arriba: estaba por encima de la cabeza en el fotograma anterior, o cae rápido y roza el borde (los contactos laterales quietos no cuentan).
+    const fromAbove = p.velocity.y >= 0 && (this.prevBottom <= b.top + 16 || (p.velocity.y > 200 && p.bottom - b.top < 36));
+    if (overlap && !sc.climbing && fromAbove) {
       this.hit(time, p.center.x < b.center.x ? 1 : -1);
+      this.noHurtUntil = time + 300;
       p.setVelocityY(sc.jumpKeys.size ? -sc.settings.jumpPower * 0.85 : -360);
       sc.jumpCuttable = false;
       return;
@@ -169,7 +177,7 @@ export default class Boss {
       this.hit(time, p.center.x < b.center.x ? 1 : -1);
       return;
     }
-    if (overlap) sc.hurt(Math.sign(p.center.x - b.center.x) || 1);
+    if (overlap && time >= this.noHurtUntil) sc.hurt(Math.sign(p.center.x - b.center.x) || 1);
   }
 
   hit(time, pushDir) {
@@ -179,7 +187,7 @@ export default class Boss {
     if (this.hp <= 0) { this.defeat(); return; }
     sfx('enemyHit');
     this.stunUntil = time + STUN_MS;
-    this.zone.body.setVelocity(pushDir * 140, -260);
+    this.zone.body.setVelocity(pushDir * 90, 0); // empuje horizontal leve: sin saltar hacia el scout
     this.spr.play('boss-hit');
   }
 
@@ -190,7 +198,7 @@ export default class Boss {
     this.zone.destroy();
     this.bar.clear();
     this.spr.play('boss-defeat');
-    const txt = sc.add.text(this.spr.x, this.spr.y - BOSS_H - 10, '¡KO!', { ...FONT, fontSize: '26px', color: '#ffe9a8', stroke: '#4a2210', strokeThickness: 5 }).setOrigin(0.5).setDepth(70);
+    const txt = sc.add.text(this.spr.x, this.spr.y - SHOW_H - 10, '¡KO!', { ...FONT, fontSize: '26px', color: '#ffe9a8', stroke: '#4a2210', strokeThickness: 5 }).setOrigin(0.5).setDepth(70);
     sc.tweens.add({ targets: this.spr, angle: this.spr.flipX ? -90 : 90, alpha: 0, y: this.spr.y - 20, duration: 1100, ease: 'Quad.in' });
     sc.tweens.add({ targets: txt, alpha: 0, duration: 1100 });
     sc.time.delayedCall(1200, () => sc.onBossDefeated());

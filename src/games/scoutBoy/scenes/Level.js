@@ -541,7 +541,7 @@ export default class Level extends Phaser.Scene {
   onBossDefeated() {
     this.boss = null;
     const endCol = this.rows[0].length - 8;
-    this.addGoal(endCol * TILE + TILE / 2, (GROUND_ROW + 1) * TILE);
+    this.addGoal(endCol * TILE + TILE / 2, GROUND_ROW * TILE); // sobre el suelo (la fila del suelo empieza en GROUND_ROW)
     this.goalGrp.refresh();
     sfx('chest');
     this.showHint(this.settingsTx.bossDown);

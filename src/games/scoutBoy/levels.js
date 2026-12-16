@@ -54,7 +54,7 @@ const BASE_LEVELS = [
     rows: build(76, [[20, 22], [44, 46]], (put) => {
       put(8, 5, 'P'); put(8, 7, 'ccc'); put(8, 13, 'L'); put(8, 18, 'E'); put(8, 23, 'V');
       put(6, 20, 'ccc');
-      put(7, 32, 'RQR'); put(8, 38, 'SS'); put(8, 34, 'E');
+      put(6, 32, 'RQR'); put(8, 38, 'SS'); put(8, 34, 'E');
       put(6, 44, 'ccc'); put(8, 54, 'Z');
       put(8, 64, 'D');
       put(8, 67, 'ccc'); put(8, 71, 'E'); put(8, 74, 'G');
@@ -90,8 +90,8 @@ const segment = (W, rand) => {
   const solid = (x, w) => { for (let i = 0; i < w; i += 1) if (isGap(x + i) || x + i >= W - 6) return false; return true; };
   const decor = [];
   for (let x = 4; x < W - 8;) {
-    const roll = rand();
-    if (roll < 0.32 && solid(x, 1)) { put(8, x, rand() < 0.5 ? 'E' : 'Z'); x += 6; } else if (roll < 0.42 && solid(x, 2)) { put(8, x, 'SS'); x += 5; } else if (roll < 0.55 && solid(x, 4)) { put(7, x, '####'); put(6, x + 1, 'cc'); x += 7; } else if (roll < 0.68 && solid(x, 3)) { put(7, x, rand() < 0.5 ? 'RQR' : 'BBB'); put(8, x + 1, 'c'); x += 5; } else if (roll < 0.85 && solid(x, 3)) { put(8, x, 'ccc'); x += 4; } else x += 1;
+    const roll = rand(); // cajas: 35 % a la altura de la cabeza (fila 6, se dan de abajo), el resto a la del puñetazo (fila 7)
+    if (roll < 0.32 && solid(x, 1)) { put(8, x, rand() < 0.5 ? 'E' : 'Z'); x += 6; } else if (roll < 0.42 && solid(x, 2)) { put(8, x, 'SS'); x += 5; } else if (roll < 0.55 && solid(x, 4)) { put(7, x, '####'); put(6, x + 1, 'cc'); x += 7; } else if (roll < 0.68 && solid(x, 3)) { put(rand() < 0.35 ? 6 : 7, x, rand() < 0.5 ? 'RQR' : 'BBB'); put(8, x + 1, 'c'); x += 5; } else if (roll < 0.85 && solid(x, 3)) { put(8, x, 'ccc'); x += 4; } else x += 1;
     if (rand() < 0.2) {
       // el adorno solo cae sobre suelo: nunca encima de un hueco (antes flotaba sobre el vacío)
       const dc = x + Math.floor(rand() * 3);
@@ -138,6 +138,8 @@ const extendLevel = (level, index, opts = {}) => {
     for (let r = 0; r <= 8; r += 1) for (let x = from; x < total; x += 1) last[r][x] = ' ';
     for (let x = from; x < total; x += 1) { last[9][x] = '#'; last[10][x] = '#'; }
     last[8][endCol - ARENA / 2] = 'X';
+    // Repisas para subir y saltar sobre el jefe (a 80 px del suelo: alcanzables de un salto).
+    [from + 3, endCol - 9].forEach((c) => { for (let i = 0; i < 4; i += 1) last[7][c + i] = '#'; });
   } else {
     // Despeja el aire alrededor del cofre: ni repisas ni cajas encima (un personaje no cabe bajo ellas y no se puede llegar).
     for (let r = 0; r <= 8; r += 1) for (let x = endCol - 8; x < total; x += 1) last[r][x] = ' ';
@@ -150,7 +152,7 @@ const extendLevel = (level, index, opts = {}) => {
     ...level,
     rows: last.map((r) => r.join('')),
     decor: decor.filter(([, c]) => c < cut || c > total - 2),
-    time: level.time ? level.time * mul : Math.round(total * 1.5),
+    time: levelTime(total),
     boss: Boolean(opts.arena),
   };
 };
@@ -168,6 +170,10 @@ const generatedLevel = (index) => {
 };
 
 export const LEVEL_COUNT = 20;
+// Tiempo del nivel: lo que tardaría corriendo recto (RUN = 210 px/s) multiplicado por TIME_FACTOR.
+// Con 3 → unos 0,57 s por columna (120 columnas ≈ 69 s). Subir o bajar TIME_FACTOR para ajustar a todos los niveles.
+export const TIME_FACTOR = 3;
+export const levelTime = (cols) => Math.round((cols * TILE * TIME_FACTOR) / 210);
 export const LEVELS = [
   ...BASE_LEVELS.map(extendLevel),
   ...Array.from({ length: LEVEL_COUNT - BASE_LEVELS.length }, (_, i) => generatedLevel(i + BASE_LEVELS.length)),

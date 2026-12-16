@@ -123,14 +123,15 @@ Como `End` de Polar Gangsters: una escena para **victoria** y **game over** (dat
 
 ## Niveles 1–20 y jefes
 - `LEVELS` (`levels.js`): 20 niveles (`LEVEL_COUNT`). Los dos primeros son los mapas hechos a mano; del 3 al 20 los genera `generatedLevel` (tramo de 60–80 columnas con semilla fija, duplicado: 120–160 columnas, 180–240 s).
-- Cada 10 niveles (**10 y 20**) hay un **jefe**: la última parte del mapa es una arena llana (`arena` en `extendLevel`) con el carácter `X`. No hay cofre hasta vencerlo; al caer aparece el cofre al final de la arena (`onBossDefeated`).
+- **Tiempo del nivel** (`levelTime`): columnas × 40 px ÷ 210 px/s (carrera recta) × `TIME_FACTOR` (3). Da unos 0,57 s por columna: 120 columnas ≈ 69 s, 160 ≈ 91 s. Para todos los niveles se cambia `TIME_FACTOR`.
+- Cada 10 niveles (**10 y 20**) hay un **jefe**: la última parte del mapa es una arena llana (`arena` en `extendLevel`) con el carácter `X` y dos repisas a 80 px del suelo para saltar sobre él. No hay cofre hasta vencerlo; al caer aparece el cofre sobre el suelo, al final de la arena (`onBossDefeated`).
 - El resto de niveles generados tienen llave (`K`), punto de control (`F`) y cofre (`G`) como los demás.
 
 ### Jefe (`boss.js`)
 - Estados: `sleep` (espera a que el scout se acerque a 360 u) → `active` (salta hacia el scout cada 1,5 s) → `defeat`.
 - **3 golpes** (`BOSS_HP`): pisotón, puño (J/X) o deslizamiento. Tras cada golpe se aturde 0,5 s y rebota. Tocarlo de lado quita un corazón al scout.
 - Animación con claves `boss-idle` (4 frames, bucle), `boss-hit` y `boss-defeat` (1 frame cada uno). Barra de vida sobre el jefe.
-- **Arte:** si existen `assets/images/scoutBoy/boss-idle-0001.png` … `boss-idle-0004.png`, `boss-hit-0001.png` y `boss-defeat-0001.png`, se usan. Si no, `makeBossArt` (llamado en `Boot`) dibuja un bandido de reemplazo con las mismas claves. Tamaño de referencia: 120 × 140 u (proporción 6:7), fondo transparente.
+- **Arte:** si existen `assets/images/scoutBoy/boss-idle-0001.png` … `boss-idle-0004.png`, `boss-hit-0001.png` y `boss-defeat-0001.png`, se usan. Si no, `makeBossArt` (llamado en `Boot`) dibuja un bandido de reemplazo con las mismas claves. Tamaño de referencia: 120 × 140 px de dibujo, que se muestran a 0,6 (unos 72 × 84 u en pantalla, al alcance de un salto), fondo transparente.
 - **Pendiente (Canva):** pedir 4 frames de `idle` (ciclo), 1 de `hit` y 1 de `defeat`. El jefe del nivel 20 usará el mismo juego de frames hasta que haya uno propio (ver `boss.js`: prefijo `boss-`).
 
 ## Ajustes
@@ -184,3 +185,8 @@ Más niveles, HUD y tiempo, música/sfx, ajustes, reducir el peso de los PNG (co
 - **HUD:** corazones más pequeños, bajo el contador de vidas, en una placa de dos filas.
 - **Pantalla final:** escena `End` para victoria (con celebración) y game over (con reintentar y menú), como en Polar Gangsters.
 - **Niveles 1–20 y primer jefe:** 20 niveles (generados del 3 al 20), jefes en los niveles 10 y 20 con animación de reemplazo y frames de Canva pendientes.
+- **Deslizadores de volumen:** no respondían porque el puntero llega en píxeles del lienzo (×RES por el zoom de la cámara). Ahora se usa `pointer.worldX` (coordenadas lógicas) en `scenes/Settings.js`.
+- **Jefe:** más bajo (unos 84 u, alcanzable de un salto), con dos repisas en la arena; el cofre tras vencerlo aparece sobre el suelo (antes quedaba bajo él).
+- **Cajas a distintas alturas:** el 35 % de los grupos de cajas van a la altura de la cabeza (fila 6, se golpean de abajo saltando) y el resto a la del puñetazo (fila 7).
+- **Tiempo:** fórmula `levelTime` (columnas × tile ÷ velocidad de carrera × factor 3) en lugar de tiempos fijos.
+- **Jefe, pisotón:** tras pisar la cabeza hay 300 ms sin daño (el rebote deja al scout un instante dentro de la cabeza) y el jefe ya no sale impulsado hacia arriba al recibir un golpe.

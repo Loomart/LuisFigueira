@@ -73,7 +73,8 @@ export default class Settings extends Phaser.Scene {
       pct.setText(`${Math.round(v * 100)}%`);
     };
     const setFromPointer = (p) => {
-      const v = Math.min(1, Math.max(0, (p.x - x0) / (x1 - x0)));
+      // worldX: coordenadas lógicas (el puntero llega en píxeles del lienzo, que van ×RES por el zoom de la cámara)
+      const v = Math.min(1, Math.max(0, (p.worldX - x0) / (x1 - x0)));
       prefs.set(vol, Math.round(v * 20) / 20); // pasos del 5 %
       if (prefs.get(mute) && v > 0) prefs.set(mute, false); // mover el deslizador reactiva el sonido
       paint();
