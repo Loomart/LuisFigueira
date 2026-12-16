@@ -13,6 +13,13 @@ Plataformas lateral con **Phaser 4** (arcade physics) que sigue los patrones de 
 | `levels.js` | Niveles ASCII (`P` inicio, `#` bloque, `c` moneda) + `TILE`, `ROWS`, `GROUND_ROW`. |
 | `backgrounds.js` | Fondo western generado en canvas: cielo+sol, mesas lejanas/cercanas y cactus (capas `tileSprite` con parallax). |
 | `enemies.js` | Enemigos (`ENEMY_TYPES`): serpiente `E` y escorpión `Z`. Clase `Enemies`: creación, patrulla, colisión con el scout, daño y muerte. |
+| `props.js` | Pergamino (`scroll`), puerta (`door`, 40×160) y pinchos (`spikesHot`, 40×26) dibujados en canvas (no hay sprites de esto en el atlas). |
+| `lifeRunner.js` | Corazón que huye del scout (`V`): corre por el suelo, se para en huecos, espinas y muros, y se recoge tocándolo. |
+| `sfx.js` | Efectos de sonido sintetizados con Web Audio (sin archivos). `play(nombre)`. |
+| `music.js` | Música de fondo (pistas `menu` y `game`) sintetizada con Web Audio; motor copiado de Polar Gangsters, con pistas western. |
+| `prefs.js` | Volumen y silencio de música y efectos (se guardan con consentimiento de preferencias). |
+| `scenes/Settings.js` | Menú de ajustes: volumen y silencio de música y efectos. |
+| `puzzle.js` | Paneles del puzle: `openScroll` (texto) y `openLock` (cerradura de N ruedas; teclado o ▲▼ táctil). |
 | `scenes/Boot.js` | Carga sprites, define los frames de la hoja `tiles` (`TILE_FRAMES`), genera el desierto y crea las animaciones (`walk run attack climb die dizzy fall coin`). |
 | `scenes/Menu.js` | Título, botón Jugar (o Enter). Exporta `FONT`. |
 | `scenes/Level.js` | Jugador: cuerpo físico (zona fija) + sprite aparte. Movimiento y salto portados de polarGangsters (ver «Movimiento»), escaleras, deslizarse, ataque, daño/invulnerabilidad, muerte, monedas, cámara. |
@@ -36,7 +43,7 @@ El lienzo mide `VIEW_W*RES × VIEW_H*RES` (1600×880, `RES = 2` en `levels.js`) 
 ## Sprites
 Animaciones por frames `nombre-000N` (walk 8, run 8, attack 4, climb 6, die 4, dizzy 3, fall 3); sueltos: `idle`, `jump`, `hurt`, `slide`. Los PNG de `scoutBoy/` están **prerreducidos** (×160/619, ~160 px de alto; los originales de 430×640 están en `Sprites/scoutBoySprites` y pesaban 2,2 MB, ahora 0,5 MB) y se muestran con escala única `1/RES` (80 unidades de alto). Para regenerarlos hay que volver a reducir los originales con la misma razón 160/619 (filtro de área, alfa premultiplicado) para que todos los fotogramas conserven su proporción. **Cada animación tiene un lienzo de distinto tamaño**: por eso el cuerpo físico es una zona de tamaño fijo (`player`) y el sprite (`spr`) se coloca cada frame con los pies en su base; nunca uses el sprite como cuerpo.
 
-Estados: idle, run (siempre al moverse), walk (solo con Mayús), jump/fall, climb (se pausa al parar), slide (↓ moviéndose), attack (J/X), hurt→dizzy tras un golpe (pinchos), die (sin vidas, reinicia). Leyenda extra de niveles: `B` cajón / `R` ladrillo / `M` ladrillo con musgo / `Q` bloque «?» (sólidos), `S` pinchos, `H` escalera (en una plataforma sustituye al bloque; su cima se pisa desde arriba).
+Estados: idle, run (siempre al moverse), walk (solo con Mayús), jump/fall, climb (se pausa al parar), slide (↓ moviéndose), attack (J/X), hurt→dizzy tras un golpe (pinchos), die (sin vidas, reinicia). Leyenda extra de niveles: `L` pergamino / `D` puerta (ver «Puzle del pergamino»), `K` llave / `G` cofre de meta (ver «Meta del nivel»), `B` cajón / `R` ladrillo / `M` ladrillo con musgo / `Q` bloque «?» (sólidos), `S` pinchos, `H` escalera (en una plataforma sustituye al bloque; su cima se pisa desde arriba).
 
 ## Controles táctiles
 Solo con `(pointer: coarse)`. `buildTouch`/`readTouch` en `Level.js`, estilo mando de consola:
@@ -53,11 +60,72 @@ Portado de `polarGangsters` (Level.js): **velocidad constante al instante** `RUN
 ## Compensación del vaivén vertical
 Los ciclos de `run` suben y bajan el cuerpo (la cabeza oscila **5 u**, con fases de vuelo de 10 px; `walk` solo 1,5 u) y, con la cabeza enorme del scout, marea. `Boot.measureBob` mide por fotograma la altura de la cabeza y el hueco bajo los pies; `Level` (`bobOffsets`, `BOB_STRENGTH` 0,8) desplaza el sprite en vertical por fotograma para que la cabeza quede casi quieta (oscilación medida 5,0 → 1,0 u) y apoya el pie más bajo en el suelo. Va **sincronizada con el fotograma** (`animationstart`/`animationupdate`): no la suavices en el tiempo, la desfasa y empeora el resultado. Si se cambian los PNG, se recalcula sola. Si se quiere menos efecto, baja `BOB_STRENGTH`.
 
+## Meta del nivel
+`K` (llave `keyG`, flota con un tween) y `G` (cofre `chest`) en `levels.js`; zonas de solape en `keyGrp`/`goalGrp` (`addKey`/`addGoal`/`takeKey`/`reachGoal` en `Level.js`). Sin llave, tocar el cofre muestra el aviso `needKey` (un icono de llave semitransparente arriba a la derecha indica el objetivo y se enciende al recogerla). Con llave el cofre pasa a `chestGold`, el scout se queda quieto (`won`, inmune a daño) y sale un panel con las monedas y «Jugar de nuevo» (clic/toque o Enter → reinicia el nivel 0). En el nivel 1 la llave está sobre la plataforma alta de la escalera (col 34) y el cofre al final (col 58). Textos `needKey`, `gotKey`, `win`, `again` en `games.scoutBoy` (es/en/pt) y pasados en `tx`. No hay siguiente nivel aún: `win` reinicia.
+
+## Puzle del pergamino (nivel 2)
+`L` (pergamino) y `D` (puerta de 4 filas que crece hacia arriba desde la fila indicada; con 160 px no se salta). Tocar la zona del pergamino o la de la puerta (a su izquierda) abre un panel una vez por visita (`touching`/`lockedOn` en `Level.update`) y deja al scout quieto (`modal`, también inmune) y **congela la física** (`physics.pause()`, se reanuda al cerrar) y los enemigos (`enemies.update` no corre con `modal`); si no, los enemigos seguían andando y pegaban al cerrar. El pergamino da una adivinanza: cifras = nº de **calaveras, huesos y barriles** de la `decor` del nivel, en ese orden. El código se calcula con `puzzleCode(level)` (levels.js), así que si cambias la decoración del nivel 2 el código cambia solo (ahora **243**: no pongas más `skull`/`bone`/`barrel` de decoración sin querer; `signSkull` no cuenta). Código correcto → la puerta sube y se desvanece y se desactiva su cuerpo. Sin emojis en los paneles (la fuente falla). El nivel 2 no tiene llave: sin `K`, el cofre abre directo (`needsKey`). La meta del nivel 1 lleva al 2 («Siguiente nivel», conserva monedas y vidas); la del último reinicia el nivel 0. Textos `scroll`, `scrollClose`, `lockTitle`, `open`, `locked`, `unlocked`, `doorOpened`, `next` en es/en/pt.
+
+## Sonido
+`sfx.js`: efectos sintetizados (osciladores y ruido filtrado), sin archivos de audio, así que no hay licencias que revisar y se ajustan en código. El contexto de audio se crea en la primera reproducción (tras el gesto de «Jugar»). Con Web Audio ausente, el juego sigue en silencio. Por ahora solo suena el **personaje** (en `Level.js`): `jump` (salto, también al saltar desde una escalera), `land` (aterrizar tras caer de verdad, no en pasos pequeños), `step`/`stepSoft` (pasos al correr / andar, cada 250/400 ms en el suelo), `slide` (deslizarse), `swing` (puñetazo), `climb` (escalera, cada 300 ms), `hurt` (daño) y `die` (muerte). Enemigos: `stomp` (pisotón), `enemyHit` (golpe que no mata), `defeat` (desvanecerse al morir por golpe), y avisos periódicos mientras están a menos de 320 px: `hiss` cada 1,3 s (serpiente) y `click` cada 0,7 s (escorpión). Mundo: `coin` (moneda, también la del premio de caja), `life` (vida: arpegio), `bump` (bloque «?» golpeado), `brick` (ladrillo roto), `key` (llave), `magic` (abrir pergamino: campanas en arpegio, sin ruido para no parecerse al siseo de los enemigos), `lockClick`/`lockOk`/`lockBad` (cerradura), `door` (puerta que se abre), `chest` + `win` (cofre y fanfarria). Menú: confirmar con `select` (al pulsar Jugar).
+
+## Menú, música y ajustes
+- **Música** (`music.js`): pista `menu` (100 bpm, Am-F-G-E) en el menú y `game` (120 bpm, más empuje) en la partida; al volver de una partida pausada sigue la de nivel. Se crea en `Boot` y vive en `registry.get('music')`.
+- **Menú** (`scenes/Menu.js`): título, scout y botón Jugar. Arriba a la derecha, ♪ silencia solo la música y ☰ abre los ajustes. Desde una partida pausada muestra **Continuar partida** (verde) y **Nueva partida**; Enter continúa.
+- **Partida** (`scenes/Level.js`, `buildMenuButtons`): arriba a la derecha, bajo la llave, ☰ (ajustes) y casa (`goMenu`: pausa la partida y abre el menú con «Continuar»). Esc también vuelve al menú. No se puede pausar tras ganar, morir o con un panel abierto.
+- **Ajustes** (`scenes/Settings.js`): dos filas (música y efectos) con botón de silencio y deslizador en pasos del 5 %; mover el deslizador de efectos suena una moneda de muestra. Se abre encima de Menu o de Level (las pausa) y «Listo» las reanuda. Usa las coordenadas lógicas y el zoom RES como el resto de escenas.
+- **Preferencias** (`prefs.js`): `musicVol`, `musicMuted`, `sfxVol`, `sfxMuted`. Se guardan en `localStorage` (`STORAGE_KEYS.SCOUT_BOY_PREFS`) solo con consentimiento de preferencias (el wrapper lo lee al guardar). Cambiarlas siempre con `prefs.set(clave, valor)`.
+- **Efectos** (`sfx.js`): `createSfx()` expone `setVolume`/`setMuted` sobre el mismo estado que usa `play`, así que el silencio se aplica a todo el juego. Nuevo efecto `select`.
+- Textos (es/en/pt): `settings`, `music`, `effects`, `done`, `resume`, `newGame`.
+
+## HUD
+- **Arriba a la izquierda** (`buildHud`): placa oscura con borde crema, los 3 corazones (el que se pierde da un golpe de escala y la placa tiembla), la **moneda animada** (`coin`, la misma del mapa) y el contador, que salta al cobrar.
+- **Arriba a la derecha** (`buildKeySlot`): ranura de la llave en su placa; apagada hasta recogerla, y entonces da un pequeño golpe de escala. Solo aparece en niveles con llave (`needsKey`).
+- **Avisos** (`showHint`): texto dorado sobre una placa a la medida del texto; la placa se desvanece con el texto (`hintBg`, en `update`).
+- Botones de ☰ y casa en la misma línea que la ranura de la llave, a su izquierda (antes se solapaban con la placa).
+
+## Modo desarrollo (dev)
+Se activa con **`npm run dev`** o con **`?dev`** en la URL (wrapper `ScoutBoyAdventure.jsx`, igual que Polar Gangsters; sin eso no aparece nada). En el menú sale una fila abajo: `DEV`, los botones de nivel (`1`, `2`) y **GOD** (inmortal: `hurt` no hace nada; caer al vacío sigue reiniciando la sala). Con GOD activo aparece la marca «GOD» en el HUD. El objeto `registry.dev = { level, god }` (o `null`) lo crea `createGame({ dev })`; `newGame` arranca en `dev.level`. Las etiquetas son solo en inglés a propósito (no son texto de usuario).
+
+## Tiempo y HUD de reloj
+- Cada nivel tiene `time` (segundos) en `levels.js` (nivel 1: 180 s; nivel 2: 240 s, el doble del tiempo base de 90 s y 120 s). Un reloj arriba al centro (`clock`) cuenta hacia atrás, en rojo y latiendo los últimos 10 s.
+- No corre con un panel abierto, con la partida terminada o con GOD (`tickClock`).
+- Al acabarse (`timeOut`): muere el scout, aparece «¡Se acabó el tiempo!», se pierde una vida y el nivel se reinicia; sin vidas vuelve al inicio con 3. Textos `timeUp` en es/en/pt.
+- Los corazones, la moneda y el contador comparten la línea central de la placa (`cy`).
+
+## Punto de control
+- `F` en el mapa, en el suelo, a mitad del nivel (`extendLevel` lo coloca en la primera columna libre cerca del centro; el poste se dibuja con `cpOff`/`cpOn` en `props.js`).
+- Al pasar junto al poste (`checkCheckpoints`) se activa: la bandera se pone dorada, suena `select`, aparece «Punto de control» (`timeUp`/`checkpoint` en es/en/pt) y se guarda en `this.checkpoint`.
+- Muerte con vidas restantes (energía agotada, tiempo agotado, caer al vacío): se reinicia el nivel en el punto de control, con `cp` en los datos de la escena.
+- Sin vidas tras morir: se reinicia el nivel en el punto de control con 5 vidas (`START_LIVES`).
+- El punto de control guarda también el progreso: la **llave** cogida y la **puerta** abierta (`progress`). Al reaparecer, la llave sigue en el HUD y no vuelve a salir en el mapa; la puerta sigue abierta.
+- Al pasar al siguiente nivel no se arrastra el punto de control.
+
+## Longitud de los niveles
+`levels.js`: `BASE_LEVELS` son los mapas hechos a mano; `extendLevel` (con `LENGTH_MUL = 2`) los alarga: el tramo original + 1 tramo generado con semilla fija (`segment`: suelo con huecos de 2, enemigos, pinchos, plataformas, cajas y monedas; los adornos generados no usan calaveras, huesos ni barriles, así el código del puzle no cambia, y solo caen sobre suelo: antes una valla flotaba sobre un hueco). El cofre `G` se quita del tramo original y se pone al final, en una zona despejada (sin repisas ni cajas encima, sin huecos en las últimas 16 columnas: antes una repisa tapaba el cofre y no se podía llegar). Nivel 1: 120 columnas; nivel 2: 152 (unas 6–8 pantallas). Mapa de referencia: el ritmo de Super Mario Bros. (niveles cortos, con enemigos o pinchos cada pocas columnas). Para regenerar con otra forma, cambia la semilla o los pesos de `segment`. **Sin jugar de principio a fin**: la dificultad de los tramos generados está sin ajustar.
+
+## Deslizarse por debajo
+- Al deslizar (↓ + dirección) el cuerpo se agacha: `SLIDE_H = 34` px en vez de `BODY_H = 76`, con los pies en el suelo (`setCrouch`). Así se pasa por huecos de un tile bajo una repisa (40 px).
+- Si hay techo encima al acabar el slide, el personaje sigue agachado (`canStand`) y no puede saltar hasta salir.
+- De pie no se pasa por esos huecos: es el objetivo.
+
+## Vidas y energía
+- **Vidas** (contador 00–99 con la cara del scout): se empieza con **5** (`START_LIVES`), tope **99** (`MAX_LIVES`). Ganar una vida (corazón de caja, vida que huye) suma una; con 99 da 5 monedas y el aviso «¡Ya tienes 99 vidas!».
+- **Energía** (3 corazones pequeños bajo el contador de vidas, `HP_MAX`; la placa del HUD tiene dos filas): cada impacto resta un corazón (`hurt`). Al agotarlos el scout **muere** (`die`) y pierde una vida. La energía se rellena al reaparecer.
+- Muerte (`die`): pierde una vida, suena `die` y tras una pausa reaparece en el punto de control (o en el inicio si no lo ha activado) con 3 corazones. Caer al vacío cuenta como muerte. Sin vidas: se reinicia el nivel con `START_LIVES`.
+- Tiempo agotado: pierde una vida y reinicia en el punto de control; sin vidas vuelve al nivel 1 desde el inicio.
+
+## Pantalla final (`scenes/End.js`)
+Como `End` de Polar Gangsters: una escena para **victoria** y **game over** (datos `{ win, reason, coins, lives, next }`).
+- **Victoria** (`reachGoal` → 1,2 s después): título «¡Nivel completado!», rayos dorados, confeti y fuegos artificiales (se omiten con reduced-motion), el scout saltando y el marcador de monedas y vidas. Botón principal «Siguiente nivel» (o «Menú» en el último nivel) y «Menú».
+- **Game over** (`gameOver`: sin vidas por muerte o por tiempo agotado): «¡Game over!» con el scout en la animación `die`. «Reintentar» vuelve al nivel en el punto de control (o al inicio) con 5 vidas; «Menú» vuelve al menú.
+- Textos nuevos `gameOver`, `retry`, `menuBtn`, `livesLabel` en es/en/pt.
+
 ## Ajustes
 `GAME_SETTINGS.scoutBoy` en `src/data/gameSettings.js`: `jumpPower`, `enemySpeed`. Textos: `games.items.scoutBoy`, `games.scoutBoy`, `admin.gameSettings.params.scoutBoy` en es/en/pt.
 
 ## Pendiente (siguientes pasos)
-Meta del nivel, más niveles, HUD y tiempo, música/sfx, ajustes, reducir el peso de los PNG (convertir a webp).
+Más niveles, HUD y tiempo, música/sfx, ajustes, reducir el peso de los PNG (convertir a webp).
 
 ## Registro de cambios
 - **Paso 1:** esqueleto del juego: Boot/Menu/Level, scout que corre y salta, monedas, un nivel de prueba, registro en `/games` e i18n.
@@ -72,3 +140,34 @@ Meta del nivel, más niveles, HUD y tiempo, música/sfx, ajustes, reducir el pes
 - **Paso 9:** puñetazo más corto y bien sincronizado (daña solo con el puño fuera y hasta 40 u del centro; antes 58 u desde los 80 ms) y compensación del vaivén vertical al correr (cabeza 5,0 → 1,0 u). Verificado en navegador headless.
 - **Paso 10:** controles táctiles tipo mando: stick virtual analógico (con zona muerta y dedo «agarrado») en lugar de las flechas ◀▶▲▼; botones de puño y salto con el scout como icono; el scout empieza en la columna 5 para no quedar tapado por el stick. Verificado con eventos táctiles reales.
 - **Fix slide infinito:** mantener ↓ + dirección encadenaba slides sin fin (la condición se comprobaba cada frame y al acabar uno arrancaba otro). Ahora el slide exige una pulsación nueva (flanco) y hay 450 ms de pausa entre slides. Verificado en navegador: 9 s manteniendo = 1 slide; soltando y pulsando cada 3 s = 3.
+- **Paso 11:** meta del nivel: llave + cofre, aviso si falta la llave, panel de victoria con monedas y reinicio; i18n es/en/pt.
+- **Paso 12:** nivel 2 con puzle: pergamino con adivinanza + puerta con cerradura de 3 cifras (código = recuento de calaveras/huesos/barriles del nivel); la meta encadena niveles. Verificado en navegador headless (código malo/bueno, pergamino, puerta, paso de nivel).
+- **Fix pausa del puzle:** con el pergamino o la cerradura abiertos, los enemigos seguían moviéndose y golpeaban al cerrar. Ahora la física se pausa mientras hay panel.
+- **Pinchos más visibles:** el sprite marrón del atlas se confundía con la arena y casi siempre se chocaba. Después se pasaron a un estilo western: púas de hierro ennegrecido con puntas rojas sobre un tablón de madera (`spikesHot` en `props.js`), y la zona de daño coincide con ellas (`addSpikes`).
+- **Pinchos a ras de suelo:** ahora son una franja baja (40×16) pegada al suelo, con toda su anchura como zona de daño: es un trozo que se salta de un paso, no una púa alta.
+- **Pinchos como en la referencia:** púas finas y oscuras que nacen del suelo (`spikesHot`, 40×18), sustituyen a los pinchos rojos y de tablón. Zona de daño = toda la franja.
+- **Bloques rompibles:** los ladrillos `R` y `M` se rompen al golpearlos desde abajo (saltando, `bumpBlocks` con `blocked.up`) o con el puño (`punchBlocks`); cuatro trozos recortados del sprite salen volando y se desvanecen, y dejan una estrella. El bloque `Q` se vacía (tinte) y suelta una **vida** si te falta alguna, o una **estrella** si tienes las tres (`spawnPickup`: sube un poco y **cae hasta la primera superficie sólida** que haya debajo —suelo, plataforma o bloque, buscada en `levels.js` con `SOLID_CHARS`—; se recoge tocándolo). Los bloques se guardan en `this.blocks` (`hitBlock`, `breakBlock`).
+- **Estrella que gira:** la estrella que sale de los bloques da dos giros sobre sí misma (`scaleX` 1→0→-1→0→1, ×2) mientras sube y cae, como las monedas. El corazón no gira.
+- **Cajas: monedas y vidas raras:** todas las cajas (R, M, Q) sueltan una moneda animada como las del mapa; con un 12 % de probabilidad (`LIFE_DROP_CHANCE`, solo si te falta alguna vida) sueltan un corazón. Ya no hay estrellas (`dropKind`).
+- **Corazón que huye (`V`, nivel 2, tras el primer hueco):** imagen generada con Canva (`heartCreature.png`, fondo quitado con clave de color en Chromium; el quitafondos de Canva requiere plan de pago). Huye del scout cuando está a menos de 260 px en el mismo nivel y sigue huyendo 1,6 s después aunque te alejes (`FLEE_R`, `FLEE_MS` en `lifeRunner.js`). **Nunca cae al abismo:** solo avanza si hay suelo delante y no hay muro ni espinas a la altura del cuerpo; si está acorralado se queda quieto. Al tocarlo da una vida (o +5 monedas si ya tienes las 3; textos `lifeGot`/`lifeFull`).
+- **Fix:** al añadir el corredor se borró por error el método `hurt` de `Level.js` (el scout dejaba de recibir daño); restaurado con sus guardas (`won`, `modal`).
+- **Sonido del personaje:** efectos sintetizados en `sfx.js` (salto, aterrizaje, pasos, deslizar, puñetazo, escalera, daño y muerte). Verificado en Chromium headless que cada acción dispara su sonido y no hay errores.
+- **Sonido de enemigos:** pisotón, golpe, derrota y avisos periódicos (siseo y chasquido) en `enemies.js` y `sfx.js`. Verificado en Chromium headless con cada evento.
+- **Sonido del mundo:** monedas, cajas, llave, puerta, pergamino, cerradura, cofre y fanfarria en `sfx.js`, con llamadas en `Level.js` y `puzzle.js`. Verificado en Chromium headless: monedas, ladrillo y bloque «?». Pergamino, cerradura, puerta, cofre y fanfarria solo comprobados por compilación; falta escucharlos.
+- **Menú, música y ajustes:** música de fondo en dos pistas, menú con ♪ y ☰, Continuar/Nueva partida, botones de ☰ y casa en la partida, escena de ajustes con volumen y silencio, y preferencias guardadas con consentimiento. Verificado con clics reales en Chromium headless: menú → ajustes → Listo → Jugar → casa → Continuar. Corregido: la escena de ajustes no aplicaba el zoom RES y sus clics no llegaban.
+- **HUD y pergamino:** placas de fondo para el HUD y los avisos, moneda animada en el contador, golpe al perder vida y salto al cobrar; el pergamino suena a campanas mágicas (`magic`) en lugar del papel. Verificado en Chromium headless (estados del HUD y apertura del pergamino, sin errores). El sonido no lo he escuchado.
+- **Modo dev:** selector de nivel y GOD en el menú (`?dev` o `npm run dev`), como en Polar Gangsters. Verificado en Chromium headless: elegir nivel 2 y GOD, jugar y recibir daño sin perder vidas.
+- **Tiempo por nivel y alineación del HUD:** cuenta atrás (90 s y 120 s) con aviso en rojo, al acabarse se pierde una vida; corazones, moneda y contador alineados en el mismo eje.
+- **Niveles 10 veces más largos:** tramo a mano + 9 generados (semilla fija); cofre al final; tiempos 900 s y 1200 s.
+- **Niveles más cortos (×2) con punto de control:** 120 y 152 columnas, tiempos 180 s y 240 s, segmentos generados más densos (menos zonas vacías) y un punto de control a mitad del nivel.
+- **Adornos sobre huecos:** los adornos generados ya no se colocan encima de un hueco (flotaban sin suelo debajo).
+- **Cofre al final inalcanzable:** el tramo final queda despejado alrededor del cofre y sin huecos cerca de la meta.
+- **Moneda del HUD:** a la misma altura que los corazones (antes era un 15% mayor y se salía de la placa).
+- **Contador de monedas fuera de la placa:** la placa del HUD crece con el número (`drawHudPlate`); antes un «109» se salía.
+- **Deslizar por debajo de repisas:** el cuerpo se agacha mientras desliza (34 px), con comprobación de techo para levantarse; antes el hueco de un tile era imposible de pasar.
+- **Cajas fuera de alcance:** los grupos de cajas (`RQR`/`BBB`) estaban en la fila 5, a 160 px del suelo, y el salto llega a unos 113 px (520² / 2·1200). Ahora van en la fila 7 (80 px): se puede saltar encima.
+- **Vidas:** cara del scout + contador 00–99 en lugar de corazones; se empieza con 5 vidas (tope 99).
+- **Llave tras morir:** el punto de control guarda la llave y la puerta abiertas; antes se perdía la llave al reaparecer.
+- **Energía y muerte:** 3 corazones por vida (3 impactos); al agotarlos se pierde una vida. Caer al vacío también cuenta como muerte.
+- **HUD:** corazones más pequeños, bajo el contador de vidas, en una placa de dos filas.
+- **Pantalla final:** escena `End` para victoria (con celebración) y game over (con reintentar y menú), como en Polar Gangsters.

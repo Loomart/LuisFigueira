@@ -9,6 +9,7 @@ export const STORAGE_KEYS = {
   CONSENT: 'consent.preferences',
   CONTACT_RATE: 'contact.rate',
   GAME_PREFS: 'game.polarGangsters.prefs', // volumen/tiempo del juego (solo con consentimiento de preferencias)
+  SCOUT_BOY_PREFS: 'game.scoutBoy.prefs', // volumen de música y efectos (solo con consentimiento de preferencias)
 };
 
 export const THEMES = {

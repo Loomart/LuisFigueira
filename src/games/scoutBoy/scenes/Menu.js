@@ -1,17 +1,33 @@
 import Phaser from 'phaser';
 import { addBackground, scrollLayers } from '../backgrounds';
-import { TILE, VIEW_W, VIEW_H, RES } from '../levels';
+import { TILE, VIEW_W, VIEW_H, RES, LEVELS } from '../levels';
 
 /** Doble resolución: la cámara hace zoom RES con origen arriba a la izquierda, así las escenas siguen usando coordenadas lógicas (800×440). */
 export const setupView = (scene) => scene.cameras.main.setOrigin(0, 0).setZoom(RES);
 
 export const FONT = { fontFamily: 'Georgia, "Times New Roman", serif', fontStyle: 'bold', resolution: RES };
 
+/** Botón de ajustes (tres rayas): pausa la escena y abre `Settings` encima. Igual que en Polar Gangsters. */
+export const openSettingsButton = (scene, x, y, r, from, fixed = false) => {
+  const objs = [
+    scene.add.circle(x, y, r, 0x4a2210, 0.75).setStrokeStyle(2, 0xffe9a8, 0.7).setInteractive({ useHandCursor: true }),
+    ...[-6, 0, 6].map((dy) => scene.add.rectangle(x, y + dy * (r / 22 + 0.2), r * 0.9, 3, 0xffe9a8)),
+  ];
+  if (fixed) objs.forEach((o) => o.setScrollFactor(0).setDepth(150));
+  objs[0].on('pointerup', () => { scene.scene.pause(); scene.scene.launch('Settings', { from }); });
+  return objs;
+};
+
 export default class Menu extends Phaser.Scene {
   constructor() { super('Menu'); }
 
+  /** `resume`: true si se llega desde una partida en pausa (botón de casa de `Level`): se ofrece «Continuar». */
+  init(data) { this.resuming = Boolean(data?.resume); }
+
   create() {
     const tx = this.registry.get('tx');
+    const music = this.registry.get('music');
+    const prefs = this.registry.get('prefs');
     setupView(this);
     const W = VIEW_W;
     const H = VIEW_H;
@@ -23,14 +39,85 @@ export default class Menu extends Phaser.Scene {
     }
 
     this.add.text(W / 2, 50, tx.title, { ...FONT, fontSize: '46px', color: '#ffe9a8', stroke: '#4a2210', strokeThickness: 9 }).setOrigin(0.5);
+
+    // Música de fondo (el navegador puede bloquearla hasta el primer gesto). Al volver de una partida sigue la de nivel.
+    if (!this.resuming) {
+      music.start('menu');
+      this.input.once('pointerdown', () => music.start('menu'));
+    }
+    // ♪ silencia SOLO la música (los efectos se ajustan en ajustes); ⚙ abre los ajustes.
+    const noteBtn = this.add.circle(W - 34, 30, 20, 0x4a2210, 0.75).setStrokeStyle(2, 0xffe9a8, 0.7).setInteractive({ useHandCursor: true });
+    const note = this.add.text(W - 34, 30, '♪', { ...FONT, fontSize: '26px', color: '#fff' }).setOrigin(0.5);
+    const strike = this.add.rectangle(W - 34, 30, 32, 4, 0xb32a1e).setAngle(-45);
+    const paint = () => { strike.setVisible(prefs.get('musicMuted')); note.setAlpha(prefs.get('musicMuted') ? 0.5 : 1); };
+    paint();
+    noteBtn.on('pointerup', () => {
+      prefs.set('musicMuted', !prefs.get('musicMuted'));
+      if (!prefs.get('musicMuted')) music.start(this.resuming ? 'game' : 'menu');
+      paint();
+    });
+    openSettingsButton(this, W - 76, 30, 20, 'Menu');
+
+    // Scout de pie, con su respiración suave.
     const boy = this.add.sprite(W / 2, H - 80, 'idle').setOrigin(0.5, 1);
     boy.setScale(170 / boy.height);
     this.tweens.add({ targets: boy, scaleY: boy.scaleY * 1.03, duration: 700, yoyo: true, repeat: -1, ease: 'Sine.inOut' });
 
-    const play = this.add.text(W / 2, 125, `▶ ${tx.play}`, { ...FONT, fontSize: '30px', color: '#ffe9a8', backgroundColor: '#6b2f14', padding: { x: 22, y: 10 } })
+    const dev = this.registry.get('dev');
+    if (dev) this.buildDev(dev);
+
+    if (this.resuming) {
+      this.button(W / 2, 125, `▶ ${tx.resume}`, 0x2e7d4a, () => this.resumeGame());
+      this.button(W / 2, 172, tx.newGame, 0x6b2f14, () => this.newGame());
+      this.input.keyboard?.once('keydown-ENTER', () => this.resumeGame());
+    } else {
+      this.button(W / 2, 125, `▶ ${tx.play}`, 0x6b2f14, () => this.newGame());
+      this.input.keyboard?.once('keydown-ENTER', () => this.newGame());
+      this.add.text(W / 2, 172, (window.matchMedia?.('(pointer: coarse)').matches ? tx.controlsTouch : tx.controls), { ...FONT, fontSize: '14px', color: '#4a2210', align: 'center', wordWrap: { width: 640 } }).setOrigin(0.5);
+    }
+  }
+
+  button(x, y, label, fill, onTap) {
+    const b = this.add.text(x, y, label, { ...FONT, fontSize: '26px', color: '#ffe9a8', backgroundColor: `#${fill.toString(16).padStart(6, '0')}`, padding: { x: 22, y: 8 } })
       .setOrigin(0.5).setInteractive({ useHandCursor: true });
-    play.on('pointerup', () => this.scene.start('Level', { level: 0 }));
-    this.input.keyboard?.once('keydown-ENTER', () => this.scene.start('Level', { level: 0 }));
-    this.add.text(W / 2, 172, (window.matchMedia?.('(pointer: coarse)').matches ? tx.controlsTouch : tx.controls), { ...FONT, fontSize: '14px', color: '#4a2210', align: 'center', wordWrap: { width: 640 } }).setOrigin(0.5);
+    b.on('pointerup', onTap);
+    return b;
+  }
+
+  /** Modo desarrollo (solo inglés a propósito, no es texto de usuario): elegir el nivel de salida y GOD (inmortal). */
+  buildDev(dev) {
+    const y = VIEW_H - 20;
+    this.add.text(14, y, 'DEV', { ...FONT, fontSize: '14px', color: '#ffd84a' }).setOrigin(0, 0.5);
+    const boxes = LEVELS.map((_, i) => {
+      const x = 90 + i * 44;
+      const box = this.add.rectangle(x, y, 38, 24, 0x4a2210, 0.9).setStrokeStyle(2, 0xffe9a8, 0.6).setInteractive({ useHandCursor: true });
+      this.add.text(x, y, String(i + 1), { ...FONT, fontSize: '13px', color: '#fff' }).setOrigin(0.5);
+      box.on('pointerup', () => { dev.level = i; paint(); });
+      return box;
+    });
+    const gx = 90 + LEVELS.length * 44 + 30;
+    const god = this.add.rectangle(gx, y, 84, 24, 0x4a2210, 0.9).setStrokeStyle(2, 0xffe9a8, 0.6).setInteractive({ useHandCursor: true });
+    const godText = this.add.text(gx, y, '', { ...FONT, fontSize: '12px', color: '#fff' }).setOrigin(0.5);
+    god.on('pointerup', () => { dev.god = !dev.god; paint(); });
+    const paint = () => {
+      boxes.forEach((b, i) => b.setFillStyle(dev.level === i ? 0xd6294f : 0x4a2210, 0.9));
+      god.setFillStyle(dev.god ? 0x2e7d4a : 0x4a2210, 0.9);
+      godText.setText(dev.god ? 'GOD: ON' : 'GOD: off');
+    };
+    paint();
+  }
+
+  /** Empieza una partida nueva (descarta la pausada, si la había). */
+  newGame() {
+    this.registry.get('sfx').play('select');
+    this.scene.stop('Level');
+    this.scene.start('Level', { level: this.registry.get('dev')?.level ?? 0 });
+  }
+
+  /** Reanuda la partida pausada justo donde estaba. */
+  resumeGame() {
+    this.registry.get('music').start('game');
+    this.scene.stop();
+    this.scene.resume('Level');
   }
 }

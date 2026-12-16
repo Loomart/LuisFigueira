@@ -2,6 +2,10 @@ import Phaser from 'phaser';
 import { ROWS, TILE } from '../levels';
 import { WORLD_FRAMES } from '../worldFrames';
 import { makeDesert } from '../backgrounds';
+import { createMusic } from '../music';
+import { createSfx } from '../sfx';
+import { createPrefs } from '../prefs';
+import { makeProps } from '../props';
 
 // Fotogramas por animación (nombre-000N.png) y su velocidad. Los sueltos (idle, jump, hurt, slide) llevan un solo frame.
 const ANIMS = {
@@ -55,7 +59,14 @@ export default class Boot extends Phaser.Scene {
     const world = this.textures.get('world');
     Object.entries(WORLD_FRAMES).forEach(([name, [x, y, w, h]]) => world.add(name, 0, x, y, w, h));
     makeDesert(this, ROWS * TILE);
+    makeProps(this);
     this.anims.create({ key: 'coin', frames: ['coin0', 'coin1', 'coin2', 'coin3', 'coin4', 'coin5'].map((frame) => ({ key: 'world', frame })), frameRate: 10, repeat: -1 });
+    // Música y efectos viven en el registro (el silencio se conserva entre escenas) y se cierran con el juego.
+    const music = createMusic();
+    const sfx = createSfx();
+    this.registry.set({ music, sfx });
+    this.registry.set('prefs', createPrefs({ store: this.registry.get('prefsStore'), music, sfx }));
+    this.game.events.once('destroy', () => { music.destroy(); sfx.destroy(); });
 
     // Compensación del vaivén vertical de las animaciones (ver `measureBob`): el ciclo de correr sube y baja la cabeza ~5 u.
     this.registry.set('bob', { walk: this.measureBob('walk', ANIMS.walk.n), run: this.measureBob('run', ANIMS.run.n) });

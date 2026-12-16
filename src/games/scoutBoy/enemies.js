@@ -1,4 +1,5 @@
 import { TILE, RES } from './levels';
+import { play as sfx } from './sfx';
 import { FONT } from './scenes/Menu';
 
 /**
@@ -56,6 +57,11 @@ export default class Enemies {
     const pb = sc.player.body;
     this.list.slice().forEach((e) => {
       const b = e.zone.body;
+      // Aviso sonoro periódico mientras está cerca: siseo de la serpiente, chasquido del escorpión.
+      if (Math.abs(e.spr.x - pb.center.x) < 320 && time - (e.sfxAt || 0) > (e.cfg.key === 'snake' ? 1300 : 700)) {
+        e.sfxAt = time;
+        sfx(e.cfg.key === 'snake' ? 'hiss' : 'click');
+      }
       const stunned = time < e.stunUntil;
 
       if (!stunned) {
@@ -93,7 +99,7 @@ export default class Enemies {
 
     // Pisotón: cae sobre la cabeza (vale que en el frame anterior los pies estuvieran por encima: así no depende del fps).
     if (overlap && !sc.climbing && p.velocity.y > 0 && (this.prevBottom <= b.top + 10 || p.bottom - b.top < 22)) {
-      this.kill(e);
+      this.kill(e, 'stomp');
       p.setVelocityY(sc.jumpKeys.size ? -sc.settings.jumpPower * 0.85 : -360);
       sc.jumpCuttable = false;
       return;
@@ -112,14 +118,16 @@ export default class Enemies {
   damage(e, time, pushDir) {
     e.hp -= 1;
     e.hitAt = time;
-    if (e.hp <= 0) { this.kill(e); return; }
+    if (e.hp <= 0) { this.kill(e, 'hit'); return; }
+    sfx('enemyHit');
     e.flashUntil = time + 450;
     e.stunUntil = time + STUN_MS;
     e.zone.body.setVelocity(pushDir * 160, -140);
   }
 
-  kill(e) {
+  kill(e, how = 'hit') {
     const sc = this.scene;
+    sfx(how === 'stomp' ? 'stomp' : 'defeat');
     this.list.splice(this.list.indexOf(e), 1);
     const { x, y } = e.spr;
     e.zone.destroy();

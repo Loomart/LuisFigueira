@@ -1,4 +1,6 @@
 import { useEffect, useRef } from 'react';
+import { useConsent } from '../../context/useConsent';
+import { STORAGE_KEYS } from '../../config/constants';
 import { createPortal } from 'react-dom';
 import { useTranslation } from 'react-i18next';
 import GameSettingsGate from '../../components/GameSettingsGate';
@@ -12,6 +14,9 @@ const ASSETS = Object.fromEntries(
 );
 
 // Móvil/tablet (puntero táctil): el juego ocupa toda la pantalla, en horizontal.
+// Modo desarrollo: `npm run dev` o `?dev` (selector de nivel y GOD en el menú), como en Polar Gangsters.
+const isDev = () => import.meta.env.DEV || new URLSearchParams(window.location.search).has('dev');
+
 const isTouch = () => window.matchMedia?.('(pointer: coarse)').matches ?? false;
 
 const ScoutBoy = ({ settings, onClose }) => {
@@ -19,11 +24,23 @@ const ScoutBoy = ({ settings, onClose }) => {
   const ref = useRef(null);
   const gameRef = useRef(null);
   const touch = isTouch();
+  // Las preferencias de volumen solo se guardan con consentimiento (como el tema). El almacén lee el consentimiento al guardar.
+  const { consent } = useConsent() || { consent: { preferences: false } };
+  const consentRef = useRef(consent);
+  consentRef.current = consent;
 
   useEffect(() => {
     const k = (key) => t(`games.scoutBoy.${key}`);
-    const tx = { title: t('games.items.scoutBoy.title'), play: k('play'), controls: k('controls'), controlsTouch: k('controlsTouch') };
-    const game = createGame({ parent: ref.current, assets: ASSETS, tx, settings });
+    const tx = { title: t('games.items.scoutBoy.title'), play: k('play'), controls: k('controls'), controlsTouch: k('controlsTouch'), needKey: k('needKey'), gotKey: k('gotKey'), win: k('win'), again: k('again'), next: k('next'), scroll: k('scroll'), scrollClose: k('scrollClose'), lockTitle: k('lockTitle'), open: k('open'), locked: k('locked'), unlocked: k('unlocked'), doorOpened: k('doorOpened'), lifeGot: k('lifeGot'), lifeFull: k('lifeFull'), settings: k('settings'), music: k('music'), effects: k('effects'), done: k('done'), resume: k('resume'), newGame: k('newGame'), timeUp: k('timeUp'), checkpoint: k('checkpoint'), gameOver: k('gameOver'), retry: k('retry'), menuBtn: k('menuBtn'), livesLabel: k('livesLabel') };
+    const prefsStore = {
+      load: () => {
+        try { return consentRef.current.preferences ? JSON.parse(localStorage.getItem(STORAGE_KEYS.SCOUT_BOY_PREFS)) : null; } catch { return null; }
+      },
+      save: (prefs) => {
+        try { if (consentRef.current.preferences) localStorage.setItem(STORAGE_KEYS.SCOUT_BOY_PREFS, JSON.stringify(prefs)); } catch { /* no-op */ }
+      },
+    };
+    const game = createGame({ parent: ref.current, assets: ASSETS, tx, settings, prefsStore, dev: isDev() });
     gameRef.current = game;
     return () => { gameRef.current = null; game.destroy(true); };
   }, [settings, t]);
