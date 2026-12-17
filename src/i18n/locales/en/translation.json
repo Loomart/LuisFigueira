@@ -748,6 +748,7 @@
       "clear": "Erase",
       "check": "Done",
       "tryAgain": "Try again! Follow the dots.",
+      "tryAgainMessy": "Oops! Stay on the path. Let's try again.",
       "wellDone": "Well done!",
       "playAgain": "Play again",
       "promptVowel": "Draw the vowel {{letter}}",
