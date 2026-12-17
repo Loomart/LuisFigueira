@@ -398,6 +398,10 @@
       "screwJam": {
         "title": "Vis",
         "description": "Dévisse les pièces et range chaque vis dans la boîte de sa couleur. 24 défis, de débutant à expert !"
+      },
+      "sudoku": {
+        "title": "Sudoku",
+        "description": "Remplis la grille sans répéter de dessin ni de chiffre dans une ligne, une colonne ou un carré. 24 puzzles, du 4×4 aux fruits au 9×9 expert !"
       }
     },
     "ticTacToe": {
@@ -1332,6 +1336,51 @@
       "allDone": "Tu as résolu le dernier défi. Tu es un vrai bricoleur !",
       "stuckTitle": "Oups, plus de place !",
       "stuckText": "Aucune vis libre n'a de boîte de sa couleur avec de la place. Pas de souci : annule ton dernier coup ou recommence."
+    },
+    "sudoku": {
+      "goal": "Remplis chaque case vide pour que chaque ligne, chaque colonne et chaque carré aient tous les dessins ou chiffres une seule fois.",
+      "help": "Touche une case, puis un chiffre en bas. Chaque ligne, colonne et carré à bord épais doit avoir de 1 à {{n}} une fois. Touche encore le même chiffre pour l'effacer.",
+      "helpPictures": "Touche une case, puis un dessin en bas. Chaque ligne, colonne et carré à bord épais doit avoir tous les dessins une fois. Touche encore le même dessin pour l'effacer.",
+      "levels": "Niveaux",
+      "level": "Niveau {{n}}",
+      "tiers": {
+        "beginner": "Débutant",
+        "intermediate": "Intermédiaire",
+        "advanced": "Avancé",
+        "expert": "Expert"
+      },
+      "progress": "{{done}} puzzles résolus sur {{total}}",
+      "noSave": "Les cookies de préférences sont désactivés : ta progression est oubliée quand tu fermes la page.",
+      "left_one": "Il reste {{count}} case",
+      "left_other": "Il reste {{count}} cases",
+      "boardLabel": "Grille de Sudoku de {{n}} sur {{n}}. Utilise les flèches pour te déplacer, tape un chiffre pour remplir une case et Suppr pour l'effacer.",
+      "cell": "Ligne {{row}}, colonne {{col}} : {{value}}",
+      "empty": "vide",
+      "clue": "indice",
+      "repeated": "en double",
+      "padLabel": "Choisis quoi mettre dans la case",
+      "noteKey": "Note {{value}}",
+      "erase": "Effacer la case",
+      "undo": "Annuler",
+      "reset": "Recommencer",
+      "notes": "Notes",
+      "wellDone": "Bravo ! La grille est complète !",
+      "next": "Niveau suivant",
+      "again": "Rejouer",
+      "solved": "résolu",
+      "allDone": "Tu as résolu le Sudoku le plus difficile. Tu es un vrai champion des puzzles !",
+      "symbols": {
+        "apple": "pomme",
+        "banana": "banane",
+        "grapes": "raisin",
+        "kiwi": "kiwi",
+        "dog": "chien",
+        "cat": "chat",
+        "frog": "grenouille",
+        "pig": "cochon",
+        "rabbit": "lapin",
+        "monkey": "singe"
+      }
     }
   },
   "projects": {

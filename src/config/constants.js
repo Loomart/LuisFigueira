@@ -13,6 +13,7 @@ export const STORAGE_KEYS = {
   TAP_THE_FLY_PREFS: 'game.tapTheFly.prefs', // récord y silencio de "Atrapa la mosca" (solo con consentimiento de preferencias)
   TRAFFIC_JAM: 'game.trafficJam.progress', // niveles resueltos de Atasco (solo con consentimiento de preferencias)
   SCREW_JAM: 'game.screwJam.progress', // niveles resueltos de Tornillos (solo con consentimiento de preferencias)
+  SUDOKU: 'game.sudoku.progress', // niveles resueltos de Sudoku (solo con consentimiento de preferencias)
   PLAY_TIME: 'games.playTime', // límite diario de juego y tiempo jugado hoy (solo con consentimiento de preferencias)
 };
 
