@@ -327,6 +327,10 @@
         "title": "L'intrus",
         "description": "Une des images n'est pas comme les autres. Sauras-tu la trouver ?"
       },
+      "spotTheDifference": {
+        "title": "Jeu des différences",
+        "description": "Deux images presque pareilles. Touche ce qui a changé !"
+      },
       "alphabet": {
         "title": "ABC",
         "description": "Écoute la lettre et touche-la. A, B, C… avec des images !"
@@ -739,6 +743,17 @@
         "cap": "la casquette",
         "dress": "la robe"
       }
+    },
+    "spotTheDifference": {
+      "prompt": "Trouve les {{count}} différences !",
+      "allFound": "Tu les as toutes trouvées !",
+      "wellDone": "Bravo !",
+      "progress": "Image {{round}} sur {{total}}",
+      "foundCount": "{{found}} sur {{total}} trouvées",
+      "playAgain": "Rejouer",
+      "listen": "Réécouter",
+      "left": "Première image",
+      "right": "Deuxième image"
     },
     "alphabet": {
       "prompt": "Où est la lettre {{name}} ?",
@@ -1305,6 +1320,11 @@
           "rounds": "Manches par partie",
           "options": "Images par manche",
           "groupCount": "Groupes en jeu (fruits, animaux, véhicules, jouets, vêtements)"
+        },
+        "spotTheDifference": {
+          "rounds": "Manches par partie",
+          "differences": "Différences par image",
+          "hintSeconds": "Secondes avant l'indice"
         },
         "alphabet": {
           "rounds": "Manches par partie",

@@ -327,6 +327,10 @@
         "title": "El intruso",
         "description": "Varios dibujos y uno no es del grupo. ¿Lo encuentras?"
       },
+      "spotTheDifference": {
+        "title": "Busca las diferencias",
+        "description": "Dos dibujos casi iguales. ¡Toca lo que es distinto!"
+      },
       "alphabet": {
         "title": "El abecedario",
         "description": "Escucha la letra y tócala. A, B, C… ¡con dibujos!"
@@ -743,6 +747,17 @@
         "cap": "la gorra",
         "dress": "el vestido"
       }
+    },
+    "spotTheDifference": {
+      "prompt": "¡Busca las {{count}} diferencias!",
+      "allFound": "¡Las has encontrado todas!",
+      "wellDone": "¡Muy bien!",
+      "progress": "Dibujo {{round}} de {{total}}",
+      "foundCount": "{{found}} de {{total}} encontradas",
+      "playAgain": "Jugar otra vez",
+      "listen": "Escuchar otra vez",
+      "left": "Primer dibujo",
+      "right": "Segundo dibujo"
     },
     "alphabet": {
       "prompt": "¿Dónde está la {{name}}?",
@@ -1315,6 +1330,11 @@
           "rounds": "Rondas por partida",
           "options": "Dibujos por ronda",
           "groupCount": "Grupos en juego (frutas, animales, vehículos, juguetes, ropa)"
+        },
+        "spotTheDifference": {
+          "rounds": "Rondas por partida",
+          "differences": "Diferencias por dibujo",
+          "hintSeconds": "Segundos hasta la pista"
         },
         "alphabet": {
           "rounds": "Rondas por partida",
