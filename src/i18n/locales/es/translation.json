@@ -1380,8 +1380,7 @@
         },
         "spotTheDifference": {
           "rounds": "Rondas por partida",
-          "differences": "Diferencias por dibujo",
-          "hintSeconds": "Segundos hasta la pista"
+          "differences": "Diferencias por dibujo"
         },
         "alphabet": {
           "rounds": "Rondas por partida",

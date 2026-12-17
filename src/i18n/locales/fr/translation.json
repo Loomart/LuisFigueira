@@ -1370,8 +1370,7 @@
         },
         "spotTheDifference": {
           "rounds": "Manches par partie",
-          "differences": "Différences par image",
-          "hintSeconds": "Secondes avant l'indice"
+          "differences": "Différences par image"
         },
         "alphabet": {
           "rounds": "Manches par partie",

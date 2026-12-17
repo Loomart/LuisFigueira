@@ -78,7 +78,6 @@ export const GAME_SETTINGS = {
   spotTheDifference: {
     rounds: { default: 4, min: 1, max: 12, step: 1 },
     differences: { default: 3, min: 2, max: 6, step: 1 }, // las escenas tienen al menos 10 cosas
-    hintSeconds: { default: 20, min: 5, max: 120, step: 5, unit: 's' },
   },
   alphabet: {
     rounds: { default: 5, min: 1, max: 20, step: 1 },

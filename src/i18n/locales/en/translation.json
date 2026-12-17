@@ -1374,8 +1374,7 @@
         },
         "spotTheDifference": {
           "rounds": "Rounds per game",
-          "differences": "Differences per picture",
-          "hintSeconds": "Seconds before a hint"
+          "differences": "Differences per picture"
         },
         "alphabet": {
           "rounds": "Rounds per game",
