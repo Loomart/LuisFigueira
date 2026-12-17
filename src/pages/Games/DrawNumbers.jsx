@@ -333,6 +333,7 @@ const DrawNumbers = ({ settings }) => {
     setStatus('idle');
     drawRef.current?.getContext('2d').clearRect(0, 0, SIZE, SIZE);
     ink.current = { total: 0, outside: 0 };
+    pointer.current = null;
     setHasInk(false);
   };
 
@@ -374,12 +375,13 @@ const DrawNumbers = ({ settings }) => {
   };
 
   const check = () => {
-    if (!hasInk || status === 'ok') return;
-    if (!isComplete()) {
+    // Mientras un dedo sigue dibujando, ✔ no hace nada (lo decide al levantarlo).
+    if (!hasInk || status === 'ok' || pointer.current !== null) return;
+    if (!isTidy()) retryMessy();
+    else if (!isComplete()) {
       setStatus('retry');
       speak(t('games.drawNumbers.tryAgain'));
-    } else if (isTidy()) succeed();
-    else retryMessy();
+    } else succeed();
   };
 
   const restart = (m = mode) => {
