@@ -284,7 +284,7 @@
       },
       "chores": {
         "title": "House Chores",
-        "description": "Look at the clues and learn the chores around the house."
+        "description": "Listen to the chore and tap the matching picture."
       },
       "vowels": {
         "title": "Vowels",
@@ -385,6 +385,7 @@
       "prompt": "Which one is: {{chore}}?",
       "tryAgain": "Try again!",
       "wellDone": "Well done!",
+      "correct": "{{chore}}! Well done!",
       "listen": "Listen again"
     },
     "vowels": {

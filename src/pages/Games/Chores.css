@@ -29,7 +29,7 @@
 .chores-faded { opacity: 0.25; cursor: default; }
 .chores-hint { border-color: var(--primary-color); animation: chores-pulse 0.9s infinite; }
 .chores-shake { animation: chores-shake 0.4s; }
-.chores-celebrate { font-size: 3rem; min-height: 3.5rem; }
+.chores-celebrate { font-size: 3rem; height: 3.5rem; line-height: 3.5rem; }
 @keyframes chores-pulse { 50% { transform: scale(1.06); } }
 @keyframes chores-shake { 25% { transform: translateX(-8px); } 75% { transform: translateX(8px); } }
 @media (prefers-reduced-motion: reduce) { .chores-hint, .chores-shake { animation: none; } }

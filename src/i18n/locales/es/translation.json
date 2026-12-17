@@ -284,7 +284,7 @@
       },
       "chores": {
         "title": "Tareas del hogar",
-        "description": "Mira las pistas y aprende las tareas de la casa."
+        "description": "Escucha la tarea y toca el dibujo correcto."
       },
       "vowels": {
         "title": "Las vocales",
@@ -385,6 +385,7 @@
       "prompt": "¿Cuál es: {{chore}}?",
       "tryAgain": "¡Inténtalo otra vez!",
       "wellDone": "¡Muy bien!",
+      "correct": "¡{{chore}}! ¡Muy bien!",
       "listen": "Escuchar otra vez"
     },
     "vowels": {
