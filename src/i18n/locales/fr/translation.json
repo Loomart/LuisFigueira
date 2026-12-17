@@ -1619,5 +1619,14 @@
       "users": "Utilisateurs",
       "games": "Jeux"
     }
+  },
+  "music": {
+    "button": "Musique de fond",
+    "title": "Musique de fond",
+    "play": "Lecture",
+    "pause": "Pause",
+    "volume": "Volume",
+    "ducked": "En pause pendant le son du jeu",
+    "waiting": "Démarre quand vous touchez la page"
   }
 }

@@ -1623,5 +1623,14 @@
       "users": "Users",
       "games": "Games"
     }
+  },
+  "music": {
+    "button": "Background music",
+    "title": "Background music",
+    "play": "Play",
+    "pause": "Pause",
+    "volume": "Volume",
+    "ducked": "Paused while the game is playing sound",
+    "waiting": "Starts when you tap the page"
   }
 }

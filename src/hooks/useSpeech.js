@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
+import { pingGameSound } from '../lib/gameAudio';
 
 const SPEECH_LANG = { es: 'es-ES', en: 'en-US', pt: 'pt-PT', fr: 'fr-FR' };
 
@@ -76,6 +77,7 @@ export default function useSpeech() {
         // Si la cortó otra frase, no cuentes el final: aún no ha terminado de hablar.
         if (!entry.replaced) onEnd?.();
       };
+      pingGameSound(0.6); // pausa ya la música de la web; mientras hable, lib/gameAudio lo detecta solo
       synth.speak(u);
       return true;
     } catch {
