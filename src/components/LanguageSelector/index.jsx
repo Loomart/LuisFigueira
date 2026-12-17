@@ -23,6 +23,7 @@ const LanguageSelector = () => {
       <button onClick={() => changeLanguage('en')} title="English">EN</button>
       <button onClick={() => changeLanguage('es')} title="Español">ES</button>
       <button onClick={() => changeLanguage('pt')} title="Português">PT</button>
+      <button onClick={() => changeLanguage('fr')} title="Français">FR</button>
     </div>
   );
 };

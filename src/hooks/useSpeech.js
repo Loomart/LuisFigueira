@@ -1,9 +1,10 @@
 import { useCallback, useEffect, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
 
-const SPEECH_LANG = { es: 'es-ES', en: 'en-US', pt: 'pt-PT' };
+const SPEECH_LANG = { es: 'es-ES', en: 'en-US', pt: 'pt-PT', fr: 'fr-FR' };
 
-// Elige la mejor voz instalada para el idioma (p. ej. pt-PT, si no pt-BR, si no cualquier pt).
+// Elige la mejor voz instalada para el idioma (p. ej. pt-PT, si no pt-BR, si no cualquier pt;
+// fr-FR, si no fr-CA/fr-BE/fr-CH).
 function pickVoice(voices, lang) {
   const norm = (l) => (l || '').replace('_', '-').toLowerCase();
   const target = norm(lang);
@@ -20,7 +21,7 @@ function pickVoice(voices, lang) {
 
 /**
  * Text-to-speech (Web Speech API) para los juegos infantiles.
- * Usa una voz del idioma actual de la página (es / en / pt).
+ * Usa una voz del idioma actual de la página (es / en / pt / fr).
  * Si el navegador no tiene voz, no hace nada: los juegos deben seguir
  * funcionando de forma visual.
  * speak(text, { onEnd }): onEnd se llama al terminar (o interrumpirse) la frase.

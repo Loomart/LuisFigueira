@@ -1,0 +1,1317 @@
+{
+  "about": "À propos",
+  "portfolio": "Portfolio",
+  "cv": {
+    "title": "CV",
+    "profile": "Développeur logiciel chez Profile (cabinet de conseil), avec des missions côté backend et frontend. Travail full‑stack en Java/JavaScript, écosystème Spring (Boot, Data, Cloud, Batch, Web, Security), CI/CD et déploiements Kubernetes, au sein d'équipes agiles Scrum.",
+    "experienceTitle": "Expérience professionnelle",
+    "items": [
+      {
+        "role": "Développeur Full Stack",
+        "company": "Profile (Conseil)",
+        "period": "2022 - Aujourd'hui",
+        "description": "Conseil technologique sur des projets backend et frontend. Conception et développement d'API, d'interfaces et d'intégrations d'entreprise, intégration continue et déploiements Kubernetes, avec des équipes agiles pluridisciplinaires.",
+        "highlights": [
+          "Mise en place de flux de messagerie asynchrone avec ActiveMQ (broker AMQ) et Java JMS : files, topics et livraison fiable des messages entre services.",
+          "Conception de routes d'intégration d'entreprise avec Apache Camel (routage, transformation et orchestration entre systèmes).",
+          "Développement de microservices et d'API REST basés sur Spring, ainsi que d'interfaces React qui les consomment.",
+          "Gestion du code source et des pull requests dans Bitbucket, avec des pipelines CI/CD Jenkins et des déploiements Kubernetes.",
+          "Supervision des services avec Grafana et travail en équipes Scrum avec Jira et Confluence."
+        ],
+        "technologies": [
+          "Java",
+          "Spring Boot",
+          "Spring Data",
+          "Spring Cloud",
+          "Spring Batch",
+          "Spring Security",
+          "Spring Web",
+          "Microservices",
+          "API REST",
+          "Apache Camel",
+          "Enterprise Integration Patterns",
+          "ActiveMQ",
+          "Java JMS",
+          "JavaScript",
+          "React",
+          "Node.js",
+          "Express.js",
+          "HTML5",
+          "CSS3",
+          "Design responsive",
+          "SQL",
+          "DB2",
+          "Git",
+          "Bitbucket",
+          "Jenkins",
+          "CI/CD",
+          "Maven",
+          "Gradle",
+          "Kubernetes",
+          "Grafana",
+          "Jira",
+          "Confluence",
+          "Agile/Scrum"
+        ]
+      },
+      {
+        "role": "Ingénieur logiciel",
+        "company": "Mercury-TFS",
+        "period": "2017 - 2022",
+        "description": "Développement full‑stack de solutions d'entreprise en équipes agiles, avec un fort accent sur la qualité du code, l'automatisation et l'intégration fiable des systèmes.",
+        "highlights": [
+          "Développement de microservices Spring Boot et Spring Cloud échangeant des messages via IBM MQ.",
+          "Pratique du développement piloté par les tests pour garder un code métier critique fiable et facile à faire évoluer.",
+          "Automatisation des builds et des livraisons avec des pipelines Jenkins et des conteneurs Docker.",
+          "Participation aux cérémonies Scrum, aux revues de code et aux décisions techniques."
+        ],
+        "technologies": [
+          "Java",
+          "Spring Boot",
+          "Spring Cloud",
+          "Microservices",
+          "IBM MQ",
+          "TDD",
+          "Docker",
+          "Jenkins",
+          "CI/CD",
+          "Agile/Scrum"
+        ]
+      },
+      {
+        "role": "Développeur logiciel",
+        "company": "Triskell Software",
+        "period": "2014 - 2017",
+        "description": "Maintenance et évolution d'une application de gestion de portefeuille de projets (PPM) pour les entreprises, alliant back-end Java et interface riche ExtJS.",
+        "highlights": [
+          "Livraison de nouvelles fonctionnalités et d'améliorations sur un produit PPM commercial utilisé par des entreprises clientes.",
+          "Analyse des causes racines et correction d'anomalies sur les couches back-end, base de données et interface.",
+          "Rédaction d'analyses techniques pour estimer et cadrer les demandes d'évolution."
+        ],
+        "technologies": [
+          "Java",
+          "Spring Boot",
+          "ExtJS",
+          "SQL"
+        ]
+      },
+      {
+        "role": "Développeur logiciel",
+        "company": "Artemis International Solutions Corporation",
+        "period": "2013 - 2014",
+        "description": "Arrivée dans l'entreprise grâce au programme européen de mobilité Leonardo da Vinci, pour le développement et le support de logiciels d'entreprise.",
+        "highlights": [
+          "Développement de fonctionnalités et correction d'anomalies dans les produits logiciels de l'entreprise.",
+          "Première expérience professionnelle dans une équipe de développement internationale et multiculturelle."
+        ]
+      },
+      {
+        "role": "Stagiaire",
+        "company": "Seimas (Parlement de Lituanie)",
+        "period": "2010",
+        "description": "Stage au service informatique du Parlement lituanien, en appui aux systèmes d'information et à l'infrastructure réseau de l'institution.",
+        "highlights": [
+          "Administration et support des systèmes d'information internes.",
+          "Surveillance de l'état du réseau et aide à la résolution d'incidents."
+        ]
+      },
+      {
+        "role": "Technicien informatique niveau 3",
+        "company": "FJL Figueira, Unipessoal Lda.",
+        "period": "2004 - 2005",
+        "description": "Premier poste en informatique : support aux utilisateurs, maintenance matérielle et logicielle, et développement d'applications de bureau.",
+        "highlights": [
+          "Support de premier et deuxième niveau aux clients, diagnostic et réparation de problèmes matériels et logiciels.",
+          "Développement de petites applications Windows avec Visual Studio en Visual Basic et C#."
+        ],
+        "technologies": [
+          "Visual Basic",
+          "C#",
+          "Visual Studio"
+        ]
+      }
+    ],
+    "educationTitle": "Formation",
+    "education": [
+      {
+        "title": "Master en développement d'applications mobiles",
+        "school": "Master D, Madrid",
+        "period": "2018 - 2019",
+        "description": ""
+      },
+      {
+        "title": "Licence en informatique",
+        "school": "Universidade Portucalense Infante D. Henrique, Porto",
+        "period": "2008 - 2013",
+        "description": "Spécialisation en algorithmique, langages de programmation, structures de données et IA."
+      },
+      {
+        "title": "Technicien informatique niveau 3",
+        "school": "Escola Profissional de Chaves",
+        "period": "2000 - 2003",
+        "description": "Projets de programmation et maintenance informatique (matériel/logiciel)."
+      }
+    ],
+    "languagesTitle": "Langues",
+    "languages": [
+      {
+        "language": "Portugais",
+        "level": "Langue maternelle"
+      },
+      {
+        "language": "Espagnol",
+        "level": "C1"
+      },
+      {
+        "language": "Anglais",
+        "level": "C1"
+      },
+      {
+        "language": "Français",
+        "level": "B1"
+      }
+    ],
+    "skillsTitle": "Compétences techniques",
+    "skillsLabels": {
+      "languages": "Langages",
+      "frameworks": "Frameworks",
+      "tools": "Outils",
+      "os": "Systèmes d'exploitation",
+      "other": "Autres"
+    },
+    "skills": {
+      "languages": [
+        "Java",
+        "PHP",
+        "SQL",
+        "MySQL",
+        "VB.NET (notions)",
+        "Pascal",
+        "Lua",
+        "Bash",
+        "Zsh",
+        "Shell",
+        "Batch",
+        "JCL",
+        "JavaScript",
+        "CSS",
+        "JSON",
+        "XML"
+      ],
+      "frameworks": [
+        "ExtJS",
+        "Hibernate",
+        "Spring Boot",
+        "Spring Data",
+        "Spring Integration",
+        "StencilJS"
+      ],
+      "tools": [
+        "Maven",
+        "Tomcat",
+        "Git",
+        "Docker",
+        "UML",
+        "Gradle"
+      ],
+      "os": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "other": [
+        "Agile (Scrum et Kanban)",
+        "REST",
+        "CI/CD avec Jenkins",
+        "Microservices",
+        "Tests unitaires",
+        "Intégration continue"
+      ]
+    }
+  },
+  "certifications": {
+    "title": "Certifications",
+    "view": "Voir",
+    "gallery": {
+      "docker4beginners": "Docker pour débutants",
+      "gitComplete": "Git complet",
+      "devOpsCICD": "DevOps CI/CD",
+      "drawCuteCartoons": "Dessiner des personnages mignons",
+      "jiraWorkflows": "Workflows Jira",
+      "jenkinsMaster": "Maîtriser Jenkins",
+      "mavenGuru": "Expert Maven",
+      "LinuxBashShellScripting": "Scripts Bash sous Linux",
+      "ScrumAndKanban": "Scrum et Kanban",
+      "accountManagement": "Gestion de comptes",
+      "theoryBehindProgramming": "La théorie derrière la programmation"
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Vous avez un projet en tête ou envie d'échanger ? Contactez-moi !",
+    "name": "Nom",
+    "namePlaceholder": "Votre nom",
+    "email": "E-mail",
+    "emailPlaceholder": "votreemail@exemple.com",
+    "message": "Message",
+    "messagePlaceholder": "Écrivez votre message ici...",
+    "send": "Envoyer le message",
+    "sentMessage": "Merci pour votre message ! Je vous répondrai dès que possible.",
+    "maintenance": "Le formulaire est temporairement en maintenance. Merci d'utiliser les liens de contact.",
+    "location": "Madrid, Espagne (télétravail possible)",
+    "spamDetected": "Protection anti-spam déclenchée.",
+    "rateLimitWait": "Veuillez patienter {{seconds}} s avant de renvoyer.",
+    "rateLimitDailyMax": "Vous avez atteint la limite d'envois quotidienne."
+  },
+  "games": {
+    "title": "Jeux",
+    "subtitle": "Des jeux amusants pour les petits apprentis !",
+    "close": "Fermer",
+    "loading": "Chargement…",
+    "comingSoon": "Bientôt disponible !",
+    "categories": {
+      "learn": {
+        "title": "Apprendre",
+        "description": "Nombres, lettres, couleurs et formes."
+      },
+      "discover": {
+        "title": "Découvrir",
+        "description": "Écoute, regarde et trouve les choses de tous les jours."
+      },
+      "adventure": {
+        "title": "Aventure",
+        "description": "Cours, saute et explore de grands mondes."
+      },
+      "arcade": {
+        "title": "Jeux rapides",
+        "description": "Des petits jeux pour jouer seul ou avec un ami."
+      }
+    },
+    "count_one": "{{count}} jeu",
+    "count_other": "{{count}} jeux",
+    "play": "Jouer",
+    "items": {
+      "ticTacToe": {
+        "title": "Morpion",
+        "description": "Deux joueurs jouent chacun leur tour. Aligne trois symboles !"
+      },
+      "shapeSorter": {
+        "title": "Trieur de formes",
+        "description": "Fais glisser ou touche chaque forme colorée pour la mettre à sa place."
+      },
+      "numbers": {
+        "title": "Compter",
+        "description": "Compte les objets et apprends les nombres de 0 à 10."
+      },
+      "chores": {
+        "title": "Tâches ménagères",
+        "description": "Écoute la tâche et touche l'image qui correspond."
+      },
+      "vowels": {
+        "title": "Voyelles",
+        "description": "Écoute et trouve par quelle voyelle commence chaque image : A, E, I, O, U."
+      },
+      "colors": {
+        "title": "Couleurs",
+        "description": "Écoute la couleur et touche l'image qui correspond."
+      },
+      "animalSounds": {
+        "title": "Cris des animaux",
+        "description": "Écoute le cri et touche l'animal qui le fait."
+      },
+      "schoolThings": {
+        "title": "Objets de l'école",
+        "description": "Écoute le nom et touche l'objet de l'école."
+      },
+      "oddOneOut": {
+        "title": "L'intrus",
+        "description": "Une des images n'est pas comme les autres. Sauras-tu la trouver ?"
+      },
+      "alphabet": {
+        "title": "ABC",
+        "description": "Écoute la lettre et touche-la. A, B, C… avec des images !"
+      },
+      "drawNumbers": {
+        "title": "Dessiner chiffres et voyelles",
+        "description": "Repasse sur les chiffres et les voyelles en pointillés avec ton doigt ou la souris."
+      },
+      "whatIsIt": {
+        "title": "Qu'est-ce que c'est ?",
+        "description": "Regarde l'image, attends le compte à rebours et vérifie la réponse avec un adulte."
+      },
+      "polarGangsters": {
+        "title": "Polar Gangsters",
+        "description": "Fais glisser ton pingouin pour attraper les pièces et éviter les scies !"
+      },
+      "polarGangstersAdventure": {
+        "title": "Polar Gangsters : l'aventure",
+        "description": "Cours et saute sur la glace ! Écrase les ours, évite les scies et les boulets, trouve la clé et ouvre le coffre."
+      },
+      "scoutBoy": {
+        "title": "Scout Boy",
+        "description": "Cours et saute dans le camp en ramassant des étoiles !"
+      }
+    },
+    "ticTacToe": {
+      "win": "Bravo !",
+      "lose": "Bien essayé !",
+      "draw": "Égalité !",
+      "restart": "Rejouer",
+      "cell": "Case {{n}} : {{value}}",
+      "empty": "vide",
+      "twoPlayers": "Deux joueurs",
+      "vsComputer": "Jouer contre l'ordinateur",
+      "mode": "Mode de jeu"
+    },
+    "shapeSorter": {
+      "hint": "Fais glisser chaque forme sur le contour qui lui correspond.",
+      "playAgain": "Rejouer",
+      "shapes": {
+        "circle": "Cercle",
+        "square": "Carré",
+        "triangle": "Triangle",
+        "star": "Étoile",
+        "hexagon": "Hexagone",
+        "pentagon": "Pentagone",
+        "diamond": "Losange",
+        "octagon": "Octogone",
+        "cross": "Croix",
+        "heart": "Cœur",
+        "oval": "Ovale",
+        "trapezoid": "Trapèze"
+      },
+      "tryAgain": "Essaie encore !",
+      "wellDone": "Bravo !",
+      "listen": "Réécouter",
+      "progress": "{{placed}} formes sur {{total}}",
+      "slot": "Place vide",
+      "named": "{{shape}} !"
+    },
+    "numbers": {
+      "question": "Combien y en a-t-il ?",
+      "progress": "Question {{round}} sur {{total}}",
+      "itemsLabel": "{{count}} objets",
+      "playAgain": "Rejouer",
+      "words": {
+        "0": "zéro",
+        "1": "un",
+        "2": "deux",
+        "3": "trois",
+        "4": "quatre",
+        "5": "cinq",
+        "6": "six",
+        "7": "sept",
+        "8": "huit",
+        "9": "neuf",
+        "10": "dix"
+      },
+      "listen": "Réécouter",
+      "tryAgain": "Essaie encore !",
+      "wellDone": "Bravo !"
+    },
+    "chores": {
+      "progress": "Question {{round}} sur {{total}}",
+      "playAgain": "Rejouer",
+      "names": {
+        "washDishes": "Faire la vaisselle",
+        "sweep": "Balayer le sol",
+        "laundry": "Faire la lessive",
+        "makeBed": "Faire le lit",
+        "trash": "Sortir la poubelle",
+        "vacuum": "Passer l'aspirateur",
+        "cook": "Préparer le dîner",
+        "water": "Arroser les plantes",
+        "dust": "Faire la poussière",
+        "setTable": "Mettre la table",
+        "mop": "Laver le sol",
+        "toys": "Ranger les jouets"
+      },
+      "prompt": "Où est : {{chore}} ?",
+      "tryAgain": "Essaie encore !",
+      "wellDone": "Bravo !",
+      "correct": "{{chore}} ! Bravo !",
+      "listen": "Réécouter"
+    },
+    "vowels": {
+      "question": "Par quelle lettre commence {{word}} ?",
+      "correct": "{{vowel}} comme {{word}}",
+      "progress": "Question {{round}} sur {{total}}",
+      "playAgain": "Rejouer",
+      "listen": "Réécouter",
+      "tryAgain": "Essaie encore !",
+      "wellDone": "Bravo !",
+      "items": [
+        {
+          "emoji": "✈️",
+          "word": "avion"
+        },
+        {
+          "emoji": "🐝",
+          "word": "abeille"
+        },
+        {
+          "emoji": "🍍",
+          "word": "ananas"
+        },
+        {
+          "emoji": "🌳",
+          "word": "arbre"
+        },
+        {
+          "emoji": "🕷️",
+          "word": "araignée"
+        },
+        {
+          "emoji": "⚓",
+          "word": "ancre"
+        },
+        {
+          "emoji": "🐘",
+          "word": "éléphant"
+        },
+        {
+          "emoji": "⭐",
+          "word": "étoile"
+        },
+        {
+          "emoji": "🐌",
+          "word": "escargot"
+        },
+        {
+          "emoji": "🏫",
+          "word": "école"
+        },
+        {
+          "emoji": "🐿️",
+          "word": "écureuil"
+        },
+        {
+          "emoji": "✉️",
+          "word": "enveloppe"
+        },
+        {
+          "emoji": "🏝️",
+          "word": "île"
+        },
+        {
+          "emoji": "🦎",
+          "word": "iguane"
+        },
+        {
+          "emoji": "🐛",
+          "word": "insecte"
+        },
+        {
+          "emoji": "🖼️",
+          "word": "image"
+        },
+        {
+          "emoji": "🧑‍⚕️",
+          "word": "infirmier"
+        },
+        {
+          "emoji": "🍊",
+          "word": "orange"
+        },
+        {
+          "emoji": "🐻",
+          "word": "ours"
+        },
+        {
+          "emoji": "🐦",
+          "word": "oiseau"
+        },
+        {
+          "emoji": "🧅",
+          "word": "oignon"
+        },
+        {
+          "emoji": "🫒",
+          "word": "olive"
+        },
+        {
+          "emoji": "👂",
+          "word": "oreille"
+        },
+        {
+          "emoji": "🛸",
+          "word": "ovni"
+        },
+        {
+          "emoji": "🏭",
+          "word": "usine"
+        },
+        {
+          "emoji": "🥋",
+          "word": "uniforme"
+        },
+        {
+          "emoji": "🌌",
+          "word": "univers"
+        },
+        {
+          "emoji": "🎸",
+          "word": "ukulélé"
+        },
+        {
+          "emoji": "🍴",
+          "word": "ustensiles"
+        }
+      ]
+    },
+    "colors": {
+      "prompt": "Trouve quelque chose de {{color}} !",
+      "correct": "Oui, c'est {{color}}, comme {{item}} !",
+      "tryAgain": "Ça, c'est {{color}}. Essaie encore !",
+      "wellDone": "Bravo !",
+      "progress": "Question {{round}} sur {{total}}",
+      "playAgain": "Rejouer",
+      "listen": "Réécouter",
+      "names": {
+        "red": "rouge",
+        "blue": "bleu",
+        "yellow": "jaune",
+        "green": "vert",
+        "orange": "orange",
+        "purple": "violet",
+        "pink": "rose",
+        "brown": "marron",
+        "black": "noir",
+        "white": "blanc"
+      },
+      "items": {
+        "apple": "la pomme",
+        "strawberry": "la fraise",
+        "fireTruck": "le camion de pompiers",
+        "ladybug": "la coccinelle",
+        "whale": "la baleine",
+        "blueberries": "les myrtilles",
+        "drop": "la goutte d'eau",
+        "cap": "la casquette",
+        "banana": "la banane",
+        "chick": "le poussin",
+        "sunflower": "le tournesol",
+        "lemon": "le citron",
+        "frog": "la grenouille",
+        "broccoli": "le brocoli",
+        "cactus": "le cactus",
+        "clover": "le trèfle",
+        "orange": "l'orange",
+        "carrot": "la carotte",
+        "pumpkin": "la citrouille",
+        "fox": "le renard",
+        "grapes": "le raisin",
+        "eggplant": "l'aubergine",
+        "crystalBall": "la boule de cristal",
+        "purpleHeart": "le cœur",
+        "pig": "le cochon",
+        "blossom": "la fleur",
+        "flamingo": "le flamant rose",
+        "ribbon": "le nœud",
+        "bear": "l'ours",
+        "chocolate": "le chocolat",
+        "chestnut": "la châtaigne",
+        "log": "la bûche",
+        "topHat": "le chapeau haut-de-forme",
+        "eightBall": "la boule",
+        "blackHeart": "le cœur",
+        "blackCat": "le chat",
+        "cloud": "le nuage",
+        "snowman": "le bonhomme de neige",
+        "sheep": "le mouton",
+        "egg": "l'œuf"
+      }
+    },
+    "animalSounds": {
+      "prompt": "Qui fait {{sound}} ?",
+      "correct": "Oui ! {{animal}} fait {{sound}} !",
+      "tryAgain": "{{animal}} fait {{sound}}. Essaie encore !",
+      "wellDone": "Bravo !",
+      "progress": "Question {{round}} sur {{total}}",
+      "playAgain": "Rejouer",
+      "listen": "Réécouter",
+      "names": {
+        "cow": "La vache",
+        "dog": "Le chien",
+        "cat": "Le chat",
+        "duck": "Le canard",
+        "pig": "Le cochon",
+        "sheep": "Le mouton",
+        "rooster": "Le coq",
+        "chick": "Le poussin",
+        "frog": "La grenouille",
+        "lion": "Le lion"
+      },
+      "sounds": {
+        "cow": "meuh",
+        "dog": "ouaf ouaf",
+        "cat": "miaou",
+        "duck": "coin-coin",
+        "pig": "groin groin",
+        "sheep": "bêê",
+        "rooster": "cocorico",
+        "chick": "piou piou",
+        "frog": "croâ croâ",
+        "lion": "grrr"
+      }
+    },
+    "schoolThings": {
+      "prompt": "Trouve {{item}} !",
+      "correct": "Oui ! C'est {{item}}. {{use}}",
+      "tryAgain": "Ça, c'est {{item}}. Essaie encore !",
+      "wellDone": "Bravo !",
+      "progress": "Question {{round}} sur {{total}}",
+      "playAgain": "Rejouer",
+      "listen": "Réécouter",
+      "names": {
+        "backpack": "le cartable",
+        "pencil": "le crayon",
+        "book": "le livre",
+        "scissors": "les ciseaux",
+        "crayon": "le crayon de couleur",
+        "ruler": "la règle",
+        "paintbrush": "le pinceau",
+        "notebook": "le cahier",
+        "schoolBus": "le bus scolaire",
+        "abacus": "le boulier",
+        "bell": "la cloche",
+        "globe": "le globe"
+      },
+      "uses": {
+        "backpack": "On y met nos affaires.",
+        "pencil": "On écrit avec.",
+        "book": "On y lit des histoires.",
+        "scissors": "On découpe le papier avec.",
+        "crayon": "On colorie avec.",
+        "ruler": "On trace des lignes droites avec.",
+        "paintbrush": "On peint avec.",
+        "notebook": "On y écrit et on y dessine.",
+        "schoolBus": "Il nous emmène à l'école.",
+        "abacus": "On compte avec.",
+        "bell": "Elle sonne à la récré.",
+        "globe": "Il montre le monde entier."
+      }
+    },
+    "oddOneOut": {
+      "prompt": "Lequel n'est pas comme les autres ?",
+      "correct": "Oui ! {{item}}, ce n'est pas {{group}}.",
+      "tryAgain": "{{item}}, c'est {{group}}. Essaie encore !",
+      "wellDone": "Bravo !",
+      "progress": "Question {{round}} sur {{total}}",
+      "playAgain": "Rejouer",
+      "listen": "Réécouter",
+      "groups": {
+        "fruits": "un fruit",
+        "animals": "un animal",
+        "vehicles": "un véhicule",
+        "toys": "un jouet",
+        "clothes": "un vêtement"
+      },
+      "names": {
+        "apple": "la pomme",
+        "banana": "la banane",
+        "watermelon": "la pastèque",
+        "strawberry": "la fraise",
+        "pear": "la poire",
+        "orange": "l'orange",
+        "dog": "le chien",
+        "cat": "le chat",
+        "cow": "la vache",
+        "pig": "le cochon",
+        "rabbit": "le lapin",
+        "frog": "la grenouille",
+        "car": "la voiture",
+        "bus": "le bus",
+        "bike": "le vélo",
+        "train": "le train",
+        "plane": "l'avion",
+        "boat": "le bateau",
+        "teddy": "l'ours en peluche",
+        "ball": "le ballon",
+        "kite": "le cerf-volant",
+        "balloon": "le ballon de baudruche",
+        "robot": "le robot",
+        "puzzle": "le puzzle",
+        "shirt": "le tee-shirt",
+        "coat": "le manteau",
+        "sock": "la chaussette",
+        "shoe": "la chaussure",
+        "cap": "la casquette",
+        "dress": "la robe"
+      }
+    },
+    "alphabet": {
+      "prompt": "Où est la lettre {{name}} ?",
+      "bubble": "Quelle lettre ? Écoute !",
+      "correct": "Oui ! {{name}} comme {{word}} !",
+      "tryAgain": "Ça, c'est {{name}}. Où est {{target}} ?",
+      "wellDone": "Bravo ! Tu connais tes lettres !",
+      "progress": "Question {{round}} sur {{total}}",
+      "playAgain": "Rejouer",
+      "listen": "Réécouter",
+      "letters": [
+        {
+          "letter": "A",
+          "name": "a",
+          "word": "avion",
+          "emoji": "✈️"
+        },
+        {
+          "letter": "B",
+          "name": "bé",
+          "word": "ballon",
+          "emoji": "⚽"
+        },
+        {
+          "letter": "C",
+          "name": "cé",
+          "word": "chat",
+          "emoji": "🐱"
+        },
+        {
+          "letter": "D",
+          "name": "dé",
+          "word": "dauphin",
+          "emoji": "🐬"
+        },
+        {
+          "letter": "E",
+          "name": "e",
+          "word": "éléphant",
+          "emoji": "🐘"
+        },
+        {
+          "letter": "F",
+          "name": "effe",
+          "word": "fraise",
+          "emoji": "🍓"
+        },
+        {
+          "letter": "G",
+          "name": "gé",
+          "word": "girafe",
+          "emoji": "🦒"
+        },
+        {
+          "letter": "H",
+          "name": "ache",
+          "word": "hibou",
+          "emoji": "🦉"
+        },
+        {
+          "letter": "I",
+          "name": "i",
+          "word": "île",
+          "emoji": "🏝️"
+        },
+        {
+          "letter": "J",
+          "name": "ji",
+          "word": "jus",
+          "emoji": "🧃"
+        },
+        {
+          "letter": "K",
+          "name": "ka",
+          "word": "kiwi",
+          "emoji": "🥝"
+        },
+        {
+          "letter": "L",
+          "name": "elle",
+          "word": "lion",
+          "emoji": "🦁"
+        },
+        {
+          "letter": "M",
+          "name": "emme",
+          "word": "maison",
+          "emoji": "🏠"
+        },
+        {
+          "letter": "N",
+          "name": "enne",
+          "word": "nez",
+          "emoji": "👃"
+        },
+        {
+          "letter": "O",
+          "name": "o",
+          "word": "orange",
+          "emoji": "🍊"
+        },
+        {
+          "letter": "P",
+          "name": "pé",
+          "word": "poisson",
+          "emoji": "🐟"
+        },
+        {
+          "letter": "Q",
+          "name": "ku",
+          "word": "quatre",
+          "emoji": "4️⃣"
+        },
+        {
+          "letter": "R",
+          "name": "erre",
+          "word": "renard",
+          "emoji": "🦊"
+        },
+        {
+          "letter": "S",
+          "name": "esse",
+          "word": "soleil",
+          "emoji": "☀️"
+        },
+        {
+          "letter": "T",
+          "name": "té",
+          "word": "tortue",
+          "emoji": "🐢"
+        },
+        {
+          "letter": "U",
+          "name": "u",
+          "word": "usine",
+          "emoji": "🏭"
+        },
+        {
+          "letter": "V",
+          "name": "vé",
+          "word": "vache",
+          "emoji": "🐮"
+        },
+        {
+          "letter": "W",
+          "name": "double vé",
+          "word": "wagon",
+          "emoji": "🚃"
+        },
+        {
+          "letter": "X",
+          "name": "ixe",
+          "word": "xylophone",
+          "emoji": "🎶"
+        },
+        {
+          "letter": "Y",
+          "name": "i grec",
+          "word": "yoyo",
+          "emoji": "🪀"
+        },
+        {
+          "letter": "Z",
+          "name": "zède",
+          "word": "zèbre",
+          "emoji": "🦓"
+        }
+      ]
+    },
+    "drawNumbers": {
+      "prompt": "Dessine le chiffre {{number}}",
+      "listen": "Réécouter",
+      "canvas": "Zone de dessin du chiffre {{number}}",
+      "colors": "Couleurs",
+      "clear": "Effacer",
+      "check": "Fini",
+      "tryAgain": "Essaie encore ! Suis les points.",
+      "tryAgainMessy": "Oups ! Reste sur le chemin. On recommence.",
+      "wellDone": "Bravo !",
+      "playAgain": "Rejouer",
+      "promptVowel": "Dessine la voyelle {{letter}}",
+      "canvasVowel": "Zone de dessin de la voyelle {{letter}}",
+      "mode": "Mode de jeu",
+      "modes": {
+        "numbers": "Chiffres",
+        "vowels": "Voyelles"
+      }
+    },
+    "whatIsIt": {
+      "pick": "Choisis une catégorie",
+      "progress": "{{n}} sur {{total}}",
+      "finished": "Bravo !",
+      "playAgain": "Rejouer",
+      "menu": "Menu",
+      "next": "Suivant",
+      "listen": "Écouter",
+      "secondsLeft": "{{count}} secondes",
+      "categories": {
+        "animals": "Animaux",
+        "shapes": "Formes",
+        "colors": "Couleurs",
+        "vehicles": "Véhicules",
+        "places": "Lieux",
+        "fruits": "Fruits",
+        "mix": "Mélange"
+      },
+      "questions": {
+        "animals": "Quel est cet animal ?",
+        "shapes": "Quelle est cette forme ?",
+        "colors": "Quelle est cette couleur ?",
+        "vehicles": "Quel est ce véhicule ?",
+        "places": "Quel est cet endroit ?",
+        "fruits": "Quel est ce fruit ?"
+      },
+      "items": {
+        "animals": {
+          "dog": "chien",
+          "cat": "chat",
+          "cow": "vache",
+          "pig": "cochon",
+          "frog": "grenouille",
+          "lion": "lion",
+          "elephant": "éléphant",
+          "monkey": "singe",
+          "horse": "cheval",
+          "chicken": "poule"
+        },
+        "shapes": {
+          "circle": "cercle",
+          "square": "carré",
+          "triangle": "triangle",
+          "rectangle": "rectangle",
+          "star": "étoile",
+          "heart": "cœur",
+          "diamond": "losange",
+          "oval": "ovale",
+          "hexagon": "hexagone",
+          "pentagon": "pentagone"
+        },
+        "colors": {
+          "red": "rouge",
+          "blue": "bleu",
+          "yellow": "jaune",
+          "green": "vert",
+          "orange": "orange",
+          "purple": "violet",
+          "pink": "rose",
+          "brown": "marron",
+          "black": "noir",
+          "white": "blanc"
+        },
+        "vehicles": {
+          "car": "voiture",
+          "bus": "bus",
+          "bicycle": "vélo",
+          "motorcycle": "moto",
+          "train": "train",
+          "plane": "avion",
+          "helicopter": "hélicoptère",
+          "ship": "bateau",
+          "firetruck": "camion de pompiers",
+          "ambulance": "ambulance"
+        },
+        "places": {
+          "school": "école",
+          "park": "parc",
+          "beach": "plage",
+          "hospital": "hôpital",
+          "supermarket": "supermarché",
+          "library": "bibliothèque",
+          "pool": "piscine",
+          "zoo": "zoo",
+          "cinema": "cinéma",
+          "bakery": "boulangerie"
+        },
+        "fruits": {
+          "apple": "pomme",
+          "banana": "banane",
+          "grapes": "raisin",
+          "strawberry": "fraise",
+          "orange": "orange",
+          "watermelon": "pastèque",
+          "pear": "poire",
+          "cherry": "cerise",
+          "pineapple": "ananas",
+          "kiwi": "kiwi"
+        }
+      },
+      "skip": "Passer l'attente"
+    },
+    "polarGangsters": {
+      "pick": "Choisis ton pingouin",
+      "hint": "Touche une voie ou utilise les flèches pour bouger. Attrape les pièces, évite les scies !",
+      "win": "Tu as gagné !",
+      "lose": "Bien essayé !",
+      "again": "Rejouer",
+      "left": "Aller à gauche",
+      "right": "Aller à droite",
+      "lane": "Voie {{n}}",
+      "lives_one": "{{count}} vie restante",
+      "lives_other": "{{count}} vies restantes",
+      "heroes": {
+        "p1": "Rookie",
+        "p2": "Wacko Afro",
+        "p3": "Mr. Maviosso",
+        "p4": "Stryker Fist",
+        "p5": "Genius Lee",
+        "p6": "Lady Beachy"
+      }
+    },
+    "polarGangstersAdventure": {
+      "pick": "Choisis ton pingouin",
+      "controls": "Flèches ou A/D pour bouger, Espace ou W pour sauter. Écrase les ours, évite les scies et les boulets, prends la clé et ouvre le coffre !",
+      "level": "Niveau {{n}}",
+      "needKey": "Trouve d'abord la clé !",
+      "orbShield": "Bouclier !",
+      "orbHeal": "+1 vie !",
+      "orbDouble": "Double saut !",
+      "win": "Tu as fini tous les niveaux !",
+      "lose": "Partie terminée",
+      "again": "Rejouer",
+      "timeUp": "Temps écoulé !",
+      "rotate": "Tourne ton téléphone à l'horizontale pour jouer",
+      "boss": "Boss final !",
+      "settings": "Réglages",
+      "music": "Musique",
+      "effects": "Effets",
+      "timePerLevel": "Temps par niveau",
+      "timeHint": "Les niveaux longs et le boss ont automatiquement plus de temps.",
+      "done": "OK",
+      "seconds": "s",
+      "boss1": "Boss !",
+      "resume": "Continuer la partie",
+      "credits": "Crédits",
+      "creditsDesign": "Conception et code du jeu",
+      "creditsArt": "Personnages et graphismes",
+      "creditsSound": "Musique et effets",
+      "creditsSynth": "Synthétisés en direct dans ton navigateur",
+      "creditsThanks": "Fait avec amour dans la neige. Merci d'avoir joué !"
+    },
+    "scoutBoy": {
+      "play": "Jouer",
+      "controls": "Flèches ou A/D : bouger (Maj : marcher lentement). Espace/W : sauter (appui court = petit saut, appui long = grand saut). Haut/Bas : échelles. J/X : attaquer. Bas en courant : glissade.",
+      "rotate": "Tourne ton téléphone à l'horizontale pour jouer",
+      "controlsTouch": "Joystick gauche : bouger (haut/bas sur les échelles ; bas en courant : glissade). Boutons : poing = attaquer, flèche = sauter.",
+      "needKey": "Il te faut la clé",
+      "gotKey": "Clé trouvée ! Va jusqu'au coffre",
+      "win": "Niveau terminé !",
+      "again": "Rejouer",
+      "next": "Niveau suivant",
+      "scroll": "Trois chiffres ferment cette porte.\n\nLe premier : les crânes qui sourient sans lèvres.\nLe deuxième : les os que personne n'a ramassés.\nLe troisième : les tonneaux où personne ne boit.\n\nCompte bien ce que le chemin laisse derrière lui.",
+      "scrollClose": "Entrée / touche pour fermer",
+      "lockTitle": "Cadenas à trois chiffres",
+      "open": "Ouvrir",
+      "locked": "La porte ne bouge pas…",
+      "unlocked": "Clic !",
+      "doorOpened": "La porte s'ouvre !",
+      "lifeGot": "Vie en plus !",
+      "lifeFull": "Tu as déjà 99 vies ! +5 pièces",
+      "settings": "Réglages",
+      "music": "Musique",
+      "effects": "Effets",
+      "done": "OK",
+      "resume": "Continuer la partie",
+      "newGame": "Nouvelle partie",
+      "timeUp": "Temps écoulé !",
+      "checkpoint": "Point de contrôle",
+      "gameOver": "Partie terminée !",
+      "retry": "Réessayer",
+      "menuBtn": "Menu",
+      "livesLabel": "Vies",
+      "bossDown": "Boss vaincu ! Trouve le coffre"
+    }
+  },
+  "projects": {
+    "defragg": {
+      "description": "Jeu vidéo éducatif sur la cybersécurité, conçu comme un jeu de tir à la première personne sous Unity. Le joueur contrôle un personnage symbolique (un ordinateur) qui élimine les menaces numériques en tirant des paquets d'antivirus."
+    },
+    "gxupsite": {
+      "description": "Site officiel du club d'échecs universitaire, créé pour partager activités, résultats et événements. Design responsive axé sur l'accessibilité et la clarté."
+    },
+    "gxupvr": {
+      "description": "Projet Unity simulant une salle d'échecs 3D interactive. Pensé comme un complément visuel et ludique à l'environnement physique du club."
+    },
+    "nccsocgest": {
+      "description": "Logiciel de gestion interne créé pour un club de natation, avec des fonctions d'inscription, de suivi et de contrôle des adhérents. Développé en Visual Basic."
+    }
+  },
+  "consent": {
+    "title": "Consentement aux cookies",
+    "message": "Nous utilisons des cookies techniques et de préférences pour mémoriser la langue et le thème. Nous n'utilisons pas de cookies de suivi ni publicitaires.",
+    "onlyNecessary": "Accepter uniquement les nécessaires",
+    "acceptAll": "Tout accepter"
+  },
+  "hero": {
+    "eyebrow": "Bonjour, je suis",
+    "role": "Développeur Full Stack",
+    "tagline": "Je conçois des logiciels robustes et évolutifs : des microservices Spring et pipelines Kubernetes jusqu'aux interfaces React soignées.",
+    "ctaCv": "Voir mon CV",
+    "ctaContact": "Me contacter"
+  },
+  "home": {
+    "statYears": "Années d'expérience",
+    "statCerts": "Certifications",
+    "statLangs": "Langues parlées",
+    "statProjects": "Projets phares",
+    "stackTitle": "Stack principale",
+    "stackSub": "Les outils que j'utilise au quotidien",
+    "experienceTitle": "Parcours en bref",
+    "experienceSub": "Dix ans à livrer des logiciels d'entreprise",
+    "projectsTitle": "Sélection de projets",
+    "projectsSub": "Projets perso, jeux et outils",
+    "viewCv": "CV complet",
+    "viewPortfolio": "Tous les projets"
+  },
+  "nav": {
+    "menu": "Menu"
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "text": "La page que vous cherchez n'existe pas ou a été déplacée.",
+    "home": "Retour à l'accueil"
+  },
+  "admin": {
+    "login": {
+      "title": "Connexion",
+      "registerTitle": "Créer un compte",
+      "submit": "Se connecter",
+      "register": "S'inscrire",
+      "processing": "Traitement…",
+      "email": "Adresse e-mail",
+      "password": "Mot de passe",
+      "noAccount": "Pas de compte ? Inscrivez-vous ici",
+      "haveAccount": "Déjà inscrit ? Connectez-vous",
+      "signupDisabled": "Les inscriptions sont désactivées.",
+      "signupSuccess": "Inscription réussie. Vous pouvez maintenant vous connecter.",
+      "authError": "Erreur d'authentification"
+    },
+    "loading": "Chargement…",
+    "header": {
+      "title": "Panneau de contrôle",
+      "user": "Utilisateur",
+      "role": "Rôle",
+      "viewAs": "Voir en tant que",
+      "viewAsReal": "Admin (réel)",
+      "signOut": "Se déconnecter"
+    },
+    "limited": {
+      "title": "Accès limité",
+      "text": "Votre rôle actuel ({{role}}) ne permet pas d'afficher le panneau d'administration. Demandez à un administrateur de mettre à niveau votre compte."
+    },
+    "noModules": "Aucun module n'est encore disponible pour ce rôle.",
+    "roles": {
+      "admin": "Admin",
+      "support": "Support",
+      "editor": "Éditeur",
+      "user": "Utilisateur"
+    },
+    "messages": {
+      "title": "Messages",
+      "search": "Rechercher par nom, e-mail ou texte",
+      "empty": "Aucun message pour l'instant.",
+      "noResults": "Aucun message ne correspond à votre recherche.",
+      "reply": "Répondre",
+      "delete": "Supprimer",
+      "loadError": "Impossible de charger les messages. Vérifiez votre connexion et vos autorisations.",
+      "deleteError": "Impossible de supprimer le message.",
+      "deleted": "Message supprimé.",
+      "confirmTitle": "Supprimer le message",
+      "confirmText": "Ce message de {{name}} sera supprimé définitivement. Cette action est irréversible.",
+      "cancel": "Annuler",
+      "confirm": "Supprimer",
+      "replySubject": "Re: Contact via le portfolio",
+      "replyBody": "Bonjour {{name}},\n\nMerci pour votre message.\n\n"
+    },
+    "users": {
+      "title": "Gestion des utilisateurs",
+      "subtitle": "Gérez les rôles des utilisateurs inscrits.",
+      "email": "E-mail",
+      "role": "Rôle",
+      "created": "Inscription",
+      "loadError": "Impossible de charger les utilisateurs.",
+      "updateError": "Impossible de mettre à jour le rôle.",
+      "updated": "Rôle mis à jour.",
+      "you": "vous",
+      "empty": "Aucun utilisateur trouvé."
+    },
+    "gameSettings": {
+      "title": "Réglages des jeux",
+      "subtitle": "Ajustez la difficulté et la durée de chaque jeu.",
+      "save": "Enregistrer",
+      "saved": "Réglages enregistrés.",
+      "saveError": "Impossible d'enregistrer les réglages.",
+      "loadError": "Impossible de charger les réglages.",
+      "range": "Entre {{min}} et {{max}} (par défaut {{def}})",
+      "params": {
+        "ticTacToe": {
+          "blockChance": "Probabilité que l'ordinateur bloque",
+          "computerDelay": "Pause avant que l'ordinateur joue"
+        },
+        "shapeSorter": {
+          "shapesPerRound": "Formes par manche",
+          "shapeCount": "Formes en jeu (cercle, carré, triangle, étoile, cœur, ovale, losange, croix, pentagone, hexagone, octogone, trapèze)"
+        },
+        "numbers": {
+          "rounds": "Manches par partie",
+          "options": "Choix de réponse",
+          "maxNumber": "Nombre maximum"
+        },
+        "drawNumbers": {
+          "rounds": "Manches par partie",
+          "minCoverage": "Couverture minimale du tracé",
+          "brushSize": "Taille du pinceau"
+        },
+        "whatIsIt": {
+          "seconds": "Secondes par image",
+          "rounds": "Images par partie"
+        },
+        "chores": {
+          "rounds": "Manches par partie",
+          "options": "Choix de réponse"
+        },
+        "vowels": {
+          "rounds": "Manches par partie"
+        },
+        "colors": {
+          "rounds": "Manches par partie",
+          "options": "Choix de réponse",
+          "colorCount": "Couleurs en jeu (rouge, bleu, jaune, vert, orange, violet, rose, marron, noir, blanc)"
+        },
+        "animalSounds": {
+          "rounds": "Manches par partie",
+          "options": "Choix de réponse",
+          "animalCount": "Animaux en jeu (vache, chien, chat, canard, cochon, mouton, coq, poussin, grenouille, lion)"
+        },
+        "schoolThings": {
+          "rounds": "Manches par partie",
+          "options": "Choix de réponse",
+          "itemCount": "Objets de l'école en jeu (cartable, crayon, livre, ciseaux, crayon de couleur, règle, pinceau, cahier, bus scolaire, boulier, cloche, globe)"
+        },
+        "oddOneOut": {
+          "rounds": "Manches par partie",
+          "options": "Images par manche",
+          "groupCount": "Groupes en jeu (fruits, animaux, véhicules, jouets, vêtements)"
+        },
+        "alphabet": {
+          "rounds": "Manches par partie",
+          "options": "Lettres au choix",
+          "letterCount": "Lettres en jeu, à partir de A (toutes = l'alphabet entier)"
+        },
+        "polarGangsters": {
+          "goal": "Pièces pour gagner",
+          "lives": "Vies",
+          "speed": "Vitesse de chute"
+        },
+        "polarGangstersAdventure": {
+          "lives": "Vies",
+          "jumpPower": "Force du saut",
+          "enemySpeed": "Vitesse des ennemis",
+          "timeLimit": "Temps limite (par niveau)"
+        },
+        "scoutBoy": {
+          "jumpPower": "Puissance du saut",
+          "enemySpeed": "Vitesse des ennemis"
+        }
+      },
+      "pick": "Choisissez un jeu"
+    },
+    "nav": {
+      "label": "Menu d'administration",
+      "messages": "Messages",
+      "users": "Utilisateurs",
+      "games": "Jeux"
+    }
+  }
+}
