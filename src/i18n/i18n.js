@@ -15,32 +15,43 @@ const toSupported = (lng) => {
   return SUPPORTED_LANGS.includes(base) ? base : null;
 };
 
-// Idioma inicial: primero el que el usuario eligió en el selector (cookie o
-// localStorage), luego el del navegador (navigator.languages, por orden de
-// preferencia) y, si ninguno es nuestro, inglés.
-const detectInitialLang = () => {
+// Idioma inicial: primero el que el usuario eligió en el selector
+// (localStorage, que el selector guarda siempre; luego la cookie, que solo se
+// guarda con consentimiento y puede ser más antigua), luego el del navegador
+// (navigator.languages, por orden de preferencia) y, si ninguno es nuestro, inglés.
+// Cada fuente va en su propio try: si una falla (p. ej. almacenamiento
+// bloqueado), se sigue con la siguiente.
+const readSaved = () => {
   try {
-    if (typeof document !== 'undefined') {
-      const m = document.cookie.match(new RegExp(`(^| )${STORAGE_KEYS.LANGUAGE}=([^;]+)`));
-      const fromCookie = toSupported(m && m[2]);
-      if (fromCookie) return fromCookie;
-    }
-    if (typeof localStorage !== 'undefined') {
-      const saved = toSupported(localStorage.getItem(STORAGE_KEYS.LANGUAGE));
-      if (saved) return saved;
-    }
-    if (typeof navigator !== 'undefined') {
-      const prefs = navigator.languages?.length ? navigator.languages : [navigator.language];
-      for (const lng of prefs) {
-        const found = toSupported(lng);
-        if (found) return found;
-      }
+    return toSupported(localStorage.getItem(STORAGE_KEYS.LANGUAGE));
+  } catch {
+    return null;
+  }
+};
+
+const readCookie = () => {
+  try {
+    const m = document.cookie.match(new RegExp(`(^| )${STORAGE_KEYS.LANGUAGE}=([^;]+)`));
+    return toSupported(m && m[2]);
+  } catch {
+    return null;
+  }
+};
+
+const readBrowser = () => {
+  try {
+    const prefs = navigator.languages?.length ? navigator.languages : [navigator.language];
+    for (const lng of prefs) {
+      const found = toSupported(lng);
+      if (found) return found;
     }
   } catch {
-    /* sin acceso a cookies/almacenamiento: idioma por defecto */
+    /* sin navigator */
   }
-  return DEFAULT_LANG;
+  return null;
 };
+
+const detectInitialLang = () => readSaved() || readCookie() || readBrowser() || DEFAULT_LANG;
 
 // Mantiene <html lang> al día (lectores de pantalla, guiones, traducción automática).
 const setHtmlLang = (lng) => {
