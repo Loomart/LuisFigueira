@@ -70,6 +70,12 @@ export const GAME_SETTINGS = {
     options: { default: 4, min: 3, max: 5, step: 1 },
     groupCount: { default: 4, min: 2, max: 5, step: 1 },
   },
+  alphabet: {
+    rounds: { default: 5, min: 1, max: 20, step: 1 },
+    options: { default: 3, min: 2, max: 4, step: 1 },
+    // Las N primeras letras del abecedario del idioma (27 = todas, también con Ñ).
+    letterCount: { default: 27, min: 3, max: 27, step: 1 },
+  },
 };
 
 const clamp = (value, { default: def, min, max }) => {

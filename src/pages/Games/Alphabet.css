@@ -1,0 +1,102 @@
+.abc { display: flex; flex-direction: column; align-items: center; gap: 1rem; text-align: center; }
+.abc-stars { display: flex; gap: 0.35rem; font-size: 1.6rem; flex-wrap: wrap; justify-content: center; }
+.abc-stars span { filter: grayscale(1); opacity: 0.35; transition: all 0.3s ease; }
+.abc-stars span.on { filter: none; opacity: 1; transform: scale(1.15); }
+
+.abc-round-btn {
+  width: 4rem; height: 4rem; font-size: 2rem;
+  border-radius: 50%;
+  background: var(--card-bg);
+  border: 2px solid var(--border-color);
+  cursor: pointer;
+}
+.abc-round-btn:hover, .abc-round-btn:focus-visible { border-color: var(--primary-color); }
+.abc-trophy { font-size: 6rem; }
+
+/* Bocadillo: repite la pregunta. La cola apunta hacia las letras. */
+.abc-bubble {
+  position: relative;
+  display: flex; align-items: center; gap: 0.6rem;
+  max-width: 22rem;
+  padding: 0.8rem 1.3rem;
+  margin-bottom: 0.6rem;
+  font: inherit; font-size: 1.3rem; font-weight: 700;
+  color: var(--text-color);
+  background: var(--card-bg);
+  border: 3px solid var(--primary-color);
+  border-radius: 24px;
+  box-shadow: 0 6px 14px var(--shadow-color);
+  cursor: pointer;
+}
+.abc-bubble::after {
+  content: '';
+  position: absolute; left: 50%; bottom: -0.85rem;
+  width: 1.2rem; height: 1.2rem;
+  background: var(--card-bg);
+  border-right: 3px solid var(--primary-color);
+  border-bottom: 3px solid var(--primary-color);
+  transform: translateX(-50%) rotate(45deg);
+}
+.abc-bubble-icon { font-size: 1.8rem; }
+.abc-bubble:hover, .abc-bubble:focus-visible { transform: scale(1.04); }
+.abc-bubble-solved { animation: abc-pop 0.5s ease-out; }
+
+/* Letras grandes en tarjetas de color: mayúscula y, debajo, minúscula. */
+.abc-options {
+  display: grid;
+  grid-template-columns: repeat(var(--abc-cols, 3), auto);
+  gap: 1rem;
+  justify-content: center;
+}
+.abc-option {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  width: 7.5rem; height: 7.5rem;
+  padding: 0;
+  font: inherit; font-weight: 800; line-height: 1;
+  color: #fff;
+  background: var(--abc-color);
+  border: 4px solid rgba(255, 255, 255, 0.55);
+  border-radius: 24px;
+  cursor: pointer;
+  box-shadow: 0 5px 12px var(--shadow-color);
+  transition: transform 0.2s ease, opacity 0.3s ease;
+}
+.abc-upper { font-size: 4.6rem; }
+.abc-lower { font-size: 1.6rem; opacity: 0.9; margin-top: 0.15rem; }
+.abc-option:hover:not(:disabled), .abc-option:focus-visible { transform: scale(1.06); }
+.abc-option:focus-visible { outline: 3px solid var(--primary-color); outline-offset: 3px; }
+.abc-right { border-color: #2ecc71; box-shadow: 0 0 0 6px rgba(46, 204, 113, 0.55); transform: scale(1.12); }
+.abc-dim { opacity: 0.35; }
+.abc-wrong { opacity: 0.25; cursor: default; }
+.abc-hint { animation: abc-pulse 0.9s infinite; }
+.abc-shake { animation: abc-shake 0.4s; }
+
+/* Dibujo + palabra al acertar; reserva su alto para que nada salte. */
+.abc-reveal {
+  display: flex; align-items: center; justify-content: center; gap: 0.8rem;
+  min-height: 5rem;
+}
+.abc-picture { font-size: 4rem; line-height: 1; animation: abc-pop 0.5s ease-out; }
+.abc-word { font-size: 2.2rem; font-weight: 700; color: var(--text-color); }
+.abc-first { font-size: 2.8rem; font-weight: 800; }
+
+/* La frase en texto (para los padres); la voz la dice en alto. */
+.abc-caption { min-height: 1.6rem; margin: 0; font-size: 1.1rem; color: var(--text-muted); }
+
+@keyframes abc-pulse { 50% { transform: scale(1.1); } }
+@keyframes abc-shake { 25% { transform: translateX(-8px); } 75% { transform: translateX(8px); } }
+@keyframes abc-pop { 0% { transform: scale(0.6); } 60% { transform: scale(1.15); } 100% { transform: scale(1); } }
+
+@media (max-width: 400px) {
+  .abc-option { width: 6rem; height: 6rem; border-radius: 20px; }
+  .abc-upper { font-size: 3.6rem; }
+  .abc-lower { font-size: 1.3rem; }
+  .abc-options { gap: 0.7rem; }
+  .abc-bubble { font-size: 1.15rem; }
+  .abc-word { font-size: 1.8rem; }
+  .abc-first { font-size: 2.3rem; }
+  .abc-picture { font-size: 3.3rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .abc-hint, .abc-shake, .abc-bubble-solved, .abc-picture { animation: none; }
+}
