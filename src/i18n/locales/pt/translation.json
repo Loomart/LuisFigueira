@@ -298,6 +298,10 @@
         "title": "Sons dos animais",
         "description": "Ouve o som e toca no animal que o faz."
       },
+      "schoolThings": {
+        "title": "Coisas da escola",
+        "description": "Ouve o nome e toca na coisa da escola."
+      },
       "drawNumbers": {
         "title": "Desenha números e vogais",
         "description": "Segue os números e as vogais a tracejado com o dedo ou o rato."
@@ -621,6 +625,43 @@
         "chick": "piu piu",
         "frog": "croac croac",
         "lion": "grrr"
+      }
+    },
+    "schoolThings": {
+      "prompt": "Encontra {{item}}!",
+      "correct": "Boa! É {{item}}. {{use}}",
+      "tryAgain": "Isso é {{item}}. Tenta outra vez!",
+      "wellDone": "Muito bem!",
+      "progress": "Pergunta {{round}} de {{total}}",
+      "playAgain": "Jogar outra vez",
+      "listen": "Ouvir outra vez",
+      "names": {
+        "backpack": "a mochila",
+        "pencil": "o lápis",
+        "book": "o livro",
+        "scissors": "a tesoura",
+        "crayon": "o lápis de cera",
+        "ruler": "a régua",
+        "paintbrush": "o pincel",
+        "notebook": "o caderno",
+        "schoolBus": "o autocarro da escola",
+        "abacus": "o ábaco",
+        "bell": "a campainha",
+        "globe": "o globo"
+      },
+      "uses": {
+        "backpack": "Levamos as nossas coisas nela.",
+        "pencil": "Escrevemos com ele.",
+        "book": "Lemos histórias nele.",
+        "scissors": "Cortamos papel com ela.",
+        "crayon": "Colorimos com ele.",
+        "ruler": "Fazemos linhas direitas com ela.",
+        "paintbrush": "Pintamos com ele.",
+        "notebook": "Escrevemos e desenhamos nele.",
+        "schoolBus": "Leva-nos à escola.",
+        "abacus": "Contamos com ele.",
+        "bell": "Toca na hora do recreio.",
+        "globe": "Mostra o mundo inteiro."
       }
     },
     "drawNumbers": {
@@ -986,6 +1027,11 @@
           "rounds": "Rondas por jogo",
           "options": "Opções de resposta",
           "animalCount": "Animais em jogo (vaca, cão, gato, pato, porco, ovelha, galo, pintainho, rã, leão)"
+        },
+        "schoolThings": {
+          "rounds": "Rondas por jogo",
+          "options": "Opções de resposta",
+          "itemCount": "Coisas em jogo (mochila, lápis, livro, tesoura, lápis de cera, régua, pincel, caderno, autocarro da escola, ábaco, campainha, globo)"
         },
         "polarGangsters": {
           "goal": "Moedas para ganhar",

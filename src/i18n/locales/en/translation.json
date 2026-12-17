@@ -298,6 +298,10 @@
         "title": "Animal Sounds",
         "description": "Listen to the sound and tap the animal that makes it."
       },
+      "schoolThings": {
+        "title": "School Things",
+        "description": "Listen to the name and tap the thing from school."
+      },
       "drawNumbers": {
         "title": "Draw Numbers & Vowels",
         "description": "Trace dotted numbers and vowels with your finger or mouse."
@@ -621,6 +625,43 @@
         "chick": "tweet tweet",
         "frog": "ribbit",
         "lion": "roar"
+      }
+    },
+    "schoolThings": {
+      "prompt": "Find {{item}}!",
+      "correct": "Yes! It's {{item}}. {{use}}",
+      "tryAgain": "That's {{item}}. Try again!",
+      "wellDone": "Well done!",
+      "progress": "Question {{round}} of {{total}}",
+      "playAgain": "Play again",
+      "listen": "Listen again",
+      "names": {
+        "backpack": "the backpack",
+        "pencil": "the pencil",
+        "book": "the book",
+        "scissors": "the scissors",
+        "crayon": "the crayon",
+        "ruler": "the ruler",
+        "paintbrush": "the paintbrush",
+        "notebook": "the notebook",
+        "schoolBus": "the school bus",
+        "abacus": "the abacus",
+        "bell": "the bell",
+        "globe": "the globe"
+      },
+      "uses": {
+        "backpack": "We carry our things in it.",
+        "pencil": "We write with it.",
+        "book": "We read stories in it.",
+        "scissors": "We cut paper with them.",
+        "crayon": "We color with it.",
+        "ruler": "We draw straight lines with it.",
+        "paintbrush": "We paint with it.",
+        "notebook": "We write and draw in it.",
+        "schoolBus": "It takes us to school.",
+        "abacus": "We count with it.",
+        "bell": "It rings at break time.",
+        "globe": "It shows the whole world."
       }
     },
     "drawNumbers": {
@@ -986,6 +1027,11 @@
           "rounds": "Rounds per game",
           "options": "Answer options",
           "animalCount": "Animals in play (cow, dog, cat, duck, pig, sheep, rooster, chick, frog, lion)"
+        },
+        "schoolThings": {
+          "rounds": "Rounds per game",
+          "options": "Answer options",
+          "itemCount": "School things in play (backpack, pencil, book, scissors, crayon, ruler, paintbrush, notebook, school bus, abacus, bell, globe)"
         },
         "polarGangsters": {
           "goal": "Coins to win",
