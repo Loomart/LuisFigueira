@@ -1,26 +1,12 @@
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
+import { COLORS } from '../../data/colors';
 import GameSettingsGate from '../../components/GameSettingsGate';
 import './Colors.css';
 
 // Para niños de 3-5 años que aún no leen: la voz dice un color, un círculo
 // grande lo muestra, y el niño toca el dibujo de ese color.
-
-// Colores en orden de aprendizaje: el ajuste `colorCount` usa los N primeros.
-// Nombres: games.colors.names.<id>; dibujos: games.colors.items.<item>
-const COLORS = [
-  { id: 'red', hex: '#e53935', items: { apple: '🍎', strawberry: '🍓', fireTruck: '🚒', ladybug: '🐞' } },
-  { id: 'blue', hex: '#1e88e5', items: { whale: '🐳', blueberries: '🫐', drop: '💧', cap: '🧢' } },
-  { id: 'yellow', hex: '#fdd835', items: { banana: '🍌', chick: '🐥', sunflower: '🌻', lemon: '🍋' } },
-  { id: 'green', hex: '#43a047', items: { frog: '🐸', broccoli: '🥦', cactus: '🌵', clover: '🍀' } },
-  { id: 'orange', hex: '#fb8c00', items: { orange: '🍊', carrot: '🥕', pumpkin: '🎃', fox: '🦊' } },
-  { id: 'purple', hex: '#8e24aa', items: { grapes: '🍇', eggplant: '🍆', crystalBall: '🔮', purpleHeart: '💜' } },
-  { id: 'pink', hex: '#ec407a', items: { pig: '🐷', blossom: '🌸', flamingo: '🦩', ribbon: '🎀' } },
-  { id: 'brown', hex: '#795548', items: { bear: '🐻', chocolate: '🍫', chestnut: '🌰', log: '🪵' } },
-  { id: 'black', hex: '#212121', items: { topHat: '🎩', eightBall: '🎱', blackHeart: '🖤', blackCat: '🐈‍⬛' } },
-  { id: 'white', hex: '#ffffff', items: { cloud: '☁️', snowman: '⛄', sheep: '🐑', egg: '🥚' } },
-];
 
 const rand = (n) => Math.floor(Math.random() * n);
 

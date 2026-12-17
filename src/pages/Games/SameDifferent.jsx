@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
+import { voiceLine } from '../../lib/voice/text';
 import GameSettingsGate from '../../components/GameSettingsGate';
 import './SameDifferent.css';
 
@@ -62,7 +63,7 @@ const remember = (prev, q) => ({ answers: [...prev.answers, q.same].slice(-2), l
 const capitalize = (s) => (s ? s.charAt(0).toLocaleUpperCase() + s.slice(1) : s);
 
 const SameDifferent = ({ settings }) => {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const { rounds: ROUNDS, similarChance } = settings;
   const speak = useSpeech();
   const history = useRef(FIRST);
@@ -121,8 +122,9 @@ const SameDifferent = ({ settings }) => {
     if (solved) return;
     if (saysSame === q.same) {
       setSolved(true);
-      const line = t(q.same ? 'games.sameDifferent.correctSame' : 'games.sameDifferent.correctDifferent', pair);
-      setCaption(line);
+      // Por trozos ("Manzana roja" + "y manzana verde."): con frases enteras serían cientos de audios por idioma.
+      const line = voiceLine({ t, lang: i18n.language?.slice(0, 2) }, q.same ? 'games.sameDifferent.correctSame' : 'games.sameDifferent.correctDifferent', pair, { cut: 'pair' });
+      setCaption(line.text);
       // Pasa a la siguiente cuando la voz termina, con un tope por si el navegador nunca avisa.
       const id = ++pending.current;
       const go = () => {
@@ -137,8 +139,8 @@ const SameDifferent = ({ settings }) => {
       setWrong(saysSame);
       setShake(saysSame);
       // Explica la respuesta (sin pista visual: solo queda el otro botón).
-      const line = t(q.same ? 'games.sameDifferent.lookSame' : 'games.sameDifferent.lookDifferent', pair);
-      setCaption(line);
+      const line = voiceLine({ t, lang: i18n.language?.slice(0, 2) }, q.same ? 'games.sameDifferent.lookSame' : 'games.sameDifferent.lookDifferent', pair, { cut: 'pair' });
+      setCaption(line.text);
       speak(line, { full: true });
       clearTimeout(shakeTimer.current);
       shakeTimer.current = setTimeout(() => setShake(null), 400);

@@ -35,3 +35,4 @@ formularios/
 .env.production.local
 .aider*
 examples/
+scripts/voice/.models/

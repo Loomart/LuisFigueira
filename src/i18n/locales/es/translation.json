@@ -1636,12 +1636,19 @@
     }
   },
   "music": {
-    "button": "Música de fondo",
+    "button": "Música y voz",
     "title": "Música de fondo",
     "play": "Reproducir",
     "pause": "Pausar",
     "volume": "Volumen",
     "ducked": "En pausa mientras suena el juego",
     "waiting": "Sonará al tocar la página"
+  },
+  "voice": {
+    "title": "Voz de los juegos",
+    "female": "Femenina",
+    "male": "Masculina",
+    "listen": "Escuchar",
+    "sample": "¡Hola! Así sonará la voz en los juegos."
   }
 }

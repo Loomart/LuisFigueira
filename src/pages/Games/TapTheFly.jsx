@@ -4,6 +4,7 @@ import GameSettingsGate from '../../components/GameSettingsGate';
 import { STORAGE_KEYS } from '../../config/constants';
 import { useConsent } from '../../context/useConsent';
 import useSpeech from '../../hooks/useSpeech';
+import { voiceLine } from '../../lib/voice/text';
 import { createEngine } from '../../games/tapTheFly/engine';
 import { createSfx } from '../../games/tapTheFly/sfx';
 import { FLY_TYPES, drawFly, drawLadybug } from '../../games/tapTheFly/sprites';
@@ -151,7 +152,7 @@ const Play = ({ settings, muted, onMute, onEnd }) => {
 };
 
 const TapTheFly = ({ settings }) => {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const speak = useSpeech();
   const { consent } = useConsent() || { consent: { preferences: false } };
   const canPersist = Boolean(consent?.preferences);
@@ -188,9 +189,11 @@ const TapTheFly = ({ settings }) => {
   // Se anuncia en un efecto: al desmontarse, la partida corta la voz que estuviera sonando.
   useEffect(() => {
     if (!result) return;
-    const line = t('games.tapTheFly.timeUpSpeech', { count: result.score });
-    speak(result.record ? `${line} ${t('games.tapTheFly.newRecord')}` : line, { full: true });
-  }, [result, speak, t]);
+    // La puntuación va en trozos (frase + número en palabras) para no grabar un audio por cada número.
+    const line = voiceLine({ t, lang: i18n.language?.slice(0, 2) }, 'games.tapTheFly.timeUpSpeech', { count: result.score }, { numbers: ['count'] });
+    const record = t('games.tapTheFly.newRecord');
+    speak(result.record ? { text: `${line.text} ${record}`, parts: [...line.parts, record] } : line, { full: true });
+  }, [result, speak, t, i18n.language]);
 
   if (phase === 'play') {
     return (

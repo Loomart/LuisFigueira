@@ -132,3 +132,57 @@
 @media (max-width: 360px) {
   .music-toggle { width: 32px; height: 32px; }
 }
+
+/* Voz de los juegos (femenina / masculina) */
+.voice-picker {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.music-panel > .voice-picker:not(:first-child) {
+  border-top: 1px solid var(--border-color);
+  padding-top: 0.75rem;
+}
+
+.voice-picker__options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.4rem;
+}
+
+.voice-picker__option,
+.voice-picker__listen {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  min-height: 44px;
+  border-radius: 999px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-alt);
+  color: var(--text-color);
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.voice-picker__option.is-active {
+  border-color: var(--primary-color);
+  background: var(--primary-color);
+  color: #fff;
+}
+
+[data-theme='dark'] .voice-picker__option.is-active {
+  color: #0b0e1a;
+}
+
+.voice-picker__listen {
+  background: transparent;
+}
+
+.voice-picker__option:focus-visible,
+.voice-picker__listen:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}
