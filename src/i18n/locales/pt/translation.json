@@ -269,6 +269,27 @@
     "close": "Fechar",
     "loading": "Carregando…",
     "comingSoon": "Em breve!",
+    "categories": {
+      "learn": {
+        "title": "Aprende",
+        "description": "Números, letras, cores e formas."
+      },
+      "discover": {
+        "title": "Descobre",
+        "description": "Ouve, olha e encontra coisas do dia a dia."
+      },
+      "adventure": {
+        "title": "Aventura",
+        "description": "Corre, salta e explora mundos grandes."
+      },
+      "arcade": {
+        "title": "Jogo rápido",
+        "description": "Jogos curtos para jogar sozinho ou com um amigo."
+      }
+    },
+    "count_one": "{{count}} jogo",
+    "count_other": "{{count}} jogos",
+    "play": "Jogar",
     "items": {
       "ticTacToe": {
         "title": "Jogo da velha",
@@ -899,6 +920,7 @@
       "clear": "Apagar",
       "check": "Pronto",
       "tryAgain": "Tenta outra vez! Segue os pontos.",
+      "tryAgainMessy": "Ups! Fica no caminho. Vamos outra vez!",
       "wellDone": "Muito bem!",
       "playAgain": "Jogar outra vez",
       "promptVowel": "Desenha a vogal {{letter}}",

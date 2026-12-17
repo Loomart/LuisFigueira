@@ -269,6 +269,27 @@
     "close": "Close",
     "loading": "Loading…",
     "comingSoon": "Coming soon!",
+    "categories": {
+      "learn": {
+        "title": "Learn",
+        "description": "Numbers, letters, colors and shapes."
+      },
+      "discover": {
+        "title": "Discover",
+        "description": "Listen, look and find things from everyday life."
+      },
+      "adventure": {
+        "title": "Adventure",
+        "description": "Run, jump and explore big worlds."
+      },
+      "arcade": {
+        "title": "Quick play",
+        "description": "Short games to play alone or with a friend."
+      }
+    },
+    "count_one": "{{count}} game",
+    "count_other": "{{count}} games",
+    "play": "Play",
     "items": {
       "ticTacToe": {
         "title": "Tic Tac Toe",
@@ -899,6 +920,7 @@
       "clear": "Erase",
       "check": "Done",
       "tryAgain": "Try again! Follow the dots.",
+      "tryAgainMessy": "Oops! Stay on the path. Let's try again.",
       "wellDone": "Well done!",
       "playAgain": "Play again",
       "promptVowel": "Draw the vowel {{letter}}",
