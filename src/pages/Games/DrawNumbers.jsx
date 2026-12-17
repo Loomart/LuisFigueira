@@ -202,12 +202,15 @@ const DrawNumbers = ({ settings }) => {
   const last = useRef(null);
   const timer = useRef(null);
   const pending = useRef(0); // evita que un fin de frase tardío avance dos veces
-  const deck = useRef([]);
+  const deck = useRef(null);
   const coverage = useRef(null);
   const ink = useRef({ total: 0, outside: 0 });
 
   const [mode, setMode] = useState('numbers');
-  const [symbol, setSymbol] = useState(() => takeSymbol(deck, 'numbers', ''));
+  // Inicializador sin efectos (StrictMode lo llama dos veces): baraja inicial.
+  const [first] = useState(() => shuffle(SETS.numbers));
+  if (deck.current === null) deck.current = first.slice(1);
+  const [symbol, setSymbol] = useState(first[0]);
   const [round, setRound] = useState(1);
   const [color, setColor] = useState(COLORS[0].hex);
   const [status, setStatus] = useState('idle'); // idle | ok | retry (falta camino) | messy (mucha tinta fuera)
@@ -319,8 +322,8 @@ const DrawNumbers = ({ settings }) => {
 
   const advance = () => {
     if (round >= ROUNDS) {
+      // La felicitación de la última ronda ya ha sonado: no se repite.
       setFinished(true);
-      speak(t('games.drawNumbers.wellDone'));
       return;
     }
     const next = takeSymbol(deck, mode, symbol);
@@ -363,6 +366,11 @@ const DrawNumbers = ({ settings }) => {
     if (status === 'ok' || !isComplete()) return;
     if (isTidy()) succeed();
     else retryMessy();
+  };
+
+  // Gesto interrumpido por el navegador: no cuenta como levantar el dedo.
+  const onCancel = (e) => {
+    if (pointer.current === e.pointerId) pointer.current = null;
   };
 
   const check = () => {
@@ -456,7 +464,7 @@ const DrawNumbers = ({ settings }) => {
           onPointerDown={onDown}
           onPointerMove={onMove}
           onPointerUp={onUp}
-          onPointerCancel={onUp}
+          onPointerCancel={onCancel}
         />
         {status === 'ok' && <div className="dn-burst" aria-hidden="true">🎉</div>}
       </div>
