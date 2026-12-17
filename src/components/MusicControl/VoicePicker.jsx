@@ -38,7 +38,6 @@ const VoicePicker = ({ onChange }) => {
       <button type="button" className="voice-picker__listen" onClick={listen}>
         <span aria-hidden="true">🔊</span> {t('voice.listen')}
       </button>
-      <p className="music-panel__note">{t('voice.note')}</p>
     </div>
   );
 };

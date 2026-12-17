@@ -1631,15 +1631,13 @@
     "pause": "Pause",
     "volume": "Volume",
     "ducked": "Paused while the game is playing sound",
-    "waiting": "Starts when you tap the page",
-    "note": "Calm lounge jazz, original and made with code."
+    "waiting": "Starts when you tap the page"
   },
   "voice": {
     "title": "Game voice",
     "female": "Female",
     "male": "Male",
     "listen": "Listen",
-    "sample": "Hello! This is how the voice will sound in the games.",
-    "note": "Voices recorded with Kokoro. If a line has no audio yet, the browser's voice reads it."
+    "sample": "Hello! This is how the voice will sound in the games."
   }
 }

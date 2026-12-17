@@ -1632,15 +1632,13 @@
     "pause": "Pausar",
     "volume": "Volume",
     "ducked": "Em pausa enquanto o jogo tem som",
-    "waiting": "Começa quando tocar na página",
-    "note": "Jazz lounge tranquilo, original e criado com código."
+    "waiting": "Começa quando tocar na página"
   },
   "voice": {
     "title": "Voz dos jogos",
     "female": "Feminina",
     "male": "Masculina",
     "listen": "Ouvir",
-    "sample": "Olá! É assim que a voz vai soar nos jogos.",
-    "note": "Vozes gravadas com o Kokoro. Se uma frase ainda não tiver áudio, fala a voz do navegador."
+    "sample": "Olá! É assim que a voz vai soar nos jogos."
   }
 }
