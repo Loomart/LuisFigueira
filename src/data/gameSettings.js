@@ -85,6 +85,13 @@ export const GAME_SETTINGS = {
     // Las N primeras letras del abecedario del idioma (27 = todas, también con Ñ).
     letterCount: { default: 27, min: 3, max: 27, step: 1 },
   },
+  tapTheFly: {
+    seconds: { default: 45, min: 15, max: 120, step: 5, unit: 's' },
+    bonusSeconds: { default: 5, min: 1, max: 15, step: 1, unit: 's' }, // segundos de la mosca del reloj
+    ladybugPenalty: { default: 15, min: 0, max: 50, step: 5 },
+    maxFlies: { default: 8, min: 3, max: 15, step: 1 }, // moscas a la vez (se llega poco a poco)
+    startSpeed: { default: 100, min: 50, max: 200, step: 10, unit: '%' }, // luego acelera sola
+  },
 };
 
 const clamp = (value, { default: def, min, max }) => {
