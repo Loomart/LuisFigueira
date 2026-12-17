@@ -401,7 +401,7 @@
       },
       "sudoku": {
         "title": "Sudoku",
-        "description": "Remplis la grille sans répéter de dessin ni de chiffre dans une ligne, une colonne ou un carré. 24 puzzles, du 4×4 aux fruits au 9×9 expert !"
+        "description": "Remplis la grille sans répéter de dessin ni de chiffre dans une ligne, une colonne ou un carré. 124 puzzles, du 4×4 aux fruits et voitures au 9×9 expert !"
       }
     },
     "ticTacToe": {
@@ -1354,6 +1354,7 @@
         "advanced": "Avancé",
         "expert": "Expert"
       },
+      "tierPick": "Choisis la difficulté",
       "progress": "{{done}} puzzles résolus sur {{total}}",
       "noSave": "Les cookies de préférences sont désactivés : ta progression est oubliée quand tu fermes la page.",
       "left_one": "Il reste {{count}} case",
@@ -1384,7 +1385,27 @@
         "frog": "grenouille",
         "pig": "cochon",
         "rabbit": "lapin",
-        "monkey": "singe"
+        "monkey": "singe",
+        "car": "voiture",
+        "bike": "vélo",
+        "rocket": "fusée",
+        "train": "train",
+        "iceCream": "glace",
+        "donut": "beignet",
+        "cookie": "biscuit",
+        "cupcake": "petit gâteau",
+        "fish": "poisson",
+        "octopus": "pieuvre",
+        "crab": "crabe",
+        "whale": "baleine",
+        "turtle": "tortue",
+        "dolphin": "dauphin",
+        "bee": "abeille",
+        "ladybug": "coccinelle",
+        "butterfly": "papillon",
+        "snail": "escargot",
+        "caterpillar": "chenille",
+        "ant": "fourmi"
       }
     }
   },
@@ -1603,5 +1624,14 @@
       "users": "Utilisateurs",
       "games": "Jeux"
     }
+  },
+  "music": {
+    "button": "Musique de fond",
+    "title": "Musique de fond",
+    "play": "Lecture",
+    "pause": "Pause",
+    "volume": "Volume",
+    "ducked": "En pause pendant le son du jeu",
+    "waiting": "Démarre quand vous touchez la page"
   }
 }

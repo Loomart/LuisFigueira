@@ -8,6 +8,8 @@ const LEVEL = 0.5; // volumen maestro con el slider al 100 % (suave)
 const LOOKAHEAD = 0.25; // s por delante que se programan
 const TICK_MS = 80;
 
+import { holdGameAudio, releaseGameAudio } from '../../lib/gameAudio';
+
 const hz = (midi) => 440 * 2 ** ((midi - 69) / 12);
 
 // Por compás: nota grave, acorde (stabs) y melodía [paso 0-7, midi, duración en pasos].
@@ -48,6 +50,7 @@ export const createMusic = () => {
   let ctx = null;
   let master = null;
   let timer = null;
+  const audioKey = Symbol('music'); // mientras suena, la música de la web se pausa (lib/gameAudio)
   let wanted = false; // alguien quiere música
   let wantedTrack = 'menu'; // pista pedida
   let track = TRACKS.menu; // pista que suena
@@ -163,12 +166,14 @@ export const createMusic = () => {
     master.gain.setValueAtTime(master.gain.value, ctx.currentTime); // parte del volumen actual (cambio de pista suave)
     master.gain.linearRampToValueAtTime(LEVEL * volume, ctx.currentTime + 1.2); // entrada suave
     timer = setInterval(tick, TICK_MS);
+    holdGameAudio(audioKey);
   };
 
   const halt = () => {
     if (!timer) return;
     clearInterval(timer);
     timer = null;
+    releaseGameAudio(audioKey);
     if (ctx) {
       master.gain.cancelScheduledValues(ctx.currentTime);
       master.gain.setValueAtTime(master.gain.value, ctx.currentTime);
