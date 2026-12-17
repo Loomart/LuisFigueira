@@ -327,6 +327,10 @@
         "title": "O intruso",
         "description": "Vários desenhos e um não é do grupo. Consegues encontrá-lo?"
       },
+      "alphabet": {
+        "title": "O abecedário",
+        "description": "Ouve a letra e toca nela. A, B, C… com desenhos!"
+      },
       "drawNumbers": {
         "title": "Desenha números e vogais",
         "description": "Segue os números e as vogais a tracejado com o dedo ou o rato."
@@ -740,6 +744,174 @@
         "dress": "o vestido"
       }
     },
+    "alphabet": {
+      "prompt": "Onde está o {{name}}?",
+      "bubble": "Que letra? Ouve!",
+      "correct": "Sim! {{name}} de {{word}}.",
+      "tryAgain": "Esse é o {{name}}. Onde está o {{target}}?",
+      "wellDone": "Muito bem! Já conheces as letras!",
+      "progress": "Pergunta {{round}} de {{total}}",
+      "playAgain": "Jogar outra vez",
+      "listen": "Ouvir outra vez",
+      "letters": [
+        {
+          "letter": "A",
+          "name": "á",
+          "word": "abelha",
+          "emoji": "🐝"
+        },
+        {
+          "letter": "B",
+          "name": "bê",
+          "word": "bola",
+          "emoji": "⚽"
+        },
+        {
+          "letter": "C",
+          "name": "cê",
+          "word": "casa",
+          "emoji": "🏠"
+        },
+        {
+          "letter": "D",
+          "name": "dê",
+          "word": "dado",
+          "emoji": "🎲"
+        },
+        {
+          "letter": "E",
+          "name": "é",
+          "word": "elefante",
+          "emoji": "🐘"
+        },
+        {
+          "letter": "F",
+          "name": "efe",
+          "word": "flor",
+          "emoji": "🌸"
+        },
+        {
+          "letter": "G",
+          "name": "guê",
+          "word": "gato",
+          "emoji": "🐱"
+        },
+        {
+          "letter": "H",
+          "name": "agá",
+          "word": "helicóptero",
+          "emoji": "🚁"
+        },
+        {
+          "letter": "I",
+          "name": "i",
+          "word": "ilha",
+          "emoji": "🏝️"
+        },
+        {
+          "letter": "J",
+          "name": "jota",
+          "word": "joaninha",
+          "emoji": "🐞"
+        },
+        {
+          "letter": "K",
+          "name": "capa",
+          "word": "kiwi",
+          "emoji": "🥝"
+        },
+        {
+          "letter": "L",
+          "name": "ele",
+          "word": "leão",
+          "emoji": "🦁"
+        },
+        {
+          "letter": "M",
+          "name": "eme",
+          "word": "maçã",
+          "emoji": "🍎"
+        },
+        {
+          "letter": "N",
+          "name": "ene",
+          "word": "nuvem",
+          "emoji": "☁️"
+        },
+        {
+          "letter": "O",
+          "name": "ó",
+          "word": "ovo",
+          "emoji": "🥚"
+        },
+        {
+          "letter": "P",
+          "name": "pê",
+          "word": "pato",
+          "emoji": "🦆"
+        },
+        {
+          "letter": "Q",
+          "name": "quê",
+          "word": "queijo",
+          "emoji": "🧀"
+        },
+        {
+          "letter": "R",
+          "name": "erre",
+          "word": "rato",
+          "emoji": "🐭"
+        },
+        {
+          "letter": "S",
+          "name": "esse",
+          "word": "sol",
+          "emoji": "☀️"
+        },
+        {
+          "letter": "T",
+          "name": "tê",
+          "word": "tartaruga",
+          "emoji": "🐢"
+        },
+        {
+          "letter": "U",
+          "name": "u",
+          "word": "uvas",
+          "emoji": "🍇"
+        },
+        {
+          "letter": "V",
+          "name": "vê",
+          "word": "vaca",
+          "emoji": "🐮"
+        },
+        {
+          "letter": "W",
+          "name": "dâblio",
+          "word": "waffle",
+          "emoji": "🧇"
+        },
+        {
+          "letter": "X",
+          "name": "xis",
+          "word": "xilofone",
+          "emoji": "🎶"
+        },
+        {
+          "letter": "Y",
+          "name": "ípsilon",
+          "word": "yoga",
+          "emoji": "🧘"
+        },
+        {
+          "letter": "Z",
+          "name": "zê",
+          "word": "zebra",
+          "emoji": "🦓"
+        }
+      ]
+    },
     "drawNumbers": {
       "prompt": "Desenha o número {{number}}",
       "listen": "Ouvir outra vez",
@@ -1115,6 +1287,11 @@
           "rounds": "Rondas por jogo",
           "options": "Desenhos por ronda",
           "groupCount": "Grupos em jogo (frutas, animais, veículos, brinquedos, roupa)"
+        },
+        "alphabet": {
+          "rounds": "Rondas por jogo",
+          "options": "Letras para escolher",
+          "letterCount": "Letras em jogo, a contar do A (todas = abecedário completo)"
         },
         "polarGangsters": {
           "goal": "Moedas para ganhar",

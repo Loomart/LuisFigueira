@@ -59,6 +59,13 @@ export const games = [
     component: lazy(() => import('../pages/Games/Vowels')),
   },
   {
+    id: 'alphabet',
+    emoji: '🔠',
+    category: 'learn',
+    cover: { colors: ['#fef9c3', '#34d399'], main: '🔠', extras: ['B', '⚽'] },
+    component: lazy(() => import('../pages/Games/Alphabet')),
+  },
+  {
     id: 'colors',
     emoji: '🎨',
     category: 'learn',
