@@ -23,6 +23,8 @@ function pickVoice(voices, lang) {
  * Usa una voz del idioma actual de la página (es / en / pt).
  * Si el navegador no tiene voz, no hace nada: los juegos deben seguir
  * funcionando de forma visual.
+ * speak(text, { onEnd }): onEnd se llama al terminar (o interrumpirse) la frase.
+ * Devuelve false si no se ha podido hablar; en ese caso onEnd no se llamará.
  */
 export default function useSpeech() {
   const { i18n } = useTranslation();
@@ -39,9 +41,9 @@ export default function useSpeech() {
     return () => synth.removeEventListener?.('voiceschanged', load);
   }, []);
 
-  const speak = useCallback((text) => {
+  const speak = useCallback((text, { onEnd } = {}) => {
     try {
-      if (!text || !('speechSynthesis' in window)) return;
+      if (!text || !('speechSynthesis' in window)) return false;
       const synth = window.speechSynthesis;
       synth.cancel();
       const u = new SpeechSynthesisUtterance(text);
@@ -53,9 +55,15 @@ export default function useSpeech() {
         u.lang = voice.lang;
       }
       u.rate = 0.85;
+      if (onEnd) {
+        u.onend = onEnd;
+        u.onerror = onEnd;
+      }
       synth.speak(u);
+      return true;
     } catch {
       /* sin voz */
+      return false;
     }
   }, [lang]);
 
