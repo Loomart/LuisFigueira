@@ -1,0 +1,64 @@
+/**
+ * Elige los 40 niveles de "Atasco" a partir de uno o varios JSON de generate.mjs y escribe
+ * src/games/trafficJam/levels.js. Cada nivel se vuelve a resolver aquí antes de guardarlo.
+ *
+ * Uso: node scripts/trafficJam/pick.mjs pool1.json [pool2.json ...]
+ */
+import { readFileSync, writeFileSync } from 'node:fs';
+import { solve, parseBoard } from '../../src/games/trafficJam/solver.js';
+import { TARGETS } from './targets.mjs';
+
+const pool = {};
+for (const file of process.argv.slice(2)) {
+  for (const [key, board] of Object.entries(JSON.parse(readFileSync(file, 'utf8')))) {
+    const [moves, count] = key.split(':').map(Number);
+    (pool[moves] ||= []).push({ board, count, moves });
+  }
+}
+
+const used = new Set();
+const levels = TARGETS.map(({ moves, minCars, maxCars }, i) => {
+  const options = (pool[moves] || [])
+    .filter((o) => !used.has(o.board) && o.count >= minCars && o.count <= maxCars)
+    .sort((a, b) => a.count - b.count || a.board.localeCompare(b.board));
+  if (!options.length) throw new Error(`No board with ${moves} moves and ${minCars}-${maxCars} vehicles for level ${i + 1}`);
+  // Niveles fáciles: el de menos vehículos. Difíciles: el más lleno (como las cartas del juego de mesa).
+  const pick = i < 10 ? options[0] : options[options.length - 1];
+  const check = solve(pick.board);
+  if (!check || check.moves !== moves) throw new Error(`Level ${i + 1} does not check out`);
+  used.add(pick.board);
+  return { board: pick.board, min: moves, vehicles: parseBoard(pick.board).length };
+});
+
+const lines = levels.map((l, i) => `  { board: '${l.board}', min: ${l.min} }, // ${i + 1}: ${l.vehicles} vehículos`);
+const src = `/**
+ * Los 40 niveles de "Atasco" (generado por scripts/trafficJam/pick.mjs; no editar a mano sin
+ * pasar después \`npm run verify:traffic-jam\`).
+ * board: 36 casillas fila a fila ('.' vacía, 'A' coche rojo, otra letra = vehículo); ver solver.js.
+ * min: movimientos de la solución más corta (un movimiento = deslizar un vehículo cualquier distancia).
+ */
+export const LEVELS_PER_TIER = 10;
+
+// Niveles por dificultad, como los colores de las cartas del juego de mesa.
+export const TIERS = [
+  { id: 'beginner', color: '#16a34a' },
+  { id: 'intermediate', color: '#ea580c' },
+  { id: 'advanced', color: '#2563eb' },
+  { id: 'expert', color: '#dc2626' },
+];
+
+const BOARDS = [
+${lines.join('\n')}
+];
+
+export const LEVELS = BOARDS.map((l, i) => ({ ...l, tier: Math.floor(i / LEVELS_PER_TIER) }));
+
+/** Estrellas: 3 con la solución más corta, 2 si sobran pocos movimientos, 1 al terminar. */
+export const starsFor = (moves, min) => {
+  if (moves <= min) return 3;
+  if (moves <= Math.ceil(min * 1.5) + 1) return 2;
+  return 1;
+};
+`;
+writeFileSync(new URL('../../src/games/trafficJam/levels.js', import.meta.url), src);
+console.log(levels.map((l, i) => `${i + 1}:${l.min}m/${l.vehicles}v`).join('  '));

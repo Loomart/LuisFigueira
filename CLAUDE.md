@@ -8,6 +8,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - `npm run build`: Production build to `dist/`; also copies `dist/index.html` to `dist/404.html` (SPA fallback for GitHub Pages).
 - `npm run preview`: Preview the production build.
 - `npm run lint`: ESLint.
+- `npm run verify:traffic-jam`: re-solves the 40 Traffic Jam levels (BFS) and checks they are solvable, their stored minimum is right and difficulty never drops.
 - There is no test framework or test files.
 
 ### Environment variables (Vite, `import.meta.env`)
@@ -26,6 +27,7 @@ Deployment: GitHub Pages via `.github/workflows/deploy.yml` (Node 20, `npm ci`, 
 - **Auth/RBAC**: `AuthContext` resolves (or creates) the user's row in `profiles`; `useRBAC` reads `role`/`permissions`. Roles (`admin`, `support`, `editor`, `user`) and their permissions are defined in `src/config/rbac.js`.
 - **Contact form** (`src/hooks/useContactForm.js`): honeypot field `hp`, client-side rate limiting in localStorage (`RATE_LIMITS`, `STORAGE_KEYS` in `src/config/constants.js`), then a direct Supabase insert.
 - **Games page** (`src/pages/Games/index.jsx`): accordion sections built from `gameCategories` and `games` in `src/data/games.js`. To add a game, add an entry with a `category` and a `cover` (gradient + emoji or imported sprite, drawn by `GameCover.jsx`), plus `games.items.<id>` in all four locales. New sections need `games.categories.<id>` too.
+- **Traffic Jam** (`src/games/trafficJam/`, `src/pages/Games/TrafficJam.jsx`): sliding-car puzzle; React draws the level menu and HUD, Phaser only the board. Levels are generated and checked by `scripts/trafficJam/`; read `src/games/trafficJam/GAME.md` before changing levels or rules.
 - **Play time limit** (`src/lib/playTime.js`, `src/components/PlayTime/`): optional daily limit set by a grown-up from the "Play time" button on `/games` (behind a multiplication question). Time only counts while a game modal is open and the tab is visible; a toast and a spoken line warn 1 minute before; then the Games page unmounts the game and shows `TimeUpScreen` until tomorrow or until a grown-up adds minutes. Stored in localStorage (`STORAGE_KEYS.PLAY_TIME`) only with preferences consent, otherwise in memory. Strings under `games.playTime.*`.
 - **Theme**: `useTheme` sets `data-theme` on `<html>`. CSS variables live in `src/styles/global.css` and `card-theme.css`. Using the system preference or persisting the theme depends on cookie consent (`ConsentContext`).
 - **i18n**: `src/i18n/i18n.js` loads `es`, `en`, `pt` and `fr` from `src/i18n/locales/*/translation.json`, with fallback `en`. Initial language: the user's saved pick from the selector (localStorage `i18nextLng`, else the cookie), else the first supported entry of `navigator.languages`, else `en`; `<html lang>` follows the current language. Any user-facing string must be added to all four files. Word lists that differ per language (alphabet letters with their spoken names, vowel words) live in the locale files too. Spoken prompts use `useSpeech` (`SPEECH_LANG`: es-ES, en-US, pt-PT, fr-FR).

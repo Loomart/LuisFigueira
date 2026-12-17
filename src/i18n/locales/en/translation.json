@@ -327,6 +327,10 @@
         "title": "Shape Sorter",
         "description": "Drag or tap each colored shape to its matching spot."
       },
+      "trafficJam": {
+        "title": "Traffic Jam",
+        "description": "Slide the cars and trucks to get the red car out. 40 puzzles from beginner to expert!"
+      },
       "numbers": {
         "title": "Count Along",
         "description": "Count the objects and learn numbers from 0 to 10."
@@ -1223,6 +1227,38 @@
       "menuBtn": "Menu",
       "livesLabel": "Lives",
       "bossDown": "Boss defeated! Find the chest"
+    },
+    "trafficJam": {
+      "goal": "Help the red car get out of the traffic jam!",
+      "help": "Drag a car along its lane, or tap it and then tap where it should go. Cars can only go forwards and backwards.",
+      "levels": "Levels",
+      "level": "Level {{n}}",
+      "tiers": {
+        "beginner": "Beginner",
+        "intermediate": "Intermediate",
+        "advanced": "Advanced",
+        "expert": "Expert"
+      },
+      "progress": "{{done}} of {{total}} puzzles solved",
+      "noSave": "Preference cookies are off, so your progress is forgotten when the page is closed.",
+      "moves_one": "{{count}} move",
+      "moves_other": "{{count}} moves",
+      "target_one": "Can be done in {{count}} move",
+      "target_other": "Can be done in {{count}} moves",
+      "best_one": "Your best: {{count}}",
+      "best_other": "Your best: {{count}}",
+      "boardLabel": "Traffic jam board. Use the arrow keys to move the selected car.",
+      "undo": "Undo",
+      "reset": "Start over",
+      "wellDone": "Well done! The red car is out!",
+      "solvedIn_one": "You did it in {{count}} move.",
+      "solvedIn_other": "You did it in {{count}} moves.",
+      "perfect": "Perfect: that's the fewest moves possible!",
+      "starsLabel_one": "{{count}} star",
+      "starsLabel_other": "{{count}} stars",
+      "next": "Next level",
+      "again": "Play again",
+      "allDone": "You solved the last puzzle. You're a traffic expert!"
     }
   },
   "projects": {

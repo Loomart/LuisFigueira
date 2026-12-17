@@ -327,6 +327,10 @@
         "title": "Separador de formas",
         "description": "Arrasta ou toca em cada forma colorida para a pôr no lugar certo."
       },
+      "trafficJam": {
+        "title": "Engarrafamento",
+        "description": "Desliza os carros e camiões para tirar o carro vermelho. 40 desafios, de iniciado a especialista!"
+      },
       "numbers": {
         "title": "Conte comigo",
         "description": "Conte os objetos e aprenda os números de 0 a 10."
@@ -1223,6 +1227,39 @@
       "menuBtn": "Menu",
       "livesLabel": "Vidas",
       "bossDown": "Chefe derrotado! Procura o baú"
+    },
+    "trafficJam": {
+      "goal": "Ajuda o carro vermelho a sair do engarrafamento!",
+      "help": "Arrasta um carro pela sua faixa, ou toca nele e depois toca onde ele deve ir. Os carros só andam para a frente e para trás.",
+      "levels": "Níveis",
+      "level": "Nível {{n}}",
+      "tiers": {
+        "beginner": "Iniciado",
+        "intermediate": "Intermédio",
+        "advanced": "Avançado",
+        "expert": "Especialista"
+      },
+      "progress": "{{done}} de {{total}} desafios resolvidos",
+      "noSave": "Os cookies de preferências estão desligados: o progresso é esquecido ao fechar a página.",
+      "moves_zero": "0 jogadas",
+      "moves_one": "{{count}} jogada",
+      "moves_other": "{{count}} jogadas",
+      "target_one": "Dá para fazer em {{count}} jogada",
+      "target_other": "Dá para fazer em {{count}} jogadas",
+      "best_one": "O teu recorde: {{count}}",
+      "best_other": "O teu recorde: {{count}}",
+      "boardLabel": "Tabuleiro do engarrafamento. Usa as setas do teclado para mover o carro escolhido.",
+      "undo": "Desfazer",
+      "reset": "Recomeçar",
+      "wellDone": "Muito bem! O carro vermelho saiu!",
+      "solvedIn_one": "Conseguiste em {{count}} jogada.",
+      "solvedIn_other": "Conseguiste em {{count}} jogadas.",
+      "perfect": "Perfeito: são as menos jogadas possíveis!",
+      "starsLabel_one": "{{count}} estrela",
+      "starsLabel_other": "{{count}} estrelas",
+      "next": "Próximo nível",
+      "again": "Jogar outra vez",
+      "allDone": "Resolveste o último desafio. És um especialista do trânsito!"
     }
   },
   "projects": {
