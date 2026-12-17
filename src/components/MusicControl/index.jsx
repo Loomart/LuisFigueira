@@ -3,6 +3,8 @@ import { useTranslation } from 'react-i18next';
 import { backgroundMusic } from '../../lib/backgroundMusic';
 import { STORAGE_KEYS } from '../../config/constants';
 import { useConsent } from '../../context/useConsent';
+import { voicePreference } from '../../lib/voice/player';
+import VoicePicker from './VoicePicker';
 import './MusicControl.css';
 
 // Iconos en SVG (los emojis ⏸/🎶 se ven distintos o apagados según el sistema y el tema).
@@ -44,6 +46,20 @@ const MusicControl = () => {
     } catch { /* sin preferencia */ }
   }, [consent?.preferences]);
 
+  // Voz de los juegos guardada (solo con consentimiento).
+  useEffect(() => {
+    if (!consent?.preferences) return;
+    try {
+      const saved = localStorage.getItem(STORAGE_KEYS.VOICE);
+      if (saved) voicePreference.set(saved);
+    } catch { /* sin preferencia */ }
+  }, [consent?.preferences]);
+
+  const saveVoice = (gender) => {
+    if (!consent?.preferences) return;
+    try { localStorage.setItem(STORAGE_KEYS.VOICE, gender); } catch { /* sin almacenamiento */ }
+  };
+
   const save = (patch) => {
     if (!consent?.preferences) return;
     try {
@@ -65,7 +81,6 @@ const MusicControl = () => {
     };
   }, [open]);
 
-  if (!music.supported) return null;
 
   const togglePlay = () => {
     if (music.playing) backgroundMusic.pause(); else backgroundMusic.play();
@@ -99,27 +114,32 @@ const MusicControl = () => {
         <span className="music-toggle__icon"><NoteIcon off={!music.playing} /></span>
       </button>
       {open && (
-        <div className="music-panel" id={panelId} role="group" aria-label={t('music.title')}>
-          <p className="music-panel__title">{t('music.title')}</p>
-          <button type="button" className="music-panel__play" onClick={togglePlay} aria-pressed={music.playing}>
-            <PlayPauseIcon playing={music.playing} />
-            {music.playing ? t('music.pause') : t('music.play')}
-          </button>
-          <label className="music-panel__volume">
-            <span>{t('music.volume')}</span>
-            <input
-              type="range"
-              min="0"
-              max="100"
-              step="5"
-              value={pct}
-              onChange={onVolume}
-              aria-valuetext={`${pct}%`}
-            />
-            <span className="music-panel__pct" aria-hidden="true">{pct}%</span>
-          </label>
-          {status && <p className="music-panel__status" role="status">{status}</p>}
-          <p className="music-panel__note">{t('music.note')}</p>
+        <div className="music-panel" id={panelId} role="group" aria-label={t('music.button')}>
+          {music.supported && (
+            <>
+              <p className="music-panel__title">{t('music.title')}</p>
+              <button type="button" className="music-panel__play" onClick={togglePlay} aria-pressed={music.playing}>
+                <PlayPauseIcon playing={music.playing} />
+                {music.playing ? t('music.pause') : t('music.play')}
+              </button>
+              <label className="music-panel__volume">
+                <span>{t('music.volume')}</span>
+                <input
+                  type="range"
+                  min="0"
+                  max="100"
+                  step="5"
+                  value={pct}
+                  onChange={onVolume}
+                  aria-valuetext={`${pct}%`}
+                />
+                <span className="music-panel__pct" aria-hidden="true">{pct}%</span>
+              </label>
+              {status && <p className="music-panel__status" role="status">{status}</p>}
+              <p className="music-panel__note">{t('music.note')}</p>
+            </>
+          )}
+          <VoicePicker onChange={saveVoice} />
         </div>
       )}
     </div>

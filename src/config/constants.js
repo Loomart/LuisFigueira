@@ -15,6 +15,7 @@ export const STORAGE_KEYS = {
   SCREW_JAM: 'game.screwJam.progress', // niveles resueltos de Tornillos (solo con consentimiento de preferencias)
   SUDOKU: 'game.sudoku.progress', // niveles resueltos de Sudoku (solo con consentimiento de preferencias)
   MUSIC: 'site.music', // música de fondo: sonando o en pausa y volumen (solo con consentimiento de preferencias)
+  VOICE: 'site.voice', // voz de los juegos: 'female' o 'male' (solo con consentimiento de preferencias)
   PLAY_TIME: 'games.playTime', // límite diario de juego y tiempo jugado hoy (solo con consentimiento de preferencias)
 };
 

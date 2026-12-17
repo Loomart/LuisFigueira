@@ -2,7 +2,8 @@
 // se pause mientras suenan efectos, música o voz de un juego y vuelva después donde se quedó.
 //  - Efectos cortos: pingGameSound(segundos) en cada sonido (tapTheFly, scoutBoy, polarGangsters...).
 //  - Música propia de un juego: holdGameAudio(clave) al empezar y releaseGameAudio(clave) al parar.
-//  - Voz (Web Speech): se detecta sola consultando speechSynthesis.speaking, así cubre cualquier juego.
+//  - Voz: los audios pregrabados (lib/voice/player.js) hacen holdGameAudio('voice'); la del navegador
+//    (Web Speech) se detecta sola consultando speechSynthesis.speaking.
 // Un juego nuevo con sonido solo tiene que llamar a pingGameSound o holdGameAudio.
 
 const holds = new Set();

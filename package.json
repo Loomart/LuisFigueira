@@ -10,7 +10,9 @@
     "preview": "vite preview",
     "verify:traffic-jam": "node scripts/trafficJam/verify.mjs",
     "verify:screw-jam": "node scripts/screwJam/verify.mjs",
-    "verify:sudoku": "node scripts/sudoku/verify.mjs"
+    "verify:sudoku": "node scripts/sudoku/verify.mjs",
+    "voice:inventory": "node scripts/voice/inventory.mjs",
+    "voice:check": "node scripts/voice/inventory.mjs --check"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.89.0",

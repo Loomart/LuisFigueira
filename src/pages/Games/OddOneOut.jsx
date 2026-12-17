@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
+import { GROUPS } from '../../data/oddOneOut';
 import GameSettingsGate from '../../components/GameSettingsGate';
 import './OddOneOut.css';
 
@@ -8,16 +9,6 @@ import './OddOneOut.css';
 // varios dibujos de una misma familia (frutas, animales...) y uno que no encaja.
 // Al acertar, la voz explica por qué ("¡Sí! El coche no es una fruta.").
 // Al fallar, dice qué es lo que ha tocado ("La manzana es una fruta.").
-
-// Familias en orden de familiaridad: el ajuste `groupCount` usa las N primeras.
-// Nombres: games.oddOneOut.names.<id>; familias: games.oddOneOut.groups.<grupo>
-const GROUPS = [
-  { id: 'fruits', items: [['apple', '🍎'], ['banana', '🍌'], ['watermelon', '🍉'], ['strawberry', '🍓'], ['pear', '🍐'], ['orange', '🍊']] },
-  { id: 'animals', items: [['dog', '🐶'], ['cat', '🐱'], ['cow', '🐮'], ['pig', '🐷'], ['rabbit', '🐰'], ['frog', '🐸']] },
-  { id: 'vehicles', items: [['car', '🚗'], ['bus', '🚌'], ['bike', '🚲'], ['train', '🚂'], ['plane', '✈️'], ['boat', '⛵']] },
-  { id: 'toys', items: [['teddy', '🧸'], ['ball', '⚽'], ['kite', '🪁'], ['balloon', '🎈'], ['robot', '🤖'], ['puzzle', '🧩']] },
-  { id: 'clothes', items: [['shirt', '👕'], ['coat', '🧥'], ['sock', '🧦'], ['shoe', '👟'], ['cap', '🧢'], ['dress', '👗']] },
-].map((g) => ({ id: g.id, items: g.items.map(([id, emoji]) => ({ id, emoji, group: g.id })) }));
 
 const rand = (n) => Math.floor(Math.random() * n);
 

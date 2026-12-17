@@ -1,0 +1,9 @@
+# Generación de voces (scripts/voice/generate.py). Python 3.10–3.12 (Kokoro fija numpy 1.26).
+# Con GPU NVIDIA, instala antes PyTorch con CUDA (ver README.md); si no, pip pondrá la versión de CPU.
+kokoro>=0.9.4
+misaki[en]>=0.9.4
+soundfile
+numpy
+lameenc>=1.7
+# Solo para la voz masculina francesa (y la alternativa pt-PT): motor Piper.
+piper-tts>=1.5

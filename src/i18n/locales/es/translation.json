@@ -1631,7 +1631,7 @@
     }
   },
   "music": {
-    "button": "Música de fondo",
+    "button": "Música y voz",
     "title": "Música de fondo",
     "play": "Reproducir",
     "pause": "Pausar",
@@ -1639,5 +1639,13 @@
     "ducked": "En pausa mientras suena el juego",
     "waiting": "Sonará al tocar la página",
     "note": "Jazz lounge tranquilo, original y creado con código."
+  },
+  "voice": {
+    "title": "Voz de los juegos",
+    "female": "Femenina",
+    "male": "Masculina",
+    "listen": "Escuchar",
+    "sample": "¡Hola! Así sonará la voz en los juegos.",
+    "note": "Voces grabadas con Kokoro. Si una frase aún no tiene audio, habla la voz del navegador."
   }
 }
