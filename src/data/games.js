@@ -86,6 +86,13 @@ export const games = [
     cover: { colors: ['#fecaca', '#3b82f6'], main: '🚗', extras: ['🚚', '🏁'] },
     component: lazy(() => import('../pages/Games/TrafficJam')),
   },
+  {
+    id: 'screwJam',
+    emoji: '🔩',
+    category: 'learn',
+    cover: { colors: ['#fed7aa', '#64748b'], main: '🔩', extras: ['🧰', '🪛'] },
+    component: lazy(() => import('../pages/Games/ScrewJam')),
+  },
 
   // Descubrir: el mundo que les rodea
   {

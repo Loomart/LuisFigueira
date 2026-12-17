@@ -394,6 +394,10 @@
       "tapTheFly": {
         "title": "Apanha a mosca",
         "description": "Esmaga as moscas antes que o tempo acabe, mas deixa as joaninhas em paz!"
+      },
+      "screwJam": {
+        "title": "Parafusos",
+        "description": "Desaparafusa as peças e guarda cada parafuso na caixa da sua cor. 24 desafios, de principiante a especialista!"
       }
     },
     "ticTacToe": {
@@ -1306,6 +1310,33 @@
       "ladybugsBumped_one": "Tocaste em {{count}} joaninha",
       "ladybugsBumped_other": "Tocaste em {{count}} joaninhas",
       "again": "Jogar outra vez"
+    },
+    "screwJam": {
+      "goal": "Tira todos os parafusos das peças e guarda-os na caixa da sua cor.",
+      "help": "Toca num parafuso livre para o tirar: vai para a caixa da sua cor. Quando uma caixa enche, sai e chega outra. Uma peça cai quando lhe tiras todos os parafusos.",
+      "levels": "Níveis",
+      "level": "Nível {{n}}",
+      "tiers": {
+        "beginner": "Principiante",
+        "intermediate": "Intermédio",
+        "advanced": "Avançado",
+        "expert": "Especialista"
+      },
+      "progress": "{{done}} de {{total}} desafios resolvidos",
+      "noSave": "Os cookies de preferências estão desativados: o progresso esquece-se ao fechar a página.",
+      "left_one": "Falta {{count}} parafuso",
+      "left_other": "Faltam {{count}} parafusos",
+      "boardLabel": "Mesa com peças aparafusadas e caixas. Usa as setas do teclado para escolher um parafuso e Enter para o tirar.",
+      "undo": "Desfazer",
+      "reset": "Começar de novo",
+      "noBox": "Essa cor não tem caixa com espaço. Enche outra caixa para chegar uma nova.",
+      "wellDone": "Muito bem! Todas as peças estão soltas!",
+      "next": "Nível seguinte",
+      "again": "Jogar outra vez",
+      "solved": "resolvido",
+      "allDone": "Resolveste o último desafio. És um verdadeiro manitas!",
+      "stuckTitle": "Ups, não há espaço!",
+      "stuckText": "Nenhum parafuso livre tem uma caixa da sua cor com espaço. Não faz mal: desfaz a última jogada ou começa de novo."
     }
   },
   "projects": {
