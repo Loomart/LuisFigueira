@@ -331,6 +331,10 @@
         "title": "Iguais ou diferentes?",
         "description": "Olha para os dois desenhos. São iguais ou diferentes?"
       },
+      "spotTheDifference": {
+        "title": "Descobre as diferenças",
+        "description": "Dois desenhos quase iguais. Toca no que é diferente!"
+      },
       "alphabet": {
         "title": "O abecedário",
         "description": "Ouve a letra e toca nela. A, B, C… com desenhos!"
@@ -786,6 +790,17 @@
         "sun": "um sol",
         "star": "uma estrela"
       }
+    },
+    "spotTheDifference": {
+      "prompt": "Descobre as {{count}} diferenças!",
+      "allFound": "Encontraste todas!",
+      "wellDone": "Muito bem!",
+      "progress": "Desenho {{round}} de {{total}}",
+      "foundCount": "{{found}} de {{total}} encontradas",
+      "playAgain": "Jogar outra vez",
+      "listen": "Ouvir outra vez",
+      "left": "Primeiro desenho",
+      "right": "Segundo desenho"
     },
     "alphabet": {
       "prompt": "Onde está o {{name}}?",
@@ -1356,6 +1371,11 @@
         "sameDifferent": {
           "rounds": "Rondas por jogo",
           "similarChance": "Pares diferentes que se parecem (maçã vermelha e verde, urso e panda…)"
+        },
+        "spotTheDifference": {
+          "rounds": "Rondas por jogo",
+          "differences": "Diferenças por desenho",
+          "hintSeconds": "Segundos até aparecer uma pista"
         },
         "alphabet": {
           "rounds": "Rondas por jogo",

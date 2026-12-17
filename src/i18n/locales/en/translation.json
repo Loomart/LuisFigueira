@@ -331,6 +331,10 @@
         "title": "Same or Different?",
         "description": "Look at the two pictures. Are they the same or different?"
       },
+      "spotTheDifference": {
+        "title": "Spot the Difference",
+        "description": "Two pictures that are almost the same. Tap what's different!"
+      },
       "alphabet": {
         "title": "ABC",
         "description": "Listen to the letter and tap it. A, B, C… with pictures!"
@@ -786,6 +790,17 @@
         "sun": "a sun",
         "star": "a star"
       }
+    },
+    "spotTheDifference": {
+      "prompt": "Find the {{count}} differences!",
+      "allFound": "You found them all!",
+      "wellDone": "Well done!",
+      "progress": "Picture {{round}} of {{total}}",
+      "foundCount": "{{found}} of {{total}} found",
+      "playAgain": "Play again",
+      "listen": "Listen again",
+      "left": "First picture",
+      "right": "Second picture"
     },
     "alphabet": {
       "prompt": "Where is the letter {{name}}?",
@@ -1356,6 +1371,11 @@
         "sameDifferent": {
           "rounds": "Rounds per game",
           "similarChance": "Different pairs that look alike (red and green apple, bear and panda…)"
+        },
+        "spotTheDifference": {
+          "rounds": "Rounds per game",
+          "differences": "Differences per picture",
+          "hintSeconds": "Seconds before a hint"
         },
         "alphabet": {
           "rounds": "Rounds per game",

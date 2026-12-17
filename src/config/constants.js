@@ -19,6 +19,7 @@ export const THEMES = {
 
 export const COOKIE_KEYS = {
   THEME: 'theme',
+  GAME_SECTIONS: 'games_open_sections', // secciones abiertas de /games (solo con consentimiento de preferencias)
 };
 
 export const NOTIFICATION_TYPES = {

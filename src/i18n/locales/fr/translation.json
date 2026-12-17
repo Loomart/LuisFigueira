@@ -331,6 +331,10 @@
         "title": "Pareil ou différent ?",
         "description": "Regarde les deux images. Sont-elles pareilles ou différentes ?"
       },
+      "spotTheDifference": {
+        "title": "Jeu des différences",
+        "description": "Deux images presque pareilles. Touche ce qui a changé !"
+      },
       "alphabet": {
         "title": "ABC",
         "description": "Écoute la lettre et touche-la. A, B, C… avec des images !"
@@ -782,6 +786,17 @@
         "sun": "un soleil",
         "star": "une étoile"
       }
+    },
+    "spotTheDifference": {
+      "prompt": "Trouve les {{count}} différences !",
+      "allFound": "Tu les as toutes trouvées !",
+      "wellDone": "Bravo !",
+      "progress": "Image {{round}} sur {{total}}",
+      "foundCount": "{{found}} sur {{total}} trouvées",
+      "playAgain": "Rejouer",
+      "listen": "Réécouter",
+      "left": "Première image",
+      "right": "Deuxième image"
     },
     "alphabet": {
       "prompt": "Où est la lettre {{name}} ?",
@@ -1352,6 +1367,11 @@
         "sameDifferent": {
           "rounds": "Manches par partie",
           "similarChance": "Paires différentes qui se ressemblent (pomme rouge et verte, ours et panda…)"
+        },
+        "spotTheDifference": {
+          "rounds": "Manches par partie",
+          "differences": "Différences par image",
+          "hintSeconds": "Secondes avant l'indice"
         },
         "alphabet": {
           "rounds": "Manches par partie",

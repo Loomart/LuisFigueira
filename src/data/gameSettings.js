@@ -75,6 +75,11 @@ export const GAME_SETTINGS = {
     // % de las parejas diferentes que se parecen mucho (manzana roja y verde, oso y panda...).
     similarChance: { default: 50, min: 0, max: 100, step: 10, unit: '%' },
   },
+  spotTheDifference: {
+    rounds: { default: 4, min: 1, max: 12, step: 1 },
+    differences: { default: 3, min: 2, max: 6, step: 1 }, // las escenas tienen al menos 10 cosas
+    hintSeconds: { default: 20, min: 5, max: 120, step: 5, unit: 's' },
+  },
   alphabet: {
     rounds: { default: 5, min: 1, max: 20, step: 1 },
     options: { default: 3, min: 2, max: 4, step: 1 },
