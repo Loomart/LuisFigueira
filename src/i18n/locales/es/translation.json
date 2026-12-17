@@ -269,6 +269,27 @@
     "close": "Cerrar",
     "loading": "Cargando…",
     "comingSoon": "¡Próximamente!",
+    "categories": {
+      "learn": {
+        "title": "Aprende",
+        "description": "Números, letras, colores y formas."
+      },
+      "discover": {
+        "title": "Descubre",
+        "description": "Escucha, mira y encuentra cosas de cada día."
+      },
+      "adventure": {
+        "title": "Aventura",
+        "description": "Corre, salta y explora grandes mundos."
+      },
+      "arcade": {
+        "title": "Juego rápido",
+        "description": "Partidas cortas para jugar solo o con un amigo."
+      }
+    },
+    "count_one": "{{count}} juego",
+    "count_other": "{{count}} juegos",
+    "play": "Jugar",
     "items": {
       "ticTacToe": {
         "title": "Tres en raya",

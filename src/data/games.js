@@ -1,25 +1,144 @@
 import { lazy } from 'react';
+import penguin from '../assets/images/polarGangsters/p1.webp';
+import polarBear from '../assets/images/polarGangsters/b1.webp';
+import coin from '../assets/images/polarGangsters/coin.webp';
+import key from '../assets/images/polarGangsters/key.webp';
+import chest from '../assets/images/polarGangsters/chest.webp';
+import scout from '../assets/images/scoutBoy/run-0003.png';
+
+/**
+ * Game sections, shown as accordion panels in this order.
+ * - `id`: unique key, also used for i18n: games.categories.<id>.{title,description}
+ * - `emoji`: icon shown in the section header
+ * - `color`: accent color for the section header
+ * - `defaultOpen`: whether the section starts expanded
+ */
+export const gameCategories = [
+  { id: 'learn', emoji: '📚', color: '#4f46e5', defaultOpen: true },
+  { id: 'discover', emoji: '🔎', color: '#0891b2', defaultOpen: true },
+  { id: 'adventure', emoji: '🗺️', color: '#ea580c', defaultOpen: true },
+  { id: 'arcade', emoji: '🕹️', color: '#db2777', defaultOpen: true },
+];
 
 /**
  * Games registry.
  * - `id`: unique key, also used for i18n: games.items.<id>.{title,description}
- * - `emoji`: icon shown on the list card
+ * - `emoji`: small icon used in lists (e.g. the Admin game settings)
+ * - `category`: id of a section in `gameCategories`
+ * - `cover`: card picture, drawn by GameCover (no image files needed)
+ *     - `colors`: [from, to] background gradient
+ *     - `main`: big centered picture, an emoji string or an imported image
+ *     - `extras`: up to three smaller pictures around it (emoji or image)
  * - `component`: optional React component rendered inside the modal.
  *   If omitted, a "coming soon" message is shown.
+ *
+ * To add a game: add an entry here, add games.items.<id> to the three
+ * locale files (es, en, pt) and pick an existing `category`.
  */
 export const games = [
-  { id: 'ticTacToe', emoji: '❌⭕', component: lazy(() => import('../pages/Games/TicTacToe')) },
-  { id: 'shapeSorter', emoji: '🔷', component: lazy(() => import('../pages/Games/ShapeSorter')) },
-  { id: 'numbers', emoji: '🔢', component: lazy(() => import('../pages/Games/Numbers')) },
-  { id: 'drawNumbers', emoji: '✏️', component: lazy(() => import('../pages/Games/DrawNumbers')) },
-  { id: 'whatIsIt', emoji: '❓', component: lazy(() => import('../pages/Games/WhatIsIt')) },
-  { id: 'chores', emoji: '🧹', component: lazy(() => import('../pages/Games/Chores')) },
-  { id: 'vowels', emoji: '🔤', component: lazy(() => import('../pages/Games/Vowels')) },
-  { id: 'colors', emoji: '🎨', component: lazy(() => import('../pages/Games/Colors')) },
-  { id: 'animalSounds', emoji: '🐮', component: lazy(() => import('../pages/Games/AnimalSounds')) },
-  { id: 'schoolThings', emoji: '🎒', component: lazy(() => import('../pages/Games/SchoolThings')) },
-  { id: 'oddOneOut', emoji: '🧐', component: lazy(() => import('../pages/Games/OddOneOut')) },
-  { id: 'polarGangsters', emoji: '🐧', component: lazy(() => import('../pages/Games/PolarGangsters')) },
-  { id: 'polarGangstersAdventure', emoji: '🐧🏔️', component: lazy(() => import('../pages/Games/PolarGangstersAdventure')) },
-  { id: 'scoutBoy', emoji: '🏕️', component: lazy(() => import('../pages/Games/ScoutBoyAdventure')) },
+  // Aprender: números, letras, colores y formas
+  {
+    id: 'numbers',
+    emoji: '🔢',
+    category: 'learn',
+    cover: { colors: ['#fde68a', '#fb923c'], main: '🔢', extras: ['🍎', '🍎'] },
+    component: lazy(() => import('../pages/Games/Numbers')),
+  },
+  {
+    id: 'drawNumbers',
+    emoji: '✏️',
+    category: 'learn',
+    cover: { colors: ['#bfdbfe', '#818cf8'], main: '✏️', extras: ['3', 'A'] },
+    component: lazy(() => import('../pages/Games/DrawNumbers')),
+  },
+  {
+    id: 'vowels',
+    emoji: '🔤',
+    category: 'learn',
+    cover: { colors: ['#fbcfe8', '#c084fc'], main: '🔤', extras: ['🐝', '🦉'] },
+    component: lazy(() => import('../pages/Games/Vowels')),
+  },
+  {
+    id: 'colors',
+    emoji: '🎨',
+    category: 'learn',
+    cover: { colors: ['#fecaca', '#facc15'], main: '🎨', extras: ['🍓', '🐳'] },
+    component: lazy(() => import('../pages/Games/Colors')),
+  },
+  {
+    id: 'shapeSorter',
+    emoji: '🔷',
+    category: 'learn',
+    cover: { colors: ['#a7f3d0', '#38bdf8'], main: '🔷', extras: ['🔺', '🟡'] },
+    component: lazy(() => import('../pages/Games/ShapeSorter')),
+  },
+
+  // Descubrir: el mundo que les rodea
+  {
+    id: 'animalSounds',
+    emoji: '🐮',
+    category: 'discover',
+    cover: { colors: ['#bbf7d0', '#4ade80'], main: '🐮', extras: ['🐶', '🦆'] },
+    component: lazy(() => import('../pages/Games/AnimalSounds')),
+  },
+  {
+    id: 'schoolThings',
+    emoji: '🎒',
+    category: 'discover',
+    cover: { colors: ['#fef08a', '#f97316'], main: '🎒', extras: ['✏️', '📏'] },
+    component: lazy(() => import('../pages/Games/SchoolThings')),
+  },
+  {
+    id: 'chores',
+    emoji: '🧹',
+    category: 'discover',
+    cover: { colors: ['#e0f2fe', '#60a5fa'], main: '🧹', extras: ['🧺', '🍽️'] },
+    component: lazy(() => import('../pages/Games/Chores')),
+  },
+  {
+    id: 'oddOneOut',
+    emoji: '🧐',
+    category: 'discover',
+    cover: { colors: ['#ddd6fe', '#f472b6'], main: '🧐', extras: ['🎈', '🐷'] },
+    component: lazy(() => import('../pages/Games/OddOneOut')),
+  },
+  {
+    id: 'whatIsIt',
+    emoji: '❓',
+    category: 'discover',
+    cover: { colors: ['#fed7aa', '#f43f5e'], main: '❓', extras: ['🦒', '🚀'] },
+    component: lazy(() => import('../pages/Games/WhatIsIt')),
+  },
+
+  // Aventura: plataformas con mundos para explorar
+  {
+    id: 'polarGangstersAdventure',
+    emoji: '🐧🏔️',
+    category: 'adventure',
+    cover: { colors: ['#e0f2fe', '#38bdf8'], main: penguin, extras: [polarBear, key, chest] },
+    component: lazy(() => import('../pages/Games/PolarGangstersAdventure')),
+  },
+  {
+    id: 'scoutBoy',
+    emoji: '🏕️',
+    category: 'adventure',
+    cover: { colors: ['#fef3c7', '#65a30d'], main: scout, extras: ['⭐', '🏕️'] },
+    component: lazy(() => import('../pages/Games/ScoutBoyAdventure')),
+  },
+
+  // Juego rápido: partidas cortas, solo o con un amigo
+  {
+    id: 'polarGangsters',
+    emoji: '🐧',
+    category: 'arcade',
+    cover: { colors: ['#cffafe', '#6366f1'], main: penguin, extras: [coin, coin] },
+    component: lazy(() => import('../pages/Games/PolarGangsters')),
+  },
+  {
+    id: 'ticTacToe',
+    emoji: '❌⭕',
+    category: 'arcade',
+    cover: { colors: ['#fce7f3', '#a855f7'], main: '❌', extras: ['⭕', '⭕'] },
+    component: lazy(() => import('../pages/Games/TicTacToe')),
+  },
 ];
