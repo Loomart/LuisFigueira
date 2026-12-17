@@ -390,6 +390,10 @@
       "scoutBoy": {
         "title": "Scout Boy",
         "description": "Corre e salta pelo acampamento apanhando estrelas!"
+      },
+      "tapTheFly": {
+        "title": "Apanha a mosca",
+        "description": "Esmaga as moscas antes que o tempo acabe, mas deixa as joaninhas em paz!"
       }
     },
     "ticTacToe": {
@@ -1260,6 +1264,48 @@
       "next": "Próximo nível",
       "again": "Jogar outra vez",
       "allDone": "Resolveste o último desafio. És um especialista do trânsito!"
+    },
+    "tapTheFly": {
+      "intro": "Toca nas moscas antes que o tempo acabe!",
+      "start": "Começar",
+      "ready": "Prontos?",
+      "go": "Já!",
+      "kinds": {
+        "fly": "Mosca",
+        "fat": "Mosca gordinha",
+        "zippy": "Mosca veloz",
+        "golden": "Mosca dourada",
+        "clock": "Mosca relógio",
+        "ladybug": "Joaninha"
+      },
+      "pointsShort": "{{n}} pontos",
+      "twoTaps": "{{n}} pontos, 2 toques",
+      "extraSeconds": "+{{n}} segundos",
+      "dontTap": "Não toques! −{{n}}",
+      "comboTip": "Esmaga moscas seguidas para fazer combo: pontos a dobrar e a triplicar!",
+      "startSpeech": "Toca nas moscas! Mas não toques nas joaninhas!",
+      "ladybugOops": "Ups! Deixa a joaninha em paz!",
+      "hurry": "Faltam dez segundos!",
+      "comboSpeech": "Combo vezes {{n}}!",
+      "combo": "Combo ×{{n}}!",
+      "timeLeft_one": "Falta {{count}} segundo",
+      "timeLeft_other": "Faltam {{count}} segundos",
+      "points_one": "{{count}} ponto",
+      "points_other": "{{count}} pontos",
+      "soundOn": "Ligar o som",
+      "soundOff": "Desligar o som",
+      "fieldLabel": "Um jardim com moscas e joaninhas. Toca nas moscas.",
+      "timeUp": "Acabou o tempo!",
+      "timeUpSpeech_one": "Acabou o tempo! Conseguiste {{count}} ponto!",
+      "timeUpSpeech_other": "Acabou o tempo! Conseguiste {{count}} pontos!",
+      "newRecord": "Novo recorde!",
+      "best": "Recorde: {{score}}",
+      "stars_one": "{{count}} estrela",
+      "stars_other": "{{count}} estrelas",
+      "splatted": "Moscas esmagadas",
+      "ladybugsBumped_one": "Tocaste em {{count}} joaninha",
+      "ladybugsBumped_other": "Tocaste em {{count}} joaninhas",
+      "again": "Jogar outra vez"
     }
   },
   "projects": {
@@ -1460,6 +1506,13 @@
         "scoutBoy": {
           "jumpPower": "Força do salto",
           "enemySpeed": "Velocidade dos inimigos"
+        },
+        "tapTheFly": {
+          "seconds": "Tempo inicial",
+          "bonusSeconds": "Segundos extra da mosca relógio",
+          "ladybugPenalty": "Pontos perdidos ao tocar numa joaninha",
+          "maxFlies": "Máximo de moscas ao mesmo tempo",
+          "startSpeed": "Velocidade inicial (depois acelera)"
         }
       },
       "pick": "Escolhe um jogo"

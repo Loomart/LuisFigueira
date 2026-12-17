@@ -390,6 +390,10 @@
       "scoutBoy": {
         "title": "Scout Boy",
         "description": "¡Corre y salta por el campamento recogiendo estrellas!"
+      },
+      "tapTheFly": {
+        "title": "Atrapa la mosca",
+        "description": "¡Aplasta las moscas antes de que se acabe el tiempo, pero no toques las mariquitas!"
       }
     },
     "ticTacToe": {
@@ -1265,6 +1269,48 @@
       "next": "Siguiente nivel",
       "again": "Jugar otra vez",
       "allDone": "Has resuelto el último reto. ¡Eres un experto del tráfico!"
+    },
+    "tapTheFly": {
+      "intro": "¡Toca las moscas antes de que se acabe el tiempo!",
+      "start": "Empezar",
+      "ready": "¿Listos?",
+      "go": "¡Ya!",
+      "kinds": {
+        "fly": "Mosca",
+        "fat": "Mosca gordita",
+        "zippy": "Mosca veloz",
+        "golden": "Mosca dorada",
+        "clock": "Mosca reloj",
+        "ladybug": "Mariquita"
+      },
+      "pointsShort": "{{n}} puntos",
+      "twoTaps": "{{n}} puntos, 2 toques",
+      "extraSeconds": "+{{n}} segundos",
+      "dontTap": "¡No la toques! −{{n}}",
+      "comboTip": "Aplasta moscas seguidas para hacer combo: ¡puntos dobles y triples!",
+      "startSpeech": "¡Toca las moscas! ¡Pero no toques las mariquitas!",
+      "ladybugOops": "¡Uy! ¡Deja tranquila a la mariquita!",
+      "hurry": "¡Quedan diez segundos!",
+      "comboSpeech": "¡Combo por {{n}}!",
+      "combo": "¡Combo ×{{n}}!",
+      "timeLeft_one": "Queda {{count}} segundo",
+      "timeLeft_other": "Quedan {{count}} segundos",
+      "points_one": "{{count}} punto",
+      "points_other": "{{count}} puntos",
+      "soundOn": "Activar el sonido",
+      "soundOff": "Quitar el sonido",
+      "fieldLabel": "Un jardín con moscas y mariquitas. Toca las moscas.",
+      "timeUp": "¡Se acabó el tiempo!",
+      "timeUpSpeech_one": "¡Se acabó el tiempo! ¡Has conseguido {{count}} punto!",
+      "timeUpSpeech_other": "¡Se acabó el tiempo! ¡Has conseguido {{count}} puntos!",
+      "newRecord": "¡Nuevo récord!",
+      "best": "Récord: {{score}}",
+      "stars_one": "{{count}} estrella",
+      "stars_other": "{{count}} estrellas",
+      "splatted": "Moscas aplastadas",
+      "ladybugsBumped_one": "Has tocado {{count}} mariquita",
+      "ladybugsBumped_other": "Has tocado {{count}} mariquitas",
+      "again": "Jugar otra vez"
     }
   },
   "projects": {
@@ -1465,6 +1511,13 @@
         "scoutBoy": {
           "jumpPower": "Fuerza de salto",
           "enemySpeed": "Velocidad de los enemigos"
+        },
+        "tapTheFly": {
+          "seconds": "Tiempo inicial",
+          "bonusSeconds": "Segundos extra de la mosca reloj",
+          "ladybugPenalty": "Puntos que se pierden al tocar una mariquita",
+          "maxFlies": "Máximo de moscas a la vez",
+          "startSpeed": "Velocidad inicial (luego acelera)"
         }
       },
       "pick": "Elige un juego"

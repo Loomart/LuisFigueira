@@ -390,6 +390,10 @@
       "scoutBoy": {
         "title": "Scout Boy",
         "description": "Cours et saute dans le camp en ramassant des étoiles !"
+      },
+      "tapTheFly": {
+        "title": "Attrape la mouche",
+        "description": "Écrase les mouches avant la fin du temps, mais laisse les coccinelles tranquilles !"
       }
     },
     "ticTacToe": {
@@ -1255,6 +1259,48 @@
       "next": "Niveau suivant",
       "again": "Rejouer",
       "allDone": "Tu as résolu le dernier défi. Tu es un expert de la circulation !"
+    },
+    "tapTheFly": {
+      "intro": "Touche les mouches avant la fin du temps !",
+      "start": "Commencer",
+      "ready": "Prêts ?",
+      "go": "Partez !",
+      "kinds": {
+        "fly": "Mouche",
+        "fat": "Grosse mouche",
+        "zippy": "Mouche rapide",
+        "golden": "Mouche dorée",
+        "clock": "Mouche horloge",
+        "ladybug": "Coccinelle"
+      },
+      "pointsShort": "{{n}} points",
+      "twoTaps": "{{n}} points, 2 touches",
+      "extraSeconds": "+{{n}} secondes",
+      "dontTap": "Ne la touche pas ! −{{n}}",
+      "comboTip": "Écrase les mouches à la suite pour faire un combo : points doublés et triplés !",
+      "startSpeech": "Touche les mouches ! Mais ne touche pas les coccinelles !",
+      "ladybugOops": "Oups ! Laisse la coccinelle tranquille !",
+      "hurry": "Plus que dix secondes !",
+      "comboSpeech": "Combo fois {{n}} !",
+      "combo": "Combo ×{{n}} !",
+      "timeLeft_one": "Encore {{count}} seconde",
+      "timeLeft_other": "Encore {{count}} secondes",
+      "points_one": "{{count}} point",
+      "points_other": "{{count}} points",
+      "soundOn": "Activer le son",
+      "soundOff": "Couper le son",
+      "fieldLabel": "Un jardin avec des mouches et des coccinelles. Touche les mouches.",
+      "timeUp": "Temps écoulé !",
+      "timeUpSpeech_one": "Temps écoulé ! Tu as gagné {{count}} point !",
+      "timeUpSpeech_other": "Temps écoulé ! Tu as gagné {{count}} points !",
+      "newRecord": "Nouveau record !",
+      "best": "Record : {{score}}",
+      "stars_one": "{{count}} étoile",
+      "stars_other": "{{count}} étoiles",
+      "splatted": "Mouches écrasées",
+      "ladybugsBumped_one": "Tu as touché {{count}} coccinelle",
+      "ladybugsBumped_other": "Tu as touché {{count}} coccinelles",
+      "again": "Rejouer"
     }
   },
   "projects": {
@@ -1455,6 +1501,13 @@
         "scoutBoy": {
           "jumpPower": "Puissance du saut",
           "enemySpeed": "Vitesse des ennemis"
+        },
+        "tapTheFly": {
+          "seconds": "Temps de départ",
+          "bonusSeconds": "Secondes en plus de la mouche horloge",
+          "ladybugPenalty": "Points perdus en touchant une coccinelle",
+          "maxFlies": "Nombre maximum de mouches à la fois",
+          "startSpeed": "Vitesse de départ (puis elle accélère)"
         }
       },
       "pick": "Choisissez un jeu"

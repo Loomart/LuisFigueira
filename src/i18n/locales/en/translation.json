@@ -390,6 +390,10 @@
       "scoutBoy": {
         "title": "Scout Boy",
         "description": "Run and jump around the camp collecting stars!"
+      },
+      "tapTheFly": {
+        "title": "Tap the Fly",
+        "description": "Splat the flies before time runs out, but leave the ladybugs alone!"
       }
     },
     "ticTacToe": {
@@ -1259,6 +1263,48 @@
       "next": "Next level",
       "again": "Play again",
       "allDone": "You solved the last puzzle. You're a traffic expert!"
+    },
+    "tapTheFly": {
+      "intro": "Tap the flies before time runs out!",
+      "start": "Start",
+      "ready": "Ready?",
+      "go": "Go!",
+      "kinds": {
+        "fly": "Fly",
+        "fat": "Chubby fly",
+        "zippy": "Zippy fly",
+        "golden": "Golden fly",
+        "clock": "Clock fly",
+        "ladybug": "Ladybug"
+      },
+      "pointsShort": "{{n}} points",
+      "twoTaps": "{{n}} points, 2 taps",
+      "extraSeconds": "+{{n}} seconds",
+      "dontTap": "Don't tap! −{{n}}",
+      "comboTip": "Splat flies one after another for a combo: double and triple points!",
+      "startSpeech": "Tap the flies! But don't touch the ladybugs!",
+      "ladybugOops": "Oops! Leave the ladybug alone!",
+      "hurry": "Ten seconds left!",
+      "comboSpeech": "Combo times {{n}}!",
+      "combo": "Combo ×{{n}}!",
+      "timeLeft_one": "{{count}} second left",
+      "timeLeft_other": "{{count}} seconds left",
+      "points_one": "{{count}} point",
+      "points_other": "{{count}} points",
+      "soundOn": "Turn sound on",
+      "soundOff": "Turn sound off",
+      "fieldLabel": "A garden with flies and ladybugs. Tap the flies.",
+      "timeUp": "Time's up!",
+      "timeUpSpeech_one": "Time's up! You got {{count}} point!",
+      "timeUpSpeech_other": "Time's up! You got {{count}} points!",
+      "newRecord": "New record!",
+      "best": "Best score: {{score}}",
+      "stars_one": "{{count}} star",
+      "stars_other": "{{count}} stars",
+      "splatted": "Flies splatted",
+      "ladybugsBumped_one": "You bumped {{count}} ladybug",
+      "ladybugsBumped_other": "You bumped {{count}} ladybugs",
+      "again": "Play again"
     }
   },
   "projects": {
@@ -1459,6 +1505,13 @@
         "scoutBoy": {
           "jumpPower": "Jump power",
           "enemySpeed": "Enemy speed"
+        },
+        "tapTheFly": {
+          "seconds": "Starting time",
+          "bonusSeconds": "Extra seconds from the clock fly",
+          "ladybugPenalty": "Points lost for tapping a ladybug",
+          "maxFlies": "Most flies at once",
+          "startSpeed": "Starting speed (then it speeds up)"
         }
       },
       "pick": "Pick a game"

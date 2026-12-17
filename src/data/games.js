@@ -169,4 +169,11 @@ export const games = [
     cover: { colors: ['#fce7f3', '#a855f7'], main: '❌', extras: ['⭕', '⭕'] },
     component: lazy(() => import('../pages/Games/TicTacToe')),
   },
+  {
+    id: 'tapTheFly',
+    emoji: '🪰',
+    category: 'arcade',
+    cover: { colors: ['#d9f99d', '#f59e0b'], main: '🪰', extras: ['🐞', '⏱️', '⭐'] },
+    component: lazy(() => import('../pages/Games/TapTheFly')),
+  },
 ];
