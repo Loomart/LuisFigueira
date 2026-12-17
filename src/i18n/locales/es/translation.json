@@ -397,7 +397,7 @@
       },
       "screwJam": {
         "title": "Tornillos",
-        "description": "Destornilla las piezas y guarda cada tornillo en la caja de su color. ¡24 retos, de principiante a experto!"
+        "description": "Destornilla las piezas y guarda cada tornillo en la caja de su color. ¡124 retos, de principiante a genio!"
       },
       "sudoku": {
         "title": "Sudoku",
@@ -1329,9 +1329,14 @@
         "beginner": "Principiante",
         "intermediate": "Intermedio",
         "advanced": "Avanzado",
-        "expert": "Experto"
+        "expert": "Experto",
+        "master": "Maestro",
+        "champion": "Campeón",
+        "legend": "Leyenda",
+        "genius": "Genio"
       },
       "progress": "{{done}} de {{total}} retos resueltos",
+      "tierProgress": "{{done}} de {{total}} resueltos",
       "noSave": "Las cookies de preferencias están desactivadas: el progreso se olvida al cerrar la página.",
       "left_one": "Queda {{count}} tornillo",
       "left_other": "Quedan {{count}} tornillos",

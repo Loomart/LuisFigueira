@@ -2,8 +2,11 @@
  * Reglas de "Tornillos" sin dependencias de Phaser: las usan el juego y los scripts de scripts/screwJam/.
  *
  * Un nivel (ver levels.js):
- *   plates: [[x, y, w, h, [[cx, cy, color], ...]], ...]  de abajo (primera) a arriba (última).
+ *   plates: [[x, y, w, h, [[cx, cy, color], ...], forma?], ...]  de abajo (primera) a arriba (última).
  *           Medidas en casillas de un tablero COLS × ROWS; cada tornillo está en el centro de la casilla (cx, cy).
+ *           `forma` (opcional) es una máscara por filas dentro del rectángulo, p. ej. '110/011' (una S);
+ *           sin ella la pieza es el rectángulo entero.
+ *           Dos tornillos pueden compartir casilla si son de piezas distintas: el de abajo queda tapado.
  *   boxes:  colores de las cajas, en el orden en que van llegando.
  *   slots:  cuántas cajas hay a la vez sobre la mesa.
  *
@@ -21,14 +24,26 @@ export const CAP = 3;
 export function parseLevel(raw) {
   const plates = [];
   const screws = [];
-  raw.plates.forEach(([x, y, w, h, list], plate) => {
-    plates.push({ x, y, w, h, count: list.length });
+  raw.plates.forEach(([x, y, w, h, list, shape], plate) => {
+    const mask = shape ? shape.split('/') : null;
+    if (mask && (mask.length !== h || mask.some((row) => row.length !== w || !/^[01]+$/.test(row)))) throw new Error(`Bad shape on plate ${plate}`);
+    const p = { x, y, w, h, count: list.length, mask };
+    plates.push(p);
+    const here = new Set();
     list.forEach(([cx, cy, color]) => {
-      if (cx < x || cy < y || cx >= x + w || cy >= y + h) throw new Error(`Screw outside plate ${plate}`);
+      if (!plateHas(p, cx, cy)) throw new Error(`Screw outside plate ${plate}`);
+      if (here.has(`${cx},${cy}`)) throw new Error(`Two screws in one cell of plate ${plate}`);
+      here.add(`${cx},${cy}`);
       screws.push({ id: screws.length, plate, cx, cy, color });
     });
   });
   return { plates, screws, boxes: raw.boxes.slice(), slots: raw.slots };
+}
+
+/** ¿La pieza ocupa la casilla (cx, cy)? (rectángulo y, si la hay, máscara de forma) */
+export function plateHas(p, cx, cy) {
+  if (cx < p.x || cy < p.y || cx >= p.x + p.w || cy >= p.y + p.h) return false;
+  return !p.mask || p.mask[cy - p.y][cx - p.x] === '1';
 }
 
 export function initState(L) {
@@ -54,8 +69,7 @@ export const cloneState = (st) => ({
 /** Pieza que tapa el tornillo (la de más arriba), o -1 si se puede sacar. */
 export function coveredBy(L, st, s) {
   for (let q = L.plates.length - 1; q > s.plate; q -= 1) {
-    const p = L.plates[q];
-    if (st.left[q] > 0 && s.cx >= p.x && s.cx < p.x + p.w && s.cy >= p.y && s.cy < p.y + p.h) return q;
+    if (st.left[q] > 0 && plateHas(L.plates[q], s.cx, s.cy)) return q;
   }
   return -1;
 }

@@ -9,7 +9,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - `npm run preview`: Preview the production build.
 - `npm run lint`: ESLint.
 - `npm run verify:traffic-jam`: re-solves the 40 Traffic Jam levels (BFS) and checks they are solvable, their stored minimum is right and difficulty never drops.
-- `npm run verify:screw-jam`: checks the 24 Screws levels are solvable, not stuck from the start and never get easier.
+- `npm run verify:screw-jam`: checks the 124 Screws levels are solvable, not stuck from the start and never get easier.
 - `npm run verify:sudoku`: checks the 124 Sudoku levels (31 per tier) have exactly one solution, are solvable by logic alone with their tier's techniques, never get easier and keep the ids that saved progress uses.
 - There is no test framework or test files.
 
