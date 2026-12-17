@@ -11,13 +11,13 @@ import scout from '../assets/images/scoutBoy/run-0003.png';
  * - `id`: unique key, also used for i18n: games.categories.<id>.{title,description}
  * - `emoji`: icon shown in the section header
  * - `color`: accent color for the section header
- * - `defaultOpen`: whether the section starts expanded
+ * All sections start collapsed; the Games page remembers which ones are open (cookie, with preferences consent).
  */
 export const gameCategories = [
-  { id: 'learn', emoji: '📚', color: '#4f46e5', defaultOpen: true },
-  { id: 'discover', emoji: '🔎', color: '#0891b2', defaultOpen: true },
-  { id: 'adventure', emoji: '🗺️', color: '#ea580c', defaultOpen: true },
-  { id: 'arcade', emoji: '🕹️', color: '#db2777', defaultOpen: true },
+  { id: 'learn', emoji: '📚', color: '#4f46e5' },
+  { id: 'discover', emoji: '🔎', color: '#0891b2' },
+  { id: 'adventure', emoji: '🗺️', color: '#ea580c' },
+  { id: 'arcade', emoji: '🕹️', color: '#db2777' },
 ];
 
 /**

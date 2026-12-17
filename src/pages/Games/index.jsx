@@ -1,6 +1,8 @@
-import { Suspense, useCallback, useState } from 'react';
+import { Suspense, useCallback, useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import Modal from '../../components/Modal';
+import { COOKIE_KEYS } from '../../config/constants';
+import { useConsent } from '../../context/useConsent';
 import { gameCategories, games } from '../../data/games';
 import GameCover from './GameCover';
 import './Games.css';
@@ -16,21 +18,46 @@ if (import.meta.env.DEV) {
     .forEach((g) => console.warn(`[games] "${g.id}" has unknown category "${g.category}" and is not shown.`));
 }
 
+// Open sections are remembered in a cookie (comma-separated ids), only with preferences consent.
+// Without it, every visit starts with all sections collapsed.
+const SECTION_COOKIE_MAX_AGE = 60 * 60 * 24 * 365;
+
+const readOpenSections = () => {
+  const match = document.cookie.match(new RegExp(`(?:^|; )${COOKIE_KEYS.GAME_SECTIONS}=([^;]*)`));
+  if (!match) return null;
+  const known = new Set(sections.map((s) => s.id));
+  return new Set(decodeURIComponent(match[1]).split(',').filter((id) => known.has(id)));
+};
+
+const writeOpenSections = (ids) => {
+  const value = encodeURIComponent([...ids].join(','));
+  document.cookie = `${COOKIE_KEYS.GAME_SECTIONS}=${value}; path=/; max-age=${SECTION_COOKIE_MAX_AGE}; SameSite=Lax`;
+};
+
 const Games = () => {
   const { t } = useTranslation();
   const [selectedId, setSelectedId] = useState(null);
-  const [openIds, setOpenIds] = useState(
-    () => new Set(sections.filter((s) => s.defaultOpen).map((s) => s.id)),
-  );
+  const { consent } = useConsent() || { consent: { preferences: false } };
+  const canPersist = Boolean(consent?.preferences);
+  const [openIds, setOpenIds] = useState(() => new Set());
+  const restored = useRef(false);
   const closeModal = useCallback(() => setSelectedId(null), []);
 
-  const toggleSection = (id) =>
-    setOpenIds((prev) => {
-      const next = new Set(prev);
-      if (next.has(id)) next.delete(id);
-      else next.add(id);
-      return next;
-    });
+  // Consent is read asynchronously, so restore once it says yes. No cookie yet: keep the current state.
+  useEffect(() => {
+    if (!canPersist || restored.current) return;
+    restored.current = true;
+    const saved = readOpenSections();
+    if (saved) setOpenIds(saved);
+  }, [canPersist]);
+
+  const toggleSection = (id) => {
+    const next = new Set(openIds);
+    if (next.has(id)) next.delete(id);
+    else next.add(id);
+    setOpenIds(next);
+    if (canPersist) writeOpenSections(next);
+  };
 
   const selected = games.find((g) => g.id === selectedId);
   const GameComponent = selected?.component;
