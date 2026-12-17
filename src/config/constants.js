@@ -11,6 +11,7 @@ export const STORAGE_KEYS = {
   GAME_PREFS: 'game.polarGangsters.prefs', // volumen/tiempo del juego (solo con consentimiento de preferencias)
   SCOUT_BOY_PREFS: 'game.scoutBoy.prefs', // volumen de música y efectos (solo con consentimiento de preferencias)
   TAP_THE_FLY_PREFS: 'game.tapTheFly.prefs', // récord y silencio de "Atrapa la mosca" (solo con consentimiento de preferencias)
+  TRAFFIC_JAM: 'game.trafficJam.progress', // niveles resueltos de Atasco (solo con consentimiento de preferencias)
   PLAY_TIME: 'games.playTime', // límite diario de juego y tiempo jugado hoy (solo con consentimiento de preferencias)
 };
 
