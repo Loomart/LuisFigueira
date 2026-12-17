@@ -327,6 +327,10 @@
         "title": "Odd One Out",
         "description": "One of the pictures doesn't belong. Can you find it?"
       },
+      "spotTheDifference": {
+        "title": "Spot the Difference",
+        "description": "Two pictures that are almost the same. Tap what's different!"
+      },
       "alphabet": {
         "title": "ABC",
         "description": "Listen to the letter and tap it. A, B, C… with pictures!"
@@ -743,6 +747,17 @@
         "cap": "the cap",
         "dress": "the dress"
       }
+    },
+    "spotTheDifference": {
+      "prompt": "Find the {{count}} differences!",
+      "allFound": "You found them all!",
+      "wellDone": "Well done!",
+      "progress": "Picture {{round}} of {{total}}",
+      "foundCount": "{{found}} of {{total}} found",
+      "playAgain": "Play again",
+      "listen": "Listen again",
+      "left": "First picture",
+      "right": "Second picture"
     },
     "alphabet": {
       "prompt": "Where is the letter {{name}}?",
@@ -1309,6 +1324,11 @@
           "rounds": "Rounds per game",
           "options": "Pictures per round",
           "groupCount": "Groups in play (fruits, animals, vehicles, toys, clothes)"
+        },
+        "spotTheDifference": {
+          "rounds": "Rounds per game",
+          "differences": "Differences per picture",
+          "hintSeconds": "Seconds before a hint"
         },
         "alphabet": {
           "rounds": "Rounds per game",
