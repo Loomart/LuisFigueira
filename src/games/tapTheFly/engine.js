@@ -491,6 +491,8 @@ export function createEngine({ canvas, settings, reduced = false, sfx, tx, onHud
       last = performance.now();
       raf = requestAnimationFrame(frame);
     },
+    /** Segundos jugados (la dificultad sube con ellos; la música los usa para acelerar). */
+    getElapsed: () => s.elapsed,
     destroy() {
       destroyed = true;
       cancelAnimationFrame(raf);

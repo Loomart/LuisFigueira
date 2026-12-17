@@ -95,3 +95,8 @@
 @media (prefers-reduced-motion: reduce) {
   .ttf-start, .ttf-low, .ttf-trophy, .ttf-stars span.on, .ttf-bonus { animation: none; }
 }
+
+/* Botón de música (inicio y final): arriba a la derecha, sin empujar el contenido. */
+.ttf-corner { display: flex; justify-content: flex-end; height: 0; position: relative; z-index: 1; }
+.ttf-corner + .ttf .ttf-lead,
+.ttf-corner + .ttf .ttf-stars { padding-inline: 3.1rem; }

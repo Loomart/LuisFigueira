@@ -7,8 +7,11 @@
 //  - Se pausa sola mientras suena un juego (lib/gameAudio) y vuelve tras un pequeño margen sin sonidos,
 //    para no parpadear entre efectos seguidos ni pisar las explicaciones de voz.
 //  - Los navegadores solo dejan sonar tras un gesto: empieza con el primer toque o tecla en la página.
+//  - Un juego puede poner su propia música con setGameTrack(pista): la lounge se calla (y guarda su compás),
+//    suena la del juego con el mismo play/pausa/volumen, y al quitarla (null) vuelve la lounge. Los efectos
+//    del juego no la pausan; mientras habla la voz solo baja de volumen.
 
-import { isGameAudioBusy, subscribeGameAudio } from './gameAudio';
+import { isGameAudioBusy, isVoiceBusy, subscribeGameAudio } from './gameAudio';
 
 const BPM = 74;
 const SWING = 0.22; // corcheas largas-cortas
@@ -19,6 +22,8 @@ const TICK_MS = 90;
 const LEVEL = 0.55; // ganancia con el volumen al 100 %
 const RESUME_DELAY_MS = 1200; // silencio del juego necesario antes de volver
 const POLL_MS = 200;
+const GAME_DUCK = 0.3; // volumen relativo de la música de un juego mientras habla la voz
+const SWITCH_FADE = 0.35; // s de fundido al cambiar entre la lounge y la música de un juego
 export const DEFAULT_VOLUME = 0.25;
 
 const hz = (midi) => 440 * 2 ** ((midi - 69) / 12);
@@ -49,6 +54,14 @@ let ctx = null;
 let out = null; // volumen y fundidos
 let mix = null; // suma de instrumentos (antes del filtro)
 let keysBus = null; // piano eléctrico (con trémolo)
+let loungeBus = null; // toda la lounge (se apaga mientras suena la música de un juego)
+let gameBus = null; // música del juego activo
+let gameDuck = null; // baja la música del juego mientras habla la voz (o la silencia el juego)
+let gameTrack = null; // pista del juego activo ({ steps, stepDur, setup, schedule }) o null
+let gameStep = 0;
+let gameLoop = 0;
+let gameMuted = false;
+let voiceDucked = false;
 let noiseBuf = null;
 let timer = null;
 let step = 0;
@@ -83,7 +96,7 @@ const startVinyl = () => {
   f.Q.value = 0.6;
   const g = ctx.createGain();
   g.gain.value = 0.12;
-  src.connect(f).connect(g).connect(out);
+  src.connect(f).connect(g).connect(loungeBus);
   src.start();
 };
 
@@ -104,12 +117,20 @@ const ensureCtx = () => {
   out = ctx.createGain();
   out.gain.value = 0;
   out.connect(ctx.destination);
+  loungeBus = ctx.createGain();
+  loungeBus.gain.value = gameTrack ? 0 : 1;
+  loungeBus.connect(out);
+  gameDuck = ctx.createGain();
+  gameDuck.gain.value = gameTrack ? 1 : 0;
+  gameDuck.connect(out);
+  gameBus = ctx.createGain();
+  gameBus.connect(gameDuck);
   // Filtro paso bajo: sonido cálido y algo apagado, como de cinta.
   const warm = ctx.createBiquadFilter();
   warm.type = 'lowpass';
   warm.frequency.value = 3200;
   warm.Q.value = 0.5;
-  warm.connect(out);
+  warm.connect(loungeBus);
   mix = ctx.createGain();
   mix.connect(warm);
   // Reverberación suave de sala.
@@ -252,6 +273,14 @@ const tick = () => {
   // Si el contexto estuvo parado, no programes el tiempo perdido de golpe.
   if (nextTime < ctx.currentTime) nextTime = ctx.currentTime + 0.05;
   while (nextTime < ctx.currentTime + LOOKAHEAD) {
+    if (gameTrack) {
+      gameTrack.setup(ctx, gameBus);
+      gameTrack.schedule(gameStep, nextTime, gameLoop);
+      nextTime += gameTrack.stepDur(gameStep);
+      gameStep += 1;
+      if (gameStep >= gameTrack.steps) { gameStep = 0; gameLoop += 1; }
+      continue;
+    }
     schedule(step, nextTime);
     nextTime += EIGHTH * (step % 2 === 0 ? 1 + SWING : 1 - SWING);
     step += 1;
@@ -267,6 +296,7 @@ const state = {
   started: false, // se ha intentado arrancar (existe el AudioContext)
   running: false, // el navegador deja sonar ahora (tras un gesto o si ya tenía permiso)
   ducked: false, // en pausa porque suena un juego
+  game: false, // suena la música de un juego en vez de la lounge
   supported: typeof window !== 'undefined' && !!(window.AudioContext || window.webkitAudioContext),
 };
 let snapshot = { ...state };
@@ -310,8 +340,27 @@ const apply = () => {
   }
 };
 
+// Volumen de la música del juego: baja mientras habla la voz y se calla si el juego está silenciado.
+const applyGameDuck = (seconds = 0.25) => {
+  if (!ctx || !gameTrack) return;
+  const v = gameMuted ? 0 : voiceDucked ? GAME_DUCK : 1;
+  const now = ctx.currentTime;
+  gameDuck.gain.cancelScheduledValues(now);
+  gameDuck.gain.setValueAtTime(gameDuck.gain.value, now);
+  gameDuck.gain.linearRampToValueAtTime(v, now + seconds);
+};
+
 const poll = () => {
   const now = performance.now();
+  if (gameTrack) {
+    // Con música de juego, los efectos no la pausan: solo la voz la baja un poco.
+    const voice = isVoiceBusy();
+    if (voice !== voiceDucked) {
+      voiceDucked = voice;
+      applyGameDuck(voice ? 0.15 : 0.6);
+    }
+    return;
+  }
   if (isGameAudioBusy()) {
     lastBusy = now;
     if (!state.ducked) { state.ducked = true; emit(); apply(); }
@@ -375,8 +424,38 @@ export const backgroundMusic = {
     emit();
     if (ctx && audible()) ramp(target(), 0.08);
   },
+  /** Música propia de un juego (p. ej. createChaseTrack de Atrapa la mosca) o null para volver a la lounge. */
+  setGameTrack(track) {
+    if (track === gameTrack) return;
+    gameTrack = track || null;
+    gameStep = 0;
+    gameLoop = 0;
+    voiceDucked = false;
+    gameMuted = false;
+    state.game = !!gameTrack;
+    if (gameTrack) state.ducked = false; // los efectos del juego ya no pausan
+    lastBusy = performance.now(); // al volver a la lounge, espera a que el juego calle
+    if (ctx) {
+      const now = ctx.currentTime;
+      [[loungeBus, gameTrack ? 0 : 1], [gameDuck, gameTrack ? 1 : 0]].forEach(([node, v]) => {
+        node.gain.cancelScheduledValues(now);
+        node.gain.setValueAtTime(node.gain.value, now);
+        node.gain.linearRampToValueAtTime(v, now + SWITCH_FADE);
+      });
+      // Corta lo programado por delante para que entre ya la otra música.
+      nextTime = Math.min(nextTime, now + 0.05);
+    }
+    poll();
+    emit();
+    apply();
+  },
+  /** El botón de silencio del juego también calla su música (sin tocar la preferencia de la web). */
+  setGameTrackMuted(muted) {
+    gameMuted = !!muted;
+    applyGameDuck(0.15);
+  },
   /** Solo para pruebas. */
-  _debug: () => ({ ctxState: ctx?.state, time: ctx?.currentTime, step, loop, gain: out?.gain.value, pollTimer: !!pollTimer }),
+  _debug: () => ({ game: !!gameTrack, gameStep, gameLoop, gameDuck: gameDuck?.gain.value, lounge: loungeBus?.gain.value, ctxState: ctx?.state, time: ctx?.currentTime, step, loop, gain: out?.gain.value, pollTimer: !!pollTimer }),
 };
 
 if (import.meta.env?.DEV && typeof window !== 'undefined') window.__bgMusic = backgroundMusic;

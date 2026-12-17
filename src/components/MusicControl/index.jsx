@@ -1,4 +1,5 @@
-import React, { useEffect, useId, useRef, useState, useSyncExternalStore } from 'react';
+import React, { useEffect, useId, useLayoutEffect, useRef, useState, useSyncExternalStore } from 'react';
+import { createPortal } from 'react-dom';
 import { useTranslation } from 'react-i18next';
 import { backgroundMusic } from '../../lib/backgroundMusic';
 import { STORAGE_KEYS } from '../../config/constants';
@@ -25,12 +26,18 @@ const PlayPauseIcon = ({ playing }) => (
 
 // Botón de la cabecera con la música de fondo de la web: play/pausa y volumen.
 // La preferencia solo se guarda si se aceptan las cookies de preferencias.
-const MusicControl = () => {
+// variant="game": el mismo control dentro de un juego (la ventana del juego tapa la cabecera). Gobierna
+// igual la música que suene (la lounge o la del juego); el panel se pinta fuera de la ventana, fijo bajo
+// el botón, para que el scroll de la ventana no lo recorte.
+const MusicControl = ({ variant = 'header' }) => {
+  const inGame = variant === 'game';
   const { t } = useTranslation();
   const { consent } = useConsent() || { consent: { preferences: false } };
   const music = useSyncExternalStore(backgroundMusic.subscribe, backgroundMusic.getSnapshot);
   const [open, setOpen] = useState(false);
   const rootRef = useRef(null);
+  const panelRef = useRef(null);
+  const [pos, setPos] = useState(null);
   const panelId = useId();
   const loadedRef = useRef(false);
 
@@ -71,7 +78,9 @@ const MusicControl = () => {
   // Cierra el panel al tocar fuera o con Escape.
   useEffect(() => {
     if (!open) return undefined;
-    const onDown = (e) => { if (!rootRef.current?.contains(e.target)) setOpen(false); };
+    const onDown = (e) => {
+      if (!rootRef.current?.contains(e.target) && !panelRef.current?.contains(e.target)) setOpen(false);
+    };
     const onKey = (e) => { if (e.key === 'Escape') setOpen(false); };
     document.addEventListener('pointerdown', onDown);
     document.addEventListener('keydown', onKey);
@@ -81,6 +90,18 @@ const MusicControl = () => {
     };
   }, [open]);
 
+
+  // En un juego: coloca el panel bajo el botón (alineado a su derecha) y síguelo al redimensionar.
+  useLayoutEffect(() => {
+    if (!open || !inGame) return undefined;
+    const place = () => {
+      const r = rootRef.current?.getBoundingClientRect();
+      if (r) setPos({ top: Math.round(r.bottom + 8), right: Math.max(8, Math.round(window.innerWidth - r.right)) });
+    };
+    place();
+    window.addEventListener('resize', place);
+    return () => window.removeEventListener('resize', place);
+  }, [open, inGame]);
 
   const togglePlay = () => {
     if (music.playing) backgroundMusic.pause(); else backgroundMusic.play();
@@ -98,10 +119,12 @@ const MusicControl = () => {
   let status = null;
   if (music.playing && music.ducked) status = t('music.ducked');
   else if (music.playing && !music.running) status = t('music.waiting');
+  else if (music.playing && music.game) status = t('music.gameTrack');
   const pct = Math.round(music.volume * 100);
+  const wrap = (node) => (inGame ? createPortal(node, document.body) : node);
 
   return (
-    <div className="music-control" ref={rootRef}>
+    <div className={`music-control${inGame ? ' music-control--game' : ''}`} ref={rootRef}>
       <button
         type="button"
         className={`music-toggle ${sounding ? 'is-playing' : ''}`}
@@ -113,8 +136,15 @@ const MusicControl = () => {
       >
         <span className="music-toggle__icon"><NoteIcon off={!music.playing} /></span>
       </button>
-      {open && (
-        <div className="music-panel" id={panelId} role="group" aria-label={t('music.button')}>
+      {open && (!inGame || pos) && wrap(
+        <div
+          className={`music-panel${inGame ? ' music-panel--game' : ''}`}
+          id={panelId}
+          role="group"
+          aria-label={t('music.button')}
+          ref={panelRef}
+          style={inGame ? { top: pos.top, right: pos.right } : undefined}
+        >
           {music.supported && (
             <>
               <p className="music-panel__title">{t('music.title')}</p>
