@@ -5,6 +5,18 @@
 .sd-progress { margin: 0; opacity: 0.8; }
 .sd-note { margin: 0; font-size: 0.85rem; opacity: 0.7; max-width: 520px; }
 
+.sd-tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.4rem; width: min(560px, 100%); }
+.sd-tab {
+  display: flex; flex-direction: column; align-items: center; gap: 0.1rem; min-width: 0; padding: 0.45rem 0.25rem;
+  font: inherit; font-weight: 800; cursor: pointer;
+  color: var(--text-color); background: var(--card-bg);
+  border: 2px solid var(--tier-color); border-radius: 12px;
+}
+.sd-tab-name { font-size: 0.85rem; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sd-tab-count { font-size: 0.75rem; font-weight: 700; opacity: 0.8; }
+.sd-tab.is-on { color: #fff; background: var(--tier-color); }
+.sd-tab:focus-visible { outline: 3px solid var(--tier-color); outline-offset: 2px; }
+
 .sd-tier { width: min(560px, 100%); }
 .sd-tier-title {
   display: flex; align-items: center; justify-content: space-between; gap: 0.5rem;
@@ -118,8 +130,10 @@
 .sd-btn--ghost { padding: 0.4rem 0.9rem; }
 
 @media (max-width: 480px) {
-  .sd-grid { gap: 0.35rem; grid-template-columns: repeat(3, 1fr); }
-  .sd-cell-btn { font-size: 1.1rem; border-width: 2px; aspect-ratio: 1 / 0.7; }
+  .sd-grid { gap: 0.35rem; grid-template-columns: repeat(5, 1fr); }
+  .sd-cell-btn { font-size: 1.05rem; border-width: 2px; aspect-ratio: 1 / 0.85; border-radius: 12px; }
+  .sd-tabs { gap: 0.3rem; }
+  .sd-tab-name { font-size: 0.72rem; letter-spacing: -0.01em; }
   .sd-win { inset: 12% 3%; max-height: 76%; }
   .sd-win-title { font-size: 1.3rem; }
   .sd-key { min-height: 48px; font-size: 1.4rem; }
