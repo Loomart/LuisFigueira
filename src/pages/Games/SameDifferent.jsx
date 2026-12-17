@@ -49,7 +49,7 @@ const newQuestion = (similarChance, prev) => {
     pair = pick(LOOKALIKES.filter((p) => !p.some((it) => it.id === prev.leftId)));
   } else {
     const a = pick(fresh);
-    pair = [a, pick(LOOKALIKES.filter((p) => !p.includes(a)).flat())];
+    pair = [a, pick(LOOKALIKES.filter((p) => !p.includes(a)).flat().filter((it) => it.id !== prev.leftId))];
   }
   const [left, right] = Math.random() < 0.5 ? pair : [pair[1], pair[0]];
   return { left, right, same };
