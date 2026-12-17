@@ -93,6 +93,13 @@ export const games = [
     cover: { colors: ['#fed7aa', '#64748b'], main: '🔩', extras: ['🧰', '🪛'] },
     component: lazy(() => import('../pages/Games/ScrewJam')),
   },
+  {
+    id: 'sudoku',
+    emoji: '🧩',
+    category: 'learn',
+    cover: { colors: ['#ddd6fe', '#22c55e'], main: '🧩', extras: ['🍎', '9'] },
+    component: lazy(() => import('../pages/Games/Sudoku')),
+  },
 
   // Descubrir: el mundo que les rodea
   {

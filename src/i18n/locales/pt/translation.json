@@ -398,6 +398,10 @@
       "screwJam": {
         "title": "Parafusos",
         "description": "Desaparafusa as peças e guarda cada parafuso na caixa da sua cor. 24 desafios, de principiante a especialista!"
+      },
+      "sudoku": {
+        "title": "Sudoku",
+        "description": "Preenche a grelha sem repetir desenho nem número numa linha, coluna ou caixa. 24 puzzles, de 4×4 com fruta a 9×9 de especialista!"
       }
     },
     "ticTacToe": {
@@ -1337,6 +1341,51 @@
       "allDone": "Resolveste o último desafio. És um verdadeiro manitas!",
       "stuckTitle": "Ups, não há espaço!",
       "stuckText": "Nenhum parafuso livre tem uma caixa da sua cor com espaço. Não faz mal: desfaz a última jogada ou começa de novo."
+    },
+    "sudoku": {
+      "goal": "Preenche cada quadrado vazio para que cada linha, cada coluna e cada caixa tenham todos os desenhos ou números uma só vez.",
+      "help": "Toca num quadrado e depois num número em baixo. Cada linha, coluna e caixa de borda grossa tem de ter do 1 ao {{n}} uma vez. Toca outra vez no mesmo número para o apagar.",
+      "helpPictures": "Toca num quadrado e depois num desenho em baixo. Cada linha, coluna e caixa de borda grossa tem de ter todos os desenhos uma vez. Toca outra vez no mesmo desenho para o apagar.",
+      "levels": "Níveis",
+      "level": "Nível {{n}}",
+      "tiers": {
+        "beginner": "Principiante",
+        "intermediate": "Intermédio",
+        "advanced": "Avançado",
+        "expert": "Especialista"
+      },
+      "progress": "{{done}} de {{total}} puzzles resolvidos",
+      "noSave": "Os cookies de preferências estão desligados: o teu progresso é esquecido quando fechares a página.",
+      "left_one": "Falta {{count}} quadrado",
+      "left_other": "Faltam {{count}} quadrados",
+      "boardLabel": "Grelha de Sudoku de {{n}} por {{n}}. Usa as setas para te moveres, escreve um número para preencher um quadrado e Delete para o apagar.",
+      "cell": "Linha {{row}}, coluna {{col}}: {{value}}",
+      "empty": "vazio",
+      "clue": "pista",
+      "repeated": "repetido",
+      "padLabel": "Escolhe o que pôr no quadrado",
+      "noteKey": "Nota {{value}}",
+      "erase": "Apagar o quadrado",
+      "undo": "Desfazer",
+      "reset": "Começar de novo",
+      "notes": "Notas",
+      "wellDone": "Muito bem! A grelha está completa!",
+      "next": "Nível seguinte",
+      "again": "Jogar outra vez",
+      "solved": "resolvido",
+      "allDone": "Resolveste o Sudoku mais difícil. És um mestre dos puzzles!",
+      "symbols": {
+        "apple": "maçã",
+        "banana": "banana",
+        "grapes": "uvas",
+        "kiwi": "kiwi",
+        "dog": "cão",
+        "cat": "gato",
+        "frog": "rã",
+        "pig": "porco",
+        "rabbit": "coelho",
+        "monkey": "macaco"
+      }
     }
   },
   "projects": {

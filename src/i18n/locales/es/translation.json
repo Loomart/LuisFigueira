@@ -398,6 +398,10 @@
       "screwJam": {
         "title": "Tornillos",
         "description": "Destornilla las piezas y guarda cada tornillo en la caja de su color. ¡24 retos, de principiante a experto!"
+      },
+      "sudoku": {
+        "title": "Sudoku",
+        "description": "Rellena la cuadrícula sin repetir dibujo ni número en una fila, columna o caja. ¡24 puzles, de 4×4 con frutas a 9×9 de experto!"
       }
     },
     "ticTacToe": {
@@ -1342,6 +1346,51 @@
       "allDone": "Has resuelto el último reto. ¡Eres un manitas!",
       "stuckTitle": "¡Ups, no hay hueco!",
       "stuckText": "Ningún tornillo libre tiene una caja de su color con sitio. No pasa nada: deshaz el último movimiento o empieza de nuevo."
+    },
+    "sudoku": {
+      "goal": "Rellena cada casilla vacía para que cada fila, cada columna y cada caja tengan todos los dibujos o números una sola vez.",
+      "help": "Toca una casilla y luego un número de abajo. Cada fila, columna y caja de borde grueso debe tener del 1 al {{n}} una vez. Toca otra vez el mismo número para borrarlo.",
+      "helpPictures": "Toca una casilla y luego un dibujo de abajo. Cada fila, columna y caja de borde grueso debe tener todos los dibujos una vez. Toca otra vez el mismo dibujo para borrarlo.",
+      "levels": "Niveles",
+      "level": "Nivel {{n}}",
+      "tiers": {
+        "beginner": "Principiante",
+        "intermediate": "Intermedio",
+        "advanced": "Avanzado",
+        "expert": "Experto"
+      },
+      "progress": "{{done}} de {{total}} puzles resueltos",
+      "noSave": "Las cookies de preferencias están desactivadas: tu progreso se olvida al cerrar la página.",
+      "left_one": "Queda {{count}} casilla",
+      "left_other": "Quedan {{count}} casillas",
+      "boardLabel": "Cuadrícula de Sudoku de {{n}} por {{n}}. Usa las flechas para moverte, escribe un número para rellenar una casilla y Suprimir para borrarla.",
+      "cell": "Fila {{row}}, columna {{col}}: {{value}}",
+      "empty": "vacía",
+      "clue": "pista",
+      "repeated": "repetida",
+      "padLabel": "Elige qué poner en la casilla",
+      "noteKey": "Nota {{value}}",
+      "erase": "Borrar la casilla",
+      "undo": "Deshacer",
+      "reset": "Empezar de nuevo",
+      "notes": "Notas",
+      "wellDone": "¡Muy bien! ¡Cuadrícula completa!",
+      "next": "Siguiente nivel",
+      "again": "Jugar otra vez",
+      "solved": "resuelto",
+      "allDone": "Has resuelto el Sudoku más difícil. ¡Eres un maestro de los puzles!",
+      "symbols": {
+        "apple": "manzana",
+        "banana": "plátano",
+        "grapes": "uvas",
+        "kiwi": "kiwi",
+        "dog": "perro",
+        "cat": "gato",
+        "frog": "rana",
+        "pig": "cerdo",
+        "rabbit": "conejo",
+        "monkey": "mono"
+      }
     }
   },
   "projects": {
