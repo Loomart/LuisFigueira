@@ -294,6 +294,10 @@
         "title": "Colors",
         "description": "Listen to the color and tap the picture that matches."
       },
+      "animalSounds": {
+        "title": "Animal Sounds",
+        "description": "Listen to the sound and tap the animal that makes it."
+      },
       "drawNumbers": {
         "title": "Draw Numbers & Vowels",
         "description": "Trace dotted numbers and vowels with your finger or mouse."
@@ -584,6 +588,39 @@
         "snowman": "the snowman",
         "sheep": "the sheep",
         "egg": "the egg"
+      }
+    },
+    "animalSounds": {
+      "prompt": "Who says {{sound}}?",
+      "correct": "Yes! {{animal}} says {{sound}}!",
+      "tryAgain": "{{animal}} says {{sound}}. Try again!",
+      "wellDone": "Well done!",
+      "progress": "Question {{round}} of {{total}}",
+      "playAgain": "Play again",
+      "listen": "Listen again",
+      "names": {
+        "cow": "The cow",
+        "dog": "The dog",
+        "cat": "The cat",
+        "duck": "The duck",
+        "pig": "The pig",
+        "sheep": "The sheep",
+        "rooster": "The rooster",
+        "chick": "The chick",
+        "frog": "The frog",
+        "lion": "The lion"
+      },
+      "sounds": {
+        "cow": "moo",
+        "dog": "woof woof",
+        "cat": "meow",
+        "duck": "quack quack",
+        "pig": "oink oink",
+        "sheep": "baa",
+        "rooster": "cock-a-doodle-doo",
+        "chick": "tweet tweet",
+        "frog": "ribbit",
+        "lion": "roar"
       }
     },
     "drawNumbers": {
@@ -944,6 +981,11 @@
           "rounds": "Rounds per game",
           "options": "Answer options",
           "colorCount": "Colors in play (red, blue, yellow, green, orange, purple, pink, brown, black, white)"
+        },
+        "animalSounds": {
+          "rounds": "Rounds per game",
+          "options": "Answer options",
+          "animalCount": "Animals in play (cow, dog, cat, duck, pig, sheep, rooster, chick, frog, lion)"
         },
         "polarGangsters": {
           "goal": "Coins to win",

@@ -294,6 +294,10 @@
         "title": "Cores",
         "description": "Ouve a cor e toca no desenho dessa cor."
       },
+      "animalSounds": {
+        "title": "Sons dos animais",
+        "description": "Ouve o som e toca no animal que o faz."
+      },
       "drawNumbers": {
         "title": "Desenha números e vogais",
         "description": "Segue os números e as vogais a tracejado com o dedo ou o rato."
@@ -584,6 +588,39 @@
         "snowman": "o boneco de neve",
         "sheep": "a ovelha",
         "egg": "o ovo"
+      }
+    },
+    "animalSounds": {
+      "prompt": "Quem faz {{sound}}?",
+      "correct": "Sim! {{animal}} faz {{sound}}!",
+      "tryAgain": "{{animal}} faz {{sound}}. Tenta de novo!",
+      "wellDone": "Muito bem!",
+      "progress": "Pergunta {{round}} de {{total}}",
+      "playAgain": "Jogar de novo",
+      "listen": "Ouvir de novo",
+      "names": {
+        "cow": "A vaca",
+        "dog": "O cão",
+        "cat": "O gato",
+        "duck": "O pato",
+        "pig": "O porco",
+        "sheep": "A ovelha",
+        "rooster": "O galo",
+        "chick": "O pintainho",
+        "frog": "A rã",
+        "lion": "O leão"
+      },
+      "sounds": {
+        "cow": "muuu",
+        "dog": "ão ão",
+        "cat": "miau",
+        "duck": "quá quá",
+        "pig": "oinc oinc",
+        "sheep": "méé",
+        "rooster": "cocorocó",
+        "chick": "piu piu",
+        "frog": "croac croac",
+        "lion": "grrr"
       }
     },
     "drawNumbers": {
@@ -944,6 +981,11 @@
           "rounds": "Rondas por jogo",
           "options": "Opções de resposta",
           "colorCount": "Cores em jogo (vermelho, azul, amarelo, verde, laranja, roxo, cor-de-rosa, castanho, preto, branco)"
+        },
+        "animalSounds": {
+          "rounds": "Rondas por jogo",
+          "options": "Opções de resposta",
+          "animalCount": "Animais em jogo (vaca, cão, gato, pato, porco, ovelha, galo, pintainho, rã, leão)"
         },
         "polarGangsters": {
           "goal": "Moedas para ganhar",

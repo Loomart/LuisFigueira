@@ -16,6 +16,7 @@ export const games = [
   { id: 'chores', emoji: '🧹', component: lazy(() => import('../pages/Games/Chores')) },
   { id: 'vowels', emoji: '🔤', component: lazy(() => import('../pages/Games/Vowels')) },
   { id: 'colors', emoji: '🎨', component: lazy(() => import('../pages/Games/Colors')) },
+  { id: 'animalSounds', emoji: '🐮', component: lazy(() => import('../pages/Games/AnimalSounds')) },
   { id: 'polarGangsters', emoji: '🐧', component: lazy(() => import('../pages/Games/PolarGangsters')) },
   { id: 'polarGangstersAdventure', emoji: '🐧🏔️', component: lazy(() => import('../pages/Games/PolarGangstersAdventure')) },
   { id: 'scoutBoy', emoji: '🏕️', component: lazy(() => import('../pages/Games/ScoutBoyAdventure')) },
