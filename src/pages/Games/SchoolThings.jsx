@@ -59,6 +59,8 @@ const SchoolThings = ({ settings }) => {
   const [finished, setFinished] = useState(false);
   const timer = useRef(null);
   const shakeTimer = useRef(null);
+  // Identifica el avance pendiente, para que un fin de frase tardío no avance dos veces.
+  const pending = useRef(0);
 
   const name = (id) => t(`games.schoolThings.names.${id}`);
   const usage = (id) => t(`games.schoolThings.uses.${id}`);
@@ -70,6 +72,7 @@ const SchoolThings = ({ settings }) => {
   }, [q, finished, prompt, speak]);
 
   useEffect(() => () => {
+    pending.current += 1;
     clearTimeout(timer.current);
     clearTimeout(shakeTimer.current);
   }, []);
@@ -92,9 +95,19 @@ const SchoolThings = ({ settings }) => {
     if (solved) return;
     if (item.id === q.target.id) {
       setSolved(true);
-      speak(t('games.schoolThings.correct', { item: name(item.id), use: usage(item.id) }));
-      // Hay más que decir que en otros juegos (nombre + uso): esperamos un poco más.
-      timer.current = setTimeout(advance, 3400);
+      // Pasa a la siguiente cuando la voz termina de explicar para qué sirve,
+      // con un tope por si el navegador nunca avisa del final.
+      const id = ++pending.current;
+      const go = () => {
+        if (pending.current !== id) return;
+        pending.current += 1;
+        clearTimeout(timer.current);
+        advance();
+      };
+      const spoke = speak(t('games.schoolThings.correct', { item: name(item.id), use: usage(item.id) }), {
+        onEnd: () => { timer.current = setTimeout(go, 700); },
+      });
+      timer.current = setTimeout(go, spoke ? 10000 : 2600);
     } else {
       setWrongs((w) => (w.includes(item.id) ? w : [...w, item.id]));
       setShake(item.id);
@@ -106,6 +119,7 @@ const SchoolThings = ({ settings }) => {
   };
 
   const restart = () => {
+    pending.current += 1;
     clearTimeout(timer.current);
     const first = newQuestion(pool, [], OPTIONS);
     used.current = [first.target.id];
