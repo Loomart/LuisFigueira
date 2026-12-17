@@ -159,11 +159,12 @@ const OddOneOut = ({ settings }) => {
     <div className="oo">
       {stars}
 
-      {/* El bocadillo repite la pregunta al tocarlo; no hace falta leer. */}
+      {/* El bocadillo repite la pregunta al tocarlo; no hace falta leer. Tras acertar no hace
+          nada: cortaría la explicación y su fin de frase adelantaría la ronda. */}
       <button
         type="button"
         className={`oo-bubble${solved ? ' oo-bubble-solved' : ''}`}
-        onClick={() => speak(prompt)}
+        onClick={() => { if (!solved) speak(prompt); }}
         aria-label={`${t('games.oddOneOut.listen')}: ${prompt}`}
       >
         <span className="oo-bubble-icon" aria-hidden="true">🔊</span>
