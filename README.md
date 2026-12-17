@@ -6,7 +6,7 @@ Este es el portafolio profesional de Luis Figueira, una aplicación web moderna 
 
 *   **⚡ Frontend Moderno:** Desarrollado con React 19 y Vite para un rendimiento óptimo.
 *   **🎨 Tema Dinámico (Dark/Light Mode):** Sistema robusto de cambio de tema con persistencia y detección automática de preferencia del sistema.
-*   **🌍 Internacionalización (i18n):** Soporte completo para Español (ES), Inglés (EN) y Portugués (PT).
+*   **🌍 Internacionalización (i18n):** Soporte completo para Español (ES), Inglés (EN), Portugués (PT) y Francés (FR); el idioma inicial sale del navegador si el usuario no ha elegido uno.
 *   **📱 Diseño Responsivo:** Adaptado perfectamente a móviles (incluyendo fixes específicos para iOS), tablets y escritorio.
 *   **📩 Sistema de Contacto Real:** Integración con **Supabase** para almacenamiento persistente de mensajes en producción.
 *   **🔔 Notificaciones UI:** Sistema de feedback visual (Toasts) para interacciones del usuario.
@@ -53,7 +53,7 @@ sequenceDiagram
 │   ├── context/          # Auth y consentimiento de cookies
 │   ├── data/             # Datos estáticos (proyectos, certificaciones, juegos)
 │   ├── hooks/            # Custom Hooks
-│   ├── i18n/             # Traducciones (es, en, pt)
+│   ├── i18n/             # Traducciones (es, en, pt, fr)
 │   ├── lib/              # Cliente de Supabase y logger
 │   ├── pages/            # Vistas (Admin tiene components/ y hooks/ propios)
 │   └── styles/           # Estilos globales y variables de tema

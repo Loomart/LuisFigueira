@@ -24,7 +24,7 @@ Plataformas lateral hecho con **Phaser 4** (`phaser@^4.3`, arcade physics). Es u
 | `scenes/End.js` | Pantalla de victoria/derrota, voz y botón de reintento. |
 | `src/data/games.js` | Registro: id `polarGangstersAdventure`, emoji `🐧🏔️`, `lazy()` del wrapper. |
 | `src/data/gameSettings.js` | Ajustes admin del juego (ver [Ajustes](#ajustes-panel-admin)). |
-| `src/i18n/locales/{en,es,pt}/translation.json` | Textos (ver [i18n](#i18n)). |
+| `src/i18n/locales/{en,es,pt,fr}/translation.json` | Textos (ver [i18n](#i18n)). |
 | `src/assets/images/polarGangsters/*.webp` | Sprites (ver [Sprites](#sprites)). |
 
 ## Flujo y datos
@@ -127,7 +127,7 @@ Restricción CSP (`vercel.json`): `connect-src` solo permite `'self'` y Supabase
 Para probar un nivel concreto (p. ej. el jefe) sin pasar los anteriores. Se activa con **`npm run dev`** (siempre) o añadiendo **`?dev`** a la URL en cualquier build (`/games?dev`); sin eso no aparece nada (comprobado en el build de producción).
 - En el menú salen **dos filas** abajo a la izquierda: `DEV` + una fila de **decenas** (`1+`, `11+`, … `61+`) y debajo los **10 niveles** de la decena elegida (los jefes se muestran como `B`), más un botón **GOD** (inmortal: no se pierden vidas, no corre el tiempo; caer al vacío sí te devuelve al inicio). Al elegir un pingüino empieza en ese nivel y el flujo normal continúa (siguiente nivel, fin). En modo dev se oculta el texto de controles; con una partida en pausa, el botón «Continuar» pasa abajo a la derecha.
 - Implementación: `isDev()` en el wrapper → `createGame({ dev })` → `registry.dev = { level, god }` (o `null`). `Menu.buildDev` pinta la franja y `Level` consulta `registry.dev?.god` en `hurt` y en el temporizador. Si se añaden más opciones (p. ej. empezar con orbes), van en ese objeto.
-- Las etiquetas de dev están **solo en inglés a propósito**: no son texto de usuario y no hay que añadirlas a los 3 `translation.json`.
+- Las etiquetas de dev están **solo en inglés a propósito**: no son texto de usuario y no hay que añadirlas a los 4 `translation.json`.
 
 ## Animación de los personajes
 
@@ -183,7 +183,7 @@ No confundir con los **ajustes del panel admin** (`settings`, más abajo): estos
 Al ganar el nivel 70, `End` llama a `celebrate()`: capa dorada, rayos (`Graphics`) girando, fuegos artificiales (círculos tweeneados) y confeti, ambos en bucle con `time.addEvent`; todo se destruye al terminar su tween y con la escena. Para derrota/tiempo no cambia nada. El texto sigue siendo `tx.win`.
 
 ## Créditos (`Credits.js`)
-Solo tras ganar: `End` (win) → `Credits` → `Menu`. Los textos de los roles vienen de `tx` (3 idiomas); los nombres propios (autor, «Polar Gangsters», «Phaser 4») están fijos en `Credits.js`: si cambia la versión de Phaser o hace falta acreditar a alguien más, editar la lista `blocks`. Duración = longitud total × 20 ms.
+Solo tras ganar: `End` (win) → `Credits` → `Menu`. Los textos de los roles vienen de `tx` (4 idiomas); los nombres propios (autor, «Polar Gangsters», «Phaser 4») están fijos en `Credits.js`: si cambia la versión de Phaser o hace falta acreditar a alguien más, editar la lista `blocks`. Duración = longitud total × 20 ms.
 
 ## Fondos (`backgrounds.js`)
 
@@ -240,11 +240,11 @@ Declarados en `src/data/gameSettings.js` → `polarGangstersAdventure` (única f
 | `enemySpeed` | 60 | 30–120 | Velocidad de osos; las balas van ×4 |
 | `timeLimit` | 60 | 20–180 | Tiempo base por defecto (el jugador puede cambiarlo en su menú de ajustes) para llegar al cofre; cada nivel lo multiplica por su `timeScale` |
 
-Para añadir un ajuste: declararlo ahí, usarlo vía `this.settings.<clave>`, y añadir su etiqueta en `admin.gameSettings.params.polarGangstersAdventure.<clave>` en los 3 idiomas. No hace falta tocar SQL (JSONB).
+Para añadir un ajuste: declararlo ahí, usarlo vía `this.settings.<clave>`, y añadir su etiqueta en `admin.gameSettings.params.polarGangstersAdventure.<clave>` en los 4 idiomas. No hace falta tocar SQL (JSONB).
 
 ## i18n
 
-Toda cadena visible va en **los tres** `translation.json` (`en`, `es`, `pt`):
+Toda cadena visible va en **los cuatro** `translation.json` (`en`, `es`, `pt`, `fr`):
 - `games.items.polarGangstersAdventure.{title,description}` (tarjeta y título del modal; el título también se usa dentro del juego).
 - `games.polarGangstersAdventure.*`: `rotate` (aviso de girar el móvil), `pick`, `controls`, `level` (contiene `{{n}}`, lo sustituye `Level.js` con `.replace`, no i18next), `needKey`, `boss`, `boss1`, `resume`, `orbShield`, `orbHeal`, `orbDouble`, `win`, `lose`, `timeUp`, `again`.
 - Nombres de héroes: se reutiliza `games.polarGangsters.heroes.p1..p6`.
@@ -257,7 +257,7 @@ Las cadenas nuevas se pasan a Phaser añadiéndolas al objeto `tx` del wrapper (
 1. `npm run lint` y `npm run build` (el aviso de chunk >500 kB ya existía).
 2. `npm run dev` (o `npm run preview`) → `/games` → tarjeta "Polar Gangsters: Adventure" → elegir pingüino y jugar.
 3. Cerrar el modal con Esc: no debe quedar ningún `<canvas>`.
-4. Cambiar de idioma (ES/EN/PT) y ajustes en `/panel-privado-8743`.
+4. Cambiar de idioma (ES/EN/PT/FR) y ajustes en `/panel-privado-8743`.
 5. Prueba automática usada: Playwright + `chrome-headless-shell` abriendo `/games`, haciendo clic en la tarjeta y en un pingüino, moviéndose con teclado y comprobando que no hay `pageerror`. (Un 406 de Supabase sin configurar es ajeno al juego.)
 
 ## Pendiente / ideas
@@ -271,6 +271,7 @@ Las cadenas nuevas se pasan a Phaser añadiéndolas al objeto `tx` del wrapper (
 
 Añade una línea nueva arriba por cada cambio: `AAAA-MM-DD — qué cambió y por qué (archivos clave)`.
 
+- 2026-12-17 — Francés: todos los textos del juego (`games.items.polarGangstersAdventure`, `games.polarGangstersAdventure.*`, héroes y ajustes admin) traducidos en el nuevo `locales/fr/translation.json`; sin cambios de código en el juego.
 - 2026-12-14 — Fix definitivo del atasco bajo plataformas: se revierte la subida de plataformas (filas 7/5/3 otra vez, `jumpPower` 520, 480–700) y se reducen pingüino y osos a 38 px (`CHAR_H`) para que quepan en el hueco de 40 px. Se elimina el salto corto al soltar la tecla, que impedía subir (`Level.js`, `levels.js`, `data/gameSettings.js`).
 - 2026-12-15 — «Salto encima del jefe y me daña»: no era el hitbox. Tras un pisotón el jugador rebota (sube) y el jefe saltaba lejos justo en ese momento, así que su cabeza alcanzaba los pies del jugador mientras este subía, y como subía no contaba como pisotón. Ahora: velocidad relativa para detectar el pisotón, 450 ms de gracia tras un rebote y el jefe salta solo por temporizador (se quita el salto reactivo al jugador encima). Los osos se comprobaron con saltos reales (13 contactos, 13 pisotones) y no cambian (`scenes/Level.js`: `touchBoss`, `updateBoss`).
 - 2026-12-15 — Los túneles de sierras verticales tienen ahora canales cerrados con bloques (paredes y tapa) y nueva pieza `hallTunnel` (túnel alto con sierras `H`/`h` entre el suelo y el techo). Cambió la composición de los niveles generados porque hay una pieza más en el sorteo (`levels.js`, `scenes/Level.js`).

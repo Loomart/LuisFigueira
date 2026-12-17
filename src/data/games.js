@@ -32,8 +32,8 @@ export const gameCategories = [
  * - `component`: optional React component rendered inside the modal.
  *   If omitted, a "coming soon" message is shown.
  *
- * To add a game: add an entry here, add games.items.<id> to the three
- * locale files (es, en, pt) and pick an existing `category`.
+ * To add a game: add an entry here, add games.items.<id> to the four
+ * locale files (es, en, pt, fr) and pick an existing `category`.
  */
 export const games = [
   // Aprender: números, letras, colores y formas
