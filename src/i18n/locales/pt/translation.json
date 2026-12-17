@@ -1374,8 +1374,7 @@
         },
         "spotTheDifference": {
           "rounds": "Rondas por jogo",
-          "differences": "Diferenças por desenho",
-          "hintSeconds": "Segundos até aparecer uma pista"
+          "differences": "Diferenças por desenho"
         },
         "alphabet": {
           "rounds": "Rondas por jogo",

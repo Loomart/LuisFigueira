@@ -244,7 +244,7 @@ const Picture = ({ side, round, found, hintId, misses, onTap, label }) => {
 
 const SpotTheDifference = ({ settings }) => {
   const { t } = useTranslation();
-  const { rounds: ROUNDS, differences: DIFFS, hintSeconds: HINT_SECONDS } = settings;
+  const { rounds: ROUNDS, differences: DIFFS } = settings;
   const speak = useSpeech();
   const [round, setRound] = useState(() => newRound(DIFFS, null));
   const [roundNo, setRoundNo] = useState(1);
@@ -266,15 +266,6 @@ const SpotTheDifference = ({ settings }) => {
   useEffect(() => {
     if (!finished) speak(prompt);
   }, [round, finished, prompt, speak]);
-
-  // Pista: si pasa un rato sin encontrar nada, una diferencia empieza a latir.
-  useEffect(() => {
-    if (solved || finished || hintId) return undefined;
-    const id = setTimeout(() => {
-      setHintId(round.diffs.find((d) => !found.includes(d.id))?.id ?? null);
-    }, HINT_SECONDS * 1000);
-    return () => clearTimeout(id);
-  }, [round, found, solved, finished, hintId, HINT_SECONDS]);
 
   useEffect(() => () => {
     pending.current += 1;
