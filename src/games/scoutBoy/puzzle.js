@@ -12,7 +12,8 @@ const INK_HEX = 0x4a2210;
 const panel = (scene, w, h, fill, keyHandler, onClose) => {
   const objs = [];
   const add = (o) => { o.setScrollFactor(0).setDepth(400); objs.push(o); return o; };
-  add(scene.add.rectangle(CX, CY, VIEW_W, VIEW_H, 0x000000, 0.55));
+  // Fondo interactivo (sin acción): tapa los botones de debajo (ajustes, casa) mientras el panel está abierto.
+  add(scene.add.rectangle(CX, CY, VIEW_W, VIEW_H, 0x000000, 0.55).setInteractive());
   add(scene.add.rectangle(CX, CY, w, h, fill, 1).setStrokeStyle(4, 0x4a2210, 1));
   let closed = false;
   const onKey = (e) => keyHandler.fn(e); // el manejador se asigna después de crear el panel
@@ -32,11 +33,11 @@ const panel = (scene, w, h, fill, keyHandler, onClose) => {
  * Así, levantar el pulgar del stick al llegar al pergamino no cierra el panel (en móvil se cerraba solo).
  */
 const pressable = (obj, onPress) => {
-  let armed = false;
+  let armedBy = null; // id del dedo/puntero que empezó la pulsación (con multitoque, otro dedo no la completa)
   obj.setInteractive({ useHandCursor: true })
-    .on('pointerdown', () => { armed = true; })
-    .on('pointerout', () => { armed = false; })
-    .on('pointerup', () => { if (armed) { armed = false; onPress(); } });
+    .on('pointerdown', (ptr) => { armedBy = ptr.id; })
+    .on('pointerout', (ptr) => { if (ptr.id === armedBy) armedBy = null; })
+    .on('pointerup', (ptr) => { if (ptr.id === armedBy) { armedBy = null; onPress(); } });
   return obj;
 };
 

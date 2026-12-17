@@ -1090,7 +1090,29 @@
       "again": "Rejouer",
       "next": "Niveau suivant",
       "scroll": "Trois chiffres ferment cette porte.\n\nLe premier : les crânes qui sourient sans lèvres.\nLe deuxième : les os que personne n'a ramassés.\nLe troisième : les tonneaux où personne ne boit.\n\nCompte bien ce que le chemin laisse derrière lui.",
-      "scrollClose": "Entrée / touche pour fermer",
+      "closeBtn": "Fermer",
+      "riddle": {
+        "lock": "Cadenas à %n chiffres",
+        "intro": "Un cadenas à %n chiffres ferme cette porte.",
+        "ords": [
+          "Le premier",
+          "Le deuxième",
+          "Le troisième",
+          "Le quatrième",
+          "Le cinquième"
+        ],
+        "count": "%o : compte %a.",
+        "sum": "%o : %a plus %b.",
+        "diff": "%o : %a moins %b.",
+        "outro": "Compte ce que tu vois sur le chemin jusqu'à la porte.",
+        "things": {
+          "skull": "les crânes",
+          "bone": "les os",
+          "barrel": "les tonneaux",
+          "sword": "les épées",
+          "campfire": "les feux de camp"
+        }
+      },
       "lockTitle": "Cadenas à trois chiffres",
       "open": "Ouvrir",
       "locked": "La porte ne bouge pas…",
