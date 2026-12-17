@@ -276,7 +276,7 @@
       },
       "shapeSorter": {
         "title": "Shape Sorter",
-        "description": "Drag each colored shape to its matching spot."
+        "description": "Drag or tap each colored shape to its matching spot."
       },
       "numbers": {
         "title": "Count Along",
@@ -353,7 +353,10 @@
       },
       "tryAgain": "Try again!",
       "wellDone": "Well done!",
-      "listen": "Listen again"
+      "listen": "Listen again",
+      "progress": "{{placed}} of {{total}} shapes",
+      "slot": "Empty spot",
+      "named": "{{shape}}!"
     },
     "numbers": {
       "question": "How many are there?",
@@ -995,7 +998,8 @@
           "computerDelay": "Pause before the computer plays"
         },
         "shapeSorter": {
-          "shapesPerRound": "Shapes per round"
+          "shapesPerRound": "Shapes per round",
+          "shapeCount": "Shapes in play (circle, square, triangle, star, heart, oval, diamond, cross, pentagon, hexagon, octagon, trapezoid)"
         },
         "numbers": {
           "rounds": "Rounds per game",

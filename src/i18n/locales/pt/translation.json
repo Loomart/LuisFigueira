@@ -276,7 +276,7 @@
       },
       "shapeSorter": {
         "title": "Separador de formas",
-        "description": "Arraste cada forma colorida para o lugar certo."
+        "description": "Arrasta ou toca em cada forma colorida para a pôr no lugar certo."
       },
       "numbers": {
         "title": "Conte comigo",
@@ -335,7 +335,7 @@
       "mode": "Modo de jogo"
     },
     "shapeSorter": {
-      "hint": "Arraste cada forma para o contorno certo.",
+      "hint": "Arrasta cada forma para o contorno certo.",
       "playAgain": "Jogar de novo",
       "shapes": {
         "circle": "Círculo",
@@ -351,9 +351,12 @@
         "oval": "Oval",
         "trapezoid": "Trapézio"
       },
-      "tryAgain": "Tente de novo!",
+      "tryAgain": "Tenta outra vez!",
       "wellDone": "Muito bem!",
-      "listen": "Ouvir de novo"
+      "listen": "Ouvir de novo",
+      "progress": "{{placed}} de {{total}} formas",
+      "slot": "Espaço vazio",
+      "named": "{{shape}}!"
     },
     "numbers": {
       "question": "Quantos há?",
@@ -995,7 +998,8 @@
           "computerDelay": "Pausa antes de o computador jogar"
         },
         "shapeSorter": {
-          "shapesPerRound": "Formas por ronda"
+          "shapesPerRound": "Formas por ronda",
+          "shapeCount": "Formas em jogo (círculo, quadrado, triângulo, estrela, coração, oval, losango, cruz, pentágono, hexágono, octógono, trapézio)"
         },
         "numbers": {
           "rounds": "Rondas por jogo",
