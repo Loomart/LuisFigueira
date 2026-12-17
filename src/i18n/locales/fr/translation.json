@@ -426,7 +426,7 @@
         "mop": "Laver le sol",
         "toys": "Ranger les jouets"
       },
-      "prompt": "Où est : {{chore}} ?",
+      "prompt": "Montre-moi : {{chore}}",
       "tryAgain": "Essaie encore !",
       "wellDone": "Bravo !",
       "correct": "{{chore}} ! Bravo !",
@@ -1130,7 +1130,7 @@
   "consent": {
     "title": "Consentement aux cookies",
     "message": "Nous utilisons des cookies techniques et de préférences pour mémoriser la langue et le thème. Nous n'utilisons pas de cookies de suivi ni publicitaires.",
-    "onlyNecessary": "Accepter uniquement les nécessaires",
+    "onlyNecessary": "Nécessaires uniquement",
     "acceptAll": "Tout accepter"
   },
   "hero": {
