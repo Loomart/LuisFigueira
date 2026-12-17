@@ -327,6 +327,10 @@
         "title": "Odd One Out",
         "description": "One of the pictures doesn't belong. Can you find it?"
       },
+      "sameDifferent": {
+        "title": "Same or Different?",
+        "description": "Look at the two pictures. Are they the same or different?"
+      },
       "alphabet": {
         "title": "ABC",
         "description": "Listen to the letter and tap it. A, B, C… with pictures!"
@@ -742,6 +746,45 @@
         "shoe": "the shoe",
         "cap": "the cap",
         "dress": "the dress"
+      }
+    },
+    "sameDifferent": {
+      "prompt": "Same or different?",
+      "same": "Same",
+      "different": "Different",
+      "correctSame": "Yes, they're the same! {{A}} and {{b}}.",
+      "correctDifferent": "Yes, they're different! {{A}} and {{b}}.",
+      "lookSame": "Look closely! {{A}} and {{b}}: they're the same.",
+      "lookDifferent": "Look closely! {{A}} and {{b}}: they're different.",
+      "wellDone": "Well done!",
+      "progress": "Question {{round}} of {{total}}",
+      "playAgain": "Play again",
+      "listen": "Listen again",
+      "names": {
+        "redApple": "a red apple",
+        "greenApple": "a green apple",
+        "bear": "a bear",
+        "panda": "a panda",
+        "orange": "an orange",
+        "lemon": "a lemon",
+        "car": "a car",
+        "taxi": "a taxi",
+        "mouse": "a mouse",
+        "hamster": "a hamster",
+        "cat": "a cat",
+        "tiger": "a tiger",
+        "dog": "a dog",
+        "wolf": "a wolf",
+        "tulip": "a tulip",
+        "rose": "a rose",
+        "football": "a football",
+        "basketball": "a basketball",
+        "strawberry": "a strawberry",
+        "cherries": "some cherries",
+        "hen": "a hen",
+        "chick": "a chick",
+        "sun": "a sun",
+        "star": "a star"
       }
     },
     "alphabet": {
@@ -1309,6 +1352,10 @@
           "rounds": "Rounds per game",
           "options": "Pictures per round",
           "groupCount": "Groups in play (fruits, animals, vehicles, toys, clothes)"
+        },
+        "sameDifferent": {
+          "rounds": "Rounds per game",
+          "similarChance": "Different pairs that look alike (red and green apple, bear and panda…)"
         },
         "alphabet": {
           "rounds": "Rounds per game",
