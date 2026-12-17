@@ -125,10 +125,15 @@
   .nav a { padding: 0.7rem 0.9rem; border-radius: 10px; }
 }
 
+@media (max-width: 400px) {
+  .theme-toggle { width: 34px !important; height: 34px !important; font-size: 1.05rem !important; }
+}
+
 @media (max-width: 360px) {
-  .brand { font-size: 0.95rem; }
+  .brand { font-size: 0.95rem; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
   .nav-wrapper { gap: 0.25rem; }
-  .theme-toggle { width: 36px !important; height: 36px !important; }
+  .header-actions { gap: 0.3rem !important; }
+  .theme-toggle { width: 32px !important; height: 32px !important; }
   .burger { padding: 0.2rem 0.3rem; }
 }
 

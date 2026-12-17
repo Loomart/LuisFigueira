@@ -1,5 +1,7 @@
 // Efectos de sonido sintetizados con Web Audio: no hay archivos de audio (ni licencias que revisar) y se ajustan en código.
 // El contexto se crea en la primera reproducción (que siempre ocurre tras un gesto: el botón Jugar).
+import { pingGameSound } from '../../lib/gameAudio';
+
 let ctx = null;
 let master = null;
 let noise = null;
@@ -27,6 +29,7 @@ const ensure = () => {
 
 /** Tono con barrido de frecuencia y envolvente corta. */
 const tone = ({ type = 'sine', f0, f1 = f0, dur, vol = 0.3, at = 0 }) => {
+  pingGameSound(at + dur); // pausa la música de la web mientras suena
   const t = ctx.currentTime + at;
   const o = ctx.createOscillator();
   const g = ctx.createGain();
@@ -43,6 +46,7 @@ const tone = ({ type = 'sine', f0, f1 = f0, dur, vol = 0.3, at = 0 }) => {
 
 /** Ruido filtrado (con barrido opcional del filtro). */
 const puff = ({ dur, vol = 0.3, filter = 'bandpass', f0, f1 = f0, q = 1, at = 0 }) => {
+  pingGameSound(at + dur);
   const t = ctx.currentTime + at;
   const src = ctx.createBufferSource();
   src.buffer = noise;

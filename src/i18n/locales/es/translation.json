@@ -1629,5 +1629,15 @@
       "users": "Usuarios",
       "games": "Juegos"
     }
+  },
+  "music": {
+    "button": "Música de fondo",
+    "title": "Música de fondo",
+    "play": "Reproducir",
+    "pause": "Pausar",
+    "volume": "Volumen",
+    "ducked": "En pausa mientras suena el juego",
+    "waiting": "Sonará al tocar la página",
+    "note": "Jazz lounge tranquilo, original y creado con código."
   }
 }

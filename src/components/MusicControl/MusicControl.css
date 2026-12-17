@@ -1,0 +1,140 @@
+.music-control {
+  position: relative;
+}
+
+.music-toggle__icon {
+  display: inline-flex;
+}
+
+.music-toggle.is-playing {
+  color: var(--primary-color);
+}
+
+.music-toggle {
+  border: 1px solid var(--border-color);
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 1.15rem;
+  color: var(--text-color);
+  background-color: var(--card-bg);
+  box-shadow: 0 2px 4px var(--shadow-color);
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.music-toggle:hover {
+  background-color: var(--bg-alt);
+  transform: scale(1.05);
+}
+
+.music-toggle.is-playing .music-toggle__icon {
+  display: inline-block;
+  animation: music-bob 2.4s ease-in-out infinite;
+}
+
+@keyframes music-bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-2px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .music-toggle.is-playing .music-toggle__icon { animation: none; }
+}
+
+.music-panel {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  width: min(260px, calc(100vw - 2rem));
+  padding: 0.9rem 1rem;
+  border-radius: 14px;
+  border: 1px solid var(--border-color);
+  background: var(--card-bg);
+  color: var(--text-color);
+  box-shadow: 0 12px 28px var(--shadow-color);
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  z-index: 1100;
+  text-align: left;
+}
+
+.music-panel__title {
+  margin: 0;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.music-panel__play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-height: 44px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #fff;
+  background: var(--primary-color);
+}
+
+[data-theme='dark'] .music-panel__play {
+  color: #0b0e1a;
+}
+
+.music-panel__volume {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.music-panel__volume input {
+  width: 100%;
+  min-height: 32px;
+  accent-color: var(--primary-color);
+  cursor: pointer;
+}
+
+.music-panel__pct {
+  min-width: 2.6em;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.music-panel__status {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--primary-color);
+}
+
+.music-panel__note {
+  margin: 0;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+/* Móvil: el panel se ancla a la cabecera (no al botón) para no salirse por la izquierda. */
+@media (max-width: 768px) {
+  .music-control { position: static; }
+  .music-panel {
+    top: calc(100% + 6px);
+    right: max(1rem, env(safe-area-inset-right));
+  }
+}
+
+@media (max-width: 400px) {
+  .music-toggle { width: 34px; height: 34px; }
+}
+
+@media (max-width: 360px) {
+  .music-toggle { width: 32px; height: 32px; }
+}

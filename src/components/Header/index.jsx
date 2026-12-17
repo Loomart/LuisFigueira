@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next';
 import './Header.css';
 import LanguageSelector from '../LanguageSelector';
 import ThemeToggle from '../ThemeToggle';
+import MusicControl from '../MusicControl';
 
 /**
  * Header Component
@@ -11,6 +12,7 @@ import ThemeToggle from '../ThemeToggle';
  * Contains:
  * - Navigation links (About, Portfolio, CV, etc.)
  * - Mobile burger menu toggle
+ * - Background music (play/pause, volume)
  * - Theme toggle (Dark/Light)
  * - Language selector
  */
@@ -60,6 +62,7 @@ const Header = () => {
 
         {/* Right Side Actions: Theme & Language */}
         <div className="header-actions">
+          <MusicControl />
           <ThemeToggle />
           <LanguageSelector />
           <button className="burger" onClick={toggleMenu} aria-label={t('nav.menu')} aria-expanded={menuOpen}>
