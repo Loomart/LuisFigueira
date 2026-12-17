@@ -50,11 +50,9 @@
 .col-option:hover:not(:disabled), .col-option:focus-visible { border-color: var(--primary-color); transform: scale(1.05); }
 .col-right { border-color: #2ecc71; background: rgba(46, 204, 113, 0.25); transform: scale(1.1); }
 .col-faded { opacity: 0.25; cursor: default; }
-.col-hint { border-color: var(--primary-color); animation: col-pulse 0.9s infinite; }
 .col-shake { animation: col-shake 0.4s; }
 .col-celebrate { font-size: 3rem; height: 3.5rem; line-height: 3.5rem; }
 
-@keyframes col-pulse { 50% { transform: scale(1.08); } }
 @keyframes col-shake { 25% { transform: translateX(-8px); } 75% { transform: translateX(8px); } }
 @keyframes col-pop { 50% { transform: scale(1.15); } }
 @media (max-width: 400px) {
@@ -62,5 +60,5 @@
   .col-swatch { width: 6rem; height: 6rem; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .col-hint, .col-shake, .col-swatch-solved { animation: none; }
+  .col-shake, .col-swatch-solved { animation: none; }
 }

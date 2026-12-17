@@ -58,15 +58,12 @@
   filter: drop-shadow(0 0 8px var(--primary-color)) drop-shadow(0 8px 8px rgba(0, 0, 0, 0.3));
 }
 .ss-wrong { animation: ss-shake 0.4s; }
-.ss-hint { border-color: var(--primary-color); border-width: 3px; animation: ss-pulse 0.9s infinite; }
-.ss-piece-hint { animation: ss-pulse 0.9s infinite; }
 .ss-pop { animation: ss-pop 0.45s ease-out; border-color: #2ecc71; }
 
 @keyframes ss-shake {
   25% { transform: translateX(-8px); }
   75% { transform: translateX(8px); }
 }
-@keyframes ss-pulse { 50% { transform: scale(1.1); } }
 @keyframes ss-pop { 50% { transform: scale(1.18); } }
 
 .ss-top { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; justify-content: center; }
@@ -93,5 +90,5 @@
   .ss-many .ss-slots, .ss-many .ss-tray { gap: 0.4rem; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .ss-wrong, .ss-hint, .ss-piece-hint, .ss-pop, .ss-trophy { animation: none; }
+  .ss-wrong, .ss-pop, .ss-trophy { animation: none; }
 }

@@ -68,7 +68,6 @@
 .abc-right { border-color: #2ecc71; box-shadow: 0 0 0 6px rgba(46, 204, 113, 0.55); transform: scale(1.12); }
 .abc-dim { opacity: 0.35; }
 .abc-wrong { opacity: 0.25; cursor: default; }
-.abc-hint { animation: abc-pulse 0.9s infinite; }
 .abc-shake { animation: abc-shake 0.4s; }
 
 /* Dibujo + palabra al acertar; reserva su alto para que nada salte. */
@@ -83,7 +82,6 @@
 /* La frase en texto (para los padres); la voz la dice en alto. */
 .abc-caption { min-height: 1.6rem; margin: 0; font-size: 1.1rem; color: var(--text-muted); }
 
-@keyframes abc-pulse { 50% { transform: scale(1.1); } }
 @keyframes abc-shake { 25% { transform: translateX(-8px); } 75% { transform: translateX(8px); } }
 @keyframes abc-pop { 0% { transform: scale(0.6); } 60% { transform: scale(1.15); } 100% { transform: scale(1); } }
 
@@ -98,5 +96,5 @@
   .abc-picture { font-size: 3.3rem; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .abc-hint, .abc-shake, .abc-bubble-solved, .abc-picture { animation: none; }
+  .abc-shake, .abc-bubble-solved, .abc-picture { animation: none; }
 }

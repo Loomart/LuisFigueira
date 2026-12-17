@@ -55,12 +55,11 @@
 .num-option:hover:not(:disabled), .num-option:focus-visible { transform: scale(1.08); }
 .num-right { border-color: #2ecc71; box-shadow: 0 0 0 6px rgba(46, 204, 113, 0.5); transform: scale(1.15); }
 .num-faded { opacity: 0.25; cursor: default; }
-.num-hint { animation: num-pulse 0.9s infinite; }
 .num-shake { animation: num-shake 0.4s; }
 .num-celebrate { font-size: 3rem; min-height: 3.5rem; }
 
 @keyframes num-pulse { 50% { transform: scale(1.1); } }
 @keyframes num-shake { 25% { transform: translateX(-8px); } 75% { transform: translateX(8px); } }
 @media (prefers-reduced-motion: reduce) {
-  .num-item.next, .num-hint, .num-shake { animation: none; }
+  .num-item.next, .num-shake { animation: none; }
 }

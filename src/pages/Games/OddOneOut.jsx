@@ -150,8 +150,6 @@ const OddOneOut = ({ settings }) => {
     );
   }
 
-  // Pista: tras unos fallos el intruso empieza a latir (con 3 opciones, tras el primero).
-  const hint = wrongs.length >= Math.max(1, OPTIONS - 2);
   // 4 opciones en cuadrícula 2x2; 3 en una fila; 5 en filas de 3.
   const cols = OPTIONS === 4 ? 2 : Math.min(OPTIONS, 3);
 
@@ -178,7 +176,6 @@ const OddOneOut = ({ settings }) => {
           if (solved && item.id !== q.odd.id) classes.push('oo-family');
           if (wrongs.includes(item.id)) classes.push('oo-same');
           if (shake === item.id) classes.push('oo-shake');
-          if (hint && !solved && item.id === q.odd.id) classes.push('oo-hint');
           return (
             <button
               key={item.id}

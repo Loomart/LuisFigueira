@@ -86,12 +86,10 @@
 .sd-right { background: color-mix(in srgb, var(--sd-accent) 22%, var(--card-bg)); transform: scale(1.1); }
 .sd-answer:disabled { cursor: default; }
 .sd-answer:disabled:not(.sd-right) { opacity: 0.3; }
-.sd-hint { animation: sd-pulse 0.9s infinite; }
 .sd-shake { animation: sd-shake 0.4s; }
 .sd-celebrate { font-size: 3rem; height: 3.5rem; line-height: 3.5rem; }
 
 @keyframes sd-in { from { opacity: 0; transform: scale(0.6); } }
-@keyframes sd-pulse { 50% { transform: scale(1.08); } }
 @keyframes sd-shake { 25% { transform: translateX(-8px); } 75% { transform: translateX(8px); } }
 @keyframes sd-pop { 50% { transform: scale(1.12); } }
 @media (max-width: 400px) {
@@ -102,7 +100,7 @@
   .sd-bubble { font-size: 1.15rem; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .sd-card, .sd-sign-on, .sd-hint, .sd-shake, .sd-bubble-solved { animation: none; }
+  .sd-card, .sd-sign-on, .sd-shake, .sd-bubble-solved { animation: none; }
 }
 
 /* La explicación en texto (para los padres); la voz la dice en alto. */

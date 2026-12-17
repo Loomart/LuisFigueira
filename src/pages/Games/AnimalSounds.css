@@ -56,11 +56,9 @@
 .as-option:hover:not(:disabled), .as-option:focus-visible { border-color: var(--primary-color); transform: scale(1.05); }
 .as-right { border-color: #2ecc71; background: rgba(46, 204, 113, 0.25); transform: scale(1.1); }
 .as-faded { opacity: 0.25; cursor: default; }
-.as-hint { border-color: var(--primary-color); animation: as-pulse 0.9s infinite; }
 .as-shake { animation: as-shake 0.4s; }
 .as-celebrate { font-size: 3rem; height: 3.5rem; line-height: 3.5rem; }
 
-@keyframes as-pulse { 50% { transform: scale(1.08); } }
 @keyframes as-shake { 25% { transform: translateX(-8px); } 75% { transform: translateX(8px); } }
 @keyframes as-pop { 50% { transform: scale(1.12); } }
 @media (max-width: 400px) {
@@ -68,5 +66,5 @@
   .as-bubble { font-size: 1.5rem; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .as-hint, .as-shake, .as-bubble-solved { animation: none; }
+  .as-shake, .as-bubble-solved { animation: none; }
 }

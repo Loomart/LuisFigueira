@@ -120,7 +120,6 @@ const Numbers = ({ settings }) => {
     );
   }
 
-  const hint = wrongs.length >= 2; // tras 2 fallos, la respuesta correcta pulsa
 
   return (
     <div className="num">
@@ -160,7 +159,6 @@ const Numbers = ({ settings }) => {
           if (solved && n === q.answer) classes.push('num-right');
           if (wrongs.includes(n)) classes.push('num-faded');
           if (shake === n) classes.push('num-shake');
-          if (hint && !solved && n === q.answer) classes.push('num-hint');
           return (
             <button
               key={n}

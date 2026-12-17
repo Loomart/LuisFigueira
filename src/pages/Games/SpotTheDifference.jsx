@@ -188,7 +188,7 @@ const newRound = (count, prevScene) => {
   return { scene, objects, diffs };
 };
 
-const Picture = ({ side, round, found, hintId, misses, onTap, label }) => {
+const Picture = ({ side, round, found, misses, onTap, label }) => {
   const svgRef = useRef(null);
   const byId = Object.fromEntries(round.objects.map((o) => [o.id, o]));
 
@@ -229,9 +229,6 @@ const Picture = ({ side, round, found, hintId, misses, onTap, label }) => {
           </text>
         );
       })}
-      {hintId && !found.includes(hintId) && (
-        <circle className="std-hint" cx={byId[hintId].x} cy={byId[hintId].y} r={radiusOf(byId[hintId])} />
-      )}
       {found.map((id) => (
         <circle key={id} className="std-found" cx={byId[id].x} cy={byId[id].y} r={radiusOf(byId[id])} pathLength="100" />
       ))}
@@ -249,9 +246,7 @@ const SpotTheDifference = ({ settings }) => {
   const [round, setRound] = useState(() => newRound(DIFFS, null));
   const [roundNo, setRoundNo] = useState(1);
   const [found, setFound] = useState([]);
-  const [missCount, setMissCount] = useState(0);
   const [misses, setMisses] = useState([]);
-  const [hintId, setHintId] = useState(null);
   const [finished, setFinished] = useState(false);
   const timer = useRef(null);
   const missKey = useRef(0);
@@ -276,9 +271,7 @@ const SpotTheDifference = ({ settings }) => {
     setRound(next);
     setRoundNo(no);
     setFound([]);
-    setMissCount(0);
     setMisses([]);
-    setHintId(null);
   };
 
   const advance = () => {
@@ -301,7 +294,6 @@ const SpotTheDifference = ({ settings }) => {
       if (found.includes(hit.id)) return;
       const now = [...found, hit.id];
       setFound(now);
-      setHintId(null);
       setMisses([]);
       if (now.length < total) {
         // La voz cuenta las que lleva.
@@ -321,13 +313,10 @@ const SpotTheDifference = ({ settings }) => {
       timer.current = setTimeout(go, spoke ? 8000 : 3000);
       return;
     }
-    // Fallo: una ✖ que se desvanece donde ha tocado. Tras 3 fallos, pista.
+    // Fallo: una ✖ que se desvanece donde ha tocado. Sin pista: tocar al azar no ayuda.
     const key = ++missKey.current;
     setMisses((m) => [...m.slice(-3), { key, side, x, y }]);
     setTimeout(() => setMisses((m) => m.filter((mm) => mm.key !== key)), 700);
-    const n = missCount + 1;
-    setMissCount(n);
-    if (n >= 3 && !hintId) setHintId(round.diffs.find((d) => !found.includes(d.id))?.id ?? null);
   };
 
   const restart = () => {
@@ -357,7 +346,7 @@ const SpotTheDifference = ({ settings }) => {
     );
   }
 
-  const pictureProps = { round, found, hintId, misses, onTap: tap };
+  const pictureProps = { round, found, misses, onTap: tap };
 
   return (
     <div className="std">

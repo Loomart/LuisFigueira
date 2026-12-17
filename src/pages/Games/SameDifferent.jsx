@@ -136,7 +136,7 @@ const SameDifferent = ({ settings }) => {
     } else {
       setWrong(saysSame);
       setShake(saysSame);
-      // Explica la respuesta: el botón correcto empieza a latir para que lo toque.
+      // Explica la respuesta (sin pista visual: solo queda el otro botón).
       const line = t(q.same ? 'games.sameDifferent.lookSame' : 'games.sameDifferent.lookDifferent', pair);
       setCaption(line);
       speak(line);
@@ -181,7 +181,6 @@ const SameDifferent = ({ settings }) => {
     if (solved && saysSame === q.same) classes.push('sd-right');
     if (wrong === saysSame) classes.push('sd-wrong');
     if (shake === saysSame) classes.push('sd-shake');
-    if (wrong !== null && !solved && saysSame === q.same) classes.push('sd-hint');
     const label = t(saysSame ? 'games.sameDifferent.same' : 'games.sameDifferent.different');
     return (
       <button

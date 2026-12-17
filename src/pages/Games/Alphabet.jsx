@@ -161,8 +161,6 @@ const Alphabet = ({ settings }) => {
     );
   }
 
-  // Pista: tras unos fallos la letra correcta empieza a latir (con 2-3 opciones, tras el primero).
-  const hint = wrongs.length >= Math.max(1, OPTIONS - 2);
   const word = target.word;
 
   return (
@@ -189,7 +187,6 @@ const Alphabet = ({ settings }) => {
           if (solved && i !== q.target) classes.push('abc-dim');
           if (wrongs.includes(i)) classes.push('abc-wrong');
           if (shake === i) classes.push('abc-shake');
-          if (hint && !solved && i === q.target) classes.push('abc-hint');
           return (
             <button
               key={item.letter}

@@ -86,9 +86,7 @@ const ShapeSorter = ({ settings }) => {
   const [drag, setDrag] = useState(null); // { id, pointerId, x, y }
   const [selected, setSelected] = useState(null); // forma tocada, esperando su hueco
   const [wrong, setWrong] = useState(null);
-  const [hintId, setHintId] = useState(null);
   const start = useRef({ x: 0, y: 0 });
-  const misses = useRef({});
   const wrongTimer = useRef(null);
 
   const done = placed.length === shapes.length;
@@ -107,7 +105,6 @@ const ShapeSorter = ({ settings }) => {
       const total = placed.length + 1;
       setPlaced((p) => [...p, id]);
       setJustPlaced(id);
-      setHintId(null);
       const said = t('games.shapeSorter.named', { shape: name(id) });
       speak(total === shapes.length ? `${said} ${t('games.shapeSorter.wellDone')}` : said);
       return;
@@ -118,9 +115,6 @@ const ShapeSorter = ({ settings }) => {
     requestAnimationFrame(() => setWrong(id));
     clearTimeout(wrongTimer.current);
     wrongTimer.current = setTimeout(() => setWrong(null), 450);
-    misses.current[id] = (misses.current[id] || 0) + 1;
-    // Con pocas formas la pista llega tras el primer fallo; si no, tras el segundo.
-    if (misses.current[id] >= (shapes.length <= 3 ? 1 : 2)) setHintId(id);
     speak(t('games.shapeSorter.tryAgain'));
   };
 
@@ -183,8 +177,6 @@ const ShapeSorter = ({ settings }) => {
     setJustPlaced(null);
     setSelected(null);
     setWrong(null);
-    setHintId(null);
-    misses.current = {};
   };
 
   return (
@@ -217,7 +209,6 @@ const ShapeSorter = ({ settings }) => {
         {slotOrder.map((s) => {
           const isPlaced = placed.includes(s.id);
           const classes = ['ss-slot'];
-          if (hintId === s.id) classes.push('ss-hint');
           if (selected && !isPlaced) classes.push('ss-slot-open');
           if (justPlaced === s.id) classes.push('ss-pop');
           return (
@@ -253,7 +244,6 @@ const ShapeSorter = ({ settings }) => {
             if (isDrag) classes.push('ss-dragging');
             if (selected === s.id) classes.push('ss-selected');
             if (wrong === s.id) classes.push('ss-wrong');
-            if (hintId === s.id && !isDrag) classes.push('ss-piece-hint');
             return (
               <div key={s.id} className="ss-cell">
                 {!isPlaced && (

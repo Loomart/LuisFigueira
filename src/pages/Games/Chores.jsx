@@ -125,8 +125,6 @@ const Chores = ({ settings }) => {
     );
   }
 
-  // Con pocas opciones la pista llega antes (con 3, tras el primer fallo).
-  const hint = wrongs.length >= Math.max(1, settings.options - 2);
 
   return (
     <div className="chores">
@@ -147,7 +145,6 @@ const Chores = ({ settings }) => {
           if (solved && c.id === q.chore.id) classes.push('chores-right');
           if (wrongs.includes(c.id)) classes.push('chores-faded');
           if (shake === c.id) classes.push('chores-shake');
-          if (hint && !solved && c.id === q.chore.id) classes.push('chores-hint');
           return (
             <button
               key={c.id}
