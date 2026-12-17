@@ -21,7 +21,7 @@ export const GAME_SETTINGS = {
   },
   drawNumbers: {
     rounds: { default: 5, min: 1, max: 20, step: 1 },
-    minCoverage: { default: 50, min: 20, max: 90, step: 5, unit: '%' },
+    minCoverage: { default: 50, min: 20, max: 100, step: 5, unit: '%' }, // % de puntos de cada trazo que hay que repasar
     brushSize: { default: 26, min: 10, max: 50, step: 2, unit: 'px' },
   },
   whatIsIt: {

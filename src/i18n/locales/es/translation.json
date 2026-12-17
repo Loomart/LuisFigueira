@@ -727,6 +727,7 @@
       "clear": "Borrar",
       "check": "Listo",
       "tryAgain": "¡Inténtalo otra vez! Sigue los puntos.",
+      "tryAgainMessy": "¡Uy! Quédate en el camino. ¡Otra vez!",
       "wellDone": "¡Muy bien!",
       "playAgain": "Jugar de nuevo",
       "promptVowel": "Dibuja la vocal {{letter}}",
