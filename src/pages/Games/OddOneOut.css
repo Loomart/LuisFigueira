@@ -65,11 +65,9 @@
 .oo-family { opacity: 0.55; }
 /* Un fallo: es de la familia, se queda visible pero sin poder tocarlo otra vez. */
 .oo-same { opacity: 0.3; cursor: default; }
-.oo-hint { border-color: var(--primary-color); animation: oo-pulse 0.9s infinite; }
 .oo-shake { animation: oo-shake 0.4s; }
 .oo-celebrate { font-size: 3rem; height: 3.5rem; line-height: 3.5rem; }
 
-@keyframes oo-pulse { 50% { transform: scale(1.08); } }
 @keyframes oo-shake { 25% { transform: translateX(-8px); } 75% { transform: translateX(8px); } }
 @keyframes oo-pop { 50% { transform: scale(1.12); } }
 @media (max-width: 400px) {
@@ -78,7 +76,7 @@
   .oo-bubble { font-size: 1.15rem; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .oo-hint, .oo-shake, .oo-bubble-solved { animation: none; }
+  .oo-shake, .oo-bubble-solved { animation: none; }
 }
 
 /* La explicación en texto (para los padres); la voz la dice en alto. */

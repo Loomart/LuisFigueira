@@ -56,11 +56,9 @@
 .st-option:hover:not(:disabled), .st-option:focus-visible { border-color: var(--primary-color); transform: scale(1.05); }
 .st-right { border-color: #2ecc71; background: rgba(46, 204, 113, 0.25); transform: scale(1.1); }
 .st-faded { opacity: 0.25; cursor: default; }
-.st-hint { border-color: var(--primary-color); animation: st-pulse 0.9s infinite; }
 .st-shake { animation: st-shake 0.4s; }
 .st-celebrate { font-size: 3rem; height: 3.5rem; line-height: 3.5rem; }
 
-@keyframes st-pulse { 50% { transform: scale(1.08); } }
 @keyframes st-shake { 25% { transform: translateX(-8px); } 75% { transform: translateX(8px); } }
 @keyframes st-pop { 50% { transform: scale(1.12); } }
 @media (max-width: 400px) {
@@ -68,7 +66,7 @@
   .st-bubble { font-size: 1.5rem; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .st-hint, .st-shake, .st-bubble-solved { animation: none; }
+  .st-shake, .st-bubble-solved { animation: none; }
 }
 
 /* Para qué sirve el objeto: aparece al acertar (para los mayores y los padres). */

@@ -150,8 +150,6 @@ const SchoolThings = ({ settings }) => {
     );
   }
 
-  // Con pocas opciones la pista llega antes (con 2 o 3, tras el primer fallo).
-  const hint = wrongs.length >= Math.max(1, OPTIONS - 2);
 
   return (
     <div className="st">
@@ -174,7 +172,6 @@ const SchoolThings = ({ settings }) => {
           if (solved && item.id === q.target.id) classes.push('st-right');
           if (wrongs.includes(item.id)) classes.push('st-faded');
           if (shake === item.id) classes.push('st-shake');
-          if (hint && !solved && item.id === q.target.id) classes.push('st-hint');
           return (
             <button
               key={item.id}

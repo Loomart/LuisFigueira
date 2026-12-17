@@ -139,8 +139,6 @@ const Colors = ({ settings }) => {
     );
   }
 
-  // Con pocas opciones la pista llega antes (con 2 o 3, tras el primer fallo).
-  const hint = wrongs.length >= Math.max(1, OPTIONS - 2);
 
   return (
     <div className="col">
@@ -163,7 +161,6 @@ const Colors = ({ settings }) => {
           if (solved && item.color === q.target.id) classes.push('col-right');
           if (wrongs.includes(item.key)) classes.push('col-faded');
           if (shake === item.key) classes.push('col-shake');
-          if (hint && !solved && item.color === q.target.id) classes.push('col-hint');
           return (
             <button
               key={item.key}

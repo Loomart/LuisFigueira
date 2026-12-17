@@ -119,7 +119,6 @@ const Vowels = ({ settings }) => {
     );
   }
 
-  const hint = wrongs.length >= 2;
 
   return (
     <div className="vow">
@@ -146,7 +145,6 @@ const Vowels = ({ settings }) => {
           if (solved && v === answer) classes.push('vow-right');
           if (wrongs.includes(v)) classes.push('vow-faded');
           if (shake === v) classes.push('vow-shake');
-          if (hint && !solved && v === answer) classes.push('vow-hint');
           return (
             <button
               key={v}

@@ -132,8 +132,6 @@ const AnimalSounds = ({ settings }) => {
     );
   }
 
-  // Con pocas opciones la pista llega antes (con 2 o 3, tras el primer fallo).
-  const hint = wrongs.length >= Math.max(1, OPTIONS - 2);
 
   return (
     <div className="as">
@@ -156,7 +154,6 @@ const AnimalSounds = ({ settings }) => {
           if (solved && animal.id === q.target.id) classes.push('as-right');
           if (wrongs.includes(animal.id)) classes.push('as-faded');
           if (shake === animal.id) classes.push('as-shake');
-          if (hint && !solved && animal.id === q.target.id) classes.push('as-hint');
           return (
             <button
               key={animal.id}
