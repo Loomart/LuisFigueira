@@ -1100,7 +1100,7 @@
       "again": "Jugar de nuevo",
       "next": "Siguiente nivel",
       "scroll": "Tres cifras cierran esta puerta.\n\nLa primera: las calaveras que sonríen sin labios.\nLa segunda: los huesos que nadie recogió.\nLa tercera: los barriles donde nadie bebe.\n\nCuenta bien lo que deja el camino.",
-      "scrollClose": "Enter / toca para cerrar",
+      "closeBtn": "Cerrar",
       "lockTitle": "Cerradura de tres cifras",
       "open": "Abrir",
       "locked": "La puerta no cede…",

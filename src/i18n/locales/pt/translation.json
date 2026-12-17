@@ -1094,7 +1094,7 @@
       "again": "Jogar de novo",
       "next": "Próximo nível",
       "scroll": "Três algarismos trancam esta porta.\n\nO primeiro: as caveiras que sorriem sem lábios.\nO segundo: os ossos que ninguém recolheu.\nO terceiro: os barris onde ninguém bebe.\n\nConta bem o que o caminho deixa para trás.",
-      "scrollClose": "Enter / toca para fechar",
+      "closeBtn": "Fechar",
       "lockTitle": "Fechadura de três algarismos",
       "open": "Abrir",
       "locked": "A porta não cede…",

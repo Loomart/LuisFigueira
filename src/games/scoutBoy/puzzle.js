@@ -6,6 +6,7 @@ import { play as sfx } from './sfx';
 const CX = VIEW_W / 2;
 const CY = VIEW_H / 2;
 const INK = '#4a2210';
+const INK_HEX = 0x4a2210;
 
 /** Base común: panel fijo a la cámara + gestión de teclado. Devuelve { add, close }. */
 const panel = (scene, w, h, fill, keyHandler, onClose) => {
@@ -23,19 +24,48 @@ const panel = (scene, w, h, fill, keyHandler, onClose) => {
     onClose(result);
   };
   scene.input.keyboard.on('keydown', onKey);
-  return { add, close, objs };
+  return { add, close, objs, scene };
 };
 
-/** Pergamino: texto en un papel; se cierra con Enter/Esc/Espacio o tocando. */
+/**
+ * Botón que solo reacciona a una pulsación que *empieza* sobre él (pointerdown + pointerup).
+ * Así, levantar el pulgar del stick al llegar al pergamino no cierra el panel (en móvil se cerraba solo).
+ */
+const pressable = (obj, onPress) => {
+  let armed = false;
+  obj.setInteractive({ useHandCursor: true })
+    .on('pointerdown', () => { armed = true; })
+    .on('pointerout', () => { armed = false; })
+    .on('pointerup', () => { if (armed) { armed = false; onPress(); } });
+  return obj;
+};
+
+/** Botón redondo de cerrar (aspa dibujada, sin depender de la fuente) con zona táctil grande. */
+const closeX = (p, x, y, onPress) => {
+  const r = 20;
+  const g = p.add(p.scene.add.graphics());
+  g.fillStyle(0x2a1408, 1).fillCircle(x, y, r).lineStyle(3, 0xffe9a8, 1).strokeCircle(x, y, r);
+  g.lineStyle(4, 0xffe9a8, 1).beginPath()
+    .moveTo(x - 8, y - 8).lineTo(x + 8, y + 8).moveTo(x + 8, y - 8).lineTo(x - 8, y + 8).strokePath();
+  pressable(p.add(p.scene.add.zone(x, y, 56, 56)), onPress); // 56 u ≈ 50 px en un móvil horizontal
+};
+
+/** Pergamino: queda abierto hasta pulsar «Cerrar» o el aspa, o Enter/Esc/Espacio. */
 export const openScroll = (scene, text, closeLabel, onClose) => {
   const h = {};
-  const p = panel(scene, 500, 270, 0xf0d890, h, onClose);
-  p.add(scene.add.image(CX, CY - 116, 'scroll').setScale(1.1 / RES));
-  p.add(scene.add.text(CX, CY + 2, text, { ...FONT, fontStyle: 'normal', fontSize: '17px', color: INK, align: 'center', wordWrap: { width: 450 }, lineSpacing: 6 }).setOrigin(0.5));
-  p.add(scene.add.text(CX, CY + 108, closeLabel, { ...FONT, fontSize: '13px', color: '#7a4a22' }).setOrigin(0.5));
-  const hit = p.add(scene.add.rectangle(CX, CY, VIEW_W, VIEW_H, 0x000000, 0.001).setInteractive());
-  hit.on('pointerup', () => p.close());
-  h.fn = (e) => { if (['Enter', 'Escape', 'Space'].includes(e.code)) p.close(); };
+  const W = 500;
+  const H = 320;
+  const p = panel(scene, W, H, 0xf0d890, h, onClose);
+  p.add(scene.add.image(CX, CY - 140, 'scroll').setScale(1.1 / RES));
+  p.add(scene.add.text(CX, CY - 12, text, { ...FONT, fontStyle: 'normal', fontSize: '17px', color: INK, align: 'center', wordWrap: { width: 440 }, lineSpacing: 6 }).setOrigin(0.5));
+  // Botón grande «Cerrar» abajo (fácil de tocar) y aspa en la esquina.
+  const by = CY + H / 2 - 40;
+  const btn = p.add(scene.add.rectangle(CX, by, 190, 52, 0x6b3a1c, 1).setStrokeStyle(3, INK_HEX, 1));
+  p.add(scene.add.text(CX, by, closeLabel, { ...FONT, fontSize: '22px', color: '#ffe9a8' }).setOrigin(0.5));
+  pressable(btn, () => p.close());
+  btn.on('pointerover', () => btn.setFillStyle(0x8a4c24)).on('pointerout', () => btn.setFillStyle(0x6b3a1c));
+  closeX(p, CX + W / 2 - 26, CY - H / 2 + 26, () => p.close());
+  h.fn = (e) => { if (!e.repeat && ['Enter', 'NumpadEnter', 'Escape', 'Space'].includes(e.code)) p.close(); };
   return p;
 };
 
@@ -71,10 +101,11 @@ export const openLock = (scene, code, tx, onClose) => {
     msg.setText(tx.locked).setColor('#ff9a7a');
     scene.tweens.add({ targets: [...nums, cursor], x: '+=6', duration: 45, yoyo: true, repeat: 3, onComplete: paint });
   };
-  p.add(scene.add.text(CX, CY + 96, tx.open, { ...FONT, fontSize: '20px', color: '#ffe9a8', backgroundColor: '#2a1408', padding: { x: 16, y: 6 } })
-    .setOrigin(0.5).setInteractive({ useHandCursor: true })).on('pointerup', tryCode);
-  p.add(scene.add.text(CX + (100 + n * 90) / 2 - 14, CY - 134 + 12, '✕', { ...cream, fontSize: '22px' }).setOrigin(1, 0.5).setInteractive({ useHandCursor: true })).on('pointerup', () => p.close(false));
+  pressable(p.add(scene.add.text(CX, CY + 96, tx.open, { ...FONT, fontSize: '20px', color: '#ffe9a8', backgroundColor: '#2a1408', padding: { x: 16, y: 6 } })
+    .setOrigin(0.5)), tryCode);
+  closeX(p, CX + (100 + n * 90) / 2 - 26, CY - 140 + 26, () => p.close(false));
   h.fn = (e) => {
+    if (e.repeat && (e.code === 'Enter' || e.code === 'NumpadEnter')) return;
     if (e.code === 'Escape') p.close(false);
     else if (e.code === 'Enter' || e.code === 'NumpadEnter') tryCode();
     else if (e.code === 'ArrowLeft' || e.code === 'KeyA') { sel = (sel + n - 1) % n; paint(); }

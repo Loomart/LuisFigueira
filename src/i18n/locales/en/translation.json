@@ -1094,7 +1094,7 @@
       "again": "Play again",
       "next": "Next level",
       "scroll": "Three digits lock this door.\n\nThe first: the skulls that grin without lips.\nThe second: the bones nobody gathered.\nThe third: the barrels where no one drinks.\n\nCount carefully what the road leaves behind.",
-      "scrollClose": "Enter / tap to close",
+      "closeBtn": "Close",
       "lockTitle": "Three-digit lock",
       "open": "Open",
       "locked": "The door won't budge…",

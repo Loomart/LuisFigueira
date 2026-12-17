@@ -525,7 +525,7 @@ export default class Level extends Phaser.Scene {
     this.jumpKeys.clear();
     this.physics.pause(); // congela cuerpos, enemigos y solapes mientras se lee el pergamino o se mueve la cerradura
     const done = () => { this.modal = false; this.lockedOn = z; this.jumpAt = -1e9; this.physics.resume(); };
-    if (z.kind === 'scroll') { sfx('magic'); openScroll(this, this.settingsTx.scroll, this.settingsTx.scrollClose, done); return; }
+    if (z.kind === 'scroll') { sfx('magic'); openScroll(this, this.settingsTx.scroll, this.settingsTx.closeBtn, done); return; }
     openLock(this, puzzleCode(LEVELS[this.d.level]), this.settingsTx, (ok) => {
       done();
       if (!ok) return;
