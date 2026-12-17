@@ -9,6 +9,13 @@ const sections = gameCategories
   .map((category) => ({ ...category, games: games.filter((g) => g.category === category.id) }))
   .filter((section) => section.games.length > 0);
 
+if (import.meta.env.DEV) {
+  const categoryIds = new Set(gameCategories.map((c) => c.id));
+  games
+    .filter((g) => !categoryIds.has(g.category))
+    .forEach((g) => console.warn(`[games] "${g.id}" has unknown category "${g.category}" and is not shown.`));
+}
+
 const Games = () => {
   const { t } = useTranslation();
   const [selectedId, setSelectedId] = useState(null);
