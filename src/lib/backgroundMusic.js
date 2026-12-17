@@ -19,7 +19,7 @@ const TICK_MS = 90;
 const LEVEL = 0.55; // ganancia con el volumen al 100 %
 const RESUME_DELAY_MS = 1200; // silencio del juego necesario antes de volver
 const POLL_MS = 200;
-export const DEFAULT_VOLUME = 0.4;
+export const DEFAULT_VOLUME = 0.25;
 
 const hz = (midi) => 440 * 2 ** ((midi - 69) / 12);
 
@@ -96,6 +96,11 @@ const ensureCtx = () => {
   } catch {
     return null;
   }
+  ctx.onstatechange = () => {
+    state.running = ctx.state === 'running';
+    if (state.running) poll();
+    emit();
+  };
   out = ctx.createGain();
   out.gain.value = 0;
   out.connect(ctx.destination);
@@ -244,6 +249,8 @@ const schedule = (s, t) => {
 
 const tick = () => {
   if (!ctx || ctx.state !== 'running') return;
+  // Si el contexto estuvo parado, no programes el tiempo perdido de golpe.
+  if (nextTime < ctx.currentTime) nextTime = ctx.currentTime + 0.05;
   while (nextTime < ctx.currentTime + LOOKAHEAD) {
     schedule(step, nextTime);
     nextTime += EIGHTH * (step % 2 === 0 ? 1 + SWING : 1 - SWING);
@@ -257,7 +264,8 @@ const tick = () => {
 const state = {
   playing: true, // la persona quiere música (play / pausa)
   volume: DEFAULT_VOLUME, // 0..1
-  started: false, // ya ha habido un gesto y existe el AudioContext
+  started: false, // se ha intentado arrancar (existe el AudioContext)
+  running: false, // el navegador deja sonar ahora (tras un gesto o si ya tenía permiso)
   ducked: false, // en pausa porque suena un juego
   supported: typeof window !== 'undefined' && !!(window.AudioContext || window.webkitAudioContext),
 };
@@ -321,12 +329,11 @@ const init = () => {
   subscribeGameAudio(poll); // reacción inmediata al empezar un sonido del juego
   pollTimer = setInterval(poll, POLL_MS); // detecta el final (y la voz)
   document.addEventListener('visibilitychange', apply);
-  // Autoplay: los navegadores solo dejan sonar tras un gesto de la persona.
-  const onGesture = () => {
-    if (!state.playing || state.started) return;
-    start();
-  };
-  ['pointerdown', 'keydown', 'touchend'].forEach((ev) => window.addEventListener(ev, onGesture, { capture: true, passive: true }));
+  // Autoplay: al cargar lo intentamos sin más. Si el navegador lo bloquea, el contexto queda
+  // en espera y el primer toque, clic o tecla lo arranca (start() es idempotente).
+  start();
+  const onGesture = () => { if (state.playing) start(); };
+  ['pointerdown', 'keydown', 'touchend', 'click'].forEach((ev) => window.addEventListener(ev, onGesture, { capture: true, passive: true }));
 };
 
 const start = () => {
@@ -335,6 +342,7 @@ const start = () => {
   poll();
   emit();
   apply();
+  state.running = ctx.state === 'running';
 };
 
 export const backgroundMusic = {
@@ -355,8 +363,7 @@ export const backgroundMusic = {
   /** Botón Play: también vale como primer gesto. */
   play() {
     state.playing = true;
-    if (!state.started) start();
-    else { emit(); apply(); }
+    start();
   },
   pause() {
     state.playing = false;
