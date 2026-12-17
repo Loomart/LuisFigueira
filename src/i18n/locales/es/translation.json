@@ -294,6 +294,10 @@
         "title": "Colores",
         "description": "Escucha el color y toca el dibujo que es de ese color."
       },
+      "animalSounds": {
+        "title": "Sonidos de animales",
+        "description": "Escucha el sonido y toca el animal que lo hace."
+      },
       "drawNumbers": {
         "title": "Dibuja números y vocales",
         "description": "Sigue los números y las vocales punteadas con el dedo o el ratón."
@@ -584,6 +588,39 @@
         "snowman": "el muñeco de nieve",
         "sheep": "la oveja",
         "egg": "el huevo"
+      }
+    },
+    "animalSounds": {
+      "prompt": "¿Quién hace {{sound}}?",
+      "correct": "¡Sí! {{animal}} hace {{sound}}.",
+      "tryAgain": "{{animal}} hace {{sound}}. ¡Inténtalo otra vez!",
+      "wellDone": "¡Muy bien!",
+      "progress": "Pregunta {{round}} de {{total}}",
+      "playAgain": "Jugar de nuevo",
+      "listen": "Escuchar otra vez",
+      "names": {
+        "cow": "La vaca",
+        "dog": "El perro",
+        "cat": "El gato",
+        "duck": "El pato",
+        "pig": "El cerdo",
+        "sheep": "La oveja",
+        "rooster": "El gallo",
+        "chick": "El pollito",
+        "frog": "La rana",
+        "lion": "El león"
+      },
+      "sounds": {
+        "cow": "muuu",
+        "dog": "guau guau",
+        "cat": "miau",
+        "duck": "cuac cuac",
+        "pig": "oinc oinc",
+        "sheep": "beee",
+        "rooster": "quiquiriquí",
+        "chick": "pío pío",
+        "frog": "croac croac",
+        "lion": "grrr"
       }
     },
     "drawNumbers": {
@@ -944,6 +981,11 @@
           "rounds": "Rondas por partida",
           "options": "Opciones de respuesta",
           "colorCount": "Colores en juego (rojo, azul, amarillo, verde, naranja, morado, rosa, marrón, negro, blanco)"
+        },
+        "animalSounds": {
+          "rounds": "Rondas por partida",
+          "options": "Opciones de respuesta",
+          "animalCount": "Animales en juego (vaca, perro, gato, pato, cerdo, oveja, gallo, pollito, rana, león)"
         },
         "polarGangsters": {
           "goal": "Monedas para ganar",
