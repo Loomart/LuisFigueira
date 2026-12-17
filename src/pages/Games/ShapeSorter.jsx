@@ -163,7 +163,7 @@ const ShapeSorter = ({ settings }) => {
   };
 
   const onSlot = (slotId) => {
-    if (!selected || placed.includes(slotId)) return;
+    if (drag || !selected || placed.includes(slotId)) return; // no mientras se arrastra
     tryPlace(selected, slotId);
   };
 
@@ -264,7 +264,7 @@ const ShapeSorter = ({ settings }) => {
                     onPointerDown={(e) => onDown(e, s.id)}
                     onPointerMove={onMove}
                     onPointerUp={onUp}
-                    onPointerCancel={() => setDrag(null)}
+                    onPointerCancel={(e) => { if (e.pointerId === drag?.pointerId) setDrag(null); }}
                     onKeyDown={(e) => onKeyPiece(e, s.id)}
                     role="button"
                     tabIndex={0}
