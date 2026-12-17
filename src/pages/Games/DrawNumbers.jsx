@@ -1,15 +1,77 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
 import GameSettingsGate from '../../components/GameSettingsGate';
 import './DrawNumbers.css';
 
-// Juego para 3-6 años: se muestra un número punteado y el niño lo dibuja
-// encima con el dedo o el ratón. Al pulsar ✔ se comprueba, de forma
-// generosa, que haya cubierto el número sin pintar fuera de él.
+// Juego para 3-6 años: se muestra un camino de puntos con la forma del número
+// (o de la vocal) y el niño lo repasa con el dedo o el ratón.
+// - Cada trazo tiene un punto verde de inicio con su número y una flecha.
+// - Los puntos se vuelven verdes al pasar cerca: se ve lo que falta.
+// - Al levantar el dedo, si ya está todo repasado, se da por bueno solo
+//   (el botón ✔ sigue ahí para quien quiera pulsarlo).
+// Las formas están dibujadas a mano (no con una fuente), así la guía, la
+// comprobación y las flechas coinciden en todos los navegadores.
 const SIZE = 400;
-const COLORS = ['#e74c3c', '#3498db', '#2ecc71', '#f1c40f', '#9b59b6'];
-const MAX_OUTSIDE = 0.45;
+const TRACK = 68; // ancho del camino gris
+const HIT = TRACK / 2; // un punto del camino cuenta como repasado si hay tinta a esta distancia
+const OFF_TRACK = TRACK / 2 + 18; // tinta más lejos que esto cuenta como "fuera"
+const MAX_OUTSIDE = 0.3; // proporción de tinta fuera permitida (garabatear todo el cuadro da ~0.5)
+const STEP = 5; // separación (px) entre puntos de muestreo del camino
+const DOT_EVERY = 5; // se dibuja un punto guía cada DOT_EVERY muestras (~25 px)
+const COLORS = [
+  { id: 'red', hex: '#e74c3c' },
+  { id: 'blue', hex: '#3498db' },
+  { id: 'green', hex: '#2ecc71' },
+  { id: 'yellow', hex: '#f1c40f' },
+  { id: 'purple', hex: '#9b59b6' },
+];
+
+// --- Formas: cada símbolo es una lista de trazos, en el orden en que se escriben.
+const pts = (...n) => {
+  const out = [];
+  for (let i = 0; i < n.length; i += 2) out.push({ x: n[i], y: n[i + 1] });
+  return out;
+};
+// Arco de elipse de a0 a a1 (grados; 0 = derecha, 90 = abajo).
+const arc = (cx, cy, rx, ry, a0, a1) => {
+  const n = Math.max(2, Math.ceil(Math.abs(a1 - a0) / 4));
+  return Array.from({ length: n + 1 }, (_, i) => {
+    const a = ((a0 + ((a1 - a0) * i) / n) * Math.PI) / 180;
+    return { x: cx + rx * Math.cos(a), y: cy + ry * Math.sin(a) };
+  });
+};
+// Reparte puntos cada STEP px a lo largo de la línea.
+const densify = (line) => {
+  const out = [line[0]];
+  for (let i = 1; i < line.length; i++) {
+    const a = line[i - 1];
+    const b = line[i];
+    const len = Math.hypot(b.x - a.x, b.y - a.y);
+    const n = Math.ceil(len / STEP);
+    for (let k = 1; k <= n; k++) out.push({ x: a.x + ((b.x - a.x) * k) / n, y: a.y + ((b.y - a.y) * k) / n });
+  }
+  return out;
+};
+
+const RAW_SHAPES = {
+  0: [arc(200, 200, 90, 140, -90, -450)],
+  1: [pts(150, 120, 210, 60, 210, 340)],
+  2: [[...arc(200, 140, 80, 80, -165, 25), ...pts(115, 340, 295, 340)]],
+  3: [[...arc(195, 128, 68, 68, -150, 90), ...arc(195, 268, 74, 72, -90, 150)]],
+  4: [pts(225, 60, 110, 250, 300, 250), pts(240, 140, 240, 340)],
+  5: [[...pts(150, 60, 140, 185), ...arc(200, 258, 88, 85, -140, 145)], pts(150, 60, 280, 60)],
+  6: [[...arc(275, 245, 150, 185, -100, -180), ...arc(200, 262, 80, 78, 180, -180)]],
+  7: [pts(110, 60, 290, 60, 170, 340)],
+  8: [arc(200, 128, 66, 64, -90, -450), arc(200, 266, 80, 74, -90, -450)],
+  9: [[...arc(195, 138, 78, 78, 0, -360), ...pts(262, 340)]],
+  A: [pts(200, 60, 100, 340), pts(200, 60, 300, 340), pts(140, 232, 260, 232)],
+  E: [pts(280, 60, 130, 60, 130, 340, 280, 340), pts(130, 200, 255, 200)],
+  I: [pts(200, 60, 200, 340)],
+  O: [arc(200, 200, 115, 140, -90, -450)],
+  U: [[...pts(110, 60, 110, 235), ...arc(200, 235, 90, 105, 180, 0), ...pts(290, 60)]],
+};
+const SHAPES = Object.fromEntries(Object.entries(RAW_SHAPES).map(([k, strokes]) => [k, strokes.map(densify)]));
 
 const SETS = {
   numbers: Array.from({ length: 10 }, (_, i) => String(i)),
@@ -20,122 +82,174 @@ const MODES = [
   { id: 'vowels', icon: '🔤' },
 ];
 
-const nextSymbol = (mode, prev) => {
-  const set = SETS[mode];
-  let s = set[Math.floor(Math.random() * set.length)];
-  while (s === prev) s = set[Math.floor(Math.random() * set.length)];
-  return s;
+const shuffle = (arr) => {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
 };
 
-const FONT = `bold 340px "Arial Rounded MT Bold", "Trebuchet MS", Arial, sans-serif`;
+// Baraja: no se repite un símbolo hasta haber salido todos, ni dos seguidos.
+const takeSymbol = (deck, mode, prev) => {
+  if (!deck.current.length) {
+    let next = shuffle(SETS[mode]);
+    if (next.length > 1 && next[0] === prev) next = [...next.slice(1), next[0]];
+    deck.current = next;
+  }
+  return deck.current.shift();
+};
 
-const drawGlyph = (ctx, digit, mode, brush) => {
+const emptyCoverage = (symbol) => SHAPES[symbol].map((s) => new Uint8Array(s.length));
+
+// Dibuja el camino: carril gris, puntos (verdes si ya están repasados),
+// y el punto de inicio numerado con una flecha en cada trazo pendiente.
+const drawGuide = (ctx, symbol, coverage, minCoverage) => {
+  const strokes = SHAPES[symbol];
   ctx.clearRect(0, 0, SIZE, SIZE);
-  ctx.font = FONT;
-  ctx.textAlign = 'center';
-  ctx.textBaseline = 'alphabetic';
-  const y = SIZE * 0.8;
-  if (mode === 'guide') {
-    ctx.fillStyle = 'rgba(120, 130, 150, 0.18)';
-    ctx.fillText(String(digit), SIZE / 2, y);
-    ctx.setLineDash([4, 16]);
-    ctx.lineCap = 'round';
-    ctx.lineWidth = 6;
-    ctx.strokeStyle = 'rgba(90, 100, 120, 0.85)';
-    ctx.strokeText(String(digit), SIZE / 2, y);
-    ctx.setLineDash([]);
-  } else {
-    // Máscara tolerante: relleno + contorno grueso.
-    ctx.fillStyle = '#000';
-    ctx.strokeStyle = '#000';
-    ctx.lineJoin = 'round';
-    ctx.lineWidth = brush;
-    ctx.fillText(String(digit), SIZE / 2, y);
-    ctx.strokeText(String(digit), SIZE / 2, y);
-  }
-};
+  ctx.lineCap = 'round';
+  ctx.lineJoin = 'round';
 
-// Devuelve true si el dibujo cubre el número sin salirse demasiado.
-const checkDrawing = (digit, drawCanvas, brush, minCoverage) => {
-  const mask = document.createElement('canvas');
-  mask.width = SIZE;
-  mask.height = SIZE;
-  const mctx = mask.getContext('2d');
-  drawGlyph(mctx, digit, 'mask', brush);
-  const m = mctx.getImageData(0, 0, SIZE, SIZE).data;
-  const d = drawCanvas.getContext('2d').getImageData(0, 0, SIZE, SIZE).data;
+  ctx.strokeStyle = 'rgba(128, 140, 170, 0.22)';
+  ctx.lineWidth = TRACK;
+  strokes.forEach((s) => {
+    ctx.beginPath();
+    s.forEach((p, i) => (i ? ctx.lineTo(p.x, p.y) : ctx.moveTo(p.x, p.y)));
+    ctx.stroke();
+  });
 
-  // Cobertura: usamos el relleno fino (sin el contorno grueso) como objetivo.
-  const core = document.createElement('canvas');
-  core.width = SIZE;
-  core.height = SIZE;
-  const cctx = core.getContext('2d');
-  cctx.font = FONT;
-  cctx.textAlign = 'center';
-  cctx.fillStyle = '#000';
-  cctx.fillText(String(digit), SIZE / 2, SIZE * 0.8);
-  const c = cctx.getImageData(0, 0, SIZE, SIZE).data;
+  // Donde el camino pasa dos veces (el 6, el 8...) no se pintan puntos encimados.
+  const placed = [];
+  strokes.forEach((s, si) => {
+    s.forEach((p, i) => {
+      if (i % DOT_EVERY && i !== s.length - 1) return;
+      if (placed.some((q) => Math.hypot(q.x - p.x, q.y - p.y) < 14)) return;
+      placed.push(p);
+      const on = coverage[si][i];
+      ctx.fillStyle = on ? '#2ecc71' : 'rgba(110, 122, 150, 0.95)';
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, on ? 8 : 6, 0, Math.PI * 2);
+      ctx.fill();
+    });
+  });
 
-  let target = 0;
-  let hit = 0;
-  let ink = 0;
-  let outside = 0;
-  for (let y = 0; y < SIZE; y += 2) {
-    for (let x = 0; x < SIZE; x += 2) {
-      const a = (y * SIZE + x) * 4 + 3;
-      const inked = d[a] > 40;
-      if (c[a] > 128) {
-        target++;
-        // Cuenta como cubierto si hay tinta cerca (el trazo es más fino que el número).
-        if (inked) hit++;
-      }
-      if (inked) {
-        ink++;
-        if (m[a] < 128) outside++;
-      }
+  // Inicio de cada trazo que aún falta; el primero pendiente, más grande.
+  const done = (si) => strokeFraction(coverage[si]) >= minCoverage;
+  const firstPending = strokes.findIndex((_, si) => !done(si));
+  // Se pintan al revés para que el trazo activo quede encima (p. ej. el 5,
+  // cuyos dos trazos empiezan en el mismo punto).
+  strokes.map((s, si) => [s, si]).reverse().forEach(([s, si]) => {
+    if (done(si)) return;
+    const active = si === firstPending;
+    const start = s[0];
+    const ahead = s[Math.min(s.length - 1, 9)];
+    const ang = Math.atan2(ahead.y - start.y, ahead.x - start.x);
+    ctx.globalAlpha = active ? 1 : 0.55;
+
+    // Flecha: indica hacia dónde ir.
+    const tip = s[Math.min(s.length - 1, 15)];
+    const base = s[Math.min(s.length - 1, 11)];
+    const tAng = Math.atan2(tip.y - base.y, tip.x - base.x);
+    ctx.fillStyle = '#27ae60';
+    ctx.beginPath();
+    ctx.moveTo(tip.x + 16 * Math.cos(tAng), tip.y + 16 * Math.sin(tAng));
+    ctx.lineTo(tip.x + 13 * Math.cos(tAng + 2.4), tip.y + 13 * Math.sin(tAng + 2.4));
+    ctx.lineTo(tip.x + 13 * Math.cos(tAng - 2.4), tip.y + 13 * Math.sin(tAng - 2.4));
+    ctx.closePath();
+    ctx.fill();
+    ctx.strokeStyle = '#27ae60';
+    ctx.lineWidth = 5;
+    ctx.beginPath();
+    ctx.moveTo(start.x + 20 * Math.cos(ang), start.y + 20 * Math.sin(ang));
+    ctx.lineTo(tip.x, tip.y);
+    ctx.stroke();
+
+    const r = active ? 20 : 15;
+    ctx.fillStyle = '#2ecc71';
+    ctx.strokeStyle = '#fff';
+    ctx.lineWidth = 4;
+    ctx.beginPath();
+    ctx.arc(start.x, start.y, r, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.stroke();
+    if (strokes.length > 1) {
+      ctx.fillStyle = '#fff';
+      ctx.font = `bold ${active ? 22 : 17}px Arial, sans-serif`;
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(String(si + 1), start.x, start.y + 1);
     }
-  }
-  if (!target || !ink) return false;
-  return hit / target >= minCoverage && outside / ink <= MAX_OUTSIDE;
+    ctx.globalAlpha = 1;
+  });
 };
+
+function strokeFraction(arr) {
+  let n = 0;
+  for (let i = 0; i < arr.length; i++) n += arr[i];
+  return n / arr.length;
+}
 
 const DrawNumbers = ({ settings }) => {
   const { t } = useTranslation();
   const ROUNDS = settings.rounds;
   const BRUSH = settings.brushSize;
+  const MIN_COVERAGE = settings.minCoverage / 100;
   const speak = useSpeech();
   const guideRef = useRef(null);
   const drawRef = useRef(null);
-  const drawing = useRef(false);
+  const pointer = useRef(null); // puntero que está dibujando (ignora un segundo dedo)
   const last = useRef(null);
   const timer = useRef(null);
+  const pending = useRef(0); // evita que un fin de frase tardío avance dos veces
+  const deck = useRef([]);
+  const coverage = useRef(null);
+  const ink = useRef({ total: 0, outside: 0 });
 
   const [mode, setMode] = useState('numbers');
-  const [digit, setDigit] = useState(() => nextSymbol('numbers', ''));
+  const [symbol, setSymbol] = useState(() => takeSymbol(deck, 'numbers', ''));
   const [round, setRound] = useState(1);
-  const [color, setColor] = useState(COLORS[0]);
-  const [status, setStatus] = useState('idle'); // idle | ok | retry
+  const [color, setColor] = useState(COLORS[0].hex);
+  const [status, setStatus] = useState('idle'); // idle | ok | retry (falta camino) | messy (mucha tinta fuera)
   const [hasInk, setHasInk] = useState(false);
   const [finished, setFinished] = useState(false);
 
+  if (!coverage.current || coverage.current.symbol !== symbol) {
+    coverage.current = { symbol, strokes: emptyCoverage(symbol) };
+  }
+
   const word = (s) => (mode === 'numbers' ? t(`games.numbers.words.${s}`) : s);
-  const promptText = () => t(mode === 'numbers' ? 'games.drawNumbers.prompt' : 'games.drawNumbers.promptVowel', { number: word(digit), letter: digit });
+  const promptText = () => t(mode === 'numbers' ? 'games.drawNumbers.prompt' : 'games.drawNumbers.promptVowel', { number: word(symbol), letter: symbol });
+
+  const redrawGuide = useCallback(() => {
+    const g = guideRef.current?.getContext('2d');
+    if (g) drawGuide(g, symbol, coverage.current.strokes, MIN_COVERAGE);
+  }, [symbol, MIN_COVERAGE]);
 
   const clearDrawing = useCallback(() => {
     drawRef.current?.getContext('2d').clearRect(0, 0, SIZE, SIZE);
+    coverage.current = { symbol, strokes: emptyCoverage(symbol) };
+    ink.current = { total: 0, outside: 0 };
+    pointer.current = null;
     setHasInk(false);
-  }, []);
+    redrawGuide();
+  }, [symbol, redrawGuide]);
 
-  // Guía y petición hablada al cambiar de número.
+  // Guía nueva en cuanto cambia el símbolo (antes de pintar, sin parpadeo).
+  useLayoutEffect(() => {
+    if (!finished) redrawGuide();
+  }, [redrawGuide, finished]);
+
+  // Petición hablada al cambiar de símbolo.
   useEffect(() => {
-    if (finished) return;
-    const g = guideRef.current?.getContext('2d');
-    if (g) drawGlyph(g, digit, 'guide', BRUSH);
-    speak(promptText());
+    if (!finished) speak(promptText());
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [digit, mode, finished, speak, t]);
+  }, [symbol, mode, round, finished, speak, t]);
 
-  useEffect(() => () => clearTimeout(timer.current), []);
+  useEffect(() => () => {
+    pending.current += 1;
+    clearTimeout(timer.current);
+  }, []);
 
   const pos = (e) => {
     const r = drawRef.current.getBoundingClientRect();
@@ -145,27 +259,49 @@ const DrawNumbers = ({ settings }) => {
     };
   };
 
-  const dot = (p) => {
+  // Marca los puntos del camino cercanos a p y cuenta si la tinta se sale.
+  const track = (p) => {
+    const strokes = SHAPES[symbol];
+    let nearest = Infinity;
+    strokes.forEach((s, si) => {
+      const cov = coverage.current.strokes[si];
+      for (let i = 0; i < s.length; i++) {
+        const d = Math.hypot(s[i].x - p.x, s[i].y - p.y);
+        if (d < nearest) nearest = d;
+        if (d <= HIT) cov[i] = 1;
+      }
+    });
+    ink.current.total += 1;
+    if (nearest > OFF_TRACK) ink.current.outside += 1;
+  };
+
+  const trackSegment = (a, b) => {
+    const n = Math.max(1, Math.ceil(Math.hypot(b.x - a.x, b.y - a.y) / STEP));
+    for (let k = 1; k <= n; k++) track({ x: a.x + ((b.x - a.x) * k) / n, y: a.y + ((b.y - a.y) * k) / n });
+  };
+
+  const isComplete = () => coverage.current.strokes.every((c) => strokeFraction(c) >= MIN_COVERAGE);
+  const isTidy = () => ink.current.total > 0 && ink.current.outside / ink.current.total <= MAX_OUTSIDE;
+
+  const onDown = (e) => {
+    if (status === 'ok' || pointer.current !== null) return;
+    e.currentTarget.setPointerCapture?.(e.pointerId);
+    pointer.current = e.pointerId;
+    if (status !== 'idle') setStatus('idle');
+    const p = pos(e);
+    last.current = p;
     const ctx = drawRef.current.getContext('2d');
     ctx.fillStyle = color;
     ctx.beginPath();
     ctx.arc(p.x, p.y, BRUSH / 2, 0, Math.PI * 2);
     ctx.fill();
-  };
-
-  const onDown = (e) => {
-    if (status === 'ok') return;
-    e.currentTarget.setPointerCapture?.(e.pointerId);
-    drawing.current = true;
-    setStatus('idle');
-    const p = pos(e);
-    last.current = p;
-    dot(p);
+    track(p);
+    redrawGuide();
     setHasInk(true);
   };
 
   const onMove = (e) => {
-    if (!drawing.current) return;
+    if (pointer.current !== e.pointerId) return;
     const p = pos(e);
     const ctx = drawRef.current.getContext('2d');
     ctx.strokeStyle = color;
@@ -176,11 +312,9 @@ const DrawNumbers = ({ settings }) => {
     ctx.moveTo(last.current.x, last.current.y);
     ctx.lineTo(p.x, p.y);
     ctx.stroke();
+    trackSegment(last.current, p);
     last.current = p;
-  };
-
-  const onUp = () => {
-    drawing.current = false;
+    redrawGuide();
   };
 
   const advance = () => {
@@ -189,37 +323,76 @@ const DrawNumbers = ({ settings }) => {
       speak(t('games.drawNumbers.wellDone'));
       return;
     }
+    const next = takeSymbol(deck, mode, symbol);
+    coverage.current = { symbol: next, strokes: emptyCoverage(next) };
     setRound((r) => r + 1);
-    setDigit((d) => nextSymbol(mode, d));
+    setSymbol(next);
     setStatus('idle');
+    drawRef.current?.getContext('2d').clearRect(0, 0, SIZE, SIZE);
+    ink.current = { total: 0, outside: 0 };
+    setHasInk(false);
+  };
+
+  const succeed = () => {
+    setStatus('ok');
+    // Pasa al siguiente cuando la voz termina, con un tope por si no avisa.
+    const id = ++pending.current;
+    const go = () => {
+      if (pending.current !== id) return;
+      pending.current += 1;
+      clearTimeout(timer.current);
+      advance();
+    };
+    const spoke = speak(`${word(symbol)}! ${t('games.drawNumbers.wellDone')}`, {
+      onEnd: () => { timer.current = setTimeout(go, 700); },
+    });
+    timer.current = setTimeout(go, spoke ? 6000 : 2200);
+  };
+
+  // Demasiada tinta fuera del camino: se borra y se vuelve a empezar.
+  const retryMessy = () => {
+    setStatus('messy');
+    speak(t('games.drawNumbers.tryAgainMessy'));
     clearDrawing();
+  };
+
+  // Al levantar el dedo: si ya está todo repasado, se comprueba solo.
+  const onUp = (e) => {
+    if (pointer.current !== e.pointerId) return;
+    pointer.current = null;
+    if (status === 'ok' || !isComplete()) return;
+    if (isTidy()) succeed();
+    else retryMessy();
   };
 
   const check = () => {
     if (!hasInk || status === 'ok') return;
-    if (checkDrawing(digit, drawRef.current, BRUSH, settings.minCoverage / 100)) {
-      setStatus('ok');
-      speak(`${word(digit)}! ${t('games.drawNumbers.wellDone')}`);
-      timer.current = setTimeout(advance, 2200);
-    } else {
+    if (!isComplete()) {
       setStatus('retry');
       speak(t('games.drawNumbers.tryAgain'));
-    }
+    } else if (isTidy()) succeed();
+    else retryMessy();
   };
 
   const restart = (m = mode) => {
+    pending.current += 1;
     clearTimeout(timer.current);
+    if (m !== mode) deck.current = [];
+    const next = takeSymbol(deck, m, symbol);
+    coverage.current = { symbol: next, strokes: emptyCoverage(next) };
     setMode(m);
-    setDigit(nextSymbol(m, ''));
+    setSymbol(next);
     setRound(1);
     setStatus('idle');
-    setHasInk(false);
     setFinished(false);
-    clearDrawing();
+    drawRef.current?.getContext('2d').clearRect(0, 0, SIZE, SIZE);
+    ink.current = { total: 0, outside: 0 };
+    pointer.current = null;
+    setHasInk(false);
   };
 
   const stars = (
-    <div className="dn-stars" aria-label={t('games.numbers.progress', { round: Math.min(round, ROUNDS), total: ROUNDS })}>
+    <div className="dn-stars" role="img" aria-label={t('games.numbers.progress', { round: Math.min(round, ROUNDS), total: ROUNDS })}>
       {Array.from({ length: ROUNDS }, (_, i) => (
         <span key={i} className={i < round - 1 || finished || (status === 'ok' && i === round - 1) ? 'on' : ''}>⭐</span>
       ))}
@@ -263,15 +436,15 @@ const DrawNumbers = ({ settings }) => {
         <button
           type="button"
           className="dn-btn"
-          onClick={() => speak(promptText())}
+          onClick={() => { if (status !== 'ok') speak(promptText()); }}
           aria-label={t('games.drawNumbers.listen')}
         >
           🔊
         </button>
-        <span className="dn-digit" aria-hidden="true">{digit}</span>
+        <span className="dn-digit" aria-hidden="true">{symbol}</span>
       </div>
 
-      <div className={`dn-board ${status === 'ok' ? 'dn-ok' : ''} ${status === 'retry' ? 'dn-retry' : ''}`}>
+      <div className={`dn-board ${status === 'ok' ? 'dn-ok' : ''} ${status === 'retry' || status === 'messy' ? 'dn-retry' : ''}`}>
         <canvas ref={guideRef} width={SIZE} height={SIZE} className="dn-canvas" aria-hidden="true" />
         <canvas
           ref={drawRef}
@@ -279,35 +452,36 @@ const DrawNumbers = ({ settings }) => {
           height={SIZE}
           className="dn-canvas dn-draw"
           role="img"
-          aria-label={t(mode === 'numbers' ? 'games.drawNumbers.canvas' : 'games.drawNumbers.canvasVowel', { number: digit, letter: digit })}
+          aria-label={t(mode === 'numbers' ? 'games.drawNumbers.canvas' : 'games.drawNumbers.canvasVowel', { number: symbol, letter: symbol })}
           onPointerDown={onDown}
           onPointerMove={onMove}
           onPointerUp={onUp}
           onPointerCancel={onUp}
         />
+        {status === 'ok' && <div className="dn-burst" aria-hidden="true">🎉</div>}
       </div>
 
       <div className="dn-colors" role="group" aria-label={t('games.drawNumbers.colors')}>
         {COLORS.map((c) => (
           <button
-            key={c}
+            key={c.id}
             type="button"
-            className={`dn-color ${c === color ? 'sel' : ''}`}
-            style={{ background: c }}
-            onClick={() => setColor(c)}
-            aria-pressed={c === color}
-            aria-label={c}
+            className={`dn-color ${c.hex === color ? 'sel' : ''}`}
+            style={{ background: c.hex }}
+            onClick={() => setColor(c.hex)}
+            aria-pressed={c.hex === color}
+            aria-label={t(`games.colors.names.${c.id}`)}
           />
         ))}
       </div>
 
       <div className="dn-actions">
-        <button type="button" className="dn-btn" onClick={() => { clearDrawing(); setStatus('idle'); }} aria-label={t('games.drawNumbers.clear')} disabled={status === 'ok'}>🧽</button>
+        <button type="button" className="dn-btn" onClick={() => { clearDrawing(); setStatus('idle'); }} aria-label={t('games.drawNumbers.clear')} disabled={status === 'ok' || !hasInk}>🧽</button>
         <button type="button" className="dn-btn dn-check" onClick={check} aria-label={t('games.drawNumbers.check')} disabled={!hasInk || status === 'ok'}>✔️</button>
       </div>
 
       <div className="dn-celebrate" aria-live="polite">
-        {status === 'ok' ? '🎉' : status === 'retry' ? t('games.drawNumbers.tryAgain') : ''}
+        {status === 'ok' ? t('games.drawNumbers.wellDone') : status === 'retry' ? t('games.drawNumbers.tryAgain') : status === 'messy' ? t('games.drawNumbers.tryAgainMessy') : ''}
       </div>
     </div>
   );
