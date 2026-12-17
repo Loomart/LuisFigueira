@@ -327,6 +327,10 @@
         "title": "L'intrus",
         "description": "Une des images n'est pas comme les autres. Sauras-tu la trouver ?"
       },
+      "sameDifferent": {
+        "title": "Pareil ou différent ?",
+        "description": "Regarde les deux images. Sont-elles pareilles ou différentes ?"
+      },
       "spotTheDifference": {
         "title": "Jeu des différences",
         "description": "Deux images presque pareilles. Touche ce qui a changé !"
@@ -742,6 +746,45 @@
         "shoe": "la chaussure",
         "cap": "la casquette",
         "dress": "la robe"
+      }
+    },
+    "sameDifferent": {
+      "prompt": "Pareil ou différent ?",
+      "same": "Pareil",
+      "different": "Différent",
+      "correctSame": "Oui, c'est pareil ! {{A}} et {{b}}.",
+      "correctDifferent": "Oui, c'est différent ! {{A}} et {{b}}.",
+      "lookSame": "Regarde bien ! {{A}} et {{b}} : c'est pareil.",
+      "lookDifferent": "Regarde bien ! {{A}} et {{b}} : ce n'est pas pareil.",
+      "wellDone": "Bravo !",
+      "progress": "Question {{round}} sur {{total}}",
+      "playAgain": "Rejouer",
+      "listen": "Réécouter",
+      "names": {
+        "redApple": "une pomme rouge",
+        "greenApple": "une pomme verte",
+        "bear": "un ours",
+        "panda": "un panda",
+        "orange": "une orange",
+        "lemon": "un citron",
+        "car": "une voiture",
+        "taxi": "un taxi",
+        "mouse": "une souris",
+        "hamster": "un hamster",
+        "cat": "un chat",
+        "tiger": "un tigre",
+        "dog": "un chien",
+        "wolf": "un loup",
+        "tulip": "une tulipe",
+        "rose": "une rose",
+        "football": "un ballon de foot",
+        "basketball": "un ballon de basket",
+        "strawberry": "une fraise",
+        "cherries": "des cerises",
+        "hen": "une poule",
+        "chick": "un poussin",
+        "sun": "un soleil",
+        "star": "une étoile"
       }
     },
     "spotTheDifference": {
@@ -1320,6 +1363,10 @@
           "rounds": "Manches par partie",
           "options": "Images par manche",
           "groupCount": "Groupes en jeu (fruits, animaux, véhicules, jouets, vêtements)"
+        },
+        "sameDifferent": {
+          "rounds": "Manches par partie",
+          "similarChance": "Paires différentes qui se ressemblent (pomme rouge et verte, ours et panda…)"
         },
         "spotTheDifference": {
           "rounds": "Manches par partie",

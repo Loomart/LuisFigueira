@@ -327,6 +327,10 @@
         "title": "El intruso",
         "description": "Varios dibujos y uno no es del grupo. ¿Lo encuentras?"
       },
+      "sameDifferent": {
+        "title": "¿Iguales o diferentes?",
+        "description": "Mira los dos dibujos. ¿Son iguales o diferentes?"
+      },
       "spotTheDifference": {
         "title": "Busca las diferencias",
         "description": "Dos dibujos casi iguales. ¡Toca lo que es distinto!"
@@ -746,6 +750,45 @@
         "shoe": "la zapatilla",
         "cap": "la gorra",
         "dress": "el vestido"
+      }
+    },
+    "sameDifferent": {
+      "prompt": "¿Iguales o diferentes?",
+      "same": "Iguales",
+      "different": "Diferentes",
+      "correctSame": "¡Sí, son iguales! {{A}} y {{b}}.",
+      "correctDifferent": "¡Sí, son diferentes! {{A}} y {{b}}.",
+      "lookSame": "¡Mira bien! {{A}} y {{b}}: son iguales.",
+      "lookDifferent": "¡Mira bien! {{A}} y {{b}}: son diferentes.",
+      "wellDone": "¡Muy bien!",
+      "progress": "Pregunta {{round}} de {{total}}",
+      "playAgain": "Jugar otra vez",
+      "listen": "Escuchar otra vez",
+      "names": {
+        "redApple": "una manzana roja",
+        "greenApple": "una manzana verde",
+        "bear": "un oso",
+        "panda": "un panda",
+        "orange": "una naranja",
+        "lemon": "un limón",
+        "car": "un coche",
+        "taxi": "un taxi",
+        "mouse": "un ratón",
+        "hamster": "un hámster",
+        "cat": "un gato",
+        "tiger": "un tigre",
+        "dog": "un perro",
+        "wolf": "un lobo",
+        "tulip": "un tulipán",
+        "rose": "una rosa",
+        "football": "un balón de fútbol",
+        "basketball": "un balón de baloncesto",
+        "strawberry": "una fresa",
+        "cherries": "unas cerezas",
+        "hen": "una gallina",
+        "chick": "un pollito",
+        "sun": "un sol",
+        "star": "una estrella"
       }
     },
     "spotTheDifference": {
@@ -1330,6 +1373,10 @@
           "rounds": "Rondas por partida",
           "options": "Dibujos por ronda",
           "groupCount": "Grupos en juego (frutas, animales, vehículos, juguetes, ropa)"
+        },
+        "sameDifferent": {
+          "rounds": "Rondas por partida",
+          "similarChance": "Parejas diferentes que se parecen (manzana roja y verde, oso y panda…)"
         },
         "spotTheDifference": {
           "rounds": "Rondas por partida",

@@ -110,6 +110,13 @@ export const games = [
     component: lazy(() => import('../pages/Games/OddOneOut')),
   },
   {
+    id: 'sameDifferent',
+    emoji: '👀',
+    category: 'discover',
+    cover: { colors: ['#d9f99d', '#2dd4bf'], main: '👀', extras: ['🍎', '🍏'] },
+    component: lazy(() => import('../pages/Games/SameDifferent')),
+  },
+  {
     id: 'spotTheDifference',
     emoji: '🔍',
     category: 'discover',
