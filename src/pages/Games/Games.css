@@ -18,6 +18,62 @@
   margin-bottom: 2rem;
 }
 
+/* ---------- Tiempo de juego (botón para adultos y aviso de descanso) ---------- */
+.games-toolbar {
+  display: flex;
+  justify-content: flex-end;
+  margin: -1rem 0 1.25rem;
+}
+
+.games-playtime-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 44px;
+  padding: 0.45rem 0.6rem 0.45rem 0.9rem;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-color);
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 999px;
+  box-shadow: 0 2px 6px var(--shadow-color);
+  cursor: pointer;
+}
+
+.games-playtime-btn:hover { border-color: var(--primary-color); }
+.games-playtime-btn:focus-visible { outline: 3px solid var(--primary-color); outline-offset: 2px; }
+
+.games-playtime-value {
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  background: var(--badge-bg);
+  color: var(--badge-text);
+}
+
+.games-rest-banner {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0 0 1.25rem;
+  padding: 0.85rem 1.1rem;
+  border-radius: 16px;
+  font-size: 1.05rem;
+  line-height: 1.4;
+  font-weight: 600;
+  color: #312e81;
+  background: linear-gradient(120deg, #e0e7ff, #ede9fe);
+  border: 1px solid #c7d2fe;
+}
+
+[data-theme="dark"] .games-rest-banner {
+  color: #e0e7ff;
+  background: linear-gradient(120deg, #1e1b4b, #2e1065);
+  border-color: #3730a3;
+}
+
 /* ---------- Secciones (acordeón) ---------- */
 .games-sections {
   display: flex;
@@ -293,6 +349,7 @@
 @media (max-width: 600px) {
   .games { padding: 1rem; padding-top: 5rem; }
   .games-subtitle { margin-bottom: 1.25rem; }
+  .games-toolbar { margin: -0.5rem 0 1rem; justify-content: flex-start; }
   .games-sections { gap: 1rem; }
   .games-section { border-radius: 16px; }
   .games-section-toggle { gap: 0.75rem; padding: 0.85rem 0.9rem; }
