@@ -401,7 +401,7 @@
       },
       "sudoku": {
         "title": "Sudoku",
-        "description": "Preenche a grelha sem repetir desenho nem número numa linha, coluna ou caixa. 24 puzzles, de 4×4 com fruta a 9×9 de especialista!"
+        "description": "Preenche a grelha sem repetir desenho nem número numa linha, coluna ou caixa. 124 puzzles, de 4×4 com fruta e carros a 9×9 de especialista!"
       }
     },
     "ticTacToe": {
@@ -1354,6 +1354,7 @@
         "advanced": "Avançado",
         "expert": "Especialista"
       },
+      "tierPick": "Escolhe a dificuldade",
       "progress": "{{done}} de {{total}} puzzles resolvidos",
       "noSave": "Os cookies de preferências estão desligados: o teu progresso é esquecido quando fechares a página.",
       "left_one": "Falta {{count}} quadrado",
@@ -1384,7 +1385,27 @@
         "frog": "rã",
         "pig": "porco",
         "rabbit": "coelho",
-        "monkey": "macaco"
+        "monkey": "macaco",
+        "car": "carro",
+        "bike": "bicicleta",
+        "rocket": "foguetão",
+        "train": "comboio",
+        "iceCream": "gelado",
+        "donut": "donut",
+        "cookie": "bolacha",
+        "cupcake": "queque",
+        "fish": "peixe",
+        "octopus": "polvo",
+        "crab": "caranguejo",
+        "whale": "baleia",
+        "turtle": "tartaruga",
+        "dolphin": "golfinho",
+        "bee": "abelha",
+        "ladybug": "joaninha",
+        "butterfly": "borboleta",
+        "snail": "caracol",
+        "caterpillar": "lagarta",
+        "ant": "formiga"
       }
     }
   },

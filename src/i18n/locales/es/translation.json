@@ -401,7 +401,7 @@
       },
       "sudoku": {
         "title": "Sudoku",
-        "description": "Rellena la cuadrícula sin repetir dibujo ni número en una fila, columna o caja. ¡24 puzles, de 4×4 con frutas a 9×9 de experto!"
+        "description": "Rellena la cuadrícula sin repetir dibujo ni número en una fila, columna o caja. ¡124 puzles, de 4×4 con frutas y coches a 9×9 de experto!"
       }
     },
     "ticTacToe": {
@@ -1359,6 +1359,7 @@
         "advanced": "Avanzado",
         "expert": "Experto"
       },
+      "tierPick": "Elige la dificultad",
       "progress": "{{done}} de {{total}} puzles resueltos",
       "noSave": "Las cookies de preferencias están desactivadas: tu progreso se olvida al cerrar la página.",
       "left_one": "Queda {{count}} casilla",
@@ -1389,7 +1390,27 @@
         "frog": "rana",
         "pig": "cerdo",
         "rabbit": "conejo",
-        "monkey": "mono"
+        "monkey": "mono",
+        "car": "coche",
+        "bike": "bicicleta",
+        "rocket": "cohete",
+        "train": "tren",
+        "iceCream": "helado",
+        "donut": "rosquilla",
+        "cookie": "galleta",
+        "cupcake": "magdalena",
+        "fish": "pez",
+        "octopus": "pulpo",
+        "crab": "cangrejo",
+        "whale": "ballena",
+        "turtle": "tortuga",
+        "dolphin": "delfín",
+        "bee": "abeja",
+        "ladybug": "mariquita",
+        "butterfly": "mariposa",
+        "snail": "caracol",
+        "caterpillar": "oruga",
+        "ant": "hormiga"
       }
     }
   },

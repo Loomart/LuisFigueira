@@ -4,16 +4,29 @@ import useSpeech from '../../hooks/useSpeech';
 import { useConsent } from '../../context/useConsent';
 import { STORAGE_KEYS } from '../../config/constants';
 import { geometry, parseLevel, conflicts } from '../../games/sudoku/model';
-import { LEVELS, TIERS, LEVELS_PER_TIER } from '../../games/sudoku/levels';
+import { LEVELS, TIERS, LEVELS_PER_TIER, LEGACY_IDS } from '../../games/sudoku/levels';
 import './Sudoku.css';
 
 // Símbolos de los tableros pequeños (dibujos en vez de números). Nombres en games.sudoku.symbols.<id>.
+// Cada dificultad con dibujos tiene varios juegos (tiers.js) y los niveles los usan por turnos.
 const SYMBOLS = {
   fruit: [
     { id: 'apple', emoji: '🍎' },
     { id: 'banana', emoji: '🍌' },
     { id: 'grapes', emoji: '🍇' },
     { id: 'kiwi', emoji: '🥝' },
+  ],
+  vehicles: [
+    { id: 'car', emoji: '🚗' },
+    { id: 'bike', emoji: '🚲' },
+    { id: 'rocket', emoji: '🚀' },
+    { id: 'train', emoji: '🚂' },
+  ],
+  sweets: [
+    { id: 'iceCream', emoji: '🍦' },
+    { id: 'donut', emoji: '🍩' },
+    { id: 'cookie', emoji: '🍪' },
+    { id: 'cupcake', emoji: '🧁' },
   ],
   animals: [
     { id: 'dog', emoji: '🐶' },
@@ -23,15 +36,40 @@ const SYMBOLS = {
     { id: 'rabbit', emoji: '🐰' },
     { id: 'monkey', emoji: '🐵' },
   ],
+  sea: [
+    { id: 'fish', emoji: '🐟' },
+    { id: 'octopus', emoji: '🐙' },
+    { id: 'crab', emoji: '🦀' },
+    { id: 'whale', emoji: '🐳' },
+    { id: 'turtle', emoji: '🐢' },
+    { id: 'dolphin', emoji: '🐬' },
+  ],
+  bugs: [
+    { id: 'bee', emoji: '🐝' },
+    { id: 'ladybug', emoji: '🐞' },
+    { id: 'butterfly', emoji: '🦋' },
+    { id: 'snail', emoji: '🐌' },
+    { id: 'caterpillar', emoji: '🐛' },
+    { id: 'ant', emoji: '🐜' },
+  ],
 };
 
-// Progreso: { [nº de nivel]: 1 } (niveles resueltos). Se guarda en localStorage solo con consentimiento
-// de preferencias; si no, vive en memoria mientras la página siga abierta.
+// Progreso: { [id del nivel]: 1 } (niveles resueltos). Se guarda en localStorage solo con consentimiento
+// de preferencias; si no, vive en memoria mientras la página siga abierta. Hasta tener 124 niveles se
+// guardaba por número (1..24); esas claves se pasan a su id con LEGACY_IDS.
 let memoryProgress = {};
+const migrate = (stored) => {
+  const out = {};
+  Object.keys(stored || {}).forEach((key) => {
+    const id = /^\d+$/.test(key) ? LEGACY_IDS[Number(key) - 1] : key;
+    if (id) out[id] = 1;
+  });
+  return out;
+};
 const loadProgress = (canPersist) => {
   if (!canPersist) return memoryProgress;
   try {
-    return { ...memoryProgress, ...(JSON.parse(localStorage.getItem(STORAGE_KEYS.SUDOKU)) || {}) };
+    return { ...memoryProgress, ...migrate(JSON.parse(localStorage.getItem(STORAGE_KEYS.SUDOKU))) };
   } catch {
     return memoryProgress;
   }
@@ -42,12 +80,19 @@ const saveProgress = (progress, canPersist) => {
   try { localStorage.setItem(STORAGE_KEYS.SUDOKU, JSON.stringify(progress)); } catch { /* no-op */ }
 };
 
-const tierOf = (index) => TIERS[Math.floor(index / LEVELS_PER_TIER)];
+const tierIndexOf = (index) => Math.floor(index / LEVELS_PER_TIER);
+const tierOf = (index) => TIERS[tierIndexOf(index)];
+// Juego de dibujos del nivel (o null si son números).
+const picturesOf = (index) => {
+  const sets = tierOf(index).pictures;
+  return sets ? SYMBOLS[sets[(index % LEVELS_PER_TIER) % sets.length]] : null;
+};
 
 const Play = ({ index, onSolved, onPick, onLevels }) => {
   const { t } = useTranslation();
   const speak = useSpeech();
   const tier = tierOf(index);
+  const pics = picturesOf(index);
   const { size, puzzle, solution } = useMemo(() => parseLevel(LEVELS[index]), [index]);
   const geo = geometry(size);
   const start = useMemo(() => ({ values: puzzle.slice(), notes: puzzle.map(() => 0) }), [puzzle]);
@@ -70,8 +115,8 @@ const Play = ({ index, onSolved, onPick, onLevels }) => {
     if (focusBoard.current) cellRefs.current[sel]?.focus();
   }, [sel]);
 
-  const symbol = (v) => (tier.pictures ? SYMBOLS[tier.pictures][v - 1].emoji : String(v));
-  const symbolName = (v) => (tier.pictures ? t(`games.sudoku.symbols.${SYMBOLS[tier.pictures][v - 1].id}`) : String(v));
+  const symbol = (v) => (pics ? pics[v - 1].emoji : String(v));
+  const symbolName = (v) => (pics ? t(`games.sudoku.symbols.${pics[v - 1].id}`) : String(v));
 
   const commit = (next) => {
     setHistory((h) => [...h, game]);
@@ -244,7 +289,7 @@ const Play = ({ index, onSolved, onPick, onLevels }) => {
             <button
               key={v}
               type="button"
-              className={`sd-key${done ? ' is-done' : ''}${tier.pictures ? ' is-picture' : ''}`}
+              className={`sd-key${done ? ' is-done' : ''}${pics ? ' is-picture' : ''}`}
               onClick={() => put(v)}
               disabled={won}
               aria-label={notesOn ? t('games.sudoku.noteKey', { value: symbolName(v) }) : symbolName(v)}
@@ -278,50 +323,71 @@ const Play = ({ index, onSolved, onPick, onLevels }) => {
         </button>
       </div>
 
-      <p className="sd-help">{t(tier.pictures ? 'games.sudoku.helpPictures' : 'games.sudoku.help', { n: size })}</p>
+      <p className="sd-help">{t(pics ? 'games.sudoku.helpPictures' : 'games.sudoku.help', { n: size })}</p>
     </div>
   );
 };
 
-const LevelSelect = ({ progress, canPersist, onPick }) => {
+// Menú: una pestaña por dificultad (31 niveles cada una) para que en el móvil no haya que bajar mucho.
+const LevelSelect = ({ progress, canPersist, tab, onTab, onPick }) => {
   const { t } = useTranslation();
-  const solvedCount = Object.keys(progress).length;
-  const next = LEVELS.findIndex((_, i) => !progress[i + 1]);
+  const solvedCount = LEVELS.filter((lv) => progress[lv.id]).length;
+  const tier = TIERS[tab];
+  const first = tab * LEVELS_PER_TIER;
+  const levels = LEVELS.slice(first, first + LEVELS_PER_TIER);
+  const next = first + levels.findIndex((lv) => !progress[lv.id]);
   return (
     <div className="sd-menu">
       <p className="sd-intro"><span aria-hidden="true">🧩</span> {t('games.sudoku.goal')}</p>
       <p className="sd-progress">{t('games.sudoku.progress', { done: solvedCount, total: LEVELS.length })}</p>
       {!canPersist && <p className="sd-note">{t('games.sudoku.noSave')}</p>}
-      {TIERS.map((tier, ti) => (
-        <div key={tier.id} className="sd-tier" style={{ '--tier-color': tier.color }}>
-          <h3 className="sd-tier-title">
-            {t(`games.sudoku.tiers.${tier.id}`)}
-            <span className="sd-tier-size">
-              {tier.size}×{tier.size} {tier.pictures ? SYMBOLS[tier.pictures].slice(0, 3).map((s) => s.emoji).join('') : '123'}
-            </span>
-          </h3>
-          <ul className="sd-grid">
-            {LEVELS.slice(ti * LEVELS_PER_TIER, (ti + 1) * LEVELS_PER_TIER).map((lv, k) => {
-              const i = ti * LEVELS_PER_TIER + k;
-              const done = !!progress[i + 1];
-              const label = `${t('games.sudoku.level', { n: i + 1 })}${done ? `, ${t('games.sudoku.solved')}` : ''}`;
-              return (
-                <li key={i}>
-                  <button
-                    type="button"
-                    className={`sd-cell-btn${done ? ' is-done' : ''}${i === next ? ' is-next' : ''}`}
-                    onClick={() => onPick(i)}
-                    aria-label={label}
-                  >
-                    <span className="sd-cell-n" aria-hidden="true">{i + 1}</span>
-                    <span className="sd-cell-mark" aria-hidden="true">{done ? '✔' : '\u00a0'}</span>
-                  </button>
-                </li>
-              );
-            })}
-          </ul>
-        </div>
-      ))}
+      <div className="sd-tabs" role="group" aria-label={t('games.sudoku.tierPick')}>
+        {TIERS.map((tr, ti) => {
+          const done = LEVELS.slice(ti * LEVELS_PER_TIER, (ti + 1) * LEVELS_PER_TIER).filter((lv) => progress[lv.id]).length;
+          return (
+            <button
+              key={tr.id}
+              type="button"
+              className={`sd-tab${ti === tab ? ' is-on' : ''}`}
+              style={{ '--tier-color': tr.color }}
+              aria-pressed={ti === tab}
+              onClick={() => onTab(ti)}
+            >
+              <span className="sd-tab-name">{t(`games.sudoku.tiers.${tr.id}`)}</span>
+              <span className="sd-tab-count">{done}/{LEVELS_PER_TIER}</span>
+            </button>
+          );
+        })}
+      </div>
+      <div className="sd-tier" style={{ '--tier-color': tier.color }}>
+        <h3 className="sd-tier-title">
+          {t(`games.sudoku.tiers.${tier.id}`)}
+          <span className="sd-tier-size">
+            {tier.size}×{tier.size} {tier.pictures ? tier.pictures.map((set) => SYMBOLS[set][0].emoji).join('') : '123'}
+          </span>
+        </h3>
+        <ul className="sd-grid">
+          {levels.map((lv, k) => {
+            const i = first + k;
+            const done = !!progress[lv.id];
+            const pics = picturesOf(i);
+            const label = `${t('games.sudoku.level', { n: i + 1 })}${done ? `, ${t('games.sudoku.solved')}` : ''}`;
+            return (
+              <li key={lv.id}>
+                <button
+                  type="button"
+                  className={`sd-cell-btn${done ? ' is-done' : ''}${i === next ? ' is-next' : ''}`}
+                  onClick={() => onPick(i)}
+                  aria-label={label}
+                >
+                  <span className="sd-cell-n" aria-hidden="true">{i + 1}</span>
+                  <span className="sd-cell-mark" aria-hidden="true">{done ? '✔' : pics ? pics[0].emoji : '\u00a0'}</span>
+                </button>
+              </li>
+            );
+          })}
+        </ul>
+      </div>
     </div>
   );
 };
@@ -331,20 +397,35 @@ const Sudoku = () => {
   const canPersist = !!consent?.preferences;
   const [progress, setProgress] = useState(() => loadProgress(canPersist));
   const [index, setIndex] = useState(null);
+  // Pestaña del menú: al entrar, la de la primera dificultad con niveles sin resolver; después, la que
+  // elija el jugador o la del último nivel jugado.
+  const firstOpenTier = (p) => {
+    const i = LEVELS.findIndex((lv) => !p[lv.id]);
+    return i < 0 ? TIERS.length - 1 : tierIndexOf(i);
+  };
+  const [tab, setTab] = useState(() => firstOpenTier(loadProgress(canPersist)));
+  const tabChosen = useRef(false);
+  const chooseTab = (ti) => { tabChosen.current = true; setTab(ti); };
 
-  useEffect(() => { setProgress(loadProgress(canPersist)); }, [canPersist]);
+  useEffect(() => {
+    const p = loadProgress(canPersist);
+    setProgress(p);
+    if (!tabChosen.current) setTab(firstOpenTier(p));
+  }, [canPersist]);
 
   const onSolved = useCallback((i) => {
     setProgress((prev) => {
-      if (prev[i + 1]) return prev;
-      const next = { ...prev, [i + 1]: 1 };
+      const { id } = LEVELS[i];
+      if (prev[id]) return prev;
+      const next = { ...prev, [id]: 1 };
       saveProgress(next, canPersist);
       return next;
     });
   }, [canPersist]);
 
-  if (index == null) return <LevelSelect progress={progress} canPersist={canPersist} onPick={setIndex} />;
-  return <Play key={index} index={index} onSolved={onSolved} onPick={setIndex} onLevels={() => setIndex(null)} />;
+  const pick = (i) => { setIndex(i); chooseTab(tierIndexOf(i)); };
+  if (index == null) return <LevelSelect progress={progress} canPersist={canPersist} tab={tab} onTab={chooseTab} onPick={pick} />;
+  return <Play key={index} index={index} onSolved={onSolved} onPick={pick} onLevels={() => setIndex(null)} />;
 };
 
 export default Sudoku;

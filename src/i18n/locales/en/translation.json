@@ -401,7 +401,7 @@
       },
       "sudoku": {
         "title": "Sudoku",
-        "description": "Fill the grid so no picture or number repeats in a row, column or box. 24 puzzles, from 4×4 fruit to expert 9×9!"
+        "description": "Fill the grid so no picture or number repeats in a row, column or box. 124 puzzles, from 4×4 fruit and cars to expert 9×9!"
       }
     },
     "ticTacToe": {
@@ -1353,6 +1353,7 @@
         "advanced": "Advanced",
         "expert": "Expert"
       },
+      "tierPick": "Choose the difficulty",
       "progress": "{{done}} of {{total}} puzzles solved",
       "noSave": "Preference cookies are off: your progress is forgotten when you close the page.",
       "left_one": "{{count}} square left",
@@ -1383,7 +1384,27 @@
         "frog": "frog",
         "pig": "pig",
         "rabbit": "rabbit",
-        "monkey": "monkey"
+        "monkey": "monkey",
+        "car": "car",
+        "bike": "bike",
+        "rocket": "rocket",
+        "train": "train",
+        "iceCream": "ice cream",
+        "donut": "doughnut",
+        "cookie": "cookie",
+        "cupcake": "cupcake",
+        "fish": "fish",
+        "octopus": "octopus",
+        "crab": "crab",
+        "whale": "whale",
+        "turtle": "turtle",
+        "dolphin": "dolphin",
+        "bee": "bee",
+        "ladybug": "ladybird",
+        "butterfly": "butterfly",
+        "snail": "snail",
+        "caterpillar": "caterpillar",
+        "ant": "ant"
       }
     }
   },
