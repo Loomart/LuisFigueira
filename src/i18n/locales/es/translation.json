@@ -1637,7 +1637,6 @@
     "pause": "Pausar",
     "volume": "Volumen",
     "ducked": "En pausa mientras suena el juego",
-    "waiting": "Sonará al tocar la página",
-    "note": "Jazz lounge tranquilo, original y creado con código."
+    "waiting": "Sonará al tocar la página"
   }
 }

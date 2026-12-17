@@ -119,7 +119,6 @@ const MusicControl = () => {
             <span className="music-panel__pct" aria-hidden="true">{pct}%</span>
           </label>
           {status && <p className="music-panel__status" role="status">{status}</p>}
-          <p className="music-panel__note">{t('music.note')}</p>
         </div>
       )}
     </div>

@@ -116,12 +116,6 @@
   color: var(--primary-color);
 }
 
-.music-panel__note {
-  margin: 0;
-  font-size: 0.75rem;
-  color: var(--text-muted);
-}
-
 /* Móvil: el panel se ancla a la cabecera (no al botón) para no salirse por la izquierda. */
 @media (max-width: 768px) {
   .music-control { position: static; }

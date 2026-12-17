@@ -1631,7 +1631,6 @@
     "pause": "Pause",
     "volume": "Volume",
     "ducked": "Paused while the game is playing sound",
-    "waiting": "Starts when you tap the page",
-    "note": "Calm lounge jazz, original and made with code."
+    "waiting": "Starts when you tap the page"
   }
 }
