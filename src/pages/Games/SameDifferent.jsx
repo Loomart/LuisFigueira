@@ -139,7 +139,7 @@ const SameDifferent = ({ settings }) => {
       // Explica la respuesta (sin pista visual: solo queda el otro botón).
       const line = t(q.same ? 'games.sameDifferent.lookSame' : 'games.sameDifferent.lookDifferent', pair);
       setCaption(line);
-      speak(line);
+      speak(line, { full: true });
       clearTimeout(shakeTimer.current);
       shakeTimer.current = setTimeout(() => setShake(null), 400);
     }

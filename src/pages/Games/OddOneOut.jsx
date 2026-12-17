@@ -113,7 +113,7 @@ const OddOneOut = ({ settings }) => {
       // Dice qué es lo que ha tocado, para que entienda por qué sí es del grupo.
       const line = t('games.oddOneOut.tryAgain', { item: capitalize(name(item.id)), group: groupName(item.group) });
       setCaption(line);
-      speak(line);
+      speak(line, { full: true });
       clearTimeout(shakeTimer.current);
       shakeTimer.current = setTimeout(() => setShake(null), 400);
     }

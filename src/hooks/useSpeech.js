@@ -24,13 +24,18 @@ function pickVoice(voices, lang) {
  * Usa una voz del idioma actual de la página (es / en / pt / fr).
  * Si el navegador no tiene voz, no hace nada: los juegos deben seguir
  * funcionando de forma visual.
- * speak(text, { onEnd }): onEnd se llama al terminar (o interrumpirse) la frase.
+ * speak(text, { onEnd, full }): onEnd se llama al terminar (o interrumpirse) la frase.
+ * Una frase `full` (o con onEnd: explicaciones y finales de ronda) no se corta si el niño
+ * toca otra cosa mientras suena: las demás frases se ignoran hasta que acabe. Solo otra
+ * frase `full` (o cerrar el juego) la interrumpe.
  * Devuelve false si no se ha podido hablar; en ese caso onEnd no se llamará.
  */
 export default function useSpeech() {
   const { i18n } = useTranslation();
   const lang = SPEECH_LANG[i18n.language?.slice(0, 2)] || 'en-US';
   const voicesRef = useRef([]);
+  // Frase en curso (referencia fuerte: Chrome puede recoger el objeto y cortar la voz o perder onend).
+  const currentRef = useRef(null);
 
   // Las voces se cargan de forma asíncrona en muchos navegadores.
   useEffect(() => {
@@ -42,12 +47,18 @@ export default function useSpeech() {
     return () => synth.removeEventListener?.('voiceschanged', load);
   }, []);
 
-  const speak = useCallback((text, { onEnd } = {}) => {
+  const speak = useCallback((text, { onEnd, full = !!onEnd } = {}) => {
     try {
       if (!text || !('speechSynthesis' in window)) return false;
       const synth = window.speechSynthesis;
+      const playing = currentRef.current;
+      // No cortes una explicación a medias por un toque suelto.
+      if (playing?.full && !full && synth.speaking) return false;
+      if (playing) playing.replaced = true;
       synth.cancel();
       const u = new SpeechSynthesisUtterance(text);
+      const entry = { u, full, replaced: false };
+      currentRef.current = entry;
       u.lang = lang;
       const voices = voicesRef.current.length ? voicesRef.current : synth.getVoices();
       const voice = pickVoice(voices, lang);
@@ -56,10 +67,15 @@ export default function useSpeech() {
         u.lang = voice.lang;
       }
       u.rate = 0.85;
-      if (onEnd) {
-        u.onend = onEnd;
-        u.onerror = onEnd;
-      }
+      u.onend = () => {
+        if (currentRef.current === entry) currentRef.current = null;
+        onEnd?.();
+      };
+      u.onerror = () => {
+        if (currentRef.current === entry) currentRef.current = null;
+        // Si la cortó otra frase, no cuentes el final: aún no ha terminado de hablar.
+        if (!entry.replaced) onEnd?.();
+      };
       synth.speak(u);
       return true;
     } catch {
@@ -70,7 +86,11 @@ export default function useSpeech() {
 
   // Corta la voz al cerrar el juego.
   useEffect(() => () => {
-    try { window.speechSynthesis?.cancel(); } catch { /* noop */ }
+    try {
+      if (currentRef.current) currentRef.current.replaced = true;
+      currentRef.current = null;
+      window.speechSynthesis?.cancel();
+    } catch { /* noop */ }
   }, []);
 
   return speak;
