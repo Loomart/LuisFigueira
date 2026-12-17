@@ -55,8 +55,14 @@ const Alphabet = ({ settings }) => {
   const ROUNDS = settings.rounds;
   const OPTIONS = Math.min(settings.options, pool.length);
 
-  const deck = useRef([]);
-  const [q, setQ] = useState(() => newQuestion(pool, OPTIONS, drawFrom(deck.current, pool, -1)));
+  // El primer mazo se crea dentro del inicializador con un array propio: así, si React
+  // lo llama dos veces (StrictMode), la llamada descartada no gasta una letra del mazo real.
+  const [initial] = useState(() => {
+    const d = [];
+    return { deck: d, q: newQuestion(pool, OPTIONS, drawFrom(d, pool, -1)) };
+  });
+  const deck = useRef(initial.deck);
+  const [q, setQ] = useState(initial.q);
   const [round, setRound] = useState(1);
   const [solved, setSolved] = useState(false);
   const [wrongs, setWrongs] = useState([]);
