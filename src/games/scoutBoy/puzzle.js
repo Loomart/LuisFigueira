@@ -50,6 +50,15 @@ const closeX = (p, x, y, onPress) => {
   pressable(p.add(p.scene.add.zone(x, y, 56, 56)), onPress); // 56 u ≈ 50 px en un móvil horizontal
 };
 
+/**
+ * Texto de una adivinanza generada (`level.riddle`, ver RIDDLES en levels.js) con las plantillas de `tx.riddle`:
+ * %n nº de cifras, %o «la primera…», %a/%b objetos.
+ */
+export const riddleText = (clues, t) => {
+  const lines = clues.map(([op, a, b], i) => t[op].replace('%o', t.ords[i]).replace('%a', t.things[a]).replace('%b', t.things[b] ?? ''));
+  return [t.intro.replace('%n', clues.length), '', ...lines, '', t.outro].join('\n');
+};
+
 /** Pergamino: queda abierto hasta pulsar «Cerrar» o el aspa, o Enter/Esc/Espacio. */
 export const openScroll = (scene, text, closeLabel, onClose) => {
   const h = {};
@@ -57,7 +66,8 @@ export const openScroll = (scene, text, closeLabel, onClose) => {
   const H = 320;
   const p = panel(scene, W, H, 0xf0d890, h, onClose);
   p.add(scene.add.image(CX, CY - 140, 'scroll').setScale(1.1 / RES));
-  p.add(scene.add.text(CX, CY - 12, text, { ...FONT, fontStyle: 'normal', fontSize: '17px', color: INK, align: 'center', wordWrap: { width: 440 }, lineSpacing: 6 }).setOrigin(0.5));
+  const body = p.add(scene.add.text(CX, CY - 12, text, { ...FONT, fontStyle: 'normal', fontSize: '17px', color: INK, align: 'center', wordWrap: { width: 440 }, lineSpacing: 6 }).setOrigin(0.5));
+  if (body.height > 190) body.setFontSize('15px').setLineSpacing(3); // adivinanzas largas (4 cifras): que quepan sobre el botón
   // Botón grande «Cerrar» abajo (fácil de tocar) y aspa en la esquina.
   const by = CY + H / 2 - 40;
   const btn = p.add(scene.add.rectangle(CX, by, 190, 52, 0x6b3a1c, 1).setStrokeStyle(3, INK_HEX, 1));
@@ -70,14 +80,14 @@ export const openScroll = (scene, text, closeLabel, onClose) => {
 };
 
 /** Cerradura de `code.length` ruedas. Resuelve con onClose(true) si se acierta, onClose(false) si se cierra. */
-export const openLock = (scene, code, tx, onClose) => {
+export const openLock = (scene, code, tx, onClose, title = tx.lockTitle) => {
   const n = code.length;
   const digits = Array(n).fill(0);
   let sel = 0;
   const h = {};
   const p = panel(scene, 100 + n * 90, 280, 0x6b3a1c, h, onClose);
   const cream = { ...FONT, color: '#ffe9a8', stroke: INK };
-  p.add(scene.add.text(CX, CY - 108, tx.lockTitle, { ...cream, fontSize: '22px', strokeThickness: 5 }).setOrigin(0.5));
+  p.add(scene.add.text(CX, CY - 108, title, { ...cream, fontSize: '22px', strokeThickness: 5 }).setOrigin(0.5));
   const msg = p.add(scene.add.text(CX, CY + 54, '', { ...cream, fontSize: '16px', strokeThickness: 3 }).setOrigin(0.5));
   const xs = digits.map((_, i) => CX + (i - (n - 1) / 2) * 80);
   const cursor = p.add(scene.add.rectangle(xs[0], CY - 20, 62, 78, 0xffe9a8, 0.18).setStrokeStyle(2, 0xffe9a8, 0.8));

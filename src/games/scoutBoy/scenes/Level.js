@@ -3,7 +3,7 @@ import { LEVELS, puzzleCode, TILE, GROUND_ROW, ROWS, VIEW_W, VIEW_H, RES } from 
 import { FONT, setupView, openSettingsButton } from './Menu';
 import { addBackground, scrollLayers } from '../backgrounds';
 import { CP_H, DOOR_H, DOOR_W, SPIKES_H, SPIKES_W } from '../props';
-import { openScroll, openLock } from '../puzzle';
+import { openScroll, openLock, riddleText } from '../puzzle';
 import LifeRunners from '../lifeRunner';
 import { play as sfx } from '../sfx';
 import Enemies, { ENEMY_TYPES } from '../enemies';
@@ -525,8 +525,11 @@ export default class Level extends Phaser.Scene {
     this.jumpKeys.clear();
     this.physics.pause(); // congela cuerpos, enemigos y solapes mientras se lee el pergamino o se mueve la cerradura
     const done = () => { this.modal = false; this.lockedOn = z; this.jumpAt = -1e9; this.physics.resume(); };
-    if (z.kind === 'scroll') { sfx('magic'); openScroll(this, this.settingsTx.scroll, this.settingsTx.closeBtn, done); return; }
-    openLock(this, puzzleCode(LEVELS[this.d.level]), this.settingsTx, (ok) => {
+    if (z.kind === 'scroll') { sfx('magic'); openScroll(this, this.scrollText(), this.settingsTx.closeBtn, done); return; }
+    const lv = LEVELS[this.d.level];
+    const code = puzzleCode(lv);
+    const title = lv.riddle ? this.settingsTx.riddle.lock.replace('%n', code.length) : this.settingsTx.lockTitle;
+    openLock(this, code, this.settingsTx, (ok) => {
       done();
       if (!ok) return;
       sfx('door');
@@ -534,7 +537,13 @@ export default class Level extends Phaser.Scene {
       this.showHint(this.settingsTx.doorOpened);
       this.tweens.add({ targets: z.door, y: z.door.y - DOOR_H, alpha: 0, duration: 900, ease: 'Sine.in', onComplete: () => { z.door.destroy(); z.destroy(); } });
       z.door.body.enable = false;
-    });
+    }, title);
+  }
+
+  /** Texto del pergamino: el del nivel 2 (hecho a mano) o la adivinanza generada del nivel (cada 3 niveles). */
+  scrollText() {
+    const { riddle } = LEVELS[this.d.level];
+    return riddle ? riddleText(riddle, this.settingsTx.riddle) : this.settingsTx.scroll;
   }
 
   /** Jefe vencido: aparece el cofre al final de la arena (la meta sigue pidiendo la llave si el nivel la tiene). */

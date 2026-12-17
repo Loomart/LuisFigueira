@@ -23,7 +23,25 @@ const build = (width, gaps, place) => {
 };
 
 // Código de la puerta del puzle: nº de calaveras, huesos y barriles de la decoración (en ese orden; lo que dice el pergamino).
-export const puzzleCode = (level) => ['skull', 'bone', 'barrel'].map((k) => (level.decor || []).filter(([f]) => f === k).length).join('');
+// Los niveles con adivinanza generada (`riddle`) guardan su propio código.
+export const puzzleCode = (level) => level.code ?? ['skull', 'bone', 'barrel'].map((k) => (level.decor || []).filter(([f]) => f === k).length).join('');
+
+/**
+ * Pergaminos cada 3 niveles (3, 6, 9, 12, 15, 18; índice → adivinanza), cada vez más difíciles:
+ * más cifras, más objetos que contar y, desde el 12, sumas y restas. Pistas: ['count', a] = cuántos a;
+ * ['sum', a, b] = a + b; ['diff', a, b] = a − b. `max`: tope de cada objeto. Los objetos se reparten por el
+ * camino entre el pergamino y la puerta, y en ese nivel no salen en ningún otro sitio.
+ */
+export const RIDDLES = {
+  2: { clues: [['count', 'skull'], ['count', 'bone'], ['count', 'barrel']], max: 3 },
+  5: { clues: [['count', 'sword'], ['count', 'campfire'], ['count', 'skull']], max: 5 },
+  8: { clues: [['count', 'barrel'], ['count', 'sword'], ['count', 'bone'], ['count', 'skull']], max: 5 },
+  11: { clues: [['sum', 'skull', 'bone'], ['count', 'barrel'], ['sum', 'sword', 'campfire']], max: 4 },
+  14: { clues: [['sum', 'skull', 'barrel'], ['diff', 'bone', 'sword'], ['count', 'campfire'], ['sum', 'bone', 'skull']], max: 4 },
+  17: { clues: [['diff', 'barrel', 'skull'], ['sum', 'bone', 'campfire'], ['sum', 'sword', 'skull'], ['diff', 'bone', 'sword']], max: 5 },
+};
+const clueValue = (counts, [op, a, b]) => (op === 'count' ? counts[a] : op === 'sum' ? counts[a] + counts[b] : counts[a] - counts[b]);
+const riddleThings = (clues) => [...new Set(clues.flatMap(([, a, b]) => (b ? [a, b] : [a])))];
 
 // `decor`: [frame, columna, fila de la superficie (por defecto el suelo), escala, espejo] (ver `addDecor` en Level.js).
 const BASE_LEVELS = [
@@ -76,7 +94,7 @@ const seeded = (seed) => () => {
 };
 
 /** Tramo generado de `W` columnas: suelo con algún hueco de 2, y enemigos, pinchos, plataformas, cajas y monedas. */
-const segment = (W, rand) => {
+const segment = (W, rand, decorPool = DECOR_SAFE) => {
   const g = Array.from({ length: ROWS }, () => Array(W).fill(' '));
   const gaps = [];
   for (let c = 4; c < W - 8;) {
@@ -95,7 +113,7 @@ const segment = (W, rand) => {
     if (rand() < 0.2) {
       // el adorno solo cae sobre suelo: nunca encima de un hueco (antes flotaba sobre el vacío)
       const dc = x + Math.floor(rand() * 3);
-      if (dc < W && !isGap(dc)) decor.push([DECOR_SAFE[Math.floor(rand() * DECOR_SAFE.length)], dc]);
+      if (dc < W && !isGap(dc)) decor.push([decorPool[Math.floor(rand() * decorPool.length)], dc]);
     }
   }
   return { rows: g.map((r) => r.join('')), decor };
@@ -118,10 +136,11 @@ const extendLevel = (level, index, opts = {}) => {
   const mul = opts.mul ?? LENGTH_MUL;
   const W = level.rows[0].length;
   const rand = seeded(1000 + index * 97);
+  const pool = opts.decorPool ?? DECOR_SAFE;
   const rows = level.rows.map((r) => r.replace(/G/g, ' ')); // se quita el cofre antiguo (se pondrá al final)
   const decor = [...(level.decor || [])];
   for (let k = 1; k < mul; k += 1) {
-    const seg = segment(W, rand);
+    const seg = segment(W, rand, pool);
     seg.rows.forEach((r, i) => { rows[i] += r; });
     seg.decor.forEach(([frame, col]) => decor.push([frame, col + k * W]));
   }
@@ -159,14 +178,59 @@ const extendLevel = (level, index, opts = {}) => {
 
 const ARENA = 26; // columnas de la arena del jefe
 
-/** Nivel generado (3 a 20): tramo de 60–80 columnas con semilla fija, duplicado. Cada 10 niveles, arena de jefe. */
+/**
+ * Pergamino y puerta en un nivel generado: pergamino al principio, puerta hacia el 45 % del nivel y, entre medias,
+ * los objetos de la adivinanza en columnas de suelo libres. Devuelve el nivel con `riddle` y `code`.
+ */
+const addRiddle = (level, index) => {
+  const { clues, max } = RIDDLES[index];
+  const rand = seeded(9000 + index * 31);
+  const things = riddleThings(clues);
+  // Cantidades al azar (semilla fija) hasta que todas las cifras queden entre 0 y 9 (y las restas, positivas).
+  let counts;
+  let digits;
+  do {
+    counts = Object.fromEntries(things.map((k) => [k, 1 + Math.floor(rand() * max)]));
+    digits = clues.map((c) => clueValue(counts, c));
+  } while (digits.some((d) => d < 1 || d > 9));
+  const rows = level.rows.map((r) => r.split(''));
+  const total = rows[0].length;
+  const clearCol = (c) => { for (let r = 0; r <= 8; r += 1) rows[r][c] = ' '; rows[9][c] = '#'; rows[10][c] = '#'; };
+  const scrollCol = 8;
+  const doorCol = Math.floor(total * 0.45);
+  for (let c = scrollCol - 1; c <= scrollCol + 1; c += 1) clearCol(c);
+  for (let c = doorCol - 4; c <= doorCol + 1; c += 1) clearCol(c);
+  // La llave, el punto de control o el inicio no pueden quedar en la zona despejada: si estaban, siguen en su sitio (solo se limpia aire/enemigos).
+  rows[8][scrollCol] = 'L';
+  rows[8][doorCol] = 'D';
+  const occupied = new Set((level.decor || []).map(([, c]) => c));
+  const cols = [];
+  for (let c = scrollCol + 3; c < doorCol - 4; c += 1) {
+    if (rows[9][c] === '#' && ' cEZ'.includes(rows[8][c]) && !occupied.has(c)) cols.push(c); // nada sólido delante que lo tape
+  }
+  const need = things.reduce((n, k) => n + counts[k], 0);
+  // Reparte uniformemente: toma `need` columnas espaciadas de las libres y les asigna los objetos barajados.
+  const picked = Array.from({ length: need }, (_, i) => cols[Math.floor((i * cols.length) / need)]);
+  const bag = things.flatMap((k) => Array(counts[k]).fill(k));
+  for (let i = bag.length - 1; i > 0; i -= 1) { const j = Math.floor(rand() * (i + 1)); [bag[i], bag[j]] = [bag[j], bag[i]]; }
+  const decor = (level.decor || []).filter(([, c]) => c < scrollCol - 1 || c > scrollCol + 1);
+  bag.forEach((k, i) => decor.push([k, picked[i], GROUND_ROW, k === 'skull' || k === 'sword' ? 0.8 : 1]));
+  return { ...level, rows: rows.map((r) => r.join('')), decor, riddle: clues, code: digits.join(''), time: level.time + RIDDLE_EXTRA_TIME };
+};
+const RIDDLE_EXTRA_TIME = 60; // segundos extra para leer, contar y abrir la cerradura
+
+/** Nivel generado (3 a 20): tramo de 60–80 columnas con semilla fija, duplicado. Cada 10 niveles, arena de jefe; cada 3, pergamino. */
 const generatedLevel = (index) => {
   const boss = (index + 1) % 10 === 0;
+  const riddle = RIDDLES[index];
+  // En un nivel con pergamino, los objetos que se cuentan no salen como adorno al azar.
+  const pool = riddle ? DECOR_SAFE.filter((f) => !riddleThings(riddle.clues).includes(f)) : DECOR_SAFE;
   const W0 = 60 + (index % 3) * 10;
-  const seg = segment(W0, seeded(7000 + index * 53));
+  const seg = segment(W0, seeded(7000 + index * 53), pool);
   const rows = seg.rows.map((r) => r.split(''));
   rows[8][2] = 'P'; // inicio: el tramo empieza con suelo en las primeras columnas
-  return extendLevel({ rows: rows.map((r) => r.join('')), decor: seg.decor }, index, { mul: 2, key: !boss, arena: boss });
+  const level = extendLevel({ rows: rows.map((r) => r.join('')), decor: seg.decor }, index, { mul: 2, key: !boss, arena: boss, decorPool: pool });
+  return riddle ? addRiddle(level, index) : level;
 };
 
 export const LEVEL_COUNT = 20;

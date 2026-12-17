@@ -1095,6 +1095,28 @@
       "next": "Next level",
       "scroll": "Three digits lock this door.\n\nThe first: the skulls that grin without lips.\nThe second: the bones nobody gathered.\nThe third: the barrels where no one drinks.\n\nCount carefully what the road leaves behind.",
       "closeBtn": "Close",
+      "riddle": {
+        "lock": "%n-digit lock",
+        "intro": "A %n-digit lock keeps this door shut.",
+        "ords": [
+          "The first",
+          "The second",
+          "The third",
+          "The fourth",
+          "The fifth"
+        ],
+        "count": "%o: count %a.",
+        "sum": "%o: %a plus %b.",
+        "diff": "%o: %a minus %b.",
+        "outro": "Count what you see on the road to the door.",
+        "things": {
+          "skull": "the skulls",
+          "bone": "the bones",
+          "barrel": "the barrels",
+          "sword": "the swords",
+          "campfire": "the campfires"
+        }
+      },
       "lockTitle": "Three-digit lock",
       "open": "Open",
       "locked": "The door won't budge…",
