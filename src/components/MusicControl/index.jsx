@@ -79,10 +79,10 @@ const MusicControl = () => {
     save({ volume, ...(volume > 0 ? { playing: true } : {}) });
   };
 
-  const sounding = music.playing && music.started && !music.ducked;
+  const sounding = music.playing && music.running && !music.ducked;
   let status = null;
   if (music.playing && music.ducked) status = t('music.ducked');
-  else if (music.playing && !music.started) status = t('music.waiting');
+  else if (music.playing && !music.running) status = t('music.waiting');
   const pct = Math.round(music.volume * 100);
 
   return (
