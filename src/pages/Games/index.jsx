@@ -1,9 +1,14 @@
 import { Suspense, useCallback, useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import Modal from '../../components/Modal';
+import PlayTimeParents from '../../components/PlayTime/PlayTimeParents';
+import PlayTimeWarning from '../../components/PlayTime/PlayTimeWarning';
+import TimeUpScreen from '../../components/PlayTime/TimeUpScreen';
 import { COOKIE_KEYS } from '../../config/constants';
 import { useConsent } from '../../context/useConsent';
 import { gameCategories, games } from '../../data/games';
+import usePlayTime from '../../hooks/usePlayTime';
+import { playTime } from '../../lib/playTime';
 import GameCover from './GameCover';
 import './Games.css';
 
@@ -42,6 +47,49 @@ const Games = () => {
   const [openIds, setOpenIds] = useState(() => new Set());
   const restored = useRef(false);
   const closeModal = useCallback(() => setSelectedId(null), []);
+  const timeLimit = usePlayTime();
+  const [parentsOpen, setParentsOpen] = useState(false);
+  const closeParents = useCallback(() => setParentsOpen(false), []);
+
+  // Límite de juego: se guarda solo con consentimiento de preferencias.
+  useEffect(() => {
+    playTime.setPersist(canPersist);
+  }, [canPersist]);
+
+  // Cambio de día con la página abierta (o vuelta a la pestaña al día siguiente).
+  useEffect(() => {
+    playTime.refresh();
+    const onVisible = () => {
+      if (document.visibilityState === 'visible') playTime.refresh();
+      else playTime.flush();
+    };
+    document.addEventListener('visibilitychange', onVisible);
+    return () => document.removeEventListener('visibilitychange', onVisible);
+  }, []);
+
+  // El tiempo solo corre con un juego abierto y la pestaña visible.
+  const counting = selectedId !== null && timeLimit.enabled && !timeLimit.locked;
+  useEffect(() => {
+    if (!counting) return undefined;
+    let last = performance.now();
+    const id = setInterval(() => {
+      const now = performance.now();
+      const delta = Math.min(now - last, 2000); // si el móvil se durmió, no contar ese rato
+      last = now;
+      if (document.visibilityState === 'visible') playTime.addTime(delta);
+    }, 1000);
+    return () => {
+      clearInterval(id);
+      playTime.flush();
+    };
+  }, [counting]);
+
+  // Con el límite alcanzado, el juego se desmonta y se muestra la pantalla de descanso.
+  const timeUp = selectedId !== null && timeLimit.locked;
+  const openParentsFromTimeUp = useCallback(() => {
+    setSelectedId(null);
+    setParentsOpen(true);
+  }, []);
 
   // Consent is read asynchronously, so restore once it says yes. No cookie yet: keep the current state.
   useEffect(() => {
@@ -67,6 +115,23 @@ const Games = () => {
       <div className="games-content">
         <h1>{t('games.title')}</h1>
         <p className="games-subtitle">{t('games.subtitle')}</p>
+
+        <div className="games-toolbar">
+          <button type="button" className="games-playtime-btn" onClick={() => setParentsOpen(true)}>
+            <span aria-hidden="true">⏰</span> {t('games.playTime.button')}
+            <span className="games-playtime-value">
+              {timeLimit.enabled
+                ? t('games.playTime.perDay', { count: timeLimit.limit + timeLimit.extra })
+                : t('games.playTime.off')}
+            </span>
+          </button>
+        </div>
+
+        {timeLimit.locked && (
+          <p className="games-rest-banner" role="status">
+            <span aria-hidden="true">🌙</span> {t('games.playTime.lockedBanner')}
+          </p>
+        )}
 
         <div className="games-sections">
           {sections.map((section) => {
@@ -111,7 +176,14 @@ const Games = () => {
                     <ul className="games-list">
                       {section.games.map((game) => (
                         <li key={game.id}>
-                          <button type="button" className="game-card" onClick={() => setSelectedId(game.id)}>
+                          <button
+                            type="button"
+                            className="game-card"
+                            onClick={() => {
+                              playTime.refresh();
+                              setSelectedId(game.id);
+                            }}
+                          >
                             <GameCover cover={game.cover} />
                             <span className="game-card-body">
                               <span className="game-title">{t(`games.items.${game.id}.title`)}</span>
@@ -132,7 +204,17 @@ const Games = () => {
         </div>
       </div>
 
-      {selected && (
+      {timeUp && <TimeUpScreen onClose={closeModal} onParents={openParentsFromTimeUp} />}
+
+      {selected && !timeUp && timeLimit.warning && <PlayTimeWarning />}
+
+      {parentsOpen && (
+        <Modal title={t('games.playTime.parentsTitle')} onClose={closeParents}>
+          <PlayTimeParents canPersist={canPersist} onDone={closeParents} />
+        </Modal>
+      )}
+
+      {selected && !timeUp && (
         <Modal title={t(`games.items.${selected.id}.title`)} onClose={closeModal}>
           {GameComponent ? (
             <Suspense fallback={<p>{t('games.loading')}</p>}>
