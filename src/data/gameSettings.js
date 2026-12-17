@@ -49,6 +49,11 @@ export const GAME_SETTINGS = {
   vowels: {
     rounds: { default: 5, min: 1, max: 20, step: 1 },
   },
+  colors: {
+    rounds: { default: 6, min: 1, max: 20, step: 1 },
+    options: { default: 3, min: 2, max: 4, step: 1 },
+    colorCount: { default: 6, min: 4, max: 10, step: 1 },
+  },
 };
 
 const clamp = (value, { default: def, min, max }) => {

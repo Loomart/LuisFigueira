@@ -290,6 +290,10 @@
         "title": "Las vocales",
         "description": "Escucha y descubre con qué vocal empieza cada dibujo: A, E, I, O, U."
       },
+      "colors": {
+        "title": "Colores",
+        "description": "Escucha el color y toca el dibujo que es de ese color."
+      },
       "drawNumbers": {
         "title": "Dibuja números y vocales",
         "description": "Sigue los números y las vocales punteadas con el dedo o el ratón."
@@ -518,6 +522,69 @@
           "word": "uniforme"
         }
       ]
+    },
+    "colors": {
+      "prompt": "¡Busca algo {{color}}!",
+      "correct": "¡Sí, es {{color}}, como {{item}}!",
+      "tryAgain": "Ese es {{color}}. ¡Inténtalo otra vez!",
+      "wellDone": "¡Muy bien!",
+      "progress": "Pregunta {{round}} de {{total}}",
+      "playAgain": "Jugar de nuevo",
+      "listen": "Escuchar otra vez",
+      "names": {
+        "red": "rojo",
+        "blue": "azul",
+        "yellow": "amarillo",
+        "green": "verde",
+        "orange": "naranja",
+        "purple": "morado",
+        "pink": "rosa",
+        "brown": "marrón",
+        "black": "negro",
+        "white": "blanco"
+      },
+      "items": {
+        "apple": "la manzana",
+        "strawberry": "la fresa",
+        "fireTruck": "el camión de bomberos",
+        "ladybug": "la mariquita",
+        "whale": "la ballena",
+        "blueberries": "los arándanos",
+        "drop": "la gota de agua",
+        "cap": "la gorra",
+        "banana": "el plátano",
+        "chick": "el pollito",
+        "sunflower": "el girasol",
+        "lemon": "el limón",
+        "frog": "la rana",
+        "broccoli": "el brócoli",
+        "cactus": "el cactus",
+        "clover": "el trébol",
+        "orange": "la naranja",
+        "carrot": "la zanahoria",
+        "pumpkin": "la calabaza",
+        "fox": "el zorro",
+        "grapes": "las uvas",
+        "eggplant": "la berenjena",
+        "crystalBall": "la bola de cristal",
+        "purpleHeart": "el corazón",
+        "pig": "el cerdito",
+        "blossom": "la flor",
+        "flamingo": "el flamenco",
+        "ribbon": "el lazo",
+        "bear": "el oso",
+        "chocolate": "el chocolate",
+        "chestnut": "la castaña",
+        "log": "el tronco",
+        "topHat": "el sombrero de copa",
+        "eightBall": "la bola",
+        "blackHeart": "el corazón",
+        "blackCat": "el gato",
+        "cloud": "la nube",
+        "snowman": "el muñeco de nieve",
+        "sheep": "la oveja",
+        "egg": "el huevo"
+      }
     },
     "drawNumbers": {
       "prompt": "Dibuja el número {{number}}",
@@ -872,6 +939,11 @@
         },
         "vowels": {
           "rounds": "Rondas por partida"
+        },
+        "colors": {
+          "rounds": "Rondas por partida",
+          "options": "Opciones de respuesta",
+          "colorCount": "Colores en juego (rojo, azul, amarillo, verde, naranja, morado, rosa, marrón, negro, blanco)"
         },
         "polarGangsters": {
           "goal": "Monedas para ganar",

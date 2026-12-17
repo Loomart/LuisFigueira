@@ -290,6 +290,10 @@
         "title": "Vowels",
         "description": "Listen and find which vowel each picture starts with: A, E, I, O, U."
       },
+      "colors": {
+        "title": "Colors",
+        "description": "Listen to the color and tap the picture that matches."
+      },
       "drawNumbers": {
         "title": "Draw Numbers & Vowels",
         "description": "Trace dotted numbers and vowels with your finger or mouse."
@@ -518,6 +522,69 @@
           "word": "UFO"
         }
       ]
+    },
+    "colors": {
+      "prompt": "Find something {{color}}!",
+      "correct": "Yes, it's {{color}}, like {{item}}!",
+      "tryAgain": "That one is {{color}}. Try again!",
+      "wellDone": "Well done!",
+      "progress": "Question {{round}} of {{total}}",
+      "playAgain": "Play again",
+      "listen": "Listen again",
+      "names": {
+        "red": "red",
+        "blue": "blue",
+        "yellow": "yellow",
+        "green": "green",
+        "orange": "orange",
+        "purple": "purple",
+        "pink": "pink",
+        "brown": "brown",
+        "black": "black",
+        "white": "white"
+      },
+      "items": {
+        "apple": "the apple",
+        "strawberry": "the strawberry",
+        "fireTruck": "the fire truck",
+        "ladybug": "the ladybug",
+        "whale": "the whale",
+        "blueberries": "the blueberries",
+        "drop": "the water drop",
+        "cap": "the cap",
+        "banana": "the banana",
+        "chick": "the chick",
+        "sunflower": "the sunflower",
+        "lemon": "the lemon",
+        "frog": "the frog",
+        "broccoli": "the broccoli",
+        "cactus": "the cactus",
+        "clover": "the clover",
+        "orange": "the orange",
+        "carrot": "the carrot",
+        "pumpkin": "the pumpkin",
+        "fox": "the fox",
+        "grapes": "the grapes",
+        "eggplant": "the eggplant",
+        "crystalBall": "the crystal ball",
+        "purpleHeart": "the heart",
+        "pig": "the pig",
+        "blossom": "the flower",
+        "flamingo": "the flamingo",
+        "ribbon": "the bow",
+        "bear": "the bear",
+        "chocolate": "the chocolate",
+        "chestnut": "the chestnut",
+        "log": "the log",
+        "topHat": "the top hat",
+        "eightBall": "the ball",
+        "blackHeart": "the heart",
+        "blackCat": "the cat",
+        "cloud": "the cloud",
+        "snowman": "the snowman",
+        "sheep": "the sheep",
+        "egg": "the egg"
+      }
     },
     "drawNumbers": {
       "prompt": "Draw the number {{number}}",
@@ -872,6 +939,11 @@
         },
         "vowels": {
           "rounds": "Rounds per game"
+        },
+        "colors": {
+          "rounds": "Rounds per game",
+          "options": "Answer options",
+          "colorCount": "Colors in play (red, blue, yellow, green, orange, purple, pink, brown, black, white)"
         },
         "polarGangsters": {
           "goal": "Coins to win",
