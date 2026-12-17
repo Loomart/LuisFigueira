@@ -327,6 +327,10 @@
         "title": "Trieur de formes",
         "description": "Fais glisser ou touche chaque forme colorée pour la mettre à sa place."
       },
+      "trafficJam": {
+        "title": "Embouteillage",
+        "description": "Fais glisser les voitures et les camions pour faire sortir la voiture rouge. 40 défis, de débutant à expert !"
+      },
       "numbers": {
         "title": "Compter",
         "description": "Compte les objets et apprends les nombres de 0 à 10."
@@ -1219,6 +1223,38 @@
       "menuBtn": "Menu",
       "livesLabel": "Vies",
       "bossDown": "Boss vaincu ! Trouve le coffre"
+    },
+    "trafficJam": {
+      "goal": "Aide la voiture rouge à sortir de l'embouteillage !",
+      "help": "Fais glisser une voiture le long de sa voie, ou touche-la puis touche l'endroit où elle doit aller. Les voitures avancent et reculent seulement.",
+      "levels": "Niveaux",
+      "level": "Niveau {{n}}",
+      "tiers": {
+        "beginner": "Débutant",
+        "intermediate": "Intermédiaire",
+        "advanced": "Avancé",
+        "expert": "Expert"
+      },
+      "progress": "{{done}} défis résolus sur {{total}}",
+      "noSave": "Les cookies de préférences sont désactivés : la progression est oubliée à la fermeture de la page.",
+      "moves_one": "{{count}} coup",
+      "moves_other": "{{count}} coups",
+      "target_one": "Possible en {{count}} coup",
+      "target_other": "Possible en {{count}} coups",
+      "best_one": "Ton record : {{count}}",
+      "best_other": "Ton record : {{count}}",
+      "boardLabel": "Plateau de l'embouteillage. Utilise les flèches du clavier pour déplacer la voiture choisie.",
+      "undo": "Annuler",
+      "reset": "Recommencer",
+      "wellDone": "Bravo ! La voiture rouge est sortie !",
+      "solvedIn_one": "Tu as réussi en {{count}} coup.",
+      "solvedIn_other": "Tu as réussi en {{count}} coups.",
+      "perfect": "Parfait : c'est le moins de coups possible !",
+      "starsLabel_one": "{{count}} étoile",
+      "starsLabel_other": "{{count}} étoiles",
+      "next": "Niveau suivant",
+      "again": "Rejouer",
+      "allDone": "Tu as résolu le dernier défi. Tu es un expert de la circulation !"
     }
   },
   "projects": {

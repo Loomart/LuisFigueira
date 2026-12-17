@@ -1,0 +1,84 @@
+/* Atasco: menú de niveles (React) + tablero (Phaser, lienzo transparente). */
+.tj-menu, .tj-play { display: flex; flex-direction: column; align-items: center; gap: 0.8rem; text-align: center; }
+
+.tj-intro { margin: 0; font-size: 1.2rem; font-weight: 700; }
+.tj-progress { margin: 0; opacity: 0.8; }
+.tj-note { margin: 0; font-size: 0.85rem; opacity: 0.7; max-width: 520px; }
+
+.tj-tier { width: min(560px, 100%); }
+.tj-tier-title {
+  margin: 0.4rem 0 0.5rem; padding: 0.35rem 0.8rem; border-radius: 10px;
+  font-size: 1rem; text-transform: uppercase; letter-spacing: 0.06em;
+  color: #fff; background: var(--tier-color);
+}
+.tj-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.5rem; }
+.tj-cell {
+  width: 100%; aspect-ratio: 1 / 0.85; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.1rem;
+  font: inherit; font-size: 1.35rem; font-weight: 800; cursor: pointer;
+  color: var(--text-color); background: var(--card-bg);
+  border: 3px solid var(--tier-color); border-radius: 14px;
+  transition: transform 0.12s;
+}
+.tj-cell:hover, .tj-cell:focus-visible { transform: scale(1.06); }
+.tj-cell.is-done { background: color-mix(in srgb, var(--tier-color) 18%, var(--card-bg)); }
+.tj-cell.is-next { box-shadow: 0 0 0 4px color-mix(in srgb, var(--tier-color) 45%, transparent); animation: tj-pulse 1.6s ease-in-out infinite; }
+.tj-cell-stars { font-size: 0.8rem; letter-spacing: 0.05em; line-height: 1; }
+.tj-cell-stars span, .tj-stars span { color: var(--border-color); }
+.tj-cell-stars span.on, .tj-stars span.on { color: #f59e0b; }
+
+.tj-hud { display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; width: min(560px, 100%); flex-wrap: wrap; }
+.tj-level-name { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 1.2rem; font-weight: 800; }
+.tj-tier-chip { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.2rem 0.55rem; border-radius: 999px; color: #fff; background: var(--tier-color); }
+.tj-stats { display: flex; gap: 0.5rem 1.1rem; flex-wrap: wrap; justify-content: center; font-weight: 700; }
+.tj-moves { font-size: 1.15rem; }
+.tj-target, .tj-best { opacity: 0.85; }
+
+.tj-board-wrap {
+  position: relative;
+  /* El lienzo mide 862 × 792; que quepa también en pantallas bajas. */
+  width: min(100%, 520px, max(260px, calc((90dvh - 330px) * 1.088)));
+  aspect-ratio: 862 / 792;
+}
+.tj-board { width: 100%; height: 100%; touch-action: none; user-select: none; }
+.tj-board canvas { display: block; }
+
+.tj-win {
+  position: absolute; inset: 6% 12% 6% 4%; z-index: 2;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5rem;
+  padding: 1rem; border-radius: 22px;
+  background: color-mix(in srgb, var(--card-bg) 92%, transparent);
+  border: 3px solid var(--tier-color);
+  box-shadow: 0 10px 30px var(--shadow-color, rgba(0, 0, 0, 0.25));
+  animation: tj-pop 0.35s ease-out;
+}
+.tj-win-title { margin: 0; font-size: 1.6rem; font-weight: 800; }
+.tj-win-text { margin: 0; }
+.tj-stars { font-size: 2.2rem; letter-spacing: 0.1em; line-height: 1; }
+.tj-win-actions { display: flex; gap: 0.5rem; flex-wrap: wrap; justify-content: center; }
+
+.tj-help { margin: 0; opacity: 0.8; max-width: 520px; }
+.tj-controls { display: flex; gap: 0.8rem; }
+
+.tj-btn {
+  font: inherit; font-weight: 700; padding: 0.55rem 1.1rem; cursor: pointer;
+  color: var(--text-color); background: var(--card-bg);
+  border: 2px solid var(--border-color); border-radius: 999px;
+}
+.tj-btn:hover:not(:disabled), .tj-btn:focus-visible { border-color: var(--tier-color, var(--primary-color)); }
+.tj-btn:disabled { opacity: 0.45; cursor: default; }
+.tj-btn--primary { color: #fff; background: var(--tier-color); border-color: var(--tier-color); }
+.tj-btn--ghost { padding: 0.4rem 0.9rem; }
+
+@media (max-width: 480px) {
+  .tj-grid { gap: 0.35rem; }
+  .tj-cell { font-size: 1.1rem; border-width: 2px; }
+  .tj-win { inset: 2%; }
+  .tj-win-title { font-size: 1.3rem; }
+  .tj-stars { font-size: 1.8rem; }
+}
+
+@keyframes tj-pop { from { transform: scale(0.8); opacity: 0; } }
+@keyframes tj-pulse { 50% { box-shadow: 0 0 0 7px color-mix(in srgb, var(--tier-color) 25%, transparent); } }
+@media (prefers-reduced-motion: reduce) {
+  .tj-cell.is-next, .tj-win { animation: none; }
+}

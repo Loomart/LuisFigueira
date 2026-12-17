@@ -327,6 +327,10 @@
         "title": "Clasificador de formas",
         "description": "Arrastra o toca cada forma de color para llevarla a su sitio."
       },
+      "trafficJam": {
+        "title": "Atasco",
+        "description": "Desliza los coches y camiones para sacar al coche rojo. ¡40 retos, de principiante a experto!"
+      },
       "numbers": {
         "title": "Cuenta conmigo",
         "description": "Cuenta los objetos y aprende los números del 0 al 10."
@@ -1229,6 +1233,38 @@
       "menuBtn": "Menú",
       "livesLabel": "Vidas",
       "bossDown": "¡Jefe derrotado! Busca el cofre"
+    },
+    "trafficJam": {
+      "goal": "¡Ayuda al coche rojo a salir del atasco!",
+      "help": "Arrastra un coche por su carril, o tócalo y después toca adonde quieres que vaya. Los coches solo van hacia delante y hacia atrás.",
+      "levels": "Niveles",
+      "level": "Nivel {{n}}",
+      "tiers": {
+        "beginner": "Principiante",
+        "intermediate": "Intermedio",
+        "advanced": "Avanzado",
+        "expert": "Experto"
+      },
+      "progress": "{{done}} de {{total}} retos resueltos",
+      "noSave": "Las cookies de preferencias están desactivadas: el progreso se olvida al cerrar la página.",
+      "moves_one": "{{count}} movimiento",
+      "moves_other": "{{count}} movimientos",
+      "target_one": "Se puede en {{count}} movimiento",
+      "target_other": "Se puede en {{count}} movimientos",
+      "best_one": "Tu récord: {{count}}",
+      "best_other": "Tu récord: {{count}}",
+      "boardLabel": "Tablero del atasco. Usa las flechas del teclado para mover el coche elegido.",
+      "undo": "Deshacer",
+      "reset": "Empezar de nuevo",
+      "wellDone": "¡Muy bien! ¡El coche rojo ha salido!",
+      "solvedIn_one": "Lo has conseguido en {{count}} movimiento.",
+      "solvedIn_other": "Lo has conseguido en {{count}} movimientos.",
+      "perfect": "¡Perfecto: son los menos movimientos posibles!",
+      "starsLabel_one": "{{count}} estrella",
+      "starsLabel_other": "{{count}} estrellas",
+      "next": "Siguiente nivel",
+      "again": "Jugar otra vez",
+      "allDone": "Has resuelto el último reto. ¡Eres un experto del tráfico!"
     }
   },
   "projects": {

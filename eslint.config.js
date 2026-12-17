@@ -31,13 +31,14 @@ export default [
     },
   },
   {
-    files: ['api/**/*.js', 'server.js'],
+    files: ['scripts/**/*.{js,mjs}'],
     languageOptions: {
       ecmaVersion: 'latest',
       globals: { ...globals.node },
       sourceType: 'module',
     },
     rules: {
+      ...js.configs.recommended.rules,
       'no-unused-vars': ['error', { varsIgnorePattern: '^[A-Z_]' }],
     },
   },
