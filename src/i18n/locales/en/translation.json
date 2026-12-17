@@ -302,6 +302,10 @@
         "title": "School Things",
         "description": "Listen to the name and tap the thing from school."
       },
+      "oddOneOut": {
+        "title": "Odd One Out",
+        "description": "One of the pictures doesn't belong. Can you find it?"
+      },
       "drawNumbers": {
         "title": "Draw Numbers & Vowels",
         "description": "Trace dotted numbers and vowels with your finger or mouse."
@@ -665,6 +669,54 @@
         "abacus": "We count with it.",
         "bell": "It rings at break time.",
         "globe": "It shows the whole world."
+      }
+    },
+    "oddOneOut": {
+      "prompt": "Which one doesn't belong?",
+      "correct": "Yes! {{item}} is not {{group}}.",
+      "tryAgain": "{{item}} is {{group}}. Try again!",
+      "wellDone": "Well done!",
+      "progress": "Question {{round}} of {{total}}",
+      "playAgain": "Play again",
+      "listen": "Listen again",
+      "groups": {
+        "fruits": "a fruit",
+        "animals": "an animal",
+        "vehicles": "a vehicle",
+        "toys": "a toy",
+        "clothes": "something to wear"
+      },
+      "names": {
+        "apple": "the apple",
+        "banana": "the banana",
+        "watermelon": "the watermelon",
+        "strawberry": "the strawberry",
+        "pear": "the pear",
+        "orange": "the orange",
+        "dog": "the dog",
+        "cat": "the cat",
+        "cow": "the cow",
+        "pig": "the pig",
+        "rabbit": "the rabbit",
+        "frog": "the frog",
+        "car": "the car",
+        "bus": "the bus",
+        "bike": "the bike",
+        "train": "the train",
+        "plane": "the plane",
+        "boat": "the boat",
+        "teddy": "the teddy bear",
+        "ball": "the ball",
+        "kite": "the kite",
+        "balloon": "the balloon",
+        "robot": "the robot",
+        "puzzle": "the puzzle",
+        "shirt": "the T-shirt",
+        "coat": "the coat",
+        "sock": "the sock",
+        "shoe": "the shoe",
+        "cap": "the cap",
+        "dress": "the dress"
       }
     },
     "drawNumbers": {
@@ -1036,6 +1088,11 @@
           "rounds": "Rounds per game",
           "options": "Answer options",
           "itemCount": "School things in play (backpack, pencil, book, scissors, crayon, ruler, paintbrush, notebook, school bus, abacus, bell, globe)"
+        },
+        "oddOneOut": {
+          "rounds": "Rounds per game",
+          "options": "Pictures per round",
+          "groupCount": "Groups in play (fruits, animals, vehicles, toys, clothes)"
         },
         "polarGangsters": {
           "goal": "Coins to win",
