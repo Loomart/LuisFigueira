@@ -394,6 +394,10 @@
       "tapTheFly": {
         "title": "Attrape la mouche",
         "description": "Écrase les mouches avant la fin du temps, mais laisse les coccinelles tranquilles !"
+      },
+      "screwJam": {
+        "title": "Vis",
+        "description": "Dévisse les pièces et range chaque vis dans la boîte de sa couleur. 24 défis, de débutant à expert !"
       }
     },
     "ticTacToe": {
@@ -1301,6 +1305,33 @@
       "ladybugsBumped_one": "Tu as touché {{count}} coccinelle",
       "ladybugsBumped_other": "Tu as touché {{count}} coccinelles",
       "again": "Rejouer"
+    },
+    "screwJam": {
+      "goal": "Retire toutes les vis des pièces et range-les dans la boîte de leur couleur.",
+      "help": "Touche une vis libre pour la retirer : elle va dans la boîte de sa couleur. Quand une boîte est pleine, elle part et une autre arrive. Une pièce tombe quand tu as retiré toutes ses vis.",
+      "levels": "Niveaux",
+      "level": "Niveau {{n}}",
+      "tiers": {
+        "beginner": "Débutant",
+        "intermediate": "Intermédiaire",
+        "advanced": "Avancé",
+        "expert": "Expert"
+      },
+      "progress": "{{done}} défis résolus sur {{total}}",
+      "noSave": "Les cookies de préférences sont désactivés : la progression est oubliée à la fermeture de la page.",
+      "left_one": "Il reste {{count}} vis",
+      "left_other": "Il reste {{count}} vis",
+      "boardLabel": "Table avec des pièces vissées et des boîtes. Utilise les flèches du clavier pour choisir une vis et Entrée pour la retirer.",
+      "undo": "Annuler",
+      "reset": "Recommencer",
+      "noBox": "Aucune boîte de cette couleur n'a de place. Remplis une autre boîte pour qu'une nouvelle arrive.",
+      "wellDone": "Bravo ! Toutes les pièces sont détachées !",
+      "next": "Niveau suivant",
+      "again": "Rejouer",
+      "solved": "résolu",
+      "allDone": "Tu as résolu le dernier défi. Tu es un vrai bricoleur !",
+      "stuckTitle": "Oups, plus de place !",
+      "stuckText": "Aucune vis libre n'a de boîte de sa couleur avec de la place. Pas de souci : annule ton dernier coup ou recommence."
     }
   },
   "projects": {

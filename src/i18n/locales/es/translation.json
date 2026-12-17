@@ -394,6 +394,10 @@
       "tapTheFly": {
         "title": "Atrapa la mosca",
         "description": "¡Aplasta las moscas antes de que se acabe el tiempo, pero no toques las mariquitas!"
+      },
+      "screwJam": {
+        "title": "Tornillos",
+        "description": "Destornilla las piezas y guarda cada tornillo en la caja de su color. ¡24 retos, de principiante a experto!"
       }
     },
     "ticTacToe": {
@@ -1311,6 +1315,33 @@
       "ladybugsBumped_one": "Has tocado {{count}} mariquita",
       "ladybugsBumped_other": "Has tocado {{count}} mariquitas",
       "again": "Jugar otra vez"
+    },
+    "screwJam": {
+      "goal": "Saca todos los tornillos de las piezas y guárdalos en la caja de su color.",
+      "help": "Toca un tornillo libre para sacarlo: irá a la caja de su color. Cuando una caja se llena, se va y llega otra. Una pieza cae cuando le quitas todos sus tornillos.",
+      "levels": "Niveles",
+      "level": "Nivel {{n}}",
+      "tiers": {
+        "beginner": "Principiante",
+        "intermediate": "Intermedio",
+        "advanced": "Avanzado",
+        "expert": "Experto"
+      },
+      "progress": "{{done}} de {{total}} retos resueltos",
+      "noSave": "Las cookies de preferencias están desactivadas: el progreso se olvida al cerrar la página.",
+      "left_one": "Queda {{count}} tornillo",
+      "left_other": "Quedan {{count}} tornillos",
+      "boardLabel": "Mesa con piezas atornilladas y cajas. Usa las flechas del teclado para elegir un tornillo y Intro para sacarlo.",
+      "undo": "Deshacer",
+      "reset": "Empezar de nuevo",
+      "noBox": "Ese color no tiene caja con hueco. Llena otra caja para que llegue una nueva.",
+      "wellDone": "¡Muy bien! ¡Todas las piezas están sueltas!",
+      "next": "Siguiente nivel",
+      "again": "Jugar otra vez",
+      "solved": "resuelto",
+      "allDone": "Has resuelto el último reto. ¡Eres un manitas!",
+      "stuckTitle": "¡Ups, no hay hueco!",
+      "stuckText": "Ningún tornillo libre tiene una caja de su color con sitio. No pasa nada: deshaz el último movimiento o empieza de nuevo."
     }
   },
   "projects": {

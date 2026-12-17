@@ -394,6 +394,10 @@
       "tapTheFly": {
         "title": "Tap the Fly",
         "description": "Splat the flies before time runs out, but leave the ladybugs alone!"
+      },
+      "screwJam": {
+        "title": "Screws",
+        "description": "Unscrew the pieces and keep each screw in the box of its colour. 24 puzzles, from beginner to expert!"
       }
     },
     "ticTacToe": {
@@ -1305,6 +1309,33 @@
       "ladybugsBumped_one": "You bumped {{count}} ladybug",
       "ladybugsBumped_other": "You bumped {{count}} ladybugs",
       "again": "Play again"
+    },
+    "screwJam": {
+      "goal": "Take every screw out of the pieces and put it in the box of its colour.",
+      "help": "Tap a free screw to take it out: it goes into the box of its colour. When a box is full it leaves and a new one arrives. A piece falls when you remove all its screws.",
+      "levels": "Levels",
+      "level": "Level {{n}}",
+      "tiers": {
+        "beginner": "Beginner",
+        "intermediate": "Intermediate",
+        "advanced": "Advanced",
+        "expert": "Expert"
+      },
+      "progress": "{{done}} of {{total}} puzzles solved",
+      "noSave": "Preference cookies are off: your progress is forgotten when you close the page.",
+      "left_one": "{{count}} screw left",
+      "left_other": "{{count}} screws left",
+      "boardLabel": "Table with screwed pieces and boxes. Use the arrow keys to choose a screw and Enter to take it out.",
+      "undo": "Undo",
+      "reset": "Start again",
+      "noBox": "There is no box with room for that colour. Fill another box so a new one arrives.",
+      "wellDone": "Well done! Every piece is loose!",
+      "next": "Next level",
+      "again": "Play again",
+      "solved": "solved",
+      "allDone": "You solved the last puzzle. You're a real handyman!",
+      "stuckTitle": "Oops, no room!",
+      "stuckText": "No free screw has a box of its colour with room. No worries: undo your last move or start again."
     }
   },
   "projects": {
