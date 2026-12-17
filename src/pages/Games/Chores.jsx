@@ -14,11 +14,11 @@ const CHORES = [
   { id: 'laundry', clue: '👕🧺🫧' },
   { id: 'makeBed', clue: '🛏️✨' },
   { id: 'trash', clue: '🗑️🍌' },
-  { id: 'vacuum', clue: '🌀🧼🛋️' },
+  { id: 'vacuum', clue: '🌀🛋️💨' },
   { id: 'cook', clue: '🍳🥕🔥' },
   { id: 'water', clue: '🪴💧' },
   { id: 'dust', clue: '🪶🖼️' },
-  { id: 'setTable', clue: '🍴🥄🍽️' },
+  { id: 'setTable', clue: '🪑🍴🥄' },
   { id: 'mop', clue: '🪣🧼🚿' },
   { id: 'toys', clue: '🧸🚗📦' },
 ];
@@ -34,8 +34,10 @@ const shuffle = (arr) => {
   return a;
 };
 
-const newQuestion = (prevId, options) => {
-  const pool = CHORES.filter((c) => c.id !== prevId);
+// No repite tareas dentro de una partida mientras queden sin preguntar.
+const newQuestion = (usedIds, options) => {
+  let pool = CHORES.filter((c) => !usedIds.includes(c.id));
+  if (!pool.length) pool = CHORES.filter((c) => c.id !== usedIds[usedIds.length - 1]);
   const chore = pool[rand(pool.length)];
   const distractors = shuffle(CHORES.filter((c) => c.id !== chore.id)).slice(0, options - 1);
   return { chore, options: shuffle([chore, ...distractors]) };
@@ -45,7 +47,8 @@ const Chores = ({ settings }) => {
   const { t } = useTranslation();
   const ROUNDS = settings.rounds;
   const speak = useSpeech();
-  const [q, setQ] = useState(() => newQuestion(null, settings.options));
+  const [q, setQ] = useState(() => newQuestion([], settings.options));
+  const used = useRef([q.chore.id]);
   const [round, setRound] = useState(1);
   const [solved, setSolved] = useState(false);
   const [wrongs, setWrongs] = useState([]);
@@ -65,12 +68,14 @@ const Chores = ({ settings }) => {
 
   const advance = () => {
     if (round >= ROUNDS) {
+      // La felicitación ya sonó con la última respuesta.
       setFinished(true);
-      speak(t('games.chores.wellDone'));
       return;
     }
     setRound((r) => r + 1);
-    setQ(newQuestion(q.chore.id, settings.options));
+    const next = newQuestion(used.current, settings.options);
+    used.current = used.current.length >= CHORES.length ? [next.chore.id] : [...used.current, next.chore.id];
+    setQ(next);
     setSolved(false);
     setWrongs([]);
   };
@@ -79,7 +84,7 @@ const Chores = ({ settings }) => {
     if (solved) return;
     if (id === q.chore.id) {
       setSolved(true);
-      speak(`${name(id)}! ${t('games.chores.wellDone')}`);
+      speak(t('games.chores.correct', { chore: name(id) }));
       timer.current = setTimeout(advance, 2400);
     } else {
       setWrongs((w) => (w.includes(id) ? w : [...w, id]));
@@ -91,7 +96,9 @@ const Chores = ({ settings }) => {
 
   const restart = () => {
     clearTimeout(timer.current);
-    setQ(newQuestion(null, settings.options));
+    const first = newQuestion([], settings.options);
+    used.current = [first.chore.id];
+    setQ(first);
     setRound(1);
     setSolved(false);
     setWrongs([]);
@@ -118,7 +125,8 @@ const Chores = ({ settings }) => {
     );
   }
 
-  const hint = wrongs.length >= 2;
+  // Con pocas opciones la pista llega antes (con 3, tras el primer fallo).
+  const hint = wrongs.length >= Math.max(1, settings.options - 2);
 
   return (
     <div className="chores">
