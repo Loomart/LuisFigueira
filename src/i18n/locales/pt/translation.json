@@ -397,7 +397,7 @@
       },
       "screwJam": {
         "title": "Parafusos",
-        "description": "Desaparafusa as peças e guarda cada parafuso na caixa da sua cor. 24 desafios, de principiante a especialista!"
+        "description": "Desaparafusa as peças e guarda cada parafuso na caixa da sua cor. 124 desafios, de principiante a génio!"
       },
       "sudoku": {
         "title": "Sudoku",
@@ -1324,9 +1324,14 @@
         "beginner": "Principiante",
         "intermediate": "Intermédio",
         "advanced": "Avançado",
-        "expert": "Especialista"
+        "expert": "Especialista",
+        "master": "Mestre",
+        "champion": "Campeão",
+        "legend": "Lenda",
+        "genius": "Génio"
       },
       "progress": "{{done}} de {{total}} desafios resolvidos",
+      "tierProgress": "{{done}} de {{total}} resolvidos",
       "noSave": "Os cookies de preferências estão desativados: o progresso esquece-se ao fechar a página.",
       "left_one": "Falta {{count}} parafuso",
       "left_other": "Faltam {{count}} parafusos",

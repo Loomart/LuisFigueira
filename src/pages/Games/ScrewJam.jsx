@@ -4,7 +4,7 @@ import useSpeech from '../../hooks/useSpeech';
 import { useConsent } from '../../context/useConsent';
 import { STORAGE_KEYS } from '../../config/constants';
 import { createBoard, WIDTH, HEIGHT } from '../../games/screwJam';
-import { LEVELS, TIERS, LEVELS_PER_TIER } from '../../games/screwJam/levels';
+import { LEVELS, TIERS, tierOf } from '../../games/screwJam/levels';
 import './ScrewJam.css';
 
 // Progreso: { [nº de nivel]: 1 } (niveles resueltos). Se guarda en localStorage solo con consentimiento
@@ -28,7 +28,7 @@ const Play = ({ index, onSolved, onPick, onLevels }) => {
   const { t } = useTranslation();
   const speak = useSpeech();
   const level = LEVELS[index];
-  const tier = TIERS[Math.floor(index / LEVELS_PER_TIER)];
+  const tier = tierOf(index);
   const boxRef = useRef(null);
   const boardRef = useRef(null);
   const [state, setState] = useState({ left: 0, total: 0, canUndo: false, stuck: false });
@@ -131,40 +131,73 @@ const Play = ({ index, onSolved, onPick, onLevels }) => {
   );
 };
 
-const LevelSelect = ({ progress, canPersist, onPick }) => {
+// Menú de niveles: una sección plegable por dificultad (124 niveles no caben de golpe en un móvil).
+// Se abre la que tiene el nivel que se acaba de jugar o, si no, la del siguiente sin resolver.
+const LevelSelect = ({ progress, canPersist, onPick, focusIndex }) => {
   const { t } = useTranslation();
   const solvedCount = Object.keys(progress).length;
   const next = LEVELS.findIndex((_, i) => !progress[i + 1]);
+  const [open, setOpen] = useState(() => tierOf(focusIndex ?? Math.max(next, 0)).id);
+  const openRef = useRef(null);
+
+  useEffect(() => {
+    // Lleva a la vista el nivel que toca (sin animación: puede marear).
+    openRef.current?.querySelector('.is-current, .is-next')?.scrollIntoView?.({ block: 'nearest' });
+  }, [open]);
+
   return (
     <div className="sj-menu">
       <p className="sj-intro"><span aria-hidden="true">🔩🧰</span> {t('games.screwJam.goal')}</p>
       <p className="sj-progress">{t('games.screwJam.progress', { done: solvedCount, total: LEVELS.length })}</p>
       {!canPersist && <p className="sj-note">{t('games.screwJam.noSave')}</p>}
-      {TIERS.map((tier, ti) => (
-        <div key={tier.id} className="sj-tier" style={{ '--tier-color': tier.color }}>
-          <h3 className="sj-tier-title">{t(`games.screwJam.tiers.${tier.id}`)}</h3>
-          <ul className="sj-grid">
-            {LEVELS.slice(ti * LEVELS_PER_TIER, (ti + 1) * LEVELS_PER_TIER).map((lv, k) => {
-              const i = ti * LEVELS_PER_TIER + k;
-              const done = !!progress[i + 1];
-              const label = `${t('games.screwJam.level', { n: i + 1 })}${done ? `, ${t('games.screwJam.solved')}` : ''}`;
-              return (
-                <li key={i}>
-                  <button
-                    type="button"
-                    className={`sj-cell${done ? ' is-done' : ''}${i === next ? ' is-next' : ''}`}
-                    onClick={() => onPick(i)}
-                    aria-label={label}
-                  >
-                    <span className="sj-cell-n" aria-hidden="true">{i + 1}</span>
-                    <span className="sj-cell-mark" aria-hidden="true">{done ? '✔' : '\u00a0'}</span>
-                  </button>
-                </li>
-              );
-            })}
-          </ul>
-        </div>
-      ))}
+      {TIERS.map((tier) => {
+        const isOpen = open === tier.id;
+        const levels = LEVELS.slice(tier.start, tier.start + tier.count);
+        const done = levels.filter((_, k) => progress[tier.start + k + 1]).length;
+        const panelId = `sj-tier-${tier.id}`;
+        return (
+          <div key={tier.id} className={`sj-tier${isOpen ? ' is-open' : ''}`} style={{ '--tier-color': tier.color }} ref={isOpen ? openRef : null}>
+            <h3 className="sj-tier-title">
+              <button
+                type="button"
+                className="sj-tier-toggle"
+                aria-expanded={isOpen}
+                aria-controls={panelId}
+                onClick={() => setOpen(isOpen ? null : tier.id)}
+              >
+                <span>{t(`games.screwJam.tiers.${tier.id}`)}</span>
+                <span className="sj-tier-meta">
+                  <span aria-hidden="true">{done === tier.count ? '★ ' : ''}{done}/{tier.count}</span>
+                  <span className="sj-sr">{t('games.screwJam.tierProgress', { done, total: tier.count })}</span>
+                  <span className="sj-tier-chevron" aria-hidden="true">▾</span>
+                </span>
+              </button>
+            </h3>
+            {isOpen && (
+              <ul className="sj-grid" id={panelId}>
+                {levels.map((lv, k) => {
+                  const i = tier.start + k;
+                  const solved = !!progress[i + 1];
+                  const label = `${t('games.screwJam.level', { n: i + 1 })}${solved ? `, ${t('games.screwJam.solved')}` : ''}`;
+                  return (
+                    <li key={i}>
+                      <button
+                        type="button"
+                        className={`sj-cell${solved ? ' is-done' : ''}${i === next ? ' is-next' : ''}${i === focusIndex ? ' is-current' : ''}`}
+                        onClick={() => onPick(i)}
+                        aria-label={label}
+                      >
+                        <span className="sj-cell-n" aria-hidden="true">{i + 1}</span>
+                        <span className="sj-cell-mark" aria-hidden="true">{solved ? '✔' : '\u00a0'}</span>
+                      </button>
+                    </li>
+                  );
+                })}
+              </ul>
+            )}
+          </div>
+        );
+      })}
     </div>
   );
 };
@@ -174,6 +207,8 @@ const ScrewJam = () => {
   const canPersist = !!consent?.preferences;
   const [progress, setProgress] = useState(() => loadProgress(canPersist));
   const [index, setIndex] = useState(null);
+  const [lastIndex, setLastIndex] = useState(null);
+  const pick = useCallback((i) => { setIndex(i); setLastIndex(i); }, []);
 
   useEffect(() => { setProgress(loadProgress(canPersist)); }, [canPersist]);
 
@@ -186,8 +221,8 @@ const ScrewJam = () => {
     });
   }, [canPersist]);
 
-  if (index == null) return <LevelSelect progress={progress} canPersist={canPersist} onPick={setIndex} />;
-  return <Play index={index} onSolved={onSolved} onPick={setIndex} onLevels={() => setIndex(null)} />;
+  if (index == null) return <LevelSelect progress={progress} canPersist={canPersist} onPick={pick} focusIndex={lastIndex} />;
+  return <Play index={index} onSolved={onSolved} onPick={pick} onLevels={() => setIndex(null)} />;
 };
 
 export default ScrewJam;

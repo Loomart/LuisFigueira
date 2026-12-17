@@ -1,23 +1,23 @@
 # Tornillos (Screw Jam): guía para agentes
 
-Puzle de destornillar: piezas (placas) apiladas y sujetas con tornillos de colores; hay que sacar todos los tornillos y guardar cada uno en una caja de su color. 24 niveles en 4 dificultades (6 por dificultad). Vista 2,5D en Phaser (sombras, canto de las piezas, tornillos con brillo); se descartó three.js por peso y complejidad sin ganar nada para un juego táctil de toques.
+Puzle de destornillar: piezas (placas) apiladas y sujetas con tornillos de colores; hay que sacar todos los tornillos y guardar cada uno en una caja de su color. 124 niveles en 8 dificultades: Principiante, Intermedio, Avanzado y Experto (6 cada una, los originales) y Maestro, Campeón, Leyenda y Genio (25 cada una). Vista 2,5D en Phaser (sombras, canto de las piezas, tornillos con brillo); se descartó three.js por peso y complejidad sin ganar nada para un juego táctil de toques.
 
 ## Archivos
 
 | Archivo | Qué hace |
 |---|---|
-| `src/pages/Games/ScrewJam.jsx` + `.css` | React: menú de niveles, marcador ("Quedan N tornillos"), Deshacer/Empezar de nuevo, panel de victoria, panel de "no hay hueco", aviso "no hay caja de ese color", progreso guardado. |
+| `src/pages/Games/ScrewJam.jsx` + `.css` | React: menú de niveles (una sección plegable por dificultad con `hechos/total`; se abre la del último nivel jugado o la del siguiente sin resolver), marcador ("Quedan N tornillos"), Deshacer/Empezar de nuevo, panel de victoria, panel de "no hay hueco", aviso "no hay caja de ese color", progreso guardado. |
 | `src/games/screwJam/index.js` | `createBoard({ parent, onChange, onWin, onNotice })` → `{ load, undo, reset, destroy }`. Phaser solo dibuja la mesa (lienzo transparente, escala FIT). |
 | `src/games/screwJam/Board.js` | Escena única: piezas, tornillos, cajas, cola de cajas, toque / teclado (flechas + Intro), animaciones (desenroscar, volar a la caja, caer la pieza, caja que sale y entra) y confeti. El estado manda; `rebuild()` redibuja todo desde él (también en Deshacer). |
-| `src/games/screwJam/draw.js` | Dibujo con `Graphics` (sin imágenes): paleta, tornillos, piezas, cajas. Cada color lleva una marca en la cabeza (cruz, raya, aspa, anillo, triángulo, cuadrado) para no depender solo del color. |
-| `src/games/screwJam/model.js` | Reglas sin Phaser: `parseLevel`, `initState`, `legalMoves`, `applyMove`, `solve` (DFS con memoria), `difficulty`. Lo usan el juego y los scripts. |
-| `src/games/screwJam/tiers.js` | Parámetros de cada dificultad (colores, cajas, piezas, cajas a la vez, franja de dificultad). |
-| `src/games/screwJam/levels.js` | **Generado** por `scripts/screwJam/generate.mjs`: `LEVELS`, `TIERS`, `LEVELS_PER_TIER`. |
+| `src/games/screwJam/draw.js` | Dibujo con `Graphics` (sin imágenes): paleta, tornillos, piezas (rectángulos y, con `shapeOutline`, piezas con forma de contorno redondeado), cajas. 8 colores; cada uno lleva una marca en la cabeza (cruz, raya, aspa, anillo, triángulo, cuadrado, punto, estrella) para no depender solo del color. |
+| `src/games/screwJam/model.js` | Reglas sin Phaser: `parseLevel`, `plateHas`, `initState`, `legalMoves`, `applyMove`, `solve` (DFS con memoria), `difficulty`. Lo usan el juego y los scripts. |
+| `src/games/screwJam/tiers.js` | Parámetros de cada dificultad (nº de niveles, colores, cajas, piezas, cajas a la vez, piezas con forma, tornillos apilados, franja de dificultad). |
+| `src/games/screwJam/levels.js` | **Generado** por `scripts/screwJam/generate.mjs`: `LEVELS`, `TIERS` (`{ id, color, start, count }`), `tierOf(i)`. |
 | `scripts/screwJam/` | `generate.mjs` (genera, resuelve y elige niveles), `verify.mjs` (`npm run verify:screw-jam`). |
 
 ## Reglas
 
-- Las piezas van de abajo a arriba. Un tornillo se puede sacar si ninguna pieza **que aún esté puesta** y esté por encima lo tapa. Una pieza cae cuando se le quitan todos los tornillos y deja libre lo de debajo.
+- Las piezas van de abajo a arriba. Un tornillo se puede sacar si ninguna pieza **que aún esté puesta** y esté por encima lo tapa (las piezas con forma solo tapan sus casillas, no todo su rectángulo). Desde Campeón, dos tornillos pueden estar en la misma casilla en piezas distintas: el de abajo no se ve hasta que cae la pieza de arriba. Una pieza cae cuando se le quitan todos los tornillos y deja libre lo de debajo.
 - Un tornillo va a la primera caja de su color con hueco. Cada caja tiene 3 sitios; hay 3 o 4 cajas a la vez (`slots`). Al llenarse, la caja se va y entra la siguiente de la cola (se ve abajo, en pequeño).
 - Si no hay caja de ese color con hueco, el tornillo no se saca (se menea y sale un aviso amable). No hay penalización.
 - **Ganar**: todos los tornillos fuera. **Atasco**: quedan tornillos y ninguno libre tiene caja con hueco → panel amable con Deshacer / Empezar de nuevo (Deshacer es ilimitado).
@@ -28,17 +28,18 @@ Puzle de destornillar: piezas (placas) apiladas y sujetas con tornillos de color
 
 ## Formato de un nivel
 
-`{ plates: [[x, y, w, h, [[cx, cy, color], ...]], ...], boxes: [colores en orden de llegada], slots, lose }`. Medidas en casillas de un tablero 6×6; los tornillos van en el centro de la casilla `(cx, cy)`, dentro de su pieza. Colores 0 a 5. Cada color tiene `tornillos / 3` cajas en `boxes`. `lose` es la dificultad (ver abajo).
+`{ plates: [[x, y, w, h, [[cx, cy, color], ...], forma?], ...], boxes: [colores en orden de llegada], slots, lose }`. Medidas en casillas de un tablero 6×6; los tornillos van en el centro de la casilla `(cx, cy)`, dentro de su pieza. `forma` (opcional) es una máscara por filas dentro del rectángulo, p. ej. `'110/011'` (una S); sin ella la pieza es el rectángulo entero. Las formas no pueden tener agujeros (el dibujo solo sigue el contorno exterior). Colores 0 a 7. Cada color tiene `tornillos / 3` cajas en `boxes`. `lose` es la dificultad (ver abajo).
 
 ## Dificultad y verificación
 
-`difficulty()` simula 600 partidas de un jugador despistado (al azar, con preferencia por seguir llenando una caja empezada) y devuelve la parte que se atasca. Principiante: 0 (hay tantas cajas a la vez como colores, no se puede atascar). Después sube por franjas. `npm run verify:screw-jam` comprueba: formato y cajas bien contadas, hay jugada desde el inicio, **tiene solución** (y se reproduce hasta quitar todos los tornillos), sin repetidos, `lose` guardado = real y **nunca baja** de un nivel al siguiente.
+`difficulty()` simula 600 partidas de un jugador despistado (al azar, con preferencia por seguir llenando una caja empezada) y devuelve la parte que se atasca. Principiante: 0 (hay tantas cajas a la vez como colores, no se puede atascar). Después sube por franjas; de Maestro en adelante el jugador despistado se atasca en más del 90 % de las partidas, así que además suben los tornillos (30 → 42), los colores (6 → 8), las piezas y las piezas con forma, y aparecen tornillos escondidos debajo de otros. `npm run verify:screw-jam` comprueba: formato y cajas bien contadas, colores conocidos, cajas a la vez y piezas con forma según su dificultad, hay jugada desde el inicio, **tiene solución** (y se reproduce hasta quitar todos los tornillos), sin repetidos, `lose` guardado = real y **nunca baja** de un nivel al siguiente.
 
 ```bash
-node scripts/screwJam/generate.mjs 7     # cambia la semilla para otros niveles; reescribe levels.js (~10 s)
+node scripts/screwJam/generate.mjs 7 master   # conserva los niveles de antes de Maestro y regenera el resto (varios minutos)
 npm run verify:screw-jam                 # obligatorio después
 ```
 
 ## Registro de cambios
 
 - 2026-12-17: primera versión (24 niveles, de 6 a 30 tornillos).
+- 2026-12-17: 100 niveles más (124): dificultades Maestro, Campeón, Leyenda y Genio (25 cada una, hasta 42 tornillos y 8 colores), piezas con forma (L, T, S, cruz, U…), tornillos escondidos debajo de otros, 2 colores nuevos (rosa con punto, plateado con estrella) y menú de niveles plegable por dificultad. Los 24 primeros niveles no cambian (el progreso guardado va por número).

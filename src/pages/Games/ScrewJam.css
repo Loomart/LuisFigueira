@@ -6,11 +6,19 @@
 .sj-note { margin: 0; font-size: 0.85rem; opacity: 0.7; max-width: 520px; }
 
 .sj-tier { width: min(560px, 100%); }
-.sj-tier-title {
-  margin: 0.4rem 0 0.5rem; padding: 0.35rem 0.8rem; border-radius: 10px;
-  font-size: 1rem; text-transform: uppercase; letter-spacing: 0.06em;
+.sj-tier-title { margin: 0.2rem 0 0.5rem; font-size: 1rem; }
+.sj-tier-toggle {
+  width: 100%; min-height: 48px; display: flex; align-items: center; justify-content: space-between; gap: 0.6rem;
+  padding: 0.45rem 0.9rem; border: 0; border-radius: 12px; cursor: pointer;
+  font: inherit; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; text-align: left;
   color: #fff; background: var(--tier-color);
 }
+.sj-tier-toggle:focus-visible { outline: 3px solid var(--text-color); outline-offset: 2px; }
+.sj-tier-meta { display: inline-flex; align-items: center; gap: 0.5rem; letter-spacing: 0; white-space: nowrap; }
+.sj-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.sj-tier-chevron { display: inline-block; transition: transform 0.15s; transform: rotate(-90deg); }
+.sj-tier.is-open .sj-tier-chevron { transform: none; }
+.sj-tier.is-open { margin-bottom: 0.4rem; }
 .sj-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.5rem; }
 .sj-cell {
   width: 100%; aspect-ratio: 1 / 0.85; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.1rem;
@@ -21,6 +29,7 @@
 }
 .sj-cell:hover, .sj-cell:focus-visible { transform: scale(1.06); }
 .sj-cell.is-done { background: color-mix(in srgb, var(--tier-color) 18%, var(--card-bg)); }
+.sj-cell.is-current { outline: 3px dashed var(--tier-color); outline-offset: 2px; }
 .sj-cell.is-next { box-shadow: 0 0 0 4px color-mix(in srgb, var(--tier-color) 45%, transparent); animation: sj-pulse 1.6s ease-in-out infinite; }
 .sj-cell-mark { font-size: 0.85rem; line-height: 1; color: var(--tier-color); }
 
@@ -76,4 +85,5 @@
 @keyframes sj-pulse { 50% { box-shadow: 0 0 0 7px color-mix(in srgb, var(--tier-color) 25%, transparent); } }
 @media (prefers-reduced-motion: reduce) {
   .sj-cell.is-next, .sj-win { animation: none; }
+  .sj-tier-chevron { transition: none; }
 }

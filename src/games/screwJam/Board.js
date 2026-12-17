@@ -1,9 +1,9 @@
 import Phaser from 'phaser';
 import {
-  COLS, ROWS, parseLevel, initState, cloneState, coveredBy, slotFor, applyMove, legalMoves, freeScrews, isWon,
+  COLS, ROWS, parseLevel, plateHas, initState, cloneState, coveredBy, slotFor, applyMove, legalMoves, freeScrews, isWon,
 } from './model';
 import {
-  SCREW_COLORS, GLYPHS, PLATE_COLORS, drawScrew, drawPlate, drawBox, shade,
+  SCREW_COLORS, GLYPHS, PLATE_COLORS, drawScrew, drawPlate, drawShapedPlate, shapeOutline, drawBox, shade,
 } from './draw';
 
 // Medidas del lienzo (píxeles lógicos; Phaser lo escala para que quepa).
@@ -108,7 +108,9 @@ export default class Board extends Phaser.Scene {
       const cy = Y0 + (p.y + p.h / 2) * U;
       const holes = L.screws.filter((s) => s.plate === i).map((s) => [wx(s.cx) - cx, wy(s.cy) - cy]);
       const g = this.add.graphics();
-      drawPlate(g, w, h, PLATE_COLORS[i % PLATE_COLORS.length], holes);
+      const color = PLATE_COLORS[i % PLATE_COLORS.length];
+      if (p.mask) drawShapedPlate(g, shapeOutline(p.mask.join('/'), U), color, holes);
+      else drawPlate(g, w, h, color, holes);
       const cont = this.add.container(cx, cy, [g]).setDepth(i * 10);
       this.sprites.push(cont);
       this.plateViews.push(cont);
@@ -208,8 +210,7 @@ export default class Board extends Phaser.Scene {
     const cx = (p.x - X0) / U;
     const cy = (p.y - Y0) / U;
     for (let i = this.L.plates.length - 1; i >= 0; i -= 1) {
-      const q = this.L.plates[i];
-      if (this.st.left[i] > 0 && cx >= q.x && cx < q.x + q.w && cy >= q.y && cy < q.y + q.h) { this.shake(this.plateViews[i], 4); return; }
+      if (this.st.left[i] > 0 && plateHas(this.L.plates[i], Math.floor(cx), Math.floor(cy))) { this.shake(this.plateViews[i], 4); return; }
     }
   }
 

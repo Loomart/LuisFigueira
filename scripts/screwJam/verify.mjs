@@ -4,12 +4,16 @@
  * guardada (`lose`) es la real y nunca baja de un nivel al siguiente.
  * Uso: npm run verify:screw-jam
  */
+import { SCREW_COLORS } from '../../src/games/screwJam/draw.js';
 import { parseLevel, initState, solve, applyMove, legalMoves, freeScrews, difficulty } from '../../src/games/screwJam/model.js';
-import { LEVELS, TIERS, LEVELS_PER_TIER } from '../../src/games/screwJam/levels.js';
+import { LEVELS, TIERS, tierOf } from '../../src/games/screwJam/levels.js';
+import { TIER_SPECS } from '../../src/games/screwJam/tiers.js';
 
 let ok = true;
 const fail = (msg) => { ok = false; console.error(`✗ ${msg}`); };
-if (LEVELS.length !== TIERS.length * LEVELS_PER_TIER) fail(`Expected ${TIERS.length * LEVELS_PER_TIER} levels, got ${LEVELS.length}`);
+const expected = TIER_SPECS.reduce((a, t) => a + t.count, 0);
+if (LEVELS.length !== expected) fail(`Expected ${expected} levels, got ${LEVELS.length}`);
+if (TIERS.length !== TIER_SPECS.length) fail('TIERS does not match tiers.js');
 const seen = new Set();
 let prev = 0;
 LEVELS.forEach((raw, i) => {
@@ -26,6 +30,10 @@ LEVELS.forEach((raw, i) => {
   L.boxes.forEach((c) => { boxCount[c] = (boxCount[c] || 0) + 1; });
   Object.keys(perColor).forEach((c) => { if (perColor[c] !== 3 * (boxCount[c] || 0)) fail(`Level ${n}: color ${c} has ${perColor[c]} screws and ${boxCount[c] || 0} boxes`); });
   if (Object.keys(boxCount).some((c) => !perColor[c])) fail(`Level ${n}: a box has no screws`);
+  const spec = TIER_SPECS.find((t) => t.id === tierOf(i).id);
+  if (Object.keys(boxCount).some((c) => Number(c) >= SCREW_COLORS.length)) fail(`Level ${n}: unknown colour`);
+  if (L.slots !== spec.slots) fail(`Level ${n}: ${L.slots} boxes at a time, tier says ${spec.slots}`);
+  if (L.plates.some((p) => p.mask) && !spec.shapes) fail(`Level ${n}: shaped pieces are not allowed in ${spec.id}`);
   const st = initState(L);
   if (!freeScrews(L, st).length || !legalMoves(L, st).length) { fail(`Level ${n} is stuck from the start`); return; }
   const sol = solve(L, 2000000);
@@ -36,7 +44,8 @@ LEVELS.forEach((raw, i) => {
   if (lose !== raw.lose) fail(`Level ${n}: stored difficulty ${raw.lose} but it is ${lose}`);
   if (lose < prev) fail(`Level ${n} (${lose}) is easier than level ${n - 1} (${prev})`);
   prev = lose;
-  console.log(`✓ ${String(n).padStart(2)} ${TIERS[Math.floor(i / LEVELS_PER_TIER)].id.padEnd(12)} ${String(L.screws.length).padStart(2)} screws ${String(L.plates.length).padStart(2)} plates  stuck in ${Math.round(lose * 100)}% of careless games`);
+  const shaped = L.plates.filter((p) => p.mask).length;
+  console.log(`✓ ${String(n).padStart(3)} ${tierOf(i).id.padEnd(12)} ${String(L.screws.length).padStart(2)} screws ${String(L.plates.length).padStart(2)} plates (${shaped} shaped) ${new Set(L.screws.map((q) => q.color)).size} colours  stuck in ${Math.round(lose * 100)}% of careless games`);
 });
 if (!ok) process.exit(1);
 console.log('All levels are solvable and get harder.');

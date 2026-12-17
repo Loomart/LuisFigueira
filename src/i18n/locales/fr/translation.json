@@ -397,7 +397,7 @@
       },
       "screwJam": {
         "title": "Vis",
-        "description": "Dévisse les pièces et range chaque vis dans la boîte de sa couleur. 24 défis, de débutant à expert !"
+        "description": "Dévisse les pièces et range chaque vis dans la boîte de sa couleur. 124 défis, de débutant à génie !"
       },
       "sudoku": {
         "title": "Sudoku",
@@ -1319,9 +1319,14 @@
         "beginner": "Débutant",
         "intermediate": "Intermédiaire",
         "advanced": "Avancé",
-        "expert": "Expert"
+        "expert": "Expert",
+        "master": "Maître",
+        "champion": "Champion",
+        "legend": "Légende",
+        "genius": "Génie"
       },
       "progress": "{{done}} défis résolus sur {{total}}",
+      "tierProgress": "{{done}} résolus sur {{total}}",
       "noSave": "Les cookies de préférences sont désactivés : la progression est oubliée à la fermeture de la page.",
       "left_one": "Il reste {{count}} vis",
       "left_other": "Il reste {{count}} vis",
