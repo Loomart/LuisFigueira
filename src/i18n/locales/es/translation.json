@@ -1100,7 +1100,29 @@
       "again": "Jugar de nuevo",
       "next": "Siguiente nivel",
       "scroll": "Tres cifras cierran esta puerta.\n\nLa primera: las calaveras que sonríen sin labios.\nLa segunda: los huesos que nadie recogió.\nLa tercera: los barriles donde nadie bebe.\n\nCuenta bien lo que deja el camino.",
-      "scrollClose": "Enter / toca para cerrar",
+      "closeBtn": "Cerrar",
+      "riddle": {
+        "lock": "Cerradura de %n cifras",
+        "intro": "Una cerradura de %n cifras cierra esta puerta.",
+        "ords": [
+          "La primera",
+          "La segunda",
+          "La tercera",
+          "La cuarta",
+          "La quinta"
+        ],
+        "count": "%o: cuenta %a.",
+        "sum": "%o: %a más %b.",
+        "diff": "%o: %a menos %b.",
+        "outro": "Cuenta lo que ves en el camino hasta la puerta.",
+        "things": {
+          "skull": "las calaveras",
+          "bone": "los huesos",
+          "barrel": "los barriles",
+          "sword": "las espadas",
+          "campfire": "las hogueras"
+        }
+      },
       "lockTitle": "Cerradura de tres cifras",
       "open": "Abrir",
       "locked": "La puerta no cede…",

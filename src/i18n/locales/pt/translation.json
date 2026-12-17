@@ -1094,7 +1094,29 @@
       "again": "Jogar de novo",
       "next": "Próximo nível",
       "scroll": "Três algarismos trancam esta porta.\n\nO primeiro: as caveiras que sorriem sem lábios.\nO segundo: os ossos que ninguém recolheu.\nO terceiro: os barris onde ninguém bebe.\n\nConta bem o que o caminho deixa para trás.",
-      "scrollClose": "Enter / toca para fechar",
+      "closeBtn": "Fechar",
+      "riddle": {
+        "lock": "Fechadura de %n algarismos",
+        "intro": "Uma fechadura de %n algarismos tranca esta porta.",
+        "ords": [
+          "O primeiro",
+          "O segundo",
+          "O terceiro",
+          "O quarto",
+          "O quinto"
+        ],
+        "count": "%o: conta %a.",
+        "sum": "%o: %a mais %b.",
+        "diff": "%o: %a menos %b.",
+        "outro": "Conta o que vês no caminho até à porta.",
+        "things": {
+          "skull": "as caveiras",
+          "bone": "os ossos",
+          "barrel": "os barris",
+          "sword": "as espadas",
+          "campfire": "as fogueiras"
+        }
+      },
       "lockTitle": "Fechadura de três algarismos",
       "open": "Abrir",
       "locked": "A porta não cede…",
