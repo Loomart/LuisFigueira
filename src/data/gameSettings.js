@@ -12,6 +12,7 @@ export const GAME_SETTINGS = {
   },
   shapeSorter: {
     shapesPerRound: { default: 6, min: 2, max: 10, step: 1 },
+    shapeCount: { default: 8, min: 4, max: 12, step: 1 },
   },
   numbers: {
     rounds: { default: 5, min: 1, max: 20, step: 1 },

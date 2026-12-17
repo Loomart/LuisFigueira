@@ -276,7 +276,7 @@
       },
       "shapeSorter": {
         "title": "Clasificador de formas",
-        "description": "Arrastra cada forma de color a su sitio."
+        "description": "Arrastra o toca cada forma de color para llevarla a su sitio."
       },
       "numbers": {
         "title": "Cuenta conmigo",
@@ -353,7 +353,10 @@
       },
       "tryAgain": "¡Inténtalo otra vez!",
       "wellDone": "¡Muy bien!",
-      "listen": "Escuchar otra vez"
+      "listen": "Escuchar otra vez",
+      "progress": "{{placed}} de {{total}} formas",
+      "slot": "Hueco vacío",
+      "named": "¡{{shape}}!"
     },
     "numbers": {
       "question": "¿Cuántos hay?",
@@ -995,7 +998,8 @@
           "computerDelay": "Pausa antes de que juegue el ordenador"
         },
         "shapeSorter": {
-          "shapesPerRound": "Formas por ronda"
+          "shapesPerRound": "Formas por ronda",
+          "shapeCount": "Formas en juego (círculo, cuadrado, triángulo, estrella, corazón, óvalo, rombo, cruz, pentágono, hexágono, octógono, trapecio)"
         },
         "numbers": {
           "rounds": "Rondas por partida",
