@@ -290,6 +290,10 @@
         "title": "As vogais",
         "description": "Ouve e descobre com que vogal começa cada desenho: A, E, I, O, U."
       },
+      "colors": {
+        "title": "Cores",
+        "description": "Ouve a cor e toca no desenho dessa cor."
+      },
       "drawNumbers": {
         "title": "Desenha números e vogais",
         "description": "Segue os números e as vogais a tracejado com o dedo ou o rato."
@@ -518,6 +522,69 @@
           "word": "unha"
         }
       ]
+    },
+    "colors": {
+      "prompt": "Encontra algo {{color}}!",
+      "correct": "Sim, é {{color}}, como {{item}}!",
+      "tryAgain": "Esse é {{color}}. Tenta de novo!",
+      "wellDone": "Muito bem!",
+      "progress": "Pergunta {{round}} de {{total}}",
+      "playAgain": "Jogar de novo",
+      "listen": "Ouvir de novo",
+      "names": {
+        "red": "vermelho",
+        "blue": "azul",
+        "yellow": "amarelo",
+        "green": "verde",
+        "orange": "laranja",
+        "purple": "roxo",
+        "pink": "cor-de-rosa",
+        "brown": "castanho",
+        "black": "preto",
+        "white": "branco"
+      },
+      "items": {
+        "apple": "a maçã",
+        "strawberry": "o morango",
+        "fireTruck": "o camião dos bombeiros",
+        "ladybug": "a joaninha",
+        "whale": "a baleia",
+        "blueberries": "os mirtilos",
+        "drop": "a gota de água",
+        "cap": "o boné",
+        "banana": "a banana",
+        "chick": "o pintainho",
+        "sunflower": "o girassol",
+        "lemon": "o limão",
+        "frog": "o sapo",
+        "broccoli": "os brócolos",
+        "cactus": "o cato",
+        "clover": "o trevo",
+        "orange": "a laranja",
+        "carrot": "a cenoura",
+        "pumpkin": "a abóbora",
+        "fox": "a raposa",
+        "grapes": "as uvas",
+        "eggplant": "a beringela",
+        "crystalBall": "a bola de cristal",
+        "purpleHeart": "o coração",
+        "pig": "o porquinho",
+        "blossom": "a flor",
+        "flamingo": "o flamingo",
+        "ribbon": "o laço",
+        "bear": "o urso",
+        "chocolate": "o chocolate",
+        "chestnut": "a castanha",
+        "log": "o tronco",
+        "topHat": "a cartola",
+        "eightBall": "a bola",
+        "blackHeart": "o coração",
+        "blackCat": "o gato",
+        "cloud": "a nuvem",
+        "snowman": "o boneco de neve",
+        "sheep": "a ovelha",
+        "egg": "o ovo"
+      }
     },
     "drawNumbers": {
       "prompt": "Desenha o número {{number}}",
@@ -872,6 +939,11 @@
         },
         "vowels": {
           "rounds": "Rondas por jogo"
+        },
+        "colors": {
+          "rounds": "Rondas por jogo",
+          "options": "Opções de resposta",
+          "colorCount": "Cores em jogo (vermelho, azul, amarelo, verde, laranja, roxo, cor-de-rosa, castanho, preto, branco)"
         },
         "polarGangsters": {
           "goal": "Moedas para ganhar",

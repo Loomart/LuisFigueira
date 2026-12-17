@@ -1,0 +1,66 @@
+.col { display: flex; flex-direction: column; align-items: center; gap: 1rem; text-align: center; }
+.col-stars { display: flex; gap: 0.35rem; font-size: 1.6rem; flex-wrap: wrap; justify-content: center; }
+.col-stars span { filter: grayscale(1); opacity: 0.35; transition: all 0.3s ease; }
+.col-stars span.on { filter: none; opacity: 1; transform: scale(1.15); }
+
+.col-round-btn {
+  width: 4rem; height: 4rem; font-size: 2rem;
+  border-radius: 50%;
+  background: var(--card-bg);
+  border: 2px solid var(--border-color);
+  cursor: pointer;
+}
+.col-round-btn:hover, .col-round-btn:focus-visible { border-color: var(--primary-color); }
+.col-trophy { font-size: 6rem; }
+
+/* Círculo grande del color pedido; el doble borde lo separa del fondo
+   en los dos temas (negro en oscuro, blanco en claro). */
+.col-swatch {
+  position: relative;
+  width: 7rem; height: 7rem;
+  border-radius: 50%;
+  background: var(--swatch);
+  border: 4px solid var(--card-bg);
+  box-shadow: 0 0 0 3px var(--border-color), 0 6px 14px var(--shadow-color);
+  cursor: pointer;
+}
+.col-swatch span {
+  position: absolute; right: -0.4rem; bottom: -0.4rem;
+  width: 2.4rem; height: 2.4rem;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.3rem;
+  background: var(--card-bg);
+  border: 2px solid var(--border-color);
+  border-radius: 50%;
+}
+.col-swatch:hover, .col-swatch:focus-visible { box-shadow: 0 0 0 3px var(--primary-color), 0 6px 14px var(--shadow-color); }
+.col-swatch-solved { animation: col-pop 0.5s ease-out; }
+
+.col-options { display: flex; gap: 0.75rem; justify-content: center; flex-wrap: wrap; max-width: 22rem; }
+.col-option {
+  width: 6rem; height: 6rem;
+  font: inherit; font-size: 3.6rem; line-height: 1;
+  color: var(--text-color);
+  background: var(--card-bg);
+  border: 3px solid var(--border-color);
+  border-radius: 18px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px var(--shadow-color);
+}
+.col-option:hover:not(:disabled), .col-option:focus-visible { border-color: var(--primary-color); transform: scale(1.05); }
+.col-right { border-color: #2ecc71; background: rgba(46, 204, 113, 0.25); transform: scale(1.1); }
+.col-faded { opacity: 0.25; cursor: default; }
+.col-hint { border-color: var(--primary-color); animation: col-pulse 0.9s infinite; }
+.col-shake { animation: col-shake 0.4s; }
+.col-celebrate { font-size: 3rem; height: 3.5rem; line-height: 3.5rem; }
+
+@keyframes col-pulse { 50% { transform: scale(1.08); } }
+@keyframes col-shake { 25% { transform: translateX(-8px); } 75% { transform: translateX(8px); } }
+@keyframes col-pop { 50% { transform: scale(1.15); } }
+@media (max-width: 400px) {
+  .col-option { width: 5rem; height: 5rem; font-size: 3rem; }
+  .col-swatch { width: 6rem; height: 6rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .col-hint, .col-shake, .col-swatch-solved { animation: none; }
+}
