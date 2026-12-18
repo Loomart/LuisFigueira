@@ -125,7 +125,7 @@ export default class Board extends Phaser.Scene {
       const g = this.add.graphics();
       drawScrew(g, SCREW_COLORS[s.color], 26, GLYPHS[s.color]);
       const cont = this.add.container(wx(s.cx), wy(s.cy), [g]).setDepth(s.plate * 10 + 1);
-      cont.setAngle((s.id * 37) % 90);
+      // Sin girar: la marca de la cabeza distingue los colores (girada, la cruz del rojo parece el aspa del verde).
       this.sprites.push(cont);
       this.screwViews.push(cont);
       if (intro) {
