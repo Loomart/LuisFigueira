@@ -1,9 +1,9 @@
 import i18n from 'i18next';
 import { initReactI18next } from 'react-i18next';
-import translationES from './locales/es/translation.json';
+// English is bundled because it is the fallback for any missing key. The other
+// languages are separate chunks (~15 KB gzipped each) fetched only when used:
+// the detected one before the first render (see i18nReady), the rest when picked.
 import translationEN from './locales/en/translation.json';
-import translationPT from './locales/pt/translation.json';
-import translationFR from './locales/fr/translation.json';
 import { STORAGE_KEYS } from '../config/constants';
 
 export const SUPPORTED_LANGS = ['es', 'en', 'pt', 'fr'];
@@ -59,13 +59,37 @@ const setHtmlLang = (lng) => {
 };
 i18n.on('languageChanged', setHtmlLang);
 
-i18n.use(initReactI18next).init({
+const lazyLocales = {
+  es: () => import('./locales/es/translation.json'),
+  pt: () => import('./locales/pt/translation.json'),
+  fr: () => import('./locales/fr/translation.json')
+};
+
+// Minimal i18next backend: i18next calls read() for a language it has no
+// resources for, on init and on changeLanguage (which waits for it, so the
+// page never shows half-loaded text). If the chunk fails (offline), i18next
+// keeps showing the English fallback.
+const lazyBackend = {
+  type: 'backend',
+  init() {},
+  read(language, namespace, callback) {
+    const load = lazyLocales[language];
+    if (!load) {
+      callback(null, {});
+      return;
+    }
+    load()
+      .then((mod) => callback(null, mod.default))
+      .catch((err) => callback(err, null));
+  }
+};
+
+// Resolves once the starting language is ready; main.jsx renders after it.
+export const i18nReady = i18n.use(lazyBackend).use(initReactI18next).init({
   resources: {
-    es: { translation: translationES },
-    en: { translation: translationEN },
-    pt: { translation: translationPT },
-    fr: { translation: translationFR }
+    en: { translation: translationEN }
   },
+  partialBundledLanguages: true,
   lng: detectInitialLang(),
   fallbackLng: DEFAULT_LANG,
   supportedLngs: SUPPORTED_LANGS,
