@@ -1,0 +1,86 @@
+{
+ "about": "Audios de voz de la web, generados por scripts/voice/generate.py. No editar a mano.",
+ "generatedAt": "2026-12-18T00:41:17+00:00",
+ "testTones": false,
+ "megabytes": 68.19,
+ "voices": {
+  "es": {
+   "female": {
+    "engine": "kokoro",
+    "voice": "ef_dora",
+    "audios": 935,
+    "phrases": 935,
+    "missing": 0,
+    "megabytes": 8.38
+   },
+   "male": {
+    "engine": "kokoro",
+    "voice": "em_alex",
+    "audios": 935,
+    "phrases": 935,
+    "missing": 0,
+    "megabytes": 8.66
+   }
+  },
+  "en": {
+   "female": {
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "audios": 957,
+    "phrases": 957,
+    "missing": 0,
+    "megabytes": 7.62
+   },
+   "male": {
+    "engine": "kokoro",
+    "voice": "am_michael",
+    "audios": 957,
+    "phrases": 957,
+    "missing": 0,
+    "megabytes": 8.24
+   }
+  },
+  "pt": {
+   "female": {
+    "engine": "kokoro",
+    "voice": "pf_dora",
+    "audios": 950,
+    "phrases": 950,
+    "missing": 0,
+    "megabytes": 8.42
+   },
+   "male": {
+    "engine": "kokoro",
+    "voice": "pm_alex",
+    "audios": 950,
+    "phrases": 950,
+    "missing": 0,
+    "megabytes": 8.63
+   }
+  },
+  "fr": {
+   "female": {
+    "engine": "kokoro",
+    "voice": "ff_siwis",
+    "audios": 963,
+    "phrases": 963,
+    "missing": 0,
+    "megabytes": 8.04
+   },
+   "male": {
+    "engine": "piper",
+    "voice": "fr_FR-upmc-medium",
+    "audios": 963,
+    "phrases": 963,
+    "missing": 0,
+    "megabytes": 10.2
+   }
+  }
+ },
+ "credits": [
+  "Kokoro-82M (hexgrad), Apache 2.0: https://huggingface.co/hexgrad/Kokoro-82M",
+  "Voz francesa femenina ff_siwis entrenada con SIWIS (CC BY 4.0): https://datashare.ed.ac.uk/handle/10283/2353",
+  "Voz francesa masculina: Piper fr_FR-upmc-medium, voz «pierre» (UPMC/MaryTTS, CC BY-SA 4.0): https://huggingface.co/rhasspy/piper-voices",
+  "Si usas la alternativa pt_PT-tugão-medium de Piper: datos CC0"
+ ]
+}
