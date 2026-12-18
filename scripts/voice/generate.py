@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Genera los audios de voz de la web con Kokoro-82M (y Piper donde Kokoro no tiene voz).
+"""Genera los audios de voz de la web con Kokoro-82M (y Piper o Azure Speech donde se configure).
 
 Lee scripts/voice/phrases.json (el inventario, de `npm run voice:inventory`) y
 scripts/voice/voices.json (qué modelo y voz usar por idioma y género) y escribe:
@@ -193,6 +193,61 @@ class PiperEngine:
         return np.concatenate([c.audio_float_array for c in chunks]), chunks[0].sample_rate
 
 
+class AzureEngine:
+    """Azure Speech (voces neuronales, de pago con 0,5 M de caracteres gratis al mes).
+
+    Necesita AZURE_SPEECH_KEY y AZURE_SPEECH_REGION en el entorno (nunca en el repositorio).
+    En voices.json: {"engine": "azure", "voice": "es-ES-ElviraNeural", "speed": 0.9}.
+    Devuelve PCM de 24 kHz que pasa por el mismo procesado que los demás motores.
+    """
+
+    SAMPLE_RATE = 24000
+
+    def __init__(self):
+        self.key = os.environ.get("AZURE_SPEECH_KEY")
+        self.region = os.environ.get("AZURE_SPEECH_REGION")
+        if not self.key or not self.region:
+            raise SystemExit("Faltan AZURE_SPEECH_KEY y AZURE_SPEECH_REGION en el entorno.")
+
+    def list_voices(self, locale: str) -> list[dict]:
+        import requests
+
+        r = requests.get(
+            f"https://{self.region}.tts.speech.microsoft.com/cognitiveservices/voices/list",
+            headers={"Ocp-Apim-Subscription-Key": self.key},
+            timeout=30,
+        )
+        r.raise_for_status()
+        return [v for v in r.json() if v.get("Locale") == locale]
+
+    def synth(self, text: str, cfg: dict):
+        import requests
+        from xml.sax.saxutils import escape
+
+        voice = cfg["voice"]
+        locale = "-".join(voice.split("-")[:2])
+        rate = f"{round((cfg.get('speed', 1.0) - 1.0) * 100):+d}%"
+        ssml = (
+            f"<speak version='1.0' xml:lang='{locale}' xmlns='http://www.w3.org/2001/10/synthesis'>"
+            f"<voice name='{voice}'><prosody rate='{rate}'>{escape(text)}</prosody></voice></speak>"
+        )
+        headers = {
+            "Ocp-Apim-Subscription-Key": self.key,
+            "Content-Type": "application/ssml+xml",
+            "X-Microsoft-OutputFormat": "raw-24khz-16bit-mono-pcm",
+            "User-Agent": "voice-generator",
+        }
+        url = f"https://{self.region}.tts.speech.microsoft.com/cognitiveservices/v1"
+        for attempt in range(4):
+            r = requests.post(url, headers=headers, data=ssml.encode("utf-8"), timeout=60)
+            if r.status_code in (429, 500, 502, 503):
+                time.sleep(2 ** attempt)
+                continue
+            r.raise_for_status()
+            return np.frombuffer(r.content, dtype="<i2").astype(np.float32) / 32768.0, self.SAMPLE_RATE
+        raise ValueError(f"Azure no responde ({r.status_code})")
+
+
 class ToneEngine:
     """Solo para probar el script y la web sin modelos (--test-tones): un pitido por frase. No subir."""
 
@@ -226,6 +281,8 @@ def run(args) -> int:
                 engines[name] = KokoroEngine(args.device)
             elif name == "piper":
                 engines[name] = PiperEngine(use_cuda=args.device == "cuda")
+            elif name == "azure":
+                engines[name] = AzureEngine()
             elif name == "tone":
                 engines[name] = ToneEngine()
             else:
