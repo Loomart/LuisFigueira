@@ -27,7 +27,7 @@ Los audios van a `public/voice/<idioma>/<female|male>/<clave>.mp3`, con un `inde
 | fr | Kokoro `ff_siwis` | Piper `fr_FR-upmc-medium`, voz «pierre» |
 
 - **Francés masculino**: Kokoro solo tiene una voz francesa (femenina), así que la masculina sale de Piper.
-- **Portugués**: las voces de Kokoro son de **Brasil**; la web está en portugués de Portugal. Escúchalas: si el acento no te convence, en `voices.json` → `alternatives` está `pt_PT-tugão-medium` de Piper (portugués de Portugal, masculina; no hay femenina de Portugal ni en Kokoro ni en Piper). Para usarla, copia ese bloque en `voices.pt.male`.
+- **Portugués**: las voces de Kokoro son de **Brasil**; la web está en portugués de Portugal. Hay una alternativa de Piper, `pt_PT-tugão-medium` (en `voices.json` → `alternatives`), pero **no está comprobado** ni su género ni su acento: su ficha dice que partió de una voz inglesa de EE. UU. Antes de usarla, escúchala con `generate.py` en una carpeta de prueba.
 - Velocidad 0.9 (un poco más lenta que la normal, para niños). Se cambia con `speed` en `voices.json`.
 
 ## Generar los audios
