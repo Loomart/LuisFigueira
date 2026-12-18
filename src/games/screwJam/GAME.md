@@ -18,7 +18,7 @@ Puzle de destornillar: piezas (placas) apiladas y sujetas con tornillos de color
 ## Reglas
 
 - Las piezas van de abajo a arriba. Un tornillo se puede sacar si ninguna pieza **que aún esté puesta** y esté por encima lo tapa (las piezas con forma solo tapan sus casillas, no todo su rectángulo). Desde Campeón, dos tornillos pueden estar en la misma casilla en piezas distintas: el de abajo no se ve hasta que cae la pieza de arriba. Una pieza cae cuando se le quitan todos los tornillos y deja libre lo de debajo.
-- Un tornillo va a la primera caja de su color con hueco. Cada caja tiene 3 sitios; hay 3 o 4 cajas a la vez (`slots`). Al llenarse, la caja se va y entra la siguiente de la cola (se ve abajo, en pequeño).
+- Un tornillo va a la caja de su color con hueco que ya tenga más tornillos (si empatan, la de la izquierda): así termina la caja empezada, que es lo que espera el jugador. Cada caja tiene 3 sitios; hay 3 o 4 cajas a la vez (`slots`). Al llenarse, la caja se va y entra la siguiente de la cola (se ve abajo, en pequeño).
 - Si no hay caja de ese color con hueco, el tornillo no se saca (se menea y sale un aviso amable). No hay penalización.
 - **Ganar**: todos los tornillos fuera. **Atasco**: quedan tornillos y ninguno libre tiene caja con hueco → panel amable con Deshacer / Empezar de nuevo (Deshacer es ilimitado).
 - Sin pistas automáticas, sin temporizador y sin puntuación (decisión del dueño del proyecto).
@@ -36,6 +36,7 @@ Puzle de destornillar: piezas (placas) apiladas y sujetas con tornillos de color
 
 ```bash
 node scripts/screwJam/generate.mjs 7 master   # conserva los niveles de antes de Maestro y regenera el resto (varios minutos)
+# node scripts/screwJam/generate.mjs 7 intermediate   # conserva solo Principiante (lo que se hizo al cambiar la regla de las cajas)
 npm run verify:screw-jam                 # obligatorio después
 ```
 
@@ -43,3 +44,4 @@ npm run verify:screw-jam                 # obligatorio después
 
 - 2026-12-17: primera versión (24 niveles, de 6 a 30 tornillos).
 - 2026-12-17: 100 niveles más (124): dificultades Maestro, Campeón, Leyenda y Genio (25 cada una, hasta 42 tornillos y 8 colores), piezas con forma (L, T, S, cruz, U…), tornillos escondidos debajo de otros, 2 colores nuevos (rosa con punto, plateado con estrella) y menú de niveles plegable por dificultad. Los 24 primeros niveles no cambian (el progreso guardado va por número).
+- 2026-12-18: el nivel 7 parecía imposible: con dos cajas del mismo color, el tornillo iba a la de la izquierda aunque estuviera vacía y la otra a medio llenar, y así se podía quedar atascado sin entender por qué. Ahora va a la caja que ya tiene más tornillos. Como eso cambia la dificultad, se regeneraron los niveles 7 a 124 (Principiante no cambia).
