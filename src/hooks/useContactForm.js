@@ -18,11 +18,15 @@ import { logger } from '../lib/logger';
  */
 const useContactForm = () => {
     const { t } = useTranslation();
-    const [formData, setFormData] = useState({
-        name: '',
-        email: '',
-        message: '',
-        hp: ''
+    // /contacto?tema=sorteo llega desde el cartel del sorteo de Navidad: mensaje ya escrito.
+    const [formData, setFormData] = useState(() => {
+        let message = '';
+        try {
+            if (new URLSearchParams(window.location.search).get('tema') === 'sorteo') {
+                message = t('christmas.raffle.contactPrefill');
+            }
+        } catch (_e) { void _e; }
+        return { name: '', email: '', message, hp: '' };
     });
     const [notification, setNotification] = useState(null);
     const [isSubmitting, setIsSubmitting] = useState(false);

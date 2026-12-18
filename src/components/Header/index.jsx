@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next';
 import './Header.css';
 import LanguageSelector from '../LanguageSelector';
 import ThemeToggle from '../ThemeToggle';
+import SnowToggle from '../Christmas/SnowToggle';
 import MusicControl from '../MusicControl';
 import AccountButton from '../Account/AccountButton';
 import useAccess from '../../hooks/useAccess';
@@ -64,6 +65,7 @@ const Header = () => {
               <li><NavLink to="/contacto" onClick={handleClose}>{t('contact.title')}</NavLink></li>
               <li><NavLink to="/games" onClick={handleClose}>{t('games.title')}{lock}</NavLink></li>
               <li><NavLink to="/crypto" onClick={handleClose}>{t('crypto.title')}{lock}</NavLink></li>
+              <SnowToggle variant="menu" />
               <li className="nav-account-item"><AccountButton variant="menu" onOpen={handleClose} /></li>
             </ul>
           </nav>
@@ -72,6 +74,7 @@ const Header = () => {
         {/* Right Side Actions: Theme & Language */}
         <div className="header-actions">
           <MusicControl />
+          <SnowToggle />
           <ThemeToggle />
           <LanguageSelector />
           <AccountButton />
