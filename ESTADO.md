@@ -94,5 +94,5 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 ## Registro de cambios
 
 - 2026-12-18: se crea este fichero (estado tras el PR #53).
-- 2026-12-18: PR #55 fusionado (Navidad: nieve y regalo del sorteo).
 - 2026-12-18: PR #51 fusionado (inicio de sesión: explica el límite de correos y deja usar un código ya recibido).
+- 2026-12-18: PR #55 fusionado (Navidad: nieve y regalo del sorteo).
