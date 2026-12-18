@@ -6,6 +6,7 @@ import avatar from '../../assets/images/avatar.png';
 import { projects } from '../../data/projects';
 import { certifications } from '../../data/certifications';
 import useReveal from '../../hooks/useReveal';
+import useDocumentTitle from '../../hooks/useDocumentTitle';
 
 // Year the professional career started (first role in the CV).
 const CAREER_START = 2013;
@@ -17,6 +18,7 @@ const CORE_STACK = [
 
 const About = () => {
   const { t } = useTranslation();
+  useDocumentTitle(t('hero.role'), { home: true });
   const rootRef = useReveal();
 
   const experience = t('cv.items', { returnObjects: true });

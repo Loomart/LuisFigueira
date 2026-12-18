@@ -2,6 +2,8 @@ import React, { useState } from 'react';
 import ProjectCard from '../../components/ProjectCard';
 import { projects } from '../../data/projects';
 import './Portfolio.css';
+import { useTranslation } from 'react-i18next';
+import useDocumentTitle from '../../hooks/useDocumentTitle';
 
 /**
  * Portfolio Page
@@ -9,6 +11,8 @@ import './Portfolio.css';
  * Manages the state of which card is currently expanded (only one at a time).
  */
 const Portfolio = () => {
+  const { t } = useTranslation();
+  useDocumentTitle(t('portfolio'));
   
   // State to track which project card is expanded.
   // Stores the index of the open card, or null if none are open.
