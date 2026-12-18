@@ -12,7 +12,8 @@
  *
  * Reglas:
  *  - Un tornillo se puede sacar si ninguna pieza que aún esté puesta (tiene tornillos) y esté por encima lo tapa.
- *  - Va a la primera caja de su color con hueco. Si no hay ninguna, no se puede sacar.
+ *  - Va a la caja de su color con hueco que ya tenga más tornillos (si empatan, la de la izquierda).
+ *    Si no hay ninguna, no se puede sacar.
  *  - Una caja con CAP tornillos se llena, se retira y entra la siguiente de la cola.
  *  - Una pieza sin tornillos cae. Se gana al sacar todos; se pierde si quedan tornillos y ninguno se puede sacar.
  */
@@ -74,9 +75,16 @@ export function coveredBy(L, st, s) {
   return -1;
 }
 
-/** Caja donde iría un tornillo de ese color (la primera con hueco), o -1. */
+/**
+ * Caja donde iría un tornillo de ese color, o -1. Si hay dos de ese color con hueco, va a la que ya tiene
+ * más tornillos (y, si empatan, a la de la izquierda): es lo que espera el jugador, terminar la caja empezada.
+ */
 export function slotFor(st, color) {
-  return st.slots.findIndex((b) => b && b.color === color && b.n < CAP);
+  let best = -1;
+  st.slots.forEach((b, i) => {
+    if (b && b.color === color && b.n < CAP && (best < 0 || b.n > st.slots[best].n)) best = i;
+  });
+  return best;
 }
 
 export const isWon = (L, st) => st.removed.every(Boolean);

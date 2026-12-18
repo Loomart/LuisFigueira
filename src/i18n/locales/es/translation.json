@@ -1590,7 +1590,10 @@
       "emailLabel": "Correo del adulto",
       "emailSend": "Enviar código",
       "emailInvalid": "Revisa el correo electrónico.",
-      "emailWait": "Demasiados intentos. Espera un minuto y vuelve a probar.",
+      "emailWaitSeconds_one": "Acabamos de enviarte un correo. Espera {{count}} segundo antes de pedir otro, o usa el código que ya te llegó.",
+      "emailWaitSeconds_other": "Acabamos de enviarte un correo. Espera {{count}} segundos antes de pedir otro, o usa el código que ya te llegó.",
+      "emailHourly": "Se ha llegado al límite de correos de inicio de sesión por hora. Si ya tienes un código de un correo reciente, pulsa «Ya tengo un código». Si no, prueba con otra forma de entrar o vuelve a intentarlo más tarde.",
+      "haveCode": "Ya tengo un código",
       "emailSent": "Hemos enviado un correo a {{email}}. Abre su enlace en este dispositivo o escribe aquí el código del correo.",
       "codeLabel": "Código del correo",
       "codeCheck": "Entrar",
@@ -2159,7 +2162,7 @@
       {
         "title": "Lo que se guarda en tu dispositivo",
         "paragraphs": [
-          "Si aceptas las cookies de preferencias, la web guarda ajustes en tu dispositivo, como el tema, el idioma, la música, la voz, el progreso de los juegos, el modo de juego (Peques o Mayores) y el límite de tiempo de juego. Sin consentimiento solo se mantienen mientras la página está abierta. Si inicias sesión, la sesión también se guarda en el dispositivo para que no tengas que volver a entrar. Nada de esto se usa para seguirte."
+          "Si aceptas las cookies de preferencias, la web guarda ajustes en tu dispositivo, como el tema, el idioma, la música, la voz, la nieve de Navidad, el progreso de los juegos, el modo de juego (Peques o Mayores) y el límite de tiempo de juego. Sin consentimiento solo se mantienen mientras la página está abierta. Si inicias sesión, la sesión también se guarda en el dispositivo para que no tengas que volver a entrar. Nada de esto se usa para seguirte."
         ]
       },
       {
@@ -2199,5 +2202,34 @@
     "locked": "Necesita iniciar sesión",
     "lockedNote": "Lo profesional (acerca de mí, portfolio, CV, certificaciones y contacto) se puede ver sin cuenta.",
     "loading": "Cargando…"
+  },
+  "christmas": {
+    "snow": {
+      "turnOff": "Quitar la nieve",
+      "turnOn": "Poner la nieve"
+    },
+    "gift": {
+      "label": "Regalo mágico de Navidad: ¡atrápalo!"
+    },
+    "raffle": {
+      "caught": "¡Lo has pillado! 🎉",
+      "title": "El Gran Sorteo de Navidad está a punto de empezar",
+      "text": "Pocos lo ven pasar y aún menos consiguen atraparlo. Tú lo has hecho, así que ya estás un paso por delante. No te quedes fuera del sorteo.",
+      "clueTitle": "🔑 Pista de hoy",
+      "clues": [
+        "Los detalles se desvelan muy pronto. Quien vuelve, se entera antes.",
+        "El regalo nunca pasa por el mismo sitio. Si lo vuelves a pillar, habrá otra pista.",
+        "Este sorteo no es para todo el mundo: es para quien está atento.",
+        "Cada día el regalo trae una pista nueva. Mañana, otra.",
+        "El premio cabe en una caja como esta… y brilla igual.",
+        "Apúntate y serás de los primeros en saber cómo participar.",
+        "Queda poco para la gran revelación. ¿Estarás aquí?"
+      ],
+      "cta": "¡Quiero participar!",
+      "later": "Volveré mañana a por otra pista",
+      "close": "Cerrar",
+      "footnote": "✨ Vuelve cada día: el regalo mágico trae una pista nueva.",
+      "contactPrefill": "¡Hola! He pillado el regalo mágico y quiero participar en el Sorteo de Navidad. Avísame cuando empiece, por favor."
+    }
   }
 }
