@@ -1,5 +1,5 @@
 // Preferencias del jugador (no confundir con los ajustes del panel admin, `settings`):
-// volumen y silencio de música y efectos, y tiempo base por nivel. Se guardan solo si hay consentimiento
+// volumen y silencio de música y efectos, tiempo base por nivel y el nivel más alto alcanzado (progreso). Se guardan solo si hay consentimiento
 // de cookies de preferencias (lo decide el wrapper con `store`); si no, duran lo que dure la partida.
 
 const clamp = (v, lo, hi, def) => (Number.isFinite(Number(v)) ? Math.min(hi, Math.max(lo, Number(v))) : def);
@@ -22,6 +22,8 @@ export const createPrefs = ({ store, music, sfx, defaultTime }) => {
     sfxMuted: Boolean(saved.sfxMuted),
     // null = usar el ajuste del admin.
     timeBase: saved.timeBase == null ? null : clamp(saved.timeBase, TIME_MIN, TIME_MAX, null),
+    // Nivel más alto al que se ha llegado (índice desde 0): el menú deja empezar en cualquiera hasta ese.
+    reached: Math.floor(clamp(saved.reached, 0, 999, 0)),
   };
 
   const apply = () => {

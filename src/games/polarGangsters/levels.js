@@ -139,7 +139,7 @@ const SEGMENTS = {
   } },
   pistons: { w: 12, d: 0.3, wt: 1, put: (put, c) => { put(8, c + 3, 'V'); put(8, c + 7, 'v'); put(8, c + 5, 'c'); put(8, c + 9, 'cc'); } },
   gapPiston: { w: 11, d: 0.6, wt: 1, gaps: [[3, 5]], put: (put, c) => { put(8, c + 4, 'V'); put(6, c + 4, 'c'); } },
-  watchtower: { w: 13, d: 0.4, wt: 2, put: (put, c) => { put(7, c + 2, '###'); put(6, c + 2, 'ccc'); put(8, c + 10, '#'); put(7, c + 10, '#'); put(6, c + 10, 'C'); } },
+  watchtower: { w: 13, d: 0.4, wt: 2, put: (put, c) => { put(7, c + 5, '###'); put(6, c + 5, 'ccc'); put(8, c + 10, '#'); put(7, c + 10, '#'); put(6, c + 10, 'C'); } },
   gauntlet: { w: 14, d: 0.5, wt: 1, put: (put, c) => { put(8, c + 3, 'V'); put(8, c + 6, 'cc'); put(8, c + 8, 'S'); put(7, c + 7, 'ccc'); put(8, c + 12, 'C'); } },
   // Especiales: se insertan a propósito (una vez por nivel como mucho).
   keyStairs: { w: 16, put: (put, c) => { put(7, c + 3, '###'); put(5, c + 7, '###'); put(3, c + 11, '###'); put(2, c + 12, 'K'); put(6, c + 3, 'cc'); put(4, c + 7, 'cc'); } },

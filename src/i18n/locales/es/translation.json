@@ -1349,7 +1349,9 @@
       "creditsArt": "Personajes y arte",
       "creditsSound": "Música y efectos",
       "creditsSynth": "Sintetizados en directo en tu navegador",
-      "creditsThanks": "Hecho con cariño en la nieve. ¡Gracias por jugar!"
+      "creditsThanks": "Hecho con cariño en la nieve. ¡Gracias por jugar!",
+      "retryLevel": "Reintentar nivel {{n}}",
+      "menu": "Menú"
     },
     "scoutBoy": {
       "play": "Jugar",

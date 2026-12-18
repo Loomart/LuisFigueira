@@ -13,6 +13,10 @@ const JUMP_MIN = 0.55; // un toque rápido salta con esta fracción de la veloci
 // Altura visual de pingüino y osos. Debe ser < TILE (40): las plataformas más bajas
 // dejan solo 1 fila libre sobre el suelo y, si no caben, se quedan atascados.
 const CHAR_H = 38;
+// Los osos patrullan como mucho estas columnas a cada lado de su sitio (antes cruzaban el nivel entero).
+const BEAR_RANGE = 5;
+const HAZARD_CHARS = 'SWVvHhC';
+const CHECKPOINT_EVERY = 45; // columnas entre banderas de control (los niveles cortos no llevan)
 const fit = (obj, h) => obj.setScale(h / obj.height);
 const formatTime = (ms) => {
   const t = Math.floor(ms / 1000);
@@ -38,6 +42,9 @@ export default class Level extends Phaser.Scene {
     this.chestSpot = null;
     this.bossGraceUntil = 0;
     this.coins = this.d.coins;
+    // Progreso: el menú deja empezar en cualquier nivel ya alcanzado (no en modo dev, que salta a cualquiera).
+    const prefs = this.registry.get('prefs');
+    if (!this.registry.get('dev') && this.d.level > prefs.get('reached')) prefs.set('reached', this.d.level);
     // Cuenta atrás por nivel (ms): tiempo base del jugador (o del admin) × `timeScale` del nivel (largos y jefe > 1).
     this.remaining = this.registry.get('prefs').timeBase() * 1000 * (cfg.timeScale || 1);
     this.shownSecs = -1;
@@ -119,7 +126,9 @@ export default class Level extends Phaser.Scene {
       if (!e.repeat) this.jumpAt = this.time.now;
     });
     this.input.keyboard.on('keyup', (e) => this.jumpKeys.delete(e.code));
-    this.game.events.on('blur', () => this.jumpKeys.clear()); // evita teclas "pegadas" al cambiar de ventana
+    const onBlur = () => this.jumpKeys.clear(); // evita teclas "pegadas" al cambiar de ventana
+    this.game.events.on('blur', onBlur);
+    this.events.once('shutdown', () => this.game.events.off('blur', onBlur)); // si no, se acumula uno por nivel
     this.input.on('pointerdown', (p) => {
       const b = this.touchBtns?.find((btn) => btn.flag === 'jump');
       if (b && Math.hypot(p.x - b.x, p.y - b.y) < b.r * 1.35) this.jumpAt = this.time.now;
@@ -152,7 +161,7 @@ export default class Level extends Phaser.Scene {
         const bottom = (r + 1) * TILE;
         const y = r * TILE + TILE / 2;
         switch (ch) {
-          case '#': this.ground.create(x, y, 'tile').setTint(this.bg.ground); break;
+          case '#': this.add.image(x, y, 'tile').setTint(this.bg.ground); break; // solo dibujo: la colisión va en buildSolids
           case 'P': this.spawn = { x, y: bottom - 26 }; break;
           case 'c': {
             const s = fit(this.coinsGrp.create(x, y, 'coin1'), 22).refreshBody();
@@ -172,11 +181,79 @@ export default class Level extends Phaser.Scene {
             break;
           case 'Z': this.addBoss(x, bottom); break;
           case 'S': case 'W': case 'V': case 'v': case 'H': case 'h': this.addSaw(x, bottom - 18, ch); break;
-          case 'B': this.addBear(x, bottom - 26); break;
+          case 'B': this.addBear(x, bottom - 26, c, r); break;
           case 'C': this.addCannon(x, bottom - 21); break;
           default: break;
         }
       });
+    });
+    this.buildSolids();
+    this.buildCheckpoints();
+  }
+
+  /**
+   * Banderas de control cada ~CHECKPOINT_EVERY columnas: al caer al vacío se reaparece en la última que se pasó, no
+   * al principio del nivel. Se colocan solas en el primer tramo llano y despejado (3 columnas de suelo, sin bloques
+   * encima, sin sierras ni cañones a 3 columnas y fuera de la patrulla de los osos).
+   */
+  buildCheckpoints() {
+    this.checkpoints = [];
+    if (this.bossLevel) return;
+    const cols = this.rows[0].length;
+    const R = GROUND_ROW - 1;
+    const clear = (c) => [-1, 0, 1].every((k) => this.solid(c + k, GROUND_ROW) && [R, R - 1, R - 2, R - 3].every((r) => !this.solid(c + k, r)))
+      && [-3, -2, -1, 0, 1, 2, 3].every((k) => !`${HAZARD_CHARS}KX`.includes(this.rows[R][c + k] || ' '))
+      && !this.rows[R].slice(Math.max(0, c - BEAR_RANGE - 1), c + BEAR_RANGE + 2).includes('B'); // fuera de la patrulla de los osos
+    for (let target = CHECKPOINT_EVERY; target < cols - 25; target += CHECKPOINT_EVERY) {
+      const c = [0, 1, -1, 2, -2, 3, -3, 4, -4, 5, -5, 6, -6, 7, -7, 8, -8].map((k) => target + k).find(clear);
+      if (c === undefined) continue;
+      const x = c * TILE + TILE / 2;
+      const flag = this.add.image(x - 8, GROUND_ROW * TILE, 'flagOff').setOrigin(0.25, 1).setDepth(2);
+      this.checkpoints.push({ x, flag });
+    }
+  }
+
+  /** Activa las banderas que el jugador ya ha pasado (también si pasa saltando o por una plataforma de arriba). */
+  updateCheckpoints() {
+    const p = this.player;
+    this.checkpoints.forEach((cp) => {
+      if (cp.on || p.x < cp.x - 10) return;
+      cp.on = true;
+      cp.flag.setTexture('flagOn');
+      this.spawn = { x: cp.x, y: GROUND_ROW * TILE - 26 };
+      this.sfx('checkpoint');
+      if (!this.reduced) this.tweens.add({ targets: cp.flag, scaleY: { from: 1.35, to: 1 }, duration: 320, ease: 'Back.easeOut' });
+    });
+  }
+
+  /**
+   * Colisión del terreno: un cuerpo estático por RECTÁNGULO de bloques, no uno por bloque. Con un cuerpo por bloque,
+   * al saltar empujando contra una pared de 2 o más bloques la cabeza chocaba con la junta entre dos bloques de la
+   * pared y el salto se cortaba a los 9 px. Se unen primero los bloques de cada columna y luego las columnas vecinas
+   * con el mismo tramo vertical, así ninguna pared tiene juntas horizontales.
+   */
+  buildSolids() {
+    const cols = this.rows[0].length;
+    const rects = [];
+    let open = []; // rectángulos que llegan hasta la columna anterior
+    for (let c = 0; c < cols; c += 1) {
+      const next = [];
+      let r = 0;
+      while (r < ROWS) {
+        if (!this.solid(c, r)) { r += 1; continue; }
+        const r0 = r;
+        while (r < ROWS && this.solid(c, r)) r += 1;
+        const same = open.find((o) => o.r0 === r0 && o.r1 === r);
+        if (same) { same.c1 = c + 1; next.push(same); } else { const o = { c0: c, c1: c + 1, r0, r1: r }; rects.push(o); next.push(o); }
+      }
+      open = next;
+    }
+    rects.forEach(({ c0, c1, r0, r1 }) => {
+      const w = (c1 - c0) * TILE;
+      const h = (r1 - r0) * TILE;
+      const zone = this.add.zone(c0 * TILE + w / 2, r0 * TILE + h / 2, w, h);
+      this.physics.add.existing(zone, true);
+      this.ground.add(zone);
     });
   }
 
@@ -199,14 +276,25 @@ export default class Level extends Phaser.Scene {
     }
   }
 
-  addBear(x, y) {
+  addBear(x, y, c, r) {
     const key = ['b1', 'b2', 'b3', 'b4', 'b5', 'b6'][Math.floor(Math.random() * 6)];
     const bear = this.enemies.create(x, y, key);
     fit(bear, CHAR_H);
     bear.body.setSize(bear.width * 0.6, bear.height * 0.85);
     bear.body.setOffset(bear.width * 0.2, bear.height * 0.12);
-    bear.dir = -1;
-    bear.setVelocityX(-this.enemySpeed);
+    // Zona de patrulla: hasta BEAR_RANGE columnas a cada lado, sin meterse bajo techos bajos (túneles donde no se le
+    // puede pisar) ni atravesar sierras y cañones.
+    const sawNear = (k) => HAZARD_CHARS.includes(this.rows[r][k] || ' ') || this.rows[r][k - 1] === 'W' || this.rows[r][k - 2] === 'W';
+    const free = (k) => k >= 0 && k < this.rows[0].length && !this.solid(k, r) && this.solid(k, r + 1) && !this.solid(k, r - 1) && !sawNear(k);
+    let a = c;
+    let b = c;
+    while (c - a < BEAR_RANGE && free(a - 1)) a -= 1;
+    while (b - c < BEAR_RANGE && free(b + 1)) b += 1;
+    const half = bear.displayWidth * 0.3;
+    bear.minX = a * TILE + half;
+    bear.maxX = (b + 1) * TILE - half;
+    bear.dir = b > a ? -1 : 0; // sin sitio para andar, se queda quieto
+    bear.setVelocityX(bear.dir * this.enemySpeed);
     this.bears.push(bear);
   }
 
@@ -420,6 +508,9 @@ export default class Level extends Phaser.Scene {
     if (this.finished || !this.player || !cannon.active) return;
     const dx = cannon.x - this.player.x;
     if (dx < -20 || dx > 520) return;
+    // No dispara si el jugador está bajo un techo bajo (túnel de 1 bloque): ahí no se puede saltar la bola.
+    const pb = this.player.body;
+    if (this.solid(Math.floor(pb.center.x / TILE), Math.floor(pb.top / TILE) - 1)) return;
     this.sfx('cannon');
     this.boom(cannon.x - 24, cannon.y - 2, 30); // fogonazo
     if (!this.reduced) this.tweens.add({ targets: cannon, x: cannon.x + 5, duration: 70, yoyo: true }); // retroceso
@@ -683,6 +774,7 @@ export default class Level extends Phaser.Scene {
     chest.setTexture('chestOpen');
     fit(chest, 62);
     this.player.setVelocityX(0);
+    this.bears.forEach((b) => b.active && b.setVelocityX(0)); // el bucle ya no los gira: que no se caigan por un borde
     for (let i = 0; i < 8; i += 1) {
       const c = this.add.image(chest.x, chest.y - 10, 'coin1').setDepth(40);
       fit(c, 18);
@@ -723,7 +815,7 @@ export default class Level extends Phaser.Scene {
     this.sfx('lose');
     this.rig.setTint(0xff6666);
     this.player.setVelocity(0, reason === 'time' ? 0 : -200);
-    this.time.delayedCall(700, () => this.scene.start('End', { win: false, reason, hero: this.d.hero, coins: this.coins }));
+    this.time.delayedCall(700, () => this.scene.start('End', { win: false, reason, hero: this.d.hero, coins: this.coins, level: this.d.level }));
   }
 
   hurt(dir = 0, force = false) {
@@ -823,6 +915,8 @@ export default class Level extends Phaser.Scene {
       else if (!held) { p.setVelocityY(-minV); this.jumpCuttable = false; }
     }
 
+    this.updateCheckpoints();
+
     // Escudo pegado al pingüino
     this.shieldFx.setVisible(this.shield).setPosition(p.x, p.y);
 
@@ -836,11 +930,13 @@ export default class Level extends Phaser.Scene {
       if (!b.active) return;
       const ahead = Math.floor((b.x + b.dir * (b.displayWidth / 2 + 4)) / TILE);
       const below = Math.floor((b.body.bottom + 4) / TILE);
-      if (b.body.blocked.left || b.body.blocked.right || (b.body.blocked.down && !this.solid(ahead, below))) {
+      const wall = (b.dir < 0 && b.body.blocked.left) || (b.dir > 0 && b.body.blocked.right);
+      const leash = (b.dir < 0 && b.x <= b.minX) || (b.dir > 0 && b.x >= b.maxX);
+      if (wall || leash || (b.dir && b.body.blocked.down && !this.solid(ahead, below))) {
         b.dir *= -1;
       }
       b.setVelocityX(b.dir * this.enemySpeed);
-      b.setFlipX(b.dir > 0);
+      if (b.dir) b.setFlipX(b.dir > 0);
       b.setAngle(Math.sin(time * 0.012 + b.x * 0.05) * 5); // bamboleo (el cuerpo físico no rota)
     });
   }

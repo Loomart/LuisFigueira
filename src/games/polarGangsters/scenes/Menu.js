@@ -51,6 +51,11 @@ export default class Menu extends Phaser.Scene {
 
     const dev = this.registry.get('dev');
     if (dev) this.buildDev(dev);
+    // Progreso guardado: se puede empezar en cualquier nivel ya alcanzado (por defecto, el último).
+    const reached = Math.min(LEVELS.length - 1, prefs.get('reached'));
+    this.startLevel = reached;
+    const picker = !dev && reached > 0;
+    if (picker) this.buildLevelPicker(tx, reached);
 
     const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 
@@ -96,7 +101,7 @@ export default class Menu extends Phaser.Scene {
         this.registry.get('sfx').play('select');
         const start = () => {
           this.scene.stop('Level'); // descarta la partida en pausa, si la había
-          this.scene.start('Level', { level: dev ? dev.level : 0, hero: key, coins: 0, lives: settings.lives });
+          this.scene.start('Level', { level: dev ? dev.level : this.startLevel, hero: key, coins: 0, lives: settings.lives });
         };
         if (reduced) { start(); return; }
         this.tweens.killTweensOf(img);
@@ -105,23 +110,44 @@ export default class Menu extends Phaser.Scene {
       });
     });
 
-    if (this.resuming) this.buildResume(tx, music, dev);
+    if (this.resuming) this.buildResume(tx, music, dev, picker);
 
     if (!dev && !this.resuming) { // en modo dev el hueco lo ocupa el selector de nivel; con «Continuar» también
-      this.add.text(W / 2, H - 28, tx.controls, {
-        ...FONT, fontSize: '14px', color: '#e8fff4', align: 'center', wordWrap: { width: W - 60 },
+      this.add.text(W / 2, picker ? H - 20 : H - 28, tx.controls, {
+        ...FONT, fontSize: picker ? '12px' : '14px', color: '#fff', stroke: '#0d3b56', strokeThickness: 3, align: 'center', wordWrap: { width: W - 60 },
       }).setOrigin(0.5);
     }
   }
 
+  /** «◀ Nivel 12 ▶»: nivel en el que empieza la partida, de 1 al más alto alcanzado (`prefs.reached`). */
+  buildLevelPicker(tx, reached) {
+    const { width: W } = this.scale;
+    const y = 387;
+    this.add.rectangle(W / 2, y, 250, 28, 0x17304a, 0.85).setStrokeStyle(2, 0xe8fff4, 0.6);
+    const label = this.add.text(W / 2, y, '', { ...FONT, fontSize: '16px', color: '#fff' }).setOrigin(0.5);
+    const arrows = [-1, 1].map((d) => {
+      const hit = this.add.circle(W / 2 + d * 104, y, 18, 0xffffff, 0.001).setInteractive({ useHandCursor: true });
+      const t = this.add.text(W / 2 + d * 104, y, d < 0 ? '◀' : '▶', { ...FONT, fontSize: '18px', color: '#ffd84a' }).setOrigin(0.5);
+      hit.on('pointerup', () => { this.startLevel = Math.min(reached, Math.max(0, this.startLevel + d)); paint(); });
+      return { d, t };
+    });
+    const paint = () => {
+      const boss = LEVELS[this.startLevel].boss;
+      label.setText(`${boss ? '★ ' : ''}${tx.level.replace('{{n}}', this.startLevel + 1)}`).setColor(boss ? '#ffd84a' : '#fff');
+      arrows.forEach(({ d, t }) => t.setAlpha((d < 0 ? this.startLevel > 0 : this.startLevel < reached) ? 1 : 0.3));
+    };
+    paint();
+  }
+
   /** Botón «Continuar»: cierra el menú y reanuda la partida en pausa justo donde estaba. */
-  buildResume(tx, music, dev) {
+  buildResume(tx, music, dev, picker) {
     const { width: W, height: H } = this.scale;
-    const y = dev ? H - 16 : H - 30;
-    const h = dev ? 26 : 36;
+    const small = dev || picker; // abajo hay menos sitio: selector dev o selector de nivel
+    const y = small ? H - 18 : H - 30;
+    const h = small ? 26 : 36;
     const cx = dev ? W - 140 : W / 2; // en modo dev el selector ocupa la izquierda
     const btn = this.add.rectangle(cx, y, 260, h, 0x2e9d5a).setStrokeStyle(3, 0xffffff).setInteractive({ useHandCursor: true });
-    this.add.text(cx, y, `▶  ${tx.resume}`, { ...FONT, fontSize: dev ? '16px' : '20px', color: '#fff' }).setOrigin(0.5);
+    this.add.text(cx, y, `▶  ${tx.resume}`, { ...FONT, fontSize: small ? '16px' : '20px', color: '#fff' }).setOrigin(0.5);
     btn.on('pointerover', () => btn.setFillStyle(0x38b86a));
     btn.on('pointerout', () => btn.setFillStyle(0x2e9d5a));
     const go = () => {

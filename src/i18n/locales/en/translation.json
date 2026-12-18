@@ -1343,7 +1343,9 @@
       "creditsArt": "Characters & art",
       "creditsSound": "Music & effects",
       "creditsSynth": "Synthesized live in your browser",
-      "creditsThanks": "Made with love in the snow. Thanks for playing!"
+      "creditsThanks": "Made with love in the snow. Thanks for playing!",
+      "retryLevel": "Retry level {{n}}",
+      "menu": "Menu"
     },
     "scoutBoy": {
       "play": "Play",

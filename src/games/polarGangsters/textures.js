@@ -44,6 +44,19 @@ export const makeTextures = (scene, tile, viewW, viewH) => {
     ctx.beginPath(); ctx.moveTo(32, 34); ctx.lineTo(32, 22); ctx.moveTo(32, 34); ctx.lineTo(41, 39); ctx.stroke();
   });
 
+  // Bandera de punto de control: gris hasta que se pasa por ella, verde después.
+  [['flagOff', '#9fb4c4', '#6f8798'], ['flagOn', '#3ddc84', '#1f9d57']].forEach(([key, fill, shade]) => {
+    canvasTexture(scene, key, 40, 64, (ctx) => {
+      ctx.fillStyle = '#0b2f4b'; ctx.fillRect(7, 4, 6, 60); // mástil con borde
+      ctx.fillStyle = '#e8fff4'; ctx.fillRect(8.5, 5, 3, 58);
+      ctx.fillStyle = '#0b2f4b'; ctx.beginPath(); ctx.arc(10, 5, 5, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = '#ffd84a'; ctx.beginPath(); ctx.arc(10, 5, 3, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = '#0b2f4b'; ctx.beginPath(); ctx.moveTo(12, 8); ctx.lineTo(39, 19); ctx.lineTo(12, 31); ctx.fill();
+      ctx.fillStyle = fill; ctx.beginPath(); ctx.moveTo(13, 11); ctx.lineTo(35, 19); ctx.lineTo(13, 28); ctx.fill();
+      ctx.fillStyle = shade; ctx.beginPath(); ctx.moveTo(13, 21); ctx.lineTo(31, 20.5); ctx.lineTo(13, 28); ctx.fill();
+    });
+  });
+
   canvasTexture(scene, 'flake', 8, 8, (ctx) => {
     ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(4, 4, 3, 0, Math.PI * 2); ctx.fill();
   });
