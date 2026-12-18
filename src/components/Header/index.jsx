@@ -5,6 +5,9 @@ import './Header.css';
 import LanguageSelector from '../LanguageSelector';
 import ThemeToggle from '../ThemeToggle';
 import MusicControl from '../MusicControl';
+import AccountButton from '../Account/AccountButton';
+import useAccess from '../../hooks/useAccess';
+import '../Account/Account.css';
 
 /**
  * Header Component
@@ -15,10 +18,14 @@ import MusicControl from '../MusicControl';
  * - Background music (play/pause, volume)
  * - Theme toggle (Dark/Light)
  * - Language selector
+ * - Account: "Sign in" / account dialog. Games and Crypto need an account and
+ *   show a lock while signed out (they stay visible so a grown-up finds them).
  */
 const Header = () => {
   const { t } = useTranslation();
-  
+  const locked = useAccess() === 'locked';
+  const lock = locked && <span className="nav-lock" role="img" aria-label={t('account.locked')}>🔒</span>;
+
   // State for mobile menu visibility
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -55,8 +62,9 @@ const Header = () => {
               <li><NavLink to="/cv" onClick={handleClose}>{t('cv.title')}</NavLink></li>
               <li><NavLink to="/certificaciones" onClick={handleClose}>{t('certifications.title')}</NavLink></li>
               <li><NavLink to="/contacto" onClick={handleClose}>{t('contact.title')}</NavLink></li>
-              <li><NavLink to="/games" onClick={handleClose}>{t('games.title')}</NavLink></li>
-              <li><NavLink to="/crypto" onClick={handleClose}>{t('crypto.title')}</NavLink></li>
+              <li><NavLink to="/games" onClick={handleClose}>{t('games.title')}{lock}</NavLink></li>
+              <li><NavLink to="/crypto" onClick={handleClose}>{t('crypto.title')}{lock}</NavLink></li>
+              <li className="nav-account-item"><AccountButton variant="menu" onOpen={handleClose} /></li>
             </ul>
           </nav>
         </div>
@@ -66,6 +74,7 @@ const Header = () => {
           <MusicControl />
           <ThemeToggle />
           <LanguageSelector />
+          <AccountButton />
           <button className="burger" onClick={toggleMenu} aria-label={t('nav.menu')} aria-expanded={menuOpen}>
             ☰
           </button>

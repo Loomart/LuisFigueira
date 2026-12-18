@@ -1616,6 +1616,24 @@
       "myPlace": "Your place: #{{rank}} with {{score}}.",
       "notYet": "Play this game to get into the rankings!",
       "join": "Want to be in the rankings? Ask a grown-up to sign in."
+    },
+    "locked": {
+      "text": "Free games to learn, discover and have fun, with one mode for little ones and another for older players. A grown-up signs in once on this device and chooses who is playing.",
+      "button": "Sign in to play"
+    },
+    "profile": {
+      "title": "Who is playing?",
+      "intro": "Choose which games this device shows. You can change it at any time; switching to Older needs a grown-up.",
+      "button": "Mode",
+      "gateIntro": "To switch to Older mode, a grown-up answers:",
+      "kid": {
+        "name": "Little ones",
+        "help": "Numbers, letters, colours and games to discover the world"
+      },
+      "adult": {
+        "name": "Older",
+        "help": "Puzzles, adventures and arcade games"
+      }
     }
   },
   "projects": {
@@ -1954,6 +1972,10 @@
       "down": "{{pct}} down",
       "title": "Estimated chance it is higher in 24h: {{up}}",
       "note": "Trend: direction over the last 24 hours compared with its normal swings. 24h odds: estimated chance the price is higher (or lower) in 24 hours if it kept behaving as it did over the last 7 days. It is a statistic about the past, not a forecast or investment advice."
+    },
+    "locked": {
+      "text": "Live prices for the top 20 cryptocurrencies, history charts, news and trend statistics. Sign in to see it.",
+      "button": "Sign in to see Crypto"
     }
   },
   "privacy": {
@@ -1976,9 +1998,9 @@
         ]
       },
       {
-        "title": "Player accounts (optional)",
+        "title": "Accounts",
         "paragraphs": [
-          "The games work without an account. An account only lets a child's scores be saved and shown in the rankings, and it must be created by a parent or guardian.",
+          "A grown-up must sign in to use the games and the Crypto page. Inside the games, creating a player is optional: it only lets a child's scores be saved and shown in the rankings, and it must be done by a parent or guardian.",
           "When a grown-up signs in, we store their email address or the account ID of the service they choose (Google, Apple, Microsoft and others). That service may also share the name and profile picture of the grown-up's account; we never show or use them.",
           "For the child we store only a nickname made from fixed words (an animal, a word and a number, with nothing typed by hand), the best score in each ranked game, and the date the grown-up gave consent. We do not collect the child's real name, age, photo, location or contact details."
         ]
@@ -1992,13 +2014,13 @@
       {
         "title": "Children",
         "paragraphs": [
-          "The games are made for young children. Signing in, creating a player and deleting the account are behind a question meant for grown-ups, and a parent or guardian must agree before any score is saved. Children should not use the contact form; please ask a grown-up to write instead."
+          "The games are made for young children. A grown-up signs in and chooses Little ones or Older mode; switching to Older, signing in, creating a player and deleting the account are behind a question meant for grown-ups, and a parent or guardian must agree before any score is saved. Children should not use the contact form; please ask a grown-up to write instead."
         ]
       },
       {
         "title": "Saved on your device",
         "paragraphs": [
-          "With your consent to preference cookies, the site saves settings on your device, such as theme, language, music, voice, game progress and play-time limits. Without consent they are kept only while the page is open. If you sign in, the sign-in session is also saved on the device so you stay signed in. None of this is used to track you."
+          "With your consent to preference cookies, the site saves settings on your device, such as theme, language, music, voice, game progress, the game mode (Little ones or Older) and play-time limits. Without consent they are kept only while the page is open. If you sign in, the sign-in session is also saved on the device so you stay signed in. None of this is used to track you."
         ]
       },
       {
@@ -2026,5 +2048,17 @@
         ]
       }
     ]
+  },
+  "account": {
+    "signIn": "Sign in",
+    "title": "Your account",
+    "signedInAs": "You are signed in as",
+    "help": "This account opens the games and Crypto. Players for the rankings are created on the games page.",
+    "signOut": "Sign out",
+    "signInIntro": "Sign in to open the games and the Crypto page. It's free, and we only store your email address or the ID of the service you choose.",
+    "gateIntro": "Signing in is for grown-ups. First, answer this question:",
+    "locked": "Requires signing in",
+    "lockedNote": "The professional pages (about me, portfolio, CV, certifications and contact) are open to everyone.",
+    "loading": "Loading…"
   }
 }

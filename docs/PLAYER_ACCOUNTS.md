@@ -22,6 +22,9 @@ Supabase → Authentication → URL Configuration:
 - **Site URL**: `https://luis-figueira.net`
 - **Redirect URLs**: add `https://luis-figueira.net/games**` and, for testing,
   `http://localhost:5173/games**` (plus your Vercel URL if you use it).
+  The header's **Sign in** button (any page) comes back to the page it was pressed on,
+  so also add `https://luis-figueira.net/crypto**` (and the localhost one). A page that
+  is not listed falls back to the Site URL, which the app moves to `/games`.
 
 Every provider below asks for a **callback / redirect URI**. It is always:
 
