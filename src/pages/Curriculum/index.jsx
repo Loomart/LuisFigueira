@@ -2,11 +2,13 @@ import React from 'react';
 import { useTranslation } from 'react-i18next';
 import './Curriculum.css';
 import useReveal from '../../hooks/useReveal';
+import useDocumentTitle from '../../hooks/useDocumentTitle';
 
 const asArray = (v) => (Array.isArray(v) ? v : []);
 
 const Curriculum = () => {
   const { t } = useTranslation();
+  useDocumentTitle(t('cv.title'));
   const rootRef = useReveal();
 
   const experience = asArray(t('cv.items', { returnObjects: true }));

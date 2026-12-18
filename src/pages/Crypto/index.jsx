@@ -7,6 +7,7 @@ import NewsPanel from './NewsPanel';
 import CoinTable from './CoinTable';
 import { fmtCompact, fmtCompactMoney, fmtDateTime, fmtPct, fmtPrice, timeAgo } from './format';
 import './Crypto.css';
+import useDocumentTitle from '../../hooks/useDocumentTitle';
 
 const MARKETS_REFRESH_MS = 60_000;
 const CURRENCIES = ['usd', 'eur'];
@@ -31,6 +32,7 @@ function Change({ v, locale }) {
  */
 export default function Crypto() {
   const { t, i18n } = useTranslation();
+  useDocumentTitle(t('crypto.title'));
   const locale = i18n.resolvedLanguage || i18n.language || 'en';
   const [params, setParams] = useSearchParams();
   const selectedId = params.get('coin') || 'bitcoin';

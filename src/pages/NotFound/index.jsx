@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import './NotFound.css';
+import useDocumentTitle from '../../hooks/useDocumentTitle';
 
 /**
  * NotFound
@@ -10,6 +11,7 @@ import './NotFound.css';
  */
 const NotFound = () => {
   const { t } = useTranslation();
+  useDocumentTitle(t('notFound.title'));
 
   return (
     <section className="page not-found">

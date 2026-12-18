@@ -2,9 +2,11 @@ import React, { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import './Certifications.css';
 import { certifications } from '../../data/certifications';
+import useDocumentTitle from '../../hooks/useDocumentTitle';
 
 const CertificationsGallery = () => {
   const { t } = useTranslation();
+  useDocumentTitle(t('certifications.title'));
   const [modalImg, setModalImg] = useState(null);
   const [modalAlt, setModalAlt] = useState('');
 

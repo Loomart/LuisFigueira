@@ -14,6 +14,7 @@ import usePlayTime from '../../hooks/usePlayTime';
 import { ANIMALS, formatNickname } from '../../data/playerNames';
 import { playTime } from '../../lib/playTime';
 import GameCover from './GameCover';
+import useDocumentTitle from '../../hooks/useDocumentTitle';
 import './Games.css';
 
 const sections = gameCategories
@@ -45,6 +46,7 @@ const writeOpenSections = (ids) => {
 
 const Games = () => {
   const { t } = useTranslation();
+  useDocumentTitle(t('games.title'));
   const [selectedId, setSelectedId] = useState(null);
   const { consent } = useConsent() || { consent: { preferences: false } };
   const canPersist = Boolean(consent?.preferences);

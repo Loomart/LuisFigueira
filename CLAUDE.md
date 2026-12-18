@@ -5,7 +5,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## Commands
 
 - `npm run dev`: Vite dev server (port 5173).
-- `npm run build`: Production build to `dist/`; also copies `dist/index.html` to `dist/404.html` (SPA fallback for GitHub Pages).
+- `npm run build`: Production build to `dist/`, then `scripts/build/spa-pages.mjs` writes `dist/<route>.html` for each public route (so GitHub Pages answers deep links with 200, each with its own canonical) and `dist/404.html` as the SPA fallback. Keep its `ROUTES`, `public/sitemap.xml` and `src/App.jsx` in step.
 - `npm run preview`: Preview the production build.
 - `npm run lint`: ESLint.
 - `npm run verify:traffic-jam`: re-solves the 40 Traffic Jam levels (BFS) and checks they are solvable, their stored minimum is right and difficulty never drops.

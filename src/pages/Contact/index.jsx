@@ -4,9 +4,11 @@ import './Contact.css';
 import Notification from '../../components/Notification';
 import useContactForm from '../../hooks/useContactForm';
 import { supabaseConfigured } from '../../lib/supabase';
+import useDocumentTitle from '../../hooks/useDocumentTitle';
 
 const Contact = () => {
     const { t } = useTranslation();
+    useDocumentTitle(t('contact.title'));
     const { 
         formData, 
         notification, 
