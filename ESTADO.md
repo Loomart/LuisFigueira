@@ -2,7 +2,7 @@
 
 Foto del estado actual de la web (rama `main`) para que los agentes no tengan que comprobarlo todo al empezar cada tarea. **Léelo antes de verificar nada**: si lo que necesitas está aquí, fíate de ello y no vuelvas a lanzar las comprobaciones.
 
-**Última actualización:** 2026-12-18, tras los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad), #52/#56 (voces de Azure) y el de los niveles nuevos de Atasco.
+**Última actualización:** 2026-12-18, tras los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad), #52/#56 (voces de Azure), el de los niveles nuevos de Atasco y el del juego «Cada cosa a su sitio».
 
 ## Cómo mantenerlo
 
@@ -61,6 +61,7 @@ Perfil: **P** = Peques (`kid`), **M** = Mayores (`adult`).
 | | `sudoku` | P+M | 124 niveles en 4 pestañas |
 | Descubrir | `animalSounds` | P | |
 | | `schoolThings` | P | |
+| | `connectPaths` | P | Cada cosa a su sitio: arrastrar por el camino (19 parejas); si se sale, vuelve a empezar |
 | | `chores` | P | |
 | | `positions` | P | |
 | | `oddOneOut` | P | |
@@ -79,7 +80,7 @@ Perfil: **P** = Peques (`kid`), **M** = Mayores (`adult`).
 
 ## Voces
 
-Audios grabados en `public/voice/<idioma>/<female|male>/` (2026-12-18): en 1701, es 1682, fr 1707, pt 1694 por voz. Lo que no tiene audio se dice con `speechSynthesis`. es y pt se graban con Azure Speech (`es-ES-IreneNeural`/`ArnauNeural`, `pt-PT-FernandaNeural`/`DuarteNeural`; hace falta `AZURE_SPEECH_KEY` y `AZURE_SPEECH_REGION`); en y fr, con Kokoro/Piper. Mientras no se regeneren, los audios de es y pt siguen siendo los de Kokoro y el próximo `voice:missing` los rehará enteros.
+Audios grabados en `public/voice/<idioma>/<female|male>/` (2026-12-18): en 1701, es 1682, fr 1707, pt 1694 por voz. Lo que no tiene audio se dice con `speechSynthesis`. Las frases de «Cada cosa a su sitio» (`connectPaths`) están en el inventario pero aún sin grabar en ningún idioma: falta `npm run voice:missing`. es y pt se graban con Azure Speech (`es-ES-IreneNeural`/`ArnauNeural`, `pt-PT-FernandaNeural`/`DuarteNeural`; hace falta `AZURE_SPEECH_KEY` y `AZURE_SPEECH_REGION`); en y fr, con Kokoro/Piper. Mientras no se regeneren, los audios de es y pt siguen siendo los de Kokoro y el próximo `voice:missing` los rehará enteros.
 
 ## Trabajo en curso
 
@@ -99,3 +100,4 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 - 2026-12-18: PR #58 (pino de Navidad de fondo con adornos, luces y regalos).
 - 2026-12-18: PR #52 fusionado (motor Azure Speech) y voces de es y pt fijadas en Azure (Irene, Arnau, Fernanda, Duarte).
 - 2026-12-18: Atasco con 40 niveles nuevos: sin casi repetidos y sin el salto de 5 a 13 vehículos del nivel 11; `verify:traffic-jam` lo comprueba.
+- 2026-12-18: juego nuevo «Cada cosa a su sitio» (`connectPaths`, Peques, Descubrir): 19 parejas, caminos que se curvan más en cada ronda; frases en el inventario, audios pendientes.

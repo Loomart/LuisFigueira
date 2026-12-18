@@ -355,6 +355,10 @@
         "title": "School Things",
         "description": "Listen to the name and tap the thing from school."
       },
+      "connectPaths": {
+        "title": "Everything in Its Place",
+        "description": "Drag each thing along its path to what it goes with. Don't leave the path!"
+      },
       "oddOneOut": {
         "title": "Odd One Out",
         "description": "One of the pictures doesn't belong. Can you find it?"
@@ -758,6 +762,79 @@
         "abacus": "We count with it.",
         "bell": "It rings at break time.",
         "globe": "It shows the whole world."
+      }
+    },
+    "connectPaths": {
+      "prompt": "Take {{item}} to the right place!",
+      "correct": "Well done! {{why}}",
+      "wrongPlace": "Oops, not {{place}}! Try another path.",
+      "offPath": "Oops! You left the path. Start again.",
+      "wellDone": "Well done! Everything is in its place.",
+      "progress": "Round {{round}} of {{total}}",
+      "playAgain": "Play again",
+      "listen": "Listen again",
+      "boardLabel": "Drag {{item}} along the path to the right place without leaving it.",
+      "items": {
+        "toys": "the toys",
+        "fruit": "the fruit",
+        "wheel": "the wheel",
+        "helmet": "the helmet",
+        "teeth": "the teeth",
+        "backpack": "the backpack",
+        "sock": "the sock",
+        "bone": "the bone",
+        "letter": "the letter",
+        "key": "the key",
+        "carrot": "the carrot",
+        "glasses": "the glasses",
+        "fish": "the fish",
+        "bee": "the bee",
+        "soap": "the soap",
+        "bottle": "the baby bottle",
+        "umbrella": "the umbrella",
+        "ball": "the ball",
+        "egg": "the egg"
+      },
+      "places": {
+        "box": "the box",
+        "fruitBowl": "the fruit bowl",
+        "bike": "the bike",
+        "mouth": "the mouth",
+        "school": "the school",
+        "foot": "the foot",
+        "dog": "the dog",
+        "mailbox": "the mailbox",
+        "door": "the door",
+        "rabbit": "the rabbit",
+        "eyes": "the eyes",
+        "water": "the water",
+        "flower": "the flower",
+        "hands": "the hands",
+        "baby": "the baby",
+        "rain": "the rain",
+        "goal": "the goal",
+        "hen": "the hen"
+      },
+      "why": {
+        "toys": "We put the toys away in the box.",
+        "fruit": "Fruit goes in the fruit bowl.",
+        "wheel": "A bike has wheels.",
+        "helmet": "We wear a helmet to ride a bike.",
+        "teeth": "Our teeth are in our mouth.",
+        "backpack": "We take the backpack to school.",
+        "sock": "The sock goes on the foot.",
+        "bone": "Dogs love bones.",
+        "letter": "We post the letter in the mailbox.",
+        "key": "We open the door with the key.",
+        "carrot": "Rabbits eat carrots.",
+        "glasses": "Glasses help our eyes see.",
+        "fish": "Fish live in the water.",
+        "bee": "The bee flies from flower to flower.",
+        "soap": "We wash our hands with soap.",
+        "bottle": "The baby drinks from the bottle.",
+        "umbrella": "We open the umbrella when it rains.",
+        "ball": "We kick the ball into the goal!",
+        "egg": "The hen lays eggs."
       }
     },
     "oddOneOut": {
@@ -1911,6 +1988,12 @@
           "rounds": "Rounds per game",
           "options": "Answer options",
           "itemCount": "School things in play (backpack, pencil, book, scissors, crayon, ruler, paintbrush, notebook, school bus, abacus, bell, globe)"
+        },
+        "connectPaths": {
+          "rounds": "Rounds per game",
+          "options": "Paths per round (places to choose from)",
+          "curves": "Path curves in the last round (the first is straight)",
+          "pathWidth": "Room before leaving the path (more = easier)"
         },
         "oddOneOut": {
           "rounds": "Rounds per game",

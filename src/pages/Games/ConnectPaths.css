@@ -1,0 +1,75 @@
+.cp { display: flex; flex-direction: column; align-items: center; gap: 0.6rem; text-align: center; }
+.cp-stars { display: flex; gap: 0.35rem; font-size: 1.5rem; flex-wrap: wrap; justify-content: center; }
+.cp-stars span { filter: grayscale(1); opacity: 0.35; transition: all 0.3s ease; }
+.cp-stars span.on { filter: none; opacity: 1; transform: scale(1.15); }
+
+.cp-round-btn {
+  width: 4rem; height: 4rem; font-size: 2rem;
+  border-radius: 50%;
+  background: var(--card-bg);
+  border: 2px solid var(--border-color);
+  cursor: pointer;
+}
+.cp-round-btn:hover, .cp-round-btn:focus-visible { border-color: var(--primary-color); }
+.cp-trophy { font-size: 6rem; }
+
+/* Bocadillo con el nombre de la cosa; lo repite al tocarlo. */
+.cp-bubble {
+  display: flex; align-items: center; gap: 0.6rem;
+  padding: 0.6rem 1.2rem;
+  font: inherit; font-size: 1.4rem; font-weight: 700;
+  color: var(--text-color);
+  background: var(--card-bg);
+  border: 3px solid var(--primary-color);
+  border-radius: 24px;
+  box-shadow: 0 6px 14px var(--shadow-color);
+  cursor: pointer;
+}
+.cp-bubble-text { text-transform: uppercase; letter-spacing: 0.05em; }
+.cp-bubble:hover, .cp-bubble:focus-visible { transform: scale(1.04); }
+.cp-bubble-solved { animation: cp-pop 0.5s ease-out; }
+
+/* El tablero: sin desplazar la página mientras se arrastra. */
+.cp-board {
+  width: 100%;
+  max-width: 24rem;
+  max-height: 68vh;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  background: var(--card-bg);
+  border: 2px solid var(--border-color);
+  border-radius: 22px;
+}
+
+.cp-road-edge, .cp-road, .cp-road-dash, .cp-trail { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.cp-road-edge { stroke: rgba(0, 0, 0, 0.12); }
+.cp-road { opacity: 0.45; }
+.cp-road-dash { stroke: #fff; stroke-width: 3; stroke-dasharray: 2 12; opacity: 0.9; }
+.cp-road-off { opacity: 0.25; filter: grayscale(1); transition: opacity 0.3s; }
+.cp-trail { stroke: #22c55e; opacity: 0.85; }
+
+.cp-emoji { text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+.cp-hand { animation: cp-hint 1.4s ease-in-out infinite; }
+
+.cp-place { cursor: pointer; }
+.cp-place circle { fill: var(--card-bg); stroke-width: 5; }
+.cp-place-off { opacity: 0.45; }
+.cp-place-good circle { fill: rgba(46, 204, 113, 0.3); stroke: #2ecc71; }
+.cp-bowl { fill: #d97706; stroke: #92400e; stroke-width: 2; }
+
+.cp-item { cursor: grab; transition: transform 0.35s ease-out; }
+.cp-item circle { fill: var(--card-bg); stroke: var(--primary-color); stroke-width: 4; filter: drop-shadow(0 3px 4px rgba(0, 0, 0, 0.25)); }
+.cp-item-drag { cursor: grabbing; transition: none; }
+.cp-item-shake text { animation: cp-shake 0.45s; }
+
+.cp-why { min-height: 1.6rem; margin: 0; font-size: 1.1rem; color: var(--text-muted); }
+
+@keyframes cp-shake { 25% { transform: translateX(-8px); } 75% { transform: translateX(8px); } }
+@keyframes cp-pop { 50% { transform: scale(1.12); } }
+@keyframes cp-hint { 50% { transform: translateY(10px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .cp-item, .cp-road-off { transition: none; }
+  .cp-item-shake text, .cp-bubble-solved, .cp-hand { animation: none; }
+}

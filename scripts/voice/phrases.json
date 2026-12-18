@@ -3,7 +3,7 @@
  "keyFormula": "voiceKey(texto) de src/lib/voice/key.js",
  "languages": {
   "es": {
-   "count": 1682,
+   "count": 1758,
    "phrases": [
     {
      "key": "0000cc4a60183b",
@@ -119,6 +119,13 @@
      ]
     },
     {
+     "key": "00582233601eb4",
+     "text": "¡Uy, los ojos no! Prueba otro camino.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "00642fef8f5ca2",
      "text": "¡Has conseguido 73 puntos!",
      "games": [
@@ -225,6 +232,13 @@
      ]
     },
     {
+     "key": "009c60d8b85d42",
+     "text": "¡Uy, el conejo no! Prueba otro camino.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "00a65c7d6fe799",
      "text": "E de escoba",
      "games": [
@@ -239,6 +253,13 @@
      ]
     },
     {
+     "key": "00c829e644cf37",
+     "text": "¡Muy bien! Nos lavamos las manos con jabón.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "00c8da349e48eb",
      "text": "Son las once menos veinte.",
      "games": [
@@ -250,6 +271,13 @@
      "text": "y un pollito.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "00cb1fe57f3d83",
+     "text": "el frutero",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -352,6 +380,13 @@
      ]
     },
     {
+     "key": "010c8f313d3f5b",
+     "text": "¡Lleva el pez a su sitio!",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "010f5fa64a84a6",
      "text": "cuarenta y seis",
      "games": [
@@ -448,6 +483,13 @@
      "text": "¡Sí! La pelota no es un animal.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "01356d6868b6a5",
+     "text": "¡Lleva la llave a su sitio!",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -700,6 +742,13 @@
      ]
     },
     {
+     "key": "01e09eee3d33d0",
+     "text": "¡Muy bien! Llevamos la mochila al colegio.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "01e3bff5494805",
      "text": "¿Qué hora es?",
      "games": [
@@ -920,6 +969,13 @@
      ]
     },
     {
+     "key": "02624ce3f5b755",
+     "text": "la caja",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "026888feb9082b",
      "text": "¡Sí! Nueve.",
      "games": [
@@ -962,6 +1018,13 @@
      ]
     },
     {
+     "key": "028f8fcf1a65e2",
+     "text": "¡Muy bien! Echamos la carta en el buzón.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0297e623147be1",
      "text": "¡Sí! El perro está al lado de la mesa.",
      "games": [
@@ -994,6 +1057,13 @@
      "text": "manzana",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "02adb4c978e0b2",
+     "text": "¡Uy, la portería no! Prueba otro camino.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -1037,6 +1107,13 @@
      "games": [
       "lettersNumbers",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "02dad8655e9749",
+     "text": "¡Uy, la flor no! Prueba otro camino.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -1223,6 +1300,13 @@
      ]
     },
     {
+     "key": "0340ff9287f568",
+     "text": "¡Muy bien! La gallina pone huevos.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "03448a7e87d3ed",
      "text": "¡Sí! El avión no es ropa.",
      "games": [
@@ -1244,10 +1328,24 @@
      ]
     },
     {
+     "key": "03501b3165b978",
+     "text": "¡Uy, las manos no! Prueba otro camino.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "035624ea5fdd3b",
      "text": "¡Sí, es verde, como la rana!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "0357dc2f391e14",
+     "text": "el colegio",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -1406,6 +1504,13 @@
      ]
     },
     {
+     "key": "03e19b3d90c789",
+     "text": "¡Lleva el huevo a su sitio!",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "03e56a892d96a7",
      "text": "¡Sí! Ce de casa.",
      "games": [
@@ -1547,6 +1652,13 @@
      ]
     },
     {
+     "key": "044c523da6adfe",
+     "text": "la puerta",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "044cfa7c59a944",
      "text": "Busca el balón detrás de las cajas.",
      "games": [
@@ -1651,6 +1763,13 @@
      "text": "¡Sí! El puzle no es ropa.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "049539a82c334b",
+     "text": "¡Uy, el agua no! Prueba otro camino.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -1822,6 +1941,13 @@
      "text": "¡Has conseguido 50 puntos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "04e9d72159710a",
+     "text": "las manos",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -2265,6 +2391,13 @@
      ]
     },
     {
+     "key": "05f770e376db7a",
+     "text": "¡Muy bien! El conejo come zanahorias.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "05ffee3f575c17",
      "text": "y una fresa.",
      "games": [
@@ -2332,6 +2465,13 @@
      "text": "Busca el osito a la derecha de la silla.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0621df380629db",
+     "text": "la lluvia",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -2638,6 +2778,13 @@
      ]
     },
     {
+     "key": "070118ec2188a0",
+     "text": "¡Uy, la lluvia no! Prueba otro camino.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0701ce16656840",
      "text": "¿Qué letra va antes de la o?",
      "games": [
@@ -2666,6 +2813,13 @@
      ]
     },
     {
+     "key": "070b269a0e80c2",
+     "text": "¡Uy, la puerta no! Prueba otro camino.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0710d1cedcd444",
      "text": "¿Qué número va después del dos?",
      "games": [
@@ -2691,6 +2845,13 @@
      "text": "¡Sí! El osito está encima de la caja.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "071f405ab7d8bd",
+     "text": "¡Muy bien! Nos ponemos las gafas delante de los ojos.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -2804,6 +2965,13 @@
      "text": "¡Sí! La rana no es una fruta.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "07440388b0fdc5",
+     "text": "el perro",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -3768,6 +3936,13 @@
      ]
     },
     {
+     "key": "0a06ed5e2b67f2",
+     "text": "¡Muy bien! Nos ponemos el casco para ir en bici.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0a0bf609bb7c10",
      "text": "Unas cerezas",
      "games": [
@@ -3918,6 +4093,13 @@
      ]
     },
     {
+     "key": "0a7ff1c60d862c",
+     "text": "¡Uy, el frutero no! Prueba otro camino.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0a8013b2697615",
      "text": "Aquí el osito está fuera de la cesta. ¡Inténtalo otra vez!",
      "games": [
@@ -3929,6 +4111,13 @@
      "text": "diez! ¡Muy bien!",
      "games": [
       "numbers"
+     ]
+    },
+    {
+     "key": "0a84195001c041",
+     "text": "¡Lleva el casco a su sitio!",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -4448,6 +4637,13 @@
      ]
     },
     {
+     "key": "0bec966833dbe1",
+     "text": "¡Lleva el hueso a su sitio!",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0becc2b0308cb0",
      "text": "¡Sí! La vaca no es una fruta.",
      "games": [
@@ -4462,10 +4658,24 @@
      ]
     },
     {
+     "key": "0bf628a6c84b27",
+     "text": "¡Muy bien! El bebé toma el biberón.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0bfae716d06678",
      "text": "Cruz",
      "games": [
       "shapeSorter"
+     ]
+    },
+    {
+     "key": "0bff03c5c13781",
+     "text": "¡Muy bien! La bici tiene ruedas.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -4557,6 +4767,13 @@
      "text": "Son las diez y diez.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "0c4a9dceea1c30",
+     "text": "¡Muy bien! Los peces viven en el agua.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -4709,6 +4926,13 @@
      ]
     },
     {
+     "key": "0cd0806d9eb272",
+     "text": "¡Muy bien! Guardamos los juguetes en la caja.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0cd3b89a8c9f10",
      "text": "Aquí el perro está detrás de la caja. ¡Inténtalo otra vez!",
      "games": [
@@ -4720,6 +4944,13 @@
      "text": "¡Mira bien!",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "0cdfd6c38fea9c",
+     "text": "¡Uy, el perro no! Prueba otro camino.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -4821,6 +5052,13 @@
      ]
     },
     {
+     "key": "0d3369c5502076",
+     "text": "¡Muy bien! Los dientes están en la boca.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0d371531c1f29a",
      "text": "Son las cinco y media.",
      "games": [
@@ -4832,6 +5070,13 @@
      "text": "Óvalo",
      "games": [
       "shapeSorter"
+     ]
+    },
+    {
+     "key": "0d3b89bdfce13f",
+     "text": "¡Uy, el buzón no! Prueba otro camino.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -5494,6 +5739,13 @@
      ]
     },
     {
+     "key": "0f01d368026d12",
+     "text": "¡Uy! Te has salido del camino. Empieza otra vez.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0f0f0199634c88",
      "text": "¿Qué número va antes del veintitrés?",
      "games": [
@@ -5564,6 +5816,13 @@
      ]
     },
     {
+     "key": "0f31eff6e1ffe8",
+     "text": "¡Muy bien! Al perro le encantan los huesos.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0f35e571e3c8e8",
      "text": "Busca el perro delante de la caja.",
      "games": [
@@ -5617,6 +5876,13 @@
      "text": "sesenta y seis",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0f4c589d4b5789",
+     "text": "¡Lleva la rueda a su sitio!",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -5826,6 +6092,13 @@
      ]
     },
     {
+     "key": "0fd31158011908",
+     "text": "¡Muy bien! Todo en su sitio.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0fda2b55b6bd77",
      "text": "Busca el balón a la derecha de la silla.",
      "games": [
@@ -6016,6 +6289,13 @@
      ]
     },
     {
+     "key": "105231eefb3716",
+     "text": "los ojos",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "1055a6a0bd3a5e",
      "text": "¡Sí, es naranja, como la zanahoria!",
      "games": [
@@ -6203,6 +6483,13 @@
      "text": "Aquí el osito está encima de la silla. ¡Inténtalo otra vez!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "10cee6804cd00d",
+     "text": "el pie",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -6442,6 +6729,13 @@
      "text": "Aquí el gato está cerca del árbol. ¡Inténtalo otra vez!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "113be52c2e26a0",
+     "text": "la bici",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -6713,6 +7007,13 @@
      ]
     },
     {
+     "key": "11da28177265ad",
+     "text": "la portería",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "11dac50296b265",
      "text": "¿Qué letra va antes de la pe?",
      "games": [
@@ -6868,6 +7169,13 @@
      "text": "¡Sí! El balón está encima de la caja.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "123b65b7d58958",
+     "text": "¡Lleva la zanahoria a su sitio!",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -7112,6 +7420,13 @@
      ]
     },
     {
+     "key": "12bf638fa94410",
+     "text": "¡Muy bien! La abeja vuela de flor en flor.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "12c48d35d1ed77",
      "text": "Son las dos menos veinticinco.",
      "games": [
@@ -7123,6 +7438,13 @@
      "text": "¡Sí! La camiseta no es un juguete.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "12ce4592ab6edf",
+     "text": "¡Lleva la abeja a su sitio!",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -7151,6 +7473,13 @@
      "text": "Dibuja el número cuatro",
      "games": [
       "drawNumbers"
+     ]
+    },
+    {
+     "key": "12dbe65c6abf8b",
+     "text": "el agua",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -7204,6 +7533,13 @@
      ]
     },
     {
+     "key": "130e1c1bdad225",
+     "text": "¡Uy, el colegio no! Prueba otro camino.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "1319d4ba62f195",
      "text": "La bici es un vehículo. ¡Inténtalo otra vez!",
      "games": [
@@ -7222,6 +7558,13 @@
      "text": "Son las diez y media.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "131ee4bec58549",
+     "text": "¡Muy bien! El calcetín va en el pie.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -7451,6 +7794,13 @@
      ]
     },
     {
+     "key": "13bcea8a6558c9",
+     "text": "el conejo",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "13c13744aaaf91",
      "text": "¡Muy bien, el ábaco! Contamos con él.",
      "games": [
@@ -7643,6 +7993,13 @@
      ]
     },
     {
+     "key": "14502f737b54d3",
+     "text": "el buzón",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "14522830a4e13c",
      "text": "¡Regar las plantas! ¡Muy bien!",
      "games": [
@@ -7828,6 +8185,13 @@
      ]
     },
     {
+     "key": "14c98a06fb5790",
+     "text": "¡Lleva el balón a su sitio!",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "14ce4c12ae5cd7",
      "text": "¡Sí! La rana no es un vehículo.",
      "games": [
@@ -7926,6 +8290,13 @@
      ]
     },
     {
+     "key": "151036020abf53",
+     "text": "¡Uy, la caja no! Prueba otro camino.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "1512f31f67db0a",
      "text": "rectángulo",
      "games": [
@@ -7944,6 +8315,13 @@
      "text": "¡Sí, es naranja, como la naranja!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "151e94dcdcdd06",
+     "text": "¡Muy bien! La fruta va en el frutero.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -7968,6 +8346,13 @@
      ]
     },
     {
+     "key": "152918679ccc37",
+     "text": "¡Lleva los dientes a su sitio!",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "152a6c5fc0a7a7",
      "text": "Son las doce menos veinte.",
      "games": [
@@ -7986,6 +8371,13 @@
      "text": "noventa y tres",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "153a2cb05c96f1",
+     "text": "¡Lleva los juguetes a su sitio!",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -8029,6 +8421,13 @@
      "text": "Busca el perro detrás de las cajas.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1550282b5f5e67",
+     "text": "la flor",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -8110,6 +8509,20 @@
      ]
     },
     {
+     "key": "15715cd28910a1",
+     "text": "¡Lleva el biberón a su sitio!",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
+     "key": "1575df498cc666",
+     "text": "el bebé",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "157dc4b6feb637",
      "text": "¡Sí! La oveja hace beee.",
      "games": [
@@ -8177,6 +8590,13 @@
      "text": "óvalo",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "159c135f45e867",
+     "text": "¡Lleva la mochila a su sitio!",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -8380,6 +8800,13 @@
      ]
     },
     {
+     "key": "161ca3c2685515",
+     "text": "la boca",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "16289772a923e0",
      "text": "sesenta y uno",
      "games": [
@@ -8433,6 +8860,13 @@
      "text": "¡Sí, es blanco, como el huevo!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "164371df87af91",
+     "text": "¡Lleva las gafas a su sitio!",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -8663,6 +9097,13 @@
      ]
     },
     {
+     "key": "16d0494d8bb7c0",
+     "text": "¡Lleva el jabón a su sitio!",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "16d4ed7f02722d",
      "text": "quince",
      "games": [
@@ -8770,6 +9211,13 @@
      ]
     },
     {
+     "key": "172c3e1a28faed",
+     "text": "¡Lleva la carta a su sitio!",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "172fb42c35e96b",
      "text": "Aquí el perro está delante de la cesta. ¡Inténtalo otra vez!",
      "games": [
@@ -8823,6 +9271,13 @@
      "text": "y unas cerezas: son iguales.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "17456b03347189",
+     "text": "¡Uy, la bici no! Prueba otro camino.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -8971,6 +9426,13 @@
      "text": "El vestido es ropa. ¡Inténtalo otra vez!",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "17b68b53422392",
+     "text": "¡Lleva la fruta a su sitio!",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -9141,6 +9603,13 @@
      "text": "¡Sí! El tren no es un juguete.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "184349b83fadc6",
+     "text": "la gallina",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -9573,6 +10042,13 @@
      ]
     },
     {
+     "key": "196bbbd5105860",
+     "text": "¡Muy bien! ¡Metemos el balón en la portería!",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "19707bf9bb31f2",
      "text": "¡Sí, es verde, como el brócoli!",
      "games": [
@@ -9707,6 +10183,13 @@
      ]
     },
     {
+     "key": "19d8ede167feb0",
+     "text": "¡Lleva el calcetín a su sitio!",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "19d907b28c7b5d",
      "text": "¿Qué número va después del cuarenta y seis?",
      "games": [
@@ -9757,6 +10240,13 @@
      ]
     },
     {
+     "key": "19f18b9bb4b071",
+     "text": "¡Uy, la boca no! Prueba otro camino.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "19f6ea3415cc05",
      "text": "¿Dónde está el número cuarenta y tres?",
      "games": [
@@ -9803,6 +10293,13 @@
      "text": "¡Sí! El gato está encima de la mesa.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1a224d466c3ae5",
+     "text": "¡Lleva el paraguas a su sitio!",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -10109,6 +10606,13 @@
      ]
     },
     {
+     "key": "1b1438d659088f",
+     "text": "¡Uy, el pie no! Prueba otro camino.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "1b194b42114112",
      "text": "cero! ¡Muy bien!",
      "games": [
@@ -10371,6 +10875,13 @@
      "text": "¡Sí, es negro, como el corazón!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "1bb33392efed10",
+     "text": "¡Uy, la gallina no! Prueba otro camino.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -10667,6 +11178,13 @@
      "text": "¡Sí! Veintiuno.",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1c5c6943b41512",
+     "text": "¡Muy bien! Abrimos el paraguas cuando llueve.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -11414,6 +11932,13 @@
      ]
     },
     {
+     "key": "1e7225041f2137",
+     "text": "¡Muy bien! Abrimos la puerta con la llave.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "1e76fabcd4f8fa",
      "text": "y una manzana roja: son diferentes.",
      "games": [
@@ -11524,6 +12049,13 @@
      "text": "Ese es naranja. ¡Inténtalo otra vez!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "1ec927e633c682",
+     "text": "¡Uy, el bebé no! Prueba otro camino.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -11923,7 +12455,7 @@
    ]
   },
   "en": {
-   "count": 1701,
+   "count": 1777,
    "phrases": [
     {
      "key": "0004df75dacdf5",
@@ -12003,6 +12535,13 @@
      ]
     },
     {
+     "key": "005860b8729bd0",
+     "text": "Take the glasses to the right place!",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "00592ab6aa47cb",
      "text": "twelve",
      "games": [
@@ -12050,6 +12589,13 @@
      "text": "That's gee.",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "00810d4e4eff86",
+     "text": "the bike",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -12216,6 +12762,13 @@
      ]
     },
     {
+     "key": "010f9d369b42be",
+     "text": "Take the soap to the right place!",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0110d9bda6448e",
      "text": "Yes! Forty-three!",
      "games": [
@@ -12319,6 +12872,13 @@
      "text": "Where is number twenty-two?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0168550f57aba9",
+     "text": "Take the key to the right place!",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -12523,6 +13083,13 @@
      "text": "Yes, it's white, like the cloud!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "01e7d07d4b26ae",
+     "text": "Take the backpack to the right place!",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -12879,6 +13446,13 @@
      ]
     },
     {
+     "key": "02ee4d010767d0",
+     "text": "Take the letter to the right place!",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "02f520074a841c",
      "text": "Square",
      "games": [
@@ -12954,6 +13528,13 @@
      "text": "Here the ball is to the right of the chair. Try again!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "031c75f0af14f7",
+     "text": "Take the ball to the right place!",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -13072,6 +13653,13 @@
      ]
     },
     {
+     "key": "035ba0de4f896e",
+     "text": "Take the bee to the right place!",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "035f4d6414a32c",
      "text": "Find the dog behind the tree.",
      "games": [
@@ -13104,6 +13692,13 @@
      "text": "Find the globe!",
      "games": [
       "schoolThings"
+     ]
+    },
+    {
+     "key": "0373adfbc8e94b",
+     "text": "the school",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -13336,6 +13931,13 @@
      "text": "Where is aitch?",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "03fb36110815a1",
+     "text": "the box",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -13632,6 +14234,13 @@
      "text": "four thousand",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "04cbb4fe5b6fdc",
+     "text": "Well done! We put the toys away in the box.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -14456,6 +15065,13 @@
      ]
     },
     {
+     "key": "06e9ebd8b0b657",
+     "text": "Well done! Everything is in its place.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "06ead4c40c273b",
      "text": "Find the teddy bear in the basket.",
      "games": [
@@ -14531,6 +15147,13 @@
      "games": [
       "drawNumbers",
       "numbers"
+     ]
+    },
+    {
+     "key": "0702441f6e919f",
+     "text": "Well done! We open the umbrella when it rains.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -14717,6 +15340,13 @@
      ]
     },
     {
+     "key": "0765009d626279",
+     "text": "Well done! Dogs love bones.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0766772c9d9b03",
      "text": "Yes! The ball is not something to wear.",
      "games": [
@@ -14756,6 +15386,13 @@
      "text": "That's the abacus. Try again!",
      "games": [
       "schoolThings"
+     ]
+    },
+    {
+     "key": "077a358b0d3571",
+     "text": "Well done! Glasses help our eyes see.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -14859,10 +15496,24 @@
      ]
     },
     {
+     "key": "07a87a99ef9c6c",
+     "text": "the rain",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "07b76fecf0cb4b",
      "text": "Yes, it's green, like the clover!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "07b77ddfcee621",
+     "text": "Take the sock to the right place!",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -15007,6 +15658,13 @@
      ]
     },
     {
+     "key": "081b1c8117f541",
+     "text": "Well done! The bee flies from flower to flower.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0824e29a81ec33",
      "text": "A bear",
      "games": [
@@ -15098,6 +15756,20 @@
      ]
     },
     {
+     "key": "086c7dda53760e",
+     "text": "Oops, not the mouth! Try another path.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
+     "key": "08744a128b6542",
+     "text": "Oops, not the baby! Try another path.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "08798af4739748",
      "text": "Draw the vowel A",
      "games": [
@@ -15137,6 +15809,13 @@
      "text": "Yes! Twenty-four!",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "08985d46530bbc",
+     "text": "the mouth",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -15246,6 +15925,13 @@
      ]
     },
     {
+     "key": "08df1ccfd6ad2d",
+     "text": "the eyes",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "08ea78e9a5ab7c",
      "text": "Yes, it's blue, like the water drop!",
      "games": [
@@ -15334,6 +16020,13 @@
      "text": "Which number comes before twenty-three?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "093af5765596ba",
+     "text": "Take the fruit to the right place!",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -15953,6 +16646,13 @@
      ]
     },
     {
+     "key": "0ac29cf939b223",
+     "text": "Well done! We post the letter in the mailbox.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0ac3fbb7b5f00a",
      "text": "twenty-two",
      "games": [
@@ -15990,6 +16690,13 @@
      ]
     },
     {
+     "key": "0aeb9bc161ffa4",
+     "text": "Take the umbrella to the right place!",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0af270722ab62d",
      "text": "school",
      "games": [
@@ -16008,6 +16715,13 @@
      "text": "Find the ball behind the tree.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0b0cd485ad3d98",
+     "text": "Take the wheel to the right place!",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -16168,6 +16882,13 @@
      ]
     },
     {
+     "key": "0b6afd53643b22",
+     "text": "Oops, not the eyes! Try another path.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0b6d7482841664",
      "text": "Yes! The coat is not an animal.",
      "games": [
@@ -16245,10 +16966,24 @@
      ]
     },
     {
+     "key": "0b8dbfe5a34b12",
+     "text": "Well done! Fruit goes in the fruit bowl.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0b8f2266710398",
      "text": "Tap the numbers from smallest to biggest.",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0b97d26cfe7acf",
+     "text": "Well done! We open the door with the key.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -16260,10 +16995,24 @@
      ]
     },
     {
+     "key": "0ba0cbab20502c",
+     "text": "the water",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0ba2d3d5202acc",
      "text": "Find the cat under the chair.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0ba3eb41340d71",
+     "text": "the foot",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -16293,6 +17042,13 @@
      "games": [
       "alphabet",
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0bb98d6d9dc2eb",
+     "text": "Oops, not the hands! Try another path.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -16336,6 +17092,13 @@
      "text": "Where is see?",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "0bd1c1fff3eb13",
+     "text": "the flower",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -16609,6 +17372,13 @@
      ]
     },
     {
+     "key": "0ca2ff2df06b54",
+     "text": "Oops, not the rain! Try another path.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0ca4e297281c19",
      "text": "Square!",
      "games": [
@@ -16759,6 +17529,13 @@
      ]
     },
     {
+     "key": "0ce74a002c7428",
+     "text": "Take the baby bottle to the right place!",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0ce7927781958d",
      "text": "That's bee.",
      "games": [
@@ -16791,6 +17568,13 @@
      "text": "Which number comes after seven?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0cf463b362018b",
+     "text": "Well done! We wear a helmet to ride a bike.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -17240,6 +18024,13 @@
      ]
     },
     {
+     "key": "0e3bc692e5dad1",
+     "text": "Well done! The hen lays eggs.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0e3cad7efdb45e",
      "text": "Yes! The teddy bear is next to the table.",
      "games": [
@@ -17330,6 +18121,13 @@
      "games": [
       "lettersNumbers",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0e5c5465d9b3d1",
+     "text": "Take the egg to the right place!",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -17431,6 +18229,13 @@
      ]
     },
     {
+     "key": "0e95a2b9e7ecbf",
+     "text": "the door",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0e98357c0b42fc",
      "text": "It's quarter past ten.",
      "games": [
@@ -17485,6 +18290,13 @@
      "text": "Here the teddy bear is in the basket. Try again!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0ecb26a03a10c0",
+     "text": "Oops, not the flower! Try another path.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -17569,6 +18381,13 @@
      "text": "Yes, it's blue, like the whale!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "0f198095547f5c",
+     "text": "Take the teeth to the right place!",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -17670,6 +18489,13 @@
      ]
     },
     {
+     "key": "0f79285632298f",
+     "text": "Well done! Fish live in the water.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0f7b5c3401c952",
      "text": "Which number comes before thirty-two?",
      "games": [
@@ -17705,6 +18531,13 @@
      ]
     },
     {
+     "key": "0f973ed31958e1",
+     "text": "Oops, not the hen! Try another path.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0f9895c23188f6",
      "text": "Cross! Well done!",
      "games": [
@@ -17716,6 +18549,13 @@
      "text": "It's five to seven.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "0fa0dab3d1e149",
+     "text": "Well done! We wash our hands with soap.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -17759,6 +18599,13 @@
      "text": "Find the dog in front of the basket.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0fcfb4ce08b473",
+     "text": "Well done! A bike has wheels.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -17815,6 +18662,13 @@
      "text": "Which number comes after three?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0ff5b83149f020",
+     "text": "Well done! Rabbits eat carrots.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -17924,6 +18778,13 @@
      ]
     },
     {
+     "key": "10365281e00ce7",
+     "text": "Oops, not the fruit bowl! Try another path.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "103736b9efb8c2",
      "text": "Yes! The sock is not a toy.",
      "games": [
@@ -17972,6 +18833,13 @@
      "text": "Yes! The bus is not a fruit.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "104d2301ada75d",
+     "text": "the hen",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -18318,6 +19186,20 @@
      ]
     },
     {
+     "key": "1141f5df95608c",
+     "text": "the baby",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
+     "key": "1144df0de506b0",
+     "text": "Well done! We kick the ball into the goal!",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "11498e93aceb7e",
      "text": "You got 41 points!",
      "games": [
@@ -18519,6 +19401,13 @@
      "text": "Here the teddy bear is near the tree. Try again!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "11db7bc6b1b6d1",
+     "text": "Well done! Our teeth are in our mouth.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -19261,6 +20150,13 @@
      ]
     },
     {
+     "key": "13cfb3d0a39cf6",
+     "text": "Take the bone to the right place!",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "13d04fcdbffe74",
      "text": "Here the cat is under the bed. Try again!",
      "games": [
@@ -19389,6 +20285,13 @@
      ]
     },
     {
+     "key": "1414d67cc591bc",
+     "text": "the rabbit",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "141533b5a91881",
      "text": "It's five to six.",
      "games": [
@@ -19408,6 +20311,13 @@
      "games": [
       "alphabet",
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "141b2b59d452fa",
+     "text": "Take the helmet to the right place!",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -19488,6 +20398,13 @@
      ]
     },
     {
+     "key": "14410121777b59",
+     "text": "Take the carrot to the right place!",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "14410d2cfaa1f4",
      "text": "It's twenty-five past five.",
      "games": [
@@ -19542,6 +20459,13 @@
      "text": "Yes! The pear is not an animal.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "145e3ace58eead",
+     "text": "Oops, not the bike! Try another path.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -19619,6 +20543,13 @@
      "text": "Here the dog is to the left of the chair. Try again!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "149ceb39344b4e",
+     "text": "Oops! You left the path. Start again.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -19804,6 +20735,13 @@
      "games": [
       "lettersNumbers",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "152357354e450c",
+     "text": "Oops, not the school! Try another path.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -20093,6 +21031,13 @@
      "text": "Find the cat under the table.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "15d4008cbfd5e7",
+     "text": "the fruit bowl",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -20484,6 +21429,13 @@
      ]
     },
     {
+     "key": "16dfada651958b",
+     "text": "Oops, not the box! Try another path.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "16e74b594fbb6d",
      "text": "Set the table! Well done!",
      "games": [
@@ -20513,6 +21465,13 @@
      ]
     },
     {
+     "key": "16edd0db2938f5",
+     "text": "Oops, not the dog! Try another path.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "16ee5072762707",
      "text": "fifty-one",
      "games": [
@@ -20524,6 +21483,13 @@
      "text": "Who says ribbit?",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "170251087aa4b1",
+     "text": "Oops, not the mailbox! Try another path.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -20944,6 +21910,13 @@
      ]
     },
     {
+     "key": "184a8a3c51a71b",
+     "text": "the goal",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "184be2281ccf70",
      "text": "rectangle",
      "games": [
@@ -21133,6 +22106,13 @@
      ]
     },
     {
+     "key": "18a7e754155ff6",
+     "text": "the mailbox",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "18acc24dfb7486",
      "text": "That's ar.",
      "games": [
@@ -21152,6 +22132,13 @@
      "text": "That's en.",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "18c3dd30088a09",
+     "text": "Oops, not the water! Try another path.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -21348,6 +22335,13 @@
      ]
     },
     {
+     "key": "19475042e48e86",
+     "text": "Oops, not the goal! Try another path.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "194c790b3d024b",
      "text": "It's five to one.",
      "games": [
@@ -21359,6 +22353,13 @@
      "text": "Find the ball under the chair.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1956f8c607c355",
+     "text": "Take the fish to the right place!",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -21794,6 +22795,20 @@
      ]
     },
     {
+     "key": "1a73eacc43e50b",
+     "text": "Well done! The baby drinks from the bottle.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
+     "key": "1a74ab5fc29305",
+     "text": "Oops, not the rabbit! Try another path.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "1a7c93c81d0bbb",
      "text": "You got 18 points!",
      "games": [
@@ -22075,6 +23090,13 @@
      "text": "Where is number forty-one?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1b35eb2f2690fe",
+     "text": "Oops, not the foot! Try another path.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -22463,6 +23485,13 @@
      ]
     },
     {
+     "key": "1c395c799c09f9",
+     "text": "the dog",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "1c39a10f1857bc",
      "text": "Yes! Twenty-two!",
      "games": [
@@ -22565,6 +23594,13 @@
      "text": "Which number comes after eleven?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1c6af6416e8005",
+     "text": "the hands",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -22769,6 +23805,13 @@
      "text": "Where is number twenty-one?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1cea951c7faa92",
+     "text": "Take the toys to the right place!",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -23519,6 +24562,13 @@
      ]
     },
     {
+     "key": "1ee88df39952de",
+     "text": "Well done! The sock goes on the foot.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "1eeb5bc0202aee",
      "text": "and a hamster: they're the same.",
      "games": [
@@ -23637,6 +24687,13 @@
      "text": "pentagon",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "1f36f9ed124b6a",
+     "text": "Well done! We take the backpack to school.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -23958,6 +25015,13 @@
      ]
     },
     {
+     "key": "1ffa25d8527b42",
+     "text": "Oops, not the door! Try another path.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "1ffaa2f1904ecc",
      "text": "Yes! Fifteen!",
      "games": [
@@ -23974,7 +25038,7 @@
    ]
   },
   "pt": {
-   "count": 1694,
+   "count": 1770,
    "phrases": [
     {
      "key": "0002f540f27073",
@@ -24032,6 +25096,13 @@
      "text": "quinhentos e",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "002768f1f9517b",
+     "text": "Leva a bola para o sítio certo!",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -24285,6 +25356,13 @@
      ]
     },
     {
+     "key": "00dd55c085ec29",
+     "text": "Ups, o cão não! Experimenta outro caminho.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "00e5a3b214ec57",
      "text": "Nível superado! Muito bem!",
      "games": [
@@ -24348,6 +25426,13 @@
      ]
     },
     {
+     "key": "01135d18af0555",
+     "text": "Leva os brinquedos para o sítio certo!",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "01141819ccf29b",
      "text": "cinquenta e oito",
      "games": [
@@ -24366,6 +25451,13 @@
      "text": "Que número vem antes do quarenta e oito?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0116812cc88a93",
+     "text": "o pé",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -24573,6 +25665,13 @@
      ]
     },
     {
+     "key": "01d92fbc91d58a",
+     "text": "as mãos",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "01dc0e8ff81507",
      "text": "Encontra o gato à frente da caixa.",
      "games": [
@@ -24720,6 +25819,13 @@
      "text": "Encontra o ursinho em cima da cama.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0246f63c0b54e1",
+     "text": "Leva os óculos para o sítio certo!",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -24903,6 +26009,13 @@
      "text": "Aqui, a bola está longe da árvore. Tenta outra vez!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "02cda7bb399654",
+     "text": "a água",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -25382,6 +26495,13 @@
      ]
     },
     {
+     "key": "0413654ea7968e",
+     "text": "Leva a meia para o sítio certo!",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0415eebe139d9e",
      "text": "Quem faz miau?",
      "games": [
@@ -25460,6 +26580,13 @@
      ]
     },
     {
+     "key": "046a85edc4dbb7",
+     "text": "a fruteira",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "047176832b8703",
      "text": "e uma galinha.",
      "games": [
@@ -25495,6 +26622,13 @@
      ]
     },
     {
+     "key": "04894f9a66a9c6",
+     "text": "Leva a carta para o sítio certo!",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "048ba16cc726fc",
      "text": "Que número vem antes do três?",
      "games": [
@@ -25527,6 +26661,13 @@
      "text": "Qual é: Pôr a mesa?",
      "games": [
       "chores"
+     ]
+    },
+    {
+     "key": "04a4c3c4fe46d0",
+     "text": "Muito bem! O cão adora ossos.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -25831,6 +26972,13 @@
      ]
     },
     {
+     "key": "0578052ad50660",
+     "text": "Ups, a fruteira não! Experimenta outro caminho.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0583f9176b7989",
      "text": "Novo recorde!",
      "games": [
@@ -25850,6 +26998,13 @@
      "text": "A melancia é uma fruta. Tenta outra vez!",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "0586a7c0b5f861",
+     "text": "Muito bem! Os óculos ajudam os olhos a ver.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -25952,6 +27107,13 @@
      ]
     },
     {
+     "key": "05d1c26b89029b",
+     "text": "Muito bem! A meia vai no pé.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "05d35874c0cfda",
      "text": "trezentos e",
      "games": [
@@ -26013,6 +27175,13 @@
      "text": "Onde está o número oito?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "05f0c1fa9fe05b",
+     "text": "Muito bem! Os peixes vivem na água.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -26308,6 +27477,13 @@
      ]
     },
     {
+     "key": "069c83fac43358",
+     "text": "Muito bem! Levamos a mochila para a escola.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "06a570887249d3",
      "text": "Que horas são?",
      "games": [
@@ -26478,6 +27654,13 @@
      ]
     },
     {
+     "key": "0715f5465f3e8f",
+     "text": "Ups, as mãos não! Experimenta outro caminho.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "071be4ad5971dc",
      "text": "e uma túlipa: são iguais.",
      "games": [
@@ -26503,6 +27686,13 @@
      "text": "Conseguiste 74 pontos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "073551e6b695de",
+     "text": "a porta",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -27199,6 +28389,13 @@
      ]
     },
     {
+     "key": "09380fb713a5f2",
+     "text": "Muito bem! Abrimos o guarda-chuva quando chove.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "094832a9ff3149",
      "text": "Sim! O cão está em cima da cama.",
      "games": [
@@ -27269,6 +28466,13 @@
      ]
     },
     {
+     "key": "09833c45cb8641",
+     "text": "Ups, a boca não! Experimenta outro caminho.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0999d70793c6bb",
      "text": "Esse é preto. Tenta de novo!",
      "games": [
@@ -27301,6 +28505,13 @@
      "text": "Sim! O gato está debaixo da árvore.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "09aece41fec236",
+     "text": "Leva o osso para o sítio certo!",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -27385,6 +28596,13 @@
      "text": "São nove menos um quarto.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "09f4855ea9ccc1",
+     "text": "Muito bem! A bicicleta tem rodas.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -27653,6 +28871,13 @@
      ]
     },
     {
+     "key": "0aaa948766ce89",
+     "text": "Ups, a galinha não! Experimenta outro caminho.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0aabef1f6b591e",
      "text": "Aqui, a bola está dentro do cesto. Tenta outra vez!",
      "games": [
@@ -27685,6 +28910,13 @@
      "text": "Que número vem depois do trinta e oito?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0ab873d42ef168",
+     "text": "a caixa do correio",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -27745,6 +28977,13 @@
      "text": "Fantástico! Já sabes ler as horas.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "0ad58afa02c34b",
+     "text": "Muito bem! Arrumamos os brinquedos na caixa.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -27961,6 +29200,13 @@
      ]
     },
     {
+     "key": "0b64d9a74b6102",
+     "text": "Ups! Saíste do caminho. Começa outra vez.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0b69b89d114058",
      "text": "Onde está o número vinte e oito?",
      "games": [
@@ -27986,6 +29232,13 @@
      "text": "Sim, são diferentes!",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "0b7c1e10ab48ba",
+     "text": "Leva a abelha para o sítio certo!",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -28032,6 +29285,13 @@
      ]
     },
     {
+     "key": "0b94ccb0077144",
+     "text": "Leva o ovo para o sítio certo!",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0b9a7dd749c9f0",
      "text": "Conseguiste 72 pontos!",
      "games": [
@@ -28043,6 +29303,13 @@
      "text": "Com que letra começa olho?",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "0ba25f11f9fe5c",
+     "text": "Muito bem! A galinha põe ovos.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -28169,6 +29436,13 @@
      "text": "Cruz",
      "games": [
       "shapeSorter"
+     ]
+    },
+    {
+     "key": "0bfd1ef71d6bb4",
+     "text": "o bebé",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -28364,6 +29638,13 @@
      ]
     },
     {
+     "key": "0c80231661b3c1",
+     "text": "Muito bem! Pomos o capacete para andar de bicicleta.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0c84b195e639f1",
      "text": "e um sol: são diferentes.",
      "games": [
@@ -28460,6 +29741,13 @@
      "text": "Quantos há?",
      "games": [
       "numbers"
+     ]
+    },
+    {
+     "key": "0cbbde9669fa19",
+     "text": "Ups, a porta não! Experimenta outro caminho.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -28575,6 +29863,13 @@
      ]
     },
     {
+     "key": "0d0c87bc9f36c2",
+     "text": "Ups, o bebé não! Experimenta outro caminho.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0d1130483d08ed",
      "text": "oitenta",
      "games": [
@@ -28643,6 +29938,13 @@
      "text": "Que número vem depois do quarenta e dois?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0d43722b0b5f18",
+     "text": "Ups, a flor não! Experimenta outro caminho.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -28723,6 +30025,13 @@
      ]
     },
     {
+     "key": "0d5dc9d5f2b0e8",
+     "text": "a flor",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0d6297d2728f83",
      "text": "Que letra vem depois do vê?",
      "games": [
@@ -28793,6 +30102,13 @@
      ]
     },
     {
+     "key": "0d83bb46ed25ea",
+     "text": "Leva o guarda-chuva para o sítio certo!",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0d8423b0a79b49",
      "text": "Que letra vem antes do jota?",
      "games": [
@@ -28819,6 +30135,13 @@
      "games": [
       "drawNumbers",
       "numbers"
+     ]
+    },
+    {
+     "key": "0d8e16c95de82f",
+     "text": "Leva o sabonete para o sítio certo!",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -29072,6 +30395,13 @@
      ]
     },
     {
+     "key": "0dec2c7c387eae",
+     "text": "Muito bem! Tudo no seu sítio.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0dedcbb5195e7b",
      "text": "O leão faz grrr. Tenta de novo!",
      "games": [
@@ -29125,6 +30455,20 @@
      "text": "Isso é o globo. Tenta outra vez!",
      "games": [
       "schoolThings"
+     ]
+    },
+    {
+     "key": "0dfe5c35ce911e",
+     "text": "Leva os dentes para o sítio certo!",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
+     "key": "0dffea89800ca4",
+     "text": "o coelho",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -29466,6 +30810,13 @@
      ]
     },
     {
+     "key": "0ec701072494d0",
+     "text": "Ups, a escola não! Experimenta outro caminho.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0ec8d47e387574",
      "text": "Um urso",
      "games": [
@@ -29607,6 +30958,13 @@
      ]
     },
     {
+     "key": "0f23c71c6add5c",
+     "text": "Ups, a caixa do correio não! Experimenta outro caminho.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0f2599e6de5432",
      "text": "Com que letra começa unha?",
      "games": [
@@ -29724,6 +31082,13 @@
      "text": "comboio",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "0f5c1b76de973f",
+     "text": "Leva a roda para o sítio certo!",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -29945,6 +31310,13 @@
      ]
     },
     {
+     "key": "0fda6d08862cd1",
+     "text": "a galinha",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0fdba6b687ef4a",
      "text": "São sete e dez.",
      "games": [
@@ -30142,6 +31514,13 @@
      ]
     },
     {
+     "key": "107703d07f8863",
+     "text": "a escola",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "107a416c035153",
      "text": "São cinco menos vinte e cinco.",
      "games": [
@@ -30259,6 +31638,13 @@
      "text": "São oito e vinte.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "10adde7d23c898",
+     "text": "a boca",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -30396,10 +31782,24 @@
      ]
     },
     {
+     "key": "1120023e9a5982",
+     "text": "a caixa",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "112d0c286f2826",
      "text": "Encontra o gato perto da árvore.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "112edc65d76fe5",
+     "text": "Ups, a baliza não! Experimenta outro caminho.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -31571,6 +32971,13 @@
      ]
     },
     {
+     "key": "14759d8d5a7d95",
+     "text": "Ups, a caixa não! Experimenta outro caminho.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "1479e085dc2008",
      "text": "Sim! Dez.",
      "games": [
@@ -31774,6 +33181,13 @@
      "text": "Conseguiste 64 pontos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "14e5836bcc1e7b",
+     "text": "Muito bem! Pomos a carta na caixa do correio.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -32037,6 +33451,13 @@
      ]
     },
     {
+     "key": "1578cd8ce43292",
+     "text": "Ups, o coelho não! Experimenta outro caminho.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "157ee3df24fc6f",
      "text": "Sim! O cão está à esquerda da cadeira.",
      "games": [
@@ -32097,6 +33518,13 @@
      "text": "Sim! O gato está ao lado da mesa.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "15a67e4e66d35a",
+     "text": "Muito bem! O coelho come cenouras.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -32247,6 +33675,13 @@
      ]
     },
     {
+     "key": "160265c5aad02a",
+     "text": "Leva a fruta para o sítio certo!",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "160ba2350590e7",
      "text": "Conseguiste 38 pontos!",
      "games": [
@@ -32371,6 +33806,13 @@
      "text": "Trapézio! Muito bem!",
      "games": [
       "shapeSorter"
+     ]
+    },
+    {
+     "key": "1659cd08012493",
+     "text": "os olhos",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -32766,6 +34208,13 @@
      ]
     },
     {
+     "key": "17415052e18dc2",
+     "text": "Ups, o pé não! Experimenta outro caminho.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "17435bd68cf1cc",
      "text": "Aqui, o ursinho está ao lado da caixa. Tenta outra vez!",
      "games": [
@@ -32798,6 +34247,13 @@
      "text": "Que letra vem antes do bê?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "175c8ac5ec7fd2",
+     "text": "Ups, a água não! Experimenta outro caminho.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -33056,6 +34512,13 @@
      ]
     },
     {
+     "key": "17daf0f2165ea4",
+     "text": "Leva o peixe para o sítio certo!",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "17dd33555f65f4",
      "text": "Sim! A banana não é um veículo.",
      "games": [
@@ -33239,6 +34702,13 @@
      ]
     },
     {
+     "key": "1858c91cc5e324",
+     "text": "Muito bem! A abelha voa de flor em flor.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "185cd9d98ed0dc",
      "text": "vinte e dois",
      "games": [
@@ -33394,6 +34864,13 @@
      ]
     },
     {
+     "key": "18c9cc89ba0630",
+     "text": "Leva a chave para o sítio certo!",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "18d224fd005ec5",
      "text": "Sim! O robô não é um animal.",
      "games": [
@@ -33528,6 +35005,20 @@
      ]
     },
     {
+     "key": "190602b5e9e0dd",
+     "text": "Ups, a chuva não! Experimenta outro caminho.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
+     "key": "190d53b7863476",
+     "text": "Muito bem! Metemos a bola na baliza!",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "1916ab7bc23111",
      "text": "Onde está o número doze?",
      "games": [
@@ -33595,6 +35086,13 @@
      "text": "Encontra o ursinho entre as caixas.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "194909b419e871",
+     "text": "a baliza",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -33929,6 +35427,13 @@
      ]
     },
     {
+     "key": "1a156188db08ba",
+     "text": "Muito bem! A fruta vai para a fruteira.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "1a17679a8a1d2c",
      "text": "Que número vem depois do vinte e dois?",
      "games": [
@@ -33947,6 +35452,13 @@
      "text": "São oito menos um quarto.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "1a265558618416",
+     "text": "a chuva",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -34020,6 +35532,13 @@
      ]
     },
     {
+     "key": "1a5102431c48e3",
+     "text": "Muito bem! Abrimos a porta com a chave.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "1a53cce7bfe003",
      "text": "quarenta e um",
      "games": [
@@ -34046,6 +35565,13 @@
      "text": "Estrela!",
      "games": [
       "shapeSorter"
+     ]
+    },
+    {
+     "key": "1a75d5b46ec525",
+     "text": "a bicicleta",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -34111,6 +35637,13 @@
      "text": "esse",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1aa413d70f1c1f",
+     "text": "Muito bem! Os dentes estão na boca.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -34786,6 +36319,13 @@
      ]
     },
     {
+     "key": "1c66bffe729a6f",
+     "text": "Leva o capacete para o sítio certo!",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "1c690778fb320e",
      "text": "Sim! O porco não é uma fruta.",
      "games": [
@@ -34846,6 +36386,13 @@
      "text": "Esse é cor-de-rosa. Tenta de novo!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "1c91e3a79f6589",
+     "text": "Muito bem! Lavamos as mãos com sabonete.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -35023,6 +36570,13 @@
      "text": "Sim! A bola está à frente da caixa.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1d0b642fa9ed84",
+     "text": "Ups, a bicicleta não! Experimenta outro caminho.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -35493,6 +37047,13 @@
      ]
     },
     {
+     "key": "1e8dde798bf4ff",
+     "text": "Leva a cenoura para o sítio certo!",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "1e8f49e53f5f10",
      "text": "São duas e um quarto.",
      "games": [
@@ -35563,6 +37124,13 @@
      ]
     },
     {
+     "key": "1eb8a796f3c404",
+     "text": "o cão",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "1ec2ba0ee68713",
      "text": "Com que letra começa iguana?",
      "games": [
@@ -35588,6 +37156,13 @@
      "text": "O papagaio de papel é um brinquedo. Tenta outra vez!",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "1ecc391833c67a",
+     "text": "Leva a mochila para o sítio certo!",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -35672,6 +37247,13 @@
      "text": "O de ônibus",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "1f125d1d3a8000",
+     "text": "Muito bem! O bebé bebe pelo biberão.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -35825,6 +37407,13 @@
      ]
     },
     {
+     "key": "1f81e4cac3a80b",
+     "text": "Ups, os olhos não! Experimenta outro caminho.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "1f8472f899d646",
      "text": "setenta e sete",
      "games": [
@@ -35857,6 +37446,13 @@
      "text": "e uma estrela: são iguais.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "1faea4f983e0b9",
+     "text": "Leva o biberão para o sítio certo!",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -35975,7 +37571,7 @@
    ]
   },
   "fr": {
-   "count": 1707,
+   "count": 1783,
    "phrases": [
     {
      "key": "00051b1d7aef33",
@@ -36225,6 +37821,13 @@
      ]
     },
     {
+     "key": "00a43dc7dce588",
+     "text": "Oups, pas l'eau ! Essaie un autre chemin.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "00a96ba21b3a6b",
      "text": "Ça, c'est té.",
      "games": [
@@ -36244,6 +37847,13 @@
      "games": [
       "alphabet",
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "00b91cdd8acc28",
+     "text": "Emmène le savon au bon endroit !",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -36544,6 +38154,13 @@
      ]
     },
     {
+     "key": "019016e23bda46",
+     "text": "Oups, pas le but ! Essaie un autre chemin.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0190faa6e83e7b",
      "text": "Oui ! Quarante-quatre !",
      "games": [
@@ -36628,10 +38245,24 @@
      ]
     },
     {
+     "key": "01dd2c5eb7871c",
+     "text": "la porte",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "01e6d6ceafadf4",
      "text": "Où est le nombre vingt-six ?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "01e727e622326a",
+     "text": "Bravo ! Le chien adore les os.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -36768,6 +38399,13 @@
      ]
     },
     {
+     "key": "0262a878a06602",
+     "text": "Emmène les jouets au bon endroit !",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "026967ad6a8be3",
      "text": "La voiture, c'est un véhicule. Essaie encore !",
      "games": [
@@ -36824,6 +38462,13 @@
      ]
     },
     {
+     "key": "029d8fbb490c01",
+     "text": "le but",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "02a52f1d85e0c2",
      "text": "Oui ! Le tee-shirt, ce n'est pas un véhicule.",
      "games": [
@@ -36842,6 +38487,13 @@
      "text": "Tu as gagné 13 points !",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "02c2d5385ae0ce",
+     "text": "Emmène les dents au bon endroit !",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -36961,6 +38613,13 @@
      "text": "I! Bravo !",
      "games": [
       "drawNumbers"
+     ]
+    },
+    {
+     "key": "031d20800bb8cf",
+     "text": "Bravo ! Les poissons vivent dans l'eau.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -37367,6 +39026,13 @@
      ]
     },
     {
+     "key": "041b99c026d23c",
+     "text": "Oups, pas la fleur ! Essaie un autre chemin.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "042505953ffe4e",
      "text": "Il est dix heures moins vingt.",
      "games": [
@@ -37459,6 +39125,13 @@
      ]
     },
     {
+     "key": "0447a0d1215670",
+     "text": "Oups, pas le lapin ! Essaie un autre chemin.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "044d7b341be7f7",
      "text": "cinquante",
      "games": [
@@ -37499,6 +39172,13 @@
      "text": "Oui ! C'est la règle. On trace des lignes droites avec.",
      "games": [
       "schoolThings"
+     ]
+    },
+    {
+     "key": "046b463f976bcb",
+     "text": "Emmène le biberon au bon endroit !",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -37633,6 +39313,13 @@
      "text": "Trouve l'ourson devant la boîte.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "04976e84adfe37",
+     "text": "Emmène la chaussette au bon endroit !",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -37846,6 +39533,13 @@
      ]
     },
     {
+     "key": "051e9dd2eb5df5",
+     "text": "Bravo ! On emporte le cartable à l'école.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "05260b87366a8e",
      "text": "Oui ! Le cochon fait groin groin !",
      "games": [
@@ -37962,6 +39656,13 @@
      "text": "Quel nombre vient avant sept ?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "055be072f94e32",
+     "text": "Bravo ! On met la lettre dans la boîte aux lettres.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -38219,6 +39920,13 @@
      ]
     },
     {
+     "key": "0618337894a978",
+     "text": "Bravo ! L'abeille vole de fleur en fleur.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "061a13e1badd4d",
      "text": "Tu as gagné",
      "games": [
@@ -38307,6 +40015,13 @@
      "text": "Oui, c'est rose, comme le cochon !",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "065a5aa80962bf",
+     "text": "le lapin",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -38416,6 +40131,13 @@
      ]
     },
     {
+     "key": "06a8a4402116c6",
+     "text": "Emmène l'œuf au bon endroit !",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "06b1af2545e491",
      "text": "quarante",
      "games": [
@@ -38435,6 +40157,13 @@
      "text": "Ici, l'ourson est sous l'arbre. Essaie encore !",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "06b965a0bdcc8d",
+     "text": "Oups, pas le vélo ! Essaie un autre chemin.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -38491,6 +40220,13 @@
      "text": "Tu as gagné 77 points !",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "06dfd212aa1ef8",
+     "text": "Emmène le casque au bon endroit !",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -38877,6 +40613,13 @@
      ]
     },
     {
+     "key": "07c456cb086bdc",
+     "text": "Bravo ! La chaussette va sur le pied.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "07c5a441949239",
      "text": "Oui ! Le ballon est à côté de la table.",
      "games": [
@@ -38909,6 +40652,13 @@
      "text": "Oui, c'est orange, comme la carotte !",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "07fe4cf2fa230e",
+     "text": "Emmène l'os au bon endroit !",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -39473,6 +41223,13 @@
      ]
     },
     {
+     "key": "094650705990e4",
+     "text": "Bravo ! Les dents sont dans la bouche.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0955406abdd744",
      "text": "Oui ! Dix !",
      "games": [
@@ -39965,6 +41722,13 @@
      ]
     },
     {
+     "key": "0af5f3906ff009",
+     "text": "la boîte",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0af6ecaa01236f",
      "text": "Ici, le chien est sous le lit. Essaie encore !",
      "games": [
@@ -40240,6 +42004,13 @@
      ]
     },
     {
+     "key": "0b7bdc69d453c4",
+     "text": "le bébé",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0b818da587d068",
      "text": "Oui ! La pomme, ce n'est pas un véhicule.",
      "games": [
@@ -40294,6 +42065,13 @@
      "text": "Oui ! La banane, ce n'est pas un jouet.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "0b999e0c6125f8",
+     "text": "Oups, pas la poule ! Essaie un autre chemin.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -40619,6 +42397,13 @@
      ]
     },
     {
+     "key": "0c709182ff65b5",
+     "text": "Emmène les fruits au bon endroit !",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0c831a62e712f7",
      "text": "Oui, c'est bleu, comme la baleine !",
      "games": [
@@ -40822,6 +42607,13 @@
      "games": [
       "lettersNumbers",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0d1767ccae5259",
+     "text": "Bravo ! On met un casque pour faire du vélo.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -41623,10 +43415,24 @@
      ]
     },
     {
+     "key": "0f0e3466721f1e",
+     "text": "Oups, pas la porte ! Essaie un autre chemin.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "0f16bdc1fdecae",
      "text": "Oui ! La vache, ce n'est pas un vêtement.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "0f1e565b585524",
+     "text": "l'eau",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -41685,6 +43491,13 @@
      "text": "Il est onze heures moins cinq.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "0f4b3240f759c9",
+     "text": "Bravo ! On tire le ballon dans le but !",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -41770,6 +43583,13 @@
      "text": "U comme usine",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "0f7cca5df6054d",
+     "text": "Bravo ! Tout est à sa place.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -41877,6 +43697,13 @@
      "text": "Trouve l'ourson devant les boîtes.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0fe909c85ccae2",
+     "text": "les mains",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -42037,6 +43864,13 @@
      ]
     },
     {
+     "key": "105fe9f9339439",
+     "text": "le vélo",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "1061dc446de280",
      "text": "Oui, c'est jaune, comme le poussin !",
      "games": [
@@ -42076,6 +43910,13 @@
      "text": "Oups ! Reste sur le chemin. On recommence.",
      "games": [
       "drawNumbers"
+     ]
+    },
+    {
+     "key": "107fa2d069d213",
+     "text": "Bravo ! La poule pond des œufs.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -42119,6 +43960,13 @@
      "games": [
       "alphabet",
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "109cb0587f257f",
+     "text": "Bravo ! Le vélo a des roues.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -42576,6 +44424,13 @@
      ]
     },
     {
+     "key": "119368c2ad8ae6",
+     "text": "Oups, pas les mains ! Essaie un autre chemin.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "119741e25f9531",
      "text": "Cercle ! Bravo !",
      "games": [
@@ -42895,6 +44750,13 @@
      ]
     },
     {
+     "key": "124df0975267d3",
+     "text": "Bravo ! Le lapin mange des carottes.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "124e3f0918e254",
      "text": "Trouve le ballon sur le lit.",
      "games": [
@@ -43133,6 +44995,13 @@
      ]
     },
     {
+     "key": "12dc712462dfeb",
+     "text": "Bravo ! On se lave les mains avec du savon.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "12ddba6d98822f",
      "text": "et une pomme verte.",
      "games": [
@@ -43189,6 +45058,13 @@
      "text": "Tu as gagné 89 points !",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "130b5ce41e4c1b",
+     "text": "Bravo ! Les lunettes aident les yeux à voir.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -43351,6 +45227,13 @@
      "text": "Oui, c'est rouge, comme le camion de pompiers !",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "135b75cdd59c91",
+     "text": "les yeux",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -43885,6 +45768,13 @@
      ]
     },
     {
+     "key": "14c67a9b261092",
+     "text": "la poule",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "14cb23453751cc",
      "text": "Trouve quelque chose de orange !",
      "games": [
@@ -43924,6 +45814,13 @@
      "text": "Ça, c'est esse.",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "14f41f9bf91946",
+     "text": "Emmène le ballon au bon endroit !",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -44023,6 +45920,13 @@
      "text": "Oui ! Le chat est sous la chaise.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1549c4e78c757a",
+     "text": "l'école",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -44318,6 +46222,13 @@
      "text": "quatre-vingt-seize",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "161f951e08f31b",
+     "text": "Oups, pas la boîte ! Essaie un autre chemin.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -44695,6 +46606,13 @@
      ]
     },
     {
+     "key": "16e667e198372a",
+     "text": "Bravo ! On ouvre le parapluie quand il pleut.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "16f88e2729ce38",
      "text": "Trouve le chien sur la chaise.",
      "games": [
@@ -44852,6 +46770,20 @@
      ]
     },
     {
+     "key": "1757fe91f11cd4",
+     "text": "la boîte aux lettres",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
+     "key": "17646fa9e648fc",
+     "text": "Bravo ! Les fruits vont dans la corbeille à fruits.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "1768fd1c6a04cb",
      "text": "Une pomme rouge",
      "games": [
@@ -44972,6 +46904,13 @@
      ]
     },
     {
+     "key": "17c231bfc68832",
+     "text": "Bravo ! On range les jouets dans la boîte.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "17c298b32877d1",
      "text": "Tu as gagné 4 points !",
      "games": [
@@ -45008,6 +46947,13 @@
      ]
     },
     {
+     "key": "17e05170c0abfc",
+     "text": "la bouche",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "17e62d87878e8b",
      "text": "Règle l'horloge à cette heure.",
      "games": [
@@ -45019,6 +46965,13 @@
      "text": "Par quelle lettre commence ananas ?",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "17ef1a5a7cdc56",
+     "text": "Oups, pas la corbeille à fruits ! Essaie un autre chemin.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -45202,6 +47155,13 @@
      ]
     },
     {
+     "key": "1847f562eec34e",
+     "text": "Emmène la roue au bon endroit !",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "184aae5f3dc6c2",
      "text": "Il est huit heures.",
      "games": [
@@ -45333,6 +47293,13 @@
      "text": "et un chat.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "18a678686289c5",
+     "text": "Emmène l'abeille au bon endroit !",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -45577,6 +47544,13 @@
      ]
     },
     {
+     "key": "195ca73db7357a",
+     "text": "le chien",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "1960c9372c7b08",
      "text": "Tu as gagné 64 points !",
      "games": [
@@ -45808,6 +47782,13 @@
      ]
     },
     {
+     "key": "19f45b1b285269",
+     "text": "Oups, pas la bouche ! Essaie un autre chemin.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "19f85571519b52",
      "text": "Tu as gagné 42 points !",
      "games": [
@@ -45956,6 +47937,13 @@
      ]
     },
     {
+     "key": "1a591e69773c29",
+     "text": "Oups, pas le pied ! Essaie un autre chemin.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "1a66e9e9ad6780",
      "text": "Pentagone !",
      "games": [
@@ -45988,6 +47976,13 @@
      "text": "Le cochon, c'est un animal. Essaie encore !",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "1a7a124d88f461",
+     "text": "Bravo ! Le bébé boit son biberon.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -46030,6 +48025,13 @@
      "text": "Tu as gagné 32 points !",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1a8e285eb99f0c",
+     "text": "Oups, pas le chien ! Essaie un autre chemin.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -46111,6 +48113,13 @@
      ]
     },
     {
+     "key": "1ab88f89e91e50",
+     "text": "Emmène les lunettes au bon endroit !",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "1abfbd42c1b88b",
      "text": "vingt et un",
      "games": [
@@ -46182,6 +48191,13 @@
      ]
     },
     {
+     "key": "1b1bfa0b059f11",
+     "text": "Oups ! Tu as quitté le chemin. Recommence.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "1b26d4b27b1624",
      "text": "et un ballon de basket : ce n'est pas pareil.",
      "games": [
@@ -46248,10 +48264,24 @@
      ]
     },
     {
+     "key": "1b4bd40d084b80",
+     "text": "Oups, pas la boîte aux lettres ! Essaie un autre chemin.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "1b4c86209cfaa7",
      "text": "Ici, l'ourson est derrière l'arbre. Essaie encore !",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1b50da239e7cf2",
+     "text": "la corbeille à fruits",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -46444,6 +48474,13 @@
      ]
     },
     {
+     "key": "1bc18c56629f55",
+     "text": "la pluie",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "1bc1fb7539ff25",
      "text": "Tu as gagné 83 points !",
      "games": [
@@ -46533,6 +48570,13 @@
      "games": [
       "alphabet",
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1bf19a6bf079bb",
+     "text": "Oups, pas les yeux ! Essaie un autre chemin.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -46890,6 +48934,13 @@
      ]
     },
     {
+     "key": "1cca0b183706db",
+     "text": "Bravo ! On ouvre la porte avec la clé.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "1cca7ae2c010bc",
      "text": "et des cerises : c'est pareil.",
      "games": [
@@ -46992,6 +49043,13 @@
      "text": "Il est six heures vingt.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "1cfc3c53af2801",
+     "text": "Oups, pas l'école ! Essaie un autre chemin.",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -47135,6 +49193,13 @@
      ]
     },
     {
+     "key": "1d6a53446cf9c3",
+     "text": "Emmène la lettre au bon endroit !",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "1d766e0ce152f5",
      "text": "Où est le nombre quarante-quatre ?",
      "games": [
@@ -47195,6 +49260,13 @@
      "text": "I comme insecte",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "1da1dde1595a22",
+     "text": "Emmène la clé au bon endroit !",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -47425,6 +49497,13 @@
      ]
     },
     {
+     "key": "1e31cce5cb41df",
+     "text": "Oups, pas le bébé ! Essaie un autre chemin.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "1e38a950135e36",
      "text": "Oui ! La banane, ce n'est pas un animal.",
      "games": [
@@ -47590,6 +49669,13 @@
      "text": "Quelle lettre vient après a ?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1ebe830c66eb9e",
+     "text": "la fleur",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -47761,6 +49847,13 @@
      ]
     },
     {
+     "key": "1f2a4ca49bbcb4",
+     "text": "Emmène la carotte au bon endroit !",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "1f302d66258752",
      "text": "L'ours en peluche, c'est un jouet. Essaie encore !",
      "games": [
@@ -47818,10 +49911,31 @@
      ]
     },
     {
+     "key": "1f49a42da5013f",
+     "text": "Oups, pas la pluie ! Essaie un autre chemin.",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
      "key": "1f4a650a5b884f",
      "text": "Oui ! L'ourson est dans l'arbre.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1f4f125daa7089",
+     "text": "Emmène le cartable au bon endroit !",
+     "games": [
+      "connectPaths"
+     ]
+    },
+    {
+     "key": "1f510ca3e1b04c",
+     "text": "le pied",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -47899,6 +50013,13 @@
      "text": "Oui ! La voiture, ce n'est pas un jouet.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "1f993da0b6e786",
+     "text": "Emmène le parapluie au bon endroit !",
+     "games": [
+      "connectPaths"
      ]
     },
     {
@@ -48041,6 +50162,13 @@
      "text": "Tu as gagné 7 points !",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1fecf8c4278da7",
+     "text": "Emmène le poisson au bon endroit !",
+     "games": [
+      "connectPaths"
      ]
     },
     {

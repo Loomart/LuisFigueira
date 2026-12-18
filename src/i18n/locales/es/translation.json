@@ -355,6 +355,10 @@
         "title": "Cosas del cole",
         "description": "Escucha el nombre y toca la cosa del colegio."
       },
+      "connectPaths": {
+        "title": "Cada cosa a su sitio",
+        "description": "Lleva cada cosa por su camino hasta lo que va con ella. ¡Sin salirte!"
+      },
       "oddOneOut": {
         "title": "El intruso",
         "description": "Varios dibujos y uno no es del grupo. ¿Lo encuentras?"
@@ -758,6 +762,79 @@
         "abacus": "Contamos con él.",
         "bell": "Suena a la hora del recreo.",
         "globe": "Nos enseña todo el mundo."
+      }
+    },
+    "connectPaths": {
+      "prompt": "¡Lleva {{item}} a su sitio!",
+      "correct": "¡Muy bien! {{why}}",
+      "wrongPlace": "¡Uy, {{place}} no! Prueba otro camino.",
+      "offPath": "¡Uy! Te has salido del camino. Empieza otra vez.",
+      "wellDone": "¡Muy bien! Todo en su sitio.",
+      "progress": "Ronda {{round}} de {{total}}",
+      "playAgain": "Jugar otra vez",
+      "listen": "Escuchar otra vez",
+      "boardLabel": "Arrastra {{item}} por el camino hasta su sitio, sin salirte.",
+      "items": {
+        "toys": "los juguetes",
+        "fruit": "la fruta",
+        "wheel": "la rueda",
+        "helmet": "el casco",
+        "teeth": "los dientes",
+        "backpack": "la mochila",
+        "sock": "el calcetín",
+        "bone": "el hueso",
+        "letter": "la carta",
+        "key": "la llave",
+        "carrot": "la zanahoria",
+        "glasses": "las gafas",
+        "fish": "el pez",
+        "bee": "la abeja",
+        "soap": "el jabón",
+        "bottle": "el biberón",
+        "umbrella": "el paraguas",
+        "ball": "el balón",
+        "egg": "el huevo"
+      },
+      "places": {
+        "box": "la caja",
+        "fruitBowl": "el frutero",
+        "bike": "la bici",
+        "mouth": "la boca",
+        "school": "el colegio",
+        "foot": "el pie",
+        "dog": "el perro",
+        "mailbox": "el buzón",
+        "door": "la puerta",
+        "rabbit": "el conejo",
+        "eyes": "los ojos",
+        "water": "el agua",
+        "flower": "la flor",
+        "hands": "las manos",
+        "baby": "el bebé",
+        "rain": "la lluvia",
+        "goal": "la portería",
+        "hen": "la gallina"
+      },
+      "why": {
+        "toys": "Guardamos los juguetes en la caja.",
+        "fruit": "La fruta va en el frutero.",
+        "wheel": "La bici tiene ruedas.",
+        "helmet": "Nos ponemos el casco para ir en bici.",
+        "teeth": "Los dientes están en la boca.",
+        "backpack": "Llevamos la mochila al colegio.",
+        "sock": "El calcetín va en el pie.",
+        "bone": "Al perro le encantan los huesos.",
+        "letter": "Echamos la carta en el buzón.",
+        "key": "Abrimos la puerta con la llave.",
+        "carrot": "El conejo come zanahorias.",
+        "glasses": "Nos ponemos las gafas delante de los ojos.",
+        "fish": "Los peces viven en el agua.",
+        "bee": "La abeja vuela de flor en flor.",
+        "soap": "Nos lavamos las manos con jabón.",
+        "bottle": "El bebé toma el biberón.",
+        "umbrella": "Abrimos el paraguas cuando llueve.",
+        "ball": "¡Metemos el balón en la portería!",
+        "egg": "La gallina pone huevos."
       }
     },
     "oddOneOut": {
@@ -1932,6 +2009,12 @@
           "rounds": "Rondas por partida",
           "options": "Opciones de respuesta",
           "itemCount": "Cosas en juego (mochila, lápiz, libro, tijeras, cera, regla, pincel, cuaderno, autobús escolar, ábaco, campana, globo terráqueo)"
+        },
+        "connectPaths": {
+          "rounds": "Rondas por partida",
+          "options": "Caminos por ronda (sitios a elegir)",
+          "curves": "Curvas del camino en la última ronda (la primera es recta)",
+          "pathWidth": "Margen para no salirse del camino (más = más fácil)"
         },
         "oddOneOut": {
           "rounds": "Rondas por partida",
