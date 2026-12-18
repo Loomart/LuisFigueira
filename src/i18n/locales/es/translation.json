@@ -1550,6 +1550,11 @@
         "frog": "female",
         "bee": "female",
         "whale": "female"
+      },
+      "linkNotice": {
+        "otherBrowser": "Ese enlace se abrió en otro navegador o app (por ejemplo, el navegador de la app de correo), así que no ha podido iniciar sesión. Ábrelo en el mismo navegador donde lo pediste, o pide un correo nuevo aquí abajo y escribe su código.",
+        "expired": "Ese enlace ha caducado o ya se usó. Pide uno nuevo aquí abajo.",
+        "error": "No hemos podido iniciar sesión con ese enlace. Pide uno nuevo aquí abajo."
       }
     },
     "rankings": {

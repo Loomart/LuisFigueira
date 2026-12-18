@@ -31,16 +31,24 @@ https://<your-project-ref>.supabase.co/auth/v1/callback
 
 (The exact value is shown on each provider's page in Supabase.)
 
-## 3. Email sign-in (works out of the box)
+## 3. Email sign-in (change the two email templates)
 
-Supabase → Authentication → Sign In / Providers → **Email**: on. Players get a magic link.
-To also allow typing a 6-digit code (handy when the email opens on another device), go to
-Authentication → Emails → **Magic Link** template and add `{{ .Token }}` to the text, for example:
+Supabase → Authentication → Sign In / Providers → **Email**: on.
+
+The default email link only works in the **same browser** where the email was asked for. On a
+phone the link often opens in the email app's own browser, and then nothing happens. So change
+the link to one that works in any browser, and add the 6-digit code as a fallback.
+
+Supabase → Authentication → Emails. In **both** the **Magic Link** and the **Confirm signup**
+templates (new players get the second one), replace the whole body with:
 
 ```html
-<h2>Your sign-in code: {{ .Token }}</h2>
-<p>Or <a href="{{ .ConfirmationURL }}">tap here to sign in</a>.</p>
+<h2>Your code: {{ .Token }}</h2>
+<p><a href="{{ .SiteURL }}/games?player=1&token_hash={{ .TokenHash }}&type=email">Tap here to sign in</a></p>
+<p>Or type the code on the games page.</p>
 ```
+
+(`{{ .SiteURL }}` is the Site URL from step 2, so it must be `https://luis-figueira.net`.)
 
 The built-in email sender is limited to a few emails per hour; for real use set up custom SMTP
 (Authentication → Emails → SMTP settings), e.g. Resend, Postmark or Brevo.
@@ -88,13 +96,19 @@ one before listing it in `VITE_AUTH_PROVIDERS`; if one fails, just leave it out.
 
 ## 5. Turn the buttons on
 
-GitHub → repository → Settings → Secrets and variables → Actions → **Variables** → New variable:
+Google, Apple, Microsoft, Facebook, Discord and GitHub buttons appear **by themselves** as soon as
+the provider is switched on (with its Client ID and Secret) in Supabase. No rebuild needed:
+the site asks Supabase which providers are on.
+
+Reddit and Amazon (custom providers) may not be reported by Supabase, so list them in a GitHub
+variable: repository → Settings → Secrets and variables → Actions → **Variables** tab →
+New repository variable:
 
 ```
-VITE_AUTH_PROVIDERS = google,apple,microsoft,facebook,discord,github,reddit,amazon
+VITE_AUTH_PROVIDERS = reddit,amazon
 ```
 
-List only the providers you set up, in the order you want the buttons. On Vercel add the same
+Then re-run the deploy (Actions → Deploy to GitHub Pages → Run workflow). On Vercel add the same
 variable in Project → Settings → Environment Variables. Locally put it in `.env.local`.
 
 ## How it works / privacy

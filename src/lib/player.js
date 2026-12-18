@@ -11,13 +11,18 @@
  *
  * The signed-in user comes from AuthContext; usePlayer() calls sync(userId).
  */
-import { supabase, supabaseConfigured } from './supabase';
+import { authReturn, onAuthReturnChange, supabase, supabaseConfigured } from './supabase';
 import { logger } from './logger';
+
+// notice: why a sign-in link that came back did not sign in
+// ('otherBrowser' | 'expired' | 'error'), shown by the sign-in panel.
+const noticeOf = () => (['otherBrowser', 'expired', 'error'].includes(authReturn.status) ? authReturn.status : null);
 
 let state = {
   status: supabaseConfigured ? 'loading' : 'unavailable',
   userId: null,
   player: null,
+  notice: noticeOf(),
 };
 const listeners = new Set();
 let syncing = null; // userId being loaded
@@ -27,6 +32,8 @@ const set = (patch) => {
   listeners.forEach((l) => l());
 };
 
+onAuthReturnChange(() => set({ notice: noticeOf() }));
+
 /** Where social and email sign-ins come back to: the games page, with the player panel open. */
 export const authRedirectUrl = () => `${window.location.origin}/games?player=1`;
 
@@ -34,6 +41,8 @@ const PLAYER_FIELDS = 'id, adjective, animal, number';
 
 export const playerStore = {
   get: () => state,
+
+  clearNotice: () => set({ notice: null }),
 
   subscribe(listener) {
     listeners.add(listener);
@@ -59,7 +68,7 @@ export const playerStore = {
       set({ status: 'error' });
       return;
     }
-    set({ status: data ? 'ready' : 'needsPlayer', player: data ?? null });
+    set({ status: data ? 'ready' : 'needsPlayer', player: data ?? null, notice: null });
   },
 
   /** Creates the player (first visit) or changes the nickname. Returns 'ok' | 'taken' | 'error'. */

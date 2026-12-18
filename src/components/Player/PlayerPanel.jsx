@@ -115,7 +115,7 @@ const PlayerPanel = ({ state, onRankings, skipGate = false }) => {
       return <PlayerCard player={state.player} onRankings={onRankings} />;
     default: // signedOut
       return unlocked ? (
-        <SignIn />
+        <SignIn notice={state.notice} />
       ) : (
         <ParentGate intro={t('games.player.gateIntro')} onPass={() => setUnlocked(true)} />
       );
