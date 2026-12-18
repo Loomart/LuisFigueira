@@ -1,12 +1,13 @@
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
-import { ITEMS, PLACES } from '../../data/positions';
+import { ITEMS, PLACES, compatible } from '../../data/positions';
 import GameSettingsGate from '../../components/GameSettingsGate';
 import PositionScene from './PositionScene';
 import './Positions.css';
 
-// Para niños de 3 a 5 años: aprender encima, debajo, al lado, delante, detrás y dentro.
+// Para niños de 3 a 5 años: aprender encima, debajo, al lado, delante, detrás, dentro, fuera,
+// entre, cerca, lejos, arriba, a la izquierda y a la derecha.
 // La voz pide "Busca el balón debajo de la mesa" y aparecen varias escenas con la misma
 // cosa y el mismo mueble; solo cambia dónde está. Al acertar lo repite ("¡Sí! El balón está
 // debajo de la mesa."); al fallar dice dónde está en la que ha tocado, para que compare.
@@ -33,8 +34,12 @@ const newQuestion = (options, prev) => {
   const pairs = PLACES.flatMap((p) => p.positions.map((pos) => ({ place: p, pos })))
     .filter(({ place, pos }) => !(prev && place.id === prev.place && pos === prev.target));
   const { place, pos } = pairs[rand(pairs.length)];
-  const others = shuffle(place.positions.filter((p) => p !== pos)).slice(0, Math.max(1, options - 1));
-  return { item, place: place.id, target: pos, options: shuffle([pos, ...others]) };
+  // Otras posiciones del sitio, sin parejas que se confundan; si no llegan, salen menos escenas.
+  const chosen = [pos];
+  shuffle(place.positions).forEach((p) => {
+    if (chosen.length < Math.max(2, options) && chosen.every((c) => c !== p && compatible(place, c, p))) chosen.push(p);
+  });
+  return { item, place: place.id, target: pos, options: shuffle(chosen) };
 };
 
 const capitalize = (s) => (s ? s.charAt(0).toLocaleUpperCase() + s.slice(1) : s);

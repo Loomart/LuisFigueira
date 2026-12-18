@@ -27,7 +27,7 @@ Las frases con muchas combinaciones se graban por trozos y la web las encadena:
 | animalSounds | 31 | 31 | 31 | 31 |
 | schoolThings | 37 | 37 | 37 | 37 |
 | oddOneOut | 152 | 152 | 152 | 152 |
-| positions | 157 | 157 | 157 | 157 |
+| positions | 313 | 313 | 313 | 313 |
 | sameDifferent | 101 | 101 | 101 | 101 |
 | spotTheDifference | 12 | 12 | 12 | 12 |
 | alphabet | 82 | 105 | 79 | 105 |
@@ -35,7 +35,7 @@ Las frases con muchas combinaciones se graban por trozos y la web las encadena:
 | trafficJam | 2 | 2 | 2 | 2 |
 | screwJam | 2 | 2 | 2 | 2 |
 | sudoku | 2 | 2 | 2 | 2 |
-| **Total sin repetir** | **1092** | **1114** | **1107** | **1120** |
+| **Total sin repetir** | **1248** | **1270** | **1263** | **1276** |
 
 Cada idioma se graba con dos voces (femenina y masculina).
 
@@ -657,165 +657,321 @@ Cada idioma se graba con dos voces (femenina y masculina).
 
 </details>
 
-<details><summary>positions (157)</summary>
+<details><summary>positions (313)</summary>
 
 - ¡Muy bien!
+- ¡Sí! El balón está a la derecha de la silla.
+- ¡Sí! El balón está a la izquierda de la silla.
 - ¡Sí! El balón está al lado de la caja.
 - ¡Sí! El balón está al lado de la cama.
-- ¡Sí! El balón está al lado de la cesta.
 - ¡Sí! El balón está al lado de la mesa.
+- ¡Sí! El balón está arriba del árbol.
+- ¡Sí! El balón está cerca del árbol.
 - ¡Sí! El balón está debajo de la cama.
 - ¡Sí! El balón está debajo de la mesa.
+- ¡Sí! El balón está debajo de la silla.
+- ¡Sí! El balón está debajo del árbol.
 - ¡Sí! El balón está delante de la caja.
 - ¡Sí! El balón está delante de la cesta.
+- ¡Sí! El balón está delante de las cajas.
 - ¡Sí! El balón está dentro de la cesta.
 - ¡Sí! El balón está detrás de la caja.
+- ¡Sí! El balón está detrás de las cajas.
+- ¡Sí! El balón está detrás del árbol.
 - ¡Sí! El balón está encima de la caja.
 - ¡Sí! El balón está encima de la cama.
 - ¡Sí! El balón está encima de la mesa.
+- ¡Sí! El balón está encima de la silla.
+- ¡Sí! El balón está encima de una caja.
+- ¡Sí! El balón está entre las cajas.
+- ¡Sí! El balón está fuera de la cesta.
+- ¡Sí! El balón está lejos del árbol.
+- ¡Sí! El gato está a la derecha de la silla.
+- ¡Sí! El gato está a la izquierda de la silla.
 - ¡Sí! El gato está al lado de la caja.
 - ¡Sí! El gato está al lado de la cama.
-- ¡Sí! El gato está al lado de la cesta.
 - ¡Sí! El gato está al lado de la mesa.
+- ¡Sí! El gato está arriba del árbol.
+- ¡Sí! El gato está cerca del árbol.
 - ¡Sí! El gato está debajo de la cama.
 - ¡Sí! El gato está debajo de la mesa.
+- ¡Sí! El gato está debajo de la silla.
+- ¡Sí! El gato está debajo del árbol.
 - ¡Sí! El gato está delante de la caja.
 - ¡Sí! El gato está delante de la cesta.
+- ¡Sí! El gato está delante de las cajas.
 - ¡Sí! El gato está dentro de la cesta.
 - ¡Sí! El gato está detrás de la caja.
+- ¡Sí! El gato está detrás de las cajas.
+- ¡Sí! El gato está detrás del árbol.
 - ¡Sí! El gato está encima de la caja.
 - ¡Sí! El gato está encima de la cama.
 - ¡Sí! El gato está encima de la mesa.
+- ¡Sí! El gato está encima de la silla.
+- ¡Sí! El gato está encima de una caja.
+- ¡Sí! El gato está entre las cajas.
+- ¡Sí! El gato está fuera de la cesta.
+- ¡Sí! El gato está lejos del árbol.
+- ¡Sí! El osito está a la derecha de la silla.
+- ¡Sí! El osito está a la izquierda de la silla.
 - ¡Sí! El osito está al lado de la caja.
 - ¡Sí! El osito está al lado de la cama.
-- ¡Sí! El osito está al lado de la cesta.
 - ¡Sí! El osito está al lado de la mesa.
+- ¡Sí! El osito está arriba del árbol.
+- ¡Sí! El osito está cerca del árbol.
 - ¡Sí! El osito está debajo de la cama.
 - ¡Sí! El osito está debajo de la mesa.
+- ¡Sí! El osito está debajo de la silla.
+- ¡Sí! El osito está debajo del árbol.
 - ¡Sí! El osito está delante de la caja.
 - ¡Sí! El osito está delante de la cesta.
+- ¡Sí! El osito está delante de las cajas.
 - ¡Sí! El osito está dentro de la cesta.
 - ¡Sí! El osito está detrás de la caja.
+- ¡Sí! El osito está detrás de las cajas.
+- ¡Sí! El osito está detrás del árbol.
 - ¡Sí! El osito está encima de la caja.
 - ¡Sí! El osito está encima de la cama.
 - ¡Sí! El osito está encima de la mesa.
+- ¡Sí! El osito está encima de la silla.
+- ¡Sí! El osito está encima de una caja.
+- ¡Sí! El osito está entre las cajas.
+- ¡Sí! El osito está fuera de la cesta.
+- ¡Sí! El osito está lejos del árbol.
+- ¡Sí! El perro está a la derecha de la silla.
+- ¡Sí! El perro está a la izquierda de la silla.
 - ¡Sí! El perro está al lado de la caja.
 - ¡Sí! El perro está al lado de la cama.
-- ¡Sí! El perro está al lado de la cesta.
 - ¡Sí! El perro está al lado de la mesa.
+- ¡Sí! El perro está arriba del árbol.
+- ¡Sí! El perro está cerca del árbol.
 - ¡Sí! El perro está debajo de la cama.
 - ¡Sí! El perro está debajo de la mesa.
+- ¡Sí! El perro está debajo de la silla.
+- ¡Sí! El perro está debajo del árbol.
 - ¡Sí! El perro está delante de la caja.
 - ¡Sí! El perro está delante de la cesta.
+- ¡Sí! El perro está delante de las cajas.
 - ¡Sí! El perro está dentro de la cesta.
 - ¡Sí! El perro está detrás de la caja.
+- ¡Sí! El perro está detrás de las cajas.
+- ¡Sí! El perro está detrás del árbol.
 - ¡Sí! El perro está encima de la caja.
 - ¡Sí! El perro está encima de la cama.
 - ¡Sí! El perro está encima de la mesa.
+- ¡Sí! El perro está encima de la silla.
+- ¡Sí! El perro está encima de una caja.
+- ¡Sí! El perro está entre las cajas.
+- ¡Sí! El perro está fuera de la cesta.
+- ¡Sí! El perro está lejos del árbol.
+- Aquí el balón está a la derecha de la silla. ¡Inténtalo otra vez!
+- Aquí el balón está a la izquierda de la silla. ¡Inténtalo otra vez!
 - Aquí el balón está al lado de la caja. ¡Inténtalo otra vez!
 - Aquí el balón está al lado de la cama. ¡Inténtalo otra vez!
-- Aquí el balón está al lado de la cesta. ¡Inténtalo otra vez!
 - Aquí el balón está al lado de la mesa. ¡Inténtalo otra vez!
+- Aquí el balón está arriba del árbol. ¡Inténtalo otra vez!
+- Aquí el balón está cerca del árbol. ¡Inténtalo otra vez!
 - Aquí el balón está debajo de la cama. ¡Inténtalo otra vez!
 - Aquí el balón está debajo de la mesa. ¡Inténtalo otra vez!
+- Aquí el balón está debajo de la silla. ¡Inténtalo otra vez!
+- Aquí el balón está debajo del árbol. ¡Inténtalo otra vez!
 - Aquí el balón está delante de la caja. ¡Inténtalo otra vez!
 - Aquí el balón está delante de la cesta. ¡Inténtalo otra vez!
+- Aquí el balón está delante de las cajas. ¡Inténtalo otra vez!
 - Aquí el balón está dentro de la cesta. ¡Inténtalo otra vez!
 - Aquí el balón está detrás de la caja. ¡Inténtalo otra vez!
+- Aquí el balón está detrás de las cajas. ¡Inténtalo otra vez!
+- Aquí el balón está detrás del árbol. ¡Inténtalo otra vez!
 - Aquí el balón está encima de la caja. ¡Inténtalo otra vez!
 - Aquí el balón está encima de la cama. ¡Inténtalo otra vez!
 - Aquí el balón está encima de la mesa. ¡Inténtalo otra vez!
+- Aquí el balón está encima de la silla. ¡Inténtalo otra vez!
+- Aquí el balón está encima de una caja. ¡Inténtalo otra vez!
+- Aquí el balón está entre las cajas. ¡Inténtalo otra vez!
+- Aquí el balón está fuera de la cesta. ¡Inténtalo otra vez!
+- Aquí el balón está lejos del árbol. ¡Inténtalo otra vez!
+- Aquí el gato está a la derecha de la silla. ¡Inténtalo otra vez!
+- Aquí el gato está a la izquierda de la silla. ¡Inténtalo otra vez!
 - Aquí el gato está al lado de la caja. ¡Inténtalo otra vez!
 - Aquí el gato está al lado de la cama. ¡Inténtalo otra vez!
-- Aquí el gato está al lado de la cesta. ¡Inténtalo otra vez!
 - Aquí el gato está al lado de la mesa. ¡Inténtalo otra vez!
+- Aquí el gato está arriba del árbol. ¡Inténtalo otra vez!
+- Aquí el gato está cerca del árbol. ¡Inténtalo otra vez!
 - Aquí el gato está debajo de la cama. ¡Inténtalo otra vez!
 - Aquí el gato está debajo de la mesa. ¡Inténtalo otra vez!
+- Aquí el gato está debajo de la silla. ¡Inténtalo otra vez!
+- Aquí el gato está debajo del árbol. ¡Inténtalo otra vez!
 - Aquí el gato está delante de la caja. ¡Inténtalo otra vez!
 - Aquí el gato está delante de la cesta. ¡Inténtalo otra vez!
+- Aquí el gato está delante de las cajas. ¡Inténtalo otra vez!
 - Aquí el gato está dentro de la cesta. ¡Inténtalo otra vez!
 - Aquí el gato está detrás de la caja. ¡Inténtalo otra vez!
+- Aquí el gato está detrás de las cajas. ¡Inténtalo otra vez!
+- Aquí el gato está detrás del árbol. ¡Inténtalo otra vez!
 - Aquí el gato está encima de la caja. ¡Inténtalo otra vez!
 - Aquí el gato está encima de la cama. ¡Inténtalo otra vez!
 - Aquí el gato está encima de la mesa. ¡Inténtalo otra vez!
+- Aquí el gato está encima de la silla. ¡Inténtalo otra vez!
+- Aquí el gato está encima de una caja. ¡Inténtalo otra vez!
+- Aquí el gato está entre las cajas. ¡Inténtalo otra vez!
+- Aquí el gato está fuera de la cesta. ¡Inténtalo otra vez!
+- Aquí el gato está lejos del árbol. ¡Inténtalo otra vez!
+- Aquí el osito está a la derecha de la silla. ¡Inténtalo otra vez!
+- Aquí el osito está a la izquierda de la silla. ¡Inténtalo otra vez!
 - Aquí el osito está al lado de la caja. ¡Inténtalo otra vez!
 - Aquí el osito está al lado de la cama. ¡Inténtalo otra vez!
-- Aquí el osito está al lado de la cesta. ¡Inténtalo otra vez!
 - Aquí el osito está al lado de la mesa. ¡Inténtalo otra vez!
+- Aquí el osito está arriba del árbol. ¡Inténtalo otra vez!
+- Aquí el osito está cerca del árbol. ¡Inténtalo otra vez!
 - Aquí el osito está debajo de la cama. ¡Inténtalo otra vez!
 - Aquí el osito está debajo de la mesa. ¡Inténtalo otra vez!
+- Aquí el osito está debajo de la silla. ¡Inténtalo otra vez!
+- Aquí el osito está debajo del árbol. ¡Inténtalo otra vez!
 - Aquí el osito está delante de la caja. ¡Inténtalo otra vez!
 - Aquí el osito está delante de la cesta. ¡Inténtalo otra vez!
+- Aquí el osito está delante de las cajas. ¡Inténtalo otra vez!
 - Aquí el osito está dentro de la cesta. ¡Inténtalo otra vez!
 - Aquí el osito está detrás de la caja. ¡Inténtalo otra vez!
+- Aquí el osito está detrás de las cajas. ¡Inténtalo otra vez!
+- Aquí el osito está detrás del árbol. ¡Inténtalo otra vez!
 - Aquí el osito está encima de la caja. ¡Inténtalo otra vez!
 - Aquí el osito está encima de la cama. ¡Inténtalo otra vez!
 - Aquí el osito está encima de la mesa. ¡Inténtalo otra vez!
+- Aquí el osito está encima de la silla. ¡Inténtalo otra vez!
+- Aquí el osito está encima de una caja. ¡Inténtalo otra vez!
+- Aquí el osito está entre las cajas. ¡Inténtalo otra vez!
+- Aquí el osito está fuera de la cesta. ¡Inténtalo otra vez!
+- Aquí el osito está lejos del árbol. ¡Inténtalo otra vez!
+- Aquí el perro está a la derecha de la silla. ¡Inténtalo otra vez!
+- Aquí el perro está a la izquierda de la silla. ¡Inténtalo otra vez!
 - Aquí el perro está al lado de la caja. ¡Inténtalo otra vez!
 - Aquí el perro está al lado de la cama. ¡Inténtalo otra vez!
-- Aquí el perro está al lado de la cesta. ¡Inténtalo otra vez!
 - Aquí el perro está al lado de la mesa. ¡Inténtalo otra vez!
+- Aquí el perro está arriba del árbol. ¡Inténtalo otra vez!
+- Aquí el perro está cerca del árbol. ¡Inténtalo otra vez!
 - Aquí el perro está debajo de la cama. ¡Inténtalo otra vez!
 - Aquí el perro está debajo de la mesa. ¡Inténtalo otra vez!
+- Aquí el perro está debajo de la silla. ¡Inténtalo otra vez!
+- Aquí el perro está debajo del árbol. ¡Inténtalo otra vez!
 - Aquí el perro está delante de la caja. ¡Inténtalo otra vez!
 - Aquí el perro está delante de la cesta. ¡Inténtalo otra vez!
+- Aquí el perro está delante de las cajas. ¡Inténtalo otra vez!
 - Aquí el perro está dentro de la cesta. ¡Inténtalo otra vez!
 - Aquí el perro está detrás de la caja. ¡Inténtalo otra vez!
+- Aquí el perro está detrás de las cajas. ¡Inténtalo otra vez!
+- Aquí el perro está detrás del árbol. ¡Inténtalo otra vez!
 - Aquí el perro está encima de la caja. ¡Inténtalo otra vez!
 - Aquí el perro está encima de la cama. ¡Inténtalo otra vez!
 - Aquí el perro está encima de la mesa. ¡Inténtalo otra vez!
+- Aquí el perro está encima de la silla. ¡Inténtalo otra vez!
+- Aquí el perro está encima de una caja. ¡Inténtalo otra vez!
+- Aquí el perro está entre las cajas. ¡Inténtalo otra vez!
+- Aquí el perro está fuera de la cesta. ¡Inténtalo otra vez!
+- Aquí el perro está lejos del árbol. ¡Inténtalo otra vez!
+- Busca el balón a la derecha de la silla.
+- Busca el balón a la izquierda de la silla.
 - Busca el balón al lado de la caja.
 - Busca el balón al lado de la cama.
-- Busca el balón al lado de la cesta.
 - Busca el balón al lado de la mesa.
+- Busca el balón arriba del árbol.
+- Busca el balón cerca del árbol.
 - Busca el balón debajo de la cama.
 - Busca el balón debajo de la mesa.
+- Busca el balón debajo de la silla.
+- Busca el balón debajo del árbol.
 - Busca el balón delante de la caja.
 - Busca el balón delante de la cesta.
+- Busca el balón delante de las cajas.
 - Busca el balón dentro de la cesta.
 - Busca el balón detrás de la caja.
+- Busca el balón detrás de las cajas.
+- Busca el balón detrás del árbol.
 - Busca el balón encima de la caja.
 - Busca el balón encima de la cama.
 - Busca el balón encima de la mesa.
+- Busca el balón encima de la silla.
+- Busca el balón encima de una caja.
+- Busca el balón entre las cajas.
+- Busca el balón fuera de la cesta.
+- Busca el balón lejos del árbol.
+- Busca el gato a la derecha de la silla.
+- Busca el gato a la izquierda de la silla.
 - Busca el gato al lado de la caja.
 - Busca el gato al lado de la cama.
-- Busca el gato al lado de la cesta.
 - Busca el gato al lado de la mesa.
+- Busca el gato arriba del árbol.
+- Busca el gato cerca del árbol.
 - Busca el gato debajo de la cama.
 - Busca el gato debajo de la mesa.
+- Busca el gato debajo de la silla.
+- Busca el gato debajo del árbol.
 - Busca el gato delante de la caja.
 - Busca el gato delante de la cesta.
+- Busca el gato delante de las cajas.
 - Busca el gato dentro de la cesta.
 - Busca el gato detrás de la caja.
+- Busca el gato detrás de las cajas.
+- Busca el gato detrás del árbol.
 - Busca el gato encima de la caja.
 - Busca el gato encima de la cama.
 - Busca el gato encima de la mesa.
+- Busca el gato encima de la silla.
+- Busca el gato encima de una caja.
+- Busca el gato entre las cajas.
+- Busca el gato fuera de la cesta.
+- Busca el gato lejos del árbol.
+- Busca el osito a la derecha de la silla.
+- Busca el osito a la izquierda de la silla.
 - Busca el osito al lado de la caja.
 - Busca el osito al lado de la cama.
-- Busca el osito al lado de la cesta.
 - Busca el osito al lado de la mesa.
+- Busca el osito arriba del árbol.
+- Busca el osito cerca del árbol.
 - Busca el osito debajo de la cama.
 - Busca el osito debajo de la mesa.
+- Busca el osito debajo de la silla.
+- Busca el osito debajo del árbol.
 - Busca el osito delante de la caja.
 - Busca el osito delante de la cesta.
+- Busca el osito delante de las cajas.
 - Busca el osito dentro de la cesta.
 - Busca el osito detrás de la caja.
+- Busca el osito detrás de las cajas.
+- Busca el osito detrás del árbol.
 - Busca el osito encima de la caja.
 - Busca el osito encima de la cama.
 - Busca el osito encima de la mesa.
+- Busca el osito encima de la silla.
+- Busca el osito encima de una caja.
+- Busca el osito entre las cajas.
+- Busca el osito fuera de la cesta.
+- Busca el osito lejos del árbol.
+- Busca el perro a la derecha de la silla.
+- Busca el perro a la izquierda de la silla.
 - Busca el perro al lado de la caja.
 - Busca el perro al lado de la cama.
-- Busca el perro al lado de la cesta.
 - Busca el perro al lado de la mesa.
+- Busca el perro arriba del árbol.
+- Busca el perro cerca del árbol.
 - Busca el perro debajo de la cama.
 - Busca el perro debajo de la mesa.
+- Busca el perro debajo de la silla.
+- Busca el perro debajo del árbol.
 - Busca el perro delante de la caja.
 - Busca el perro delante de la cesta.
+- Busca el perro delante de las cajas.
 - Busca el perro dentro de la cesta.
 - Busca el perro detrás de la caja.
+- Busca el perro detrás de las cajas.
+- Busca el perro detrás del árbol.
 - Busca el perro encima de la caja.
 - Busca el perro encima de la cama.
 - Busca el perro encima de la mesa.
+- Busca el perro encima de la silla.
+- Busca el perro encima de una caja.
+- Busca el perro entre las cajas.
+- Busca el perro fuera de la cesta.
+- Busca el perro lejos del árbol.
 
 </details>
 
@@ -1902,165 +2058,321 @@ Cada idioma se graba con dos voces (femenina y masculina).
 
 </details>
 
-<details><summary>positions (157)</summary>
+<details><summary>positions (313)</summary>
 
 - Find the ball behind the box.
+- Find the ball behind the boxes.
+- Find the ball behind the tree.
+- Find the ball between the boxes.
+- Find the ball far from the tree.
 - Find the ball in front of the basket.
 - Find the ball in front of the box.
+- Find the ball in front of the boxes.
 - Find the ball in the basket.
-- Find the ball next to the basket.
+- Find the ball near the tree.
 - Find the ball next to the bed.
 - Find the ball next to the box.
 - Find the ball next to the table.
+- Find the ball on a box.
 - Find the ball on the bed.
 - Find the ball on the box.
+- Find the ball on the chair.
 - Find the ball on the table.
+- Find the ball out of the basket.
+- Find the ball to the left of the chair.
+- Find the ball to the right of the chair.
 - Find the ball under the bed.
+- Find the ball under the chair.
 - Find the ball under the table.
+- Find the ball under the tree.
+- Find the ball up in the tree.
 - Find the cat behind the box.
+- Find the cat behind the boxes.
+- Find the cat behind the tree.
+- Find the cat between the boxes.
+- Find the cat far from the tree.
 - Find the cat in front of the basket.
 - Find the cat in front of the box.
+- Find the cat in front of the boxes.
 - Find the cat in the basket.
-- Find the cat next to the basket.
+- Find the cat near the tree.
 - Find the cat next to the bed.
 - Find the cat next to the box.
 - Find the cat next to the table.
+- Find the cat on a box.
 - Find the cat on the bed.
 - Find the cat on the box.
+- Find the cat on the chair.
 - Find the cat on the table.
+- Find the cat out of the basket.
+- Find the cat to the left of the chair.
+- Find the cat to the right of the chair.
 - Find the cat under the bed.
+- Find the cat under the chair.
 - Find the cat under the table.
+- Find the cat under the tree.
+- Find the cat up in the tree.
 - Find the dog behind the box.
+- Find the dog behind the boxes.
+- Find the dog behind the tree.
+- Find the dog between the boxes.
+- Find the dog far from the tree.
 - Find the dog in front of the basket.
 - Find the dog in front of the box.
+- Find the dog in front of the boxes.
 - Find the dog in the basket.
-- Find the dog next to the basket.
+- Find the dog near the tree.
 - Find the dog next to the bed.
 - Find the dog next to the box.
 - Find the dog next to the table.
+- Find the dog on a box.
 - Find the dog on the bed.
 - Find the dog on the box.
+- Find the dog on the chair.
 - Find the dog on the table.
+- Find the dog out of the basket.
+- Find the dog to the left of the chair.
+- Find the dog to the right of the chair.
 - Find the dog under the bed.
+- Find the dog under the chair.
 - Find the dog under the table.
+- Find the dog under the tree.
+- Find the dog up in the tree.
 - Find the teddy bear behind the box.
+- Find the teddy bear behind the boxes.
+- Find the teddy bear behind the tree.
+- Find the teddy bear between the boxes.
+- Find the teddy bear far from the tree.
 - Find the teddy bear in front of the basket.
 - Find the teddy bear in front of the box.
+- Find the teddy bear in front of the boxes.
 - Find the teddy bear in the basket.
-- Find the teddy bear next to the basket.
+- Find the teddy bear near the tree.
 - Find the teddy bear next to the bed.
 - Find the teddy bear next to the box.
 - Find the teddy bear next to the table.
+- Find the teddy bear on a box.
 - Find the teddy bear on the bed.
 - Find the teddy bear on the box.
+- Find the teddy bear on the chair.
 - Find the teddy bear on the table.
+- Find the teddy bear out of the basket.
+- Find the teddy bear to the left of the chair.
+- Find the teddy bear to the right of the chair.
 - Find the teddy bear under the bed.
+- Find the teddy bear under the chair.
 - Find the teddy bear under the table.
+- Find the teddy bear under the tree.
+- Find the teddy bear up in the tree.
 - Here the ball is behind the box. Try again!
+- Here the ball is behind the boxes. Try again!
+- Here the ball is behind the tree. Try again!
+- Here the ball is between the boxes. Try again!
+- Here the ball is far from the tree. Try again!
 - Here the ball is in front of the basket. Try again!
 - Here the ball is in front of the box. Try again!
+- Here the ball is in front of the boxes. Try again!
 - Here the ball is in the basket. Try again!
-- Here the ball is next to the basket. Try again!
+- Here the ball is near the tree. Try again!
 - Here the ball is next to the bed. Try again!
 - Here the ball is next to the box. Try again!
 - Here the ball is next to the table. Try again!
+- Here the ball is on a box. Try again!
 - Here the ball is on the bed. Try again!
 - Here the ball is on the box. Try again!
+- Here the ball is on the chair. Try again!
 - Here the ball is on the table. Try again!
+- Here the ball is out of the basket. Try again!
+- Here the ball is to the left of the chair. Try again!
+- Here the ball is to the right of the chair. Try again!
 - Here the ball is under the bed. Try again!
+- Here the ball is under the chair. Try again!
 - Here the ball is under the table. Try again!
+- Here the ball is under the tree. Try again!
+- Here the ball is up in the tree. Try again!
 - Here the cat is behind the box. Try again!
+- Here the cat is behind the boxes. Try again!
+- Here the cat is behind the tree. Try again!
+- Here the cat is between the boxes. Try again!
+- Here the cat is far from the tree. Try again!
 - Here the cat is in front of the basket. Try again!
 - Here the cat is in front of the box. Try again!
+- Here the cat is in front of the boxes. Try again!
 - Here the cat is in the basket. Try again!
-- Here the cat is next to the basket. Try again!
+- Here the cat is near the tree. Try again!
 - Here the cat is next to the bed. Try again!
 - Here the cat is next to the box. Try again!
 - Here the cat is next to the table. Try again!
+- Here the cat is on a box. Try again!
 - Here the cat is on the bed. Try again!
 - Here the cat is on the box. Try again!
+- Here the cat is on the chair. Try again!
 - Here the cat is on the table. Try again!
+- Here the cat is out of the basket. Try again!
+- Here the cat is to the left of the chair. Try again!
+- Here the cat is to the right of the chair. Try again!
 - Here the cat is under the bed. Try again!
+- Here the cat is under the chair. Try again!
 - Here the cat is under the table. Try again!
+- Here the cat is under the tree. Try again!
+- Here the cat is up in the tree. Try again!
 - Here the dog is behind the box. Try again!
+- Here the dog is behind the boxes. Try again!
+- Here the dog is behind the tree. Try again!
+- Here the dog is between the boxes. Try again!
+- Here the dog is far from the tree. Try again!
 - Here the dog is in front of the basket. Try again!
 - Here the dog is in front of the box. Try again!
+- Here the dog is in front of the boxes. Try again!
 - Here the dog is in the basket. Try again!
-- Here the dog is next to the basket. Try again!
+- Here the dog is near the tree. Try again!
 - Here the dog is next to the bed. Try again!
 - Here the dog is next to the box. Try again!
 - Here the dog is next to the table. Try again!
+- Here the dog is on a box. Try again!
 - Here the dog is on the bed. Try again!
 - Here the dog is on the box. Try again!
+- Here the dog is on the chair. Try again!
 - Here the dog is on the table. Try again!
+- Here the dog is out of the basket. Try again!
+- Here the dog is to the left of the chair. Try again!
+- Here the dog is to the right of the chair. Try again!
 - Here the dog is under the bed. Try again!
+- Here the dog is under the chair. Try again!
 - Here the dog is under the table. Try again!
+- Here the dog is under the tree. Try again!
+- Here the dog is up in the tree. Try again!
 - Here the teddy bear is behind the box. Try again!
+- Here the teddy bear is behind the boxes. Try again!
+- Here the teddy bear is behind the tree. Try again!
+- Here the teddy bear is between the boxes. Try again!
+- Here the teddy bear is far from the tree. Try again!
 - Here the teddy bear is in front of the basket. Try again!
 - Here the teddy bear is in front of the box. Try again!
+- Here the teddy bear is in front of the boxes. Try again!
 - Here the teddy bear is in the basket. Try again!
-- Here the teddy bear is next to the basket. Try again!
+- Here the teddy bear is near the tree. Try again!
 - Here the teddy bear is next to the bed. Try again!
 - Here the teddy bear is next to the box. Try again!
 - Here the teddy bear is next to the table. Try again!
+- Here the teddy bear is on a box. Try again!
 - Here the teddy bear is on the bed. Try again!
 - Here the teddy bear is on the box. Try again!
+- Here the teddy bear is on the chair. Try again!
 - Here the teddy bear is on the table. Try again!
+- Here the teddy bear is out of the basket. Try again!
+- Here the teddy bear is to the left of the chair. Try again!
+- Here the teddy bear is to the right of the chair. Try again!
 - Here the teddy bear is under the bed. Try again!
+- Here the teddy bear is under the chair. Try again!
 - Here the teddy bear is under the table. Try again!
+- Here the teddy bear is under the tree. Try again!
+- Here the teddy bear is up in the tree. Try again!
 - Well done!
 - Yes! The ball is behind the box.
+- Yes! The ball is behind the boxes.
+- Yes! The ball is behind the tree.
+- Yes! The ball is between the boxes.
+- Yes! The ball is far from the tree.
 - Yes! The ball is in front of the basket.
 - Yes! The ball is in front of the box.
+- Yes! The ball is in front of the boxes.
 - Yes! The ball is in the basket.
-- Yes! The ball is next to the basket.
+- Yes! The ball is near the tree.
 - Yes! The ball is next to the bed.
 - Yes! The ball is next to the box.
 - Yes! The ball is next to the table.
+- Yes! The ball is on a box.
 - Yes! The ball is on the bed.
 - Yes! The ball is on the box.
+- Yes! The ball is on the chair.
 - Yes! The ball is on the table.
+- Yes! The ball is out of the basket.
+- Yes! The ball is to the left of the chair.
+- Yes! The ball is to the right of the chair.
 - Yes! The ball is under the bed.
+- Yes! The ball is under the chair.
 - Yes! The ball is under the table.
+- Yes! The ball is under the tree.
+- Yes! The ball is up in the tree.
 - Yes! The cat is behind the box.
+- Yes! The cat is behind the boxes.
+- Yes! The cat is behind the tree.
+- Yes! The cat is between the boxes.
+- Yes! The cat is far from the tree.
 - Yes! The cat is in front of the basket.
 - Yes! The cat is in front of the box.
+- Yes! The cat is in front of the boxes.
 - Yes! The cat is in the basket.
-- Yes! The cat is next to the basket.
+- Yes! The cat is near the tree.
 - Yes! The cat is next to the bed.
 - Yes! The cat is next to the box.
 - Yes! The cat is next to the table.
+- Yes! The cat is on a box.
 - Yes! The cat is on the bed.
 - Yes! The cat is on the box.
+- Yes! The cat is on the chair.
 - Yes! The cat is on the table.
+- Yes! The cat is out of the basket.
+- Yes! The cat is to the left of the chair.
+- Yes! The cat is to the right of the chair.
 - Yes! The cat is under the bed.
+- Yes! The cat is under the chair.
 - Yes! The cat is under the table.
+- Yes! The cat is under the tree.
+- Yes! The cat is up in the tree.
 - Yes! The dog is behind the box.
+- Yes! The dog is behind the boxes.
+- Yes! The dog is behind the tree.
+- Yes! The dog is between the boxes.
+- Yes! The dog is far from the tree.
 - Yes! The dog is in front of the basket.
 - Yes! The dog is in front of the box.
+- Yes! The dog is in front of the boxes.
 - Yes! The dog is in the basket.
-- Yes! The dog is next to the basket.
+- Yes! The dog is near the tree.
 - Yes! The dog is next to the bed.
 - Yes! The dog is next to the box.
 - Yes! The dog is next to the table.
+- Yes! The dog is on a box.
 - Yes! The dog is on the bed.
 - Yes! The dog is on the box.
+- Yes! The dog is on the chair.
 - Yes! The dog is on the table.
+- Yes! The dog is out of the basket.
+- Yes! The dog is to the left of the chair.
+- Yes! The dog is to the right of the chair.
 - Yes! The dog is under the bed.
+- Yes! The dog is under the chair.
 - Yes! The dog is under the table.
+- Yes! The dog is under the tree.
+- Yes! The dog is up in the tree.
 - Yes! The teddy bear is behind the box.
+- Yes! The teddy bear is behind the boxes.
+- Yes! The teddy bear is behind the tree.
+- Yes! The teddy bear is between the boxes.
+- Yes! The teddy bear is far from the tree.
 - Yes! The teddy bear is in front of the basket.
 - Yes! The teddy bear is in front of the box.
+- Yes! The teddy bear is in front of the boxes.
 - Yes! The teddy bear is in the basket.
-- Yes! The teddy bear is next to the basket.
+- Yes! The teddy bear is near the tree.
 - Yes! The teddy bear is next to the bed.
 - Yes! The teddy bear is next to the box.
 - Yes! The teddy bear is next to the table.
+- Yes! The teddy bear is on a box.
 - Yes! The teddy bear is on the bed.
 - Yes! The teddy bear is on the box.
+- Yes! The teddy bear is on the chair.
 - Yes! The teddy bear is on the table.
+- Yes! The teddy bear is out of the basket.
+- Yes! The teddy bear is to the left of the chair.
+- Yes! The teddy bear is to the right of the chair.
 - Yes! The teddy bear is under the bed.
+- Yes! The teddy bear is under the chair.
 - Yes! The teddy bear is under the table.
+- Yes! The teddy bear is under the tree.
+- Yes! The teddy bear is up in the tree.
 
 </details>
 
@@ -3169,165 +3481,321 @@ Cada idioma se graba con dos voces (femenina y masculina).
 
 </details>
 
-<details><summary>positions (157)</summary>
+<details><summary>positions (313)</summary>
 
+- Aqui, a bola está à direita da cadeira. Tenta outra vez!
+- Aqui, a bola está à esquerda da cadeira. Tenta outra vez!
 - Aqui, a bola está à frente da caixa. Tenta outra vez!
+- Aqui, a bola está à frente das caixas. Tenta outra vez!
 - Aqui, a bola está à frente do cesto. Tenta outra vez!
 - Aqui, a bola está ao lado da caixa. Tenta outra vez!
 - Aqui, a bola está ao lado da cama. Tenta outra vez!
 - Aqui, a bola está ao lado da mesa. Tenta outra vez!
-- Aqui, a bola está ao lado do cesto. Tenta outra vez!
+- Aqui, a bola está atrás da árvore. Tenta outra vez!
 - Aqui, a bola está atrás da caixa. Tenta outra vez!
+- Aqui, a bola está atrás das caixas. Tenta outra vez!
+- Aqui, a bola está debaixo da árvore. Tenta outra vez!
+- Aqui, a bola está debaixo da cadeira. Tenta outra vez!
 - Aqui, a bola está debaixo da cama. Tenta outra vez!
 - Aqui, a bola está debaixo da mesa. Tenta outra vez!
 - Aqui, a bola está dentro do cesto. Tenta outra vez!
+- Aqui, a bola está em cima da árvore. Tenta outra vez!
+- Aqui, a bola está em cima da cadeira. Tenta outra vez!
 - Aqui, a bola está em cima da caixa. Tenta outra vez!
 - Aqui, a bola está em cima da cama. Tenta outra vez!
 - Aqui, a bola está em cima da mesa. Tenta outra vez!
+- Aqui, a bola está em cima de uma caixa. Tenta outra vez!
+- Aqui, a bola está entre as caixas. Tenta outra vez!
+- Aqui, a bola está fora do cesto. Tenta outra vez!
+- Aqui, a bola está longe da árvore. Tenta outra vez!
+- Aqui, a bola está perto da árvore. Tenta outra vez!
+- Aqui, o cão está à direita da cadeira. Tenta outra vez!
+- Aqui, o cão está à esquerda da cadeira. Tenta outra vez!
 - Aqui, o cão está à frente da caixa. Tenta outra vez!
+- Aqui, o cão está à frente das caixas. Tenta outra vez!
 - Aqui, o cão está à frente do cesto. Tenta outra vez!
 - Aqui, o cão está ao lado da caixa. Tenta outra vez!
 - Aqui, o cão está ao lado da cama. Tenta outra vez!
 - Aqui, o cão está ao lado da mesa. Tenta outra vez!
-- Aqui, o cão está ao lado do cesto. Tenta outra vez!
+- Aqui, o cão está atrás da árvore. Tenta outra vez!
 - Aqui, o cão está atrás da caixa. Tenta outra vez!
+- Aqui, o cão está atrás das caixas. Tenta outra vez!
+- Aqui, o cão está debaixo da árvore. Tenta outra vez!
+- Aqui, o cão está debaixo da cadeira. Tenta outra vez!
 - Aqui, o cão está debaixo da cama. Tenta outra vez!
 - Aqui, o cão está debaixo da mesa. Tenta outra vez!
 - Aqui, o cão está dentro do cesto. Tenta outra vez!
+- Aqui, o cão está em cima da árvore. Tenta outra vez!
+- Aqui, o cão está em cima da cadeira. Tenta outra vez!
 - Aqui, o cão está em cima da caixa. Tenta outra vez!
 - Aqui, o cão está em cima da cama. Tenta outra vez!
 - Aqui, o cão está em cima da mesa. Tenta outra vez!
+- Aqui, o cão está em cima de uma caixa. Tenta outra vez!
+- Aqui, o cão está entre as caixas. Tenta outra vez!
+- Aqui, o cão está fora do cesto. Tenta outra vez!
+- Aqui, o cão está longe da árvore. Tenta outra vez!
+- Aqui, o cão está perto da árvore. Tenta outra vez!
+- Aqui, o gato está à direita da cadeira. Tenta outra vez!
+- Aqui, o gato está à esquerda da cadeira. Tenta outra vez!
 - Aqui, o gato está à frente da caixa. Tenta outra vez!
+- Aqui, o gato está à frente das caixas. Tenta outra vez!
 - Aqui, o gato está à frente do cesto. Tenta outra vez!
 - Aqui, o gato está ao lado da caixa. Tenta outra vez!
 - Aqui, o gato está ao lado da cama. Tenta outra vez!
 - Aqui, o gato está ao lado da mesa. Tenta outra vez!
-- Aqui, o gato está ao lado do cesto. Tenta outra vez!
+- Aqui, o gato está atrás da árvore. Tenta outra vez!
 - Aqui, o gato está atrás da caixa. Tenta outra vez!
+- Aqui, o gato está atrás das caixas. Tenta outra vez!
+- Aqui, o gato está debaixo da árvore. Tenta outra vez!
+- Aqui, o gato está debaixo da cadeira. Tenta outra vez!
 - Aqui, o gato está debaixo da cama. Tenta outra vez!
 - Aqui, o gato está debaixo da mesa. Tenta outra vez!
 - Aqui, o gato está dentro do cesto. Tenta outra vez!
+- Aqui, o gato está em cima da árvore. Tenta outra vez!
+- Aqui, o gato está em cima da cadeira. Tenta outra vez!
 - Aqui, o gato está em cima da caixa. Tenta outra vez!
 - Aqui, o gato está em cima da cama. Tenta outra vez!
 - Aqui, o gato está em cima da mesa. Tenta outra vez!
+- Aqui, o gato está em cima de uma caixa. Tenta outra vez!
+- Aqui, o gato está entre as caixas. Tenta outra vez!
+- Aqui, o gato está fora do cesto. Tenta outra vez!
+- Aqui, o gato está longe da árvore. Tenta outra vez!
+- Aqui, o gato está perto da árvore. Tenta outra vez!
+- Aqui, o ursinho está à direita da cadeira. Tenta outra vez!
+- Aqui, o ursinho está à esquerda da cadeira. Tenta outra vez!
 - Aqui, o ursinho está à frente da caixa. Tenta outra vez!
+- Aqui, o ursinho está à frente das caixas. Tenta outra vez!
 - Aqui, o ursinho está à frente do cesto. Tenta outra vez!
 - Aqui, o ursinho está ao lado da caixa. Tenta outra vez!
 - Aqui, o ursinho está ao lado da cama. Tenta outra vez!
 - Aqui, o ursinho está ao lado da mesa. Tenta outra vez!
-- Aqui, o ursinho está ao lado do cesto. Tenta outra vez!
+- Aqui, o ursinho está atrás da árvore. Tenta outra vez!
 - Aqui, o ursinho está atrás da caixa. Tenta outra vez!
+- Aqui, o ursinho está atrás das caixas. Tenta outra vez!
+- Aqui, o ursinho está debaixo da árvore. Tenta outra vez!
+- Aqui, o ursinho está debaixo da cadeira. Tenta outra vez!
 - Aqui, o ursinho está debaixo da cama. Tenta outra vez!
 - Aqui, o ursinho está debaixo da mesa. Tenta outra vez!
 - Aqui, o ursinho está dentro do cesto. Tenta outra vez!
+- Aqui, o ursinho está em cima da árvore. Tenta outra vez!
+- Aqui, o ursinho está em cima da cadeira. Tenta outra vez!
 - Aqui, o ursinho está em cima da caixa. Tenta outra vez!
 - Aqui, o ursinho está em cima da cama. Tenta outra vez!
 - Aqui, o ursinho está em cima da mesa. Tenta outra vez!
+- Aqui, o ursinho está em cima de uma caixa. Tenta outra vez!
+- Aqui, o ursinho está entre as caixas. Tenta outra vez!
+- Aqui, o ursinho está fora do cesto. Tenta outra vez!
+- Aqui, o ursinho está longe da árvore. Tenta outra vez!
+- Aqui, o ursinho está perto da árvore. Tenta outra vez!
+- Encontra a bola à direita da cadeira.
+- Encontra a bola à esquerda da cadeira.
 - Encontra a bola à frente da caixa.
+- Encontra a bola à frente das caixas.
 - Encontra a bola à frente do cesto.
 - Encontra a bola ao lado da caixa.
 - Encontra a bola ao lado da cama.
 - Encontra a bola ao lado da mesa.
-- Encontra a bola ao lado do cesto.
+- Encontra a bola atrás da árvore.
 - Encontra a bola atrás da caixa.
+- Encontra a bola atrás das caixas.
+- Encontra a bola debaixo da árvore.
+- Encontra a bola debaixo da cadeira.
 - Encontra a bola debaixo da cama.
 - Encontra a bola debaixo da mesa.
 - Encontra a bola dentro do cesto.
+- Encontra a bola em cima da árvore.
+- Encontra a bola em cima da cadeira.
 - Encontra a bola em cima da caixa.
 - Encontra a bola em cima da cama.
 - Encontra a bola em cima da mesa.
+- Encontra a bola em cima de uma caixa.
+- Encontra a bola entre as caixas.
+- Encontra a bola fora do cesto.
+- Encontra a bola longe da árvore.
+- Encontra a bola perto da árvore.
+- Encontra o cão à direita da cadeira.
+- Encontra o cão à esquerda da cadeira.
 - Encontra o cão à frente da caixa.
+- Encontra o cão à frente das caixas.
 - Encontra o cão à frente do cesto.
 - Encontra o cão ao lado da caixa.
 - Encontra o cão ao lado da cama.
 - Encontra o cão ao lado da mesa.
-- Encontra o cão ao lado do cesto.
+- Encontra o cão atrás da árvore.
 - Encontra o cão atrás da caixa.
+- Encontra o cão atrás das caixas.
+- Encontra o cão debaixo da árvore.
+- Encontra o cão debaixo da cadeira.
 - Encontra o cão debaixo da cama.
 - Encontra o cão debaixo da mesa.
 - Encontra o cão dentro do cesto.
+- Encontra o cão em cima da árvore.
+- Encontra o cão em cima da cadeira.
 - Encontra o cão em cima da caixa.
 - Encontra o cão em cima da cama.
 - Encontra o cão em cima da mesa.
+- Encontra o cão em cima de uma caixa.
+- Encontra o cão entre as caixas.
+- Encontra o cão fora do cesto.
+- Encontra o cão longe da árvore.
+- Encontra o cão perto da árvore.
+- Encontra o gato à direita da cadeira.
+- Encontra o gato à esquerda da cadeira.
 - Encontra o gato à frente da caixa.
+- Encontra o gato à frente das caixas.
 - Encontra o gato à frente do cesto.
 - Encontra o gato ao lado da caixa.
 - Encontra o gato ao lado da cama.
 - Encontra o gato ao lado da mesa.
-- Encontra o gato ao lado do cesto.
+- Encontra o gato atrás da árvore.
 - Encontra o gato atrás da caixa.
+- Encontra o gato atrás das caixas.
+- Encontra o gato debaixo da árvore.
+- Encontra o gato debaixo da cadeira.
 - Encontra o gato debaixo da cama.
 - Encontra o gato debaixo da mesa.
 - Encontra o gato dentro do cesto.
+- Encontra o gato em cima da árvore.
+- Encontra o gato em cima da cadeira.
 - Encontra o gato em cima da caixa.
 - Encontra o gato em cima da cama.
 - Encontra o gato em cima da mesa.
+- Encontra o gato em cima de uma caixa.
+- Encontra o gato entre as caixas.
+- Encontra o gato fora do cesto.
+- Encontra o gato longe da árvore.
+- Encontra o gato perto da árvore.
+- Encontra o ursinho à direita da cadeira.
+- Encontra o ursinho à esquerda da cadeira.
 - Encontra o ursinho à frente da caixa.
+- Encontra o ursinho à frente das caixas.
 - Encontra o ursinho à frente do cesto.
 - Encontra o ursinho ao lado da caixa.
 - Encontra o ursinho ao lado da cama.
 - Encontra o ursinho ao lado da mesa.
-- Encontra o ursinho ao lado do cesto.
+- Encontra o ursinho atrás da árvore.
 - Encontra o ursinho atrás da caixa.
+- Encontra o ursinho atrás das caixas.
+- Encontra o ursinho debaixo da árvore.
+- Encontra o ursinho debaixo da cadeira.
 - Encontra o ursinho debaixo da cama.
 - Encontra o ursinho debaixo da mesa.
 - Encontra o ursinho dentro do cesto.
+- Encontra o ursinho em cima da árvore.
+- Encontra o ursinho em cima da cadeira.
 - Encontra o ursinho em cima da caixa.
 - Encontra o ursinho em cima da cama.
 - Encontra o ursinho em cima da mesa.
+- Encontra o ursinho em cima de uma caixa.
+- Encontra o ursinho entre as caixas.
+- Encontra o ursinho fora do cesto.
+- Encontra o ursinho longe da árvore.
+- Encontra o ursinho perto da árvore.
 - Muito bem!
+- Sim! A bola está à direita da cadeira.
+- Sim! A bola está à esquerda da cadeira.
 - Sim! A bola está à frente da caixa.
+- Sim! A bola está à frente das caixas.
 - Sim! A bola está à frente do cesto.
 - Sim! A bola está ao lado da caixa.
 - Sim! A bola está ao lado da cama.
 - Sim! A bola está ao lado da mesa.
-- Sim! A bola está ao lado do cesto.
+- Sim! A bola está atrás da árvore.
 - Sim! A bola está atrás da caixa.
+- Sim! A bola está atrás das caixas.
+- Sim! A bola está debaixo da árvore.
+- Sim! A bola está debaixo da cadeira.
 - Sim! A bola está debaixo da cama.
 - Sim! A bola está debaixo da mesa.
 - Sim! A bola está dentro do cesto.
+- Sim! A bola está em cima da árvore.
+- Sim! A bola está em cima da cadeira.
 - Sim! A bola está em cima da caixa.
 - Sim! A bola está em cima da cama.
 - Sim! A bola está em cima da mesa.
+- Sim! A bola está em cima de uma caixa.
+- Sim! A bola está entre as caixas.
+- Sim! A bola está fora do cesto.
+- Sim! A bola está longe da árvore.
+- Sim! A bola está perto da árvore.
+- Sim! O cão está à direita da cadeira.
+- Sim! O cão está à esquerda da cadeira.
 - Sim! O cão está à frente da caixa.
+- Sim! O cão está à frente das caixas.
 - Sim! O cão está à frente do cesto.
 - Sim! O cão está ao lado da caixa.
 - Sim! O cão está ao lado da cama.
 - Sim! O cão está ao lado da mesa.
-- Sim! O cão está ao lado do cesto.
+- Sim! O cão está atrás da árvore.
 - Sim! O cão está atrás da caixa.
+- Sim! O cão está atrás das caixas.
+- Sim! O cão está debaixo da árvore.
+- Sim! O cão está debaixo da cadeira.
 - Sim! O cão está debaixo da cama.
 - Sim! O cão está debaixo da mesa.
 - Sim! O cão está dentro do cesto.
+- Sim! O cão está em cima da árvore.
+- Sim! O cão está em cima da cadeira.
 - Sim! O cão está em cima da caixa.
 - Sim! O cão está em cima da cama.
 - Sim! O cão está em cima da mesa.
+- Sim! O cão está em cima de uma caixa.
+- Sim! O cão está entre as caixas.
+- Sim! O cão está fora do cesto.
+- Sim! O cão está longe da árvore.
+- Sim! O cão está perto da árvore.
+- Sim! O gato está à direita da cadeira.
+- Sim! O gato está à esquerda da cadeira.
 - Sim! O gato está à frente da caixa.
+- Sim! O gato está à frente das caixas.
 - Sim! O gato está à frente do cesto.
 - Sim! O gato está ao lado da caixa.
 - Sim! O gato está ao lado da cama.
 - Sim! O gato está ao lado da mesa.
-- Sim! O gato está ao lado do cesto.
+- Sim! O gato está atrás da árvore.
 - Sim! O gato está atrás da caixa.
+- Sim! O gato está atrás das caixas.
+- Sim! O gato está debaixo da árvore.
+- Sim! O gato está debaixo da cadeira.
 - Sim! O gato está debaixo da cama.
 - Sim! O gato está debaixo da mesa.
 - Sim! O gato está dentro do cesto.
+- Sim! O gato está em cima da árvore.
+- Sim! O gato está em cima da cadeira.
 - Sim! O gato está em cima da caixa.
 - Sim! O gato está em cima da cama.
 - Sim! O gato está em cima da mesa.
+- Sim! O gato está em cima de uma caixa.
+- Sim! O gato está entre as caixas.
+- Sim! O gato está fora do cesto.
+- Sim! O gato está longe da árvore.
+- Sim! O gato está perto da árvore.
+- Sim! O ursinho está à direita da cadeira.
+- Sim! O ursinho está à esquerda da cadeira.
 - Sim! O ursinho está à frente da caixa.
+- Sim! O ursinho está à frente das caixas.
 - Sim! O ursinho está à frente do cesto.
 - Sim! O ursinho está ao lado da caixa.
 - Sim! O ursinho está ao lado da cama.
 - Sim! O ursinho está ao lado da mesa.
-- Sim! O ursinho está ao lado do cesto.
+- Sim! O ursinho está atrás da árvore.
 - Sim! O ursinho está atrás da caixa.
+- Sim! O ursinho está atrás das caixas.
+- Sim! O ursinho está debaixo da árvore.
+- Sim! O ursinho está debaixo da cadeira.
 - Sim! O ursinho está debaixo da cama.
 - Sim! O ursinho está debaixo da mesa.
 - Sim! O ursinho está dentro do cesto.
+- Sim! O ursinho está em cima da árvore.
+- Sim! O ursinho está em cima da cadeira.
 - Sim! O ursinho está em cima da caixa.
 - Sim! O ursinho está em cima da cama.
 - Sim! O ursinho está em cima da mesa.
+- Sim! O ursinho está em cima de uma caixa.
+- Sim! O ursinho está entre as caixas.
+- Sim! O ursinho está fora do cesto.
+- Sim! O ursinho está longe da árvore.
+- Sim! O ursinho está perto da árvore.
 
 </details>
 
@@ -4426,165 +4894,321 @@ Cada idioma se graba con dos voces (femenina y masculina).
 
 </details>
 
-<details><summary>positions (157)</summary>
+<details><summary>positions (313)</summary>
 
 - Bravo !
 - Ici, l'ourson est à côté de la boîte. Essaie encore !
 - Ici, l'ourson est à côté de la table. Essaie encore !
 - Ici, l'ourson est à côté du lit. Essaie encore !
-- Ici, l'ourson est à côté du panier. Essaie encore !
+- Ici, l'ourson est à droite de la chaise. Essaie encore !
+- Ici, l'ourson est à gauche de la chaise. Essaie encore !
+- Ici, l'ourson est dans l'arbre. Essaie encore !
 - Ici, l'ourson est dans le panier. Essaie encore !
+- Ici, l'ourson est derrière l'arbre. Essaie encore !
 - Ici, l'ourson est derrière la boîte. Essaie encore !
+- Ici, l'ourson est derrière les boîtes. Essaie encore !
 - Ici, l'ourson est devant la boîte. Essaie encore !
 - Ici, l'ourson est devant le panier. Essaie encore !
+- Ici, l'ourson est devant les boîtes. Essaie encore !
+- Ici, l'ourson est entre les boîtes. Essaie encore !
+- Ici, l'ourson est hors du panier. Essaie encore !
+- Ici, l'ourson est loin de l'arbre. Essaie encore !
+- Ici, l'ourson est près de l'arbre. Essaie encore !
+- Ici, l'ourson est sous l'arbre. Essaie encore !
+- Ici, l'ourson est sous la chaise. Essaie encore !
 - Ici, l'ourson est sous la table. Essaie encore !
 - Ici, l'ourson est sous le lit. Essaie encore !
 - Ici, l'ourson est sur la boîte. Essaie encore !
+- Ici, l'ourson est sur la chaise. Essaie encore !
 - Ici, l'ourson est sur la table. Essaie encore !
 - Ici, l'ourson est sur le lit. Essaie encore !
+- Ici, l'ourson est sur une boîte. Essaie encore !
 - Ici, le ballon est à côté de la boîte. Essaie encore !
 - Ici, le ballon est à côté de la table. Essaie encore !
 - Ici, le ballon est à côté du lit. Essaie encore !
-- Ici, le ballon est à côté du panier. Essaie encore !
+- Ici, le ballon est à droite de la chaise. Essaie encore !
+- Ici, le ballon est à gauche de la chaise. Essaie encore !
+- Ici, le ballon est dans l'arbre. Essaie encore !
 - Ici, le ballon est dans le panier. Essaie encore !
+- Ici, le ballon est derrière l'arbre. Essaie encore !
 - Ici, le ballon est derrière la boîte. Essaie encore !
+- Ici, le ballon est derrière les boîtes. Essaie encore !
 - Ici, le ballon est devant la boîte. Essaie encore !
 - Ici, le ballon est devant le panier. Essaie encore !
+- Ici, le ballon est devant les boîtes. Essaie encore !
+- Ici, le ballon est entre les boîtes. Essaie encore !
+- Ici, le ballon est hors du panier. Essaie encore !
+- Ici, le ballon est loin de l'arbre. Essaie encore !
+- Ici, le ballon est près de l'arbre. Essaie encore !
+- Ici, le ballon est sous l'arbre. Essaie encore !
+- Ici, le ballon est sous la chaise. Essaie encore !
 - Ici, le ballon est sous la table. Essaie encore !
 - Ici, le ballon est sous le lit. Essaie encore !
 - Ici, le ballon est sur la boîte. Essaie encore !
+- Ici, le ballon est sur la chaise. Essaie encore !
 - Ici, le ballon est sur la table. Essaie encore !
 - Ici, le ballon est sur le lit. Essaie encore !
+- Ici, le ballon est sur une boîte. Essaie encore !
 - Ici, le chat est à côté de la boîte. Essaie encore !
 - Ici, le chat est à côté de la table. Essaie encore !
 - Ici, le chat est à côté du lit. Essaie encore !
-- Ici, le chat est à côté du panier. Essaie encore !
+- Ici, le chat est à droite de la chaise. Essaie encore !
+- Ici, le chat est à gauche de la chaise. Essaie encore !
+- Ici, le chat est dans l'arbre. Essaie encore !
 - Ici, le chat est dans le panier. Essaie encore !
+- Ici, le chat est derrière l'arbre. Essaie encore !
 - Ici, le chat est derrière la boîte. Essaie encore !
+- Ici, le chat est derrière les boîtes. Essaie encore !
 - Ici, le chat est devant la boîte. Essaie encore !
 - Ici, le chat est devant le panier. Essaie encore !
+- Ici, le chat est devant les boîtes. Essaie encore !
+- Ici, le chat est entre les boîtes. Essaie encore !
+- Ici, le chat est hors du panier. Essaie encore !
+- Ici, le chat est loin de l'arbre. Essaie encore !
+- Ici, le chat est près de l'arbre. Essaie encore !
+- Ici, le chat est sous l'arbre. Essaie encore !
+- Ici, le chat est sous la chaise. Essaie encore !
 - Ici, le chat est sous la table. Essaie encore !
 - Ici, le chat est sous le lit. Essaie encore !
 - Ici, le chat est sur la boîte. Essaie encore !
+- Ici, le chat est sur la chaise. Essaie encore !
 - Ici, le chat est sur la table. Essaie encore !
 - Ici, le chat est sur le lit. Essaie encore !
+- Ici, le chat est sur une boîte. Essaie encore !
 - Ici, le chien est à côté de la boîte. Essaie encore !
 - Ici, le chien est à côté de la table. Essaie encore !
 - Ici, le chien est à côté du lit. Essaie encore !
-- Ici, le chien est à côté du panier. Essaie encore !
+- Ici, le chien est à droite de la chaise. Essaie encore !
+- Ici, le chien est à gauche de la chaise. Essaie encore !
+- Ici, le chien est dans l'arbre. Essaie encore !
 - Ici, le chien est dans le panier. Essaie encore !
+- Ici, le chien est derrière l'arbre. Essaie encore !
 - Ici, le chien est derrière la boîte. Essaie encore !
+- Ici, le chien est derrière les boîtes. Essaie encore !
 - Ici, le chien est devant la boîte. Essaie encore !
 - Ici, le chien est devant le panier. Essaie encore !
+- Ici, le chien est devant les boîtes. Essaie encore !
+- Ici, le chien est entre les boîtes. Essaie encore !
+- Ici, le chien est hors du panier. Essaie encore !
+- Ici, le chien est loin de l'arbre. Essaie encore !
+- Ici, le chien est près de l'arbre. Essaie encore !
+- Ici, le chien est sous l'arbre. Essaie encore !
+- Ici, le chien est sous la chaise. Essaie encore !
 - Ici, le chien est sous la table. Essaie encore !
 - Ici, le chien est sous le lit. Essaie encore !
 - Ici, le chien est sur la boîte. Essaie encore !
+- Ici, le chien est sur la chaise. Essaie encore !
 - Ici, le chien est sur la table. Essaie encore !
 - Ici, le chien est sur le lit. Essaie encore !
+- Ici, le chien est sur une boîte. Essaie encore !
 - Oui ! L'ourson est à côté de la boîte.
 - Oui ! L'ourson est à côté de la table.
 - Oui ! L'ourson est à côté du lit.
-- Oui ! L'ourson est à côté du panier.
+- Oui ! L'ourson est à droite de la chaise.
+- Oui ! L'ourson est à gauche de la chaise.
+- Oui ! L'ourson est dans l'arbre.
 - Oui ! L'ourson est dans le panier.
+- Oui ! L'ourson est derrière l'arbre.
 - Oui ! L'ourson est derrière la boîte.
+- Oui ! L'ourson est derrière les boîtes.
 - Oui ! L'ourson est devant la boîte.
 - Oui ! L'ourson est devant le panier.
+- Oui ! L'ourson est devant les boîtes.
+- Oui ! L'ourson est entre les boîtes.
+- Oui ! L'ourson est hors du panier.
+- Oui ! L'ourson est loin de l'arbre.
+- Oui ! L'ourson est près de l'arbre.
+- Oui ! L'ourson est sous l'arbre.
+- Oui ! L'ourson est sous la chaise.
 - Oui ! L'ourson est sous la table.
 - Oui ! L'ourson est sous le lit.
 - Oui ! L'ourson est sur la boîte.
+- Oui ! L'ourson est sur la chaise.
 - Oui ! L'ourson est sur la table.
 - Oui ! L'ourson est sur le lit.
+- Oui ! L'ourson est sur une boîte.
 - Oui ! Le ballon est à côté de la boîte.
 - Oui ! Le ballon est à côté de la table.
 - Oui ! Le ballon est à côté du lit.
-- Oui ! Le ballon est à côté du panier.
+- Oui ! Le ballon est à droite de la chaise.
+- Oui ! Le ballon est à gauche de la chaise.
+- Oui ! Le ballon est dans l'arbre.
 - Oui ! Le ballon est dans le panier.
+- Oui ! Le ballon est derrière l'arbre.
 - Oui ! Le ballon est derrière la boîte.
+- Oui ! Le ballon est derrière les boîtes.
 - Oui ! Le ballon est devant la boîte.
 - Oui ! Le ballon est devant le panier.
+- Oui ! Le ballon est devant les boîtes.
+- Oui ! Le ballon est entre les boîtes.
+- Oui ! Le ballon est hors du panier.
+- Oui ! Le ballon est loin de l'arbre.
+- Oui ! Le ballon est près de l'arbre.
+- Oui ! Le ballon est sous l'arbre.
+- Oui ! Le ballon est sous la chaise.
 - Oui ! Le ballon est sous la table.
 - Oui ! Le ballon est sous le lit.
 - Oui ! Le ballon est sur la boîte.
+- Oui ! Le ballon est sur la chaise.
 - Oui ! Le ballon est sur la table.
 - Oui ! Le ballon est sur le lit.
+- Oui ! Le ballon est sur une boîte.
 - Oui ! Le chat est à côté de la boîte.
 - Oui ! Le chat est à côté de la table.
 - Oui ! Le chat est à côté du lit.
-- Oui ! Le chat est à côté du panier.
+- Oui ! Le chat est à droite de la chaise.
+- Oui ! Le chat est à gauche de la chaise.
+- Oui ! Le chat est dans l'arbre.
 - Oui ! Le chat est dans le panier.
+- Oui ! Le chat est derrière l'arbre.
 - Oui ! Le chat est derrière la boîte.
+- Oui ! Le chat est derrière les boîtes.
 - Oui ! Le chat est devant la boîte.
 - Oui ! Le chat est devant le panier.
+- Oui ! Le chat est devant les boîtes.
+- Oui ! Le chat est entre les boîtes.
+- Oui ! Le chat est hors du panier.
+- Oui ! Le chat est loin de l'arbre.
+- Oui ! Le chat est près de l'arbre.
+- Oui ! Le chat est sous l'arbre.
+- Oui ! Le chat est sous la chaise.
 - Oui ! Le chat est sous la table.
 - Oui ! Le chat est sous le lit.
 - Oui ! Le chat est sur la boîte.
+- Oui ! Le chat est sur la chaise.
 - Oui ! Le chat est sur la table.
 - Oui ! Le chat est sur le lit.
+- Oui ! Le chat est sur une boîte.
 - Oui ! Le chien est à côté de la boîte.
 - Oui ! Le chien est à côté de la table.
 - Oui ! Le chien est à côté du lit.
-- Oui ! Le chien est à côté du panier.
+- Oui ! Le chien est à droite de la chaise.
+- Oui ! Le chien est à gauche de la chaise.
+- Oui ! Le chien est dans l'arbre.
 - Oui ! Le chien est dans le panier.
+- Oui ! Le chien est derrière l'arbre.
 - Oui ! Le chien est derrière la boîte.
+- Oui ! Le chien est derrière les boîtes.
 - Oui ! Le chien est devant la boîte.
 - Oui ! Le chien est devant le panier.
+- Oui ! Le chien est devant les boîtes.
+- Oui ! Le chien est entre les boîtes.
+- Oui ! Le chien est hors du panier.
+- Oui ! Le chien est loin de l'arbre.
+- Oui ! Le chien est près de l'arbre.
+- Oui ! Le chien est sous l'arbre.
+- Oui ! Le chien est sous la chaise.
 - Oui ! Le chien est sous la table.
 - Oui ! Le chien est sous le lit.
 - Oui ! Le chien est sur la boîte.
+- Oui ! Le chien est sur la chaise.
 - Oui ! Le chien est sur la table.
 - Oui ! Le chien est sur le lit.
+- Oui ! Le chien est sur une boîte.
 - Trouve l'ourson à côté de la boîte.
 - Trouve l'ourson à côté de la table.
 - Trouve l'ourson à côté du lit.
-- Trouve l'ourson à côté du panier.
+- Trouve l'ourson à droite de la chaise.
+- Trouve l'ourson à gauche de la chaise.
+- Trouve l'ourson dans l'arbre.
 - Trouve l'ourson dans le panier.
+- Trouve l'ourson derrière l'arbre.
 - Trouve l'ourson derrière la boîte.
+- Trouve l'ourson derrière les boîtes.
 - Trouve l'ourson devant la boîte.
 - Trouve l'ourson devant le panier.
+- Trouve l'ourson devant les boîtes.
+- Trouve l'ourson entre les boîtes.
+- Trouve l'ourson hors du panier.
+- Trouve l'ourson loin de l'arbre.
+- Trouve l'ourson près de l'arbre.
+- Trouve l'ourson sous l'arbre.
+- Trouve l'ourson sous la chaise.
 - Trouve l'ourson sous la table.
 - Trouve l'ourson sous le lit.
 - Trouve l'ourson sur la boîte.
+- Trouve l'ourson sur la chaise.
 - Trouve l'ourson sur la table.
 - Trouve l'ourson sur le lit.
+- Trouve l'ourson sur une boîte.
 - Trouve le ballon à côté de la boîte.
 - Trouve le ballon à côté de la table.
 - Trouve le ballon à côté du lit.
-- Trouve le ballon à côté du panier.
+- Trouve le ballon à droite de la chaise.
+- Trouve le ballon à gauche de la chaise.
+- Trouve le ballon dans l'arbre.
 - Trouve le ballon dans le panier.
+- Trouve le ballon derrière l'arbre.
 - Trouve le ballon derrière la boîte.
+- Trouve le ballon derrière les boîtes.
 - Trouve le ballon devant la boîte.
 - Trouve le ballon devant le panier.
+- Trouve le ballon devant les boîtes.
+- Trouve le ballon entre les boîtes.
+- Trouve le ballon hors du panier.
+- Trouve le ballon loin de l'arbre.
+- Trouve le ballon près de l'arbre.
+- Trouve le ballon sous l'arbre.
+- Trouve le ballon sous la chaise.
 - Trouve le ballon sous la table.
 - Trouve le ballon sous le lit.
 - Trouve le ballon sur la boîte.
+- Trouve le ballon sur la chaise.
 - Trouve le ballon sur la table.
 - Trouve le ballon sur le lit.
+- Trouve le ballon sur une boîte.
 - Trouve le chat à côté de la boîte.
 - Trouve le chat à côté de la table.
 - Trouve le chat à côté du lit.
-- Trouve le chat à côté du panier.
+- Trouve le chat à droite de la chaise.
+- Trouve le chat à gauche de la chaise.
+- Trouve le chat dans l'arbre.
 - Trouve le chat dans le panier.
+- Trouve le chat derrière l'arbre.
 - Trouve le chat derrière la boîte.
+- Trouve le chat derrière les boîtes.
 - Trouve le chat devant la boîte.
 - Trouve le chat devant le panier.
+- Trouve le chat devant les boîtes.
+- Trouve le chat entre les boîtes.
+- Trouve le chat hors du panier.
+- Trouve le chat loin de l'arbre.
+- Trouve le chat près de l'arbre.
+- Trouve le chat sous l'arbre.
+- Trouve le chat sous la chaise.
 - Trouve le chat sous la table.
 - Trouve le chat sous le lit.
 - Trouve le chat sur la boîte.
+- Trouve le chat sur la chaise.
 - Trouve le chat sur la table.
 - Trouve le chat sur le lit.
+- Trouve le chat sur une boîte.
 - Trouve le chien à côté de la boîte.
 - Trouve le chien à côté de la table.
 - Trouve le chien à côté du lit.
-- Trouve le chien à côté du panier.
+- Trouve le chien à droite de la chaise.
+- Trouve le chien à gauche de la chaise.
+- Trouve le chien dans l'arbre.
 - Trouve le chien dans le panier.
+- Trouve le chien derrière l'arbre.
 - Trouve le chien derrière la boîte.
+- Trouve le chien derrière les boîtes.
 - Trouve le chien devant la boîte.
 - Trouve le chien devant le panier.
+- Trouve le chien devant les boîtes.
+- Trouve le chien entre les boîtes.
+- Trouve le chien hors du panier.
+- Trouve le chien loin de l'arbre.
+- Trouve le chien près de l'arbre.
+- Trouve le chien sous l'arbre.
+- Trouve le chien sous la chaise.
 - Trouve le chien sous la table.
 - Trouve le chien sous le lit.
 - Trouve le chien sur la boîte.
+- Trouve le chien sur la chaise.
 - Trouve le chien sur la table.
 - Trouve le chien sur le lit.
+- Trouve le chien sur une boîte.
 
 </details>
 

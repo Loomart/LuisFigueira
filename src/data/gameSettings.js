@@ -72,7 +72,7 @@ export const GAME_SETTINGS = {
   },
   positions: {
     rounds: { default: 6, min: 1, max: 20, step: 1 },
-    options: { default: 3, min: 2, max: 4, step: 1 }, // la caja tiene 4 posiciones; los demás sitios, 3
+    options: { default: 3, min: 2, max: 4, step: 1 }, // si el sitio tiene menos posiciones compatibles, salen menos
   },
   sameDifferent: {
     rounds: { default: 8, min: 1, max: 20, step: 1 },

@@ -361,7 +361,7 @@
       },
       "positions": {
         "title": "¿Dónde está?",
-        "description": "Encima, debajo, al lado, delante, detrás o dentro. ¿Lo encuentras?"
+        "description": "Encima, debajo, dentro, fuera, entre, cerca, lejos… ¿Lo encuentras?"
       },
       "sameDifferent": {
         "title": "¿Iguales o diferentes?",
@@ -826,16 +826,35 @@
           "under": "debajo de la cama",
           "next": "al lado de la cama"
         },
+        "chair": {
+          "on": "encima de la silla",
+          "under": "debajo de la silla",
+          "left": "a la izquierda de la silla",
+          "right": "a la derecha de la silla"
+        },
         "box": {
           "on": "encima de la caja",
           "next": "al lado de la caja",
           "front": "delante de la caja",
           "behind": "detrás de la caja"
         },
+        "boxes": {
+          "between": "entre las cajas",
+          "on": "encima de una caja",
+          "front": "delante de las cajas",
+          "behind": "detrás de las cajas"
+        },
         "basket": {
           "in": "dentro de la cesta",
-          "next": "al lado de la cesta",
+          "out": "fuera de la cesta",
           "front": "delante de la cesta"
+        },
+        "tree": {
+          "up": "arriba del árbol",
+          "under": "debajo del árbol",
+          "behind": "detrás del árbol",
+          "near": "cerca del árbol",
+          "far": "lejos del árbol"
         }
       }
     },
@@ -1793,7 +1812,7 @@
         },
         "positions": {
           "rounds": "Rondas por partida",
-          "options": "Escenas por ronda (la caja admite 4; los demás sitios, 3)"
+          "options": "Escenas por ronda (si el sitio tiene menos posiciones, salen menos)"
         },
         "sameDifferent": {
           "rounds": "Rondas por partida",

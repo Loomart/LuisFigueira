@@ -361,7 +361,7 @@
       },
       "positions": {
         "title": "Onde está?",
-        "description": "Em cima, debaixo, ao lado, à frente, atrás ou dentro. Consegues encontrá-lo?"
+        "description": "Em cima, debaixo, dentro, fora, entre, perto, longe… Consegues encontrá-lo?"
       },
       "sameDifferent": {
         "title": "Iguais ou diferentes?",
@@ -826,16 +826,35 @@
           "under": "debaixo da cama",
           "next": "ao lado da cama"
         },
+        "chair": {
+          "on": "em cima da cadeira",
+          "under": "debaixo da cadeira",
+          "left": "à esquerda da cadeira",
+          "right": "à direita da cadeira"
+        },
         "box": {
           "on": "em cima da caixa",
           "next": "ao lado da caixa",
           "front": "à frente da caixa",
           "behind": "atrás da caixa"
         },
+        "boxes": {
+          "between": "entre as caixas",
+          "on": "em cima de uma caixa",
+          "front": "à frente das caixas",
+          "behind": "atrás das caixas"
+        },
         "basket": {
           "in": "dentro do cesto",
-          "next": "ao lado do cesto",
+          "out": "fora do cesto",
           "front": "à frente do cesto"
+        },
+        "tree": {
+          "up": "em cima da árvore",
+          "under": "debaixo da árvore",
+          "behind": "atrás da árvore",
+          "near": "perto da árvore",
+          "far": "longe da árvore"
         }
       }
     },
@@ -1789,7 +1808,7 @@
         },
         "positions": {
           "rounds": "Rondas por jogo",
-          "options": "Cenas por ronda (a caixa admite 4; os outros sítios, 3)"
+          "options": "Cenas por ronda (menos se o sítio tiver menos posições)"
         },
         "sameDifferent": {
           "rounds": "Rondas por jogo",

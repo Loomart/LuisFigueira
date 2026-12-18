@@ -361,7 +361,7 @@
       },
       "positions": {
         "title": "Where Is It?",
-        "description": "On, under, next to, in front, behind or in. Can you find it?"
+        "description": "On, under, in, out, between, near, far… Can you find it?"
       },
       "sameDifferent": {
         "title": "Same or Different?",
@@ -826,16 +826,35 @@
           "under": "under the bed",
           "next": "next to the bed"
         },
+        "chair": {
+          "on": "on the chair",
+          "under": "under the chair",
+          "left": "to the left of the chair",
+          "right": "to the right of the chair"
+        },
         "box": {
           "on": "on the box",
           "next": "next to the box",
           "front": "in front of the box",
           "behind": "behind the box"
         },
+        "boxes": {
+          "between": "between the boxes",
+          "on": "on a box",
+          "front": "in front of the boxes",
+          "behind": "behind the boxes"
+        },
         "basket": {
           "in": "in the basket",
-          "next": "next to the basket",
+          "out": "out of the basket",
           "front": "in front of the basket"
+        },
+        "tree": {
+          "up": "up in the tree",
+          "under": "under the tree",
+          "behind": "behind the tree",
+          "near": "near the tree",
+          "far": "far from the tree"
         }
       }
     },
@@ -1772,7 +1791,7 @@
         },
         "positions": {
           "rounds": "Rounds per game",
-          "options": "Scenes per round (the box allows 4; the other places, 3)"
+          "options": "Scenes per round (fewer if the place has fewer positions)"
         },
         "sameDifferent": {
           "rounds": "Rounds per game",
