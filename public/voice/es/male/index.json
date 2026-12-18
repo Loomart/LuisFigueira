@@ -1,9 +1,9 @@
 {
  "lang": "es",
  "gender": "male",
- "engine": "kokoro",
- "voice": "em_alex",
- "rev": "5f2a2ca5a5",
+ "engine": "azure",
+ "voice": "es-ES-ArnauNeural",
+ "rev": "db0d01f8b1",
  "ext": "mp3",
  "count": 1682,
  "keys": [
