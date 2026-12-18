@@ -1,0 +1,108 @@
+/* Laberintos: menú (temática, forma y niveles) + tablero SVG. */
+.mz-menu, .mz-play { display: flex; flex-direction: column; align-items: center; gap: 0.75rem; text-align: center; }
+
+.mz-intro { margin: 0; font-size: 1.15rem; font-weight: 700; max-width: 560px; }
+.mz-progress { margin: 0; opacity: 0.8; }
+.mz-note { margin: 0; font-size: 0.85rem; opacity: 0.7; max-width: 520px; }
+.mz-subtitle { margin: 0.3rem 0 0; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.06em; opacity: 0.85; }
+
+.mz-themes { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 0.4rem; width: min(560px, 100%); }
+.mz-theme {
+  position: relative; display: flex; align-items: center; justify-content: center; aspect-ratio: 1;
+  font-size: clamp(1.6rem, 7vw, 2.3rem); line-height: 1; cursor: pointer;
+  background: var(--floor); border: 3px solid color-mix(in srgb, var(--wall) 45%, transparent); border-radius: 16px;
+  transition: transform 0.12s;
+}
+.mz-theme-goal { position: absolute; right: 6%; bottom: 4%; font-size: 0.5em; }
+.mz-theme:hover, .mz-theme:focus-visible { transform: scale(1.06); }
+.mz-theme.is-on { border-color: var(--wall); box-shadow: 0 0 0 3px color-mix(in srgb, var(--wall) 35%, transparent); }
+
+.mz-tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.4rem; width: min(560px, 100%); }
+.mz-tab {
+  display: flex; flex-direction: column; align-items: center; gap: 0.1rem; min-width: 0; padding: 0.45rem 0.25rem;
+  font: inherit; font-weight: 800; cursor: pointer;
+  color: var(--text-color); background: var(--card-bg);
+  border: 2px solid var(--shape-color); border-radius: 12px;
+}
+.mz-tab-icon { width: 1.6rem; height: 1.6rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.mz-tab-name { font-size: 0.85rem; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mz-tab-count { font-size: 0.75rem; font-weight: 700; opacity: 0.8; }
+.mz-tab.is-on { color: #fff; background: var(--shape-color); }
+.mz-tab:focus-visible { outline: 3px solid var(--shape-color); outline-offset: 2px; }
+
+.mz-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, 1fr); gap: 0.5rem; width: min(560px, 100%); }
+.mz-cell {
+  width: 100%; aspect-ratio: 1 / 0.9; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.1rem;
+  font: inherit; font-size: 1.3rem; font-weight: 800; cursor: pointer;
+  color: var(--text-color); background: var(--card-bg);
+  border: 3px solid var(--shape-color); border-radius: 14px;
+  transition: transform 0.12s;
+}
+.mz-cell:hover, .mz-cell:focus-visible { transform: scale(1.06); }
+.mz-cell.is-done { background: color-mix(in srgb, var(--shape-color) 18%, var(--card-bg)); }
+.mz-cell.is-next { box-shadow: 0 0 0 4px color-mix(in srgb, var(--shape-color) 45%, transparent); animation: mz-pulse 1.6s ease-in-out infinite; }
+.mz-cell-mark { font-size: 0.6rem; line-height: 1; letter-spacing: -0.05em; color: var(--shape-color); }
+
+.mz-hud { display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; width: min(560px, 100%); flex-wrap: wrap; }
+.mz-level-name { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 1.2rem; font-weight: 800; }
+.mz-chip { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.2rem 0.55rem; border-radius: 999px; color: #fff; background: var(--shape-color); }
+.mz-goal { margin: 0; font-weight: 700; font-size: 1.05rem; max-width: 560px; }
+.mz-stars { margin: 0; font-weight: 700; }
+.mz-stars span span { filter: grayscale(1); opacity: 0.35; transition: filter 0.2s, opacity 0.2s; }
+.mz-stars span span.on { filter: none; opacity: 1; }
+
+/* El tablero cabe en el ancho y deja sitio a los botones en pantallas bajas. */
+.mz-board-wrap { position: relative; width: min(100%, 560px); }
+.mz-board {
+  display: block; width: 100%; height: auto;
+  max-height: max(260px, calc(100dvh - 330px));
+  touch-action: none; user-select: none; -webkit-user-select: none; cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.mz-board:focus { outline: none; }
+.mz-board:focus-visible { outline: 3px solid var(--shape-color); outline-offset: 3px; border-radius: 12px; }
+.mz-floor { fill: var(--floor); }
+.mz-walls { fill: none; stroke: var(--wall); stroke-width: 0.13; stroke-linecap: round; stroke-linejoin: round; }
+.mz-trail { fill: none; stroke: var(--trail); stroke-width: 0.3; stroke-linecap: round; stroke-linejoin: round; opacity: 0.55; }
+.mz-hint { fill: none; stroke: var(--trail); stroke-width: 0.16; stroke-dasharray: 0.05 0.3; stroke-linecap: round; stroke-linejoin: round; animation: mz-hint 0.8s linear infinite; }
+.mz-emoji { text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+.mz-goal-icon { transform-box: fill-box; transform-origin: center; animation: mz-bob 1.4s ease-in-out infinite; }
+.mz-goal-icon.is-locked { opacity: 0.45; filter: grayscale(0.6); animation: none; }
+.mz-star { transform-box: fill-box; transform-origin: center; animation: mz-twinkle 1.2s ease-in-out infinite; }
+.mz-hero { transition: transform 0.12s ease-out; pointer-events: none; }
+.mz-hero .is-bump { animation: mz-bump 0.25s; }
+.mz-hero .is-happy { transform-box: fill-box; transform-origin: center; animation: mz-happy 0.6s ease-in-out infinite; }
+
+.mz-win {
+  position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.7rem;
+  padding: 1rem; border-radius: 14px; background: color-mix(in srgb, var(--card-bg) 88%, transparent);
+  animation: mz-in 0.35s ease-out 0.35s both;
+}
+.mz-win-title { margin: 0; font-size: 1.35rem; font-weight: 800; }
+.mz-win-text { margin: 0; font-weight: 700; }
+.mz-win-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; }
+
+.mz-controls { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; }
+.mz-btn {
+  display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.5rem 0.95rem;
+  font: inherit; font-weight: 700; cursor: pointer;
+  color: var(--text-color); background: var(--card-bg);
+  border: 2px solid var(--shape-color, var(--border-color)); border-radius: 999px;
+}
+.mz-btn:disabled { opacity: 0.45; cursor: default; }
+.mz-btn--primary { color: #fff; background: var(--shape-color); }
+.mz-btn--ghost { border-color: transparent; }
+.mz-help { margin: 0; font-size: 0.85rem; opacity: 0.75; max-width: 520px; }
+
+@keyframes mz-pulse { 50% { box-shadow: 0 0 0 7px color-mix(in srgb, var(--shape-color) 25%, transparent); } }
+@keyframes mz-bob { 50% { transform: translateY(-6%) scale(1.08); } }
+@keyframes mz-twinkle { 50% { transform: scale(1.18) rotate(12deg); } }
+@keyframes mz-hint { to { stroke-dashoffset: -0.35; } }
+@keyframes mz-bump { 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
+@keyframes mz-happy { 50% { transform: translateY(-18%) rotate(-8deg) scale(1.15); } }
+@keyframes mz-in { from { opacity: 0; transform: scale(0.92); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .mz-goal-icon, .mz-star, .mz-cell.is-next, .mz-hint, .mz-hero .is-happy { animation: none; }
+  .mz-hero { transition: none; }
+}

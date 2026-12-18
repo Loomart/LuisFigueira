@@ -411,6 +411,10 @@
         "title": "Sudoku",
         "description": "Remplis la grille sans répéter de dessin ni de chiffre dans une ligne, une colonne ou un carré. 124 puzzles, du 4×4 aux fruits et voitures au 9×9 expert !"
       },
+      "maze": {
+        "title": "Labyrinthes",
+        "description": "Emmène la souris au fromage, le lapin à la carotte… 108 labyrinthes carrés, en nid d'abeille et ronds, chacun un peu plus difficile."
+      },
       "clock": {
         "title": "Quelle heure est-il ?",
         "description": "Horloges à aiguilles et numériques : lis l'heure, bouge les aiguilles et associe les horloges."
@@ -1570,6 +1574,72 @@
         "ant": "fourmi"
       }
     },
+    "maze": {
+      "intro": "Choisis qui joue et un type de labyrinthe. Chaque niveau est un peu plus difficile !",
+      "themePick": "Qui joue ?",
+      "shapePick": "Type de labyrinthe",
+      "shapes": {
+        "square": "Carrés",
+        "hex": "Nid d'abeille",
+        "round": "Ronds"
+      },
+      "progress": "{{done}} labyrinthes réussis sur {{total}}",
+      "noSave": "Les cookies de préférences sont désactivés : ta progression sera oubliée à la fermeture de la page.",
+      "levels": "Niveaux",
+      "level": "Niveau {{n}}",
+      "solved": "réussi",
+      "withStars_one": "avec {{count}} étoile",
+      "withStars_other": "avec {{count}} étoiles",
+      "starsLeft_one": "Encore {{count}} étoile",
+      "starsLeft_other": "Encore {{count}} étoiles",
+      "starsDone": "Tu as toutes les étoiles !",
+      "needStars": "Il te manque encore des étoiles !",
+      "boardLabel": "Labyrinthe. Utilise les flèches du clavier pour déplacer le personnage dans les couloirs.",
+      "help": "Fais glisser ton doigt dans les couloirs ou utilise les flèches du clavier. Si tu te trompes de chemin, reviens sur tes pas.",
+      "hint": "Indice",
+      "reset": "Recommencer",
+      "next": "Niveau suivant",
+      "again": "Rejouer",
+      "allDone": "C'était le dernier labyrinthe de ce type ! Tu es un grand explorateur !",
+      "themes": {
+        "mouse": {
+          "name": "La souris et le fromage",
+          "goal": "Emmène la souris jusqu'au fromage.",
+          "goalStars": "Ramasse les étoiles et emmène la souris jusqu'au fromage.",
+          "win": "Bravo ! La souris a son fromage !"
+        },
+        "rabbit": {
+          "name": "Le lapin et la carotte",
+          "goal": "Emmène le lapin jusqu'à la carotte.",
+          "goalStars": "Ramasse les étoiles et emmène le lapin jusqu'à la carotte.",
+          "win": "Bravo ! Le lapin a sa carotte !"
+        },
+        "bee": {
+          "name": "L'abeille et la fleur",
+          "goal": "Emmène l'abeille jusqu'à la fleur.",
+          "goalStars": "Ramasse les étoiles et emmène l'abeille jusqu'à la fleur.",
+          "win": "Bravo ! L'abeille a trouvé sa fleur !"
+        },
+        "penguin": {
+          "name": "Le pingouin et le poisson",
+          "goal": "Emmène le pingouin jusqu'au poisson.",
+          "goalStars": "Ramasse les étoiles et emmène le pingouin jusqu'au poisson.",
+          "win": "Bravo ! Le pingouin a son poisson !"
+        },
+        "rocket": {
+          "name": "La fusée et la planète",
+          "goal": "Emmène la fusée jusqu'à la planète.",
+          "goalStars": "Ramasse les étoiles et emmène la fusée jusqu'à la planète.",
+          "win": "Bravo ! La fusée est arrivée sur la planète !"
+        },
+        "dog": {
+          "name": "Le chien et l'os",
+          "goal": "Emmène le chien jusqu'à l'os.",
+          "goalStars": "Ramasse les étoiles et emmène le chien jusqu'à l'os.",
+          "win": "Bravo ! Le chien a son os !"
+        }
+      }
+    },
     "player": {
       "button": "Joueur",
       "title": "Joueur",
@@ -1983,6 +2053,9 @@
           "options": "Options de réponse",
           "minuteLabels": "Minutes autour de l'horloge",
           "hints": "Indices : après 2 erreurs en réglant l'heure, les bonnes aiguilles apparaissent en gris"
+        },
+        "maze": {
+          "hints": "Indices : bouton 💡 qui montre quelques pas du chemin"
         }
       },
       "pick": "Choisissez un jeu",

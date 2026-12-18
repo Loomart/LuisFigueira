@@ -115,6 +115,9 @@ export const GAME_SETTINGS = {
     maxFlies: { default: 8, min: 3, max: 15, step: 1 }, // moscas a la vez (se llega poco a poco)
     startSpeed: { default: 100, min: 50, max: 200, step: 10, unit: '%' }, // luego acelera sola
   },
+  maze: {
+    hints: HINTS, // botón 💡 que enseña unos pasos del camino
+  },
 };
 
 const clamp = (value, { default: def, min, max }) => {

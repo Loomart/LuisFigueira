@@ -45,5 +45,8 @@ jobs:
       - name: Sudoku levels
         run: npm run verify:sudoku
 
+      - name: Maze levels
+        run: npm run verify:maze
+
       - name: Voice phrase list is up to date
         run: npm run voice:check
