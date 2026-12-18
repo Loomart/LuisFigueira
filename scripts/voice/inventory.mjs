@@ -21,6 +21,7 @@ import { splitSentences, voiceLine, numberParts, numberWord, MAX_SPELLED } from 
 import { GAME_SETTINGS } from '../../src/data/gameSettings.js';
 import { COLORS } from '../../src/data/colors.js';
 import { GROUPS } from '../../src/data/oddOneOut.js';
+import { PAIRS as CONNECT_PAIRS, PLACES as CONNECT_PLACES } from '../../src/data/connectPaths.js';
 import { ITEMS, PLACES } from '../../src/data/positions.js';
 import { CATEGORIES as WHAT_IS_IT } from '../../src/data/whatIsIt.js';
 import { THEMES as MAZE_THEMES } from '../../src/games/maze/themes.js';
@@ -151,6 +152,19 @@ const GAMES = {
       say(t('games.schoolThings.prompt', { item }));
       say(t('games.schoolThings.correct', { item, use: t(`games.schoolThings.uses.${id}`) }));
       say(t('games.schoolThings.tryAgain', { item }));
+    });
+  },
+  connectPaths: (t, say) => {
+    say(t('games.connectPaths.wellDone'));
+    say(t('games.connectPaths.offPath'));
+    CONNECT_PAIRS.forEach(({ id }) => {
+      say(t('games.connectPaths.prompt', { item: t(`games.connectPaths.items.${id}`) }));
+      say(t('games.connectPaths.correct', { why: t(`games.connectPaths.why.${id}`) }));
+    });
+    CONNECT_PLACES.forEach(({ id }) => {
+      const place = t(`games.connectPaths.places.${id}`);
+      say(place); // al tocar un sitio, dice su nombre
+      say(t('games.connectPaths.wrongPlace', { place }));
     });
   },
   oddOneOut: (t, say) => {

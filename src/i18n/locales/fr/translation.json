@@ -355,6 +355,10 @@
         "title": "Objets de l'école",
         "description": "Écoute le nom et touche l'objet de l'école."
       },
+      "connectPaths": {
+        "title": "Chaque chose à sa place",
+        "description": "Fais glisser chaque objet le long de son chemin jusqu'à ce qui va avec. Sans sortir du chemin !"
+      },
       "oddOneOut": {
         "title": "L'intrus",
         "description": "Une des images n'est pas comme les autres. Sauras-tu la trouver ?"
@@ -758,6 +762,79 @@
         "abacus": "On compte avec.",
         "bell": "Elle sonne à la récré.",
         "globe": "Il montre le monde entier."
+      }
+    },
+    "connectPaths": {
+      "prompt": "Emmène {{item}} au bon endroit !",
+      "correct": "Bravo ! {{why}}",
+      "wrongPlace": "Oups, pas {{place}} ! Essaie un autre chemin.",
+      "offPath": "Oups ! Tu as quitté le chemin. Recommence.",
+      "wellDone": "Bravo ! Tout est à sa place.",
+      "progress": "Manche {{round}} sur {{total}}",
+      "playAgain": "Rejouer",
+      "listen": "Écouter encore",
+      "boardLabel": "Fais glisser {{item}} le long du chemin jusqu'au bon endroit, sans en sortir.",
+      "items": {
+        "toys": "les jouets",
+        "fruit": "les fruits",
+        "wheel": "la roue",
+        "helmet": "le casque",
+        "teeth": "les dents",
+        "backpack": "le cartable",
+        "sock": "la chaussette",
+        "bone": "l'os",
+        "letter": "la lettre",
+        "key": "la clé",
+        "carrot": "la carotte",
+        "glasses": "les lunettes",
+        "fish": "le poisson",
+        "bee": "l'abeille",
+        "soap": "le savon",
+        "bottle": "le biberon",
+        "umbrella": "le parapluie",
+        "ball": "le ballon",
+        "egg": "l'œuf"
+      },
+      "places": {
+        "box": "la boîte",
+        "fruitBowl": "la corbeille à fruits",
+        "bike": "le vélo",
+        "mouth": "la bouche",
+        "school": "l'école",
+        "foot": "le pied",
+        "dog": "le chien",
+        "mailbox": "la boîte aux lettres",
+        "door": "la porte",
+        "rabbit": "le lapin",
+        "eyes": "les yeux",
+        "water": "l'eau",
+        "flower": "la fleur",
+        "hands": "les mains",
+        "baby": "le bébé",
+        "rain": "la pluie",
+        "goal": "le but",
+        "hen": "la poule"
+      },
+      "why": {
+        "toys": "On range les jouets dans la boîte.",
+        "fruit": "Les fruits vont dans la corbeille à fruits.",
+        "wheel": "Le vélo a des roues.",
+        "helmet": "On met un casque pour faire du vélo.",
+        "teeth": "Les dents sont dans la bouche.",
+        "backpack": "On emporte le cartable à l'école.",
+        "sock": "La chaussette va sur le pied.",
+        "bone": "Le chien adore les os.",
+        "letter": "On met la lettre dans la boîte aux lettres.",
+        "key": "On ouvre la porte avec la clé.",
+        "carrot": "Le lapin mange des carottes.",
+        "glasses": "Les lunettes aident les yeux à voir.",
+        "fish": "Les poissons vivent dans l'eau.",
+        "bee": "L'abeille vole de fleur en fleur.",
+        "soap": "On se lave les mains avec du savon.",
+        "bottle": "Le bébé boit son biberon.",
+        "umbrella": "On ouvre le parapluie quand il pleut.",
+        "ball": "On tire le ballon dans le but !",
+        "egg": "La poule pond des œufs."
       }
     },
     "oddOneOut": {
@@ -1996,6 +2073,12 @@
           "rounds": "Manches par partie",
           "options": "Choix de réponse",
           "itemCount": "Objets de l'école en jeu (cartable, crayon, livre, ciseaux, crayon de couleur, règle, pinceau, cahier, bus scolaire, boulier, cloche, globe)"
+        },
+        "connectPaths": {
+          "rounds": "Manches par partie",
+          "options": "Chemins par manche (endroits au choix)",
+          "curves": "Virages du chemin à la dernière manche (la première est droite)",
+          "pathWidth": "Marge avant de sortir du chemin (plus = plus facile)"
         },
         "oddOneOut": {
           "rounds": "Manches par partie",
