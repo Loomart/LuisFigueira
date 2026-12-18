@@ -27,6 +27,7 @@ Temáticas (`themes.js`, solo aspecto y frases): ratón → queso, conejo → za
 
 - Se juega arrastrando: el personaje va a la casilla que hay bajo el dedo si está a 4 pasos o menos por los pasillos (así sigue a un dedo rápido pero nunca atraviesa paredes). Tocar una casilla vecina también lo mueve. Flechas del teclado: va por el paso abierto que más se parece a esa dirección; si no hay, tiembla.
 - El rastro dibuja el camino desde la salida hasta donde está (como es un árbol, al volver atrás se borra solo).
+- La meta y las estrellas están quietas; solo se mueve el personaje (y salta de alegría al ganar).
 - Las estrellas se recogen al pasar por encima y no se pierden al volver atrás. La meta se ve apagada hasta tenerlas todas; si llega sin ellas, se oye "¡Aún te faltan estrellas!".
 - Pista 💡 (solo si `GAME_SETTINGS.maze.hints` está activado en el panel; apagada por defecto): enseña 8 pasos hacia la siguiente estrella (en el mejor orden) o la meta durante 2,5 s.
 - Voz: la consigna de la temática al empezar un nivel, solo si cambia respecto a la última dicha (otra temática, o niveles con estrellas); la frase de victoria de la temática al ganar. Todas están en `scripts/voice/inventory.mjs` (bloque `maze`).
@@ -51,3 +52,4 @@ Cambiar `model.js` (tallado, estrellas, rejillas) cambia los laberintos de las s
 
 - 2026-12-18: primera versión (108 niveles: cuadrados, panal y redondos; 6 temáticas; estrellas desde el nivel 11; pista).
 - 2026-12-18: el botón de pista solo aparece si se activa en el panel (`hints`, apagado por defecto).
+- 2026-12-18: la meta y las estrellas ya no se mueven (pedido de Luis).
