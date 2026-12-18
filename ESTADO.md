@@ -2,7 +2,7 @@
 
 Foto del estado actual de la web (rama `main`) para que los agentes no tengan que comprobarlo todo al empezar cada tarea. **Léelo antes de verificar nada**: si lo que necesitas está aquí, fíate de ello y no vuelvas a lanzar las comprobaciones.
 
-**Última actualización:** 2026-12-18, tras el PR #53 (Screws: un tornillo termina la caja ya empezada).
+**Última actualización:** 2026-12-18, tras el PR #51 (inicio de sesión: límite de correos y código ya recibido).
 
 ## Cómo mantenerlo
 
@@ -81,8 +81,8 @@ Audios grabados en `public/voice/<idioma>/<female|male>/` (2026-12-18): en 1701,
 
 PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, confírmalo con `gh api repos/Loomart/LuisFigueira/pulls`):
 
-- #51 Inicio de sesión: explicar el límite de correos y permitir usar un código ya recibido.
 - #52 Motor de voz Azure Speech.
+- #55 Navidad: nieve ligera y regalo mágico del sorteo.
 
 ## Problemas conocidos
 
@@ -91,3 +91,4 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 ## Registro de cambios
 
 - 2026-12-18: se crea este fichero (estado tras el PR #53).
+- 2026-12-18: PR #51 fusionado (inicio de sesión: explica el límite de correos y deja usar un código ya recibido).
