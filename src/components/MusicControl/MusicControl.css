@@ -186,3 +186,19 @@
   outline: 2px solid var(--primary-color);
   outline-offset: 2px;
 }
+
+/* Dentro de un juego (la ventana del juego tapa la cabecera): mismo control, panel fijo sobre la ventana. */
+.music-control--game .music-toggle {
+  width: 2.75rem;
+  height: 2.75rem;
+  border-width: 2px;
+}
+
+.music-panel--game {
+  position: fixed;
+  z-index: 3000;
+}
+
+@media (max-width: 768px) {
+  .music-control--game { position: relative; }
+}

@@ -1636,7 +1636,8 @@
     "pause": "Pause",
     "volume": "Volume",
     "ducked": "Paused while the game is playing sound",
-    "waiting": "Starts when you tap the page"
+    "waiting": "Starts when you tap the page",
+    "gameTrack": "Playing the game's music"
   },
   "voice": {
     "title": "Game voice",

@@ -1642,7 +1642,8 @@
     "pause": "Pausar",
     "volume": "Volumen",
     "ducked": "En pausa mientras suena el juego",
-    "waiting": "Sonará al tocar la página"
+    "waiting": "Sonará al tocar la página",
+    "gameTrack": "Suena la música del juego"
   },
   "voice": {
     "title": "Voz de los juegos",

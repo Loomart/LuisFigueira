@@ -43,6 +43,9 @@ const speaking = () => {
 /** ¿Suena ahora mismo algo de un juego? */
 export const isGameAudioBusy = () => holds.size > 0 || performance.now() < busyUntil || speaking();
 
+/** ¿Habla ahora la voz (audio pregrabado o del navegador)? La música de un juego solo se baja con esto. */
+export const isVoiceBusy = () => holds.has('voice') || speaking();
+
 /** Avisa al empezar a sonar algo (el final se detecta consultando isGameAudioBusy). */
 export const subscribeGameAudio = (fn) => {
   listeners.add(fn);

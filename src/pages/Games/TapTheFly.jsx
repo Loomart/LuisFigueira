@@ -1,12 +1,15 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import GameSettingsGate from '../../components/GameSettingsGate';
+import MusicControl from '../../components/MusicControl';
 import { STORAGE_KEYS } from '../../config/constants';
 import { useConsent } from '../../context/useConsent';
 import useSpeech from '../../hooks/useSpeech';
 import { voiceLine } from '../../lib/voice/text';
 import { createEngine } from '../../games/tapTheFly/engine';
 import { createSfx } from '../../games/tapTheFly/sfx';
+import { createChaseTrack } from '../../games/tapTheFly/music';
+import { backgroundMusic } from '../../lib/backgroundMusic';
 import { FLY_TYPES, drawFly, drawLadybug } from '../../games/tapTheFly/sprites';
 import './TapTheFly.css';
 
@@ -15,6 +18,12 @@ import './TapTheFly.css';
 // La mariquita no se toca (resta puntos); la mosca del reloj da segundos extra.
 // El récord y el silencio se guardan solo con consentimiento de preferencias; si no,
 // duran mientras la página esté abierta.
+// Música: mientras el juego está abierto suena su propia persecución cómica (games/tapTheFly/music.js) en
+// lugar de la lounge de la web, con el mismo control de música (botón 🎵 dentro del juego). Se acelera poco
+// a poco con la partida; el botón de silencio del juego también la calla.
+
+// Tempo de la música según el tiempo jugado: de 1 a 1.2 (152 → ~182 bpm) en el primer minuto.
+const tempoFor = (elapsed) => 1 + 0.2 * Math.min(1, elapsed / 60);
 
 const LEGEND = ['fly', 'fat', 'zippy', 'golden', 'clock', 'ladybug'];
 
@@ -72,7 +81,7 @@ const BugIcon = ({ kind, size = 56 }) => {
   return <canvas ref={ref} className="ttf-icon" style={{ width: size, height: size }} aria-hidden="true" />;
 };
 
-const Play = ({ settings, muted, onMute, onEnd }) => {
+const Play = ({ settings, muted, onMute, onEnd, track }) => {
   const { t } = useTranslation();
   const speak = useSpeech();
   const canvasRef = useRef(null);
@@ -112,14 +121,18 @@ const Play = ({ settings, muted, onMute, onEnd }) => {
       },
     });
     engine.start();
+    track?.setTempo(1);
+    const tempoTimer = setInterval(() => track?.setTempo(tempoFor(engine.getElapsed())), 1000);
     return () => {
+      clearInterval(tempoTimer);
+      track?.setTempo(1);
       clearTimeout(endTimer);
       engine.destroy();
       sfx.close();
     };
     // muted se aplica aparte, para no reiniciar la partida al silenciar.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [settings, speak, t]);
+  }, [settings, speak, t, track]);
 
   const low = hud.time <= 5;
 
@@ -136,6 +149,7 @@ const Play = ({ settings, muted, onMute, onEnd }) => {
         <span className={`ttf-combo${hud.mult > 1 ? ' on' : ''}`} aria-live="polite">
           {hud.mult > 1 ? t('games.tapTheFly.combo', { n: hud.mult }) : ''}
         </span>
+        <MusicControl variant="game" />
         <button
           type="button"
           className="ttf-mute"
@@ -160,6 +174,14 @@ const TapTheFly = ({ settings }) => {
   const [phase, setPhase] = useState('intro'); // intro | play | end
   const [run, setRun] = useState(0);
   const [result, setResult] = useState(null);
+
+  // Música del juego mientras está abierto; al cerrarlo vuelve la de la web.
+  const [track] = useState(createChaseTrack);
+  useEffect(() => {
+    backgroundMusic.setGameTrack(track);
+    return () => backgroundMusic.setGameTrack(null);
+  }, [track]);
+  useEffect(() => { backgroundMusic.setGameTrackMuted(prefs.muted); }, [prefs.muted, track]);
 
   // El consentimiento llega de forma asíncrona: recarga al cambiar.
   useEffect(() => { setPrefs(loadPrefs(canPersist)); }, [canPersist]);
@@ -203,6 +225,7 @@ const TapTheFly = ({ settings }) => {
         muted={prefs.muted}
         onMute={() => updatePrefs({ muted: !prefs.muted })}
         onEnd={finish}
+        track={track}
       />
     );
   }
@@ -210,6 +233,8 @@ const TapTheFly = ({ settings }) => {
   if (phase === 'end' && result) {
     const splatted = LEGEND.filter((k) => k !== 'ladybug' && result.counts[k] > 0);
     return (
+      <>
+      <div className="ttf-corner"><MusicControl variant="game" /></div>
       <div className="ttf ttf-end" role="status">
         <div className="ttf-stars" aria-label={t('games.tapTheFly.stars', { count: result.stars })}>
           {[1, 2, 3].map((n) => <span key={n} className={n <= result.stars ? 'on' : ''}>⭐</span>)}
@@ -241,10 +266,13 @@ const TapTheFly = ({ settings }) => {
           🔄 {t('games.tapTheFly.again')}
         </button>
       </div>
+      </>
     );
   }
 
   return (
+    <>
+    <div className="ttf-corner"><MusicControl variant="game" /></div>
     <div className="ttf ttf-intro">
       <p className="ttf-lead">{t('games.tapTheFly.intro')}</p>
       <ul className="ttf-legend">
@@ -270,6 +298,7 @@ const TapTheFly = ({ settings }) => {
         ▶ {t('games.tapTheFly.start')}
       </button>
     </div>
+    </>
   );
 };
 
