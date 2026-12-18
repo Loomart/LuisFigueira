@@ -175,7 +175,7 @@
 }
 
 .skill-group + .skill-group { margin-top: 1.1rem; }
-.skill-group h4 { font-size: 0.85rem; margin-bottom: 0.5rem; }
+.skill-group h3 { font-size: 0.85rem; margin: 1.33em 0 0.5rem; }
 
 @media (min-width: 1400px) {
   .cv { max-width: 1240px; }

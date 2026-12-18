@@ -137,7 +137,8 @@
 .form-group textarea:focus {
     outline: none;
     border-color: var(--primary-color);
-    box-shadow: 0 0 0 3px rgba(0, 122, 204, 0.1);
+    /* Visible focus ring (the old 10 % shadow was almost invisible). */
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--primary-color) 40%, transparent);
 }
 
 .submit-btn {
