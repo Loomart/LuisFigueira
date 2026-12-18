@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
 import { useConsent } from '../../context/useConsent';
 import { STORAGE_KEYS } from '../../config/constants';
+import { useRankedScore } from '../../hooks/usePlayer';
 import { geometry, parseLevel, conflicts } from '../../games/sudoku/model';
 import { LEVELS, TIERS, LEVELS_PER_TIER, LEGACY_IDS } from '../../games/sudoku/levels';
 import './Sudoku.css';
@@ -412,6 +413,9 @@ const Sudoku = () => {
     setProgress(p);
     if (!tabChosen.current) setTab(firstOpenTier(p));
   }, [canPersist]);
+
+  // Rankings: levels solved (only counts with a signed-in player).
+  useRankedScore('sudoku', LEVELS.filter((lv) => progress[lv.id]).length);
 
   const onSolved = useCallback((i) => {
     setProgress((prev) => {
