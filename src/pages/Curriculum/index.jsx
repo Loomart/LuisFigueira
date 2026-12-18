@@ -80,7 +80,7 @@ const Curriculum = () => {
             <h2 className="cv-heading">{t('cv.skillsTitle')}</h2>
             {Object.entries(skills || {}).map(([key, items]) => (
               <div key={key} className="skill-group">
-                <h4>{t(`cv.skillsLabels.${key}`)}</h4>
+                <h3>{t(`cv.skillsLabels.${key}`)}</h3>
                 <ul className="tags">
                   {asArray(items).map((s) => <li key={s}>{s}</li>)}
                 </ul>

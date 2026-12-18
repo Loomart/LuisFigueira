@@ -20,12 +20,25 @@ const ProjectCard = ({ title, image, descriptionKey, tech, isOpen, onToggle }) =
   const [loaded, setLoaded] = useState(false);
 
   return (
-    <div className={`project-card ${isOpen ? 'open' : ''}`} onClick={onToggle}>
+    // The whole card toggles; role/tabIndex/keys make it usable without a mouse.
+    <div
+      className={`project-card ${isOpen ? 'open' : ''}`}
+      role="button"
+      tabIndex={0}
+      aria-expanded={isOpen}
+      onClick={onToggle}
+      onKeyDown={(e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          onToggle();
+        }
+      }}
+    >
       {/* Fixed height image container */}
       <div className="project-image-container">
         <img
           src={image}
-          alt={title}
+          alt=""
           className={`project-image ${loaded ? 'loaded' : ''}`}
           loading="lazy"
           decoding="async"
