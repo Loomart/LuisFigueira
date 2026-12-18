@@ -116,7 +116,7 @@ revoke insert, update, delete on public.scores from anon, authenticated;
 revoke all on public.scores from anon;
 
 -- Highest score each game accepts. Anything else is rejected.
--- tapTheFly = points; trafficJam / screwJam / sudoku = levels solved.
+-- tapTheFly = points; trafficJam / screwJam / sudoku / maze = levels solved.
 create or replace function public.score_limit(p_game text)
 returns integer
 language sql
@@ -128,6 +128,7 @@ as $$
     when 'trafficJam' then 40
     when 'screwJam' then 124
     when 'sudoku' then 124
+    when 'maze' then 108
     else null
   end;
 $$;
