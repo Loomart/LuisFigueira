@@ -56,6 +56,7 @@ const Header = () => {
               <li><NavLink to="/certificaciones" onClick={handleClose}>{t('certifications.title')}</NavLink></li>
               <li><NavLink to="/contacto" onClick={handleClose}>{t('contact.title')}</NavLink></li>
               <li><NavLink to="/games" onClick={handleClose}>{t('games.title')}</NavLink></li>
+              <li><NavLink to="/crypto" onClick={handleClose}>{t('crypto.title')}</NavLink></li>
             </ul>
           </nav>
         </div>

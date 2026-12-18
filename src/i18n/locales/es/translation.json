@@ -381,7 +381,7 @@
       },
       "polarGangsters": {
         "title": "Polar Gangsters",
-        "description": "¡Mueve tu pingüino para atrapar monedas y esquivar las sierras!"
+        "description": "¡Atrapa monedas, coge poderes y esquiva las sierras del oso polar!"
       },
       "polarGangstersAdventure": {
         "title": "Polar Gangsters: Aventura",
@@ -1143,7 +1143,7 @@
     },
     "polarGangsters": {
       "pick": "Elige tu pingüino",
-      "hint": "Toca un carril o usa las flechas para moverte. ¡Atrapa monedas y esquiva las sierras!",
+      "hint": "Toca o arrastra sobre el hielo, o usa las flechas, para moverte. ¡Atrapa {{goal}} monedas y esquiva las sierras!",
       "win": "¡Has ganado!",
       "lose": "¡Buen intento!",
       "again": "Jugar otra vez",
@@ -1159,6 +1159,45 @@
         "p4": "Stryker Fist",
         "p5": "Genius Lee",
         "p6": "Lady Beachy"
+      },
+      "changeHero": "Cambiar pingüino",
+      "ready": "¿Listo…?",
+      "go": "¡Ya!",
+      "startSpeech": "¡Atrapa las monedas y esquiva las sierras!",
+      "newRecord": "¡Nuevo récord!",
+      "best_one": "Mejor tiempo: {{count}} segundo",
+      "best_other": "Mejor tiempo: {{count}} segundos",
+      "time_one": "{{count}} segundo",
+      "time_other": "{{count}} segundos",
+      "caught_one": "Has atrapado {{count}} de {{goal}} monedas",
+      "caught_other": "Has atrapado {{count}} de {{goal}} monedas",
+      "stars_one": "{{count}} estrella",
+      "stars_other": "{{count}} estrellas",
+      "progress": "{{coins}} de {{goal}} monedas",
+      "soundOn": "Activar el sonido",
+      "soundOff": "Silenciar el sonido",
+      "fieldLabel": "Pista de hielo: toca o arrastra para mover a tu pingüino",
+      "legend": {
+        "coin": {
+          "name": "Moneda",
+          "value": "+1"
+        },
+        "shield": {
+          "name": "Escudo",
+          "value": "Para una sierra"
+        },
+        "heart": {
+          "name": "Corazón",
+          "value": "+1 vida"
+        },
+        "magnet": {
+          "name": "Imán",
+          "value": "Atrae monedas"
+        },
+        "saw": {
+          "name": "Sierra",
+          "value": "¡Esquívala!"
+        }
       }
     },
     "polarGangstersAdventure": {
@@ -1765,5 +1804,106 @@
     "male": "Masculina",
     "listen": "Escuchar",
     "sample": "¡Hola! Así sonará la voz en los juegos."
+  },
+  "crypto": {
+    "title": "Crypto",
+    "subtitle": "Las 20 principales criptomonedas por capitalización, en directo.",
+    "currency": "Moneda",
+    "loading": "Cargando datos…",
+    "updated": "Actualizado {{time}}",
+    "rateLimited": "la fuente de datos está saturada, se reintentará en un minuto",
+    "error": "No se pudieron cargar los precios. Revisa la conexión e inténtalo de nuevo.",
+    "retry": "Reintentar",
+    "h24": "24 h",
+    "low24": "Mínimo 24 h",
+    "high24": "Máximo 24 h",
+    "athLabel": "Máximo histórico",
+    "rangeLabel": "Periodo",
+    "metricLabel": "Dato",
+    "scaleLabel": "Escala",
+    "chartLabel": "Gráfico de {{metric}} de {{coin}}, {{range}}",
+    "chartHint": "Pasa el ratón o el dedo por el gráfico para ver cada valor; con el teclado, usa las flechas.",
+    "chartRate": "La fuente de datos ha recibido demasiadas peticiones. Espera un minuto y reintenta.",
+    "chartError": "No se pudo cargar el histórico.",
+    "fallbackNote": "Mostrando la curva de 7 días de la tabla mientras el histórico no está disponible.",
+    "maxLimited": "El histórico completo no está disponible gratis: se muestra el último año.",
+    "dataSource": "Precios e histórico:",
+    "disclaimer": "Solo informativo, no es consejo financiero.",
+    "range": {
+      "1": "últimas 24 horas",
+      "7": "últimos 7 días",
+      "30": "últimos 30 días",
+      "90": "últimos 90 días",
+      "365": "último año",
+      "max": "todo el histórico"
+    },
+    "rangeShort": {
+      "1": "24 h",
+      "7": "7 d",
+      "30": "1 m",
+      "90": "3 m",
+      "365": "1 a",
+      "max": "Máx"
+    },
+    "metric": {
+      "price": "Precio",
+      "cap": "Capitalización",
+      "volume": "Volumen"
+    },
+    "scale": {
+      "linear": "Lineal",
+      "log": "Logarítmica"
+    },
+    "period": {
+      "open": "Inicio del periodo",
+      "close": "Ahora",
+      "high": "Máximo del periodo",
+      "low": "Mínimo del periodo"
+    },
+    "news": {
+      "title": "Noticias",
+      "live": "En directo",
+      "autoRefresh": "Se actualizan solas cada 2 minutos",
+      "scope": "Qué noticias ver",
+      "all": "Todas",
+      "updated": "Actualizadas {{time}}",
+      "english": "titulares en inglés",
+      "error": "No se pudieron cargar las noticias. Se reintentará en 2 minutos.",
+      "empty": "No hay noticias recientes.",
+      "source": "Noticias de"
+    },
+    "table": {
+      "title": "Top 20 criptomonedas",
+      "search": "Buscar moneda",
+      "hint": "Toca una fila para verla en el gráfico. Toca una cabecera para ordenar.",
+      "noMatch": "Ninguna moneda coincide con la búsqueda.",
+      "rank": "#",
+      "name": "Moneda",
+      "price": "Precio",
+      "h1": "1 h",
+      "h24": "24 h",
+      "d7": "7 d",
+      "d30": "30 d",
+      "y1": "1 año",
+      "cap": "Capitalización",
+      "volume": "Volumen 24 h",
+      "supply": "En circulación",
+      "ath": "Desde máx.",
+      "spark": "7 días",
+      "trend": "Tendencia",
+      "prob": "Prob. 24 h"
+    },
+    "trend": {
+      "up": "Subiendo",
+      "down": "Bajando",
+      "flat": "Lateral",
+      "stable": "Estable"
+    },
+    "prob": {
+      "up": "{{pct}} sube",
+      "down": "{{pct}} baja",
+      "title": "Probabilidad estimada de que suba en 24 h: {{up}}",
+      "note": "Tendencia: dirección de las últimas 24 horas frente a su oscilación normal. Prob. 24 h: probabilidad estimada de que el precio esté más alto (o más bajo) dentro de 24 horas si siguiera comportándose como en los últimos 7 días. Es una estadística del pasado, no una predicción ni un consejo de inversión."
+    }
   }
 }

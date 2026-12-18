@@ -20,7 +20,7 @@ Las frases con muchas combinaciones se graban por trozos y la web las encadena:
 | drawNumbers | 32 | 32 | 32 | 32 |
 | whatIsIt | 65 | 65 | 65 | 65 |
 | chores | 25 | 25 | 25 | 25 |
-| polarGangsters | 2 | 2 | 2 | 2 |
+| polarGangsters | 4 | 4 | 4 | 4 |
 | polarGangstersAdventure | 3 | 3 | 3 | 3 |
 | vowels | 62 | 62 | 62 | 60 |
 | colors | 61 | 61 | 61 | 61 |
@@ -34,7 +34,7 @@ Las frases con muchas combinaciones se graban por trozos y la web las encadena:
 | trafficJam | 2 | 2 | 2 | 2 |
 | screwJam | 2 | 2 | 2 | 2 |
 | sudoku | 2 | 2 | 2 | 2 |
-| **Total sin repetir** | **935** | **957** | **950** | **963** |
+| **Total sin repetir** | **936** | **958** | **951** | **964** |
 
 Cada idioma se graba con dos voces (femenina y masculina).
 
@@ -271,10 +271,12 @@ Cada idioma se graba con dos voces (femenina y masculina).
 
 </details>
 
-<details><summary>polarGangsters (2)</summary>
+<details><summary>polarGangsters (4)</summary>
 
+- ¡Atrapa las monedas y esquiva las sierras!
 - ¡Buen intento!
 - ¡Has ganado!
+- ¡Nuevo récord!
 
 </details>
 
@@ -1352,9 +1354,11 @@ Cada idioma se graba con dos voces (femenina y masculina).
 
 </details>
 
-<details><summary>polarGangsters (2)</summary>
+<details><summary>polarGangsters (4)</summary>
 
+- Catch the coins and dodge the saws!
 - Good try!
+- New record!
 - You won!
 
 </details>
@@ -2455,10 +2459,12 @@ Cada idioma se graba con dos voces (femenina y masculina).
 
 </details>
 
-<details><summary>polarGangsters (2)</summary>
+<details><summary>polarGangsters (4)</summary>
 
+- Apanha as moedas e foge das serras!
 - Boa tentativa!
 - Ganhaste!
+- Novo recorde!
 
 </details>
 
@@ -3550,9 +3556,11 @@ Cada idioma se graba con dos voces (femenina y masculina).
 
 </details>
 
-<details><summary>polarGangsters (2)</summary>
+<details><summary>polarGangsters (4)</summary>
 
+- Attrape les pièces et évite les scies !
 - Bien essayé !
+- Nouveau record !
 - Tu as gagné !
 
 </details>

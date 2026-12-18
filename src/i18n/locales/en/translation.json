@@ -381,7 +381,7 @@
       },
       "polarGangsters": {
         "title": "Polar Gangsters",
-        "description": "Slide your penguin to catch coins and dodge the saws!"
+        "description": "Catch coins, grab power-ups and dodge the polar bear's saws!"
       },
       "polarGangstersAdventure": {
         "title": "Polar Gangsters: Adventure",
@@ -1137,7 +1137,7 @@
     },
     "polarGangsters": {
       "pick": "Pick your penguin",
-      "hint": "Tap a lane or use the arrows to move. Catch coins, avoid saws!",
+      "hint": "Tap or drag on the ice, or use the arrows, to move. Catch {{goal}} coins and dodge the saws!",
       "win": "You won!",
       "lose": "Good try!",
       "again": "Play again",
@@ -1153,6 +1153,45 @@
         "p4": "Stryker Fist",
         "p5": "Genius Lee",
         "p6": "Lady Beachy"
+      },
+      "changeHero": "Change penguin",
+      "ready": "Ready…",
+      "go": "Go!",
+      "startSpeech": "Catch the coins and dodge the saws!",
+      "newRecord": "New record!",
+      "best_one": "Best time: {{count}} second",
+      "best_other": "Best time: {{count}} seconds",
+      "time_one": "{{count}} second",
+      "time_other": "{{count}} seconds",
+      "caught_one": "You caught {{count}} of {{goal}} coins",
+      "caught_other": "You caught {{count}} of {{goal}} coins",
+      "stars_one": "{{count}} star",
+      "stars_other": "{{count}} stars",
+      "progress": "{{coins}} of {{goal}} coins",
+      "soundOn": "Turn sound on",
+      "soundOff": "Turn sound off",
+      "fieldLabel": "Ice track: tap or drag to move your penguin",
+      "legend": {
+        "coin": {
+          "name": "Coin",
+          "value": "+1"
+        },
+        "shield": {
+          "name": "Shield",
+          "value": "Blocks a saw"
+        },
+        "heart": {
+          "name": "Heart",
+          "value": "+1 life"
+        },
+        "magnet": {
+          "name": "Magnet",
+          "value": "Pulls coins"
+        },
+        "saw": {
+          "name": "Saw",
+          "value": "Dodge it!"
+        }
       }
     },
     "polarGangstersAdventure": {
@@ -1744,5 +1783,106 @@
     "male": "Male",
     "listen": "Listen",
     "sample": "Hello! This is how the voice will sound in the games."
+  },
+  "crypto": {
+    "title": "Crypto",
+    "subtitle": "The top 20 cryptocurrencies by market cap, live.",
+    "currency": "Currency",
+    "loading": "Loading data…",
+    "updated": "Updated {{time}}",
+    "rateLimited": "the data source is busy, retrying in a minute",
+    "error": "Couldn't load prices. Check your connection and try again.",
+    "retry": "Try again",
+    "h24": "24h",
+    "low24": "24h low",
+    "high24": "24h high",
+    "athLabel": "All-time high",
+    "rangeLabel": "Period",
+    "metricLabel": "Data",
+    "scaleLabel": "Scale",
+    "chartLabel": "{{coin}} {{metric}} chart, {{range}}",
+    "chartHint": "Hover or drag over the chart to see each value; with the keyboard, use the arrow keys.",
+    "chartRate": "The data source got too many requests. Wait a minute and try again.",
+    "chartError": "Couldn't load the history.",
+    "fallbackNote": "Showing the table's 7-day curve while the history is unavailable.",
+    "maxLimited": "Full history is not available for free: showing the last year.",
+    "dataSource": "Prices and history:",
+    "disclaimer": "For information only, not financial advice.",
+    "range": {
+      "1": "last 24 hours",
+      "7": "last 7 days",
+      "30": "last 30 days",
+      "90": "last 90 days",
+      "365": "last year",
+      "max": "all time"
+    },
+    "rangeShort": {
+      "1": "24h",
+      "7": "7d",
+      "30": "1m",
+      "90": "3m",
+      "365": "1y",
+      "max": "Max"
+    },
+    "metric": {
+      "price": "Price",
+      "cap": "Market cap",
+      "volume": "Volume"
+    },
+    "scale": {
+      "linear": "Linear",
+      "log": "Log"
+    },
+    "period": {
+      "open": "Period start",
+      "close": "Now",
+      "high": "Period high",
+      "low": "Period low"
+    },
+    "news": {
+      "title": "News",
+      "live": "Live",
+      "autoRefresh": "Refreshes on its own every 2 minutes",
+      "scope": "Which news to show",
+      "all": "All",
+      "updated": "Updated {{time}}",
+      "english": "headlines in English",
+      "error": "Couldn't load the news. Retrying in 2 minutes.",
+      "empty": "No recent news.",
+      "source": "News from"
+    },
+    "table": {
+      "title": "Top 20 cryptocurrencies",
+      "search": "Search coin",
+      "hint": "Tap a row to show it in the chart. Tap a header to sort.",
+      "noMatch": "No coin matches your search.",
+      "rank": "#",
+      "name": "Coin",
+      "price": "Price",
+      "h1": "1h",
+      "h24": "24h",
+      "d7": "7d",
+      "d30": "30d",
+      "y1": "1y",
+      "cap": "Market cap",
+      "volume": "24h volume",
+      "supply": "Circulating",
+      "ath": "From ATH",
+      "spark": "7 days",
+      "trend": "Trend",
+      "prob": "24h odds"
+    },
+    "trend": {
+      "up": "Rising",
+      "down": "Falling",
+      "flat": "Sideways",
+      "stable": "Stable"
+    },
+    "prob": {
+      "up": "{{pct}} up",
+      "down": "{{pct}} down",
+      "title": "Estimated chance it is higher in 24h: {{up}}",
+      "note": "Trend: direction over the last 24 hours compared with its normal swings. 24h odds: estimated chance the price is higher (or lower) in 24 hours if it kept behaving as it did over the last 7 days. It is a statistic about the past, not a forecast or investment advice."
+    }
   }
 }

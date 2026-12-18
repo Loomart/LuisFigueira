@@ -3,7 +3,7 @@
  "keyFormula": "voiceKey(texto) de src/lib/voice/key.js",
  "languages": {
   "es": {
-   "count": 935,
+   "count": 936,
    "phrases": [
     {
      "key": "0000cc4a60183b",
@@ -3930,6 +3930,7 @@
      "key": "12a2697d3d4388",
      "text": "¡Nuevo récord!",
      "games": [
+      "polarGangsters",
       "tapTheFly"
      ]
     },
@@ -6402,6 +6403,13 @@
      ]
     },
     {
+     "key": "1eb6a1581ed56a",
+     "text": "¡Atrapa las monedas y esquiva las sierras!",
+     "games": [
+      "polarGangsters"
+     ]
+    },
+    {
      "key": "1ec3baffcb81f9",
      "text": "¿Con qué letra empieza iguana?",
      "games": [
@@ -6587,7 +6595,7 @@
    ]
   },
   "en": {
-   "count": 957,
+   "count": 958,
    "phrases": [
     {
      "key": "0004df75dacdf5",
@@ -11476,6 +11484,13 @@
      ]
     },
     {
+     "key": "174ba502078984",
+     "text": "Catch the coins and dodge the saws!",
+     "games": [
+      "polarGangsters"
+     ]
+    },
+    {
      "key": "174d7f4adbcada",
      "text": "Yes! The T-shirt is not an animal.",
      "games": [
@@ -12673,6 +12688,7 @@
      "key": "1d04c70e7ac7b0",
      "text": "New record!",
      "games": [
+      "polarGangsters",
       "tapTheFly"
      ]
     },
@@ -13325,7 +13341,7 @@
    ]
   },
   "pt": {
-   "count": 950,
+   "count": 951,
    "phrases": [
     {
      "key": "0002f540f27073",
@@ -14384,6 +14400,7 @@
      "key": "0583f9176b7989",
      "text": "Novo recorde!",
      "games": [
+      "polarGangsters",
       "tapTheFly"
      ]
     },
@@ -17412,6 +17429,13 @@
      ]
     },
     {
+     "key": "13038221df0dc7",
+     "text": "Apanha as moedas e foge das serras!",
+     "games": [
+      "polarGangsters"
+     ]
+    },
+    {
      "key": "130916bff7dd41",
      "text": "Boa! É o lápis de cera. Colorimos com ele.",
      "games": [
@@ -20013,7 +20037,7 @@
    ]
   },
   "fr": {
-   "count": 963,
+   "count": 964,
    "phrases": [
     {
      "key": "00051b1d7aef33",
@@ -24403,6 +24427,7 @@
      "key": "14708216446f6b",
      "text": "Nouveau record !",
      "games": [
+      "polarGangsters",
       "tapTheFly"
      ]
     },
@@ -25968,6 +25993,13 @@
      "text": "Qui fait cocorico ?",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "1bd730926fe5ec",
+     "text": "Attrape les pièces et évite les scies !",
+     "games": [
+      "polarGangsters"
      ]
     },
     {

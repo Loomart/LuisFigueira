@@ -1,0 +1,304 @@
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useTranslation } from 'react-i18next';
+import { useSearchParams } from 'react-router-dom';
+import { fetchChart, fetchMarkets, RateLimitError } from '../../lib/crypto/api';
+import PriceChart from './PriceChart';
+import NewsPanel from './NewsPanel';
+import CoinTable from './CoinTable';
+import { fmtCompact, fmtCompactMoney, fmtDateTime, fmtPct, fmtPrice, timeAgo } from './format';
+import './Crypto.css';
+
+const MARKETS_REFRESH_MS = 60_000;
+const CURRENCIES = ['usd', 'eur'];
+const RANGES = ['1', '7', '30', '90', '365', 'max'];
+const METRICS = ['price', 'cap', 'volume'];
+
+function Change({ v, locale }) {
+  if (v == null || !Number.isFinite(v)) return <span className="cx-muted">—</span>;
+  const dir = v > 0 ? 'up' : v < 0 ? 'down' : 'flat';
+  return (
+    <span className={`cx-pct cx-${dir}`}>
+      {dir !== 'flat' && <span aria-hidden="true">{dir === 'up' ? '▲' : '▼'}</span>}
+      {fmtPct(v, locale)}
+    </span>
+  );
+}
+
+/**
+ * Crypto: live state of the top 20 coins by market cap.
+ * Prices and history from CoinGecko's keyless API, news from cryptocurrency.cv.
+ * Nothing is stored: the selected coin lives in the URL (?coin=…).
+ */
+export default function Crypto() {
+  const { t, i18n } = useTranslation();
+  const locale = i18n.resolvedLanguage || i18n.language || 'en';
+  const [params, setParams] = useSearchParams();
+  const selectedId = params.get('coin') || 'bitcoin';
+
+  const [currency, setCurrency] = useState('usd');
+  const [range, setRange] = useState('7');
+  const [metric, setMetric] = useState('price');
+  const [log, setLog] = useState(false);
+
+  const [coins, setCoins] = useState([]);
+  const [marketsState, setMarketsState] = useState({ status: 'loading', updatedAt: null, limited: false });
+  const [chart, setChart] = useState({ status: 'loading', data: null, limited: false });
+  const [, setTick] = useState(0);
+  const chartRef = useRef(null);
+
+  /* ---- Markets (top 20) ---- */
+  const loadMarkets = useCallback(async (signal) => {
+    try {
+      const list = await fetchMarkets(currency, { signal });
+      if (!Array.isArray(list)) throw new Error('bad data');
+      setCoins(list);
+      setMarketsState({ status: 'ok', updatedAt: new Date(), limited: false });
+    } catch (err) {
+      if (err.name === 'AbortError') return;
+      setMarketsState((s) => ({ ...s, status: s.updatedAt ? 'ok' : 'error', limited: err instanceof RateLimitError }));
+    }
+  }, [currency]);
+
+  useEffect(() => {
+    const ctrl = new AbortController();
+    loadMarkets(ctrl.signal);
+    const id = setInterval(() => {
+      if (document.visibilityState === 'visible') loadMarkets(ctrl.signal);
+    }, MARKETS_REFRESH_MS);
+    return () => {
+      ctrl.abort();
+      clearInterval(id);
+    };
+  }, [loadMarkets]);
+
+  useEffect(() => {
+    const id = setInterval(() => setTick((n) => n + 1), 15_000);
+    return () => clearInterval(id);
+  }, []);
+
+  const coin = useMemo(() => coins.find((c) => c.id === selectedId) || coins[0] || null, [coins, selectedId]);
+  const coinId = coin?.id || selectedId;
+
+  /* ---- Chart history ---- */
+  const [retry, setRetry] = useState(0);
+  useEffect(() => {
+    const ctrl = new AbortController();
+    setChart((c) => ({ ...c, status: 'loading' }));
+    fetchChart(coinId, currency, range, { signal: ctrl.signal })
+      .then((data) => setChart({ status: 'ok', data, limited: data.limited }))
+      .catch((err) => {
+        if (err.name === 'AbortError') return;
+        setChart({ status: err instanceof RateLimitError ? 'rate' : 'error', data: null, limited: false });
+      });
+    return () => ctrl.abort();
+  }, [coinId, currency, range, retry]);
+
+  // While the history is not available (rate limit), the 7-day view can use the table's sparkline.
+  const fallback7d = useMemo(() => {
+    if (range !== '7' || metric !== 'price' || !coin?.sparkline_in_7d?.price?.length) return null;
+    const p = coin.sparkline_in_7d.price;
+    const end = new Date(coin.last_updated || Date.now()).getTime();
+    const stepMs = (7 * 86400_000) / (p.length - 1);
+    return p.map((v, i) => [end - (p.length - 1 - i) * stepMs, v]);
+  }, [coin, range, metric]);
+
+  const series = useMemo(() => {
+    const d = chart.data;
+    if (!d) return chart.status !== 'loading' ? fallback7d : null;
+    const raw = metric === 'cap' ? d.caps : metric === 'volume' ? d.volumes : d.prices;
+    const out = raw ? [...raw] : [];
+    // Keep the last point in step with the live price shown above.
+    if (metric === 'price' && coin && out.length && chart.status === 'ok' && coin.current_price) {
+      const lastT = new Date(coin.last_updated || Date.now()).getTime();
+      if (lastT > out[out.length - 1][0]) out.push([lastT, coin.current_price]);
+    }
+    return out;
+  }, [chart, metric, coin, fallback7d]);
+
+  const stats = useMemo(() => {
+    if (!series || series.length < 2) return null;
+    let hi = series[0];
+    let lo = series[0];
+    for (const p of series) {
+      if (p[1] > hi[1]) hi = p;
+      if (p[1] < lo[1]) lo = p;
+    }
+    const first = series[0][1];
+    const last = series[series.length - 1][1];
+    return { first, last, hi, lo, change: first ? ((last - first) / first) * 100 : null };
+  }, [series]);
+
+  const selectCoin = (id) => {
+    setParams((p) => {
+      const next = new URLSearchParams(p);
+      next.set('coin', id);
+      return next;
+    }, { replace: true });
+    if (chartRef.current && chartRef.current.getBoundingClientRect().top < 0) {
+      chartRef.current.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
+
+  const metricLabel = t(`crypto.metric.${metric}`);
+  const rangeLabel = t(`crypto.range.${range}`);
+  const cur = currency.toUpperCase();
+  const fmtMetric = (v) => (metric === 'price' ? fmtPrice(v, locale, cur) : fmtCompactMoney(v, locale, cur));
+
+  return (
+    <section className="page cx-page">
+      <header className="cx-hero">
+        <div>
+          <h1>{t('crypto.title')}</h1>
+          <p className="cx-muted">{t('crypto.subtitle')}</p>
+        </div>
+        <div className="cx-hero-actions">
+          <div className="cx-seg" role="group" aria-label={t('crypto.currency')}>
+            {CURRENCIES.map((c) => (
+              <button key={c} type="button" aria-pressed={currency === c} onClick={() => setCurrency(c)}>
+                {c === 'usd' ? 'USD $' : 'EUR €'}
+              </button>
+            ))}
+          </div>
+          <p className="cx-small cx-muted cx-updated" aria-live="polite">
+            {marketsState.updatedAt
+              ? t('crypto.updated', { time: timeAgo(marketsState.updatedAt, locale) })
+              : t('crypto.loading')}
+            {marketsState.limited && <> · {t('crypto.rateLimited')}</>}
+          </p>
+        </div>
+      </header>
+
+      {marketsState.status === 'error' && coins.length === 0 && (
+        <div className="cx-card cx-error-card" role="alert">
+          <p>{t('crypto.error')}</p>
+          <button type="button" className="cx-btn" onClick={() => loadMarkets()}>{t('crypto.retry')}</button>
+        </div>
+      )}
+
+      <div className="cx-layout">
+        <div className="cx-main" ref={chartRef}>
+          <article className="cx-card cx-coin" aria-labelledby="cx-coin-title">
+            {coin ? (
+              <>
+                <div className="cx-coin-head">
+                  <div className="cx-coin-id">
+                    {coin.image && <img src={coin.image} alt="" width="40" height="40" />}
+                    <div>
+                      <h2 id="cx-coin-title">
+                        {coin.name} <span className="cx-coin-sym">{coin.symbol.toUpperCase()}</span>
+                      </h2>
+                      <span className="cx-badge">#{coin.market_cap_rank}</span>
+                    </div>
+                  </div>
+                  <div className="cx-coin-price">
+                    <strong>{fmtPrice(coin.current_price, locale, cur)}</strong>
+                    <Change v={coin.price_change_percentage_24h_in_currency ?? coin.price_change_percentage_24h} locale={locale} />
+                    <span className="cx-muted cx-small">{t('crypto.h24')}</span>
+                  </div>
+                </div>
+                <dl className="cx-stats">
+                  <div><dt>{t('crypto.table.cap')}</dt><dd>{fmtCompactMoney(coin.market_cap, locale, cur)}</dd></div>
+                  <div><dt>{t('crypto.table.volume')}</dt><dd>{fmtCompactMoney(coin.total_volume, locale, cur)}</dd></div>
+                  <div><dt>{t('crypto.low24')}</dt><dd>{fmtPrice(coin.low_24h, locale, cur)}</dd></div>
+                  <div><dt>{t('crypto.high24')}</dt><dd>{fmtPrice(coin.high_24h, locale, cur)}</dd></div>
+                  <div><dt>{t('crypto.athLabel')}</dt><dd>{fmtPrice(coin.ath, locale, cur)}</dd></div>
+                  <div><dt>{t('crypto.table.supply')}</dt><dd>{fmtCompact(coin.circulating_supply, locale)}</dd></div>
+                </dl>
+              </>
+            ) : (
+              <div className="cx-skeleton cx-coin-skel" aria-busy="true" />
+            )}
+          </article>
+
+          <article className="cx-card cx-chart-card" aria-labelledby="cx-chart-title">
+            <div className="cx-chart-head">
+              <h2 id="cx-chart-title">
+                {metricLabel} · {rangeLabel}
+              </h2>
+              {stats && (
+                <span className="cx-chart-change">
+                  <Change v={stats.change} locale={locale} />
+                </span>
+              )}
+            </div>
+            <div className="cx-controls">
+              <div className="cx-seg" role="group" aria-label={t('crypto.rangeLabel')}>
+                {RANGES.map((r) => (
+                  <button key={r} type="button" aria-pressed={range === r} onClick={() => setRange(r)}>
+                    {t(`crypto.rangeShort.${r}`)}
+                  </button>
+                ))}
+              </div>
+              <div className="cx-seg" role="group" aria-label={t('crypto.metricLabel')}>
+                {METRICS.map((m) => (
+                  <button key={m} type="button" aria-pressed={metric === m} onClick={() => setMetric(m)}>
+                    {t(`crypto.metric.${m}`)}
+                  </button>
+                ))}
+              </div>
+              <div className="cx-seg" role="group" aria-label={t('crypto.scaleLabel')}>
+                <button type="button" aria-pressed={!log} onClick={() => setLog(false)}>{t('crypto.scale.linear')}</button>
+                <button type="button" aria-pressed={log} onClick={() => setLog(true)}>{t('crypto.scale.log')}</button>
+              </div>
+            </div>
+
+            <div className={`cx-chart-box ${chart.status === 'loading' && series ? 'is-loading' : ''}`}>
+              {series && series.length > 1 ? (
+                <PriceChart
+                  points={series}
+                  days={range}
+                  locale={locale}
+                  currency={cur}
+                  money={metric === 'price'}
+                  log={log}
+                  trend={stats && stats.change < 0 ? 'down' : 'up'}
+                  label={t('crypto.chartLabel', { coin: coin?.name || '', metric: metricLabel, range: rangeLabel })}
+                />
+              ) : chart.status === 'loading' ? (
+                <div className="cx-skeleton cx-chart-skel" aria-busy="true" />
+              ) : (
+                <div className="cx-chart-msg" role="alert">
+                  <p>{chart.status === 'rate' ? t('crypto.chartRate') : t('crypto.chartError')}</p>
+                  <button type="button" className="cx-btn" onClick={() => setRetry((n) => n + 1)}>{t('crypto.retry')}</button>
+                </div>
+              )}
+            </div>
+            {!chart.data && series && chart.status !== 'loading' && (
+              <p className="cx-small cx-muted">{t('crypto.fallbackNote')}</p>
+            )}
+            {chart.limited && <p className="cx-small cx-muted">{t('crypto.maxLimited')}</p>}
+            <p className="cx-small cx-muted">{t('crypto.chartHint')}</p>
+
+            {stats && (
+              <dl className="cx-stats cx-period">
+                <div><dt>{t('crypto.period.open')}</dt><dd>{fmtMetric(stats.first)}</dd></div>
+                <div><dt>{t('crypto.period.close')}</dt><dd>{fmtMetric(stats.last)}</dd></div>
+                <div>
+                  <dt>{t('crypto.period.high')}</dt>
+                  <dd>{fmtMetric(stats.hi[1])}<small>{fmtDateTime(stats.hi[0], locale, range)}</small></dd>
+                </div>
+                <div>
+                  <dt>{t('crypto.period.low')}</dt>
+                  <dd>{fmtMetric(stats.lo[1])}<small>{fmtDateTime(stats.lo[0], locale, range)}</small></dd>
+                </div>
+              </dl>
+            )}
+          </article>
+        </div>
+
+        <NewsPanel coin={coin} locale={locale} />
+      </div>
+
+      {coins.length > 0 ? (
+        <CoinTable coins={coins} currency={cur} locale={locale} selectedId={coin?.id} onSelect={selectCoin} />
+      ) : marketsState.status === 'loading' ? (
+        <div className="cx-card cx-skeleton cx-table-skel" aria-busy="true" />
+      ) : null}
+
+      <p className="cx-source cx-disclaimer">
+        {t('crypto.dataSource')}{' '}
+        <a href="https://www.coingecko.com" target="_blank" rel="noopener noreferrer">CoinGecko</a>. {t('crypto.disclaimer')}
+      </p>
+    </section>
+  );
+}

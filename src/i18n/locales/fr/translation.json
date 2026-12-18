@@ -381,7 +381,7 @@
       },
       "polarGangsters": {
         "title": "Polar Gangsters",
-        "description": "Fais glisser ton pingouin pour attraper les pièces et éviter les scies !"
+        "description": "Attrape les pièces, ramasse les bonus et évite les scies de l'ours polaire !"
       },
       "polarGangstersAdventure": {
         "title": "Polar Gangsters : l'aventure",
@@ -1133,7 +1133,7 @@
     },
     "polarGangsters": {
       "pick": "Choisis ton pingouin",
-      "hint": "Touche une voie ou utilise les flèches pour bouger. Attrape les pièces, évite les scies !",
+      "hint": "Touche ou fais glisser sur la glace, ou utilise les flèches, pour bouger. Attrape {{goal}} pièces et évite les scies !",
       "win": "Tu as gagné !",
       "lose": "Bien essayé !",
       "again": "Rejouer",
@@ -1149,6 +1149,45 @@
         "p4": "Stryker Fist",
         "p5": "Genius Lee",
         "p6": "Lady Beachy"
+      },
+      "changeHero": "Changer de pingouin",
+      "ready": "Prêt… ?",
+      "go": "Partez !",
+      "startSpeech": "Attrape les pièces et évite les scies !",
+      "newRecord": "Nouveau record !",
+      "best_one": "Meilleur temps : {{count}} seconde",
+      "best_other": "Meilleur temps : {{count}} secondes",
+      "time_one": "{{count}} seconde",
+      "time_other": "{{count}} secondes",
+      "caught_one": "Tu as attrapé {{count}} pièce sur {{goal}}",
+      "caught_other": "Tu as attrapé {{count}} pièces sur {{goal}}",
+      "stars_one": "{{count}} étoile",
+      "stars_other": "{{count}} étoiles",
+      "progress": "{{coins}} pièces sur {{goal}}",
+      "soundOn": "Activer le son",
+      "soundOff": "Couper le son",
+      "fieldLabel": "Piste de glace : touche ou fais glisser pour déplacer ton pingouin",
+      "legend": {
+        "coin": {
+          "name": "Pièce",
+          "value": "+1"
+        },
+        "shield": {
+          "name": "Bouclier",
+          "value": "Bloque une scie"
+        },
+        "heart": {
+          "name": "Cœur",
+          "value": "+1 vie"
+        },
+        "magnet": {
+          "name": "Aimant",
+          "value": "Attire les pièces"
+        },
+        "saw": {
+          "name": "Scie",
+          "value": "Évite-la !"
+        }
       }
     },
     "polarGangstersAdventure": {
@@ -1759,5 +1798,106 @@
     "male": "Masculine",
     "listen": "Écouter",
     "sample": "Bonjour ! Voici la voix que tu entendras dans les jeux."
+  },
+  "crypto": {
+    "title": "Crypto",
+    "subtitle": "Les 20 premières cryptomonnaies par capitalisation, en direct.",
+    "currency": "Devise",
+    "loading": "Chargement des données…",
+    "updated": "Mis à jour {{time}}",
+    "rateLimited": "la source de données est saturée, nouvel essai dans une minute",
+    "error": "Impossible de charger les prix. Vérifiez la connexion et réessayez.",
+    "retry": "Réessayer",
+    "h24": "24 h",
+    "low24": "Plus bas 24 h",
+    "high24": "Plus haut 24 h",
+    "athLabel": "Record historique",
+    "rangeLabel": "Période",
+    "metricLabel": "Donnée",
+    "scaleLabel": "Échelle",
+    "chartLabel": "Graphique {{metric}} de {{coin}}, {{range}}",
+    "chartHint": "Survolez ou glissez le doigt sur le graphique pour voir chaque valeur ; au clavier, utilisez les flèches.",
+    "chartRate": "La source de données a reçu trop de requêtes. Attendez une minute et réessayez.",
+    "chartError": "Impossible de charger l'historique.",
+    "fallbackNote": "Affichage de la courbe 7 jours du tableau tant que l'historique n'est pas disponible.",
+    "maxLimited": "L'historique complet n'est pas disponible gratuitement : affichage de la dernière année.",
+    "dataSource": "Prix et historique :",
+    "disclaimer": "À titre d'information seulement, pas un conseil financier.",
+    "range": {
+      "1": "dernières 24 heures",
+      "7": "7 derniers jours",
+      "30": "30 derniers jours",
+      "90": "90 derniers jours",
+      "365": "dernière année",
+      "max": "tout l’historique"
+    },
+    "rangeShort": {
+      "1": "24 h",
+      "7": "7 j",
+      "30": "1 m",
+      "90": "3 m",
+      "365": "1 an",
+      "max": "Max"
+    },
+    "metric": {
+      "price": "Prix",
+      "cap": "Capitalisation",
+      "volume": "Volume"
+    },
+    "scale": {
+      "linear": "Linéaire",
+      "log": "Logarithmique"
+    },
+    "period": {
+      "open": "Début de période",
+      "close": "Maintenant",
+      "high": "Plus haut de la période",
+      "low": "Plus bas de la période"
+    },
+    "news": {
+      "title": "Actualités",
+      "live": "En direct",
+      "autoRefresh": "Se mettent à jour toutes seules toutes les 2 minutes",
+      "scope": "Quelles actualités afficher",
+      "all": "Toutes",
+      "updated": "Mises à jour {{time}}",
+      "english": "titres en anglais",
+      "error": "Impossible de charger les actualités. Nouvel essai dans 2 minutes.",
+      "empty": "Aucune actualité récente.",
+      "source": "Actualités de"
+    },
+    "table": {
+      "title": "Top 20 des cryptomonnaies",
+      "search": "Chercher une crypto",
+      "hint": "Touchez une ligne pour l’afficher dans le graphique. Touchez un en-tête pour trier.",
+      "noMatch": "Aucune crypto ne correspond à la recherche.",
+      "rank": "#",
+      "name": "Crypto",
+      "price": "Prix",
+      "h1": "1 h",
+      "h24": "24 h",
+      "d7": "7 j",
+      "d30": "30 j",
+      "y1": "1 an",
+      "cap": "Capitalisation",
+      "volume": "Volume 24 h",
+      "supply": "En circulation",
+      "ath": "Depuis record",
+      "spark": "7 jours",
+      "trend": "Tendance",
+      "prob": "Proba. 24 h"
+    },
+    "trend": {
+      "up": "En hausse",
+      "down": "En baisse",
+      "flat": "Stable",
+      "stable": "Stablecoin"
+    },
+    "prob": {
+      "up": "{{pct}} hausse",
+      "down": "{{pct}} baisse",
+      "title": "Probabilité estimée de hausse sur 24 h : {{up}}",
+      "note": "Tendance : direction des dernières 24 heures par rapport à ses variations habituelles. Proba. 24 h : probabilité estimée que le prix soit plus haut (ou plus bas) dans 24 heures s'il continuait à se comporter comme ces 7 derniers jours. C'est une statistique sur le passé, pas une prévision ni un conseil d'investissement."
+    }
   }
 }
