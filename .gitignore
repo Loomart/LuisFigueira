@@ -36,3 +36,5 @@ formularios/
 .aider*
 examples/
 scripts/voice/.models/
+scripts/voice/.samples/
+__pycache__/

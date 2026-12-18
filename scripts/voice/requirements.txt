@@ -7,3 +7,4 @@ numpy
 lameenc>=1.7
 # Solo para la voz masculina francesa (y la alternativa pt-PT): motor Piper.
 piper-tts>=1.5
+requests>=2.31

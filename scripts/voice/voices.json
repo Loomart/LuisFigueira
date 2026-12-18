@@ -2,16 +2,16 @@
  "about": "Voz de cada idioma y género para scripts/voice/generate.py. Si cambias una, ese idioma y género se regeneran enteros. Voces de Kokoro: https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md · voces de Piper: https://huggingface.co/rhasspy/piper-voices",
  "voices": {
   "es": {
-   "female": { "engine": "kokoro", "lang_code": "e", "voice": "ef_dora", "speed": 0.9 },
-   "male": { "engine": "kokoro", "lang_code": "e", "voice": "em_alex", "speed": 0.9 }
+   "female": { "engine": "azure", "voice": "es-ES-Ximena:DragonHDLatestNeural", "speed": 0.9 },
+   "male": { "engine": "azure", "voice": "es-ES-Tristan:DragonHDLatestNeural", "speed": 0.9 }
   },
   "en": {
    "female": { "engine": "kokoro", "lang_code": "a", "voice": "af_heart", "speed": 0.9 },
    "male": { "engine": "kokoro", "lang_code": "a", "voice": "am_michael", "speed": 0.9 }
   },
   "pt": {
-   "female": { "engine": "kokoro", "lang_code": "p", "voice": "pf_dora", "speed": 0.9 },
-   "male": { "engine": "kokoro", "lang_code": "p", "voice": "pm_alex", "speed": 0.9 }
+   "female": { "engine": "azure", "voice": "pt-PT-FernandaNeural", "speed": 0.9 },
+   "male": { "engine": "azure", "voice": "pt-PT-Rui:MAI-Voice-2", "speed": 0.9 }
   },
   "fr": {
    "female": { "engine": "kokoro", "lang_code": "f", "voice": "ff_siwis", "speed": 0.9 },
@@ -24,6 +24,7 @@
   "es.male": { "engine": "kokoro", "lang_code": "e", "voice": "em_santa", "speed": 0.9 }
  },
  "credits": [
+  "Español (España) y portugués (Portugal): voces neuronales de Azure Speech (Microsoft), generadas con generate.py y AZURE_SPEECH_KEY. Voces: es-ES-Ximena y es-ES-Tristan (Dragon HD), pt-PT-FernandaNeural y pt-PT-Rui (MAI-Voice-2). Audio sintético.",
   "Kokoro-82M (hexgrad), Apache 2.0: https://huggingface.co/hexgrad/Kokoro-82M",
   "Voz francesa femenina ff_siwis entrenada con SIWIS (CC BY 4.0): https://datashare.ed.ac.uk/handle/10283/2353",
   "Voz francesa masculina: Piper fr_FR-upmc-medium, voz «pierre» (UPMC/MaryTTS, CC BY-SA 4.0): https://huggingface.co/rhasspy/piper-voices",
