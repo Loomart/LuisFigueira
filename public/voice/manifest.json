@@ -1,8 +1,8 @@
 {
  "about": "Audios de voz de la web, generados por scripts/voice/generate.py. No editar a mano.",
- "generatedAt": "2026-12-18T00:41:17+00:00",
+ "generatedAt": "2026-12-18T01:04:02+00:00",
  "testTones": false,
- "megabytes": 68.19,
+ "megabytes": 54.7,
  "voices": {
   "es": {
    "female": {
@@ -11,7 +11,7 @@
     "audios": 935,
     "phrases": 935,
     "missing": 0,
-    "megabytes": 8.38
+    "megabytes": 6.73
    },
    "male": {
     "engine": "kokoro",
@@ -19,7 +19,7 @@
     "audios": 935,
     "phrases": 935,
     "missing": 0,
-    "megabytes": 8.66
+    "megabytes": 6.95
    }
   },
   "en": {
@@ -29,7 +29,7 @@
     "audios": 957,
     "phrases": 957,
     "missing": 0,
-    "megabytes": 7.62
+    "megabytes": 6.12
    },
    "male": {
     "engine": "kokoro",
@@ -37,7 +37,7 @@
     "audios": 957,
     "phrases": 957,
     "missing": 0,
-    "megabytes": 8.24
+    "megabytes": 6.61
    }
   },
   "pt": {
@@ -47,7 +47,7 @@
     "audios": 950,
     "phrases": 950,
     "missing": 0,
-    "megabytes": 8.42
+    "megabytes": 6.76
    },
    "male": {
     "engine": "kokoro",
@@ -55,7 +55,7 @@
     "audios": 950,
     "phrases": 950,
     "missing": 0,
-    "megabytes": 8.63
+    "megabytes": 6.93
    }
   },
   "fr": {
@@ -65,7 +65,7 @@
     "audios": 963,
     "phrases": 963,
     "missing": 0,
-    "megabytes": 8.04
+    "megabytes": 6.46
    },
    "male": {
     "engine": "piper",
@@ -73,7 +73,7 @@
     "audios": 963,
     "phrases": 963,
     "missing": 0,
-    "megabytes": 10.2
+    "megabytes": 8.15
    }
   }
  },
