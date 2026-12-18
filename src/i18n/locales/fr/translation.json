@@ -2087,7 +2087,8 @@
         },
         "positions": {
           "rounds": "Manches par partie",
-          "options": "Scènes par manche (moins si l'endroit a moins de positions)"
+          "options": "Scènes par manche (moins si l'endroit a moins de positions)",
+          "hints": "Indices : après 2 erreurs, la bonne scène clignote"
         },
         "sameDifferent": {
           "rounds": "Manches par partie",
@@ -2133,10 +2134,16 @@
         "clock": {
           "rounds": "Questions par partie",
           "options": "Options de réponse",
-          "minuteLabels": "Minutes autour de l'horloge (1 = oui, 0 = non)"
+          "minuteLabels": "Minutes autour de l'horloge",
+          "hints": "Indices : après 2 erreurs en réglant l'heure, les bonnes aiguilles apparaissent en gris"
+        },
+        "maze": {
+          "hints": "Indices : bouton 💡 qui montre quelques pas du chemin"
         }
       },
-      "pick": "Choisissez un jeu"
+      "pick": "Choisissez un jeu",
+      "defaultOn": "Activé par défaut",
+      "defaultOff": "Désactivé par défaut"
     },
     "nav": {
       "label": "Menu d'administration",

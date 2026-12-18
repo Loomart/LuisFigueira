@@ -15,7 +15,7 @@ import './Clock.css';
 // Ver src/games/clock/GAME.md.
 
 const START = { h: 12, m: 0 }; // las agujas empiezan arriba al poner la hora
-const WRONGS_FOR_HELP = 2; // tras estos fallos al poner la hora, se ven las agujas buenas en gris
+const WRONGS_FOR_HELP = 2; // tras estos fallos al poner la hora, se ven las agujas buenas en gris (si hay pistas)
 
 const newQuestion = (mode, level, options, used) => {
   const avoid = mode === 'set' ? [START, ...used] : used;
@@ -48,6 +48,7 @@ const Clock = ({ settings }) => {
   const speak = useSpeech();
   const ROUNDS = settings.rounds;
   const showMinutes = settings.minuteLabels > 0;
+  const hintsOn = settings.hints > 0;
 
   const [screen, setScreen] = useState('menu'); // 'menu' | 'play' | 'done'
   const [levelId, setLevelId] = useState(LEVELS[0].id);
@@ -286,7 +287,7 @@ const Clock = ({ settings }) => {
             <AnalogClock
               time={hands}
               minuteLabels={showMinutes}
-              ghost={!solved && misses >= WRONGS_FOR_HELP ? q.target : null}
+              ghost={hintsOn && !solved && misses >= WRONGS_FOR_HELP ? q.target : null}
               onChange={solved ? undefined : setHands}
               snap={level.step}
               className="clk-analog-big"

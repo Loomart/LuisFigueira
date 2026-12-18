@@ -4,6 +4,7 @@ import useSpeech from '../../hooks/useSpeech';
 import { useConsent } from '../../context/useConsent';
 import { STORAGE_KEYS } from '../../config/constants';
 import { useRankedScore } from '../../hooks/usePlayer';
+import { useGameSettings } from '../../hooks/useGameSettings';
 import { buildMaze, pathBetween, bestTour, cellAt, stepToward } from '../../games/maze/model';
 import { SHAPE_SPECS, LEVELS_PER_SHAPE } from '../../games/maze/shapes';
 import { LEVELS } from '../../games/maze/levels';
@@ -39,7 +40,7 @@ const saveProgress = (progress, canPersist) => {
 const shapeIndexOf = (index) => Math.floor(index / LEVELS_PER_SHAPE);
 let lastSpoken = ''; // la consigna solo se repite cuando cambia (otra temática, o empiezan las estrellas)
 
-const Play = ({ index, theme, onSolved, onPick, onLevels }) => {
+const Play = ({ index, theme, hints, onSolved, onPick, onLevels }) => {
   const { t } = useTranslation();
   const speak = useSpeech();
   const level = LEVELS[index];
@@ -220,9 +221,12 @@ const Play = ({ index, theme, onSolved, onPick, onLevels }) => {
       </div>
 
       <div className="mz-controls">
-        <button type="button" className="mz-btn" onClick={showHint} disabled={state.won}>
-          <span aria-hidden="true">💡</span> {t('games.maze.hint')}
-        </button>
+        {/* La pista solo sale si el panel la enciende (apagada por defecto). */}
+        {hints && (
+          <button type="button" className="mz-btn" onClick={showHint} disabled={state.won}>
+            <span aria-hidden="true">💡</span> {t('games.maze.hint')}
+          </button>
+        )}
         <button type="button" className="mz-btn" onClick={restart}>
           <span aria-hidden="true">⟲</span> {t('games.maze.reset')}
         </button>
@@ -321,6 +325,7 @@ const ShapeIcon = ({ shape }) => (
 const Maze = () => {
   const { consent } = useConsent() || { consent: { preferences: false } };
   const canPersist = !!consent?.preferences;
+  const { settings } = useGameSettings('maze');
   const [progress, setProgress] = useState(() => loadProgress(canPersist));
   const [index, setIndex] = useState(null);
   // Pestaña: al entrar, la primera forma con niveles sin superar; después, la elegida o la del último nivel.
@@ -363,6 +368,7 @@ const Maze = () => {
       key={index}
       index={index}
       theme={themeById(progress.theme)}
+      hints={settings.hints > 0}
       onSolved={onSolved}
       onPick={pick}
       onLevels={() => setIndex(null)}
