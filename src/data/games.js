@@ -25,6 +25,7 @@ export const gameCategories = [
  * - `id`: unique key, also used for i18n: games.items.<id>.{title,description}
  * - `emoji`: small icon used in lists (e.g. the Admin game settings)
  * - `category`: id of a section in `gameCategories`
+ * - `audience`: who sees it on /games: 'kid' (Peques), 'adult' (Mayores) or both
  * - `cover`: card picture, drawn by GameCover (no image files needed)
  *     - `colors`: [from, to] background gradient
  *     - `main`: big centered picture, an emoji string or an imported image
@@ -33,7 +34,7 @@ export const gameCategories = [
  *   If omitted, a "coming soon" message is shown.
  *
  * To add a game: add an entry here, add games.items.<id> to the four
- * locale files (es, en, pt, fr) and pick an existing `category`.
+ * locale files (es, en, pt, fr), pick an existing `category` and an `audience`.
  */
 export const games = [
   // Aprender: números, letras, colores y formas
@@ -41,6 +42,7 @@ export const games = [
     id: 'numbers',
     emoji: '🔢',
     category: 'learn',
+    audience: ['kid'],
     cover: { colors: ['#fde68a', '#fb923c'], main: '🔢', extras: ['🍎', '🍎'] },
     component: lazy(() => import('../pages/Games/Numbers')),
   },
@@ -48,6 +50,7 @@ export const games = [
     id: 'drawNumbers',
     emoji: '✏️',
     category: 'learn',
+    audience: ['kid'],
     cover: { colors: ['#bfdbfe', '#818cf8'], main: '✏️', extras: ['3', 'A'] },
     component: lazy(() => import('../pages/Games/DrawNumbers')),
   },
@@ -55,6 +58,7 @@ export const games = [
     id: 'vowels',
     emoji: '🔤',
     category: 'learn',
+    audience: ['kid'],
     cover: { colors: ['#fbcfe8', '#c084fc'], main: '🔤', extras: ['🐝', '🦉'] },
     component: lazy(() => import('../pages/Games/Vowels')),
   },
@@ -62,6 +66,7 @@ export const games = [
     id: 'alphabet',
     emoji: '🔠',
     category: 'learn',
+    audience: ['kid'],
     cover: { colors: ['#fef9c3', '#34d399'], main: '🔠', extras: ['B', '⚽'] },
     component: lazy(() => import('../pages/Games/Alphabet')),
   },
@@ -69,6 +74,7 @@ export const games = [
     id: 'colors',
     emoji: '🎨',
     category: 'learn',
+    audience: ['kid'],
     cover: { colors: ['#fecaca', '#facc15'], main: '🎨', extras: ['🍓', '🐳'] },
     component: lazy(() => import('../pages/Games/Colors')),
   },
@@ -76,6 +82,7 @@ export const games = [
     id: 'shapeSorter',
     emoji: '🔷',
     category: 'learn',
+    audience: ['kid'],
     cover: { colors: ['#a7f3d0', '#38bdf8'], main: '🔷', extras: ['🔺', '🟡'] },
     component: lazy(() => import('../pages/Games/ShapeSorter')),
   },
@@ -83,6 +90,7 @@ export const games = [
     id: 'trafficJam',
     emoji: '🚗',
     category: 'learn',
+    audience: ['kid', 'adult'],
     cover: { colors: ['#fecaca', '#3b82f6'], main: '🚗', extras: ['🚚', '🏁'] },
     component: lazy(() => import('../pages/Games/TrafficJam')),
   },
@@ -90,6 +98,7 @@ export const games = [
     id: 'screwJam',
     emoji: '🔩',
     category: 'learn',
+    audience: ['kid', 'adult'],
     cover: { colors: ['#fed7aa', '#64748b'], main: '🔩', extras: ['🧰', '🪛'] },
     component: lazy(() => import('../pages/Games/ScrewJam')),
   },
@@ -97,6 +106,7 @@ export const games = [
     id: 'sudoku',
     emoji: '🧩',
     category: 'learn',
+    audience: ['kid', 'adult'],
     cover: { colors: ['#ddd6fe', '#22c55e'], main: '🧩', extras: ['🍎', '9'] },
     component: lazy(() => import('../pages/Games/Sudoku')),
   },
@@ -106,6 +116,7 @@ export const games = [
     id: 'animalSounds',
     emoji: '🐮',
     category: 'discover',
+    audience: ['kid'],
     cover: { colors: ['#bbf7d0', '#4ade80'], main: '🐮', extras: ['🐶', '🦆'] },
     component: lazy(() => import('../pages/Games/AnimalSounds')),
   },
@@ -113,6 +124,7 @@ export const games = [
     id: 'schoolThings',
     emoji: '🎒',
     category: 'discover',
+    audience: ['kid'],
     cover: { colors: ['#fef08a', '#f97316'], main: '🎒', extras: ['✏️', '📏'] },
     component: lazy(() => import('../pages/Games/SchoolThings')),
   },
@@ -120,6 +132,7 @@ export const games = [
     id: 'chores',
     emoji: '🧹',
     category: 'discover',
+    audience: ['kid'],
     cover: { colors: ['#e0f2fe', '#60a5fa'], main: '🧹', extras: ['🧺', '🍽️'] },
     component: lazy(() => import('../pages/Games/Chores')),
   },
@@ -127,6 +140,7 @@ export const games = [
     id: 'positions',
     emoji: '📍',
     category: 'discover',
+    audience: ['kid'],
     cover: { colors: ['#fde68a', '#a78bfa'], main: '⚽', extras: ['🧺', '📦'] },
     component: lazy(() => import('../pages/Games/Positions')),
   },
@@ -134,6 +148,7 @@ export const games = [
     id: 'oddOneOut',
     emoji: '🧐',
     category: 'discover',
+    audience: ['kid'],
     cover: { colors: ['#ddd6fe', '#f472b6'], main: '🧐', extras: ['🎈', '🐷'] },
     component: lazy(() => import('../pages/Games/OddOneOut')),
   },
@@ -141,6 +156,7 @@ export const games = [
     id: 'sameDifferent',
     emoji: '👀',
     category: 'discover',
+    audience: ['kid'],
     cover: { colors: ['#d9f99d', '#2dd4bf'], main: '👀', extras: ['🍎', '🍏'] },
     component: lazy(() => import('../pages/Games/SameDifferent')),
   },
@@ -148,6 +164,7 @@ export const games = [
     id: 'spotTheDifference',
     emoji: '🔍',
     category: 'discover',
+    audience: ['kid', 'adult'],
     cover: { colors: ['#bae6fd', '#a3e635'], main: '🔍', extras: ['🐶', '🐱'] },
     component: lazy(() => import('../pages/Games/SpotTheDifference')),
   },
@@ -155,6 +172,7 @@ export const games = [
     id: 'whatIsIt',
     emoji: '❓',
     category: 'discover',
+    audience: ['kid'],
     cover: { colors: ['#fed7aa', '#f43f5e'], main: '❓', extras: ['🦒', '🚀'] },
     component: lazy(() => import('../pages/Games/WhatIsIt')),
   },
@@ -164,6 +182,7 @@ export const games = [
     id: 'polarGangstersAdventure',
     emoji: '🐧🏔️',
     category: 'adventure',
+    audience: ['adult'],
     cover: { colors: ['#e0f2fe', '#38bdf8'], main: penguin, extras: [polarBear, key, chest] },
     component: lazy(() => import('../pages/Games/PolarGangstersAdventure')),
   },
@@ -171,6 +190,7 @@ export const games = [
     id: 'scoutBoy',
     emoji: '🏕️',
     category: 'adventure',
+    audience: ['adult'],
     cover: { colors: ['#fef3c7', '#65a30d'], main: scout, extras: ['⭐', '🏕️'] },
     component: lazy(() => import('../pages/Games/ScoutBoyAdventure')),
   },
@@ -180,6 +200,7 @@ export const games = [
     id: 'polarGangsters',
     emoji: '🐧',
     category: 'arcade',
+    audience: ['adult'],
     cover: { colors: ['#cffafe', '#6366f1'], main: penguin, extras: [coin, coin] },
     component: lazy(() => import('../pages/Games/PolarGangsters')),
   },
@@ -187,6 +208,7 @@ export const games = [
     id: 'ticTacToe',
     emoji: '❌⭕',
     category: 'arcade',
+    audience: ['kid', 'adult'],
     cover: { colors: ['#fce7f3', '#a855f7'], main: '❌', extras: ['⭕', '⭕'] },
     component: lazy(() => import('../pages/Games/TicTacToe')),
   },
@@ -194,6 +216,7 @@ export const games = [
     id: 'tapTheFly',
     emoji: '🪰',
     category: 'arcade',
+    audience: ['kid', 'adult'],
     cover: { colors: ['#d9f99d', '#f59e0b'], main: '🪰', extras: ['🐞', '⏱️', '⭐'] },
     component: lazy(() => import('../pages/Games/TapTheFly')),
   },

@@ -10,6 +10,9 @@ import { join } from 'node:path';
 
 // Keep in step with the public routes in src/App.jsx and public/sitemap.xml.
 const ROUTES = ['portfolio', 'cv', 'certificaciones', 'contacto', 'games', 'crypto', 'privacidad'];
+// Routes that only show a "sign in" notice to visitors (and search engines): still
+// answered with 200, but marked noindex and left out of the sitemap.
+const NOINDEX = new Set(['crypto']);
 const ORIGIN = 'https://luis-figueira.net';
 
 const dist = 'dist';
@@ -17,9 +20,10 @@ const html = readFileSync(join(dist, 'index.html'), 'utf8');
 
 const forRoute = (route) => {
   const url = `${ORIGIN}/${route}`;
-  return html
+  const page = html
     .replace(/<link rel="canonical" href="[^"]*"/, `<link rel="canonical" href="${url}"`)
     .replace(/<meta property="og:url" content="[^"]*"/, `<meta property="og:url" content="${url}"`);
+  return NOINDEX.has(route) ? page.replace('</head>', '  <meta name="robots" content="noindex" />\n  </head>') : page;
 };
 
 for (const route of ROUTES) {

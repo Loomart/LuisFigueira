@@ -6,8 +6,11 @@ import { playerStore } from '../../lib/player';
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-/** Grown-up sign-in: quick social buttons plus an email link / code. */
-const SignIn = ({ notice }) => {
+/**
+ * Grown-up sign-in: quick social buttons plus an email link / code.
+ * `returnTo`: path the sign-in links come back to (default /games); `intro` replaces the games text.
+ */
+const SignIn = ({ notice, intro, returnTo }) => {
   const { t } = useTranslation();
   const [enabledProviders, setEnabledProviders] = useState([]);
   useEffect(() => {
@@ -24,7 +27,7 @@ const SignIn = ({ notice }) => {
   const social = async (p) => {
     setBusy(true);
     setMessage(null);
-    const ok = await playerStore.signInWithProvider(p);
+    const ok = await playerStore.signInWithProvider(p, returnTo);
     // If it worked the browser is already leaving for the provider's page.
     if (!ok) {
       setBusy(false);
@@ -42,7 +45,7 @@ const SignIn = ({ notice }) => {
     setBusy(true);
     setMessage(null);
     playerStore.clearNotice();
-    const res = await playerStore.sendEmailCode(value);
+    const res = await playerStore.sendEmailCode(value, returnTo);
     setBusy(false);
     if (res === 'ok') {
       setStep('code');
@@ -71,7 +74,7 @@ const SignIn = ({ notice }) => {
         <p className="pl-message is-error" role="alert">{t(`games.player.linkNotice.${notice}`)}</p>
       )}
 
-      <p className="pl-intro">{t('games.player.signInIntro')}</p>
+      <p className="pl-intro">{intro ?? t('games.player.signInIntro')}</p>
 
       {step === 'email' && enabledProviders.length > 0 && (
         <>

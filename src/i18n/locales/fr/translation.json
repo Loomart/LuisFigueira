@@ -1631,6 +1631,24 @@
       "myPlace": "Ta place : n° {{rank}} avec {{score}}.",
       "notYet": "Joue à ce jeu pour entrer dans le classement !",
       "join": "Tu veux être dans les classements ? Demande à un adulte de se connecter."
+    },
+    "locked": {
+      "text": "Des jeux gratuits pour apprendre, découvrir et s'amuser, avec un mode pour les petits et un autre pour les grands. Un adulte se connecte une fois sur cet appareil et choisit qui joue.",
+      "button": "Se connecter pour jouer"
+    },
+    "profile": {
+      "title": "Qui va jouer ?",
+      "intro": "Choisis les jeux affichés sur cet appareil. Tu peux changer à tout moment ; passer en mode Grands demande un adulte.",
+      "button": "Mode",
+      "gateIntro": "Pour passer en mode Grands, un adulte répond :",
+      "kid": {
+        "name": "Petits",
+        "help": "Chiffres, lettres, couleurs et jeux pour découvrir le monde"
+      },
+      "adult": {
+        "name": "Grands",
+        "help": "Casse-têtes, aventures et jeux d'arcade"
+      }
     }
   },
   "projects": {
@@ -1969,6 +1987,10 @@
       "down": "{{pct}} baisse",
       "title": "Probabilité estimée de hausse sur 24 h : {{up}}",
       "note": "Tendance : direction des dernières 24 heures par rapport à ses variations habituelles. Proba. 24 h : probabilité estimée que le prix soit plus haut (ou plus bas) dans 24 heures s'il continuait à se comporter comme ces 7 derniers jours. C'est une statistique sur le passé, pas une prévision ni un conseil d'investissement."
+    },
+    "locked": {
+      "text": "Prix en direct des 20 principales cryptomonnaies, graphiques historiques, actualités et statistiques de tendance. Connecte-toi pour y accéder.",
+      "button": "Se connecter pour voir Crypto"
     }
   },
   "privacy": {
@@ -1991,9 +2013,9 @@
         ]
       },
       {
-        "title": "Comptes joueur (facultatifs)",
+        "title": "Comptes",
         "paragraphs": [
-          "Les jeux fonctionnent sans compte. Un compte sert seulement à enregistrer les scores d'un enfant et à les afficher dans les classements, et il doit être créé par un parent ou un tuteur.",
+          "Un adulte doit se connecter pour utiliser les jeux et la page Crypto. Dans les jeux, créer un joueur est facultatif : cela sert seulement à enregistrer les scores d'un enfant et à les afficher dans les classements, et doit être fait par un parent ou un tuteur.",
           "Quand un adulte se connecte, nous enregistrons son adresse e-mail ou l'identifiant du compte du service qu'il choisit (Google, Apple, Microsoft et d'autres). Ce service peut aussi transmettre le nom et la photo de profil du compte de l'adulte ; nous ne les affichons ni ne les utilisons jamais.",
           "Pour l'enfant, nous enregistrons seulement un surnom fait de mots fixes (un animal, un mot et un numéro, rien n'est tapé à la main), son meilleur score dans chaque jeu classé et la date du consentement de l'adulte. Nous ne collectons ni le vrai nom, ni l'âge, ni la photo, ni la localisation, ni les coordonnées de l'enfant."
         ]
@@ -2007,13 +2029,13 @@
       {
         "title": "Enfants",
         "paragraphs": [
-          "Les jeux sont faits pour les jeunes enfants. Se connecter, créer un joueur et supprimer le compte se trouvent derrière une question pour les adultes, et un parent ou un tuteur doit accepter avant qu'un score soit enregistré. Les enfants ne doivent pas utiliser le formulaire de contact ; demande à un adulte d'écrire."
+          "Les jeux sont faits pour les jeunes enfants. Un adulte se connecte et choisit le mode Petits ou Grands ; passer en mode Grands, se connecter, créer un joueur et supprimer le compte se trouvent derrière une question pour les adultes, et un parent ou un tuteur doit accepter avant qu'un score soit enregistré. Les enfants ne doivent pas utiliser le formulaire de contact ; demande à un adulte d'écrire."
         ]
       },
       {
         "title": "Ce qui est enregistré sur ton appareil",
         "paragraphs": [
-          "Si tu acceptes les cookies de préférences, le site enregistre des réglages sur ton appareil, comme le thème, la langue, la musique, la voix, la progression dans les jeux et la limite de temps de jeu. Sans consentement, ils ne sont gardés que tant que la page est ouverte. Si tu te connectes, la session est aussi enregistrée sur l'appareil pour que tu restes connecté. Rien de tout cela ne sert à te suivre."
+          "Si tu acceptes les cookies de préférences, le site enregistre des réglages sur ton appareil, comme le thème, la langue, la musique, la voix, la progression dans les jeux, le mode de jeu (Petits ou Grands) et la limite de temps de jeu. Sans consentement, ils ne sont gardés que tant que la page est ouverte. Si tu te connectes, la session est aussi enregistrée sur l'appareil pour que tu restes connecté. Rien de tout cela ne sert à te suivre."
         ]
       },
       {
@@ -2041,5 +2063,17 @@
         ]
       }
     ]
+  },
+  "account": {
+    "signIn": "Connexion",
+    "title": "Ton compte",
+    "signedInAs": "Tu es connecté en tant que",
+    "help": "Ce compte ouvre les jeux et Crypto. Les joueurs pour les classements se créent sur la page des jeux.",
+    "signOut": "Se déconnecter",
+    "signInIntro": "Connecte-toi pour ouvrir les jeux et la page Crypto. C'est gratuit, et nous n'enregistrons que ton adresse e-mail ou l'identifiant du service choisi.",
+    "gateIntro": "La connexion est réservée aux adultes. Réponds d'abord à cette question :",
+    "locked": "Connexion requise",
+    "lockedNote": "La partie professionnelle (à propos, portfolio, CV, certifications et contact) est visible sans compte.",
+    "loading": "Chargement…"
   }
 }

@@ -1,4 +1,4 @@
-import { Suspense, useCallback, useEffect, useRef, useState } from 'react';
+import { Suspense, useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import { useTranslation } from 'react-i18next';
 import Modal from '../../components/Modal';
 import PlayerPanel from '../../components/Player/PlayerPanel';
@@ -13,13 +13,22 @@ import usePlayer from '../../hooks/usePlayer';
 import usePlayTime from '../../hooks/usePlayTime';
 import { ANIMALS, formatNickname } from '../../data/playerNames';
 import { playTime } from '../../lib/playTime';
+import { gameProfile, PROFILE_EMOJI } from '../../lib/gameProfile';
+import ProfilePicker from './ProfilePicker';
 import GameCover from './GameCover';
 import useDocumentTitle from '../../hooks/useDocumentTitle';
 import './Games.css';
 
-const sections = gameCategories
-  .map((category) => ({ ...category, games: games.filter((g) => g.category === category.id) }))
-  .filter((section) => section.games.length > 0);
+// Sections with the games of one profile ('kid' | 'adult'); null = every game.
+const sectionsFor = (profile) =>
+  gameCategories
+    .map((category) => ({
+      ...category,
+      games: games.filter((g) => g.category === category.id && (!profile || g.audience?.includes(profile))),
+    }))
+    .filter((section) => section.games.length > 0);
+
+const sections = sectionsFor(null);
 
 if (import.meta.env.DEV) {
   const categoryIds = new Set(gameCategories.map((c) => c.id));
@@ -67,6 +76,15 @@ const Games = () => {
   }, [returning]);
   const [parentsOpen, setParentsOpen] = useState(false);
   const closeParents = useCallback(() => setParentsOpen(false), []);
+  // Peques / Mayores: which games this device shows (picked by a grown-up).
+  const profile = useSyncExternalStore(gameProfile.subscribe, gameProfile.get);
+  const visibleSections = useMemo(() => sectionsFor(profile), [profile]);
+  const [profileOpen, setProfileOpen] = useState(false);
+  const closeProfile = useCallback(() => setProfileOpen(false), []);
+
+  useEffect(() => {
+    gameProfile.setPersist(canPersist);
+  }, [canPersist]);
 
   // Límite de juego: se guarda solo con consentimiento de preferencias.
   useEffect(() => {
@@ -134,6 +152,12 @@ const Games = () => {
         <p className="games-subtitle">{t('games.subtitle')}</p>
 
         <div className="games-toolbar">
+          {profile && (
+            <button type="button" className="games-playtime-btn" onClick={() => setProfileOpen(true)}>
+              <span aria-hidden="true">{PROFILE_EMOJI[profile]}</span> {t('games.profile.button')}
+              <span className="games-playtime-value">{t(`games.profile.${profile}.name`)}</span>
+            </button>
+          )}
           <button type="button" className="games-playtime-btn" onClick={() => setParentsOpen(true)}>
             <span aria-hidden="true">⏰</span> {t('games.playTime.button')}
             <span className="games-playtime-value">
@@ -161,8 +185,16 @@ const Games = () => {
           </p>
         )}
 
+        {!profile && (
+          <div className="games-profile-first">
+            <h2 className="games-profile-title">{t('games.profile.title')}</h2>
+            <ProfilePicker />
+          </div>
+        )}
+
+        {profile && (
         <div className="games-sections">
-          {sections.map((section) => {
+          {visibleSections.map((section) => {
             const isOpen = openIds.has(section.id);
             const headerId = `games-section-${section.id}`;
             const panelId = `${headerId}-panel`;
@@ -230,11 +262,18 @@ const Games = () => {
             );
           })}
         </div>
+        )}
       </div>
 
       {timeUp && <TimeUpScreen onClose={closeModal} onParents={openParentsFromTimeUp} />}
 
       {selected && !timeUp && timeLimit.warning && <PlayTimeWarning />}
+
+      {profileOpen && (
+        <Modal title={t('games.profile.title')} onClose={closeProfile}>
+          <ProfilePicker current={profile} onDone={closeProfile} />
+        </Modal>
+      )}
 
       {parentsOpen && (
         <Modal title={t('games.playTime.parentsTitle')} onClose={closeParents}>

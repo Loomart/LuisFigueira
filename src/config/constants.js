@@ -18,6 +18,7 @@ export const STORAGE_KEYS = {
   MUSIC: 'site.music', // música de fondo: sonando o en pausa y volumen (solo con consentimiento de preferencias)
   VOICE: 'site.voice', // voz de los juegos: 'female' o 'male' (solo con consentimiento de preferencias)
   PLAY_TIME: 'games.playTime', // límite diario de juego y tiempo jugado hoy (solo con consentimiento de preferencias)
+  GAME_PROFILE: 'games.profile', // modo de /games en este dispositivo: 'kid' (Peques) o 'adult' (Mayores) (solo con consentimiento de preferencias)
 };
 
 export const THEMES = {

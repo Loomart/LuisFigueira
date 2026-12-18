@@ -34,8 +34,11 @@ const set = (patch) => {
 
 onAuthReturnChange(() => set({ notice: noticeOf() }));
 
-/** Where social and email sign-ins come back to: the games page, with the player panel open. */
-export const authRedirectUrl = () => `${window.location.origin}/games?player=1`;
+/**
+ * Where social and email sign-ins come back to (?player=1 reopens the sign-in panel there):
+ * the games page by default, or the page the header's "Sign in" button was pressed on.
+ */
+export const authRedirectUrl = (path = '/games') => `${window.location.origin}${path}?player=1`;
 
 const PLAYER_FIELDS = 'id, adjective, animal, number';
 
@@ -89,20 +92,20 @@ export const playerStore = {
     return 'ok';
   },
 
-  async signInWithProvider({ provider, scopes }) {
+  async signInWithProvider({ provider, scopes }, returnTo) {
     const { error } = await supabase.auth.signInWithOAuth({
       provider,
-      options: { redirectTo: authRedirectUrl(), ...(scopes ? { scopes } : {}) },
+      options: { redirectTo: authRedirectUrl(returnTo), ...(scopes ? { scopes } : {}) },
     });
     if (error) logger.error('OAuth sign-in error:', error);
     return !error;
   },
 
   /** Emails a sign-in link (and a 6-digit code, if the email template includes it). */
-  async sendEmailCode(email) {
+  async sendEmailCode(email, returnTo) {
     const { error } = await supabase.auth.signInWithOtp({
       email,
-      options: { emailRedirectTo: authRedirectUrl() },
+      options: { emailRedirectTo: authRedirectUrl(returnTo) },
     });
     if (error) logger.error('Email sign-in error:', error);
     return error ? (error.status === 429 ? 'rateLimited' : 'error') : 'ok';

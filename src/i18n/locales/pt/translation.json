@@ -1633,6 +1633,24 @@
       "myPlace": "O teu lugar: n.º {{rank}} com {{score}}.",
       "notYet": "Joga este jogo para entrar na classificação!",
       "join": "Queres aparecer nas classificações? Pede a um adulto para iniciar sessão."
+    },
+    "locked": {
+      "text": "Jogos gratuitos para aprender, descobrir e divertir-se, com um modo para os mais pequenos e outro para os mais crescidos. Um adulto inicia sessão uma vez neste dispositivo e escolhe quem joga.",
+      "button": "Entrar para jogar"
+    },
+    "profile": {
+      "title": "Quem vai jogar?",
+      "intro": "Escolhe que jogos aparecem neste dispositivo. Podes mudar quando quiseres; para passar a Crescidos é preciso um adulto.",
+      "button": "Modo",
+      "gateIntro": "Para passar ao modo Crescidos, um adulto responde:",
+      "kid": {
+        "name": "Pequenos",
+        "help": "Números, letras, cores e jogos para descobrir o mundo"
+      },
+      "adult": {
+        "name": "Crescidos",
+        "help": "Puzzles, aventuras e jogos arcade"
+      }
     }
   },
   "projects": {
@@ -1971,6 +1989,10 @@
       "down": "{{pct}} desce",
       "title": "Probabilidade estimada de subir em 24 h: {{up}}",
       "note": "Tendência: direção das últimas 24 horas face à sua oscilação normal. Prob. 24 h: probabilidade estimada de o preço estar mais alto (ou mais baixo) dentro de 24 horas se continuasse a comportar-se como nos últimos 7 dias. É uma estatística do passado, não uma previsão nem um conselho de investimento."
+    },
+    "locked": {
+      "text": "Preços em direto das 20 principais criptomoedas, gráficos históricos, notícias e estatísticas de tendência. Inicia sessão para ver.",
+      "button": "Entrar para ver o Crypto"
     }
   },
   "privacy": {
@@ -1993,9 +2015,9 @@
         ]
       },
       {
-        "title": "Contas de jogador (opcionais)",
+        "title": "Contas",
         "paragraphs": [
-          "Os jogos funcionam sem conta. Uma conta serve apenas para guardar as pontuações de uma criança e mostrá-las nas classificações, e tem de ser criada pelo pai, mãe ou tutor.",
+          "Para usar os jogos e a página Crypto é preciso que um adulto inicie sessão. Dentro dos jogos, criar um jogador é opcional: serve apenas para guardar as pontuações de uma criança e mostrá-las nas classificações, e tem de ser feito pelo pai, mãe ou tutor.",
           "Quando um adulto inicia sessão, guardamos o seu email ou o identificador da conta do serviço que escolher (Google, Apple, Microsoft e outros). Esse serviço pode partilhar também o nome e a foto de perfil da conta do adulto; nunca os mostramos nem usamos.",
           "Da criança guardamos apenas uma alcunha formada por palavras fixas (um animal, uma palavra e um número, sem nada escrito à mão), a melhor pontuação em cada jogo com classificação e a data em que o adulto deu o consentimento. Não recolhemos o nome real, a idade, a foto, a localização nem dados de contacto da criança."
         ]
@@ -2009,13 +2031,13 @@
       {
         "title": "Crianças",
         "paragraphs": [
-          "Os jogos são feitos para crianças pequenas. Iniciar sessão, criar um jogador e apagar a conta estão atrás de uma pergunta para adultos, e um pai, mãe ou tutor tem de aceitar antes de qualquer pontuação ser guardada. As crianças não devem usar o formulário de contacto; pede a um adulto para escrever."
+          "Os jogos são feitos para crianças pequenas. Um adulto inicia sessão e escolhe o modo Pequenos ou Crescidos; passar a Crescidos, iniciar sessão, criar um jogador e apagar a conta estão atrás de uma pergunta para adultos, e um pai, mãe ou tutor tem de aceitar antes de qualquer pontuação ser guardada. As crianças não devem usar o formulário de contacto; pede a um adulto para escrever."
         ]
       },
       {
         "title": "O que fica guardado no teu dispositivo",
         "paragraphs": [
-          "Se aceitares os cookies de preferências, o site guarda definições no teu dispositivo, como o tema, o idioma, a música, a voz, o progresso nos jogos e o limite de tempo de jogo. Sem consentimento, só se mantêm enquanto a página está aberta. Se iniciares sessão, a sessão também fica guardada no dispositivo para não teres de voltar a entrar. Nada disto é usado para te seguir."
+          "Se aceitares os cookies de preferências, o site guarda definições no teu dispositivo, como o tema, o idioma, a música, a voz, o progresso nos jogos, o modo de jogo (Pequenos ou Crescidos) e o limite de tempo de jogo. Sem consentimento, só se mantêm enquanto a página está aberta. Se iniciares sessão, a sessão também fica guardada no dispositivo para não teres de voltar a entrar. Nada disto é usado para te seguir."
         ]
       },
       {
@@ -2043,5 +2065,17 @@
         ]
       }
     ]
+  },
+  "account": {
+    "signIn": "Entrar",
+    "title": "A tua conta",
+    "signedInAs": "Tens sessão iniciada como",
+    "help": "Com esta conta podes usar os jogos e o Crypto. Os jogadores para as classificações criam-se na página de jogos.",
+    "signOut": "Terminar sessão",
+    "signInIntro": "Inicia sessão para abrir os jogos e a página Crypto. É grátis e só guardamos o teu email ou o identificador do serviço que escolheres.",
+    "gateIntro": "Iniciar sessão é para adultos. Responde primeiro a esta pergunta:",
+    "locked": "Requer iniciar sessão",
+    "lockedNote": "A parte profissional (sobre mim, portfólio, CV, certificações e contacto) pode ver-se sem conta.",
+    "loading": "A carregar…"
   }
 }

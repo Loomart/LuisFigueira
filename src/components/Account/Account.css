@@ -1,0 +1,107 @@
+/* Account: header button, account dialog and the pages locked behind sign-in. */
+
+.acc-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  min-width: 38px;
+  height: 38px;
+  padding: 0 0.75rem;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #ffffff;
+  background: var(--primary-color);
+  border: 1px solid var(--primary-color);
+  border-radius: 999px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+[data-theme="dark"] .acc-btn { color: #0a0c14; }
+.acc-btn.is-signed-in {
+  padding: 0;
+  width: 38px;
+  color: var(--text-color);
+  background: var(--card-bg);
+  border-color: var(--border-color);
+}
+.acc-btn:hover { filter: brightness(1.05); }
+.acc-btn.is-signed-in:hover { border-color: var(--primary-color); }
+.acc-btn:focus-visible { outline: 3px solid var(--accent-color); outline-offset: 2px; }
+.acc-btn:disabled { opacity: 0.6; cursor: progress; }
+
+/* The 7 menu links must still fit on one line, so the button shows only its icon
+   (the text stays for screen readers, and the locked pages have a big "Sign in" button). */
+.acc-btn { padding: 0; width: 38px; min-width: 38px; }
+.acc-btn-text {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Phones: the header row is full, so the account is an entry of the burger menu. */
+.nav-account-item { display: none; }
+@media (max-width: 768px) {
+  .header-actions .acc-btn { display: none; }
+  .nav-account-item { display: block; border-top: 1px solid var(--border-color); margin-top: 0.25rem; padding-top: 0.25rem; }
+}
+.nav-account {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 0.7rem 0.9rem;
+  font: inherit;
+  font-weight: 600;
+  color: var(--primary-color);
+  background: none;
+  border: none;
+  border-radius: 10px;
+  text-align: left;
+  cursor: pointer;
+}
+.nav-account:hover { background: var(--bg-alt); }
+.nav-account:focus-visible { outline: 3px solid var(--accent-color); outline-offset: 2px; }
+
+.acc-email { margin: 0; font-weight: 600; word-break: break-all; }
+
+.nav-lock { margin-left: 0.3rem; font-size: 0.8em; }
+
+.acc-loading { text-align: center; padding: 3rem 1rem; color: var(--text-muted); }
+
+.acc-locked {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+.acc-locked h1 { margin: 0; }
+.acc-locked-icon { font-size: 3.5rem; line-height: 1; }
+.acc-locked-lead { margin: 0; font-size: 1.05rem; line-height: 1.6; color: var(--text-color); }
+.acc-locked-note { margin: 0; font-size: 0.85rem; color: var(--text-muted); }
+.acc-locked-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 48px;
+  padding: 0.6rem 1.4rem;
+  font: inherit;
+  font-weight: 700;
+  color: #ffffff;
+  background: var(--primary-color);
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px var(--shadow-color);
+}
+[data-theme="dark"] .acc-locked-btn { color: #0a0c14; }
+.acc-locked-btn:focus-visible { outline: 3px solid var(--accent-color); outline-offset: 3px; }
+
