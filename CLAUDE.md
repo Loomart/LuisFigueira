@@ -11,6 +11,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - `npm run verify:traffic-jam`: re-solves the 40 Traffic Jam levels (BFS) and checks they are solvable, their stored minimum is right and difficulty never drops.
 - `npm run verify:screw-jam`: checks the 124 Screws levels are solvable, not stuck from the start and never get easier.
 - `npm run verify:sudoku`: checks the 124 Sudoku levels (31 per tier) have exactly one solution, are solvable by logic alone with their tier's techniques, never get easier and keep the ids that saved progress uses.
+- `npm run voice:missing`: runs the inventory, then `generate.py --prune` with the `.venv-voice` Python (or `VOICE_PYTHON`), so only missing audios are recorded (32 kbps mp3).
 - `npm run voice:inventory` / `npm run voice:check`: rebuild / check the list of every spoken phrase (`scripts/voice/phrases.json`) that `scripts/voice/generate.py` records with Kokoro.
 - There is no test framework or test files. `.github/workflows/ci.yml` runs lint, build, the three `verify:*` scripts and `voice:check` on every pull request; keep them green.
 

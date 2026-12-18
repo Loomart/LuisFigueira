@@ -13,6 +13,7 @@ Mientras no haya audios, o si una frase no tiene el suyo, la web usa la voz del 
 | `INVENTARIO.md` | La misma lista, legible, por juego e idioma, con recuentos. Generado. |
 | `voices.json` | Qué voz se usa en cada idioma y género (y alternativas). |
 | `generate.py` | Genera los audios con Kokoro (y Piper donde Kokoro no tiene voz). |
+| `missing.mjs` | `npm run voice:missing`: inventario + solo los audios que faltan, en un paso. |
 | `requirements.txt` | Dependencias de Python. |
 
 Los audios van a `public/voice/<idioma>/<female|male>/<clave>.mp3`, con un `index.json` por carpeta (la lista que lee la web) y `public/voice/manifest.json` (resumen, tamaños y créditos).
@@ -85,7 +86,15 @@ Pesa unos 53 MB en total (lo dice `public/voice/manifest.json`), pero cada visit
 
 ## Cuando cambian los textos
 
-Si cambias o añades una frase que se dice en voz alta (en los `translation.json` o en un juego):
+Si cambias o añades una frase que se dice en voz alta (en los `translation.json` o en un juego), basta un comando:
+
+```bash
+npm run voice:missing
+```
+
+Actualiza el inventario, graba **solo los audios que faltan** (mp3 mono a 32 kbps, como los demás) y borra los de frases que ya no existen. Usa el Python de `.venv-voice` (no hace falta activarlo; si lo tienes en otro sitio, ponlo en la variable `VOICE_PYTHON`). Lo que pongas tras `--` va a `generate.py`: `npm run voice:missing -- --dry-run` solo cuenta lo que falta, y `-- --lang es` hace solo español.
+
+Es lo mismo que hacer a mano:
 
 ```bash
 npm run voice:inventory                    # actualiza phrases.json e INVENTARIO.md
