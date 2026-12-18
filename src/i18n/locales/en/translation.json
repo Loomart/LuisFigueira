@@ -1730,7 +1730,21 @@
       "volume": "24h volume",
       "supply": "Circulating",
       "ath": "From ATH",
-      "spark": "7 days"
+      "spark": "7 days",
+      "trend": "Trend",
+      "prob": "24h odds"
+    },
+    "trend": {
+      "up": "Rising",
+      "down": "Falling",
+      "flat": "Sideways",
+      "stable": "Stable"
+    },
+    "prob": {
+      "up": "{{pct}} up",
+      "down": "{{pct}} down",
+      "title": "Estimated chance it is higher in 24h: {{up}}",
+      "note": "Trend: direction over the last 24 hours compared with its normal swings. 24h odds: estimated chance the price is higher (or lower) in 24 hours if it kept behaving as it did over the last 7 days. It is a statistic about the past, not a forecast or investment advice."
     }
   }
 }

@@ -1,12 +1,17 @@
 import React, { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import Sparkline from './Sparkline';
+import { coinSignals } from './signals';
 import { fmtCompact, fmtCompactMoney, fmtPct, fmtPrice } from './format';
+
+const TREND_ORDER = { down: 0, flat: 1, stable: 2, up: 3 };
 
 const COLUMNS = [
   { key: 'rank', get: (c) => c.market_cap_rank, num: true },
   { key: 'name', get: (c) => c.name.toLowerCase() },
   { key: 'price', get: (c) => c.current_price, num: true },
+  { key: 'trend', get: (c, s) => TREND_ORDER[s?.trend] },
+  { key: 'prob', get: (c, s) => s?.upProbability, num: true },
   { key: 'h1', get: (c) => c.price_change_percentage_1h_in_currency, num: true },
   { key: 'h24', get: (c) => c.price_change_percentage_24h_in_currency ?? c.price_change_percentage_24h, num: true },
   { key: 'd7', get: (c) => c.price_change_percentage_7d_in_currency, num: true },
@@ -18,6 +23,34 @@ const COLUMNS = [
   { key: 'ath', get: (c) => c.ath_change_percentage, num: true },
   { key: 'spark', sortable: false },
 ];
+
+function Trend({ trend, t }) {
+  if (!trend) return <span className="cx-muted">—</span>;
+  const icon = { up: '↗', down: '↘', flat: '→', stable: '＝' }[trend];
+  return (
+    <span className={`cx-trend cx-trend-${trend}`}>
+      <span aria-hidden="true">{icon}</span> {t(`crypto.trend.${trend}`)}
+    </span>
+  );
+}
+
+function Prob({ p, locale, t }) {
+  if (p == null) return <span className="cx-muted">—</span>;
+  const up = p >= 0.5;
+  const shown = up ? p : 1 - p;
+  const pct = new Intl.NumberFormat(locale, { style: 'percent', maximumFractionDigits: 0 }).format(shown);
+  const strong = shown >= 0.55;
+  return (
+    <span
+      className={`cx-prob ${strong ? (up ? 'cx-up' : 'cx-down') : 'cx-flat'}`}
+      title={t('crypto.prob.title', { up: new Intl.NumberFormat(locale, { style: 'percent', maximumFractionDigits: 0 }).format(p) })}
+    >
+      <span className="cx-prob-bar" aria-hidden="true"><span style={{ width: `${p * 100}%` }} /></span>
+      <span aria-hidden="true">{up ? '▲' : '▼'}</span>
+      {t(up ? 'crypto.prob.up' : 'crypto.prob.down', { pct })}
+    </span>
+  );
+}
 
 function Pct({ v, locale }) {
   if (v == null || !Number.isFinite(v)) return <span className="cx-muted">—</span>;
@@ -36,20 +69,26 @@ export default function CoinTable({ coins, currency, locale, selectedId, onSelec
   const [sort, setSort] = useState({ key: 'rank', dir: 'asc' });
   const [filter, setFilter] = useState('');
 
+  const signals = useMemo(() => {
+    const m = new Map();
+    for (const c of coins) m.set(c.id, coinSignals(c.sparkline_in_7d?.price));
+    return m;
+  }, [coins]);
+
   const rows = useMemo(() => {
     const q = filter.trim().toLowerCase();
     const list = q ? coins.filter((c) => c.name.toLowerCase().includes(q) || c.symbol.toLowerCase().includes(q)) : [...coins];
     const col = COLUMNS.find((c) => c.key === sort.key);
     list.sort((a, b) => {
-      const va = col.get(a);
-      const vb = col.get(b);
+      const va = col.get(a, signals.get(a.id));
+      const vb = col.get(b, signals.get(b.id));
       if (va == null) return 1;
       if (vb == null) return -1;
       const r = va < vb ? -1 : va > vb ? 1 : 0;
       return sort.dir === 'asc' ? r : -r;
     });
     return list;
-  }, [coins, sort, filter]);
+  }, [coins, sort, filter, signals]);
 
   const toggleSort = (key) => {
     setSort((s) => (s.key === key ? { key, dir: s.dir === 'asc' ? 'desc' : 'asc' } : { key, dir: key === 'rank' || key === 'name' ? 'asc' : 'desc' }));
@@ -111,6 +150,8 @@ export default function CoinTable({ coins, currency, locale, selectedId, onSelec
                     </button>
                   </td>
                   <td className="cx-num">{fmtPrice(c.current_price, locale, currency)}</td>
+                  <td><Trend trend={signals.get(c.id)?.trend} t={t} /></td>
+                  <td className="cx-num"><Prob p={signals.get(c.id)?.upProbability} locale={locale} t={t} /></td>
                   <td className="cx-num"><Pct v={c.price_change_percentage_1h_in_currency} locale={locale} /></td>
                   <td className="cx-num"><Pct v={c.price_change_percentage_24h_in_currency ?? c.price_change_percentage_24h} locale={locale} /></td>
                   <td className="cx-num"><Pct v={d7} locale={locale} /></td>
@@ -130,6 +171,7 @@ export default function CoinTable({ coins, currency, locale, selectedId, onSelec
           </tbody>
         </table>
       </div>
+      <p className="cx-small cx-muted cx-table-note">{t('crypto.prob.note')}</p>
     </div>
   );
 }

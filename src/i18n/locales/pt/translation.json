@@ -1731,7 +1731,21 @@
       "volume": "Volume 24 h",
       "supply": "Em circulação",
       "ath": "Desde máx.",
-      "spark": "7 dias"
+      "spark": "7 dias",
+      "trend": "Tendência",
+      "prob": "Prob. 24 h"
+    },
+    "trend": {
+      "up": "A subir",
+      "down": "A descer",
+      "flat": "Lateral",
+      "stable": "Estável"
+    },
+    "prob": {
+      "up": "{{pct}} sobe",
+      "down": "{{pct}} desce",
+      "title": "Probabilidade estimada de subir em 24 h: {{up}}",
+      "note": "Tendência: direção das últimas 24 horas face à sua oscilação normal. Prob. 24 h: probabilidade estimada de o preço estar mais alto (ou mais baixo) dentro de 24 horas se continuasse a comportar-se como nos últimos 7 dias. É uma estatística do passado, não uma previsão nem um conselho de investimento."
     }
   }
 }
