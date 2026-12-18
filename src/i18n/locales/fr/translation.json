@@ -381,7 +381,7 @@
       },
       "polarGangsters": {
         "title": "Polar Gangsters",
-        "description": "Fais glisser ton pingouin pour attraper les pièces et éviter les scies !"
+        "description": "Attrape les pièces, ramasse les bonus et évite les scies de l'ours polaire !"
       },
       "polarGangstersAdventure": {
         "title": "Polar Gangsters : l'aventure",
@@ -1133,7 +1133,7 @@
     },
     "polarGangsters": {
       "pick": "Choisis ton pingouin",
-      "hint": "Touche une voie ou utilise les flèches pour bouger. Attrape les pièces, évite les scies !",
+      "hint": "Touche ou fais glisser sur la glace, ou utilise les flèches, pour bouger. Attrape {{goal}} pièces et évite les scies !",
       "win": "Tu as gagné !",
       "lose": "Bien essayé !",
       "again": "Rejouer",
@@ -1149,6 +1149,45 @@
         "p4": "Stryker Fist",
         "p5": "Genius Lee",
         "p6": "Lady Beachy"
+      },
+      "changeHero": "Changer de pingouin",
+      "ready": "Prêt… ?",
+      "go": "Partez !",
+      "startSpeech": "Attrape les pièces et évite les scies !",
+      "newRecord": "Nouveau record !",
+      "best_one": "Meilleur temps : {{count}} seconde",
+      "best_other": "Meilleur temps : {{count}} secondes",
+      "time_one": "{{count}} seconde",
+      "time_other": "{{count}} secondes",
+      "caught_one": "Tu as attrapé {{count}} pièce sur {{goal}}",
+      "caught_other": "Tu as attrapé {{count}} pièces sur {{goal}}",
+      "stars_one": "{{count}} étoile",
+      "stars_other": "{{count}} étoiles",
+      "progress": "{{coins}} pièces sur {{goal}}",
+      "soundOn": "Activer le son",
+      "soundOff": "Couper le son",
+      "fieldLabel": "Piste de glace : touche ou fais glisser pour déplacer ton pingouin",
+      "legend": {
+        "coin": {
+          "name": "Pièce",
+          "value": "+1"
+        },
+        "shield": {
+          "name": "Bouclier",
+          "value": "Bloque une scie"
+        },
+        "heart": {
+          "name": "Cœur",
+          "value": "+1 vie"
+        },
+        "magnet": {
+          "name": "Aimant",
+          "value": "Attire les pièces"
+        },
+        "saw": {
+          "name": "Scie",
+          "value": "Évite-la !"
+        }
       }
     },
     "polarGangstersAdventure": {

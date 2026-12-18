@@ -381,7 +381,7 @@
       },
       "polarGangsters": {
         "title": "Polar Gangsters",
-        "description": "¡Mueve tu pingüino para atrapar monedas y esquivar las sierras!"
+        "description": "¡Atrapa monedas, coge poderes y esquiva las sierras del oso polar!"
       },
       "polarGangstersAdventure": {
         "title": "Polar Gangsters: Aventura",
@@ -1143,7 +1143,7 @@
     },
     "polarGangsters": {
       "pick": "Elige tu pingüino",
-      "hint": "Toca un carril o usa las flechas para moverte. ¡Atrapa monedas y esquiva las sierras!",
+      "hint": "Toca o arrastra sobre el hielo, o usa las flechas, para moverte. ¡Atrapa {{goal}} monedas y esquiva las sierras!",
       "win": "¡Has ganado!",
       "lose": "¡Buen intento!",
       "again": "Jugar otra vez",
@@ -1159,6 +1159,45 @@
         "p4": "Stryker Fist",
         "p5": "Genius Lee",
         "p6": "Lady Beachy"
+      },
+      "changeHero": "Cambiar pingüino",
+      "ready": "¿Listo…?",
+      "go": "¡Ya!",
+      "startSpeech": "¡Atrapa las monedas y esquiva las sierras!",
+      "newRecord": "¡Nuevo récord!",
+      "best_one": "Mejor tiempo: {{count}} segundo",
+      "best_other": "Mejor tiempo: {{count}} segundos",
+      "time_one": "{{count}} segundo",
+      "time_other": "{{count}} segundos",
+      "caught_one": "Has atrapado {{count}} de {{goal}} monedas",
+      "caught_other": "Has atrapado {{count}} de {{goal}} monedas",
+      "stars_one": "{{count}} estrella",
+      "stars_other": "{{count}} estrellas",
+      "progress": "{{coins}} de {{goal}} monedas",
+      "soundOn": "Activar el sonido",
+      "soundOff": "Silenciar el sonido",
+      "fieldLabel": "Pista de hielo: toca o arrastra para mover a tu pingüino",
+      "legend": {
+        "coin": {
+          "name": "Moneda",
+          "value": "+1"
+        },
+        "shield": {
+          "name": "Escudo",
+          "value": "Para una sierra"
+        },
+        "heart": {
+          "name": "Corazón",
+          "value": "+1 vida"
+        },
+        "magnet": {
+          "name": "Imán",
+          "value": "Atrae monedas"
+        },
+        "saw": {
+          "name": "Sierra",
+          "value": "¡Esquívala!"
+        }
       }
     },
     "polarGangstersAdventure": {

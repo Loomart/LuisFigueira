@@ -2,7 +2,7 @@
 
 > **Regla obligatoria:** cualquier cambio en este juego (código, niveles, sprites, ajustes, textos) debe actualizar este archivo en el mismo cambio: la sección afectada y el [Registro de cambios](#registro-de-cambios). Si algo de aquí no coincide con el código, el código manda: corrige este documento.
 
-Plataformas lateral hecho con **Phaser 4** (`phaser@^4.3`, arcade physics). Es un juego distinto del sencillo `polarGangsters` (recoger monedas por carriles, `src/pages/Games/PolarGangsters.jsx`); no los mezcles.
+Plataformas lateral hecho con **Phaser 4** (`phaser@^4.3`, arcade physics). Es un juego distinto del sencillo `polarGangsters` (recoger monedas por carriles, `src/pages/Games/PolarGangsters.jsx`, guía en `src/games/polarGangstersQuick/GAME.md`); no los mezcles. Ese juego importa `sfx.js` de esta carpeta: si cambias o quitas un sonido, revisa también su tabla `SOUND_OF`.
 
 ## Mapa de archivos
 
@@ -118,7 +118,7 @@ Nombres (clave Phaser = nombre del archivo sin extensión; se cargan automática
 - **Efectos animados** (recortados de la sección «Explosions» y «Cannon Ball» de la hoja grande `Polar Gangsters.png`; ese PNG de 2,7 MB se queda en la carpeta como fuente pero **no se empaqueta**, el glob solo coge `*.webp`; no lo subas al repo sin pensarlo): `fire1`–`fire3` (bola de fuego de 640×330, cabeza a la derecha, la cola cambia en cada fotograma; los tres comparten lienzo) y `exp1`–`exp5` (explosión en 5 fases, lienzos de 440×440 con el efecto centrado). Las animaciones `fireball` (14 fps, en bucle) y `explode` (18 fps, una vez) se crean en `Boot.create`. Se recortan con un script de Pillow (no está en el repo): rojo del fondo → alfa y se des-mezcla el color del fondo.
 - Generadas por código: `textures.js` (`tile`, `bg`, `hills`, `flake`, `hudClock`) y `backgrounds.js` (cielos y capas de paisaje, ver Fondos).
 
-Los sprites `p*`, `coin`, `orb*`, `saw*` y `b*` también los usa el juego sencillo `polarGangsters`: **no los renombres ni borres sin revisar ambos juegos**.
+Los sprites `p*`, `coin`, `coin1`–`coin5`, `orb*`, `saw*`, `b*`, `hudCoin`, `hudHeart` y `hudShield` también los usa el juego sencillo `polarGangsters`: **no los renombres ni borres sin revisar ambos juegos**.
 
 Restricción CSP (`vercel.json`): `connect-src` solo permite `'self'` y Supabase, por eso `index.js` usa `loader.imageLoadType: 'HTMLImageElement'` (no XHR/blob). No cargues recursos de otros orígenes ni audio/fuentes externas sin actualizar la CSP.
 
@@ -272,6 +272,7 @@ Las cadenas nuevas se pasan a Phaser añadiéndolas al objeto `tx` del wrapper (
 
 Añade una línea nueva arriba por cada cambio: `AAAA-MM-DD — qué cambió y por qué (archivos clave)`.
 
+- 2026-12-18 — Sin cambios en la Aventura: se documenta que el juego rápido `polarGangsters` reutiliza `sfx.js` y los sprites `coin1`–`coin5`, `hudCoin`, `hudHeart`, `hudShield` (GAME.md).
 - 2026-12-17 — La música de fondo de la web se pausa mientras suena el juego: `music.js` avisa a `lib/gameAudio` (`holdGameAudio` al sonar, `releaseGameAudio` al parar) y cada efecto de `sfx.js` llama a `pingGameSound(duración)`.
 - 2026-12-17 — Francés: todos los textos del juego (`games.items.polarGangstersAdventure`, `games.polarGangstersAdventure.*`, héroes y ajustes admin) traducidos en el nuevo `locales/fr/translation.json`; sin cambios de código en el juego.
 - 2026-12-14 — Fix definitivo del atasco bajo plataformas: se revierte la subida de plataformas (filas 7/5/3 otra vez, `jumpPower` 520, 480–700) y se reducen pingüino y osos a 38 px (`CHAR_H`) para que quepan en el hueco de 40 px. Se elimina el salto corto al soltar la tecla, que impedía subir (`Level.js`, `levels.js`, `data/gameSettings.js`).
