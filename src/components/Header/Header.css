@@ -87,6 +87,12 @@
   background: var(--badge-bg);
 }
 
+/* Tablet / small laptop: 7 menu items must still fit on one line */
+@media (min-width: 769px) and (max-width: 1200px) {
+  .nav ul { gap: 0; }
+  .nav a { padding: 0.4rem 0.5rem; font-size: 0.88rem; }
+}
+
 @media (max-width: 768px) {
   .site-header {
     padding-left: max(1rem, env(safe-area-inset-left));

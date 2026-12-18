@@ -1,0 +1,135 @@
+import React, { useMemo, useState } from 'react';
+import { useTranslation } from 'react-i18next';
+import Sparkline from './Sparkline';
+import { fmtCompact, fmtCompactMoney, fmtPct, fmtPrice } from './format';
+
+const COLUMNS = [
+  { key: 'rank', get: (c) => c.market_cap_rank, num: true },
+  { key: 'name', get: (c) => c.name.toLowerCase() },
+  { key: 'price', get: (c) => c.current_price, num: true },
+  { key: 'h1', get: (c) => c.price_change_percentage_1h_in_currency, num: true },
+  { key: 'h24', get: (c) => c.price_change_percentage_24h_in_currency ?? c.price_change_percentage_24h, num: true },
+  { key: 'd7', get: (c) => c.price_change_percentage_7d_in_currency, num: true },
+  { key: 'd30', get: (c) => c.price_change_percentage_30d_in_currency, num: true },
+  { key: 'y1', get: (c) => c.price_change_percentage_1y_in_currency, num: true },
+  { key: 'cap', get: (c) => c.market_cap, num: true },
+  { key: 'volume', get: (c) => c.total_volume, num: true },
+  { key: 'supply', get: (c) => c.circulating_supply, num: true },
+  { key: 'ath', get: (c) => c.ath_change_percentage, num: true },
+  { key: 'spark', sortable: false },
+];
+
+function Pct({ v, locale }) {
+  if (v == null || !Number.isFinite(v)) return <span className="cx-muted">—</span>;
+  const dir = v > 0 ? 'up' : v < 0 ? 'down' : 'flat';
+  return (
+    <span className={`cx-pct cx-${dir}`}>
+      {dir !== 'flat' && <span aria-hidden="true">{dir === 'up' ? '▲' : '▼'}</span>}
+      {fmtPct(v, locale)}
+    </span>
+  );
+}
+
+/** Sortable table of the top 20 coins. A row click selects the coin for the chart. */
+export default function CoinTable({ coins, currency, locale, selectedId, onSelect }) {
+  const { t } = useTranslation();
+  const [sort, setSort] = useState({ key: 'rank', dir: 'asc' });
+  const [filter, setFilter] = useState('');
+
+  const rows = useMemo(() => {
+    const q = filter.trim().toLowerCase();
+    const list = q ? coins.filter((c) => c.name.toLowerCase().includes(q) || c.symbol.toLowerCase().includes(q)) : [...coins];
+    const col = COLUMNS.find((c) => c.key === sort.key);
+    list.sort((a, b) => {
+      const va = col.get(a);
+      const vb = col.get(b);
+      if (va == null) return 1;
+      if (vb == null) return -1;
+      const r = va < vb ? -1 : va > vb ? 1 : 0;
+      return sort.dir === 'asc' ? r : -r;
+    });
+    return list;
+  }, [coins, sort, filter]);
+
+  const toggleSort = (key) => {
+    setSort((s) => (s.key === key ? { key, dir: s.dir === 'asc' ? 'desc' : 'asc' } : { key, dir: key === 'rank' || key === 'name' ? 'asc' : 'desc' }));
+  };
+
+  const header = (col) => {
+    const label = t(`crypto.table.${col.key}`);
+    if (col.sortable === false) return <th key={col.key} scope="col" className="cx-col-spark">{label}</th>;
+    const active = sort.key === col.key;
+    return (
+      <th
+        key={col.key}
+        scope="col"
+        className={`${col.num ? 'cx-num' : ''} cx-col-${col.key}`}
+        aria-sort={active ? (sort.dir === 'asc' ? 'ascending' : 'descending') : 'none'}
+      >
+        <button type="button" onClick={() => toggleSort(col.key)}>
+          {label}
+          <span className="cx-sort" aria-hidden="true">{active ? (sort.dir === 'asc' ? '↑' : '↓') : '↕'}</span>
+        </button>
+      </th>
+    );
+  };
+
+  return (
+    <div className="cx-card cx-table-card" role="region" aria-labelledby="cx-table-title">
+      <div className="cx-table-head">
+        <h2 id="cx-table-title">{t('crypto.table.title')}</h2>
+        <input
+          type="search"
+          className="cx-search"
+          placeholder={t('crypto.table.search')}
+          aria-label={t('crypto.table.search')}
+          value={filter}
+          onChange={(e) => setFilter(e.target.value)}
+        />
+      </div>
+      <p className="cx-muted cx-small">{t('crypto.table.hint')}</p>
+      <div className="cx-table-scroll" tabIndex={0} role="region" aria-labelledby="cx-table-title">
+        <table className="cx-table">
+          <thead>
+            <tr>{COLUMNS.map(header)}</tr>
+          </thead>
+          <tbody>
+            {rows.map((c) => {
+              const d7 = c.price_change_percentage_7d_in_currency;
+              return (
+                <tr
+                  key={c.id}
+                  className={c.id === selectedId ? 'is-selected' : ''}
+                  onClick={() => onSelect(c.id)}
+                >
+                  <td className="cx-num cx-col-rank">{c.market_cap_rank}</td>
+                  <td className="cx-col-name">
+                    <button type="button" className="cx-coin-btn" onClick={(e) => { e.stopPropagation(); onSelect(c.id); }} aria-pressed={c.id === selectedId}>
+                      {c.image && <img src={c.image} alt="" width="22" height="22" loading="lazy" />}
+                      <span className="cx-coin-name">{c.name}</span>
+                      <span className="cx-coin-sym">{c.symbol.toUpperCase()}</span>
+                    </button>
+                  </td>
+                  <td className="cx-num">{fmtPrice(c.current_price, locale, currency)}</td>
+                  <td className="cx-num"><Pct v={c.price_change_percentage_1h_in_currency} locale={locale} /></td>
+                  <td className="cx-num"><Pct v={c.price_change_percentage_24h_in_currency ?? c.price_change_percentage_24h} locale={locale} /></td>
+                  <td className="cx-num"><Pct v={d7} locale={locale} /></td>
+                  <td className="cx-num"><Pct v={c.price_change_percentage_30d_in_currency} locale={locale} /></td>
+                  <td className="cx-num"><Pct v={c.price_change_percentage_1y_in_currency} locale={locale} /></td>
+                  <td className="cx-num">{fmtCompactMoney(c.market_cap, locale, currency)}</td>
+                  <td className="cx-num">{fmtCompactMoney(c.total_volume, locale, currency)}</td>
+                  <td className="cx-num">{fmtCompact(c.circulating_supply, locale)} <span className="cx-muted">{c.symbol.toUpperCase()}</span></td>
+                  <td className="cx-num" title={fmtPrice(c.ath, locale, currency)}><Pct v={c.ath_change_percentage} locale={locale} /></td>
+                  <td className="cx-col-spark"><Sparkline values={c.sparkline_in_7d?.price} trend={d7 < 0 ? 'down' : 'up'} /></td>
+                </tr>
+              );
+            })}
+            {rows.length === 0 && (
+              <tr><td colSpan={COLUMNS.length} className="cx-muted cx-empty-row">{t('crypto.table.noMatch')}</td></tr>
+            )}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  );
+}
