@@ -23,7 +23,7 @@ const shuffle = (arr) => {
   return a;
 };
 
-// Fallos tras los que la escena correcta empieza a latir, como pista.
+// Fallos tras los que la escena correcta empieza a latir, como pista (si el panel las enciende).
 const HINT_AFTER = 2;
 
 // Una ronda: una cosa, un sitio y la posición que hay que buscar, más otras posiciones del
@@ -47,6 +47,7 @@ const capitalize = (s) => (s ? s.charAt(0).toLocaleUpperCase() + s.slice(1) : s)
 const Positions = ({ settings }) => {
   const { t } = useTranslation();
   const { rounds: ROUNDS, options: OPTIONS } = settings;
+  const hintsOn = settings.hints > 0;
   const speak = useSpeech();
   const [q, setQ] = useState(() => newQuestion(OPTIONS, null));
   const [round, setRound] = useState(1);
@@ -147,7 +148,7 @@ const Positions = ({ settings }) => {
     );
   }
 
-  const hint = !solved && wrongs.length >= HINT_AFTER;
+  const hint = hintsOn && !solved && wrongs.length >= HINT_AFTER;
 
   return (
     <div className="pos">

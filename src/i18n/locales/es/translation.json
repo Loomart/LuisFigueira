@@ -1940,7 +1940,8 @@
         },
         "positions": {
           "rounds": "Rondas por partida",
-          "options": "Escenas por ronda (si el sitio tiene menos posiciones, salen menos)"
+          "options": "Escenas por ronda (si el sitio tiene menos posiciones, salen menos)",
+          "hints": "Pistas: tras 2 fallos, la escena buena late"
         },
         "sameDifferent": {
           "rounds": "Rondas por partida",
@@ -1986,10 +1987,13 @@
         "clock": {
           "rounds": "Preguntas por partida",
           "options": "Opciones de respuesta",
-          "minuteLabels": "Minutos alrededor del reloj (1 = sí, 0 = no)"
+          "minuteLabels": "Minutos alrededor del reloj",
+          "hints": "Pistas: tras 2 fallos al poner la hora, se ven las agujas buenas en gris"
         }
       },
-      "pick": "Elige un juego"
+      "pick": "Elige un juego",
+      "defaultOn": "Por defecto, activado",
+      "defaultOff": "Por defecto, desactivado"
     },
     "nav": {
       "label": "Menú de administración",

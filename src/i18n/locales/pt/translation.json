@@ -1936,7 +1936,8 @@
         },
         "positions": {
           "rounds": "Rondas por jogo",
-          "options": "Cenas por ronda (menos se o sítio tiver menos posições)"
+          "options": "Cenas por ronda (menos se o sítio tiver menos posições)",
+          "hints": "Pistas: depois de 2 erros, a cena certa pulsa"
         },
         "sameDifferent": {
           "rounds": "Rondas por jogo",
@@ -1982,10 +1983,13 @@
         "clock": {
           "rounds": "Perguntas por jogo",
           "options": "Opções de resposta",
-          "minuteLabels": "Minutos à volta do relógio (1 = sim, 0 = não)"
+          "minuteLabels": "Minutos à volta do relógio",
+          "hints": "Pistas: depois de 2 erros a acertar a hora, veem-se os ponteiros certos a cinzento"
         }
       },
-      "pick": "Escolhe um jogo"
+      "pick": "Escolhe um jogo",
+      "defaultOn": "Ligado por defeito",
+      "defaultOff": "Desligado por defeito"
     },
     "nav": {
       "label": "Menu de administração",

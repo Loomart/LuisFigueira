@@ -1919,7 +1919,8 @@
         },
         "positions": {
           "rounds": "Rounds per game",
-          "options": "Scenes per round (fewer if the place has fewer positions)"
+          "options": "Scenes per round (fewer if the place has fewer positions)",
+          "hints": "Hints: after 2 misses, the right scene pulses"
         },
         "sameDifferent": {
           "rounds": "Rounds per game",
@@ -1965,10 +1966,13 @@
         "clock": {
           "rounds": "Questions per game",
           "options": "Answer options",
-          "minuteLabels": "Minutes around the clock (1 = yes, 0 = no)"
+          "minuteLabels": "Minutes around the clock",
+          "hints": "Hints: after 2 misses setting the time, the right hands show in grey"
         }
       },
-      "pick": "Pick a game"
+      "pick": "Pick a game",
+      "defaultOn": "On by default",
+      "defaultOff": "Off by default"
     },
     "nav": {
       "label": "Admin menu",

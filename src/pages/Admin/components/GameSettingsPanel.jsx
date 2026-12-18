@@ -28,27 +28,44 @@ const GameForm = ({ gameId, values, disabled, onSave }) => {
     <form onSubmit={submit} className="game-settings-card" aria-labelledby={`gs-${gameId}`}>
       <h3 id={`gs-${gameId}`}>{t(`games.items.${gameId}.title`)}</h3>
       <p className="admin-muted">{t(`games.items.${gameId}.description`)}</p>
-      {Object.entries(GAME_SETTINGS[gameId]).map(([key, spec]) => (
-        <label key={key}>
-          <span>
-            {t(`admin.gameSettings.params.${gameId}.${key}`)}
-            {spec.unit && <span className="admin-muted"> ({spec.unit})</span>}
-          </span>
-          <input
-            type="number"
-            className="admin-input"
-            min={spec.min}
-            max={spec.max}
-            step={spec.step}
-            value={draft[key] ?? ''}
-            onChange={(e) => setDraft((d) => ({ ...d, [key]: e.target.value }))}
-            required
-          />
-          <small className="admin-muted">
-            {t('admin.gameSettings.range', { min: spec.min, max: spec.max, def: spec.default })}
-          </small>
-        </label>
-      ))}
+      {Object.entries(GAME_SETTINGS[gameId]).map(([key, spec]) =>
+        spec.toggle ? (
+          // Sí/no (0 o 1): casilla en vez de número.
+          <label key={key} className="game-settings-toggle">
+            <span>
+              <input
+                type="checkbox"
+                checked={Number(draft[key]) > 0}
+                onChange={(e) => setDraft((d) => ({ ...d, [key]: e.target.checked ? '1' : '0' }))}
+              />{' '}
+              {t(`admin.gameSettings.params.${gameId}.${key}`)}
+            </span>
+            <small className="admin-muted">
+              {t(spec.default > 0 ? 'admin.gameSettings.defaultOn' : 'admin.gameSettings.defaultOff')}
+            </small>
+          </label>
+        ) : (
+          <label key={key}>
+            <span>
+              {t(`admin.gameSettings.params.${gameId}.${key}`)}
+              {spec.unit && <span className="admin-muted"> ({spec.unit})</span>}
+            </span>
+            <input
+              type="number"
+              className="admin-input"
+              min={spec.min}
+              max={spec.max}
+              step={spec.step}
+              value={draft[key] ?? ''}
+              onChange={(e) => setDraft((d) => ({ ...d, [key]: e.target.value }))}
+              required
+            />
+            <small className="admin-muted">
+              {t('admin.gameSettings.range', { min: spec.min, max: spec.max, def: spec.default })}
+            </small>
+          </label>
+        )
+      )}
       <button type="submit" className="admin-button" disabled={saving || disabled}>
         {saving ? t('admin.login.processing') : t('admin.gameSettings.save')}
       </button>

@@ -13,7 +13,7 @@ Juego para aprender a leer la hora con relojes de agujas y digitales. Solo React
 - Niveles: en punto → y media → y cuarto / menos cuarto → de 5 en 5. Todos abiertos; al acabar se ofrece el siguiente.
 - Modos:
   - **Lee el reloj**: reloj de agujas, se toca la hora digital correcta.
-  - **Pon la hora**: hora digital, se mueven las agujas (arrastrando o con − / +) y se pulsa Comprobar. Tras 2 fallos se ven las agujas buenas en gris.
+  - **Pon la hora**: hora digital, se mueven las agujas (arrastrando o con − / +) y se pulsa Comprobar. Si las pistas están activadas en el panel, tras 2 fallos se ven las agujas buenas en gris.
   - **Busca el reloj**: hora digital, se toca el reloj de agujas correcto.
 - Las opciones incorrectas son primero las confusiones típicas: una hora más o menos con los mismos minutos, agujas cambiadas, media vuelta de la larga.
 - Formato de 12 horas (1:00 a 12:55), como un reloj de pared.
@@ -22,7 +22,8 @@ Juego para aprender a leer la hora con relojes de agujas y digitales. Solo React
 ## Ajustes (panel admin, `GAME_SETTINGS.clock`)
 - `rounds`: preguntas por partida (6).
 - `options`: respuestas para elegir (3).
-- `minuteLabels`: 1 = minutos 00, 05, 10… alrededor del reloj; 0 = sin ellos.
+- `minuteLabels` (casilla): minutos 00, 05, 10… alrededor del reloj (activado).
+- `hints` (casilla): agujas buenas en gris tras 2 fallos al poner la hora (desactivado: los peques fallaban a propósito para verlas).
 
 ## Voz
 Cada frase con hora se dice como dos oraciones ("Pon el reloj en esta hora." + "Son las tres y cuarto."), así que se graban por separado: 7 frases fijas + 144 horas por idioma. Si cambias un texto o `sayTime`, ejecuta `npm run voice:inventory` y graba lo que falte con `npm run voice:missing`.

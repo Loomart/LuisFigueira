@@ -4,7 +4,12 @@
  *  - el panel admin genera el formulario a partir de este registro
  * Etiquetas: admin.gameSettings.params.<juego>.<parámetro>
  * Para añadir un parámetro basta con declararlo aquí y usarlo en el juego.
+ * Un parámetro con `toggle: true` vale 0 (no) o 1 (sí) y el panel lo muestra como casilla.
  */
+
+// Pistas que salen tras fallar (p. ej. la respuesta buena late o se ve en gris).
+// Apagadas por defecto: los peques fallaban a propósito para verlas. Se encienden en el panel.
+const HINTS = { default: 0, min: 0, max: 1, step: 1, toggle: true };
 export const GAME_SETTINGS = {
   ticTacToe: {
     blockChance: { default: 40, min: 0, max: 100, step: 5, unit: '%' },
@@ -73,6 +78,7 @@ export const GAME_SETTINGS = {
   positions: {
     rounds: { default: 6, min: 1, max: 20, step: 1 },
     options: { default: 3, min: 2, max: 4, step: 1 }, // si el sitio tiene menos posiciones compatibles, salen menos
+    hints: HINTS, // tras 2 fallos, la escena buena late
   },
   sameDifferent: {
     rounds: { default: 8, min: 1, max: 20, step: 1 },
@@ -93,7 +99,8 @@ export const GAME_SETTINGS = {
     rounds: { default: 6, min: 1, max: 20, step: 1 },
     options: { default: 3, min: 2, max: 4, step: 1 },
     // 1 = los minutos (00, 05, 10…) alrededor del reloj de agujas, de ayuda; 0 = sin ellos.
-    minuteLabels: { default: 1, min: 0, max: 1, step: 1 },
+    minuteLabels: { default: 1, min: 0, max: 1, step: 1, toggle: true },
+    hints: HINTS, // tras 2 fallos al poner la hora, se ven las agujas buenas en gris
   },
   lettersNumbers: {
     rounds: { default: 6, min: 2, max: 20, step: 1 }, // en "ordenar", la mitad (cada ronda son varios toques)

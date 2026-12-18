@@ -2,7 +2,7 @@
 
 Foto del estado actual de la web (rama `main`) para que los agentes no tengan que comprobarlo todo al empezar cada tarea. **Léelo antes de verificar nada**: si lo que necesitas está aquí, fíate de ello y no vuelvas a lanzar las comprobaciones.
 
-**Última actualización:** 2026-12-18, tras los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad), #52/#56 (voces de Azure) y el de los niveles nuevos de Atasco.
+**Última actualización:** 2026-12-18, tras el PR de las pistas desactivables y los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad), #52/#56 (voces de Azure) y el de los niveles nuevos de Atasco.
 
 ## Cómo mantenerlo
 
@@ -73,6 +73,10 @@ Perfil: **P** = Peques (`kid`), **M** = Mayores (`adult`).
 | | `ticTacToe` | P+M | |
 | | `tapTheFly` | P+M | |
 
+## Pistas
+
+Las pistas que salen tras fallar están **desactivadas por defecto** y se encienden por juego en el panel (Parámetros de los juegos, casilla "Pistas"; `hints` en `src/data/gameSettings.js`, parámetro con `toggle: true`). Juegos con pista: `positions` (la escena buena late tras 2 fallos) y `clock` (agujas buenas en gris tras 2 fallos). Un juego nuevo con pistas debe usar el mismo parámetro.
+
 ## Temporada
 
 - **Navidad** (del 1 de diciembre al 6 de enero, `src/config/christmas.js`): pino de Navidad decorativo abajo a la derecha (estrella, adornos, luces, regalos y confeti; pequeño y semitransparente en móvil; no en el panel), nieve ligera con el botón ❄️ para apagarla (no apaga el pino) y un regalo mágico que cruza la pantalla (no en `/games` ni en el panel) y abre el cartel del sorteo, que lleva a `/contacto?tema=sorteo`. Fuera de esas fechas no se monta nada.
@@ -99,3 +103,4 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 - 2026-12-18: PR #58 (pino de Navidad de fondo con adornos, luces y regalos).
 - 2026-12-18: PR #52 fusionado (motor Azure Speech) y voces de es y pt fijadas en Azure (Irene, Arnau, Fernanda, Duarte).
 - 2026-12-18: Atasco con 40 niveles nuevos: sin casi repetidos y sin el salto de 5 a 13 vehículos del nivel 11; `verify:traffic-jam` lo comprueba.
+- 2026-12-18: pistas tras fallar apagadas por defecto y activables por juego en el panel (`positions`, `clock`); casillas sí/no en el panel.
