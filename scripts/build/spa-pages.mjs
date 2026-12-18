@@ -9,7 +9,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 // Keep in step with the public routes in src/App.jsx and public/sitemap.xml.
-const ROUTES = ['portfolio', 'cv', 'certificaciones', 'contacto', 'games'];
+const ROUTES = ['portfolio', 'cv', 'certificaciones', 'contacto', 'games', 'crypto'];
 const ORIGIN = 'https://luis-figueira.net';
 
 const dist = 'dist';
