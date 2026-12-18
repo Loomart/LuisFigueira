@@ -47,12 +47,28 @@ const SignIn = ({ notice, intro, returnTo }) => {
     playerStore.clearNotice();
     const res = await playerStore.sendEmailCode(value, returnTo);
     setBusy(false);
-    if (res === 'ok') {
+    if (res.status === 'ok') {
       setStep('code');
       setCode('');
+    } else if (res.status === 'cooldown') {
+      setMessage({ type: 'error', text: t('games.player.emailWaitSeconds', { count: res.seconds }) });
+    } else if (res.status === 'hourly') {
+      setMessage({ type: 'error', text: t('games.player.emailHourly') });
     } else {
-      setMessage({ type: 'error', text: t(res === 'rateLimited' ? 'games.player.emailWait' : 'games.player.signInError') });
+      setMessage({ type: 'error', text: t('games.player.signInError') });
     }
+  };
+
+  // A code from an earlier email still works for a while: no need to send another one.
+  const haveCode = () => {
+    if (!EMAIL_RE.test(email.trim())) {
+      setMessage({ type: 'error', text: t('games.player.emailInvalid') });
+      return;
+    }
+    playerStore.clearNotice();
+    setMessage(null);
+    setCode('');
+    setStep('code');
   };
 
   const verify = async (e) => {
@@ -114,6 +130,9 @@ const SignIn = ({ notice, intro, returnTo }) => {
               {t('games.player.emailSend')}
             </button>
           </div>
+          <button type="button" className="pl-link" onClick={haveCode} disabled={busy}>
+            {t('games.player.haveCode')}
+          </button>
         </form>
       ) : (
         <form className="pl-email" onSubmit={verify}>
