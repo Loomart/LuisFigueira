@@ -359,6 +359,10 @@
         "title": "L'intrus",
         "description": "Une des images n'est pas comme les autres. Sauras-tu la trouver ?"
       },
+      "positions": {
+        "title": "Où est-il ?",
+        "description": "Sur, sous, dans, hors, entre, près, loin… Sauras-tu le trouver ?"
+      },
       "sameDifferent": {
         "title": "Pareil ou différent ?",
         "description": "Regarde les deux images. Sont-elles pareilles ou différentes ?"
@@ -790,6 +794,64 @@
         "shoe": "la chaussure",
         "cap": "la casquette",
         "dress": "la robe"
+      }
+    },
+    "positions": {
+      "prompt": "Trouve {{item}} {{where}}.",
+      "correct": "Oui ! {{Item}} est {{where}}.",
+      "tryAgain": "Ici, {{item}} est {{where}}. Essaie encore !",
+      "wellDone": "Bravo !",
+      "progress": "Question {{round}} sur {{total}}",
+      "playAgain": "Rejouer",
+      "listen": "Écouter encore",
+      "sceneLabel": "{{item}} {{where}}",
+      "items": {
+        "ball": "le ballon",
+        "cat": "le chat",
+        "teddy": "l'ourson",
+        "dog": "le chien"
+      },
+      "where": {
+        "table": {
+          "on": "sur la table",
+          "under": "sous la table",
+          "next": "à côté de la table"
+        },
+        "bed": {
+          "on": "sur le lit",
+          "under": "sous le lit",
+          "next": "à côté du lit"
+        },
+        "chair": {
+          "on": "sur la chaise",
+          "under": "sous la chaise",
+          "left": "à gauche de la chaise",
+          "right": "à droite de la chaise"
+        },
+        "box": {
+          "on": "sur la boîte",
+          "next": "à côté de la boîte",
+          "front": "devant la boîte",
+          "behind": "derrière la boîte"
+        },
+        "boxes": {
+          "between": "entre les boîtes",
+          "on": "sur une boîte",
+          "front": "devant les boîtes",
+          "behind": "derrière les boîtes"
+        },
+        "basket": {
+          "in": "dans le panier",
+          "out": "hors du panier",
+          "front": "devant le panier"
+        },
+        "tree": {
+          "up": "dans l'arbre",
+          "under": "sous l'arbre",
+          "behind": "derrière l'arbre",
+          "near": "près de l'arbre",
+          "far": "loin de l'arbre"
+        }
       }
     },
     "sameDifferent": {
@@ -1741,6 +1803,10 @@
           "rounds": "Manches par partie",
           "options": "Images par manche",
           "groupCount": "Groupes en jeu (fruits, animaux, véhicules, jouets, vêtements)"
+        },
+        "positions": {
+          "rounds": "Manches par partie",
+          "options": "Scènes par manche (moins si l'endroit a moins de positions)"
         },
         "sameDifferent": {
           "rounds": "Manches par partie",

@@ -359,6 +359,10 @@
         "title": "El intruso",
         "description": "Varios dibujos y uno no es del grupo. ¿Lo encuentras?"
       },
+      "positions": {
+        "title": "¿Dónde está?",
+        "description": "Encima, debajo, dentro, fuera, entre, cerca, lejos… ¿Lo encuentras?"
+      },
       "sameDifferent": {
         "title": "¿Iguales o diferentes?",
         "description": "Mira los dos dibujos. ¿Son iguales o diferentes?"
@@ -794,6 +798,64 @@
         "shoe": "la zapatilla",
         "cap": "la gorra",
         "dress": "el vestido"
+      }
+    },
+    "positions": {
+      "prompt": "Busca {{item}} {{where}}.",
+      "correct": "¡Sí! {{Item}} está {{where}}.",
+      "tryAgain": "Aquí {{item}} está {{where}}. ¡Inténtalo otra vez!",
+      "wellDone": "¡Muy bien!",
+      "progress": "Pregunta {{round}} de {{total}}",
+      "playAgain": "Jugar otra vez",
+      "listen": "Escuchar otra vez",
+      "sceneLabel": "{{item}} {{where}}",
+      "items": {
+        "ball": "el balón",
+        "cat": "el gato",
+        "teddy": "el osito",
+        "dog": "el perro"
+      },
+      "where": {
+        "table": {
+          "on": "encima de la mesa",
+          "under": "debajo de la mesa",
+          "next": "al lado de la mesa"
+        },
+        "bed": {
+          "on": "encima de la cama",
+          "under": "debajo de la cama",
+          "next": "al lado de la cama"
+        },
+        "chair": {
+          "on": "encima de la silla",
+          "under": "debajo de la silla",
+          "left": "a la izquierda de la silla",
+          "right": "a la derecha de la silla"
+        },
+        "box": {
+          "on": "encima de la caja",
+          "next": "al lado de la caja",
+          "front": "delante de la caja",
+          "behind": "detrás de la caja"
+        },
+        "boxes": {
+          "between": "entre las cajas",
+          "on": "encima de una caja",
+          "front": "delante de las cajas",
+          "behind": "detrás de las cajas"
+        },
+        "basket": {
+          "in": "dentro de la cesta",
+          "out": "fuera de la cesta",
+          "front": "delante de la cesta"
+        },
+        "tree": {
+          "up": "arriba del árbol",
+          "under": "debajo del árbol",
+          "behind": "detrás del árbol",
+          "near": "cerca del árbol",
+          "far": "lejos del árbol"
+        }
       }
     },
     "sameDifferent": {
@@ -1747,6 +1809,10 @@
           "rounds": "Rondas por partida",
           "options": "Dibujos por ronda",
           "groupCount": "Grupos en juego (frutas, animales, vehículos, juguetes, ropa)"
+        },
+        "positions": {
+          "rounds": "Rondas por partida",
+          "options": "Escenas por ronda (si el sitio tiene menos posiciones, salen menos)"
         },
         "sameDifferent": {
           "rounds": "Rondas por partida",

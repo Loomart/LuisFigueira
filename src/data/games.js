@@ -124,6 +124,13 @@ export const games = [
     component: lazy(() => import('../pages/Games/Chores')),
   },
   {
+    id: 'positions',
+    emoji: '📍',
+    category: 'discover',
+    cover: { colors: ['#fde68a', '#a78bfa'], main: '⚽', extras: ['🧺', '📦'] },
+    component: lazy(() => import('../pages/Games/Positions')),
+  },
+  {
     id: 'oddOneOut',
     emoji: '🧐',
     category: 'discover',

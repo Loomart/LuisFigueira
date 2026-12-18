@@ -21,6 +21,7 @@ import { splitSentences, voiceLine, numberParts, MAX_SPELLED } from '../../src/l
 import { GAME_SETTINGS } from '../../src/data/gameSettings.js';
 import { COLORS } from '../../src/data/colors.js';
 import { GROUPS } from '../../src/data/oddOneOut.js';
+import { ITEMS, PLACES } from '../../src/data/positions.js';
 import { CATEGORIES as WHAT_IS_IT } from '../../src/data/whatIsIt.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
@@ -161,6 +162,18 @@ const GAMES = {
         say(t('games.oddOneOut.correct', { item, group: t(`games.oddOneOut.groups.${other.id}`) }));
       });
     }));
+  },
+  positions: (t, say) => {
+    say(t('games.positions.wellDone'));
+    ITEMS.forEach(({ id }) => {
+      const item = t(`games.positions.items.${id}`);
+      PLACES.forEach((place) => place.positions.forEach((pos) => {
+        const where = t(`games.positions.where.${place.id}.${pos}`);
+        say(t('games.positions.prompt', { item, where }));
+        say(t('games.positions.correct', { Item: capitalize(item), where }));
+        say(t('games.positions.tryAgain', { item, where }));
+      }));
+    });
   },
   sameDifferent: (t, say, lang) => {
     say(t('games.sameDifferent.prompt'));
