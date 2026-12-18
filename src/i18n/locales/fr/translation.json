@@ -2153,7 +2153,7 @@
       {
         "title": "Ce qui est enregistré sur ton appareil",
         "paragraphs": [
-          "Si tu acceptes les cookies de préférences, le site enregistre des réglages sur ton appareil, comme le thème, la langue, la musique, la voix, la progression dans les jeux, le mode de jeu (Petits ou Grands) et la limite de temps de jeu. Sans consentement, ils ne sont gardés que tant que la page est ouverte. Si tu te connectes, la session est aussi enregistrée sur l'appareil pour que tu restes connecté. Rien de tout cela ne sert à te suivre."
+          "Si tu acceptes les cookies de préférences, le site enregistre des réglages sur ton appareil, comme le thème, la langue, la musique, la voix, la neige de Noël, la progression dans les jeux, le mode de jeu (Petits ou Grands) et la limite de temps de jeu. Sans consentement, ils ne sont gardés que tant que la page est ouverte. Si tu te connectes, la session est aussi enregistrée sur l'appareil pour que tu restes connecté. Rien de tout cela ne sert à te suivre."
         ]
       },
       {
@@ -2193,5 +2193,34 @@
     "locked": "Connexion requise",
     "lockedNote": "La partie professionnelle (à propos, portfolio, CV, certifications et contact) est visible sans compte.",
     "loading": "Chargement…"
+  },
+  "christmas": {
+    "snow": {
+      "turnOff": "Arrêter la neige",
+      "turnOn": "Faire tomber la neige"
+    },
+    "gift": {
+      "label": "Cadeau magique de Noël : attrape-le !"
+    },
+    "raffle": {
+      "caught": "Tu l'as attrapé ! 🎉",
+      "title": "Le Grand Tirage au sort de Noël va bientôt commencer",
+      "text": "Peu de gens le voient passer et encore moins arrivent à l'attraper. Toi, tu l'as fait : tu as déjà une longueur d'avance. Ne rate pas le tirage au sort.",
+      "clueTitle": "🔑 Indice du jour",
+      "clues": [
+        "Les détails seront dévoilés très bientôt. Ceux qui reviennent le sauront en premier.",
+        "Le cadeau ne passe jamais au même endroit. Attrape-le encore pour un autre indice.",
+        "Ce tirage au sort n'est pas pour tout le monde : il est pour ceux qui ouvrent l'œil.",
+        "Chaque jour, le cadeau apporte un nouvel indice. Demain, un autre.",
+        "Le prix tient dans une boîte comme celle-ci… et brille tout autant.",
+        "Inscris-toi et tu seras parmi les premiers à savoir comment participer.",
+        "La grande révélation approche. Seras-tu là ?"
+      ],
+      "cta": "Je veux participer !",
+      "later": "Je reviens demain pour un autre indice",
+      "close": "Fermer",
+      "footnote": "✨ Reviens chaque jour : le cadeau magique apporte un nouvel indice.",
+      "contactPrefill": "Bonjour ! J'ai attrapé le cadeau magique et je voudrais participer au tirage au sort de Noël. Préviens-moi quand il commence, s'il te plaît."
+    }
   }
 }

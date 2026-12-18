@@ -2155,7 +2155,7 @@
       {
         "title": "O que fica guardado no teu dispositivo",
         "paragraphs": [
-          "Se aceitares os cookies de preferências, o site guarda definições no teu dispositivo, como o tema, o idioma, a música, a voz, o progresso nos jogos, o modo de jogo (Pequenos ou Crescidos) e o limite de tempo de jogo. Sem consentimento, só se mantêm enquanto a página está aberta. Se iniciares sessão, a sessão também fica guardada no dispositivo para não teres de voltar a entrar. Nada disto é usado para te seguir."
+          "Se aceitares os cookies de preferências, o site guarda definições no teu dispositivo, como o tema, o idioma, a música, a voz, a neve de Natal, o progresso nos jogos, o modo de jogo (Pequenos ou Crescidos) e o limite de tempo de jogo. Sem consentimento, só se mantêm enquanto a página está aberta. Se iniciares sessão, a sessão também fica guardada no dispositivo para não teres de voltar a entrar. Nada disto é usado para te seguir."
         ]
       },
       {
@@ -2195,5 +2195,34 @@
     "locked": "Requer iniciar sessão",
     "lockedNote": "A parte profissional (sobre mim, portfólio, CV, certificações e contacto) pode ver-se sem conta.",
     "loading": "A carregar…"
+  },
+  "christmas": {
+    "snow": {
+      "turnOff": "Tirar a neve",
+      "turnOn": "Pôr a neve"
+    },
+    "gift": {
+      "label": "Presente mágico de Natal: apanha-o!"
+    },
+    "raffle": {
+      "caught": "Apanhaste-o! 🎉",
+      "title": "O Grande Sorteio de Natal está prestes a começar",
+      "text": "Poucos o veem passar e ainda menos conseguem apanhá-lo. Tu conseguiste, por isso já estás um passo à frente. Não fiques de fora do sorteio.",
+      "clueTitle": "🔑 Pista de hoje",
+      "clues": [
+        "Os detalhes são revelados muito em breve. Quem volta, sabe primeiro.",
+        "O presente nunca passa pelo mesmo sítio. Se o apanhares outra vez, há outra pista.",
+        "Este sorteio não é para toda a gente: é para quem está atento.",
+        "Todos os dias o presente traz uma pista nova. Amanhã, outra.",
+        "O prémio cabe numa caixa como esta… e brilha da mesma forma.",
+        "Inscreve-te e serás dos primeiros a saber como participar.",
+        "Falta pouco para a grande revelação. Vais estar cá?"
+      ],
+      "cta": "Quero participar!",
+      "later": "Volto amanhã por outra pista",
+      "close": "Fechar",
+      "footnote": "✨ Volta todos os dias: o presente mágico traz uma pista nova.",
+      "contactPrefill": "Olá! Apanhei o presente mágico e quero participar no Sorteio de Natal. Avisa-me quando começar, por favor."
+    }
   }
 }
