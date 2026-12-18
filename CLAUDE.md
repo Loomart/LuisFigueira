@@ -12,7 +12,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - `npm run verify:screw-jam`: checks the 124 Screws levels are solvable, not stuck from the start and never get easier.
 - `npm run verify:sudoku`: checks the 124 Sudoku levels (31 per tier) have exactly one solution, are solvable by logic alone with their tier's techniques, never get easier and keep the ids that saved progress uses.
 - `npm run voice:inventory` / `npm run voice:check`: rebuild / check the list of every spoken phrase (`scripts/voice/phrases.json`) that `scripts/voice/generate.py` records with Kokoro.
-- There is no test framework or test files.
+- There is no test framework or test files. `.github/workflows/ci.yml` runs lint, build, the three `verify:*` scripts and `voice:check` on every pull request; keep them green.
 
 ### Environment variables (Vite, `import.meta.env`)
 - `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`: if missing, `src/lib/supabase.js` exports a stub client that returns "Servicio no disponible" errors, so the app still runs without Supabase.
