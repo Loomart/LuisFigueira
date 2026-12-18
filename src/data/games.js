@@ -71,6 +71,14 @@ export const games = [
     component: lazy(() => import('../pages/Games/Alphabet')),
   },
   {
+    id: 'lettersNumbers',
+    emoji: '🔡',
+    category: 'learn',
+    audience: ['kid'],
+    cover: { colors: ['#c7d2fe', '#f59e0b'], main: '🔡', extras: ['Z', '50'] },
+    component: lazy(() => import('../pages/Games/LettersNumbers')),
+  },
+  {
     id: 'colors',
     emoji: '🎨',
     category: 'learn',

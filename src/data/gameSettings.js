@@ -89,6 +89,12 @@ export const GAME_SETTINGS = {
     // Las N primeras letras del abecedario del idioma (27 = todas, también con Ñ).
     letterCount: { default: 27, min: 3, max: 27, step: 1 },
   },
+  lettersNumbers: {
+    rounds: { default: 6, min: 2, max: 20, step: 1 }, // en "ordenar", la mitad (cada ronda son varios toques)
+    options: { default: 4, min: 2, max: 6, step: 1 },
+    maxNumber: { default: 50, min: 20, max: 50, step: 5 }, // números del 1 a este
+    orderCount: { default: 5, min: 3, max: 7, step: 1 }, // fichas que hay que ordenar
+  },
   tapTheFly: {
     seconds: { default: 45, min: 15, max: 120, step: 5, unit: 's' },
     bonusSeconds: { default: 5, min: 1, max: 15, step: 1, unit: 's' }, // segundos de la mosca del reloj
