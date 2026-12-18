@@ -1,6 +1,6 @@
 {
  "about": "Audios de voz de la web, generados por scripts/voice/generate.py. No editar a mano.",
- "generatedAt": "2026-12-18T14:38:36+00:00",
+ "generatedAt": "2026-12-18T13:31:05+00:00",
  "testTones": false,
  "megabytes": 108.22,
  "voices": {
@@ -73,7 +73,7 @@
     "audios": 1707,
     "phrases": 1707,
     "missing": 0,
-    "megabytes": 15.31
+    "megabytes": 15.32
    }
   }
  },
