@@ -3,7 +3,6 @@ import { useTranslation } from 'react-i18next';
 import useDialog from '../../hooks/useDialog';
 import './Certifications.css';
 import { certifications } from '../../data/certifications';
-import useDialog from '../../hooks/useDialog';
 
 const CertificationsGallery = () => {
   const { t } = useTranslation();
