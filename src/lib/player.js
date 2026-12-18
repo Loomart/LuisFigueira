@@ -101,14 +101,23 @@ export const playerStore = {
     return !error;
   },
 
-  /** Emails a sign-in link (and a 6-digit code, if the email template includes it). */
+  /**
+   * Emails a sign-in link (and a 6-digit code, if the email template includes it).
+   * Returns { status: 'ok' | 'cooldown' | 'hourly' | 'error', seconds? }.
+   * Supabase answers 429 for two different limits: the per-address wait between emails
+   * ("…only request this after 37 seconds") and the project's emails-per-hour cap
+   * (only 2 an hour with the built-in sender, until custom SMTP is set up).
+   */
   async sendEmailCode(email, returnTo) {
     const { error } = await supabase.auth.signInWithOtp({
       email,
       options: { emailRedirectTo: authRedirectUrl(returnTo) },
     });
-    if (error) logger.error('Email sign-in error:', error);
-    return error ? (error.status === 429 ? 'rateLimited' : 'error') : 'ok';
+    if (!error) return { status: 'ok' };
+    logger.error('Email sign-in error:', error);
+    if (error.status !== 429 && !/rate limit/i.test(error.message || '')) return { status: 'error' };
+    const wait = /after (\d+) seconds?/i.exec(error.message || '');
+    return wait ? { status: 'cooldown', seconds: Number(wait[1]) } : { status: 'hourly' };
   },
 
   async verifyEmailCode(email, token) {
