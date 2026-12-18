@@ -1889,5 +1889,76 @@
       "title": "Estimated chance it is higher in 24h: {{up}}",
       "note": "Trend: direction over the last 24 hours compared with its normal swings. 24h odds: estimated chance the price is higher (or lower) in 24 hours if it kept behaving as it did over the last 7 days. It is a statistic about the past, not a forecast or investment advice."
     }
+  },
+  "privacy": {
+    "title": "Privacy policy",
+    "updated": "Last updated: 18 December 2026",
+    "intro": "This page explains what personal data luis-figueira.net collects, why, and what you can do about it. The site is a personal portfolio with free games for children. It has no ads, no analytics or tracking, and never sells data.",
+    "contactText": "Questions, or want to see, fix or delete your data? Write through the",
+    "contactLink": "contact form",
+    "sections": [
+      {
+        "title": "Who is responsible",
+        "paragraphs": [
+          "Luis Figueira, owner of luis-figueira.net, is responsible for the data described here. You can reach him through the contact form."
+        ]
+      },
+      {
+        "title": "Contact form",
+        "paragraphs": [
+          "When you send a message, the site stores your name, your email and your message so it can reply. It is kept only as long as needed to handle your message, and deleted on request."
+        ]
+      },
+      {
+        "title": "Player accounts (optional)",
+        "paragraphs": [
+          "The games work without an account. An account only lets a child's scores be saved and shown in the rankings, and it must be created by a parent or guardian.",
+          "When a grown-up signs in, we store their email address or the account ID of the service they choose (Google, Apple, Microsoft and others). That service may also share the name and profile picture of the grown-up's account; we never show or use them.",
+          "For the child we store only a nickname made from fixed words (an animal, a word and a number, with nothing typed by hand), the best score in each ranked game, and the date the grown-up gave consent. We do not collect the child's real name, age, photo, location or contact details."
+        ]
+      },
+      {
+        "title": "What is public",
+        "paragraphs": [
+          "The rankings on the games page show only the nickname, its animal picture and the score. Emails and account details are never shown."
+        ]
+      },
+      {
+        "title": "Children",
+        "paragraphs": [
+          "The games are made for young children. Signing in, creating a player and deleting the account are behind a question meant for grown-ups, and a parent or guardian must agree before any score is saved. Children should not use the contact form; please ask a grown-up to write instead."
+        ]
+      },
+      {
+        "title": "Saved on your device",
+        "paragraphs": [
+          "With your consent to preference cookies, the site saves settings on your device, such as theme, language, music, voice, game progress and play-time limits. Without consent they are kept only while the page is open. If you sign in, the sign-in session is also saved on the device so you stay signed in. None of this is used to track you."
+        ]
+      },
+      {
+        "title": "Services we use",
+        "paragraphs": [
+          "Supabase stores the contact messages, accounts and scores, and handles sign-in. The site is hosted on GitHub Pages, whose servers see your IP address when they deliver the pages. If you choose a sign-in service, its own privacy policy applies to that step. The Crypto page loads prices and news directly from CoinGecko and cryptocurrency.cv, which also see your IP address."
+        ]
+      },
+      {
+        "title": "How long we keep data",
+        "paragraphs": [
+          "Account data, nicknames and scores are kept until the account is deleted. Contact messages are kept only as long as needed to answer them."
+        ]
+      },
+      {
+        "title": "Your rights",
+        "paragraphs": [
+          "You can ask to see, correct or delete your data, or object to its use, through the contact form. You can delete a player account yourself at any time: on the games page, open Player and choose \"Delete account and scores\". This erases the account, the nickname and all scores. You can also complain to your local data protection authority."
+        ]
+      },
+      {
+        "title": "Changes",
+        "paragraphs": [
+          "If this policy changes, the new version will be published on this page with a new date."
+        ]
+      }
+    ]
   }
 }

@@ -1904,5 +1904,76 @@
       "title": "Probabilité estimée de hausse sur 24 h : {{up}}",
       "note": "Tendance : direction des dernières 24 heures par rapport à ses variations habituelles. Proba. 24 h : probabilité estimée que le prix soit plus haut (ou plus bas) dans 24 heures s'il continuait à se comporter comme ces 7 derniers jours. C'est une statistique sur le passé, pas une prévision ni un conseil d'investissement."
     }
+  },
+  "privacy": {
+    "title": "Politique de confidentialité",
+    "updated": "Dernière mise à jour : 18 décembre 2026",
+    "intro": "Cette page explique quelles données personnelles luis-figueira.net collecte, pourquoi, et ce que tu peux faire. Le site est un portfolio personnel avec des jeux gratuits pour les enfants. Il n'a ni publicité, ni mesure d'audience, ni pistage, et ne vend jamais de données.",
+    "contactText": "Des questions, ou envie de voir, corriger ou supprimer tes données ? Écris via le",
+    "contactLink": "formulaire de contact",
+    "sections": [
+      {
+        "title": "Responsable",
+        "paragraphs": [
+          "Luis Figueira, titulaire de luis-figueira.net, est responsable des données décrites ici. Tu peux le joindre via le formulaire de contact."
+        ]
+      },
+      {
+        "title": "Formulaire de contact",
+        "paragraphs": [
+          "Quand tu envoies un message, le site enregistre ton nom, ton e-mail et ton message pour pouvoir te répondre. Ils sont gardés seulement le temps de traiter ton message et supprimés sur demande."
+        ]
+      },
+      {
+        "title": "Comptes joueur (facultatifs)",
+        "paragraphs": [
+          "Les jeux fonctionnent sans compte. Un compte sert seulement à enregistrer les scores d'un enfant et à les afficher dans les classements, et il doit être créé par un parent ou un tuteur.",
+          "Quand un adulte se connecte, nous enregistrons son adresse e-mail ou l'identifiant du compte du service qu'il choisit (Google, Apple, Microsoft et d'autres). Ce service peut aussi transmettre le nom et la photo de profil du compte de l'adulte ; nous ne les affichons ni ne les utilisons jamais.",
+          "Pour l'enfant, nous enregistrons seulement un surnom fait de mots fixes (un animal, un mot et un numéro, rien n'est tapé à la main), son meilleur score dans chaque jeu classé et la date du consentement de l'adulte. Nous ne collectons ni le vrai nom, ni l'âge, ni la photo, ni la localisation, ni les coordonnées de l'enfant."
+        ]
+      },
+      {
+        "title": "Ce qui est public",
+        "paragraphs": [
+          "Les classements de la page des jeux affichent seulement le surnom, son dessin d'animal et le score. Les e-mails et les détails du compte ne sont jamais affichés."
+        ]
+      },
+      {
+        "title": "Enfants",
+        "paragraphs": [
+          "Les jeux sont faits pour les jeunes enfants. Se connecter, créer un joueur et supprimer le compte se trouvent derrière une question pour les adultes, et un parent ou un tuteur doit accepter avant qu'un score soit enregistré. Les enfants ne doivent pas utiliser le formulaire de contact ; demande à un adulte d'écrire."
+        ]
+      },
+      {
+        "title": "Ce qui est enregistré sur ton appareil",
+        "paragraphs": [
+          "Si tu acceptes les cookies de préférences, le site enregistre des réglages sur ton appareil, comme le thème, la langue, la musique, la voix, la progression dans les jeux et la limite de temps de jeu. Sans consentement, ils ne sont gardés que tant que la page est ouverte. Si tu te connectes, la session est aussi enregistrée sur l'appareil pour que tu restes connecté. Rien de tout cela ne sert à te suivre."
+        ]
+      },
+      {
+        "title": "Services utilisés",
+        "paragraphs": [
+          "Supabase stocke les messages de contact, les comptes et les scores, et gère la connexion. Le site est hébergé sur GitHub Pages, dont les serveurs voient ton adresse IP quand ils envoient les pages. Si tu choisis un service de connexion, sa propre politique de confidentialité s'applique à cette étape. La page Crypto charge les prix et les actualités directement depuis CoinGecko et cryptocurrency.cv, qui voient aussi ton adresse IP."
+        ]
+      },
+      {
+        "title": "Durée de conservation",
+        "paragraphs": [
+          "Les données du compte, les surnoms et les scores sont gardés jusqu'à la suppression du compte. Les messages de contact sont gardés seulement le temps d'y répondre."
+        ]
+      },
+      {
+        "title": "Tes droits",
+        "paragraphs": [
+          "Tu peux demander à voir, corriger ou supprimer tes données, ou t'opposer à leur utilisation, via le formulaire de contact. Tu peux supprimer toi-même un compte joueur à tout moment : sur la page des jeux, ouvre Joueur et choisis « Supprimer le compte et les scores ». Cela efface le compte, le surnom et tous les scores. Tu peux aussi porter plainte auprès de l'autorité de protection des données de ton pays (en France, la CNIL)."
+        ]
+      },
+      {
+        "title": "Modifications",
+        "paragraphs": [
+          "Si cette politique change, la nouvelle version sera publiée sur cette page avec une nouvelle date."
+        ]
+      }
+    ]
   }
 }

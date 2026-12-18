@@ -1906,5 +1906,76 @@
       "title": "Probabilidade estimada de subir em 24 h: {{up}}",
       "note": "Tendência: direção das últimas 24 horas face à sua oscilação normal. Prob. 24 h: probabilidade estimada de o preço estar mais alto (ou mais baixo) dentro de 24 horas se continuasse a comportar-se como nos últimos 7 dias. É uma estatística do passado, não uma previsão nem um conselho de investimento."
     }
+  },
+  "privacy": {
+    "title": "Política de privacidade",
+    "updated": "Última atualização: 18 de dezembro de 2026",
+    "intro": "Esta página explica que dados pessoais o luis-figueira.net recolhe, para quê e o que podes fazer com eles. O site é um portefólio pessoal com jogos gratuitos para crianças. Não tem anúncios, nem análise nem rastreio, e nunca vende dados.",
+    "contactText": "Tens dúvidas ou queres ver, corrigir ou apagar os teus dados? Escreve através do",
+    "contactLink": "formulário de contacto",
+    "sections": [
+      {
+        "title": "Responsável",
+        "paragraphs": [
+          "Luis Figueira, titular de luis-figueira.net, é o responsável pelos dados aqui descritos. Podes contactá-lo através do formulário de contacto."
+        ]
+      },
+      {
+        "title": "Formulário de contacto",
+        "paragraphs": [
+          "Quando envias uma mensagem, o site guarda o teu nome, o teu email e a tua mensagem para te poder responder. São guardados apenas o tempo necessário para tratar a mensagem e apagados se o pedires."
+        ]
+      },
+      {
+        "title": "Contas de jogador (opcionais)",
+        "paragraphs": [
+          "Os jogos funcionam sem conta. Uma conta serve apenas para guardar as pontuações de uma criança e mostrá-las nas classificações, e tem de ser criada pelo pai, mãe ou tutor.",
+          "Quando um adulto inicia sessão, guardamos o seu email ou o identificador da conta do serviço que escolher (Google, Apple, Microsoft e outros). Esse serviço pode partilhar também o nome e a foto de perfil da conta do adulto; nunca os mostramos nem usamos.",
+          "Da criança guardamos apenas uma alcunha formada por palavras fixas (um animal, uma palavra e um número, sem nada escrito à mão), a melhor pontuação em cada jogo com classificação e a data em que o adulto deu o consentimento. Não recolhemos o nome real, a idade, a foto, a localização nem dados de contacto da criança."
+        ]
+      },
+      {
+        "title": "O que é público",
+        "paragraphs": [
+          "As classificações da página de jogos mostram apenas a alcunha, o desenho do animal e a pontuação. Os emails e os dados da conta nunca são mostrados."
+        ]
+      },
+      {
+        "title": "Crianças",
+        "paragraphs": [
+          "Os jogos são feitos para crianças pequenas. Iniciar sessão, criar um jogador e apagar a conta estão atrás de uma pergunta para adultos, e um pai, mãe ou tutor tem de aceitar antes de qualquer pontuação ser guardada. As crianças não devem usar o formulário de contacto; pede a um adulto para escrever."
+        ]
+      },
+      {
+        "title": "O que fica guardado no teu dispositivo",
+        "paragraphs": [
+          "Se aceitares os cookies de preferências, o site guarda definições no teu dispositivo, como o tema, o idioma, a música, a voz, o progresso nos jogos e o limite de tempo de jogo. Sem consentimento, só se mantêm enquanto a página está aberta. Se iniciares sessão, a sessão também fica guardada no dispositivo para não teres de voltar a entrar. Nada disto é usado para te seguir."
+        ]
+      },
+      {
+        "title": "Serviços que usamos",
+        "paragraphs": [
+          "O Supabase guarda as mensagens de contacto, as contas e as pontuações, e gere o início de sessão. O site está alojado no GitHub Pages, cujos servidores veem o teu endereço IP ao entregar as páginas. Se escolheres um serviço para iniciar sessão, nesse passo aplica-se a política de privacidade dele. A página Crypto carrega preços e notícias diretamente do CoinGecko e do cryptocurrency.cv, que também veem o teu endereço IP."
+        ]
+      },
+      {
+        "title": "Durante quanto tempo guardamos os dados",
+        "paragraphs": [
+          "Os dados da conta, as alcunhas e as pontuações são guardados até a conta ser apagada. As mensagens de contacto são guardadas apenas o tempo necessário para lhes responder."
+        ]
+      },
+      {
+        "title": "Os teus direitos",
+        "paragraphs": [
+          "Podes pedir para ver, corrigir ou apagar os teus dados, ou opor-te ao seu uso, através do formulário de contacto. Podes apagar uma conta de jogador tu mesmo a qualquer momento: na página de jogos, abre Jogador e escolhe «Apagar conta e pontuações». Isto apaga a conta, a alcunha e todas as pontuações. Também podes apresentar queixa à autoridade de proteção de dados do teu país (em Portugal, a CNPD)."
+        ]
+      },
+      {
+        "title": "Alterações",
+        "paragraphs": [
+          "Se esta política mudar, a nova versão será publicada nesta página com uma data nova."
+        ]
+      }
+    ]
   }
 }
