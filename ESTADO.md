@@ -2,7 +2,7 @@
 
 Foto del estado actual de la web (rama `main`) para que los agentes no tengan que comprobarlo todo al empezar cada tarea. **Léelo antes de verificar nada**: si lo que necesitas está aquí, fíate de ello y no vuelvas a lanzar las comprobaciones.
 
-**Última actualización:** 2026-12-18, tras los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad), #52/#56 (voces de Azure), el de los niveles nuevos de Atasco y el del juego «Cada cosa a su sitio».
+**Última actualización:** 2026-12-18, tras los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad), #52/#56 (voces de Azure), el de los niveles nuevos de Atasco, el del juego de Laberintos y el del juego «Cada cosa a su sitio».
 
 ## Cómo mantenerlo
 
@@ -22,6 +22,7 @@ Foto del estado actual de la web (rama `main`) para que los agentes no tengan qu
 | `npm run verify:traffic-jam` | ✅ 40 niveles, sin casi repetidos ni saltos de dificultad |
 | `npm run verify:screw-jam` | ✅ 124 niveles |
 | `npm run verify:sudoku` | ✅ 124 niveles (31 por pestaña) |
+| `npm run verify:maze` | ✅ 108 niveles (36 por tipo), dificultad siempre subiendo |
 | `npm run voice:check` | ✅ inventario de voces al día |
 
 No hay tests unitarios. Mientras trabajas, lanza solo las comprobaciones que tocan lo que cambias; CI lanza el resto en el PR.
@@ -59,6 +60,7 @@ Perfil: **P** = Peques (`kid`), **M** = Mayores (`adult`).
 | | `trafficJam` | P+M | 40 niveles (2-36 movimientos, 3-12 vehículos), Phaser |
 | | `screwJam` | P+M | 124 niveles, Phaser 2.5D |
 | | `sudoku` | P+M | 124 niveles en 4 pestañas |
+| | `maze` | P+M | Laberintos: 108 niveles (cuadrados, panal y redondos, 36 cada uno), 6 temáticas, ver su `GAME.md` |
 | Descubrir | `animalSounds` | P | |
 | | `schoolThings` | P | |
 | | `connectPaths` | P | Cada cosa a su sitio: arrastrar por el camino (19 parejas); si se sale, vuelve a empezar |
@@ -88,6 +90,9 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 
 - Regenerar es y pt con Azure (a la espera de que Luis lance `generate.py --lang es pt`).
 
+- Laberintos en el ranking: hay que volver a ejecutar `supabase/players.sql` en Supabase para que `score_limit()` acepte `maze`; hasta entonces sus puntuaciones se rechazan (el juego funciona igual).
+- Laberintos: sus 19 frases nuevas por idioma suenan con `speechSynthesis` hasta que se graben con `npm run voice:missing`.
+
 ## Problemas conocidos
 
 - `.github/copilot-instructions.md` y `.github/copilot-ingredients.md` están desfasados (hablan de `server.js` y `api/`, que ya no existen). La referencia buena es `CLAUDE.md`.
@@ -100,4 +105,5 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 - 2026-12-18: PR #58 (pino de Navidad de fondo con adornos, luces y regalos).
 - 2026-12-18: PR #52 fusionado (motor Azure Speech) y voces de es y pt fijadas en Azure (Irene, Arnau, Fernanda, Duarte).
 - 2026-12-18: Atasco con 40 niveles nuevos: sin casi repetidos y sin el salto de 5 a 13 vehículos del nivel 11; `verify:traffic-jam` lo comprueba.
+- 2026-12-18: juego nuevo Laberintos (`maze`): 108 niveles en 3 tipos y 6 temáticas; `verify:maze` en CI.
 - 2026-12-18: juego nuevo «Cada cosa a su sitio» (`connectPaths`, Peques, Descubrir): 19 parejas, caminos que se curvan más en cada ronda; frases en el inventario, audios pendientes.

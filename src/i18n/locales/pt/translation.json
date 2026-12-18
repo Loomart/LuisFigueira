@@ -415,6 +415,10 @@
         "title": "Sudoku",
         "description": "Preenche a grelha sem repetir desenho nem número numa linha, coluna ou caixa. 124 puzzles, de 4×4 com fruta e carros a 9×9 de especialista!"
       },
+      "maze": {
+        "title": "Labirintos",
+        "description": "Leva o rato ao queijo, o coelho à cenoura… 108 labirintos quadrados, em favo de mel e redondos, cada um um pouco mais difícil."
+      },
       "clock": {
         "title": "Que horas são?",
         "description": "Relógios de ponteiros e digitais: lê as horas, mexe os ponteiros e junta relógios."
@@ -1650,6 +1654,72 @@
         "snail": "caracol",
         "caterpillar": "lagarta",
         "ant": "formiga"
+      }
+    },
+    "maze": {
+      "intro": "Escolhe quem joga e um tipo de labirinto. Cada nível é um pouco mais difícil!",
+      "themePick": "Quem joga?",
+      "shapePick": "Tipo de labirinto",
+      "shapes": {
+        "square": "Quadrados",
+        "hex": "Favo de mel",
+        "round": "Redondos"
+      },
+      "progress": "{{done}} de {{total}} labirintos resolvidos",
+      "noSave": "Os cookies de preferências estão desativados: o teu progresso perde-se ao fechar a página.",
+      "levels": "Níveis",
+      "level": "Nível {{n}}",
+      "solved": "resolvido",
+      "withStars_one": "com {{count}} estrela",
+      "withStars_other": "com {{count}} estrelas",
+      "starsLeft_one": "Falta {{count}} estrela",
+      "starsLeft_other": "Faltam {{count}} estrelas",
+      "starsDone": "Já tens todas as estrelas!",
+      "needStars": "Ainda te faltam estrelas!",
+      "boardLabel": "Labirinto. Usa as setas do teclado para mover a personagem pelos caminhos.",
+      "help": "Arrasta o dedo pelos caminhos ou usa as setas do teclado. Se te enganares no caminho, volta para trás por onde vieste.",
+      "hint": "Pista",
+      "reset": "Começar de novo",
+      "next": "Nível seguinte",
+      "again": "Jogar outra vez",
+      "allDone": "Chegaste ao último labirinto deste tipo! És um grande explorador!",
+      "themes": {
+        "mouse": {
+          "name": "O rato e o queijo",
+          "goal": "Leva o rato até ao queijo.",
+          "goalStars": "Apanha as estrelas e leva o rato até ao queijo.",
+          "win": "Muito bem! O rato já tem o seu queijo!"
+        },
+        "rabbit": {
+          "name": "O coelho e a cenoura",
+          "goal": "Leva o coelho até à cenoura.",
+          "goalStars": "Apanha as estrelas e leva o coelho até à cenoura.",
+          "win": "Muito bem! O coelho já tem a sua cenoura!"
+        },
+        "bee": {
+          "name": "A abelha e a flor",
+          "goal": "Leva a abelha até à flor.",
+          "goalStars": "Apanha as estrelas e leva a abelha até à flor.",
+          "win": "Muito bem! A abelha encontrou a sua flor!"
+        },
+        "penguin": {
+          "name": "O pinguim e o peixe",
+          "goal": "Leva o pinguim até ao peixe.",
+          "goalStars": "Apanha as estrelas e leva o pinguim até ao peixe.",
+          "win": "Muito bem! O pinguim já tem o seu peixe!"
+        },
+        "rocket": {
+          "name": "O foguetão e o planeta",
+          "goal": "Leva o foguetão até ao planeta.",
+          "goalStars": "Apanha as estrelas e leva o foguetão até ao planeta.",
+          "win": "Muito bem! O foguetão chegou ao planeta!"
+        },
+        "dog": {
+          "name": "O cão e o osso",
+          "goal": "Leva o cão até ao osso.",
+          "goalStars": "Apanha as estrelas e leva o cão até ao osso.",
+          "win": "Muito bem! O cão já tem o seu osso!"
+        }
       }
     },
     "player": {

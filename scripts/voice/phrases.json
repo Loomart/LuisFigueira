@@ -3,7 +3,7 @@
  "keyFormula": "voiceKey(texto) de src/lib/voice/key.js",
  "languages": {
   "es": {
-   "count": 1758,
+   "count": 1777,
    "phrases": [
     {
      "key": "0000cc4a60183b",
@@ -596,6 +596,13 @@
      "text": "Son las seis menos veinte.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "016c93b7ea2702",
+     "text": "Recoge las estrellas y lleva al pingüino hasta el pez.",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -2176,6 +2183,13 @@
      ]
     },
     {
+     "key": "058098cbff2264",
+     "text": "Recoge las estrellas y lleva el cohete hasta el planeta.",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "058311c2afdfe3",
      "text": "Busca el osito al lado de la mesa.",
      "games": [
@@ -3110,6 +3124,13 @@
      ]
     },
     {
+     "key": "07c9384ebd960d",
+     "text": "¡Muy bien! ¡La abeja ha encontrado su flor!",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "07ccb95d7302ca",
      "text": "Aquí el gato está debajo de la silla. ¡Inténtalo otra vez!",
      "games": [
@@ -3637,6 +3658,13 @@
      ]
     },
     {
+     "key": "093ee928407e12",
+     "text": "Lleva al conejo hasta la zanahoria.",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "095222534ebbd5",
      "text": "piscina",
      "games": [
@@ -3693,6 +3721,13 @@
      ]
     },
     {
+     "key": "0968036c90d871",
+     "text": "Lleva al perro hasta el hueso.",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "096a973182e99e",
      "text": "¡Sí! El balón está a la derecha de la silla.",
      "games": [
@@ -3746,6 +3781,13 @@
      "text": "¡Pasar la aspiradora! ¡Muy bien!",
      "games": [
       "chores"
+     ]
+    },
+    {
+     "key": "0993924370d179",
+     "text": "¡Muy bien! ¡El ratón ya tiene su queso!",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -4323,6 +4365,13 @@
      ]
     },
     {
+     "key": "0b0209f747dae0",
+     "text": "Recoge las estrellas y lleva a la abeja hasta la flor.",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "0b0947fdcbb8a0",
      "text": "Busca el balón al lado de la caja.",
      "games": [
@@ -4683,6 +4732,13 @@
      "text": "¡Sí! El osito está arriba del árbol.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0c00adc5dd83c0",
+     "text": "Lleva el cohete hasta el planeta.",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -5094,6 +5150,13 @@
      ]
     },
     {
+     "key": "0d4a838ff4d080",
+     "text": "¡Muy bien! ¡El perro ya tiene su hueso!",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "0d4f0ba30285fe",
      "text": "¡Sí! Cuarenta y dos.",
      "games": [
@@ -5126,6 +5189,13 @@
      "text": "setenta y tres",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0d6c4d1fde34c3",
+     "text": "¡Muy bien! ¡El cohete ha llegado al planeta!",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -5645,6 +5715,13 @@
      "text": "¡Sí! El tren no es un animal.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "0ebc976e1be283",
+     "text": "¡Aún te faltan estrellas!",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -6895,6 +6972,13 @@
      ]
     },
     {
+     "key": "118c270b7d3dc2",
+     "text": "Recoge las estrellas y lleva al perro hasta el hueso.",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "118dfe3ff1101c",
      "text": "Saca todos los tornillos de las piezas y guárdalos en la caja de su color.",
      "games": [
@@ -8098,6 +8182,13 @@
      "games": [
       "drawNumbers",
       "numbers"
+     ]
+    },
+    {
+     "key": "148cefc4de3071",
+     "text": "Lleva a la abeja hasta la flor.",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -9508,6 +9599,13 @@
      ]
     },
     {
+     "key": "17eca0721dd3fb",
+     "text": "Recoge las estrellas y lleva al ratón hasta el queso.",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "17f0058701b858",
      "text": "y un gato.",
      "games": [
@@ -9927,6 +10025,13 @@
      "games": [
       "alphabet",
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "193d825ee80e1a",
+     "text": "¡Muy bien! ¡El conejo ya tiene su zanahoria!",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -10429,6 +10534,13 @@
      ]
     },
     {
+     "key": "1a7a3bd2b42657",
+     "text": "Lleva al ratón hasta el queso.",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "1a7b6435e26382",
      "text": "¿Qué número va después del cuarenta y cuatro?",
      "games": [
@@ -10896,6 +11008,13 @@
      "text": "Son las tres y cuarto.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "1bbaafd762e5f8",
+     "text": "Recoge las estrellas y lleva al conejo hasta la zanahoria.",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -12199,6 +12318,13 @@
      ]
     },
     {
+     "key": "1f1f1f53b014d0",
+     "text": "¡Muy bien! ¡El pingüino ya tiene su pez!",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "1f1fafdf541d04",
      "text": "¡Sí! Treinta y ocho.",
      "games": [
@@ -12396,6 +12522,13 @@
      ]
     },
     {
+     "key": "1fe1d831c03d63",
+     "text": "Lleva al pingüino hasta el pez.",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "1fed24e5ef17ea",
      "text": "¡Sí! La pelota no es ropa.",
      "games": [
@@ -12455,7 +12588,7 @@
    ]
   },
   "en": {
-   "count": 1777,
+   "count": 1796,
    "phrases": [
     {
      "key": "0004df75dacdf5",
@@ -12490,6 +12623,13 @@
      "text": "You got 57 points!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0024fe7c4580cb",
+     "text": "Well done! The rocket has reached the planet!",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -12769,6 +12909,13 @@
      ]
     },
     {
+     "key": "0110b84e9d3ff1",
+     "text": "You still need some stars!",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "0110d9bda6448e",
      "text": "Yes! Forty-three!",
      "games": [
@@ -12872,6 +13019,13 @@
      "text": "Where is number twenty-two?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "01624e0ff84cd4",
+     "text": "Collect the stars and take the bee to the flower.",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -13358,6 +13512,13 @@
      "text": "You got 70 points!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "02b55f70c5e309",
+     "text": "Take the penguin to the fish.",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -13976,6 +14137,13 @@
      ]
     },
     {
+     "key": "04241a07817bf1",
+     "text": "Collect the stars and take the penguin to the fish.",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "0424516d23ef5d",
      "text": "Here the dog is on the bed. Try again!",
      "games": [
@@ -14472,6 +14640,13 @@
      ]
     },
     {
+     "key": "0551990dfad39d",
+     "text": "Well done! The mouse has its cheese!",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "0560c8a139849c",
      "text": "You got 44 points!",
      "games": [
@@ -14817,6 +14992,13 @@
      "text": "Yes! The apple is not something to wear.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "061f9cd1a0a85c",
+     "text": "Collect the stars and take the rabbit to the carrot.",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -15407,6 +15589,13 @@
      "text": "Here the ball is next to the bed. Try again!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0785c4e5ddd615",
+     "text": "Take the bee to the flower.",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -16987,6 +17176,13 @@
      ]
     },
     {
+     "key": "0b9b7770805db1",
+     "text": "Well done! The dog has its bone!",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "0b9d58114bc0b9",
      "text": "Where is the letter see?",
      "games": [
@@ -17063,6 +17259,13 @@
      "text": "Here the teddy bear is between the boxes. Try again!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0bc989ab4f9768",
+     "text": "Take the mouse to the cheese.",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -18757,6 +18960,13 @@
      ]
     },
     {
+     "key": "102c2614ab0c09",
+     "text": "Fly the rocket to the planet.",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "102e6789a4364a",
      "text": "It's one o'clock.",
      "games": [
@@ -18847,6 +19057,13 @@
      "text": "It's ten to nine.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "1053165520e4dd",
+     "text": "Take the rabbit to the carrot.",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -19235,6 +19452,13 @@
      ]
     },
     {
+     "key": "1162c8b9b6b28e",
+     "text": "Collect the stars and fly the rocket to the planet.",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "11722c479b3ca6",
      "text": "Which letter comes before gee?",
      "games": [
@@ -19530,6 +19754,13 @@
      "text": "It's quarter to twelve.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "12180d44eb55a4",
+     "text": "Well done! The rabbit has its carrot!",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -22837,6 +23068,13 @@
      ]
     },
     {
+     "key": "1a8b7f0b1078ba",
+     "text": "Take the dog to the bone.",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "1a8c56fa6a002f",
      "text": "ninety-five",
      "games": [
@@ -23174,6 +23412,13 @@
      "text": "seventy",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1b740fbd76c0ac",
+     "text": "Collect the stars and take the dog to the bone.",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -23672,6 +23917,13 @@
      "text": "Find the ball in front of the box.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1c99e7986cb6ca",
+     "text": "Well done! The penguin has its fish!",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -24415,6 +24667,13 @@
      ]
     },
     {
+     "key": "1e73bbaeab7c98",
+     "text": "Collect the stars and take the mouse to the cheese.",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "1e764016efbb80",
      "text": "Yes! It's the pencil. We write with it.",
      "games": [
@@ -24426,6 +24685,13 @@
      "text": "Here the dog is on the chair. Try again!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1e811656d18fd1",
+     "text": "Well done! The bee has found its flower!",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -25038,7 +25304,7 @@
    ]
   },
   "pt": {
-   "count": 1770,
+   "count": 1789,
    "phrases": [
     {
      "key": "0002f540f27073",
@@ -25766,6 +26032,13 @@
      ]
     },
     {
+     "key": "021caa75661f34",
+     "text": "Apanha as estrelas e leva o rato até ao queijo.",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "021fc6b2c42df4",
      "text": "Sim! O cão está dentro do cesto.",
      "games": [
@@ -26034,6 +26307,13 @@
      ]
     },
     {
+     "key": "02d54bf9617a91",
+     "text": "Muito bem! O rato já tem o seu queijo!",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "02d904af9bd449",
      "text": "trinta e quatro",
      "games": [
@@ -26237,6 +26517,13 @@
      "text": "Qual é: Arrumar os brinquedos?",
      "games": [
       "chores"
+     ]
+    },
+    {
+     "key": "03600219904a21",
+     "text": "Apanha as estrelas e leva a abelha até à flor.",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -27703,6 +27990,13 @@
      ]
     },
     {
+     "key": "0737d94ffe09ba",
+     "text": "Ainda te faltam estrelas!",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "0738537cc0cd19",
      "text": "Regar as plantas! Muito bem!",
      "games": [
@@ -27714,6 +28008,13 @@
      "text": "Conseguiste 84 pontos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0743adf6c2845a",
+     "text": "Leva a abelha até à flor.",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -28361,6 +28662,13 @@
      ]
     },
     {
+     "key": "09232b3eadc255",
+     "text": "Apanha as estrelas e leva o cão até ao osso.",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "0928f36933a821",
      "text": "Que número vem depois do quarenta e cinco?",
      "games": [
@@ -28754,6 +29062,13 @@
      "text": "Sim! O leão faz grrr!",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "0a801ae85ccc7c",
+     "text": "Muito bem! O pinguim já tem o seu peixe!",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -29183,6 +29498,13 @@
      "text": "Que número vem antes do cinquenta?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0b5cd987e81120",
+     "text": "Apanha as estrelas e leva o foguetão até ao planeta.",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -31324,6 +31646,13 @@
      ]
     },
     {
+     "key": "0fdcfe703110a7",
+     "text": "Leva o pinguim até ao peixe.",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "0fe54da8bd4505",
      "text": "Sim! A bola está debaixo da cama.",
      "games": [
@@ -31955,6 +32284,13 @@
      "text": "Onde está o número trinta e cinco?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "118030befd3a95",
+     "text": "Leva o cão até ao osso.",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -32702,6 +33038,13 @@
      ]
     },
     {
+     "key": "137c0a699cb56a",
+     "text": "Muito bem! O foguetão chegou ao planeta!",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "137cb4443ebcff",
      "text": "Que fruta é?",
      "games": [
@@ -32801,6 +33144,13 @@
      ]
     },
     {
+     "key": "13bf8b53641cc9",
+     "text": "Muito bem! A abelha encontrou a sua flor!",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "13c36e64d4937e",
      "text": "Sim! O coelho não é um brinquedo.",
      "games": [
@@ -32855,6 +33205,13 @@
      "text": "Sim! A bola não é roupa.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "140411b01f6f67",
+     "text": "Apanha as estrelas e leva o pinguim até ao peixe.",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -33462,6 +33819,13 @@
      "text": "Sim! O cão está à esquerda da cadeira.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1581f70f7323b2",
+     "text": "Leva o coelho até à cenoura.",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -34850,6 +35214,13 @@
      ]
     },
     {
+     "key": "18b99adfea09f2",
+     "text": "Muito bem! O coelho já tem a sua cenoura!",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "18c143e42ee1dd",
      "text": "Aqui, o ursinho está à esquerda da cadeira. Tenta outra vez!",
      "games": [
@@ -34910,6 +35281,13 @@
      "text": "São seis e vinte.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "18dbfedcabd09d",
+     "text": "Leva o foguetão até ao planeta.",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -35051,6 +35429,13 @@
      "text": "A de anel",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "192a993c39b33a",
+     "text": "Leva o rato até ao queijo.",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -35333,6 +35718,13 @@
      "text": "Sim! A maçã não é roupa.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "19d4fe76a92e1e",
+     "text": "Apanha as estrelas e leva o coelho até à cenoura.",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -36309,6 +36701,13 @@
      "text": "Desenha a vogal O",
      "games": [
       "drawNumbers"
+     ]
+    },
+    {
+     "key": "1c534ef82dc580",
+     "text": "Muito bem! O cão já tem o seu osso!",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -37571,7 +37970,7 @@
    ]
   },
   "fr": {
-   "count": 1783,
+   "count": 1802,
    "phrases": [
     {
      "key": "00051b1d7aef33",
@@ -38010,6 +38409,13 @@
      "text": "Tu as gagné 94 points !",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "012e608b9ee46b",
+     "text": "Il te manque encore des étoiles !",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -40450,6 +40856,13 @@
      ]
     },
     {
+     "key": "0762c2c08e1c69",
+     "text": "Ramasse les étoiles et emmène la fusée jusqu'à la planète.",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "07678ba4cff50c",
      "text": "Quel nombre vient avant vingt et un ?",
      "games": [
@@ -40525,6 +40938,13 @@
      "text": "Trouve le crayon !",
      "games": [
       "schoolThings"
+     ]
+    },
+    {
+     "key": "07996efc7abf65",
+     "text": "Bravo ! L'abeille a trouvé sa fleur !",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -41083,6 +41503,13 @@
      ]
     },
     {
+     "key": "08fba471b4769a",
+     "text": "Emmène l'abeille jusqu'à la fleur.",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "0901b6a6a59394",
      "text": "Ici, le chat est à droite de la chaise. Essaie encore !",
      "games": [
@@ -41363,6 +41790,13 @@
      "text": "Ici, le chat est sous la chaise. Essaie encore !",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "09ce3ef134be79",
+     "text": "Emmène la fusée jusqu'à la planète.",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -42830,6 +43264,13 @@
      ]
     },
     {
+     "key": "0daec80149d514",
+     "text": "Emmène le chien jusqu'à l'os.",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "0db0583df80f31",
      "text": "Oui ! Le vélo, ce n'est pas un animal.",
      "games": [
@@ -42940,6 +43381,13 @@
      "text": "Tu as gagné 49 points !",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0dfee4f169c067",
+     "text": "Bravo ! La souris a son fromage !",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -43657,6 +44105,13 @@
      ]
     },
     {
+     "key": "0fb71b896c04e3",
+     "text": "Ramasse les étoiles et emmène l'abeille jusqu'à la fleur.",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "0fbc5d858d50b6",
      "text": "plage",
      "games": [
@@ -44144,6 +44599,13 @@
      "games": [
       "alphabet",
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "111060193dc8a2",
+     "text": "Bravo ! Le chien a son os !",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -44827,6 +45289,13 @@
      ]
     },
     {
+     "key": "127dfd2c98dae0",
+     "text": "Bravo ! Le lapin a sa carotte !",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "1280ef350ed383",
      "text": "Oui ! L'avion, ce n'est pas un fruit.",
      "games": [
@@ -44880,6 +45349,13 @@
      "text": "Quelle lettre vient après o ?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1294c7c6197d82",
+     "text": "Bravo ! La fusée est arrivée sur la planète !",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -45293,6 +45769,13 @@
      ]
     },
     {
+     "key": "137998195502aa",
+     "text": "Emmène la souris jusqu'au fromage.",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "13809e919ea090",
      "text": "Ça, c'est u.",
      "games": [
@@ -45695,6 +46178,13 @@
      ]
     },
     {
+     "key": "148744d8835be7",
+     "text": "Bravo ! Le pingouin a son poisson !",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "1488a30d138ef1",
      "text": "Qui fait croâ croâ ?",
      "games": [
@@ -45706,6 +46196,13 @@
      "text": "Un taxi",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "1493a993c0b3b6",
+     "text": "Ramasse les étoiles et emmène le lapin jusqu'à la carotte.",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -46109,6 +46606,13 @@
      "text": "ixe",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "15d127cba3b1f1",
+     "text": "Emmène le pingouin jusqu'au poisson.",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -46868,6 +47372,13 @@
      ]
     },
     {
+     "key": "17a8d46e45925c",
+     "text": "Ramasse les étoiles et emmène la souris jusqu'au fromage.",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "17aa2bbf8e815c",
      "text": "Oui ! Trente-cinq !",
      "games": [
@@ -47303,6 +47814,13 @@
      ]
     },
     {
+     "key": "18aba41ddd107b",
+     "text": "Emmène le lapin jusqu'à la carotte.",
+     "games": [
+      "maze"
+     ]
+    },
+    {
      "key": "18ace07ab4b378",
      "text": "Oui ! La pastèque, ce n'est pas un jouet.",
      "games": [
@@ -47534,6 +48052,13 @@
      "text": "Trouve le chat à droite de la chaise.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "194a5e648dca55",
+     "text": "Ramasse les étoiles et emmène le chien jusqu'à l'os.",
+     "games": [
+      "maze"
      ]
     },
     {
@@ -48859,6 +49384,13 @@
      "text": "Trouve le ballon à côté du lit.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1cb3dc16022699",
+     "text": "Ramasse les étoiles et emmène le pingouin jusqu'au poisson.",
+     "games": [
+      "maze"
      ]
     },
     {

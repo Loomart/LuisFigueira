@@ -415,6 +415,10 @@
         "title": "Sudoku",
         "description": "Rellena la cuadrícula sin repetir dibujo ni número en una fila, columna o caja. ¡124 puzles, de 4×4 con frutas y coches a 9×9 de experto!"
       },
+      "maze": {
+        "title": "Laberintos",
+        "description": "Lleva al ratón al queso, al conejo a la zanahoria… 108 laberintos cuadrados, de panal y redondos, cada uno un poco más difícil."
+      },
       "clock": {
         "title": "¿Qué hora es?",
         "description": "Relojes de agujas y digitales: lee la hora, mueve las agujas y empareja relojes."
@@ -1655,6 +1659,72 @@
         "snail": "caracol",
         "caterpillar": "oruga",
         "ant": "hormiga"
+      }
+    },
+    "maze": {
+      "intro": "Elige quién juega y un tipo de laberinto. ¡Cada nivel es un poco más difícil!",
+      "themePick": "¿Quién juega?",
+      "shapePick": "Tipo de laberinto",
+      "shapes": {
+        "square": "Cuadrados",
+        "hex": "Panal",
+        "round": "Redondos"
+      },
+      "progress": "{{done}} de {{total}} laberintos superados",
+      "noSave": "Las cookies de preferencias están desactivadas: tu progreso se olvida al cerrar la página.",
+      "levels": "Niveles",
+      "level": "Nivel {{n}}",
+      "solved": "superado",
+      "withStars_one": "con {{count}} estrella",
+      "withStars_other": "con {{count}} estrellas",
+      "starsLeft_one": "Falta {{count}} estrella",
+      "starsLeft_other": "Faltan {{count}} estrellas",
+      "starsDone": "¡Ya tienes todas las estrellas!",
+      "needStars": "¡Aún te faltan estrellas!",
+      "boardLabel": "Laberinto. Usa las flechas del teclado para mover al personaje por los pasillos.",
+      "help": "Arrastra el dedo por los pasillos o usa las flechas del teclado. Si te equivocas de camino, vuelve atrás por donde has venido.",
+      "hint": "Pista",
+      "reset": "Empezar de nuevo",
+      "next": "Siguiente nivel",
+      "again": "Jugar otra vez",
+      "allDone": "¡Has llegado al último laberinto de este tipo! ¡Eres un gran explorador!",
+      "themes": {
+        "mouse": {
+          "name": "El ratón y el queso",
+          "goal": "Lleva al ratón hasta el queso.",
+          "goalStars": "Recoge las estrellas y lleva al ratón hasta el queso.",
+          "win": "¡Muy bien! ¡El ratón ya tiene su queso!"
+        },
+        "rabbit": {
+          "name": "El conejo y la zanahoria",
+          "goal": "Lleva al conejo hasta la zanahoria.",
+          "goalStars": "Recoge las estrellas y lleva al conejo hasta la zanahoria.",
+          "win": "¡Muy bien! ¡El conejo ya tiene su zanahoria!"
+        },
+        "bee": {
+          "name": "La abeja y la flor",
+          "goal": "Lleva a la abeja hasta la flor.",
+          "goalStars": "Recoge las estrellas y lleva a la abeja hasta la flor.",
+          "win": "¡Muy bien! ¡La abeja ha encontrado su flor!"
+        },
+        "penguin": {
+          "name": "El pingüino y el pez",
+          "goal": "Lleva al pingüino hasta el pez.",
+          "goalStars": "Recoge las estrellas y lleva al pingüino hasta el pez.",
+          "win": "¡Muy bien! ¡El pingüino ya tiene su pez!"
+        },
+        "rocket": {
+          "name": "El cohete y el planeta",
+          "goal": "Lleva el cohete hasta el planeta.",
+          "goalStars": "Recoge las estrellas y lleva el cohete hasta el planeta.",
+          "win": "¡Muy bien! ¡El cohete ha llegado al planeta!"
+        },
+        "dog": {
+          "name": "El perro y el hueso",
+          "goal": "Lleva al perro hasta el hueso.",
+          "goalStars": "Recoge las estrellas y lleva al perro hasta el hueso.",
+          "win": "¡Muy bien! ¡El perro ya tiene su hueso!"
+        }
       }
     },
     "player": {

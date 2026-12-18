@@ -15,6 +15,7 @@ export const RANKED_GAMES = [
   { id: 'trafficJam', kind: 'levels', max: 40 },
   { id: 'screwJam', kind: 'levels', max: 124 },
   { id: 'sudoku', kind: 'levels', max: 124 },
+  { id: 'maze', kind: 'levels', max: 108 },
 ];
 
 const sent = new Map(); // `${userId}:${gameId}` → best score already sent this session
