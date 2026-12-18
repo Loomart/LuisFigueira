@@ -410,6 +410,10 @@
       "sudoku": {
         "title": "Sudoku",
         "description": "Rellena la cuadrícula sin repetir dibujo ni número en una fila, columna o caja. ¡124 puzles, de 4×4 con frutas y coches a 9×9 de experto!"
+      },
+      "clock": {
+        "title": "¿Qué hora es?",
+        "description": "Relojes de agujas y digitales: lee la hora, mueve las agujas y empareja relojes."
       }
     },
     "ticTacToe": {
@@ -1710,6 +1714,52 @@
         "name": "Mayores",
         "help": "Puzles, aventuras y juegos arcade"
       }
+    },
+    "clock": {
+      "chooseLevel": "Elige un nivel",
+      "chooseMode": "Elige cómo jugar",
+      "levels": {
+        "oclock": "En punto",
+        "half": "Y media",
+        "quarter": "Y cuarto",
+        "five": "De 5 en 5"
+      },
+      "modes": {
+        "read": {
+          "title": "Lee el reloj",
+          "hint": "Mira las agujas y toca la hora."
+        },
+        "set": {
+          "title": "Pon la hora",
+          "hint": "Mueve las agujas hasta la hora del reloj digital."
+        },
+        "match": {
+          "title": "Busca el reloj",
+          "hint": "¿Qué reloj de agujas marca la hora digital?"
+        }
+      },
+      "prompt": {
+        "read": "¿Qué hora es?",
+        "set": "Pon el reloj en esta hora.",
+        "match": "¿Qué reloj marca esta hora?"
+      },
+      "correct": "¡Muy bien!",
+      "tryAgain": "¡Casi! Mira bien las agujas.",
+      "tryAgainSet": "Todavía no. La aguja corta marca la hora y la larga, los minutos.",
+      "wellDone": "¡Genial! Ya sabes leer la hora.",
+      "progress": "Pregunta {{round}} de {{total}}",
+      "playAgain": "Jugar de nuevo",
+      "menu": "Volver al menú",
+      "nextLevel": "Siguiente nivel",
+      "listen": "Escuchar otra vez",
+      "check": "Comprobar",
+      "analogLabel": "Reloj de agujas",
+      "hourHand": "Hora",
+      "minuteHand": "Minutos",
+      "hourMinus": "Aguja corta hacia atrás",
+      "hourPlus": "Aguja corta hacia delante",
+      "minuteMinus": "Aguja larga hacia atrás",
+      "minutePlus": "Aguja larga hacia delante"
     }
   },
   "projects": {
@@ -1927,6 +1977,11 @@
           "ladybugPenalty": "Puntos que se pierden al tocar una mariquita",
           "maxFlies": "Máximo de moscas a la vez",
           "startSpeed": "Velocidad inicial (luego acelera)"
+        },
+        "clock": {
+          "rounds": "Preguntas por partida",
+          "options": "Opciones de respuesta",
+          "minuteLabels": "Minutos alrededor del reloj (1 = sí, 0 = no)"
         }
       },
       "pick": "Elige un juego"

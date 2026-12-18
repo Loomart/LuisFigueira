@@ -410,6 +410,10 @@
       "sudoku": {
         "title": "Sudoku",
         "description": "Remplis la grille sans répéter de dessin ni de chiffre dans une ligne, une colonne ou un carré. 124 puzzles, du 4×4 aux fruits et voitures au 9×9 expert !"
+      },
+      "clock": {
+        "title": "Quelle heure est-il ?",
+        "description": "Horloges à aiguilles et numériques : lis l'heure, bouge les aiguilles et associe les horloges."
       }
     },
     "ticTacToe": {
@@ -1704,6 +1708,52 @@
         "name": "Grands",
         "help": "Casse-têtes, aventures et jeux d'arcade"
       }
+    },
+    "clock": {
+      "chooseLevel": "Choisis un niveau",
+      "chooseMode": "Choisis comment jouer",
+      "levels": {
+        "oclock": "Heures pile",
+        "half": "Et demie",
+        "quarter": "Et quart",
+        "five": "De 5 en 5"
+      },
+      "modes": {
+        "read": {
+          "title": "Lis l'horloge",
+          "hint": "Regarde les aiguilles et touche l'heure."
+        },
+        "set": {
+          "title": "Règle l'heure",
+          "hint": "Bouge les aiguilles jusqu'à l'heure de l'horloge numérique."
+        },
+        "match": {
+          "title": "Trouve l'horloge",
+          "hint": "Quelle horloge à aiguilles montre l'heure numérique ?"
+        }
+      },
+      "prompt": {
+        "read": "Quelle heure est-il ?",
+        "set": "Règle l'horloge à cette heure.",
+        "match": "Quelle horloge montre cette heure ?"
+      },
+      "correct": "Bravo !",
+      "tryAgain": "Presque ! Regarde bien les aiguilles.",
+      "tryAgainSet": "Pas encore. La petite aiguille montre l'heure et la grande, les minutes.",
+      "wellDone": "Super ! Tu sais lire l'heure.",
+      "progress": "Question {{round}} sur {{total}}",
+      "playAgain": "Rejouer",
+      "menu": "Retour au menu",
+      "nextLevel": "Niveau suivant",
+      "listen": "Écouter encore",
+      "check": "Vérifier",
+      "analogLabel": "Horloge à aiguilles",
+      "hourHand": "Heures",
+      "minuteHand": "Minutes",
+      "hourMinus": "Petite aiguille en arrière",
+      "hourPlus": "Petite aiguille en avant",
+      "minuteMinus": "Grande aiguille en arrière",
+      "minutePlus": "Grande aiguille en avant"
     }
   },
   "projects": {
@@ -1921,6 +1971,11 @@
           "ladybugPenalty": "Points perdus en touchant une coccinelle",
           "maxFlies": "Nombre maximum de mouches à la fois",
           "startSpeed": "Vitesse de départ (puis elle accélère)"
+        },
+        "clock": {
+          "rounds": "Questions par partie",
+          "options": "Options de réponse",
+          "minuteLabels": "Minutes autour de l'horloge (1 = oui, 0 = non)"
         }
       },
       "pick": "Choisissez un jeu"

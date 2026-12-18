@@ -23,6 +23,7 @@ import { COLORS } from '../../src/data/colors.js';
 import { GROUPS } from '../../src/data/oddOneOut.js';
 import { ITEMS, PLACES } from '../../src/data/positions.js';
 import { CATEGORIES as WHAT_IS_IT } from '../../src/data/whatIsIt.js';
+import { LEVELS as CLOCK_LEVELS, timesOf, sayTime } from '../../src/games/clock/time.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const OUT_JSON = path.join(ROOT, 'scripts/voice/phrases.json');
@@ -236,6 +237,12 @@ const GAMES = {
     // Todas las piezas de 0 a 9999 (se repiten mucho: quedan unas 120 distintas por idioma).
     range(0, MAX_SPELLED).forEach((n) => numberParts(n, lang).forEach((p) => say(p)));
   },
+  // Reloj: "¿Qué hora es?" y las frases con la hora, que se graban aparte ("Pon el reloj en esta hora." + "Son las tres y cuarto.").
+  clock: (t, say, lang) => {
+    ['prompt.read', 'prompt.set', 'prompt.match', 'correct', 'tryAgain', 'tryAgainSet', 'wellDone'].forEach((k) => say(t(`games.clock.${k}`)));
+    const all = timesOf(CLOCK_LEVELS[CLOCK_LEVELS.length - 1]); // el último nivel tiene todos los minutos
+    all.forEach((time) => say(sayTime(time, lang)));
+  },
   trafficJam: (t, say) => { say(t('games.trafficJam.goal')); say(t('games.trafficJam.wellDone')); },
   screwJam: (t, say) => { say(t('games.screwJam.goal')); say(t('games.screwJam.wellDone')); },
   sudoku: (t, say) => { say(t('games.sudoku.goal')); say(t('games.sudoku.wellDone')); },
@@ -295,6 +302,7 @@ const render = ({ byLang, perGame }) => {
   lines.push('');
   lines.push('- **Abecedario**, "Esa es la be. ¿Dónde está la a?": cada oración por separado (27 × 26 combinaciones → 54 audios).');
   lines.push('- **¿Igual o diferente?**, "¡Sí, son diferentes! Manzana roja y manzana verde.": "¡Sí, son diferentes!" + "Manzana roja" + "y manzana verde." (cada dibujo con cualquier otro).');
+  lines.push('- **¿Qué hora es?**, "Pon el reloj en esta hora. Son las tres y cuarto.": la pregunta y la hora por separado (144 horas, de 5 en 5 minutos).');
   lines.push(`- **Atrapa la mosca**, puntuación final: frase entera por oraciones hasta ${TAP_THE_FLY_WHOLE_MAX} puntos; por encima, "¡Has conseguido" + número en palabras por trozos ("trescientos" + "cincuenta y siete") + "puntos!".`);
   lines.push('');
   lines.push('## Audios por juego e idioma');

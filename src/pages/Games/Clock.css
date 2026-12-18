@@ -1,0 +1,190 @@
+/* "¿Qué hora es?": aguja corta / horas en azul, aguja larga / minutos en naranja. */
+.clk {
+  --clk-hour: #2563eb;
+  --clk-minute: #f97316;
+  --clk-face: #fffdf5;
+  --clk-rim: #4f46e5;
+  --clk-ink: #1f2937;
+  display: flex; flex-direction: column; align-items: center; gap: 1rem; text-align: center;
+}
+[data-theme="dark"] .clk {
+  --clk-hour: #60a5fa;
+  --clk-minute: #fb923c;
+  --clk-face: #1b2036;
+  --clk-rim: #8b9bff;
+  --clk-ink: #e8ebf5;
+}
+
+/* ---------- reloj de agujas */
+.clk-analog { display: block; width: 100%; height: auto; touch-action: none; user-select: none; }
+.clk-rim { fill: var(--clk-rim); }
+.clk-face { fill: var(--clk-face); }
+.clk-tick { stroke: var(--clk-ink); stroke-width: 1.2; opacity: 0.45; }
+.clk-tick-big { stroke-width: 3; opacity: 0.85; }
+.clk-num { fill: var(--clk-ink); font: 700 22px var(--font-sans); text-anchor: middle; }
+.clk-min-label { fill: var(--clk-minute); font: 700 12px var(--font-sans); text-anchor: middle; }
+.clk-hand-hour { stroke: var(--clk-hour); }
+.clk-hand-minute { stroke: var(--clk-minute); }
+.clk-hand { transition: all 0.25s ease; }
+.clk-pin { fill: var(--clk-ink); }
+.clk-ghost { opacity: 0.28; }
+.clk-ghost line { stroke-dasharray: 6 5; }
+.clk-analog-live { cursor: grab; }
+.clk-analog-live:active { cursor: grabbing; }
+.clk-analog-big { width: min(17rem, 72vw); }
+.clk-analog-mini { width: 3.4rem; }
+
+/* ---------- reloj digital: pantalla oscura en los dos temas, como uno de verdad */
+.clk-digital {
+  display: inline-flex; align-items: baseline;
+  padding: 0.2em 0.45em;
+  font: 700 2rem/1 var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  background: #111827;
+  border: 3px solid #374151;
+  border-radius: 12px;
+  box-shadow: inset 0 0 12px rgba(0, 0, 0, 0.6);
+}
+.clk-digital-h { color: #60a5fa; }
+.clk-digital-colon { color: #e5e7eb; animation: clk-blink 2s steps(1) infinite; }
+.clk-digital-m { color: #fb923c; }
+.clk-digital-big { font-size: 3.4rem; }
+.clk-digital-mini { font-size: 1rem; border-width: 2px; border-radius: 6px; }
+
+/* ---------- menú */
+.clk-heading { margin: 0.25rem 0 0; font-size: 1.05rem; color: var(--text-muted); font-weight: 600; }
+.clk-levels { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.6rem; width: 100%; max-width: 34rem; }
+.clk-level {
+  display: flex; flex-direction: column; align-items: center; gap: 0.35rem;
+  padding: 0.6rem 0.3rem;
+  font: inherit; font-size: 0.9rem; font-weight: 600; color: var(--text-color);
+  background: var(--card-bg);
+  border: 3px solid var(--border-color);
+  border-radius: 16px;
+  cursor: pointer;
+}
+.clk-level:hover, .clk-level:focus-visible { border-color: var(--primary-color); }
+.clk-level-on { border-color: var(--primary-color); background: var(--badge-bg); box-shadow: 0 0 0 3px var(--glow); }
+.clk-modes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.75rem; width: 100%; max-width: 34rem; }
+.clk-mode {
+  display: flex; flex-direction: column; align-items: center; gap: 0.35rem;
+  padding: 0.9rem 0.5rem;
+  font: inherit; color: var(--text-color);
+  background: var(--card-bg);
+  border: 3px solid var(--border-color);
+  border-radius: 18px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px var(--shadow-color);
+}
+.clk-mode:hover, .clk-mode:focus-visible { border-color: var(--primary-color); transform: translateY(-2px); }
+.clk-mode strong { font-size: 1.05rem; }
+.clk-mode small { color: var(--text-muted); font-size: 0.8rem; line-height: 1.3; }
+.clk-mode-art { display: flex; align-items: center; gap: 0.3rem; font-size: 1.5rem; min-height: 3.4rem; }
+
+/* ---------- partida */
+.clk-top { display: flex; align-items: center; gap: 0.75rem; width: 100%; justify-content: center; position: relative; }
+.clk-back {
+  position: absolute; left: 0;
+  width: 2.6rem; height: 2.6rem; font-size: 1.3rem;
+  border-radius: 50%;
+  background: var(--card-bg); border: 2px solid var(--border-color);
+  cursor: pointer;
+}
+.clk-back:hover, .clk-back:focus-visible { border-color: var(--primary-color); }
+.clk-stars { display: flex; gap: 0.3rem; font-size: 1.4rem; flex-wrap: wrap; justify-content: center; padding: 0 3rem; }
+.clk-stars span { filter: grayscale(1); opacity: 0.35; transition: all 0.3s ease; }
+.clk-stars span.on { filter: none; opacity: 1; transform: scale(1.15); }
+
+.clk-question {
+  padding: 0; background: none; border: none; border-radius: 50%; cursor: pointer;
+  filter: drop-shadow(0 6px 12px var(--shadow-color));
+}
+.clk-question:focus-visible { outline: 3px solid var(--primary-color); outline-offset: 4px; }
+.clk-target { display: flex; align-items: center; gap: 0.6rem; }
+.clk-listen {
+  width: 3rem; height: 3rem; font-size: 1.4rem;
+  border-radius: 50%;
+  background: var(--card-bg); border: 2px solid var(--border-color);
+  cursor: pointer;
+}
+.clk-listen:hover, .clk-listen:focus-visible { border-color: var(--primary-color); }
+
+.clk-options { display: flex; gap: 0.75rem; justify-content: center; flex-wrap: wrap; max-width: 34rem; }
+.clk-option {
+  padding: 0.6rem;
+  font: inherit;
+  background: var(--card-bg);
+  border: 3px solid var(--border-color);
+  border-radius: 18px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px var(--shadow-color);
+}
+.clk-option:hover:not(:disabled), .clk-option:focus-visible { border-color: var(--primary-color); transform: scale(1.05); }
+.clk-option-analog { padding: 0.4rem; }
+.clk-option-analog .clk-analog { width: min(8.5rem, 38vw); }
+.clk-right, .clk-right-ring { border-color: #2ecc71; background: rgba(46, 204, 113, 0.22); transform: scale(1.08); }
+.clk-right-ring { border-radius: 50%; box-shadow: 0 0 0 6px rgba(46, 204, 113, 0.55); }
+.clk-faded { opacity: 0.25; cursor: default; }
+.clk-shake { animation: clk-shake 0.4s; }
+.clk-pop { animation: clk-pop 0.5s ease-out; }
+
+.clk-setter { border-radius: 50%; filter: drop-shadow(0 6px 12px var(--shadow-color)); transition: box-shadow 0.3s; }
+.clk-controls { display: flex; gap: 0.75rem; flex-wrap: wrap; justify-content: center; }
+.clk-control {
+  display: flex; align-items: center; gap: 0.4rem;
+  padding: 0.3rem;
+  border-radius: 999px;
+  border: 3px solid var(--hand);
+  background: var(--card-bg);
+}
+.clk-control-hour { --hand: var(--clk-hour); }
+.clk-control-minute { --hand: var(--clk-minute); }
+.clk-control span { font-size: 0.85rem; font-weight: 700; color: var(--text-color); }
+.clk-control button {
+  width: 2.6rem; height: 2.6rem;
+  font: 700 1.5rem/1 var(--font-sans); color: #fff;
+  background: var(--hand);
+  border: none; border-radius: 50%;
+  cursor: pointer;
+}
+.clk-control button:disabled { opacity: 0.3; cursor: default; }
+.clk-check {
+  padding: 0.7rem 1.6rem;
+  font: inherit; font-size: 1.15rem; font-weight: 700; color: #fff;
+  background: #16a34a;
+  border: none; border-radius: 999px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px var(--shadow-color);
+}
+.clk-check:hover:not(:disabled), .clk-check:focus-visible { filter: brightness(1.1); }
+.clk-check:disabled { opacity: 0.5; cursor: default; }
+
+.clk-celebrate { font-size: 2.6rem; height: 3rem; line-height: 3rem; }
+.clk-trophy { font-size: 6rem; }
+.clk-end-buttons { display: flex; gap: 1rem; }
+.clk-round-btn {
+  width: 4rem; height: 4rem; font-size: 2rem;
+  border-radius: 50%;
+  background: var(--card-bg);
+  border: 2px solid var(--border-color);
+  cursor: pointer;
+}
+.clk-round-btn:hover, .clk-round-btn:focus-visible { border-color: var(--primary-color); }
+.clk-next { border-color: #2ecc71; }
+
+@keyframes clk-shake { 25% { transform: translateX(-8px); } 75% { transform: translateX(8px); } }
+@keyframes clk-pop { 50% { transform: scale(1.08); } }
+@keyframes clk-blink { 50% { opacity: 0.25; } }
+
+@media (max-width: 520px) {
+  .clk-levels { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .clk-modes { grid-template-columns: 1fr; }
+  .clk-mode { flex-direction: row; text-align: left; flex-wrap: wrap; }
+  .clk-mode strong { flex: 1; }
+  .clk-mode small { flex-basis: 100%; }
+  .clk-digital-big { font-size: 2.6rem; }
+  .clk-option .clk-digital { font-size: 1.6rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .clk-shake, .clk-pop, .clk-hand, .clk-digital-colon { animation: none; transition: none; }
+}

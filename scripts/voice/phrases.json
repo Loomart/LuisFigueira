@@ -3,7 +3,7 @@
  "keyFormula": "voiceKey(texto) de src/lib/voice/key.js",
  "languages": {
   "es": {
-   "count": 1532,
+   "count": 1682,
    "phrases": [
     {
      "key": "0000cc4a60183b",
@@ -239,6 +239,13 @@
      ]
     },
     {
+     "key": "00c8da349e48eb",
+     "text": "Son las once menos veinte.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "00cb1886d0cc82",
      "text": "y un pollito.",
      "games": [
@@ -274,6 +281,13 @@
      ]
     },
     {
+     "key": "00e273004018f4",
+     "text": "Son las seis menos diez.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "00e3019b0d75f3",
      "text": "y unas cerezas: son diferentes.",
      "games": [
@@ -292,6 +306,20 @@
      "text": "¡Sí! La vaca no es un juguete.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "00ee344dfae585",
+     "text": "Son las doce y cuarto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "00eec71fd0c66b",
+     "text": "Son las nueve y diez.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -437,10 +465,24 @@
      ]
     },
     {
+     "key": "0148d3e9fc1994",
+     "text": "Son las cuatro y veinte.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "014b62802b3fff",
      "text": "O de oveja",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "014ca65f739653",
+     "text": "Son las nueve en punto.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -456,6 +498,13 @@
      "games": [
       "alphabet",
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "015af89cf4101b",
+     "text": "Son las dos y veinticinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -501,10 +550,24 @@
      ]
     },
     {
+     "key": "016b0bf8e82d14",
+     "text": "Son las seis menos veinte.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "01818888c56838",
      "text": "Aquí el gato está encima de una caja. ¡Inténtalo otra vez!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0185f32e81da3a",
+     "text": "Son las nueve menos veinticinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -558,6 +621,13 @@
      ]
     },
     {
+     "key": "01b604c6a0c5b4",
+     "text": "Son las cinco y cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "01c3b182926e85",
      "text": "¡Sí! El pollito hace pío pío.",
      "games": [
@@ -593,6 +663,13 @@
      ]
     },
     {
+     "key": "01d19b65ecfa96",
+     "text": "Son las doce y veinte.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "01d3a2a7d7f415",
      "text": "¿Dónde está el número veinticinco?",
      "games": [
@@ -620,6 +697,13 @@
      "text": "sesenta y siete",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "01e3bff5494805",
+     "text": "¿Qué hora es?",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -695,6 +779,13 @@
      ]
     },
     {
+     "key": "0212f4efcc564b",
+     "text": "Son las seis menos veinticinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0214abbe4a2b2d",
      "text": "¡Has conseguido 92 puntos!",
      "games": [
@@ -720,6 +811,13 @@
      "text": "Busca el gato encima de la silla.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "021d30be9158b1",
+     "text": "Son las once y media.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -752,10 +850,24 @@
      ]
     },
     {
+     "key": "023d5a6bd8fed7",
+     "text": "Son las dos y media.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "02473b728eabe5",
      "text": "Busca el gato a la izquierda de la silla.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0247df706b6f84",
+     "text": "Son las dos en punto.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -942,6 +1054,13 @@
      ]
     },
     {
+     "key": "02df4a9f43c921",
+     "text": "Son las doce y media.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "02e1962c4b96e8",
      "text": "¡Sí, es blanco, como el muñeco de nieve!",
      "games": [
@@ -1013,6 +1132,13 @@
      ]
     },
     {
+     "key": "02fb405072c6e3",
+     "text": "Son las diez y veinticinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "03007aa90b5b38",
      "text": "sesenta y ocho",
      "games": [
@@ -1073,6 +1199,13 @@
      "text": "setenta y ocho",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "033a758066bbda",
+     "text": "Son las doce menos diez.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -1237,6 +1370,13 @@
      ]
     },
     {
+     "key": "03b018ee227d70",
+     "text": "Son las dos menos diez.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "03c697fa148f44",
      "text": "¿Dónde está la ye?",
      "games": [
@@ -1358,6 +1498,13 @@
      ]
     },
     {
+     "key": "041cbc461a2083",
+     "text": "Son las nueve menos cuarto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "041f7206642043",
      "text": "¿Qué número va antes del cuarenta y ocho?",
      "games": [
@@ -1470,12 +1617,33 @@
      ]
     },
     {
+     "key": "04861a6b30433f",
+     "text": "Es la una y cuarto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "04869e3b784aa1",
+     "text": "Son las nueve y veinte.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "048865e40107a5",
      "text": "cuatro",
      "games": [
       "lettersNumbers",
       "numbers",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0489bbec763d07",
+     "text": "Son las cinco y veinte.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -1614,6 +1782,13 @@
      ]
     },
     {
+     "key": "04ccbe9bc565c1",
+     "text": "Son las cinco menos cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "04ceeda014948b",
      "text": "¡Has conseguido 90 puntos!",
      "games": [
@@ -1668,6 +1843,13 @@
      "text": "¿Cuál es: Preparar la cena?",
      "games": [
       "chores"
+     ]
+    },
+    {
+     "key": "050be94705ead0",
+     "text": "Son las ocho menos veinte.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -1934,6 +2116,20 @@
      ]
     },
     {
+     "key": "059aac39989d12",
+     "text": "Son las ocho en punto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "059f93c353f465",
+     "text": "Son las seis y diez.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "05a12062d30073",
      "text": "y un oso.",
      "games": [
@@ -2118,6 +2314,20 @@
      ]
     },
     {
+     "key": "0616a17a047a30",
+     "text": "Son las dos y veinte.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "061a647d1ec42a",
+     "text": "Son las cinco en punto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "061f1050f072b5",
      "text": "Busca el osito a la derecha de la silla.",
      "games": [
@@ -2157,6 +2367,13 @@
      "text": "¡Sí, es morado, como la berenjena!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "063acf0b8c9e8a",
+     "text": "Son las siete menos cuarto.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -2217,6 +2434,13 @@
      ]
     },
     {
+     "key": "0664a0ef77f7a4",
+     "text": "Son las dos y cuarto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "066fc842ef3260",
      "text": "¡Sí! El gato está entre las cajas.",
      "games": [
@@ -2245,10 +2469,31 @@
      ]
     },
     {
+     "key": "067e3fb44713be",
+     "text": "Son las cuatro menos cuarto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "06860c56a8a290",
+     "text": "Son las cuatro y media.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "06870f0fc07ecd",
      "text": "¿Qué letra va antes de la ka?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "06872f574f91a2",
+     "text": "Son las ocho menos veinticinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -2351,6 +2596,13 @@
      ]
     },
     {
+     "key": "06c4c7a396e343",
+     "text": "Son las seis menos cuarto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "06cbd1e7884c06",
      "text": "¡Sí! Veinticinco.",
      "games": [
@@ -2372,6 +2624,13 @@
      ]
     },
     {
+     "key": "06e21e1b39824c",
+     "text": "Pon el reloj en esta hora.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "06fd08d3c03ce2",
      "text": "setecientos",
      "games": [
@@ -2390,6 +2649,13 @@
      "text": "¡Has conseguido 59 puntos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "070922e92ac105",
+     "text": "Son las ocho y diez.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -2506,6 +2772,13 @@
      ]
     },
     {
+     "key": "0741d9efacd950",
+     "text": "Son las tres en punto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "07423153a9d7d6",
      "text": "Aquí el osito está encima de la mesa. ¡Inténtalo otra vez!",
      "games": [
@@ -2548,6 +2821,13 @@
      ]
     },
     {
+     "key": "07588d28ae85eb",
+     "text": "Son las siete y veinticinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "075b2789ae1ab0",
      "text": "Una rosa",
      "games": [
@@ -2587,6 +2867,13 @@
      "text": "¿Qué letra va después de la ge?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0775eedd685e9f",
+     "text": "Son las cinco menos diez.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -2861,6 +3148,13 @@
      ]
     },
     {
+     "key": "086c58604e056d",
+     "text": "Son las doce y veinticinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0877f07529c78f",
      "text": "¡Sí! El puzle no es un vehículo.",
      "games": [
@@ -3117,6 +3411,13 @@
      ]
     },
     {
+     "key": "0910797249e71a",
+     "text": "Es la una menos cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0912c1e55e3997",
      "text": "Busca el osito encima de una caja.",
      "games": [
@@ -3323,6 +3624,13 @@
      ]
     },
     {
+     "key": "09b5c731732910",
+     "text": "Son las ocho menos cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "09b622a1cf1add",
      "text": "La naranja es una fruta. ¡Inténtalo otra vez!",
      "games": [
@@ -3359,10 +3667,24 @@
      ]
     },
     {
+     "key": "09c85c6cace158",
+     "text": "Son las once y diez.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "09c95e0ba0a9f1",
      "text": "¿Qué letra va después de la ene?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "09cf2508ecd668",
+     "text": "Es la una en punto.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -3380,6 +3702,13 @@
       "numbers",
       "shapeSorter",
       "vowels"
+     ]
+    },
+    {
+     "key": "09d7971e5e1a8b",
+     "text": "Son las once y veinticinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -3554,6 +3883,13 @@
      ]
     },
     {
+     "key": "0a6b2f2572be67",
+     "text": "Son las once menos diez.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0a72a69b4c22b9",
      "text": "¡Has conseguido 58 puntos!",
      "games": [
@@ -3596,6 +3932,13 @@
      ]
     },
     {
+     "key": "0a87fb6998e84a",
+     "text": "Son las diez menos veinticinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0a8a63389ce67c",
      "text": "¿Qué número va antes del seis?",
      "games": [
@@ -3629,6 +3972,13 @@
      "text": "¿Qué número va antes del treinta y siete?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0aa9b7cb99a296",
+     "text": "Son las diez y veinte.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -3819,6 +4169,13 @@
      ]
     },
     {
+     "key": "0b280f26bcb4ef",
+     "text": "Es la una menos diez.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0b2a0813ad1690",
      "text": "veinticuatro",
      "games": [
@@ -3958,6 +4315,7 @@
      "text": "¡Muy bien!",
      "games": [
       "animalSounds",
+      "clock",
       "colors",
       "numbers",
       "oddOneOut",
@@ -4069,6 +4427,13 @@
      ]
     },
     {
+     "key": "0bddbb708f7100",
+     "text": "Todavía no. La aguja corta marca la hora y la larga, los minutos.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0be13396d8256d",
      "text": "Busca el perro encima de la caja.",
      "games": [
@@ -4139,6 +4504,13 @@
      ]
     },
     {
+     "key": "0c25fe86ca512b",
+     "text": "Es la una menos veinticinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0c2a4f656f7e9e",
      "text": "El calcetín es ropa. ¡Inténtalo otra vez!",
      "games": [
@@ -4181,10 +4553,24 @@
      ]
     },
     {
+     "key": "0c4626d9956028",
+     "text": "Son las diez y diez.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0c57b41e190891",
      "text": "¡Has conseguido 67 puntos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0c583c635bb0de",
+     "text": "Son las diez menos veinte.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -4225,6 +4611,13 @@
      ]
     },
     {
+     "key": "0c87f33325b84c",
+     "text": "Son las cuatro y diez.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0c8d2bb2231b38",
      "text": "Busca el perro a la derecha de la silla.",
      "games": [
@@ -4257,6 +4650,13 @@
      "text": "¿Qué letra va después de la o?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0ca87c08ff861a",
+     "text": "Son las ocho menos diez.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -4299,6 +4699,13 @@
      "text": "¡Sí! El perro no es ropa.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "0ccc1dbe15144a",
+     "text": "Son las cinco menos cuarto.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -4386,6 +4793,13 @@
      ]
     },
     {
+     "key": "0d239738ba16c6",
+     "text": "Son las ocho y veinte.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0d29381f496ddd",
      "text": "Dibuja la vocal A",
      "games": [
@@ -4404,6 +4818,13 @@
      "text": "¡Sí! El autobús no es una fruta.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "0d371531c1f29a",
+     "text": "Son las cinco y media.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -4566,6 +4987,13 @@
      ]
     },
     {
+     "key": "0db1b5747cefb2",
+     "text": "Son las ocho y cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0db49a76c56a24",
      "text": "sesenta y nueve",
      "games": [
@@ -4643,10 +5071,24 @@
      ]
     },
     {
+     "key": "0de65ba3d48670",
+     "text": "Son las siete y media.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0df17fb3075bdc",
      "text": "E! ¡Muy bien!",
      "games": [
       "drawNumbers"
+     ]
+    },
+    {
+     "key": "0df74b7ddab149",
+     "text": "Son las siete y diez.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -4884,6 +5326,20 @@
      ]
     },
     {
+     "key": "0e8f9925210c88",
+     "text": "Son las diez y cuarto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "0e903c8556085e",
+     "text": "Son las cuatro menos veinticinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0e922cbdec921b",
      "text": "¿Cuál es: Regar las plantas?",
      "games": [
@@ -5007,6 +5463,13 @@
      "text": "¡Sí! Veintiocho.",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0ef4705407d687",
+     "text": "Son las once menos veinticinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -5242,10 +5705,24 @@
      ]
     },
     {
+     "key": "0fa11daee5e30c",
+     "text": "Son las tres menos cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0fa535cd9dc63a",
      "text": "¿Qué letra va después de la cu?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0fa5b61c8c0c25",
+     "text": "Son las tres y veinte.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -5268,6 +5745,20 @@
      "text": "¡Busca el cuaderno!",
      "games": [
       "schoolThings"
+     ]
+    },
+    {
+     "key": "0faa0caaf834bd",
+     "text": "Son las tres menos veinticinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "0fab7cd026f0ef",
+     "text": "Es la una y cinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -5349,6 +5840,13 @@
      ]
     },
     {
+     "key": "0fdb24c54320f1",
+     "text": "Son las dos menos veinte.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0fe8f489684aba",
      "text": "Busca el osito cerca del árbol.",
      "games": [
@@ -5391,6 +5889,13 @@
      ]
     },
     {
+     "key": "0ffd4d5b549ea8",
+     "text": "Son las cinco menos veinte.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "10008c5760c59a",
      "text": "ochenta y ocho",
      "games": [
@@ -5420,6 +5925,13 @@
      ]
     },
     {
+     "key": "101bf0dec804dc",
+     "text": "Son las ocho y veinticinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "101d3f585b8e82",
      "text": "¿Qué número va antes del veintiséis?",
      "games": [
@@ -5445,6 +5957,13 @@
      "text": "Aquí el gato está dentro de la cesta. ¡Inténtalo otra vez!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "10276d59ad059e",
+     "text": "Son las siete y cinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -5616,6 +6135,20 @@
      ]
     },
     {
+     "key": "1093135be41bd8",
+     "text": "Son las once en punto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "1096f833cff39b",
+     "text": "Son las doce y diez.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "10a3203b30d8e4",
      "text": "¡Sí! El perro está delante de la caja.",
      "games": [
@@ -5680,6 +6213,13 @@
      ]
     },
     {
+     "key": "10da996abf5fda",
+     "text": "Son las cinco menos veinticinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "10dd192c5f94d2",
      "text": "Aquí el osito está a la derecha de la silla. ¡Inténtalo otra vez!",
      "games": [
@@ -5698,6 +6238,13 @@
      "text": "ochenta y nueve",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "10e4b7a1d00683",
+     "text": "Son las diez menos diez.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -5782,6 +6329,13 @@
      "text": "¡Sí! El gato está al lado de la mesa.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "11069e17874a93",
+     "text": "Son las seis en punto.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -6061,6 +6615,27 @@
      ]
     },
     {
+     "key": "1190bc91441884",
+     "text": "Son las dos y cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "119df87b4fc7fe",
+     "text": "Son las seis y veinte.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "119e02d513b0ac",
+     "text": "Son las siete y cuarto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "119f7588f5b45a",
      "text": "¡Sí! Dieciocho.",
      "games": [
@@ -6128,6 +6703,13 @@
      "text": "¡Sí! Cuarenta y seis.",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "11d99eb44898f3",
+     "text": "Son las nueve menos cinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -6303,10 +6885,24 @@
      ]
     },
     {
+     "key": "1258484cddd21f",
+     "text": "Son las tres menos cuarto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "12587b1634ca92",
      "text": "¿Con qué letra empieza ancla?",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "12622eabb1880f",
+     "text": "Son las nueve menos veinte.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -6516,10 +7112,24 @@
      ]
     },
     {
+     "key": "12c48d35d1ed77",
+     "text": "Son las dos menos veinticinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "12cb7cab872be2",
      "text": "¡Sí! La camiseta no es un juguete.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "12d3152fa80bc9",
+     "text": "Son las tres menos diez.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -6555,6 +7165,13 @@
      "text": "¿Qué número va antes del veintisiete?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "12e8dc79680d76",
+     "text": "Son las once menos cinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -6598,6 +7215,13 @@
      "text": "I de iglesia",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "131dab5a147a60",
+     "text": "Son las diez y media.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -6665,6 +7289,13 @@
      ]
     },
     {
+     "key": "1344c3da5a9923",
+     "text": "Son las cuatro menos veinte.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "13476348dcedf8",
      "text": "U! ¡Muy bien!",
      "games": [
@@ -6697,6 +7328,13 @@
      "text": "Busca el gato encima de una caja.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1352f2b5b549c0",
+     "text": "Son las cuatro y veinticinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -6743,6 +7381,13 @@
      ]
     },
     {
+     "key": "137f6218c50f70",
+     "text": "Son las cuatro y cuarto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "138b95126d0536",
      "text": "¿Quién hace beee?",
      "games": [
@@ -6782,6 +7427,13 @@
      "text": "¡Sí! La gorra no es un animal.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "13b3250972efcd",
+     "text": "Son las cinco y diez.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -6863,6 +7515,13 @@
      ]
     },
     {
+     "key": "13ec25ba2ff2d2",
+     "text": "Son las ocho y media.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "13f3312f5d908c",
      "text": "La pera es una fruta. ¡Inténtalo otra vez!",
      "games": [
@@ -6941,6 +7600,13 @@
      ]
     },
     {
+     "key": "143cd50e3e29e5",
+     "text": "Son las seis menos cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "143d3d82c09b55",
      "text": "¡Sí! E de elefante.",
      "games": [
@@ -6981,6 +7647,13 @@
      "text": "¡Regar las plantas! ¡Muy bien!",
      "games": [
       "chores"
+     ]
+    },
+    {
+     "key": "1454895a161290",
+     "text": "Son las dos menos cinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -7089,6 +7762,13 @@
      "text": "¡Sí! El osito de peluche no es un animal.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "1495fd95def71a",
+     "text": "Son las nueve y veinticinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -7204,6 +7884,13 @@
      ]
     },
     {
+     "key": "14fda6b82826a3",
+     "text": "Son las ocho menos cuarto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "14feb780a2dbb4",
      "text": "¡Sí, es amarillo, como el limón!",
      "games": [
@@ -7267,10 +7954,24 @@
      ]
     },
     {
+     "key": "15222dfbdcd2d6",
+     "text": "Son las siete menos cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1525e238bb0b20",
      "text": "setenta y dos",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "152a6c5fc0a7a7",
+     "text": "Son las doce menos veinte.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -7353,6 +8054,13 @@
      ]
     },
     {
+     "key": "155f722f90f2ac",
+     "text": "Son las nueve y media.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "15604dc8bf63a4",
      "text": "¡Sí! Quince.",
      "games": [
@@ -7378,6 +8086,13 @@
      "text": "A de avión",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "156c32ea8d3dd7",
+     "text": "Son las diez menos cinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -7451,6 +8166,13 @@
      ]
     },
     {
+     "key": "159091398e2814",
+     "text": "Son las siete menos veinte.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1598302a7219c9",
      "text": "óvalo",
      "games": [
@@ -7462,6 +8184,13 @@
      "text": "pe",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "15b431aa98c8b1",
+     "text": "Son las nueve y cinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -7519,6 +8248,13 @@
      "games": [
       "alphabet",
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "15e457a151eae0",
+     "text": "Es la una menos veinte.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -7992,10 +8728,24 @@
      ]
     },
     {
+     "key": "16ffb911393ab4",
+     "text": "Son las cuatro y cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "17115820dd43af",
      "text": "¡Octógono!",
      "games": [
       "shapeSorter"
+     ]
+    },
+    {
+     "key": "1712a2c3bad46d",
+     "text": "Son las doce en punto.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -8125,6 +8875,13 @@
      ]
     },
     {
+     "key": "176dd1fcbff380",
+     "text": "Son las once y veinte.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "176dfe32d3e7e5",
      "text": "y un tigre.",
      "games": [
@@ -8136,6 +8893,13 @@
      "text": "Aquí el balón está encima de la caja. ¡Inténtalo otra vez!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1777e786768715",
+     "text": "Son las diez menos cuarto.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -8158,6 +8922,13 @@
      "text": "¡Muy bien! ¡El coche rojo ha salido!",
      "games": [
       "trafficJam"
+     ]
+    },
+    {
+     "key": "178abdbcfe9d77",
+     "text": "Son las diez en punto.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -8268,6 +9039,13 @@
      ]
     },
     {
+     "key": "17ec0696ffb70f",
+     "text": "Son las tres y veinticinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "17f0058701b858",
      "text": "y un gato.",
      "games": [
@@ -8317,6 +9095,13 @@
      ]
     },
     {
+     "key": "18238b40542ed3",
+     "text": "Son las tres y diez.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1824d657493487",
      "text": "amarillo",
      "games": [
@@ -8328,6 +9113,13 @@
      "text": "Dibuja el número tres",
      "games": [
       "drawNumbers"
+     ]
+    },
+    {
+     "key": "182aeb6f64035f",
+     "text": "Son las tres y cinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -8444,6 +9236,13 @@
      ]
     },
     {
+     "key": "1883d3df1aa9fa",
+     "text": "Son las seis y cuarto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "188488350f2b18",
      "text": "Una gallina",
      "games": [
@@ -8514,6 +9313,13 @@
      ]
     },
     {
+     "key": "18e0661f0ebf11",
+     "text": "Son las siete menos veinticinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "18e57598574867",
      "text": "¡Sí! Once.",
      "games": [
@@ -8528,10 +9334,24 @@
      ]
     },
     {
+     "key": "18e89e7fc9a637",
+     "text": "Son las cuatro en punto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "18ec2daafca3f6",
      "text": "¡Sí, es rojo, como el camión de bomberos!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "18f03a3d91a0b5",
+     "text": "Son las cuatro menos diez.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -8648,6 +9468,13 @@
      ]
     },
     {
+     "key": "19404ed9b3924e",
+     "text": "Son las seis y media.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "19426abc25c73d",
      "text": "ochenta y cuatro",
      "games": [
@@ -8732,6 +9559,13 @@
      ]
     },
     {
+     "key": "1969b91f39f793",
+     "text": "Son las doce menos veinticinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "196af92fc2761f",
      "text": "¡Casi! Prueba otra vez.",
      "games": [
@@ -8757,6 +9591,13 @@
      "text": "El gato es un animal. ¡Inténtalo otra vez!",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "198711970f61b3",
+     "text": "Es la una y diez.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -8799,6 +9640,20 @@
      "text": "¡Sí! El balón está lejos del árbol.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "19a72999231ca0",
+     "text": "Son las once y cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "19aeedf765f80f",
+     "text": "Son las once menos cuarto.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -8958,6 +9813,13 @@
      ]
     },
     {
+     "key": "1a259d28196be2",
+     "text": "Son las tres menos veinte.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1a2dc7a344922d",
      "text": "¡Sacar la basura! ¡Muy bien!",
      "games": [
@@ -9000,6 +9862,13 @@
      ]
     },
     {
+     "key": "1a5decb6dfa038",
+     "text": "Son las siete y veinte.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1a6434f0b4851e",
      "text": "Busca el osito debajo de la mesa.",
      "games": [
@@ -9021,6 +9890,13 @@
      ]
     },
     {
+     "key": "1a7101d868866e",
+     "text": "Son las cinco y veinticinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1a715b527b0997",
      "text": "¡Sí! La manzana no es un vehículo.",
      "games": [
@@ -9035,10 +9911,24 @@
      ]
     },
     {
+     "key": "1a74e002729db2",
+     "text": "Son las seis y cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1a77011a664f2a",
      "text": "¡Sí! Cuarenta.",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1a77cd6708697d",
+     "text": "Es la una y veinte.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -9102,6 +9992,13 @@
      "text": "uve doble",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1abe24abc9c633",
+     "text": "Son las nueve y cuarto.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -9177,6 +10074,13 @@
      ]
     },
     {
+     "key": "1afe459e96d9ea",
+     "text": "Son las siete menos diez.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1b030b1c4717c6",
      "text": "Busca el gato delante de la cesta.",
      "games": [
@@ -9210,6 +10114,13 @@
      "games": [
       "drawNumbers",
       "numbers"
+     ]
+    },
+    {
+     "key": "1b1d22ddd8527a",
+     "text": "Son las diez y cinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -9284,6 +10195,13 @@
       "lettersNumbers",
       "numbers",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1b55feffc8071e",
+     "text": "¿Qué reloj marca esta hora?",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -9460,6 +10378,13 @@
      "text": "¿Dónde está el número trece?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1bba687367f3b6",
+     "text": "Son las tres y cuarto.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -9640,6 +10565,13 @@
      ]
     },
     {
+     "key": "1c2bb7abf20949",
+     "text": "Son las once y cuarto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1c2f4640bd6ff4",
      "text": "Busca el osito encima de la cama.",
      "games": [
@@ -9675,6 +10607,13 @@
      ]
     },
     {
+     "key": "1c3cb37a9129c0",
+     "text": "Son las tres y media.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1c404e8f6aade7",
      "text": "Has tocado el libro. ¡Inténtalo otra vez!",
      "games": [
@@ -9686,6 +10625,13 @@
      "text": "y un coche.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "1c456863c7d8a6",
+     "text": "¡Casi! Mira bien las agujas.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -9728,6 +10674,13 @@
      "text": "¿Dónde está el número treinta y uno?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1c6723ab81c99c",
+     "text": "Son las nueve menos diez.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -9789,6 +10742,13 @@
      ]
     },
     {
+     "key": "1ca79be66c8e23",
+     "text": "Son las doce menos cuarto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1ca8e2de01c995",
      "text": "¡Sí! El calcetín no es una fruta.",
      "games": [
@@ -9821,6 +10781,13 @@
      "text": "¡Sí! El globo no es un animal.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "1cd7f794563737",
+     "text": "Son las siete en punto.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -9887,6 +10854,13 @@
      ]
     },
     {
+     "key": "1d036d1c63cf30",
+     "text": "Es la una menos cuarto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1d08fc748942c5",
      "text": "¡Sí, es marrón, como el chocolate!",
      "games": [
@@ -9939,10 +10913,24 @@
      ]
     },
     {
+     "key": "1d1de50a4a3292",
+     "text": "¡Genial! Ya sabes leer la hora.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1d218102b816d5",
      "text": "Busca el balón encima de la caja.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1d38fcbad2489d",
+     "text": "Es la una y media.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -10061,6 +11049,13 @@
      ]
     },
     {
+     "key": "1d7379e2a6ec02",
+     "text": "Son las dos y diez.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1d75dcfb8330ef",
      "text": "¡Sí! El perro está detrás de la caja.",
      "games": [
@@ -10128,6 +11123,13 @@
      "text": "¡Busca el ábaco!",
      "games": [
       "schoolThings"
+     ]
+    },
+    {
+     "key": "1da49f8fcd1113",
+     "text": "Son las doce y cinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -10475,6 +11477,13 @@
      ]
     },
     {
+     "key": "1ea91acaa1c485",
+     "text": "Son las cinco y cuarto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1eb0fa11ff8a69",
      "text": "¡Busca algo rojo!",
      "games": [
@@ -10581,6 +11590,13 @@
      ]
     },
     {
+     "key": "1eef33ff9a4c18",
+     "text": "Son las cuatro menos cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1ef16384cd1e99",
      "text": "¿Qué letra va antes de la e?",
      "games": [
@@ -10606,6 +11622,13 @@
      "text": "¿Qué número va después del veintinueve?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1efa07e4bd6943",
+     "text": "Es la una y veinticinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -10648,6 +11671,13 @@
      "text": "¡Sí! Treinta y ocho.",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1f252fc6b2adc3",
+     "text": "Son las seis y veinticinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -10705,6 +11735,13 @@
      "text": "¿Qué letra va después de la ka?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1f616390449bde",
+     "text": "Son las ocho y cuarto.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -10834,6 +11871,13 @@
      ]
     },
     {
+     "key": "1feea4c94f7d0a",
+     "text": "Son las dos menos cuarto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1fef6fc6679950",
      "text": "¡Sí! La cometa no es una fruta.",
      "games": [
@@ -10855,6 +11899,13 @@
      ]
     },
     {
+     "key": "1ff255e596923d",
+     "text": "Son las doce menos cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1ff25d21a0c087",
      "text": "uno! ¡Muy bien!",
      "games": [
@@ -10872,7 +11923,7 @@
    ]
   },
   "en": {
-   "count": 1551,
+   "count": 1701,
    "phrases": [
     {
      "key": "0004df75dacdf5",
@@ -10981,6 +12032,13 @@
      ]
     },
     {
+     "key": "006919fb0ae4a2",
+     "text": "It's ten to seven.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "00751bf5753836",
      "text": "Here the dog is on the table. Try again!",
      "games": [
@@ -11020,6 +12078,13 @@
      "text": "Diamond",
      "games": [
       "shapeSorter"
+     ]
+    },
+    {
+     "key": "00a9aad7af1344",
+     "text": "It's twenty-five past six.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -11200,6 +12265,13 @@
      ]
     },
     {
+     "key": "014363f68e1b72",
+     "text": "It's five to three.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "014454221504a6",
      "text": "Which letter comes after see?",
      "games": [
@@ -11255,6 +12327,13 @@
      "games": [
       "polarGangstersAdventure",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "016fc5e269917d",
+     "text": "It's quarter to seven.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -11433,6 +12512,13 @@
      ]
     },
     {
+     "key": "01dafeeb8c2417",
+     "text": "It's ten past six.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "01df986ba86a0d",
      "text": "Yes, it's white, like the cloud!",
      "games": [
@@ -11517,6 +12603,13 @@
      ]
     },
     {
+     "key": "022b8fd21326ff",
+     "text": "It's two o'clock.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "02370d02f0775e",
      "text": "Which number comes before twenty-two?",
      "games": [
@@ -11538,6 +12631,20 @@
      ]
     },
     {
+     "key": "024eebbe4cbdfb",
+     "text": "It's seven o'clock.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "0253b9d5841722",
+     "text": "It's half past five.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "025675d825c648",
      "text": "A panda",
      "games": [
@@ -11549,6 +12656,13 @@
      "text": "Yes! Fifty!",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "025904d4163f9e",
+     "text": "It's half past one.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -11623,6 +12737,13 @@
      ]
     },
     {
+     "key": "02821eae49acc4",
+     "text": "It's quarter to one.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "02884f4a1b4489",
      "text": "twenty-six",
      "games": [
@@ -11659,6 +12780,13 @@
      ]
     },
     {
+     "key": "02a4d2cb6595ef",
+     "text": "It's twenty past eight.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "02af496b3b7bb4",
      "text": "You got 70 points!",
      "games": [
@@ -11677,6 +12805,20 @@
      "text": "sixty-six",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "02bf6406cddb0f",
+     "text": "It's ten past five.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "02c5077d698c68",
+     "text": "It's three o'clock.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -11786,6 +12928,13 @@
      ]
     },
     {
+     "key": "0311549479f0d5",
+     "text": "Great! Now you can tell the time.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "03135075900575",
      "text": "Yes! The cat is on the box.",
      "games": [
@@ -11850,6 +12999,13 @@
      ]
     },
     {
+     "key": "0338f338f8bf81",
+     "text": "It's twenty to nine.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "033f994b162f54",
      "text": "Yes! Bee, like ball!",
      "games": [
@@ -11884,6 +13040,13 @@
      "text": "Here the teddy bear is out of the basket. Try again!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "034b219d951363",
+     "text": "It's twenty-five past four.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -12021,6 +13184,13 @@
      ]
     },
     {
+     "key": "03a8303eba7316",
+     "text": "It's twenty-five to three.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "03ab6b3b76f6be",
      "text": "fifty-two",
      "games": [
@@ -12106,6 +13276,20 @@
      ]
     },
     {
+     "key": "03e0438d662d62",
+     "text": "It's twenty-five past seven.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "03e1bdff4d2f6d",
+     "text": "It's five past ten.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "03e6efc156bc8c",
      "text": "You got 77 points!",
      "games": [
@@ -12124,6 +13308,13 @@
      "text": "You got 32 points!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "03e842e53ccd8a",
+     "text": "It's twenty to four.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -12162,6 +13353,13 @@
      ]
     },
     {
+     "key": "041bb40c566200",
+     "text": "It's twenty to eleven.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "041c2334d15f9f",
      "text": "Here the ball is under the bed. Try again!",
      "games": [
@@ -12183,6 +13381,13 @@
      ]
     },
     {
+     "key": "042893ab662b7e",
+     "text": "It's five past nine.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0438b787159f62",
      "text": "What letter does insect start with?",
      "games": [
@@ -12201,6 +13406,13 @@
      "text": "Yes! The duck says quack quack!",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "043facb8fa6fa9",
+     "text": "It's half past four.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -12297,6 +13509,13 @@
      ]
     },
     {
+     "key": "047eb36f0ec68f",
+     "text": "It's ten past seven.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0481104a63b0bd",
      "text": "Yes! The watermelon is not a vehicle.",
      "games": [
@@ -12315,6 +13534,13 @@
      "text": "Yes! The teddy bear is in front of the basket.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "048d4f2983bd9d",
+     "text": "It's ten to five.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -12357,6 +13583,13 @@
      "text": "Yes! The apple is not an animal.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "04ac0432214aa3",
+     "text": "It's quarter to five.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -12473,6 +13706,13 @@
      ]
     },
     {
+     "key": "04ef3411eb3d65",
+     "text": "It's twelve o'clock.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "04f35e84d53c0f",
      "text": "Here the cat is under the tree. Try again!",
      "games": [
@@ -12526,6 +13766,13 @@
      "text": "and a chick: they're different.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "0519e38e6ea387",
+     "text": "It's five past seven.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -12651,6 +13898,13 @@
      ]
     },
     {
+     "key": "057697a74b505d",
+     "text": "It's ten to two.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "05774efe0f874c",
      "text": "Which number comes after thirty?",
      "games": [
@@ -12669,6 +13923,13 @@
      "text": "Yes! The ball is in front of the basket.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "058df0f7a373f2",
+     "text": "It's quarter past twelve.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -12707,6 +13968,13 @@
      ]
     },
     {
+     "key": "059de57eb2b456",
+     "text": "It's twenty past seven.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "059edbb34293b0",
      "text": "Draw the vowel U",
      "games": [
@@ -12732,6 +14000,7 @@
      "text": "Well done!",
      "games": [
       "animalSounds",
+      "clock",
       "colors",
       "numbers",
       "oddOneOut",
@@ -12836,6 +14105,13 @@
      ]
     },
     {
+     "key": "05efcf96c2ffe4",
+     "text": "It's ten to twelve.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "05f4c58a8e981e",
      "text": "Find the backpack!",
      "games": [
@@ -12855,6 +14131,13 @@
      "games": [
       "lettersNumbers",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "06009c0144efbc",
+     "text": "It's twenty-five to twelve.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -12883,6 +14166,13 @@
      "text": "A wolf",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "06066c2114d3b6",
+     "text": "It's five to ten.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -13145,6 +14435,13 @@
      ]
     },
     {
+     "key": "06dd35ddc4458c",
+     "text": "It's ten past eight.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "06dd88c0fe22d6",
      "text": "Here the ball is under the table. Try again!",
      "games": [
@@ -13212,6 +14509,13 @@
      "text": "A is for alligator",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "06fcfc9424e0fc",
+     "text": "It's quarter to four.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -13668,6 +14972,20 @@
      ]
     },
     {
+     "key": "0808ca94b28bf2",
+     "text": "It's half past six.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "080c71f433c0de",
+     "text": "It's twenty-five past three.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "080f07f4d719e7",
      "text": "Yes, it's white, like the egg!",
      "games": [
@@ -13735,6 +15053,13 @@
      "text": "You got 52 points!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0848e20e2228ab",
+     "text": "It's quarter past three.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -13857,6 +15182,13 @@
      ]
     },
     {
+     "key": "08d0b95e69c084",
+     "text": "It's ten past two.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "08d1853a16ec35",
      "text": "Which one is: Tidy the toys?",
      "games": [
@@ -13883,6 +15215,13 @@
      "text": "Yes! The bike is not an animal.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "08d7578f581af5",
+     "text": "It's quarter past five.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -14019,6 +15358,13 @@
      ]
     },
     {
+     "key": "09504dfd02a391",
+     "text": "It's twenty-five to four.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "09544617f22f02",
      "text": "Which letter comes after pee?",
      "games": [
@@ -14150,6 +15496,13 @@
      "text": "Find the cat next to the table.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "09a30122edd863",
+     "text": "It's ten to six.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -14310,6 +15663,13 @@
      ]
     },
     {
+     "key": "09f1b2e52b9e30",
+     "text": "It's five past eight.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0a0467cf094c31",
      "text": "and a hen.",
      "games": [
@@ -14407,6 +15767,13 @@
      "games": [
       "alphabet",
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0a48a5f216edd4",
+     "text": "It's twenty past four.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -14766,6 +16133,13 @@
      ]
     },
     {
+     "key": "0b59701701bb9e",
+     "text": "It's twenty to one.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0b5d594c60e14d",
      "text": "What color is it?",
      "games": [
@@ -14907,6 +16281,13 @@
      ]
     },
     {
+     "key": "0bb51d5c1f3985",
+     "text": "It's twenty-five to five.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0bb55e0c008eee",
      "text": "Yes! Cue, like queen!",
      "games": [
@@ -15030,6 +16411,13 @@
      ]
     },
     {
+     "key": "0c1243746ac182",
+     "text": "It's quarter past two.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0c137a8c274f8a",
      "text": "Which number comes before ten?",
      "games": [
@@ -15072,6 +16460,13 @@
      ]
     },
     {
+     "key": "0c34b4786997a9",
+     "text": "It's twenty to five.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0c37b66a636d37",
      "text": "sixty-one",
      "games": [
@@ -15097,6 +16492,13 @@
      "text": "Where is why?",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "0c4ee781891fbf",
+     "text": "It's quarter to eleven.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -15211,6 +16613,13 @@
      "text": "Square!",
      "games": [
       "shapeSorter"
+     ]
+    },
+    {
+     "key": "0ca63e4e59ef83",
+     "text": "It's ten to three.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -15336,6 +16745,13 @@
      ]
     },
     {
+     "key": "0cdcfd6627e8bb",
+     "text": "It's twenty past six.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0ce3f3580b401e",
      "text": "O! Well done!",
      "games": [
@@ -15425,6 +16841,20 @@
      "text": "Which one is: Mop the floor?",
      "games": [
       "chores"
+     ]
+    },
+    {
+     "key": "0d0e45c3306de1",
+     "text": "It's twenty-five to ten.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "0d0ebbae437ff6",
+     "text": "It's eleven o'clock.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -15540,6 +16970,13 @@
      ]
     },
     {
+     "key": "0d56e3cb8d645b",
+     "text": "It's half past eleven.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0d6161cabd338e",
      "text": "That's eye.",
      "games": [
@@ -15601,6 +17038,13 @@
      "text": "U! Well done!",
      "games": [
       "drawNumbers"
+     ]
+    },
+    {
+     "key": "0d9557b06eeef6",
+     "text": "It's twenty-five past two.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -15667,6 +17111,13 @@
      ]
     },
     {
+     "key": "0de5d82b1b96c8",
+     "text": "It's twenty-five to eleven.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0deb5369088b4b",
      "text": "Which letter comes before ex?",
      "games": [
@@ -15678,6 +17129,20 @@
      "text": "What letter does owl start with?",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "0df050ca297942",
+     "text": "It's nine o'clock.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "0df0cfc604e012",
+     "text": "It's twenty past two.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -15760,6 +17225,13 @@
      ]
     },
     {
+     "key": "0e2d9faee4ab1a",
+     "text": "It's ten past nine.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0e2f9932c757d3",
      "text": "forty-nine",
      "games": [
@@ -15796,6 +17268,13 @@
      ]
     },
     {
+     "key": "0e441d3e748dee",
+     "text": "Which clock shows this time?",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0e49f0cbb8fada",
      "text": "Yes! The dog is near the tree.",
      "games": [
@@ -15829,6 +17308,13 @@
      "games": [
       "alphabet",
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0e59386d0e685f",
+     "text": "It's twenty to three.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -15945,6 +17431,13 @@
      ]
     },
     {
+     "key": "0e98357c0b42fc",
+     "text": "It's quarter past ten.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0e9893fdacb2f1",
      "text": "Which letter comes before ee?",
      "games": [
@@ -16051,6 +17544,13 @@
      ]
     },
     {
+     "key": "0f0aa6f8a7728d",
+     "text": "It's ten past eleven.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0f0c28b5247f3a",
      "text": "cinema",
      "games": [
@@ -16107,6 +17607,13 @@
      ]
     },
     {
+     "key": "0f51d0d72ce1d7",
+     "text": "It's quarter past nine.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0f53c3e8d494a5",
      "text": "Here the cat is between the boxes. Try again!",
      "games": [
@@ -16156,6 +17663,13 @@
      ]
     },
     {
+     "key": "0f71312a7c2df8",
+     "text": "Set the clock to this time.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0f7b5c3401c952",
      "text": "Which number comes before thirty-two?",
      "games": [
@@ -16195,6 +17709,13 @@
      "text": "Cross! Well done!",
      "games": [
       "shapeSorter"
+     ]
+    },
+    {
+     "key": "0f9933619fbe50",
+     "text": "It's five to seven.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -16318,6 +17839,13 @@
      ]
     },
     {
+     "key": "1006b2f31a9074",
+     "text": "It's twenty-five past eleven.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "100ac003714936",
      "text": "Well done! The grid is complete!",
      "games": [
@@ -16375,10 +17903,24 @@
      ]
     },
     {
+     "key": "102e6789a4364a",
+     "text": "It's one o'clock.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1030bcd78ed489",
      "text": "Yes! The dog is on the chair.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1035ea59a3a609",
+     "text": "It's quarter to eight.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -16430,6 +17972,13 @@
      "text": "Yes! The bus is not a fruit.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "10523534f3068e",
+     "text": "It's ten to nine.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -16531,6 +18080,13 @@
      ]
     },
     {
+     "key": "107dcaad89372d",
+     "text": "It's half past two.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "108c87e0b25822",
      "text": "Find something black!",
      "games": [
@@ -16612,6 +18168,13 @@
      "text": "Yes, it's red, like the ladybug!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "10e7bab482e303",
+     "text": "It's quarter to three.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -16731,6 +18294,13 @@
      "text": "fire truck",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "1131a107c47ae0",
+     "text": "It's half past ten.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -16896,6 +18466,13 @@
      ]
     },
     {
+     "key": "11c8806cd1fb02",
+     "text": "It's half past nine.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "11cb82b8e04e1a",
      "text": "Which number comes after nineteen?",
      "games": [
@@ -16945,6 +18522,13 @@
      ]
     },
     {
+     "key": "11e3b4075f4d4e",
+     "text": "It's quarter to six.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "11e670e99ad0b2",
      "text": "Yes! The T-shirt is not a fruit.",
      "games": [
@@ -16963,6 +18547,13 @@
      "text": "one hundred",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "11ea9a048d15e7",
+     "text": "It's quarter to ten.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -17010,6 +18601,13 @@
      ]
     },
     {
+     "key": "120984399978a4",
+     "text": "It's five to twelve.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "120cef194f7db9",
      "text": "Here the cat is in front of the basket. Try again!",
      "games": [
@@ -17039,10 +18637,24 @@
      ]
     },
     {
+     "key": "121790ed4717a6",
+     "text": "It's quarter to twelve.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1218a118a31759",
      "text": "Here the dog is under the chair. Try again!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "121b2144115eef",
+     "text": "It's half past twelve.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -17238,6 +18850,13 @@
      ]
     },
     {
+     "key": "127976280698e5",
+     "text": "It's twenty past three.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "127c97726e67b1",
      "text": "Which letter comes before you?",
      "games": [
@@ -17329,6 +18948,13 @@
      ]
     },
     {
+     "key": "12c706f84b28ae",
+     "text": "It's twenty past one.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "12cb99129d021d",
      "text": "You got 16 points!",
      "games": [
@@ -17340,6 +18966,13 @@
      "text": "Which number comes before thirty-eight?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "12d43d7b192254",
+     "text": "It's five to five.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -17410,6 +19043,13 @@
      "text": "and a basketball.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "130f1142332da9",
+     "text": "It's ten to four.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -17570,6 +19210,13 @@
      ]
     },
     {
+     "key": "13b57bb550b421",
+     "text": "It's twenty past ten.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "13b6cfcc5a7581",
      "text": "Yes! Twenty-six!",
      "games": [
@@ -17581,6 +19228,13 @@
      "text": "and a mouse: they're the same.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "13bc2bf520740c",
+     "text": "It's twenty to ten.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -17633,6 +19287,13 @@
      "games": [
       "lettersNumbers",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "13e1bb8b8b3ffa",
+     "text": "It's five to nine.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -17728,6 +19389,20 @@
      ]
     },
     {
+     "key": "141533b5a91881",
+     "text": "It's five to six.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "1415a2b41db8af",
+     "text": "It's five past twelve.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1419764bf275a3",
      "text": "Yes! Ef, like fish!",
      "games": [
@@ -17778,6 +19453,13 @@
      ]
     },
     {
+     "key": "142c901b6e60b2",
+     "text": "It's four o'clock.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1432844606024d",
      "text": "Yes, it's blue, like the blueberries!",
      "games": [
@@ -17803,6 +19485,13 @@
      "text": "Who says oink oink?",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "14410d2cfaa1f4",
+     "text": "It's twenty-five past five.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -18089,6 +19778,13 @@
      ]
     },
     {
+     "key": "1512bb13cac3af",
+     "text": "It's twenty to eight.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1518070263fa57",
      "text": "Here the cat is next to the box. Try again!",
      "games": [
@@ -18171,6 +19867,20 @@
      ]
     },
     {
+     "key": "155879a73e2fef",
+     "text": "It's eight o'clock.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "155a2a59a9b710",
+     "text": "It's ten past four.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "155c0cef5747bb",
      "text": "You got 61 points!",
      "games": [
@@ -18228,10 +19938,31 @@
      ]
     },
     {
+     "key": "1583cac446f0bc",
+     "text": "It's half past eight.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1584ef70e66975",
      "text": "A rose",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "1589395b15972e",
+     "text": "It's five to four.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "158af7ec092a9f",
+     "text": "It's twenty-five past nine.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -18336,6 +20067,13 @@
      ]
     },
     {
+     "key": "15cc928bad8f96",
+     "text": "It's ten past ten.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "15cd36c2be03dd",
      "text": "thirty-seven",
      "games": [
@@ -18362,6 +20100,13 @@
      "text": "Yes! The teddy bear is not a vehicle.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "15db77957c24ef",
+     "text": "It's twenty-five to eight.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -18436,6 +20181,13 @@
      ]
     },
     {
+     "key": "15f5d52b1234a9",
+     "text": "It's twenty to six.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "15fc21936fe66f",
      "text": "I is for insect",
      "games": [
@@ -18454,6 +20206,13 @@
      "text": "helicopter",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "160a040ae85b35",
+     "text": "Not yet. The short hand shows the hour and the long hand shows the minutes.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -18496,6 +20255,13 @@
      "text": "Yes! The cat is behind the box.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "16245796f4f580",
+     "text": "It's ten o'clock.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -18683,6 +20449,13 @@
      ]
     },
     {
+     "key": "16cc4d3e19bf00",
+     "text": "It's twenty to seven.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "16d6818aeb2aa2",
      "text": "Which letter comes before em?",
      "games": [
@@ -18723,6 +20496,13 @@
      "games": [
       "alphabet",
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "16ea648f8af86c",
+     "text": "What time is it?",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -18824,6 +20604,13 @@
      ]
     },
     {
+     "key": "17361f5bd9eef9",
+     "text": "It's five o'clock.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1737803956e6dd",
      "text": "A is for ant",
      "games": [
@@ -18870,6 +20657,13 @@
      "text": "and a mouse.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "175499c5e88113",
+     "text": "It's five past four.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -18957,6 +20751,13 @@
      ]
     },
     {
+     "key": "17b2222f5f26ad",
+     "text": "It's five to eight.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "17c933afcba4fd",
      "text": "Which number comes after forty-six?",
      "games": [
@@ -18968,6 +20769,20 @@
      "text": "Yes! The strawberry is not a vehicle.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "17dafde4285453",
+     "text": "It's ten to eight.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "17dc0faf08d3c2",
+     "text": "It's twenty past nine.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -19079,6 +20894,13 @@
      ]
     },
     {
+     "key": "1832b3ad175dff",
+     "text": "It's ten past twelve.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1834b815db0050",
      "text": "Which number comes after thirty-one?",
      "games": [
@@ -19150,6 +20972,13 @@
      ]
     },
     {
+     "key": "18577aad198ed1",
+     "text": "It's five to eleven.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "185cc4cc4c0d63",
      "text": "Which number comes after forty-one?",
      "games": [
@@ -19213,6 +21042,13 @@
      ]
     },
     {
+     "key": "187b8833925a28",
+     "text": "It's twenty to twelve.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "188475887ecddd",
      "text": "Find the dog on the box.",
      "games": [
@@ -19224,6 +21060,13 @@
      "text": "Here the ball is behind the tree. Try again!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "188e994f95d3b3",
+     "text": "It's half past seven.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -19362,6 +21205,20 @@
      ]
     },
     {
+     "key": "18e7f70cd4cb92",
+     "text": "It's twenty-five past ten.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "18efc35e4a6c5d",
+     "text": "It's quarter past four.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "18f5c767b98347",
      "text": "fourteen",
      "games": [
@@ -19488,6 +21345,13 @@
      "text": "Same or different?",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "194c790b3d024b",
+     "text": "It's five to one.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -19640,6 +21504,13 @@
      ]
     },
     {
+     "key": "19b5aaaf7a0364",
+     "text": "It's twenty-five to nine.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "19b5b90bccbcb9",
      "text": "Which number comes before thirty?",
      "games": [
@@ -19710,6 +21581,13 @@
      ]
     },
     {
+     "key": "19e8e6a92645c8",
+     "text": "It's five past two.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "19ec26c899cd74",
      "text": "ess",
      "games": [
@@ -19760,6 +21638,20 @@
      ]
     },
     {
+     "key": "19fe8686ad3f91",
+     "text": "It's twenty past eleven.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "1a05441b6c92a2",
+     "text": "It's twenty to two.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1a05c29bc16fec",
      "text": "You got 73 points!",
      "games": [
@@ -19771,6 +21663,13 @@
      "text": "Find the cat behind the boxes.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1a1b46b44fddde",
+     "text": "It's quarter past seven.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -19835,6 +21734,13 @@
      "text": "Yes, it's pink, like the flower!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "1a4b48697000ec",
+     "text": "It's half past three.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -19938,10 +21844,24 @@
      ]
     },
     {
+     "key": "1a9d4305780d27",
+     "text": "It's ten past three.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1aa16005ff9a2a",
      "text": "You got 82 points!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1aa255a597a2d2",
+     "text": "It's quarter past eight.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -20095,6 +22015,13 @@
      ]
     },
     {
+     "key": "1b0b0d55306413",
+     "text": "It's twenty-five past eight.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1b0df1d34099e4",
      "text": "Yes! The robot is not a vehicle.",
      "games": [
@@ -20106,6 +22033,20 @@
      "text": "That's double you.",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "1b184c03096cfd",
+     "text": "It's twenty-five to one.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "1b18c7674dd13f",
+     "text": "It's five past five.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -20343,6 +22284,13 @@
      ]
     },
     {
+     "key": "1bc5206565af80",
+     "text": "It's five past six.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1bc7a2cea95b73",
      "text": "Which number comes after twenty-three?",
      "games": [
@@ -20456,10 +22404,24 @@
      ]
     },
     {
+     "key": "1c139eb8c4537f",
+     "text": "It's ten to eleven.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1c16ab67f8b9c8",
      "text": "and some cherries.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "1c1c7fe55e3371",
+     "text": "It's five past three.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -20554,6 +22516,13 @@
      "text": "Where is number fourteen?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1c4e50a79007ca",
+     "text": "It's ten past one.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -20698,6 +22667,13 @@
      ]
     },
     {
+     "key": "1c9d322fdbcf93",
+     "text": "It's five to two.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1c9e670197ec24",
      "text": "and a panda.",
      "games": [
@@ -20751,6 +22727,13 @@
      "text": "Yes! The lion says roar!",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "1cda7a334c41d6",
+     "text": "It's twenty-five to six.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -20853,6 +22836,13 @@
      ]
     },
     {
+     "key": "1d1df3a1db0cc7",
+     "text": "It's twenty-five past one.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1d21e7d4c8b31c",
      "text": "and a green apple.",
      "games": [
@@ -20878,6 +22868,13 @@
      "text": "Find the dog behind the boxes.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1d3bd025d684d9",
+     "text": "It's five past one.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -20921,6 +22918,13 @@
      "text": "Yes! The chick says tweet tweet!",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "1d5b0461982549",
+     "text": "It's five past eleven.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -20992,6 +22996,13 @@
      "text": "Here the cat is on the bed. Try again!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1d97d642addd1b",
+     "text": "It's ten to ten.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -21086,6 +23097,13 @@
      ]
     },
     {
+     "key": "1dcd1702d92d1f",
+     "text": "It's quarter past six.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1dd14ead99bb48",
      "text": "You got 23 points!",
      "games": [
@@ -21165,6 +23183,13 @@
      ]
     },
     {
+     "key": "1dfa27e5d70c80",
+     "text": "It's twenty past five.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1dfbab55041f82",
      "text": "You got 63 points!",
      "games": [
@@ -21193,6 +23218,13 @@
      ]
     },
     {
+     "key": "1e0383f2a48ba3",
+     "text": "It's twenty-five to two.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1e0603fc32ab7b",
      "text": "Here the teddy bear is far from the tree. Try again!",
      "games": [
@@ -21204,6 +23236,13 @@
      "text": "Find something red!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "1e0b182252fafe",
+     "text": "It's quarter to nine.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -21263,6 +23302,13 @@
      ]
     },
     {
+     "key": "1e4065ff8f1455",
+     "text": "It's six o'clock.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1e4ccb897a6847",
      "text": "Yes! The ball is next to the table.",
      "games": [
@@ -21309,6 +23355,13 @@
      "text": "4",
      "games": [
       "spotTheDifference"
+     ]
+    },
+    {
+     "key": "1e66b1cb61f234",
+     "text": "It's ten to one.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -21389,6 +23442,13 @@
      ]
     },
     {
+     "key": "1eb37d265e091d",
+     "text": "It's quarter to two.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1eb3f91d3e5579",
      "text": "Where is number thirty-five?",
      "games": [
@@ -21452,6 +23512,13 @@
      ]
     },
     {
+     "key": "1ee7aa9918cf17",
+     "text": "It's twenty-five past twelve.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1eeb5bc0202aee",
      "text": "and a hamster: they're the same.",
      "games": [
@@ -21479,6 +23546,13 @@
      "text": "The teddy bear is a toy. Try again!",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "1eff7c05080b07",
+     "text": "It's quarter past one.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -21722,6 +23796,13 @@
      ]
     },
     {
+     "key": "1f92f4eff5265e",
+     "text": "Almost! Look closely at the hands.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1f930d96cefaeb",
      "text": "A tulip",
      "games": [
@@ -21733,6 +23814,13 @@
      "text": "Yes! The dog is next to the box.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1f9597e8e0eb40",
+     "text": "It's quarter past eleven.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -21828,6 +23916,13 @@
      ]
     },
     {
+     "key": "1fd4642bb0ceed",
+     "text": "It's twenty past twelve.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1ff196c65423ee",
      "text": "Find the ball next to the bed.",
      "games": [
@@ -21846,6 +23941,13 @@
      "text": "and a dog: they're the same.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "1ff32df89511a5",
+     "text": "It's twenty-five to seven.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -21872,7 +23974,7 @@
    ]
   },
   "pt": {
-   "count": 1544,
+   "count": 1694,
    "phrases": [
     {
      "key": "0002f540f27073",
@@ -21909,6 +24011,13 @@
      "games": [
       "lettersNumbers",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "00134f9f599970",
+     "text": "São oito e dez.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -21959,6 +24068,13 @@
      "text": "Esse é o quê.",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "003e5f336cfa99",
+     "text": "São doze e meia.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -22069,10 +24185,24 @@
      ]
     },
     {
+     "key": "009a03d8fed775",
+     "text": "São doze e vinte e cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "009f85b01783db",
      "text": "Aqui, o gato está à frente das caixas. Tenta outra vez!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "00a202f08dcacb",
+     "text": "Ainda não. O ponteiro pequeno marca as horas e o grande, os minutos.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -22088,6 +24218,13 @@
      "games": [
       "alphabet",
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "00abd53ff34892",
+     "text": "São quatro menos dez.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -22190,6 +24327,13 @@
      ]
     },
     {
+     "key": "01096707f670d0",
+     "text": "São doze e cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "010dda60595c35",
      "text": "Sim! Dezanove.",
      "games": [
@@ -22250,6 +24394,13 @@
      "text": "Encontra o gato à esquerda da cadeira.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "014370c4c4cb1d",
+     "text": "São cinco e dez.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -22530,6 +24681,13 @@
      ]
     },
     {
+     "key": "022a6f51e6676f",
+     "text": "Quase! Olha bem para os ponteiros.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "022a9250b3997a",
      "text": "Onde está o número quarenta e três?",
      "games": [
@@ -22621,6 +24779,13 @@
      ]
     },
     {
+     "key": "027f63903259b0",
+     "text": "São cinco horas.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0280422b0ec4a2",
      "text": "Varrer o chão! Muito bem!",
      "games": [
@@ -22684,6 +24849,13 @@
      ]
     },
     {
+     "key": "02929c21e34573",
+     "text": "São onze e cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0296811a9c1051",
      "text": "Onde está o á?",
      "games": [
@@ -22710,6 +24882,13 @@
      "text": "e um carro: são diferentes.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "02afd51bf70f8f",
+     "text": "São dez menos um quarto.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -22850,6 +25029,13 @@
      ]
     },
     {
+     "key": "0336e424f4a379",
+     "text": "São onze e vinte e cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0337158e5a6f1e",
      "text": "Que número vem depois do trinta e quatro?",
      "games": [
@@ -22899,6 +25085,13 @@
      ]
     },
     {
+     "key": "0348c5b4d44449",
+     "text": "São dez menos cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0348e30c5967d0",
      "text": "Sim, é azul, como os mirtilos!",
      "games": [
@@ -22910,6 +25103,13 @@
      "text": "Sim! O ursinho está em cima da cama.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "034f0858be5929",
+     "text": "São dez menos vinte.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -22956,6 +25156,13 @@
      ]
     },
     {
+     "key": "0387750f506eef",
+     "text": "São quatro e um quarto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0388bcfd043a45",
      "text": "Conseguiste 45 pontos!",
      "games": [
@@ -22999,10 +25206,24 @@
      ]
     },
     {
+     "key": "039f8c05b6d4c0",
+     "text": "São duas menos vinte.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "03a06b9be3198f",
      "text": "Qual é: Limpar o pó?",
      "games": [
       "chores"
+     ]
+    },
+    {
+     "key": "03a20fc3c6c5cb",
+     "text": "São duas e cinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -23074,6 +25295,13 @@
      "text": "Encontra o ábaco!",
      "games": [
       "schoolThings"
+     ]
+    },
+    {
+     "key": "03d741d86417aa",
+     "text": "São nove menos vinte e cinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -23302,6 +25530,13 @@
      ]
     },
     {
+     "key": "04ab4214b20434",
+     "text": "São duas menos dez.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "04ae73e4cf2bf2",
      "text": "Sim! O gato está atrás da caixa.",
      "games": [
@@ -23348,6 +25583,13 @@
      "text": "Conseguiste 26 pontos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "04c97c2997c9af",
+     "text": "São duas horas.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -23436,6 +25678,13 @@
      "text": "e um sol: são iguais.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "05195116ad71c6",
+     "text": "São seis menos dez.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -23553,6 +25802,13 @@
      ]
     },
     {
+     "key": "056b0b9b149082",
+     "text": "São duas e meia.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "056d04cc759065",
      "text": "dezasseis",
      "games": [
@@ -23661,6 +25917,13 @@
      ]
     },
     {
+     "key": "05c16dc3008150",
+     "text": "São seis e dez.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "05c9a77653583b",
      "text": "Que número vem antes do quarenta e dois?",
      "games": [
@@ -23707,6 +25970,13 @@
      "text": "preto",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "05e20ae61dcc7f",
+     "text": "São três e meia.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -23797,6 +26067,13 @@
      ]
     },
     {
+     "key": "060608701c4f7c",
+     "text": "São dez e cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "060874e1fffa28",
      "text": "E de escudo",
      "games": [
@@ -23808,6 +26085,13 @@
      "text": "Encontra o gato atrás das caixas.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "060c6d7b0d80e8",
+     "text": "São cinco menos vinte.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -24024,6 +26308,13 @@
      ]
     },
     {
+     "key": "06a570887249d3",
+     "text": "Que horas são?",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "06b0ab0f997178",
      "text": "Conseguiste 5 pontos!",
      "games": [
@@ -24035,6 +26326,13 @@
      "text": "dois mil",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "06bdbaae6ac747",
+     "text": "São três e um quarto.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -24064,6 +26362,13 @@
      "text": "Sim! O ursinho está fora do cesto.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "06cfb1c07a4286",
+     "text": "São onze menos vinte.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -24229,6 +26534,13 @@
      ]
     },
     {
+     "key": "074a3edfc3265d",
+     "text": "São cinco menos dez.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "074a8ddd12dd62",
      "text": "O cão faz ão ão. Tenta de novo!",
      "games": [
@@ -24352,6 +26664,7 @@
      "text": "Muito bem!",
      "games": [
       "animalSounds",
+      "clock",
       "colors",
       "numbers",
       "oddOneOut",
@@ -24382,6 +26695,13 @@
      "text": "O de orelha",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "07b9f588e8eba7",
+     "text": "São onze menos cinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -24568,6 +26888,13 @@
      ]
     },
     {
+     "key": "086a60c82ca661",
+     "text": "São doze menos vinte e cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "086dfd2e962bdc",
      "text": "Encontra o globo!",
      "games": [
@@ -24631,6 +26958,13 @@
      ]
     },
     {
+     "key": "088baa1457e774",
+     "text": "São doze menos vinte.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0892c9ca16e819",
      "text": "e um panda.",
      "games": [
@@ -24659,6 +26993,13 @@
      ]
     },
     {
+     "key": "08cd236e30fdf9",
+     "text": "Acerta o relógio para estas horas.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "08ce89714c5fed",
      "text": "Sim! O cão está atrás da árvore.",
      "games": [
@@ -24670,6 +27011,13 @@
      "text": "Sim, é vermelho, como o morango!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "08e048353492e8",
+     "text": "São duas e vinte e cinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -24766,6 +27114,20 @@
      ]
     },
     {
+     "key": "0907281f3de30e",
+     "text": "São duas e dez.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "09075b3ee0d488",
+     "text": "São nove menos cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0909ce86079a12",
      "text": "Sim! O autocarro não é um brinquedo.",
      "games": [
@@ -24851,6 +27213,13 @@
      ]
     },
     {
+     "key": "094efbde9a6415",
+     "text": "É uma e meia.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0951bdf2467087",
      "text": "Que número vem depois do vinte e três?",
      "games": [
@@ -24886,6 +27255,13 @@
      ]
     },
     {
+     "key": "097863ed98aae2",
+     "text": "São onze e meia.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "097c503d01812a",
      "text": "Aqui, o gato está fora do cesto. Tenta outra vez!",
      "games": [
@@ -24904,6 +27280,13 @@
      "text": "Sim! O coelho não é roupa.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "09a99f3b95f85a",
+     "text": "São seis horas.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -24998,6 +27381,13 @@
      ]
     },
     {
+     "key": "09ee7988889683",
+     "text": "São nove menos um quarto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "09ff681d5cb01d",
      "text": "Aqui, a bola está em cima da cama. Tenta outra vez!",
      "games": [
@@ -25068,6 +27458,13 @@
      ]
     },
     {
+     "key": "0a4500a4045c96",
+     "text": "São duas e vinte.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0a4b8004ef0b9a",
      "text": "dois",
      "games": [
@@ -25113,6 +27510,20 @@
      ]
     },
     {
+     "key": "0a6d19acd103c8",
+     "text": "São onze e vinte.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "0a6edcba2adab4",
+     "text": "São cinco menos um quarto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0a742802bebe17",
      "text": "trinta e um",
      "games": [
@@ -25125,6 +27536,13 @@
      "text": "Sim! O leão faz grrr!",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "0a80b23e7903d9",
+     "text": "São sete menos vinte e cinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -25185,10 +27603,31 @@
      ]
     },
     {
+     "key": "0a9d07683af598",
+     "text": "São doze e vinte.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "0aa0796b8072c9",
+     "text": "É uma menos dez.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0aa0e4af3371ca",
      "text": "Conseguiste 0 ponto!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0aa0fa92f26b9d",
+     "text": "São onze horas.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -25302,6 +27741,13 @@
      ]
     },
     {
+     "key": "0ad4538d3e9794",
+     "text": "Fantástico! Já sabes ler as horas.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0ad8a0375e622a",
      "text": "duzentos",
      "games": [
@@ -25335,6 +27781,20 @@
      "text": "cinquenta e nove",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0ae43fe364be8a",
+     "text": "São onze menos vinte e cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "0af3ef8f47c066",
+     "text": "É uma menos um quarto.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -25529,6 +27989,13 @@
      ]
     },
     {
+     "key": "0b7d3f7011d493",
+     "text": "São duas menos um quarto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0b81991ab92a35",
      "text": "efe",
      "games": [
@@ -25663,6 +28130,13 @@
      ]
     },
     {
+     "key": "0be7f10b8a0eb6",
+     "text": "São dez e vinte e cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0bea202ef7b866",
      "text": "e um hamster.",
      "games": [
@@ -25785,6 +28259,13 @@
      ]
     },
     {
+     "key": "0c3cdc797be50e",
+     "text": "São oito e cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0c408886759092",
      "text": "Sim! A rã não é um veículo.",
      "games": [
@@ -25834,6 +28315,20 @@
      ]
     },
     {
+     "key": "0c5fdf05f2564f",
+     "text": "São oito menos dez.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "0c66941b9177ef",
+     "text": "É uma menos cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0c66d5c4f23ddf",
      "text": "Sim! A bola está em cima da árvore.",
      "games": [
@@ -25876,6 +28371,13 @@
      ]
     },
     {
+     "key": "0c867a869188ab",
+     "text": "São onze menos um quarto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0c8b29e1e93fa3",
      "text": "Sim! Quarenta e oito.",
      "games": [
@@ -25894,6 +28396,20 @@
      "text": "e um carro.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "0c91faec130812",
+     "text": "É uma hora.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "0c98247ea10d7c",
+     "text": "São dez e um quarto.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -26010,6 +28526,13 @@
      ]
     },
     {
+     "key": "0ce735545b94e7",
+     "text": "São sete menos cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0ceab5a0702708",
      "text": "e um panda: são iguais.",
      "games": [
@@ -26028,6 +28551,13 @@
      "text": "Quem faz croac croac?",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "0d00ce8eb95573",
+     "text": "São nove menos dez.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -26130,6 +28660,13 @@
      ]
     },
     {
+     "key": "0d4e67fc0ecd00",
+     "text": "É uma e dez.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0d4ec4d4cc4193",
      "text": "tê",
      "games": [
@@ -26141,6 +28678,13 @@
      "text": "Que letra vem depois do jota?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0d4f8efeb2f265",
+     "text": "São oito menos vinte.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -26275,6 +28819,13 @@
      "games": [
       "drawNumbers",
       "numbers"
+     ]
+    },
+    {
+     "key": "0d916e6bd70bfa",
+     "text": "São onze e um quarto.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -26690,6 +29241,13 @@
      ]
     },
     {
+     "key": "0e2ff6f968e008",
+     "text": "São dez horas.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0e440bc4be259b",
      "text": "Aqui, o cão está em cima da cama. Tenta outra vez!",
      "games": [
@@ -26866,6 +29424,13 @@
      ]
     },
     {
+     "key": "0ea7b9e4c8f8b7",
+     "text": "São cinco e um quarto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0eae5baddbc3d9",
      "text": "A vaca faz muuu. Tenta de novo!",
      "games": [
@@ -26915,6 +29480,13 @@
      ]
     },
     {
+     "key": "0ecd8d23088e7d",
+     "text": "É uma e vinte e cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0ed0a529ac5e0d",
      "text": "Encontra a bola fora do cesto.",
      "games": [
@@ -26936,6 +29508,13 @@
      ]
     },
     {
+     "key": "0ee62ae993ad66",
+     "text": "São três menos vinte.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0ee76aa3481208",
      "text": "Pentágono! Muito bem!",
      "games": [
@@ -26947,6 +29526,13 @@
      "text": "amarelo",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "0ef13efc35872d",
+     "text": "São sete menos um quarto.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -26990,6 +29576,13 @@
      "text": "cinema",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "0f0d2b4550f6e7",
+     "text": "São sete e vinte e cinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -27106,6 +29699,13 @@
      ]
     },
     {
+     "key": "0f549ba315c00e",
+     "text": "São seis menos um quarto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0f591d4fe7e419",
      "text": "Onde está o número trinta e oito?",
      "games": [
@@ -27113,10 +29713,24 @@
      ]
     },
     {
+     "key": "0f5926aaadd92f",
+     "text": "São quatro menos um quarto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0f5b8e37212f10",
      "text": "comboio",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "0f5f049ff3db1b",
+     "text": "São doze menos cinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -27246,6 +29860,13 @@
      ]
     },
     {
+     "key": "0fb69175955297",
+     "text": "São seis e cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0fb73c4a5d923d",
      "text": "Sim! O ursinho está longe da árvore.",
      "games": [
@@ -27257,6 +29878,13 @@
      "text": "Que letra vem antes do eme?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0fbd5380954424",
+     "text": "São duas menos cinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -27303,10 +29931,24 @@
      ]
     },
     {
+     "key": "0fce9c5393920c",
+     "text": "São sete menos vinte.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0fd8125275aca0",
      "text": "Encontra o ursinho em cima da mesa.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0fdba6b687ef4a",
+     "text": "São sete e dez.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -27371,6 +30013,13 @@
      "text": "guê",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "101fe502f2c9d3",
+     "text": "É uma e cinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -27493,6 +30142,13 @@
      ]
     },
     {
+     "key": "107a416c035153",
+     "text": "São cinco menos vinte e cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "107b83fa5347a2",
      "text": "Octógono!",
      "games": [
@@ -27596,6 +30252,13 @@
      "text": "Sim! O cão faz ão ão!",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "10aca62c2ea68d",
+     "text": "São oito e vinte.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -27716,6 +30379,13 @@
      "text": "hospital",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "111a159a2f0489",
+     "text": "São quatro e meia.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -27846,6 +30516,13 @@
      ]
     },
     {
+     "key": "116e16e8eb0968",
+     "text": "É uma menos vinte e cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "116ede2578da1e",
      "text": "Aqui, o gato está debaixo da cadeira. Tenta outra vez!",
      "games": [
@@ -27857,6 +30534,13 @@
      "text": "e uma estrela.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "117800425bc605",
+     "text": "São doze e dez.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -27885,6 +30569,13 @@
      "text": "Sim! A melancia não é um animal.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "1188c460654567",
+     "text": "São seis e um quarto.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -27980,6 +30671,13 @@
      ]
     },
     {
+     "key": "11e50063aec4ea",
+     "text": "Que relógio marca estas horas?",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "11e7b474d177e5",
      "text": "Sim! Quarenta e quatro.",
      "games": [
@@ -28001,6 +30699,20 @@
      ]
     },
     {
+     "key": "11f2310077d3f7",
+     "text": "É uma menos vinte.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "11f8541223e8b0",
+     "text": "São sete e um quarto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "11fbe5406b4f65",
      "text": "Conseguiste 65 pontos!",
      "games": [
@@ -28019,6 +30731,13 @@
      "text": "Que número vem antes do vinte e cinco?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1204fb7ff2cd62",
+     "text": "São três horas.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -28047,6 +30766,13 @@
      "text": "Conseguiste 24 pontos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "12122856e56972",
+     "text": "São três menos cinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -28160,6 +30886,13 @@
      "text": "Que número vem antes do trinta?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "12471868f963aa",
+     "text": "São seis menos vinte e cinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -28504,6 +31237,13 @@
      ]
     },
     {
+     "key": "136650b8ab9ae4",
+     "text": "São doze e um quarto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "13694d0464296e",
      "text": "Onde está o pê?",
      "games": [
@@ -28683,6 +31423,13 @@
      ]
     },
     {
+     "key": "13d6ddb9ce57df",
+     "text": "São oito menos cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "13e1b9a5143287",
      "text": "Coração",
      "games": [
@@ -28722,6 +31469,13 @@
      "text": "Sim! O cão está ao lado da caixa.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1413fa9a3fcce5",
+     "text": "São nove e meia.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -28775,6 +31529,13 @@
      ]
     },
     {
+     "key": "144a893519b306",
+     "text": "São seis e meia.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1457ac9145fe9a",
      "text": "Conseguiste 96 pontos!",
      "games": [
@@ -28803,10 +31564,24 @@
      ]
     },
     {
+     "key": "146ebfd91eb72c",
+     "text": "São sete e meia.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1479e085dc2008",
      "text": "Sim! Dez.",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "147cbcce9544d8",
+     "text": "São seis menos vinte.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -28845,6 +31620,13 @@
      ]
     },
     {
+     "key": "148dc678faee6f",
+     "text": "São cinco e vinte.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "14907434d054cc",
      "text": "Sim! O autocarro não é uma fruta.",
      "games": [
@@ -28856,6 +31638,13 @@
      "text": "Com que letra começa escudo?",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "149a496fb0b7e9",
+     "text": "São três menos vinte e cinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -28899,6 +31688,13 @@
      "text": "Que número vem antes do vinte e dois?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "14b4b16961bc54",
+     "text": "São dez e meia.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -28957,6 +31753,13 @@
      "text": "Sim! O ursinho de peluche não é um veículo.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "14da4a1037e417",
+     "text": "São três menos um quarto.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -29024,10 +31827,24 @@
      ]
     },
     {
+     "key": "1516709c53cf70",
+     "text": "São duas menos vinte e cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1521761adc444d",
      "text": "e umas cerejas.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "1522afaa104ea5",
+     "text": "São seis menos cinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -29098,6 +31915,13 @@
      "text": "Que letra vem antes do cê?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "153c6a2f052eb1",
+     "text": "São dez menos dez.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -29178,6 +32002,13 @@
      ]
     },
     {
+     "key": "15680d143b39b2",
+     "text": "São oito menos vinte e cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "156864e4a3c4a6",
      "text": "e um cão: são diferentes.",
      "games": [
@@ -29234,6 +32065,13 @@
      ]
     },
     {
+     "key": "159046eadcce94",
+     "text": "São cinco e meia.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1594cac8b5f70d",
      "text": "Passaste todos os níveis!",
      "games": [
@@ -29276,6 +32114,13 @@
      ]
     },
     {
+     "key": "15b082c5f7d4a3",
+     "text": "São sete e vinte.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "15b6a7453dd4bf",
      "text": "Um hamster",
      "games": [
@@ -29301,6 +32146,13 @@
      "text": "Desenha o número oito",
      "games": [
       "drawNumbers"
+     ]
+    },
+    {
+     "key": "15c9497d4c9c64",
+     "text": "São dez e dez.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -29421,6 +32273,13 @@
      "games": [
       "lettersNumbers",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "16163c03b7e9e2",
+     "text": "São onze e dez.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -29572,6 +32431,13 @@
      ]
     },
     {
+     "key": "1692808a40ea2c",
+     "text": "São quatro menos vinte.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "16941e1dc484e7",
      "text": "Onde está o número quatro?",
      "games": [
@@ -29611,6 +32477,13 @@
      "text": "Aqui, a bola está ao lado da mesa. Tenta outra vez!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "16ab546b3397f0",
+     "text": "São três e vinte e cinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -29663,6 +32536,13 @@
      "text": "Sim! O ursinho está debaixo da cadeira.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "16c73f8ed7a924",
+     "text": "São nove horas.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -29752,6 +32632,20 @@
      ]
     },
     {
+     "key": "16f5913b69c0b1",
+     "text": "São doze menos dez.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "16f9a88ae09a43",
+     "text": "São quatro e vinte e cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1700fbdfb74c8c",
      "text": "Que número vem depois do trinta e seis?",
      "games": [
@@ -29788,6 +32682,13 @@
      ]
     },
     {
+     "key": "17198cd0d8ad0f",
+     "text": "São dez e vinte.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "171a1379b389b2",
      "text": "Sim! O papagaio de papel não é uma fruta.",
      "games": [
@@ -29816,10 +32717,24 @@
      ]
     },
     {
+     "key": "1726191591bad9",
+     "text": "São nove menos vinte.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "172734f41bf46a",
      "text": "Que cor é?",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "173479ba98db8a",
+     "text": "São oito e um quarto.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -29900,6 +32815,13 @@
      ]
     },
     {
+     "key": "17645a2de11cde",
+     "text": "São doze menos um quarto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "176991994e5074",
      "text": "Hora de descansar! Hoje jogaste muito e o relógio está cheio. Vamos descansar os olhos e amanhã jogamos outra vez!",
      "games": [
@@ -29939,6 +32861,20 @@
      "text": "cinquenta e dois",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1774c542cc821f",
+     "text": "São quatro e cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "1774f40b6fed16",
+     "text": "São oito horas.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -30033,6 +32969,13 @@
      ]
     },
     {
+     "key": "178ba8d0fbd99d",
+     "text": "São sete e cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1798d290c54fd5",
      "text": "Sim! O gato está à esquerda da cadeira.",
      "games": [
@@ -30103,6 +33046,13 @@
      "text": "Sim! O cão está perto da árvore.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "17c6247478992e",
+     "text": "São quatro horas.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -30218,6 +33168,13 @@
      ]
     },
     {
+     "key": "1815ef35503a8f",
+     "text": "São nove e vinte e cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "181db09dd8636b",
      "text": "Onde está o número trinta e quatro?",
      "games": [
@@ -30237,6 +33194,13 @@
      "text": "Encontra o cão fora do cesto.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "183cc5ed90fbac",
+     "text": "São sete horas.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -30311,6 +33275,13 @@
      ]
     },
     {
+     "key": "187e9cb211a9b3",
+     "text": "São quatro e vinte.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1882522b435c1e",
      "text": "dâblio",
      "games": [
@@ -30343,6 +33314,13 @@
      "text": "Que número vem depois do dezanove?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "188e1852fdc115",
+     "text": "São nove e cinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -30451,6 +33429,13 @@
      ]
     },
     {
+     "key": "18dbe825468e54",
+     "text": "São seis e vinte.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "18dea1b65b0c22",
      "text": "Aqui, o ursinho está em cima da árvore. Tenta outra vez!",
      "games": [
@@ -30490,6 +33475,13 @@
      "text": "Sim! Vinte e dois.",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "18e94e80fe6672",
+     "text": "É uma e vinte.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -30610,6 +33602,13 @@
      "text": "Encontra o ursinho perto da árvore.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "194f89548013cf",
+     "text": "São quatro menos cinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -30769,6 +33768,13 @@
      ]
     },
     {
+     "key": "19b9c5abede09a",
+     "text": "São nove e um quarto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "19ba5d27e4abe0",
      "text": "e um tigre: são iguais.",
      "games": [
@@ -30867,6 +33873,13 @@
      ]
     },
     {
+     "key": "19f28cebdb20a4",
+     "text": "São três e vinte.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "19f68e4ca699cc",
      "text": "Sim! A bola está perto da árvore.",
      "games": [
@@ -30927,6 +33940,13 @@
      "text": "Aqui, o cão está longe da árvore. Tenta outra vez!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1a1a4a67a157a8",
+     "text": "São oito menos um quarto.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -31008,6 +34028,13 @@
      ]
     },
     {
+     "key": "1a54e964c9a563",
+     "text": "São oito e meia.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1a643d4773054a",
      "text": "Iguais ou diferentes?",
      "games": [
@@ -31049,6 +34076,13 @@
      "text": "Aqui, o gato está em cima da mesa. Tenta outra vez!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1a83eb32757e70",
+     "text": "São quatro menos vinte e cinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -31193,6 +34227,13 @@
      ]
     },
     {
+     "key": "1b067018f8b3c4",
+     "text": "São três e dez.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1b06e5da8781cf",
      "text": "Sim! O ursinho está em cima da caixa.",
      "games": [
@@ -31254,6 +34295,13 @@
      "text": "Que letra vem depois do capa?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1b3b37581edded",
+     "text": "São seis e vinte e cinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -31406,6 +34454,13 @@
      ]
     },
     {
+     "key": "1b78ee59a061da",
+     "text": "São oito e vinte e cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1b7bf2d43fc09d",
      "text": "Sim! Onze.",
      "games": [
@@ -31494,6 +34549,13 @@
      "text": "Muito bem! A grelha está completa!",
      "games": [
       "sudoku"
+     ]
+    },
+    {
+     "key": "1bb3218dd7705a",
+     "text": "São três e cinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -31653,6 +34715,13 @@
      ]
     },
     {
+     "key": "1c2e13da0567b8",
+     "text": "É uma e um quarto.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1c32a2f1bcf1c5",
      "text": "Esse é o tê.",
      "games": [
@@ -31671,6 +34740,13 @@
      "text": "e um pintainho: são iguais.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "1c488b359ae395",
+     "text": "São doze horas.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -31887,6 +34963,13 @@
      ]
     },
     {
+     "key": "1ce929816fead9",
+     "text": "São cinco e cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1cecfee4349f02",
      "text": "Onde está o número vinte e nove?",
      "games": [
@@ -31905,6 +34988,13 @@
      "text": "Aqui, a bola está à esquerda da cadeira. Tenta outra vez!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1cf1d130fa267d",
+     "text": "São três menos dez.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -32000,6 +35090,13 @@
      ]
     },
     {
+     "key": "1d41128a959914",
+     "text": "São cinco e vinte e cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1d4f888b0c2c89",
      "text": "Onde está o número cinquenta?",
      "games": [
@@ -32089,6 +35186,13 @@
      "text": "Sim! Quinze.",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1d9d60bb5580fc",
+     "text": "São quatro e dez.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -32360,6 +35464,20 @@
      ]
     },
     {
+     "key": "1e8152909987c9",
+     "text": "São nove e dez.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "1e8a5caa337404",
+     "text": "São cinco menos cinco.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1e8c658de6ad7c",
      "text": "Sim! I de ilha.",
      "games": [
@@ -32372,6 +35490,13 @@
      "text": "e uma túlipa.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "1e8f49e53f5f10",
+     "text": "São duas e um quarto.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -32393,6 +35518,13 @@
      "text": "Que número vem depois do vinte e um?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1ea1ff494a8b6b",
+     "text": "São sete menos dez.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -32456,6 +35588,13 @@
      "text": "O papagaio de papel é um brinquedo. Tenta outra vez!",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "1ed1d50d177830",
+     "text": "São dez menos vinte e cinco.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -32590,6 +35729,20 @@
      "text": "Conseguiste 1 ponto!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1f45e2d3c2fb4e",
+     "text": "São nove e vinte.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "1f471d281167d6",
+     "text": "São onze menos dez.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -32822,7 +35975,7 @@
    ]
   },
   "fr": {
-   "count": 1557,
+   "count": 1707,
    "phrases": [
     {
      "key": "00051b1d7aef33",
@@ -33044,6 +36197,13 @@
      ]
     },
     {
+     "key": "008b31fdedf9da",
+     "text": "Il est trois heures vingt.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0090e0a2347004",
      "text": "O comme olive",
      "games": [
@@ -33058,10 +36218,24 @@
      ]
     },
     {
+     "key": "00994f4c4f8d05",
+     "text": "Il est trois heures et quart.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "00a96ba21b3a6b",
      "text": "Ça, c'est té.",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "00aaa77c516264",
+     "text": "Il est sept heures et quart.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -33091,6 +36265,13 @@
      "text": "Trouve le livre !",
      "games": [
       "schoolThings"
+     ]
+    },
+    {
+     "key": "00dc9b466e4e24",
+     "text": "Il est deux heures moins cinq.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -33148,6 +36329,13 @@
      "text": "Le coq fait cocorico. Essaie encore !",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "00fb00cb6639d2",
+     "text": "Il est trois heures moins cinq.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -33226,6 +36414,20 @@
      "text": "Oui ! Le chat est à droite de la chaise.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "01435267679f4a",
+     "text": "Il est neuf heures moins vingt.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "014e2748234570",
+     "text": "Il est huit heures et quart.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -33314,6 +36516,13 @@
      ]
     },
     {
+     "key": "0186ff62ce8bcd",
+     "text": "Il est six heures dix.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "018c11ef0b170a",
      "text": "Trouve le crayon de couleur !",
      "games": [
@@ -33325,6 +36534,13 @@
      "text": "Où est le nombre trente-huit ?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "018d3045d3667e",
+     "text": "Il est quatre heures dix.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -33580,10 +36796,24 @@
      ]
     },
     {
+     "key": "027cd939a5e3c8",
+     "text": "Il est quatre heures vingt-cinq.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "027f98eff6ba7c",
      "text": "Ici, le chien est devant le panier. Essaie encore !",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "028bded4400180",
+     "text": "Il est trois heures moins le quart.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -33734,6 +36964,13 @@
      ]
     },
     {
+     "key": "031d775b346f1c",
+     "text": "Presque ! Regarde bien les aiguilles.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0325fbd19f956e",
      "text": "Ici, le ballon est derrière l'arbre. Essaie encore !",
      "games": [
@@ -33804,6 +37041,13 @@
      ]
     },
     {
+     "key": "03611e66da74fa",
+     "text": "Il est trois heures moins dix.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "03626500b67324",
      "text": "Quelle lettre vient avant u ?",
      "games": [
@@ -33867,6 +37111,13 @@
      ]
     },
     {
+     "key": "03854ff1ac6e43",
+     "text": "Il est onze heures cinq.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0389ca57f9a313",
      "text": "Oui, c'est rose, comme la fleur !",
      "games": [
@@ -33909,10 +37160,24 @@
      ]
     },
     {
+     "key": "03a6afd7f8a4e1",
+     "text": "Il est dix heures dix.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "03a6eccb83e091",
      "text": "ku",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "03b053a1580eae",
+     "text": "Il est midi moins vingt.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -33963,6 +37228,13 @@
      "text": "Triangle",
      "games": [
       "shapeSorter"
+     ]
+    },
+    {
+     "key": "03cec855354a3a",
+     "text": "Il est sept heures moins vingt.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -34095,6 +37367,13 @@
      ]
     },
     {
+     "key": "042505953ffe4e",
+     "text": "Il est dix heures moins vingt.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "042aee01626375",
      "text": "soixante-dix",
      "games": [
@@ -34134,6 +37413,13 @@
      "text": "Oui ! Le poussin fait piou piou !",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "0438a50309f8a2",
+     "text": "Il est trois heures et demie.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -34192,6 +37478,13 @@
      "text": "Oui ! L'ours en peluche, ce n'est pas un animal.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "044f7fa2a61a23",
+     "text": "Il est cinq heures moins le quart.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -34301,6 +37594,13 @@
      ]
     },
     {
+     "key": "0482954676ec32",
+     "text": "Il est six heures moins vingt-cinq.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "048722f87d38ac",
      "text": "Oui ! Trente-sept !",
      "games": [
@@ -34399,6 +37699,13 @@
      ]
     },
     {
+     "key": "04c65e1971cf82",
+     "text": "Il est cinq heures et quart.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "04c7e2e7f9e510",
      "text": "pentagone",
      "games": [
@@ -34424,6 +37731,13 @@
      "text": "Oui ! Le manteau, ce n'est pas un véhicule.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "04d3258fda7e40",
+     "text": "Il est sept heures et demie.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -34487,6 +37801,13 @@
      "text": "Où est double vé ?",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "04fb89eaf07de3",
+     "text": "Il est huit heures et demie.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -34588,6 +37909,13 @@
      ]
     },
     {
+     "key": "053c3e250fa4af",
+     "text": "Il est trois heures vingt-cinq.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0542a1a5979d94",
      "text": "La pomme, c'est un fruit. Essaie encore !",
      "games": [
@@ -34616,6 +37944,13 @@
      ]
     },
     {
+     "key": "0551c2debb5452",
+     "text": "Il est huit heures moins vingt.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0555fae73dcf15",
      "text": "Oui ! La pastèque, ce n'est pas un animal.",
      "games": [
@@ -34634,6 +37969,13 @@
      "text": "fraise",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "05685821c040a2",
+     "text": "Il est quatre heures moins vingt.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -34968,6 +38310,13 @@
      ]
     },
     {
+     "key": "065f4f0ca48b1f",
+     "text": "Il est six heures et quart.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "066d1eacab995b",
      "text": "Oui ! Ji comme jus !",
      "games": [
@@ -34980,6 +38329,13 @@
      "text": "Oui ! Le chien est sous l'arbre.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0676de584b5e6d",
+     "text": "Il est six heures vingt-cinq.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -35302,6 +38658,13 @@
      ]
     },
     {
+     "key": "0744a485501f08",
+     "text": "Il est deux heures.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0745dfa4c4b455",
      "text": "cinquante-quatre",
      "games": [
@@ -35415,6 +38778,13 @@
      ]
     },
     {
+     "key": "07940b61489f41",
+     "text": "Il est onze heures et quart.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "07963e1c287999",
      "text": "Trouve le crayon !",
      "games": [
@@ -35486,6 +38856,13 @@
      ]
     },
     {
+     "key": "07b9aeea5ed38a",
+     "text": "Il est midi.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "07bc9c5e0f72b3",
      "text": "Quel nombre vient avant trente-cinq ?",
      "games": [
@@ -35549,6 +38926,13 @@
      ]
     },
     {
+     "key": "0806c7ef85b645",
+     "text": "Il est une heure et quart.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "080c739cb440ff",
      "text": "Ici, le ballon est hors du panier. Essaie encore !",
      "games": [
@@ -35595,6 +38979,13 @@
      "text": "Trouve le ballon devant les boîtes.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0823b14c6606b4",
+     "text": "Il est dix heures cinq.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -35683,6 +39074,13 @@
      ]
     },
     {
+     "key": "085a69260a6e0a",
+     "text": "Il est sept heures cinq.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "08605d4fdcdf20",
      "text": "vingt-deux",
      "games": [
@@ -35739,6 +39137,13 @@
      "text": "Trouve le chat sur la boîte.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "087f9f060fd3f7",
+     "text": "Il est neuf heures.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -35914,6 +39319,13 @@
      ]
     },
     {
+     "key": "08f4ed2a2c907d",
+     "text": "Il est neuf heures cinq.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "08f6bd96647b11",
      "text": "Qui fait miaou ?",
      "games": [
@@ -35963,6 +39375,20 @@
      ]
     },
     {
+     "key": "0914d657a73455",
+     "text": "Il est neuf heures moins le quart.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "0914f3f5c29905",
+     "text": "Il est quatre heures moins vingt-cinq.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "09155982bff7fc",
      "text": "quatre cent",
      "games": [
@@ -35981,6 +39407,13 @@
      "text": "Ici, le ballon est loin de l'arbre. Essaie encore !",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "091bc79c51bbd8",
+     "text": "Il est six heures.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -36023,6 +39456,13 @@
      "text": "Ça, c'est a.",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "09416d8c1cb38e",
+     "text": "Il est trois heures.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -36120,6 +39560,13 @@
      ]
     },
     {
+     "key": "09aabfe33fbaf2",
+     "text": "Il est neuf heures vingt.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "09bb6fea4514b8",
      "text": "Ça, c'est le pinceau. Essaie encore !",
      "games": [
@@ -36187,6 +39634,13 @@
      "text": "Ici, l'ourson est à droite de la chaise. Essaie encore !",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "09f22ef6e34481",
+     "text": "Il est dix heures moins dix.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -36268,6 +39722,13 @@
      ]
     },
     {
+     "key": "0a2ccc922d9d87",
+     "text": "Il est huit heures cinq.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0a34ba45a7e51e",
      "text": "Tu as gagné 88 points !",
      "games": [
@@ -36295,6 +39756,13 @@
      "games": [
       "alphabet",
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0a41110fca3156",
+     "text": "Il est une heure vingt-cinq.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -36344,6 +39812,13 @@
      "text": "Où est le nombre vingt-quatre ?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0a709a1a95d02d",
+     "text": "Il est cinq heures vingt.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -36431,6 +39906,13 @@
      "text": "Oui ! Le ballon est hors du panier.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0ac203fc90f0bb",
+     "text": "Il est cinq heures moins vingt.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -36551,6 +40033,13 @@
      "text": "Trouve le ballon à droite de la chaise.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0b26497b05816b",
+     "text": "Il est une heure et demie.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -36829,6 +40318,13 @@
      ]
     },
     {
+     "key": "0ba4049c64cd70",
+     "text": "Il est onze heures.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0baa6a6ba03972",
      "text": "Oui ! La chaussure, ce n'est pas un fruit.",
      "games": [
@@ -36871,6 +40367,13 @@
      ]
     },
     {
+     "key": "0bc796b056d6ed",
+     "text": "Il est cinq heures vingt-cinq.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0bc9d40fcea0f0",
      "text": "Quel est ce fruit ?",
      "games": [
@@ -36878,10 +40381,24 @@
      ]
     },
     {
+     "key": "0bca51aa6ca053",
+     "text": "Il est sept heures vingt-cinq.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0bcb75cc2ac03f",
      "text": "et un citron.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "0bce6f96c71a1b",
+     "text": "Il est une heure.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -36979,6 +40496,13 @@
      ]
     },
     {
+     "key": "0c2a6f70aa20f5",
+     "text": "Il est deux heures cinq.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0c2ac4e6891414",
      "text": "Oui ! Le ballon est sur la table.",
      "games": [
@@ -37060,6 +40584,13 @@
      ]
     },
     {
+     "key": "0c5ddf88a5a506",
+     "text": "Il est cinq heures cinq.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0c62a61c4e2212",
      "text": "effe",
      "games": [
@@ -37109,6 +40640,13 @@
      ]
     },
     {
+     "key": "0c883ef36be326",
+     "text": "Il est midi moins vingt-cinq.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0c8864f454f73c",
      "text": "Oui ! Quarante-six !",
      "games": [
@@ -37134,6 +40672,20 @@
      "text": "Tu as gagné 87 points !",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0c9b2561cf165f",
+     "text": "Il est midi cinq.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "0c9bd17c8a2444",
+     "text": "Il est neuf heures et quart.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -37237,6 +40789,13 @@
      ]
     },
     {
+     "key": "0cf4e8382acc01",
+     "text": "Il est quatre heures.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0cf56ab9aa811c",
      "text": "Trouve le ballon à côté de la boîte.",
      "games": [
@@ -37317,6 +40876,13 @@
      ]
     },
     {
+     "key": "0d2f06b163db9a",
+     "text": "Il est quatre heures cinq.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0d306c7e5eb707",
      "text": "triangle",
      "games": [
@@ -37328,6 +40894,13 @@
      "text": "Ici, le ballon est derrière la boîte. Essaie encore !",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0d3ba23fd2c5a0",
+     "text": "Il est midi et demi.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -37373,6 +40946,13 @@
      ]
     },
     {
+     "key": "0d4eeca6d7367f",
+     "text": "Il est six heures moins vingt.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0d620b87fbc2f1",
      "text": "Retire toutes les vis des pièces et range-les dans la boîte de leur couleur.",
      "games": [
@@ -37392,6 +40972,13 @@
      "text": "Oui ! Le ballon de baudruche, ce n'est pas un vêtement.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "0d6c76b74b16e3",
+     "text": "Il est huit heures dix.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -37504,6 +41091,20 @@
      "text": "quatre-vingt-neuf",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0ddb64020ec055",
+     "text": "Il est midi moins cinq.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "0ddf59fe222463",
+     "text": "Il est huit heures moins vingt-cinq.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -37704,6 +41305,13 @@
      ]
     },
     {
+     "key": "0e4718e29615e7",
+     "text": "Il est neuf heures et demie.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0e4c674bc448b6",
      "text": "Oui ! Neuf !",
      "games": [
@@ -37789,6 +41397,13 @@
      ]
     },
     {
+     "key": "0e81e4e2facdff",
+     "text": "Il est huit heures moins dix.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0e8539192579e4",
      "text": "Quelle lettre vient après vé ?",
      "games": [
@@ -37828,6 +41443,13 @@
      "text": "Oui ! Le ballon est dans l'arbre.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0e977d06368cff",
+     "text": "Il est deux heures vingt-cinq.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -38059,6 +41681,20 @@
      ]
     },
     {
+     "key": "0f47c53d988e49",
+     "text": "Il est onze heures moins cinq.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "0f4b327b26206d",
+     "text": "Il est deux heures moins dix.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0f54be3cf9ab7a",
      "text": "Oui ! Quarante-neuf !",
      "games": [
@@ -38223,6 +41859,13 @@
      ]
     },
     {
+     "key": "0fd2a3b17e4950",
+     "text": "Super ! Tu sais lire l'heure.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "0fe0728aaa2f59",
      "text": "Trouve le chien sur la table.",
      "games": [
@@ -38281,10 +41924,24 @@
      ]
     },
     {
+     "key": "101863fbbe6d10",
+     "text": "Il est cinq heures dix.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "10190b8175a470",
      "text": "Essaie encore ! Suis les points.",
      "games": [
       "drawNumbers"
+     ]
+    },
+    {
+     "key": "102b6820418f56",
+     "text": "Il est midi et quart.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -38331,6 +41988,13 @@
      ]
     },
     {
+     "key": "104f5c29a64ff7",
+     "text": "Il est deux heures moins le quart.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1050c3d6f1dc6f",
      "text": "Quel nombre vient avant quarante-six ?",
      "games": [
@@ -38349,6 +42013,13 @@
      "text": "Oui ! Six !",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "105cd16fc8d12c",
+     "text": "Il est midi dix.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -38391,6 +42062,13 @@
      "text": "Quelle lettre vient avant i ?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "10750ad883403a",
+     "text": "Il est huit heures moins le quart.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -38515,6 +42193,13 @@
      ]
     },
     {
+     "key": "10dad5ab9ce2ad",
+     "text": "Quelle horloge montre cette heure ?",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "10dd18e0bfc5fe",
      "text": "Tu as gagné 37 points !",
      "games": [
@@ -38550,6 +42235,13 @@
      ]
     },
     {
+     "key": "10f24706c7acea",
+     "text": "Il est quatre heures moins dix.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "10f3fbd2266c37",
      "text": "Oui ! Le vélo, ce n'est pas un vêtement.",
      "games": [
@@ -38561,6 +42253,13 @@
      "text": "et une tulipe.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "10f8830e47b304",
+     "text": "Il est une heure vingt.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -38707,6 +42406,13 @@
      ]
     },
     {
+     "key": "11449108ca5687",
+     "text": "Il est deux heures moins vingt.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "114b1def13dc6c",
      "text": "Ici, le chien est à droite de la chaise. Essaie encore !",
      "games": [
@@ -38739,6 +42445,13 @@
      "text": "Touche les lettres dans l'ordre de l'alphabet.",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "11529ceb9e3550",
+     "text": "Il est une heure moins vingt.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -38867,6 +42580,13 @@
      "text": "Cercle ! Bravo !",
      "games": [
       "shapeSorter"
+     ]
+    },
+    {
+     "key": "119c1c0dbeb24b",
+     "text": "Il est neuf heures moins cinq.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -39072,6 +42792,20 @@
      "games": [
       "alphabet",
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "121a53979690d9",
+     "text": "Il est deux heures et demie.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "121f9a2141fe4c",
+     "text": "Il est deux heures vingt.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -39287,6 +43021,13 @@
      ]
     },
     {
+     "key": "1299ef6c040ce3",
+     "text": "Il est deux heures et quart.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "129f3daa8ebf3a",
      "text": "Montre-moi : Faire la lessive",
      "games": [
@@ -39322,6 +43063,13 @@
      ]
     },
     {
+     "key": "12c15fff1a13c6",
+     "text": "Il est huit heures vingt.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "12c5de2087bec7",
      "text": "Oui ! Le chat est derrière les boîtes.",
      "games": [
@@ -39340,6 +43088,13 @@
      "text": "Oui ! Le chien est sur une boîte.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "12d015e3383b9b",
+     "text": "Il est sept heures dix.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -39389,6 +43144,7 @@
      "text": "Bravo !",
      "games": [
       "animalSounds",
+      "clock",
       "colors",
       "numbers",
       "oddOneOut",
@@ -39605,6 +43361,13 @@
      ]
     },
     {
+     "key": "135f661d2846b0",
+     "text": "Il est dix heures vingt-cinq.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1363f39dbfa796",
      "text": "Par quelle lettre commence oignon ?",
      "games": [
@@ -39689,6 +43452,13 @@
      ]
     },
     {
+     "key": "13925ddd5486e5",
+     "text": "Il est neuf heures moins dix.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "139d63e40d03f4",
      "text": "Oui ! Le chat est sur la chaise.",
      "games": [
@@ -39721,6 +43491,13 @@
      "text": "Ici, le chat est dans le panier. Essaie encore !",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "13b9a9d2c97366",
+     "text": "Il est neuf heures vingt-cinq.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -39850,6 +43627,13 @@
      ]
     },
     {
+     "key": "13fbc2639f3dad",
+     "text": "Il est sept heures.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1400962bd68582",
      "text": "Oui, c'est marron, comme l'ours !",
      "games": [
@@ -39889,6 +43673,13 @@
      "text": "Quelle lettre vient après enne ?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "141848baca0411",
+     "text": "Il est quatre heures et quart.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -40171,6 +43962,20 @@
      ]
     },
     {
+     "key": "150bfad52c5790",
+     "text": "Il est six heures moins le quart.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "15125f97232e6a",
+     "text": "Il est sept heures moins le quart.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1516030b428e51",
      "text": "sept cent",
      "games": [
@@ -40249,10 +44054,24 @@
      ]
     },
     {
+     "key": "156c7f2f56718a",
+     "text": "Il est midi vingt-cinq.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "156d7eda8c5b56",
      "text": "Oui ! Le robot, ce n'est pas un fruit.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "156e41c94bc726",
+     "text": "Il est cinq heures moins vingt-cinq.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -40319,6 +44138,13 @@
      ]
     },
     {
+     "key": "15988b1bc2f133",
+     "text": "Il est sept heures moins dix.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "159df2b9fdc12c",
      "text": "et une orange : c'est pareil.",
      "games": [
@@ -40330,6 +44156,13 @@
      "text": "Ici, le chien est derrière les boîtes. Essaie encore !",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "15a8dd6088c8c1",
+     "text": "Il est midi moins dix.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -40403,6 +44236,13 @@
      ]
     },
     {
+     "key": "15f0acae333003",
+     "text": "Il est onze heures moins dix.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "15f4551d23cd12",
      "text": "Oui, c'est violet, comme l'aubergine !",
      "games": [
@@ -40438,6 +44278,13 @@
      ]
     },
     {
+     "key": "15ff108d7a514f",
+     "text": "Il est onze heures moins vingt-cinq.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1605727f056a07",
      "text": "Oui ! Le chat fait miaou !",
      "games": [
@@ -40449,6 +44296,13 @@
      "text": "et un ballon de basket.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "1611f8538a5a67",
+     "text": "Il est cinq heures.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -40595,10 +44449,24 @@
      ]
     },
     {
+     "key": "166052a798120b",
+     "text": "Il est deux heures dix.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "16644220387ff7",
      "text": "Quelle lettre vient après pé ?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "16688dad371d5f",
+     "text": "Il est onze heures et demie.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -40609,10 +44477,24 @@
      ]
     },
     {
+     "key": "166df30f6ebfdf",
+     "text": "Il est quatre heures vingt.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1672f7130b07b5",
      "text": "Étoile ! Bravo !",
      "games": [
       "shapeSorter"
+     ]
+    },
+    {
+     "key": "16752032edf9ca",
+     "text": "Il est cinq heures moins dix.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -40691,6 +44573,13 @@
      "text": "et un ours : c'est pareil.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "169cb589aa729f",
+     "text": "Il est quatre heures moins le quart.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -40856,10 +44745,24 @@
      ]
     },
     {
+     "key": "171ca491b501c5",
+     "text": "Il est cinq heures et demie.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "171cbc3952d419",
      "text": "Sortir la poubelle ! Bravo !",
      "games": [
       "chores"
+     ]
+    },
+    {
+     "key": "171dd892d9929d",
+     "text": "Il est dix heures moins cinq.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -40991,6 +44894,13 @@
      ]
     },
     {
+     "key": "178caef260c137",
+     "text": "Il est six heures moins dix.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "178f4c86caa2db",
      "text": "Quel nombre vient avant quarante-sept ?",
      "games": [
@@ -41098,10 +45008,24 @@
      ]
     },
     {
+     "key": "17e62d87878e8b",
+     "text": "Règle l'horloge à cette heure.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "17ea1c6e6383ed",
      "text": "Par quelle lettre commence ananas ?",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "17f06ca0446882",
+     "text": "Il est trois heures moins vingt.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -41162,12 +45086,26 @@
      ]
     },
     {
+     "key": "18060527f480b0",
+     "text": "Il est dix heures moins vingt-cinq.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "180becf30fa13d",
      "text": "trois",
      "games": [
       "lettersNumbers",
       "numbers",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "180ebf62b72d77",
+     "text": "Il est six heures cinq.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -41204,6 +45142,13 @@
      "games": [
       "alphabet",
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1820bf1adfc0eb",
+     "text": "Il est quatre heures et demie.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -41254,6 +45199,13 @@
      "text": "La casquette, c'est un vêtement. Essaie encore !",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "184aae5f3dc6c2",
+     "text": "Il est huit heures.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -41498,6 +45450,13 @@
      ]
     },
     {
+     "key": "18fe962fa0fe76",
+     "text": "Il est dix heures et quart.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1901b852c231bf",
      "text": "Qui fait meuh ?",
      "games": [
@@ -41541,6 +45500,13 @@
      ]
     },
     {
+     "key": "191ea67ae489b6",
+     "text": "Il est six heures moins cinq.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1924bf75a9e1de",
      "text": "Oui ! Le ballon, ce n'est pas un vêtement.",
      "games": [
@@ -41559,6 +45525,13 @@
      "text": "Cercle !",
      "games": [
       "shapeSorter"
+     ]
+    },
+    {
+     "key": "1932fabcc287df",
+     "text": "Il est quatre heures moins cinq.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -41615,6 +45588,20 @@
      "text": "Quelle lettre vient avant ku ?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1963f708ce16ce",
+     "text": "Il est une heure dix.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "196ac256f4da38",
+     "text": "Il est dix heures et demie.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -41934,6 +45921,13 @@
      ]
     },
     {
+     "key": "1a4f0697c384ec",
+     "text": "Il est midi moins le quart.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1a5138a9593721",
      "text": "cinéma",
      "games": [
@@ -42008,6 +46002,20 @@
      "text": "Oui ! Le ballon est loin de l'arbre.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1a83f088fd9b72",
+     "text": "Il est huit heures vingt-cinq.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "1a85ec9e36e491",
+     "text": "Pas encore. La petite aiguille montre l'heure et la grande, les minutes.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -42086,6 +46094,13 @@
      "text": "Tu as gagné 24 points !",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1ab6c0daed4d93",
+     "text": "Il est dix heures.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -42264,6 +46279,13 @@
      ]
     },
     {
+     "key": "1b5b8e2ff1a669",
+     "text": "Il est une heure moins le quart.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1b5f541731ff79",
      "text": "trente-quatre",
      "games": [
@@ -42290,6 +46312,13 @@
      "text": "Dessine le chiffre cinq",
      "games": [
       "drawNumbers"
+     ]
+    },
+    {
+     "key": "1b6e55bca74f9a",
+     "text": "Il est onze heures moins vingt.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -42426,6 +46455,13 @@
      "text": "erre",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1bc86d1cd5b9de",
+     "text": "Il est onze heures moins le quart.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -42634,6 +46670,13 @@
      ]
     },
     {
+     "key": "1c465d1ab3e059",
+     "text": "Il est cinq heures moins cinq.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1c4d0088a260bd",
      "text": "Ça, c'est enne.",
      "games": [
@@ -42826,6 +46869,13 @@
      ]
     },
     {
+     "key": "1cc30bb70479b6",
+     "text": "Il est deux heures moins vingt-cinq.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1cc4c3b7ac5647",
      "text": "Trapèze !",
      "games": [
@@ -42844,6 +46894,13 @@
      "text": "et des cerises : c'est pareil.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "1ccb411c0456f8",
+     "text": "Quelle heure est-il ?",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -42931,10 +46988,24 @@
      ]
     },
     {
+     "key": "1cfbfc8bb39c08",
+     "text": "Il est six heures vingt.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1d0a07df3457a4",
      "text": "Oui ! Deux !",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1d1a1fefa9673c",
+     "text": "Il est sept heures vingt.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -43001,6 +47072,13 @@
      ]
     },
     {
+     "key": "1d5019afd8663d",
+     "text": "Il est une heure moins dix.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1d50c3423033c2",
      "text": "Trouve le ballon dans l'arbre.",
      "games": [
@@ -43036,6 +47114,20 @@
      ]
     },
     {
+     "key": "1d62ca2c32d30f",
+     "text": "Il est dix heures vingt.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
+     "key": "1d647c8745a540",
+     "text": "Il est onze heures vingt-cinq.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1d681d7c6c05e5",
      "text": "Oui ! Le ballon de baudruche, ce n'est pas un véhicule.",
      "games": [
@@ -43047,6 +47139,13 @@
      "text": "Où est le nombre quarante-quatre ?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1d8192a2bb455e",
+     "text": "Il est dix heures moins le quart.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -43099,6 +47198,13 @@
      ]
     },
     {
+     "key": "1da22a6a478150",
+     "text": "Il est une heure moins cinq.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1da6e497f6b7fe",
      "text": "Oui ! Le chien est à côté de la table.",
      "games": [
@@ -43148,6 +47254,13 @@
      ]
     },
     {
+     "key": "1dc1201c9b7088",
+     "text": "Il est sept heures moins cinq.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1dc1ec174684ce",
      "text": "i",
      "games": [
@@ -43173,6 +47286,13 @@
      "text": "Par quelle lettre commence araignée ?",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "1ddb7226d3953c",
+     "text": "Il est onze heures vingt.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -43298,6 +47418,13 @@
      ]
     },
     {
+     "key": "1e2a4bb623a498",
+     "text": "Il est une heure moins vingt-cinq.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1e38a950135e36",
      "text": "Oui ! La banane, ce n'est pas un animal.",
      "games": [
@@ -43316,6 +47443,13 @@
      "text": "soixante-treize",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1e4735b56de13b",
+     "text": "Il est onze heures dix.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -43351,6 +47485,13 @@
      "text": "Trouve le ballon sur une boîte.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1e5a6eff9f830c",
+     "text": "Il est huit heures moins cinq.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -43431,6 +47572,13 @@
      ]
     },
     {
+     "key": "1ea6e1fbba5a73",
+     "text": "Il est trois heures cinq.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1ea9abb78bed1b",
      "text": "Où est le nombre quatre ?",
      "games": [
@@ -43456,6 +47604,13 @@
      "text": "et un soleil : ce n'est pas pareil.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "1ed10714f972ee",
+     "text": "Il est trois heures dix.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -43494,6 +47649,13 @@
      ]
     },
     {
+     "key": "1eed96d76b86b2",
+     "text": "Il est une heure cinq.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1ef2ec1b4e99f0",
      "text": "cœur",
      "games": [
@@ -43529,10 +47691,24 @@
      ]
     },
     {
+     "key": "1f079da09fc5fe",
+     "text": "Il est neuf heures dix.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1f0938c6a530e0",
      "text": "Ici, le chien est entre les boîtes. Essaie encore !",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1f0d7f3d3ec1bd",
+     "text": "Il est neuf heures moins vingt-cinq.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -43568,6 +47744,13 @@
      "text": "Ici, l'ourson est loin de l'arbre. Essaie encore !",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1f2953685ef798",
+     "text": "Il est six heures et demie.",
+     "games": [
+      "clock"
      ]
     },
     {
@@ -43770,6 +47953,13 @@
      ]
     },
     {
+     "key": "1fba1070d1a593",
+     "text": "Il est sept heures moins vingt-cinq.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1fc4a1dca2f81e",
      "text": "parc",
      "games": [
@@ -43805,10 +47995,24 @@
      ]
     },
     {
+     "key": "1fd8d8a292453d",
+     "text": "Il est midi vingt.",
+     "games": [
+      "clock"
+     ]
+    },
+    {
      "key": "1fe1f6c5462c42",
      "text": "pomme",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "1fe2f06fdad3c2",
+     "text": "Il est trois heures moins vingt-cinq.",
+     "games": [
+      "clock"
      ]
     },
     {

@@ -89,6 +89,12 @@ export const GAME_SETTINGS = {
     // Las N primeras letras del abecedario del idioma (27 = todas, también con Ñ).
     letterCount: { default: 27, min: 3, max: 27, step: 1 },
   },
+  clock: {
+    rounds: { default: 6, min: 1, max: 20, step: 1 },
+    options: { default: 3, min: 2, max: 4, step: 1 },
+    // 1 = los minutos (00, 05, 10…) alrededor del reloj de agujas, de ayuda; 0 = sin ellos.
+    minuteLabels: { default: 1, min: 0, max: 1, step: 1 },
+  },
   lettersNumbers: {
     rounds: { default: 6, min: 2, max: 20, step: 1 }, // en "ordenar", la mitad (cada ronda son varios toques)
     options: { default: 4, min: 2, max: 6, step: 1 },
