@@ -381,7 +381,7 @@
       },
       "polarGangsters": {
         "title": "Polar Gangsters",
-        "description": "Slide your penguin to catch coins and dodge the saws!"
+        "description": "Catch coins, grab power-ups and dodge the polar bear's saws!"
       },
       "polarGangstersAdventure": {
         "title": "Polar Gangsters: Adventure",
@@ -1137,7 +1137,7 @@
     },
     "polarGangsters": {
       "pick": "Pick your penguin",
-      "hint": "Tap a lane or use the arrows to move. Catch coins, avoid saws!",
+      "hint": "Tap or drag on the ice, or use the arrows, to move. Catch {{goal}} coins and dodge the saws!",
       "win": "You won!",
       "lose": "Good try!",
       "again": "Play again",
@@ -1153,6 +1153,45 @@
         "p4": "Stryker Fist",
         "p5": "Genius Lee",
         "p6": "Lady Beachy"
+      },
+      "changeHero": "Change penguin",
+      "ready": "Ready…",
+      "go": "Go!",
+      "startSpeech": "Catch the coins and dodge the saws!",
+      "newRecord": "New record!",
+      "best_one": "Best time: {{count}} second",
+      "best_other": "Best time: {{count}} seconds",
+      "time_one": "{{count}} second",
+      "time_other": "{{count}} seconds",
+      "caught_one": "You caught {{count}} of {{goal}} coins",
+      "caught_other": "You caught {{count}} of {{goal}} coins",
+      "stars_one": "{{count}} star",
+      "stars_other": "{{count}} stars",
+      "progress": "{{coins}} of {{goal}} coins",
+      "soundOn": "Turn sound on",
+      "soundOff": "Turn sound off",
+      "fieldLabel": "Ice track: tap or drag to move your penguin",
+      "legend": {
+        "coin": {
+          "name": "Coin",
+          "value": "+1"
+        },
+        "shield": {
+          "name": "Shield",
+          "value": "Blocks a saw"
+        },
+        "heart": {
+          "name": "Heart",
+          "value": "+1 life"
+        },
+        "magnet": {
+          "name": "Magnet",
+          "value": "Pulls coins"
+        },
+        "saw": {
+          "name": "Saw",
+          "value": "Dodge it!"
+        }
       }
     },
     "polarGangstersAdventure": {

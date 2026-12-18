@@ -106,8 +106,7 @@ const GAMES = {
     });
   },
   polarGangsters: (t, say) => {
-    say(t('games.polarGangsters.win'));
-    say(t('games.polarGangsters.lose'));
+    ['startSpeech', 'win', 'lose', 'newRecord'].forEach((k) => say(t(`games.polarGangsters.${k}`)));
   },
   polarGangstersAdventure: (t, say) => {
     ['win', 'lose', 'timeUp'].forEach((k) => say(t(`games.polarGangstersAdventure.${k}`)));

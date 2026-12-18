@@ -381,7 +381,7 @@
       },
       "polarGangsters": {
         "title": "Polar Gangsters",
-        "description": "Mova o seu pinguim para apanhar moedas e desviar das serras!"
+        "description": "Apanha moedas, agarra poderes e foge das serras do urso polar!"
       },
       "polarGangstersAdventure": {
         "title": "Polar Gangsters: Aventura",
@@ -1137,7 +1137,7 @@
     },
     "polarGangsters": {
       "pick": "Escolhe o teu pinguim",
-      "hint": "Toca numa faixa ou usa as setas para mover. Apanha moedas e foge das serras!",
+      "hint": "Toca ou arrasta no gelo, ou usa as setas, para te mexeres. Apanha {{goal}} moedas e foge das serras!",
       "win": "Ganhaste!",
       "lose": "Boa tentativa!",
       "again": "Jogar outra vez",
@@ -1153,6 +1153,45 @@
         "p4": "Stryker Fist",
         "p5": "Genius Lee",
         "p6": "Lady Beachy"
+      },
+      "changeHero": "Mudar de pinguim",
+      "ready": "Preparado…?",
+      "go": "Já!",
+      "startSpeech": "Apanha as moedas e foge das serras!",
+      "newRecord": "Novo recorde!",
+      "best_one": "Melhor tempo: {{count}} segundo",
+      "best_other": "Melhor tempo: {{count}} segundos",
+      "time_one": "{{count}} segundo",
+      "time_other": "{{count}} segundos",
+      "caught_one": "Apanhaste {{count}} de {{goal}} moedas",
+      "caught_other": "Apanhaste {{count}} de {{goal}} moedas",
+      "stars_one": "{{count}} estrela",
+      "stars_other": "{{count}} estrelas",
+      "progress": "{{coins}} de {{goal}} moedas",
+      "soundOn": "Ligar o som",
+      "soundOff": "Desligar o som",
+      "fieldLabel": "Pista de gelo: toca ou arrasta para mexer o teu pinguim",
+      "legend": {
+        "coin": {
+          "name": "Moeda",
+          "value": "+1"
+        },
+        "shield": {
+          "name": "Escudo",
+          "value": "Trava uma serra"
+        },
+        "heart": {
+          "name": "Coração",
+          "value": "+1 vida"
+        },
+        "magnet": {
+          "name": "Íman",
+          "value": "Atrai moedas"
+        },
+        "saw": {
+          "name": "Serra",
+          "value": "Foge dela!"
+        }
       }
     },
     "polarGangstersAdventure": {
