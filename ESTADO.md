@@ -2,7 +2,7 @@
 
 Foto del estado actual de la web (rama `main`) para que los agentes no tengan que comprobarlo todo al empezar cada tarea. **Léelo antes de verificar nada**: si lo que necesitas está aquí, fíate de ello y no vuelvas a lanzar las comprobaciones.
 
-**Última actualización:** 2026-12-18, tras el PR #51 (inicio de sesión: límite de correos y código ya recibido).
+**Última actualización:** 2026-12-18, tras los PRs #51 (inicio de sesión) y #55 (Navidad).
 
 ## Cómo mantenerlo
 
@@ -73,6 +73,10 @@ Perfil: **P** = Peques (`kid`), **M** = Mayores (`adult`).
 | | `ticTacToe` | P+M | |
 | | `tapTheFly` | P+M | |
 
+## Temporada
+
+- **Navidad** (del 1 de diciembre al 6 de enero, `src/config/christmas.js`): nieve ligera con el botón ❄️ para apagarla y un regalo mágico que cruza la pantalla (no en `/games` ni en el panel) y abre el cartel del sorteo, que lleva a `/contacto?tema=sorteo`. Fuera de esas fechas no se monta nada.
+
 ## Voces
 
 Audios grabados en `public/voice/<idioma>/<female|male>/` (2026-12-18): en 1701, es 1682, fr 1707, pt 1694 por voz. Lo que no tiene audio se dice con `speechSynthesis`.
@@ -82,7 +86,6 @@ Audios grabados en `public/voice/<idioma>/<female|male>/` (2026-12-18): en 1701,
 PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, confírmalo con `gh api repos/Loomart/LuisFigueira/pulls`):
 
 - #52 Motor de voz Azure Speech.
-- #55 Navidad: nieve ligera y regalo mágico del sorteo.
 
 ## Problemas conocidos
 
@@ -91,4 +94,5 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 ## Registro de cambios
 
 - 2026-12-18: se crea este fichero (estado tras el PR #53).
+- 2026-12-18: PR #55 fusionado (Navidad: nieve y regalo del sorteo).
 - 2026-12-18: PR #51 fusionado (inicio de sesión: explica el límite de correos y deja usar un código ya recibido).
