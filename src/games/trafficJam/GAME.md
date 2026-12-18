@@ -12,7 +12,7 @@ Puzle de coches deslizantes en un tablero 6×6, inspirado en los juegos de mesa 
 | `src/games/trafficJam/vehicles.js` | Dibujo de coches y camiones con `Graphics` (sin imágenes) y paleta de colores. |
 | `src/games/trafficJam/solver.js` | Formato del tablero, `parseBoard`, `slideRange` y `solve` (BFS). Sin Phaser: lo usan el juego y los scripts. |
 | `src/games/trafficJam/levels.js` | **Generado** por `scripts/trafficJam/pick.mjs`: `LEVELS`, `TIERS`, `LEVELS_PER_TIER`, `starsFor`. |
-| `scripts/trafficJam/` | `generate.mjs` (genera puzles por escalada), `targets.mjs` (dificultad de cada nivel), `pick.mjs` (elige los 40 y escribe `levels.js`), `verify.mjs` (`npm run verify:traffic-jam`). |
+| `scripts/trafficJam/` | `generate.mjs` (genera puzles por escalada, varios por combinación de movimientos y vehículos), `targets.mjs` (movimientos y vehículos buscados en cada nivel, y `MAX_STEP`), `similar.mjs` (detecta niveles casi iguales), `pick.mjs` (elige los 40 y escribe `levels.js`), `verify.mjs` (`npm run verify:traffic-jam`). |
 
 ## Reglas
 
@@ -27,14 +27,21 @@ Puzle de coches deslizantes en un tablero 6×6, inspirado en los juegos de mesa 
 
 Cadena de 36 caracteres, fila a fila: `.` vacía, `A` coche rojo (horizontal, fila 2), otra letra = vehículo. Ejemplo (2 movimientos): `..BBB.....C.AA..C.....C.............`.
 
-## Cambiar o regenerar niveles
+## Curva de dificultad
+
+- Movimientos mínimos: principiante 2-9, intermedio 10-16, avanzado 17-26, experto 27-36. Vehículos: de 3 a unos 13, subiendo poco a poco también al cambiar de dificultad.
+- De un nivel al siguiente los movimientos nunca bajan, y ni los movimientos ni los vehículos suben más de 2 (`MAX_STEP`).
+- Ningún nivel puede tener más de la mitad de sus vehículos (sin contar el rojo) en el mismo sitio que otro (`similar.mjs`): la escalada de `generate.mjs` produce tableros casi iguales con mínimos seguidos, y antes se colaban como niveles distintos.
+
+Los tableros de más de 30 movimientos salen poco: hacen falta varias semillas de unos minutos cada una.
 
 ```bash
-node scripts/trafficJam/generate.mjs /tmp/pool1.json 300 1   # repetir con otras semillas
+node scripts/trafficJam/generate.mjs /tmp/pool1.json 540 1   # repetir con otras semillas, en paralelo
 node scripts/trafficJam/pick.mjs /tmp/pool1.json /tmp/pool2.json
-npm run verify:traffic-jam   # obligatorio: con solución, mínimo correcto, sin repetidos, dificultad creciente
+npm run verify:traffic-jam   # obligatorio: con solución, mínimo correcto, sin repetidos ni casi repetidos, dificultad creciente sin saltos
 ```
 
 ## Registro de cambios
 
 - 2026-12-17: primera versión (40 niveles, de 2 a 36 movimientos mínimos).
+- 2026-12-18: 40 niveles nuevos. Había 17 casi repetidos (el mismo tablero con un coche movido) y el nivel 11 saltaba de 5 a 13 vehículos. Curva más suave (2 a 36 movimientos, 3 a ~13 vehículos), `similar.mjs` y comprobaciones nuevas en `verify.mjs`.

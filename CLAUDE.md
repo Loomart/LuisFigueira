@@ -12,7 +12,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - `npm run build`: Production build to `dist/`, then `scripts/build/spa-pages.mjs` writes `dist/<route>.html` for each public route (so GitHub Pages answers deep links with 200, each with its own canonical) and `dist/404.html` as the SPA fallback. Keep its `ROUTES`, `public/sitemap.xml` and `src/App.jsx` in step.
 - `npm run preview`: Preview the production build.
 - `npm run lint`: ESLint.
-- `npm run verify:traffic-jam`: re-solves the 40 Traffic Jam levels (BFS) and checks they are solvable, their stored minimum is right and difficulty never drops.
+- `npm run verify:traffic-jam`: re-solves the 40 Traffic Jam levels (BFS) and checks they are solvable, their stored minimum is right, no two are near copies and difficulty never drops nor jumps.
 - `npm run verify:screw-jam`: checks the 124 Screws levels are solvable, not stuck from the start and never get easier.
 - `npm run verify:sudoku`: checks the 124 Sudoku levels (31 per tier) have exactly one solution, are solvable by logic alone with their tier's techniques, never get easier and keep the ids that saved progress uses.
 - `npm run voice:missing`: runs the inventory, then `generate.py --prune` with the `.venv-voice` Python (or `VOICE_PYTHON`), so only missing audios are recorded (32 kbps mp3).

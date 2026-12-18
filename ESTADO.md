@@ -2,7 +2,7 @@
 
 Foto del estado actual de la web (rama `main`) para que los agentes no tengan que comprobarlo todo al empezar cada tarea. **Léelo antes de verificar nada**: si lo que necesitas está aquí, fíate de ello y no vuelvas a lanzar las comprobaciones.
 
-**Última actualización:** 2026-12-18, tras los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad) y #52/#56 (voces de Azure).
+**Última actualización:** 2026-12-18, tras los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad), #52/#56 (voces de Azure) y el de los niveles nuevos de Atasco.
 
 ## Cómo mantenerlo
 
@@ -19,7 +19,7 @@ Foto del estado actual de la web (rama `main`) para que los agentes no tengan qu
 |---|---|
 | `npm run lint` | ✅ limpio |
 | `npm run build` | ✅ |
-| `npm run verify:traffic-jam` | ✅ 40 niveles |
+| `npm run verify:traffic-jam` | ✅ 40 niveles, sin casi repetidos ni saltos de dificultad |
 | `npm run verify:screw-jam` | ✅ 124 niveles |
 | `npm run verify:sudoku` | ✅ 124 niveles (31 por pestaña) |
 | `npm run voice:check` | ✅ inventario de voces al día |
@@ -56,7 +56,7 @@ Perfil: **P** = Peques (`kid`), **M** = Mayores (`adult`).
 | | `colors` | P | |
 | | `shapeSorter` | P | |
 | | `clock` | P | ¿Qué hora es? |
-| | `trafficJam` | P+M | 40 niveles, Phaser |
+| | `trafficJam` | P+M | 40 niveles (2-36 movimientos, 3-12 vehículos), Phaser |
 | | `screwJam` | P+M | 124 niveles, Phaser 2.5D |
 | | `sudoku` | P+M | 124 niveles en 4 pestañas |
 | Descubrir | `animalSounds` | P | |
@@ -98,3 +98,4 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 - 2026-12-18: PR #55 fusionado (Navidad: nieve y regalo del sorteo).
 - 2026-12-18: PR #58 (pino de Navidad de fondo con adornos, luces y regalos).
 - 2026-12-18: PR #52 fusionado (motor Azure Speech) y voces de es y pt fijadas en Azure (Irene, Arnau, Fernanda, Duarte).
+- 2026-12-18: Atasco con 40 niveles nuevos: sin casi repetidos y sin el salto de 5 a 13 vehículos del nivel 11; `verify:traffic-jam` lo comprueba.
