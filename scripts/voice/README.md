@@ -27,7 +27,7 @@ Los audios van a `public/voice/<idioma>/<female|male>/<clave>.mp3`, con un `inde
 | fr | Kokoro `ff_siwis` | Piper `fr_FR-upmc-medium`, voz «pierre» |
 
 - **Francés masculino**: Kokoro solo tiene una voz francesa (femenina), así que la masculina sale de Piper.
-- **Portugués**: las voces de Kokoro son de **Brasil**; la web está en portugués de Portugal. Hay una alternativa de Piper, `pt_PT-tugão-medium` (en `voices.json` → `alternatives`), pero **no está comprobado** ni su género ni su acento: su ficha dice que partió de una voz inglesa de EE. UU. Antes de usarla, escúchala con `generate.py` en una carpeta de prueba.
+- **Portugués**: las voces de Kokoro son de **Brasil** y la web está en portugués de Portugal. Se escucharon alternativas de Portugal y **se decidió seguir con las brasileñas** (`pf_dora` y `pm_alex`). Si algún día quieres cambiarlo: en `voices.json` → `alternatives` está `pt_PT-tugão-medium` de Piper (portugués de Portugal, datos CC0). Aunque antes se daba por masculina, **suena femenina**: su ficha dice que se afinó desde la voz inglesa de Cori Samuel (Hi-Fi TTS 92), y su tono medio ronda los 210 Hz, como `pf_dora`; sirve, por tanto, para `voices.pt.female`. Ojo: `generate.py` no consigue descargarla sola por la «ã» del nombre; bájala a mano a `scripts/voice/.models/` (`pt_PT-tugão-medium.onnx` y `.onnx.json`, de `pt/pt_PT/tug%C3%A3o/medium/` en https://huggingface.co/rhasspy/piper-voices). Otras voces de Portugal en Hugging Face (Dii, femenina; Miro, masculina) son solo para uso no comercial (CC BY-NC-ND 4.0).
 - Velocidad 0.9 (un poco más lenta que la normal, para niños). Se cambia con `speed` en `voices.json`.
 
 ## Generar los audios
@@ -60,7 +60,7 @@ Opciones útiles:
 - `--dry-run`: cuenta lo que falta sin generar nada.
 - `--force`: rehace audios aunque ya existan.
 - `--prune`: borra audios de frases que ya no existen (tras cambiar textos).
-- `--bitrate 32`: mp3 más ligeros (por defecto 40 kbps, mono).
+- `--bitrate 40`: mp3 con algo más de calidad (por defecto 32 kbps, mono). Cambiarlo rehace todos los audios.
 
 **Reanudable**: Ctrl+C para después del audio en curso y guarda el índice; vuelve a lanzar el mismo comando y sigue donde lo dejó. **Idempotente**: si no ha cambiado nada, no genera nada. Si cambias una voz o su velocidad en `voices.json`, ese idioma y género se regeneran enteros solos.
 
@@ -81,7 +81,7 @@ git add public/voice
 git commit -m "Voces: audios generados con Kokoro"
 ```
 
-Pesa unos 40-60 MB en total (lo dice `public/voice/manifest.json`), pero cada visitante solo descarga la lista de su idioma y voz (~20 KB) y cada audio cuando se dice.
+Pesa unos 53 MB en total (lo dice `public/voice/manifest.json`), pero cada visitante solo descarga la lista de su idioma y voz (~20 KB) y cada audio cuando se dice.
 
 ## Cuando cambian los textos
 
