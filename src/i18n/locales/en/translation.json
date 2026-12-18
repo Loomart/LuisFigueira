@@ -411,6 +411,10 @@
         "title": "Sudoku",
         "description": "Fill the grid so no picture or number repeats in a row, column or box. 124 puzzles, from 4×4 fruit and cars to expert 9×9!"
       },
+      "maze": {
+        "title": "Mazes",
+        "description": "Take the mouse to the cheese, the rabbit to the carrot… 108 square, honeycomb and round mazes, each one a little harder."
+      },
       "clock": {
         "title": "What time is it?",
         "description": "Analog and digital clocks: read the time, move the hands and match clocks."
@@ -1572,6 +1576,72 @@
         "snail": "snail",
         "caterpillar": "caterpillar",
         "ant": "ant"
+      }
+    },
+    "maze": {
+      "intro": "Pick who plays and a kind of maze. Every level is a little harder!",
+      "themePick": "Who plays?",
+      "shapePick": "Kind of maze",
+      "shapes": {
+        "square": "Square",
+        "hex": "Honeycomb",
+        "round": "Round"
+      },
+      "progress": "{{done}} of {{total}} mazes solved",
+      "noSave": "Preference cookies are off: your progress is forgotten when you close the page.",
+      "levels": "Levels",
+      "level": "Level {{n}}",
+      "solved": "solved",
+      "withStars_one": "with {{count}} star",
+      "withStars_other": "with {{count}} stars",
+      "starsLeft_one": "{{count}} star to go",
+      "starsLeft_other": "{{count}} stars to go",
+      "starsDone": "You have all the stars!",
+      "needStars": "You still need some stars!",
+      "boardLabel": "Maze. Use the arrow keys to move the character along the paths.",
+      "help": "Drag your finger along the paths or use the arrow keys. If you take a wrong turn, go back the way you came.",
+      "hint": "Hint",
+      "reset": "Start again",
+      "next": "Next level",
+      "again": "Play again",
+      "allDone": "That was the last maze of this kind! You're a great explorer!",
+      "themes": {
+        "mouse": {
+          "name": "The mouse and the cheese",
+          "goal": "Take the mouse to the cheese.",
+          "goalStars": "Collect the stars and take the mouse to the cheese.",
+          "win": "Well done! The mouse has its cheese!"
+        },
+        "rabbit": {
+          "name": "The rabbit and the carrot",
+          "goal": "Take the rabbit to the carrot.",
+          "goalStars": "Collect the stars and take the rabbit to the carrot.",
+          "win": "Well done! The rabbit has its carrot!"
+        },
+        "bee": {
+          "name": "The bee and the flower",
+          "goal": "Take the bee to the flower.",
+          "goalStars": "Collect the stars and take the bee to the flower.",
+          "win": "Well done! The bee has found its flower!"
+        },
+        "penguin": {
+          "name": "The penguin and the fish",
+          "goal": "Take the penguin to the fish.",
+          "goalStars": "Collect the stars and take the penguin to the fish.",
+          "win": "Well done! The penguin has its fish!"
+        },
+        "rocket": {
+          "name": "The rocket and the planet",
+          "goal": "Fly the rocket to the planet.",
+          "goalStars": "Collect the stars and fly the rocket to the planet.",
+          "win": "Well done! The rocket has reached the planet!"
+        },
+        "dog": {
+          "name": "The dog and the bone",
+          "goal": "Take the dog to the bone.",
+          "goalStars": "Collect the stars and take the dog to the bone.",
+          "win": "Well done! The dog has its bone!"
+        }
       }
     },
     "player": {

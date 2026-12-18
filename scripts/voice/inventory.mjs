@@ -23,6 +23,7 @@ import { COLORS } from '../../src/data/colors.js';
 import { GROUPS } from '../../src/data/oddOneOut.js';
 import { ITEMS, PLACES } from '../../src/data/positions.js';
 import { CATEGORIES as WHAT_IS_IT } from '../../src/data/whatIsIt.js';
+import { THEMES as MAZE_THEMES } from '../../src/games/maze/themes.js';
 import { LEVELS as CLOCK_LEVELS, timesOf, sayTime } from '../../src/games/clock/time.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
@@ -246,6 +247,11 @@ const GAMES = {
   trafficJam: (t, say) => { say(t('games.trafficJam.goal')); say(t('games.trafficJam.wellDone')); },
   screwJam: (t, say) => { say(t('games.screwJam.goal')); say(t('games.screwJam.wellDone')); },
   sudoku: (t, say) => { say(t('games.sudoku.goal')); say(t('games.sudoku.wellDone')); },
+  // Laberintos: consigna (sin o con estrellas) y victoria de cada temática, y el aviso de que faltan estrellas.
+  maze: (t, say) => {
+    MAZE_THEMES.forEach(({ id }) => ['goal', 'goalStars', 'win'].forEach((k) => say(t(`games.maze.themes.${id}.${k}`))));
+    say(t('games.maze.needStars'));
+  },
 };
 
 /** { lang: Map(key → { key, text, games:Set }) } y recuento por juego. */

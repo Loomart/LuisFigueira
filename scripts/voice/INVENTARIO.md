@@ -38,7 +38,8 @@ Las frases con muchas combinaciones se graban por trozos y la web las encadena:
 | trafficJam | 2 | 2 | 2 | 2 |
 | screwJam | 2 | 2 | 2 | 2 |
 | sudoku | 2 | 2 | 2 | 2 |
-| **Total sin repetir** | **1682** | **1701** | **1694** | **1707** |
+| maze | 19 | 19 | 19 | 19 |
+| **Total sin repetir** | **1701** | **1720** | **1713** | **1726** |
 
 Cada idioma se graba con dos voces (femenina y masculina).
 
@@ -1989,6 +1990,30 @@ Cada idioma se graba con dos voces (femenina y masculina).
 
 - ¡Muy bien! ¡Cuadrícula completa!
 - Rellena cada casilla vacía para que cada fila, cada columna y cada caja tengan todos los dibujos o números una sola vez.
+
+</details>
+
+<details><summary>maze (19)</summary>
+
+- ¡Aún te faltan estrellas!
+- ¡Muy bien! ¡El cohete ha llegado al planeta!
+- ¡Muy bien! ¡El conejo ya tiene su zanahoria!
+- ¡Muy bien! ¡El perro ya tiene su hueso!
+- ¡Muy bien! ¡El pingüino ya tiene su pez!
+- ¡Muy bien! ¡El ratón ya tiene su queso!
+- ¡Muy bien! ¡La abeja ha encontrado su flor!
+- Lleva a la abeja hasta la flor.
+- Lleva al conejo hasta la zanahoria.
+- Lleva al perro hasta el hueso.
+- Lleva al pingüino hasta el pez.
+- Lleva al ratón hasta el queso.
+- Lleva el cohete hasta el planeta.
+- Recoge las estrellas y lleva a la abeja hasta la flor.
+- Recoge las estrellas y lleva al conejo hasta la zanahoria.
+- Recoge las estrellas y lleva al perro hasta el hueso.
+- Recoge las estrellas y lleva al pingüino hasta el pez.
+- Recoge las estrellas y lleva al ratón hasta el queso.
+- Recoge las estrellas y lleva el cohete hasta el planeta.
 
 </details>
 
@@ -3959,6 +3984,30 @@ Cada idioma se graba con dos voces (femenina y masculina).
 
 </details>
 
+<details><summary>maze (19)</summary>
+
+- Collect the stars and fly the rocket to the planet.
+- Collect the stars and take the bee to the flower.
+- Collect the stars and take the dog to the bone.
+- Collect the stars and take the mouse to the cheese.
+- Collect the stars and take the penguin to the fish.
+- Collect the stars and take the rabbit to the carrot.
+- Fly the rocket to the planet.
+- Take the bee to the flower.
+- Take the dog to the bone.
+- Take the mouse to the cheese.
+- Take the penguin to the fish.
+- Take the rabbit to the carrot.
+- Well done! The bee has found its flower!
+- Well done! The dog has its bone!
+- Well done! The mouse has its cheese!
+- Well done! The penguin has its fish!
+- Well done! The rabbit has its carrot!
+- Well done! The rocket has reached the planet!
+- You still need some stars!
+
+</details>
+
 ## pt
 
 <details><summary>common (1)</summary>
@@ -5915,6 +5964,30 @@ Cada idioma se graba con dos voces (femenina y masculina).
 
 - Muito bem! A grelha está completa!
 - Preenche cada quadrado vazio para que cada linha, cada coluna e cada caixa tenham todos os desenhos ou números uma só vez.
+
+</details>
+
+<details><summary>maze (19)</summary>
+
+- Ainda te faltam estrelas!
+- Apanha as estrelas e leva a abelha até à flor.
+- Apanha as estrelas e leva o cão até ao osso.
+- Apanha as estrelas e leva o coelho até à cenoura.
+- Apanha as estrelas e leva o foguetão até ao planeta.
+- Apanha as estrelas e leva o pinguim até ao peixe.
+- Apanha as estrelas e leva o rato até ao queijo.
+- Leva a abelha até à flor.
+- Leva o cão até ao osso.
+- Leva o coelho até à cenoura.
+- Leva o foguetão até ao planeta.
+- Leva o pinguim até ao peixe.
+- Leva o rato até ao queijo.
+- Muito bem! A abelha encontrou a sua flor!
+- Muito bem! O cão já tem o seu osso!
+- Muito bem! O coelho já tem a sua cenoura!
+- Muito bem! O foguetão chegou ao planeta!
+- Muito bem! O pinguim já tem o seu peixe!
+- Muito bem! O rato já tem o seu queijo!
 
 </details>
 
@@ -7888,6 +7961,30 @@ Cada idioma se graba con dos voces (femenina y masculina).
 
 - Bravo ! La grille est complète !
 - Remplis chaque case vide pour que chaque ligne, chaque colonne et chaque carré aient tous les dessins ou chiffres une seule fois.
+
+</details>
+
+<details><summary>maze (19)</summary>
+
+- Bravo ! L'abeille a trouvé sa fleur !
+- Bravo ! La fusée est arrivée sur la planète !
+- Bravo ! La souris a son fromage !
+- Bravo ! Le chien a son os !
+- Bravo ! Le lapin a sa carotte !
+- Bravo ! Le pingouin a son poisson !
+- Emmène l'abeille jusqu'à la fleur.
+- Emmène la fusée jusqu'à la planète.
+- Emmène la souris jusqu'au fromage.
+- Emmène le chien jusqu'à l'os.
+- Emmène le lapin jusqu'à la carotte.
+- Emmène le pingouin jusqu'au poisson.
+- Il te manque encore des étoiles !
+- Ramasse les étoiles et emmène l'abeille jusqu'à la fleur.
+- Ramasse les étoiles et emmène la fusée jusqu'à la planète.
+- Ramasse les étoiles et emmène la souris jusqu'au fromage.
+- Ramasse les étoiles et emmène le chien jusqu'à l'os.
+- Ramasse les étoiles et emmène le lapin jusqu'à la carotte.
+- Ramasse les étoiles et emmène le pingouin jusqu'au poisson.
 
 </details>
 

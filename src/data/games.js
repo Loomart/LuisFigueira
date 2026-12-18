@@ -126,6 +126,14 @@ export const games = [
     cover: { colors: ['#ddd6fe', '#22c55e'], main: '🧩', extras: ['🍎', '9'] },
     component: lazy(() => import('../pages/Games/Sudoku')),
   },
+  {
+    id: 'maze',
+    emoji: '🐭',
+    category: 'learn',
+    audience: ['kid', 'adult'],
+    cover: { colors: ['#fef3c7', '#84cc16'], main: '🐭', extras: ['🧀', '⭐'] },
+    component: lazy(() => import('../pages/Games/Maze')),
+  },
 
   // Descubrir: el mundo que les rodea
   {
