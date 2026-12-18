@@ -1,79 +1,79 @@
 {
  "about": "Audios de voz de la web, generados por scripts/voice/generate.py. No editar a mano.",
- "generatedAt": "2026-12-18T01:04:02+00:00",
+ "generatedAt": "2026-12-18T13:31:05+00:00",
  "testTones": false,
- "megabytes": 54.7,
+ "megabytes": 108.22,
  "voices": {
   "es": {
    "female": {
     "engine": "kokoro",
     "voice": "ef_dora",
-    "audios": 935,
-    "phrases": 935,
+    "audios": 1682,
+    "phrases": 1682,
     "missing": 0,
-    "megabytes": 6.73
+    "megabytes": 13.79
    },
    "male": {
     "engine": "kokoro",
     "voice": "em_alex",
-    "audios": 935,
-    "phrases": 935,
+    "audios": 1682,
+    "phrases": 1682,
     "missing": 0,
-    "megabytes": 6.95
+    "megabytes": 14.21
    }
   },
   "en": {
    "female": {
     "engine": "kokoro",
     "voice": "af_heart",
-    "audios": 957,
-    "phrases": 957,
+    "audios": 1701,
+    "phrases": 1701,
     "missing": 0,
-    "megabytes": 6.12
+    "megabytes": 12.07
    },
    "male": {
     "engine": "kokoro",
     "voice": "am_michael",
-    "audios": 957,
-    "phrases": 957,
+    "audios": 1701,
+    "phrases": 1701,
     "missing": 0,
-    "megabytes": 6.61
+    "megabytes": 13.09
    }
   },
   "pt": {
    "female": {
     "engine": "kokoro",
     "voice": "pf_dora",
-    "audios": 950,
-    "phrases": 950,
+    "audios": 1694,
+    "phrases": 1694,
     "missing": 0,
-    "megabytes": 6.76
+    "megabytes": 13.54
    },
    "male": {
     "engine": "kokoro",
     "voice": "pm_alex",
-    "audios": 950,
-    "phrases": 950,
+    "audios": 1694,
+    "phrases": 1694,
     "missing": 0,
-    "megabytes": 6.93
+    "megabytes": 13.87
    }
   },
   "fr": {
    "female": {
     "engine": "kokoro",
     "voice": "ff_siwis",
-    "audios": 963,
-    "phrases": 963,
+    "audios": 1707,
+    "phrases": 1707,
     "missing": 0,
-    "megabytes": 6.46
+    "megabytes": 12.33
    },
    "male": {
     "engine": "piper",
     "voice": "fr_FR-upmc-medium",
-    "audios": 963,
-    "phrases": 963,
+    "audios": 1707,
+    "phrases": 1707,
     "missing": 0,
-    "megabytes": 8.15
+    "megabytes": 15.32
    }
   }
  },
@@ -81,6 +81,6 @@
   "Kokoro-82M (hexgrad), Apache 2.0: https://huggingface.co/hexgrad/Kokoro-82M",
   "Voz francesa femenina ff_siwis entrenada con SIWIS (CC BY 4.0): https://datashare.ed.ac.uk/handle/10283/2353",
   "Voz francesa masculina: Piper fr_FR-upmc-medium, voz «pierre» (UPMC/MaryTTS, CC BY-SA 4.0): https://huggingface.co/rhasspy/piper-voices",
-  "Si usas la alternativa pt_PT-tugão-medium de Piper: datos CC0"
+  "Si usas la alternativa pt_PT-tugão-medium de Piper: datos CC0, afinada desde hifi_tts_92 (Cori Samuel): https://huggingface.co/rhasspy/piper-voices"
  ]
 }
