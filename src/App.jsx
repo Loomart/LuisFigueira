@@ -11,6 +11,7 @@ import Contact from './pages/Contact';
 import Admin from './pages/Admin';
 import Games from './pages/Games';
 import Crypto from './pages/Crypto';
+import Privacy from './pages/Privacy';
 import NotFound from './pages/NotFound';
 import { useAuth } from './context/useAuth';
 import ConsentBanner from './components/ConsentBanner';
@@ -48,6 +49,7 @@ function App() {
           <Route path="/panel-privado-8743" element={<ProtectedRoute><Admin /></ProtectedRoute>} />
           <Route path="/games" element={<Games />} />
           <Route path="/crypto" element={<Crypto />} />
+          <Route path="/privacidad" element={<Privacy />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>

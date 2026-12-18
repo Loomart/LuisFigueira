@@ -61,7 +61,7 @@ Providers. Recommended order (most used on websites first):
 
 | Button | Supabase provider | Where to create the app | Notes |
 |---|---|---|---|
-| Google | Google | Google Cloud Console → APIs & Services → Credentials → OAuth client ID (Web) | Configure the consent screen first. |
+| Google | Google | Google Cloud Console → APIs & Services → Credentials → OAuth client ID (Web) | Configure the consent screen first; privacy policy URL: `https://luis-figueira.net/privacidad`. |
 | Apple | Apple | developer.apple.com → Identifiers (Services ID) + Keys (Sign in with Apple key) | Needs a paid Apple Developer account. The secret is a JWT made from the key and **expires every 6 months**. |
 | Microsoft | Azure | portal.azure.com → Microsoft Entra ID → App registrations | Account type: "personal Microsoft accounts and work/school". Azure tenant URL can stay empty. |
 | Facebook | Facebook | developers.facebook.com → My Apps → Create app (Consumer) → Facebook Login | Needs a privacy-policy URL and app review to go public. |

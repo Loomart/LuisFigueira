@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { loadEnabledProviders } from '../../config/authProviders';
 import { playerStore } from '../../lib/player';
@@ -141,7 +142,10 @@ const SignIn = ({ notice }) => {
         <p className={`pl-message is-${message.type}`} role="alert">{message.text}</p>
       )}
 
-      <p className="pl-note">{t('games.player.privacyNote')}</p>
+      <p className="pl-note">
+        {t('games.player.privacyNote')}{' '}
+        <Link to="/privacidad">{t('privacy.title')}</Link>
+      </p>
     </div>
   );
 };
