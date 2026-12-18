@@ -32,12 +32,13 @@ Las frases con muchas combinaciones se graban por trozos y la web las encadena:
 | sameDifferent | 101 | 101 | 101 | 101 |
 | spotTheDifference | 12 | 12 | 12 | 12 |
 | alphabet | 82 | 105 | 79 | 105 |
+| lettersNumbers | 388 | 383 | 383 | 383 |
 | tapTheFly | 229 | 228 | 246 | 236 |
 | clock | 151 | 151 | 151 | 151 |
 | trafficJam | 2 | 2 | 2 | 2 |
 | screwJam | 2 | 2 | 2 | 2 |
 | sudoku | 2 | 2 | 2 | 2 |
-| **Total sin repetir** | **1398** | **1420** | **1413** | **1426** |
+| **Total sin repetir** | **1682** | **1701** | **1694** | **1707** |
 
 Cada idioma se graba con dos voces (femenina y masculina).
 
@@ -1184,6 +1185,399 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - Esa es la uve.
 - Esa es la ye.
 - Esa es la zeta.
+
+</details>
+
+<details><summary>lettersNumbers (388)</summary>
+
+- ¡Casi! Prueba otra vez.
+- ¡Muy bien! ¡Están en orden!
+- ¡Nivel superado! ¡Muy bien!
+- ¡Sí! A de abeja.
+- ¡Sí! Be de barco.
+- ¡Sí! Catorce.
+- ¡Sí! Ce de casa.
+- ¡Sí! Cinco.
+- ¡Sí! Cincuenta.
+- ¡Sí! Cu de queso.
+- ¡Sí! Cuarenta y cinco.
+- ¡Sí! Cuarenta y cuatro.
+- ¡Sí! Cuarenta y dos.
+- ¡Sí! Cuarenta y nueve.
+- ¡Sí! Cuarenta y ocho.
+- ¡Sí! Cuarenta y seis.
+- ¡Sí! Cuarenta y siete.
+- ¡Sí! Cuarenta y tres.
+- ¡Sí! Cuarenta y uno.
+- ¡Sí! Cuarenta.
+- ¡Sí! Cuatro.
+- ¡Sí! De de dado.
+- ¡Sí! Diecinueve.
+- ¡Sí! Dieciocho.
+- ¡Sí! Dieciséis.
+- ¡Sí! Diecisiete.
+- ¡Sí! Diez.
+- ¡Sí! Doce.
+- ¡Sí! Dos.
+- ¡Sí! E de elefante.
+- ¡Sí! Efe de fresa.
+- ¡Sí! Ele de luna.
+- ¡Sí! Eme de manzana.
+- ¡Sí! Ene de nube.
+- ¡Sí! Eñe de ñu.
+- ¡Sí! Equis de xilófono.
+- ¡Sí! Erre de ratón.
+- ¡Sí! Ese de sol.
+- ¡Sí! Ge de gato.
+- ¡Sí! Hache de helado.
+- ¡Sí! I de isla.
+- ¡Sí! Jota de jirafa.
+- ¡Sí! Ka de kiwi.
+- ¡Sí! Nueve.
+- ¡Sí! O de oso.
+- ¡Sí! Ocho.
+- ¡Sí! Once.
+- ¡Sí! Pe de pato.
+- ¡Sí! Quince.
+- ¡Sí! Seis.
+- ¡Sí! Siete.
+- ¡Sí! Te de tomate.
+- ¡Sí! Trece.
+- ¡Sí! Treinta y cinco.
+- ¡Sí! Treinta y cuatro.
+- ¡Sí! Treinta y dos.
+- ¡Sí! Treinta y nueve.
+- ¡Sí! Treinta y ocho.
+- ¡Sí! Treinta y seis.
+- ¡Sí! Treinta y siete.
+- ¡Sí! Treinta y tres.
+- ¡Sí! Treinta y uno.
+- ¡Sí! Treinta.
+- ¡Sí! Tres.
+- ¡Sí! U de uvas.
+- ¡Sí! Uno.
+- ¡Sí! Uve de vaca.
+- ¡Sí! Uve doble de wafle.
+- ¡Sí! Veinte.
+- ¡Sí! Veinticinco.
+- ¡Sí! Veinticuatro.
+- ¡Sí! Veintidós.
+- ¡Sí! Veintinueve.
+- ¡Sí! Veintiocho.
+- ¡Sí! Veintiséis.
+- ¡Sí! Veintisiete.
+- ¡Sí! Veintitrés.
+- ¡Sí! Veintiuno.
+- ¡Sí! Ye de yoyó.
+- ¡Sí! Zeta de zanahoria.
+- ¿Cuántos hay? Cada tira tiene diez.
+- ¿Dónde está el número catorce?
+- ¿Dónde está el número cinco?
+- ¿Dónde está el número cincuenta?
+- ¿Dónde está el número cuarenta y cinco?
+- ¿Dónde está el número cuarenta y cuatro?
+- ¿Dónde está el número cuarenta y dos?
+- ¿Dónde está el número cuarenta y nueve?
+- ¿Dónde está el número cuarenta y ocho?
+- ¿Dónde está el número cuarenta y seis?
+- ¿Dónde está el número cuarenta y siete?
+- ¿Dónde está el número cuarenta y tres?
+- ¿Dónde está el número cuarenta y uno?
+- ¿Dónde está el número cuarenta?
+- ¿Dónde está el número cuatro?
+- ¿Dónde está el número diecinueve?
+- ¿Dónde está el número dieciocho?
+- ¿Dónde está el número dieciséis?
+- ¿Dónde está el número diecisiete?
+- ¿Dónde está el número diez?
+- ¿Dónde está el número doce?
+- ¿Dónde está el número dos?
+- ¿Dónde está el número nueve?
+- ¿Dónde está el número ocho?
+- ¿Dónde está el número once?
+- ¿Dónde está el número quince?
+- ¿Dónde está el número seis?
+- ¿Dónde está el número siete?
+- ¿Dónde está el número trece?
+- ¿Dónde está el número treinta y cinco?
+- ¿Dónde está el número treinta y cuatro?
+- ¿Dónde está el número treinta y dos?
+- ¿Dónde está el número treinta y nueve?
+- ¿Dónde está el número treinta y ocho?
+- ¿Dónde está el número treinta y seis?
+- ¿Dónde está el número treinta y siete?
+- ¿Dónde está el número treinta y tres?
+- ¿Dónde está el número treinta y uno?
+- ¿Dónde está el número treinta?
+- ¿Dónde está el número tres?
+- ¿Dónde está el número uno?
+- ¿Dónde está el número veinte?
+- ¿Dónde está el número veinticinco?
+- ¿Dónde está el número veinticuatro?
+- ¿Dónde está el número veintidós?
+- ¿Dónde está el número veintinueve?
+- ¿Dónde está el número veintiocho?
+- ¿Dónde está el número veintiséis?
+- ¿Dónde está el número veintisiete?
+- ¿Dónde está el número veintitrés?
+- ¿Dónde está el número veintiuno?
+- ¿Dónde está la a?
+- ¿Dónde está la be?
+- ¿Dónde está la ce?
+- ¿Dónde está la cu?
+- ¿Dónde está la de?
+- ¿Dónde está la e?
+- ¿Dónde está la efe?
+- ¿Dónde está la ele?
+- ¿Dónde está la eme?
+- ¿Dónde está la ene?
+- ¿Dónde está la eñe?
+- ¿Dónde está la equis?
+- ¿Dónde está la erre?
+- ¿Dónde está la ese?
+- ¿Dónde está la ge?
+- ¿Dónde está la hache?
+- ¿Dónde está la i?
+- ¿Dónde está la jota?
+- ¿Dónde está la ka?
+- ¿Dónde está la o?
+- ¿Dónde está la pe?
+- ¿Dónde está la te?
+- ¿Dónde está la u?
+- ¿Dónde está la uve doble?
+- ¿Dónde está la uve?
+- ¿Dónde está la ye?
+- ¿Dónde está la zeta?
+- ¿Qué letra falta?
+- ¿Qué letra va antes de la be?
+- ¿Qué letra va antes de la ce?
+- ¿Qué letra va antes de la cu?
+- ¿Qué letra va antes de la de?
+- ¿Qué letra va antes de la e?
+- ¿Qué letra va antes de la efe?
+- ¿Qué letra va antes de la ele?
+- ¿Qué letra va antes de la eme?
+- ¿Qué letra va antes de la ene?
+- ¿Qué letra va antes de la eñe?
+- ¿Qué letra va antes de la equis?
+- ¿Qué letra va antes de la erre?
+- ¿Qué letra va antes de la ese?
+- ¿Qué letra va antes de la ge?
+- ¿Qué letra va antes de la hache?
+- ¿Qué letra va antes de la i?
+- ¿Qué letra va antes de la jota?
+- ¿Qué letra va antes de la ka?
+- ¿Qué letra va antes de la o?
+- ¿Qué letra va antes de la pe?
+- ¿Qué letra va antes de la te?
+- ¿Qué letra va antes de la u?
+- ¿Qué letra va antes de la uve doble?
+- ¿Qué letra va antes de la uve?
+- ¿Qué letra va antes de la ye?
+- ¿Qué letra va antes de la zeta?
+- ¿Qué letra va después de la a?
+- ¿Qué letra va después de la be?
+- ¿Qué letra va después de la ce?
+- ¿Qué letra va después de la cu?
+- ¿Qué letra va después de la de?
+- ¿Qué letra va después de la e?
+- ¿Qué letra va después de la efe?
+- ¿Qué letra va después de la ele?
+- ¿Qué letra va después de la eme?
+- ¿Qué letra va después de la ene?
+- ¿Qué letra va después de la eñe?
+- ¿Qué letra va después de la equis?
+- ¿Qué letra va después de la erre?
+- ¿Qué letra va después de la ese?
+- ¿Qué letra va después de la ge?
+- ¿Qué letra va después de la hache?
+- ¿Qué letra va después de la i?
+- ¿Qué letra va después de la jota?
+- ¿Qué letra va después de la ka?
+- ¿Qué letra va después de la o?
+- ¿Qué letra va después de la pe?
+- ¿Qué letra va después de la te?
+- ¿Qué letra va después de la u?
+- ¿Qué letra va después de la uve doble?
+- ¿Qué letra va después de la uve?
+- ¿Qué letra va después de la ye?
+- ¿Qué número va antes del catorce?
+- ¿Qué número va antes del cinco?
+- ¿Qué número va antes del cincuenta?
+- ¿Qué número va antes del cuarenta y cinco?
+- ¿Qué número va antes del cuarenta y cuatro?
+- ¿Qué número va antes del cuarenta y dos?
+- ¿Qué número va antes del cuarenta y nueve?
+- ¿Qué número va antes del cuarenta y ocho?
+- ¿Qué número va antes del cuarenta y seis?
+- ¿Qué número va antes del cuarenta y siete?
+- ¿Qué número va antes del cuarenta y tres?
+- ¿Qué número va antes del cuarenta y uno?
+- ¿Qué número va antes del cuarenta?
+- ¿Qué número va antes del cuatro?
+- ¿Qué número va antes del diecinueve?
+- ¿Qué número va antes del dieciocho?
+- ¿Qué número va antes del dieciséis?
+- ¿Qué número va antes del diecisiete?
+- ¿Qué número va antes del diez?
+- ¿Qué número va antes del doce?
+- ¿Qué número va antes del dos?
+- ¿Qué número va antes del nueve?
+- ¿Qué número va antes del ocho?
+- ¿Qué número va antes del once?
+- ¿Qué número va antes del quince?
+- ¿Qué número va antes del seis?
+- ¿Qué número va antes del siete?
+- ¿Qué número va antes del trece?
+- ¿Qué número va antes del treinta y cinco?
+- ¿Qué número va antes del treinta y cuatro?
+- ¿Qué número va antes del treinta y dos?
+- ¿Qué número va antes del treinta y nueve?
+- ¿Qué número va antes del treinta y ocho?
+- ¿Qué número va antes del treinta y seis?
+- ¿Qué número va antes del treinta y siete?
+- ¿Qué número va antes del treinta y tres?
+- ¿Qué número va antes del treinta y uno?
+- ¿Qué número va antes del treinta?
+- ¿Qué número va antes del tres?
+- ¿Qué número va antes del veinte?
+- ¿Qué número va antes del veinticinco?
+- ¿Qué número va antes del veinticuatro?
+- ¿Qué número va antes del veintidós?
+- ¿Qué número va antes del veintinueve?
+- ¿Qué número va antes del veintiocho?
+- ¿Qué número va antes del veintiséis?
+- ¿Qué número va antes del veintisiete?
+- ¿Qué número va antes del veintitrés?
+- ¿Qué número va antes del veintiuno?
+- ¿Qué número va después del catorce?
+- ¿Qué número va después del cinco?
+- ¿Qué número va después del cuarenta y cinco?
+- ¿Qué número va después del cuarenta y cuatro?
+- ¿Qué número va después del cuarenta y dos?
+- ¿Qué número va después del cuarenta y nueve?
+- ¿Qué número va después del cuarenta y ocho?
+- ¿Qué número va después del cuarenta y seis?
+- ¿Qué número va después del cuarenta y siete?
+- ¿Qué número va después del cuarenta y tres?
+- ¿Qué número va después del cuarenta y uno?
+- ¿Qué número va después del cuarenta?
+- ¿Qué número va después del cuatro?
+- ¿Qué número va después del diecinueve?
+- ¿Qué número va después del dieciocho?
+- ¿Qué número va después del dieciséis?
+- ¿Qué número va después del diecisiete?
+- ¿Qué número va después del diez?
+- ¿Qué número va después del doce?
+- ¿Qué número va después del dos?
+- ¿Qué número va después del nueve?
+- ¿Qué número va después del ocho?
+- ¿Qué número va después del once?
+- ¿Qué número va después del quince?
+- ¿Qué número va después del seis?
+- ¿Qué número va después del siete?
+- ¿Qué número va después del trece?
+- ¿Qué número va después del treinta y cinco?
+- ¿Qué número va después del treinta y cuatro?
+- ¿Qué número va después del treinta y dos?
+- ¿Qué número va después del treinta y nueve?
+- ¿Qué número va después del treinta y ocho?
+- ¿Qué número va después del treinta y seis?
+- ¿Qué número va después del treinta y siete?
+- ¿Qué número va después del treinta y tres?
+- ¿Qué número va después del treinta y uno?
+- ¿Qué número va después del treinta?
+- ¿Qué número va después del tres?
+- ¿Qué número va después del uno?
+- ¿Qué número va después del veinte?
+- ¿Qué número va después del veinticinco?
+- ¿Qué número va después del veinticuatro?
+- ¿Qué número va después del veintidós?
+- ¿Qué número va después del veintinueve?
+- ¿Qué número va después del veintiocho?
+- ¿Qué número va después del veintiséis?
+- ¿Qué número va después del veintisiete?
+- ¿Qué número va después del veintitrés?
+- ¿Qué número va después del veintiuno?
+- a
+- be
+- catorce
+- ce
+- cinco
+- cincuenta
+- cu
+- cuarenta
+- cuarenta y cinco
+- cuarenta y cuatro
+- cuarenta y dos
+- cuarenta y nueve
+- cuarenta y ocho
+- cuarenta y seis
+- cuarenta y siete
+- cuarenta y tres
+- cuarenta y uno
+- cuatro
+- de
+- diecinueve
+- dieciocho
+- dieciséis
+- diecisiete
+- diez
+- doce
+- dos
+- e
+- efe
+- ele
+- eme
+- ene
+- eñe
+- equis
+- erre
+- ese
+- ge
+- hache
+- i
+- jota
+- ka
+- nueve
+- o
+- ocho
+- once
+- pe
+- quince
+- seis
+- siete
+- te
+- Toca las letras en orden, como en el abecedario.
+- Toca los números de menor a mayor.
+- trece
+- treinta
+- treinta y cinco
+- treinta y cuatro
+- treinta y dos
+- treinta y nueve
+- treinta y ocho
+- treinta y seis
+- treinta y siete
+- treinta y tres
+- treinta y uno
+- tres
+- u
+- uno
+- uve
+- uve doble
+- veinte
+- veinticinco
+- veinticuatro
+- veintidós
+- veintinueve
+- veintiocho
+- veintiséis
+- veintisiete
+- veintitrés
+- veintiuno
+- ye
+- zeta
 
 </details>
 
@@ -2767,6 +3161,394 @@ Cada idioma se graba con dos voces (femenina y masculina).
 
 </details>
 
+<details><summary>lettersNumbers (383)</summary>
+
+- aitch
+- Almost! Try again.
+- ar
+- ay
+- bee
+- cue
+- dee
+- double you
+- ee
+- ef
+- eight
+- eighteen
+- el
+- eleven
+- em
+- en
+- ess
+- ex
+- eye
+- fifteen
+- fifty
+- five
+- forty
+- forty-eight
+- forty-five
+- forty-four
+- forty-nine
+- forty-one
+- forty-seven
+- forty-six
+- forty-three
+- forty-two
+- four
+- fourteen
+- gee
+- How many are there? Each strip has ten.
+- jay
+- kay
+- Level complete! Well done!
+- nine
+- nineteen
+- oh
+- one
+- pee
+- see
+- seven
+- seventeen
+- six
+- sixteen
+- Tap the letters in alphabet order.
+- Tap the numbers from smallest to biggest.
+- tee
+- ten
+- thirteen
+- thirty
+- thirty-eight
+- thirty-five
+- thirty-four
+- thirty-nine
+- thirty-one
+- thirty-seven
+- thirty-six
+- thirty-three
+- thirty-two
+- three
+- twelve
+- twenty
+- twenty-eight
+- twenty-five
+- twenty-four
+- twenty-nine
+- twenty-one
+- twenty-seven
+- twenty-six
+- twenty-three
+- twenty-two
+- two
+- vee
+- Well done! They're in order!
+- Where is number eight?
+- Where is number eighteen?
+- Where is number eleven?
+- Where is number fifteen?
+- Where is number fifty?
+- Where is number five?
+- Where is number forty-eight?
+- Where is number forty-five?
+- Where is number forty-four?
+- Where is number forty-nine?
+- Where is number forty-one?
+- Where is number forty-seven?
+- Where is number forty-six?
+- Where is number forty-three?
+- Where is number forty-two?
+- Where is number forty?
+- Where is number four?
+- Where is number fourteen?
+- Where is number nine?
+- Where is number nineteen?
+- Where is number one?
+- Where is number seven?
+- Where is number seventeen?
+- Where is number six?
+- Where is number sixteen?
+- Where is number ten?
+- Where is number thirteen?
+- Where is number thirty-eight?
+- Where is number thirty-five?
+- Where is number thirty-four?
+- Where is number thirty-nine?
+- Where is number thirty-one?
+- Where is number thirty-seven?
+- Where is number thirty-six?
+- Where is number thirty-three?
+- Where is number thirty-two?
+- Where is number thirty?
+- Where is number three?
+- Where is number twelve?
+- Where is number twenty-eight?
+- Where is number twenty-five?
+- Where is number twenty-four?
+- Where is number twenty-nine?
+- Where is number twenty-one?
+- Where is number twenty-seven?
+- Where is number twenty-six?
+- Where is number twenty-three?
+- Where is number twenty-two?
+- Where is number twenty?
+- Where is number two?
+- Where is the letter aitch?
+- Where is the letter ar?
+- Where is the letter ay?
+- Where is the letter bee?
+- Where is the letter cue?
+- Where is the letter dee?
+- Where is the letter double you?
+- Where is the letter ee?
+- Where is the letter ef?
+- Where is the letter el?
+- Where is the letter em?
+- Where is the letter en?
+- Where is the letter ess?
+- Where is the letter ex?
+- Where is the letter eye?
+- Where is the letter gee?
+- Where is the letter jay?
+- Where is the letter kay?
+- Where is the letter oh?
+- Where is the letter pee?
+- Where is the letter see?
+- Where is the letter tee?
+- Where is the letter vee?
+- Where is the letter why?
+- Where is the letter you?
+- Where is the letter zee?
+- Which letter comes after aitch?
+- Which letter comes after ar?
+- Which letter comes after ay?
+- Which letter comes after bee?
+- Which letter comes after cue?
+- Which letter comes after dee?
+- Which letter comes after double you?
+- Which letter comes after ee?
+- Which letter comes after ef?
+- Which letter comes after el?
+- Which letter comes after em?
+- Which letter comes after en?
+- Which letter comes after ess?
+- Which letter comes after ex?
+- Which letter comes after eye?
+- Which letter comes after gee?
+- Which letter comes after jay?
+- Which letter comes after kay?
+- Which letter comes after oh?
+- Which letter comes after pee?
+- Which letter comes after see?
+- Which letter comes after tee?
+- Which letter comes after vee?
+- Which letter comes after why?
+- Which letter comes after you?
+- Which letter comes before aitch?
+- Which letter comes before ar?
+- Which letter comes before bee?
+- Which letter comes before cue?
+- Which letter comes before dee?
+- Which letter comes before double you?
+- Which letter comes before ee?
+- Which letter comes before ef?
+- Which letter comes before el?
+- Which letter comes before em?
+- Which letter comes before en?
+- Which letter comes before ess?
+- Which letter comes before ex?
+- Which letter comes before eye?
+- Which letter comes before gee?
+- Which letter comes before jay?
+- Which letter comes before kay?
+- Which letter comes before oh?
+- Which letter comes before pee?
+- Which letter comes before see?
+- Which letter comes before tee?
+- Which letter comes before vee?
+- Which letter comes before why?
+- Which letter comes before you?
+- Which letter comes before zee?
+- Which letter is missing?
+- Which number comes after eight?
+- Which number comes after eighteen?
+- Which number comes after eleven?
+- Which number comes after fifteen?
+- Which number comes after five?
+- Which number comes after forty-eight?
+- Which number comes after forty-five?
+- Which number comes after forty-four?
+- Which number comes after forty-nine?
+- Which number comes after forty-one?
+- Which number comes after forty-seven?
+- Which number comes after forty-six?
+- Which number comes after forty-three?
+- Which number comes after forty-two?
+- Which number comes after forty?
+- Which number comes after four?
+- Which number comes after fourteen?
+- Which number comes after nine?
+- Which number comes after nineteen?
+- Which number comes after one?
+- Which number comes after seven?
+- Which number comes after seventeen?
+- Which number comes after six?
+- Which number comes after sixteen?
+- Which number comes after ten?
+- Which number comes after thirteen?
+- Which number comes after thirty-eight?
+- Which number comes after thirty-five?
+- Which number comes after thirty-four?
+- Which number comes after thirty-nine?
+- Which number comes after thirty-one?
+- Which number comes after thirty-seven?
+- Which number comes after thirty-six?
+- Which number comes after thirty-three?
+- Which number comes after thirty-two?
+- Which number comes after thirty?
+- Which number comes after three?
+- Which number comes after twelve?
+- Which number comes after twenty-eight?
+- Which number comes after twenty-five?
+- Which number comes after twenty-four?
+- Which number comes after twenty-nine?
+- Which number comes after twenty-one?
+- Which number comes after twenty-seven?
+- Which number comes after twenty-six?
+- Which number comes after twenty-three?
+- Which number comes after twenty-two?
+- Which number comes after twenty?
+- Which number comes after two?
+- Which number comes before eight?
+- Which number comes before eighteen?
+- Which number comes before eleven?
+- Which number comes before fifteen?
+- Which number comes before fifty?
+- Which number comes before five?
+- Which number comes before forty-eight?
+- Which number comes before forty-five?
+- Which number comes before forty-four?
+- Which number comes before forty-nine?
+- Which number comes before forty-one?
+- Which number comes before forty-seven?
+- Which number comes before forty-six?
+- Which number comes before forty-three?
+- Which number comes before forty-two?
+- Which number comes before forty?
+- Which number comes before four?
+- Which number comes before fourteen?
+- Which number comes before nine?
+- Which number comes before nineteen?
+- Which number comes before seven?
+- Which number comes before seventeen?
+- Which number comes before six?
+- Which number comes before sixteen?
+- Which number comes before ten?
+- Which number comes before thirteen?
+- Which number comes before thirty-eight?
+- Which number comes before thirty-five?
+- Which number comes before thirty-four?
+- Which number comes before thirty-nine?
+- Which number comes before thirty-one?
+- Which number comes before thirty-seven?
+- Which number comes before thirty-six?
+- Which number comes before thirty-three?
+- Which number comes before thirty-two?
+- Which number comes before thirty?
+- Which number comes before three?
+- Which number comes before twelve?
+- Which number comes before twenty-eight?
+- Which number comes before twenty-five?
+- Which number comes before twenty-four?
+- Which number comes before twenty-nine?
+- Which number comes before twenty-one?
+- Which number comes before twenty-seven?
+- Which number comes before twenty-six?
+- Which number comes before twenty-three?
+- Which number comes before twenty-two?
+- Which number comes before twenty?
+- Which number comes before two?
+- why
+- Yes! Aitch, like house!
+- Yes! Ar, like rabbit!
+- Yes! Ay, like apple!
+- Yes! Bee, like ball!
+- Yes! Cue, like queen!
+- Yes! Dee, like dog!
+- Yes! Double you, like whale!
+- Yes! Ee, like elephant!
+- Yes! Ef, like fish!
+- Yes! Eight!
+- Yes! Eighteen!
+- Yes! El, like lion!
+- Yes! Eleven!
+- Yes! Em, like moon!
+- Yes! En, like nose!
+- Yes! Ess, like sun!
+- Yes! Ex, like xylophone!
+- Yes! Eye, like ice cream!
+- Yes! Fifteen!
+- Yes! Fifty!
+- Yes! Five!
+- Yes! Forty-eight!
+- Yes! Forty-five!
+- Yes! Forty-four!
+- Yes! Forty-nine!
+- Yes! Forty-one!
+- Yes! Forty-seven!
+- Yes! Forty-six!
+- Yes! Forty-three!
+- Yes! Forty-two!
+- Yes! Forty!
+- Yes! Four!
+- Yes! Fourteen!
+- Yes! Gee, like grapes!
+- Yes! Jay, like juice!
+- Yes! Kay, like kite!
+- Yes! Nine!
+- Yes! Nineteen!
+- Yes! Oh, like octopus!
+- Yes! One!
+- Yes! Pee, like pig!
+- Yes! See, like cat!
+- Yes! Seven!
+- Yes! Seventeen!
+- Yes! Six!
+- Yes! Sixteen!
+- Yes! Tee, like tree!
+- Yes! Ten!
+- Yes! Thirteen!
+- Yes! Thirty-eight!
+- Yes! Thirty-five!
+- Yes! Thirty-four!
+- Yes! Thirty-nine!
+- Yes! Thirty-one!
+- Yes! Thirty-seven!
+- Yes! Thirty-six!
+- Yes! Thirty-three!
+- Yes! Thirty-two!
+- Yes! Thirty!
+- Yes! Three!
+- Yes! Twelve!
+- Yes! Twenty-eight!
+- Yes! Twenty-five!
+- Yes! Twenty-four!
+- Yes! Twenty-nine!
+- Yes! Twenty-one!
+- Yes! Twenty-seven!
+- Yes! Twenty-six!
+- Yes! Twenty-three!
+- Yes! Twenty-two!
+- Yes! Twenty!
+- Yes! Two!
+- Yes! Vee, like violin!
+- Yes! Why, like yo-yo!
+- Yes! You, like umbrella!
+- Yes! Zee, like zebra!
+- you
+- zee
+
+</details>
+
 <details><summary>tapTheFly (228)</summary>
 
 - Combo times 2!
@@ -4317,6 +5099,394 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - Sim! Vê de vaca.
 - Sim! Xis de xilofone.
 - Sim! Zê de zebra.
+
+</details>
+
+<details><summary>lettersNumbers (383)</summary>
+
+- á
+- agá
+- bê
+- capa
+- catorze
+- cê
+- cinco
+- cinquenta
+- dâblio
+- dê
+- dez
+- dezanove
+- dezasseis
+- dezassete
+- dezoito
+- dois
+- doze
+- é
+- efe
+- ele
+- eme
+- ene
+- erre
+- esse
+- guê
+- i
+- ípsilon
+- jota
+- Muito bem! Estão por ordem!
+- Nível superado! Muito bem!
+- nove
+- ó
+- oito
+- Onde está o á?
+- Onde está o agá?
+- Onde está o bê?
+- Onde está o capa?
+- Onde está o cê?
+- Onde está o dâblio?
+- Onde está o dê?
+- Onde está o é?
+- Onde está o efe?
+- Onde está o ele?
+- Onde está o eme?
+- Onde está o ene?
+- Onde está o erre?
+- Onde está o esse?
+- Onde está o guê?
+- Onde está o i?
+- Onde está o ípsilon?
+- Onde está o jota?
+- Onde está o número catorze?
+- Onde está o número cinco?
+- Onde está o número cinquenta?
+- Onde está o número dez?
+- Onde está o número dezanove?
+- Onde está o número dezasseis?
+- Onde está o número dezassete?
+- Onde está o número dezoito?
+- Onde está o número dois?
+- Onde está o número doze?
+- Onde está o número nove?
+- Onde está o número oito?
+- Onde está o número onze?
+- Onde está o número quarenta e cinco?
+- Onde está o número quarenta e dois?
+- Onde está o número quarenta e nove?
+- Onde está o número quarenta e oito?
+- Onde está o número quarenta e quatro?
+- Onde está o número quarenta e seis?
+- Onde está o número quarenta e sete?
+- Onde está o número quarenta e três?
+- Onde está o número quarenta e um?
+- Onde está o número quarenta?
+- Onde está o número quatro?
+- Onde está o número quinze?
+- Onde está o número seis?
+- Onde está o número sete?
+- Onde está o número três?
+- Onde está o número treze?
+- Onde está o número trinta e cinco?
+- Onde está o número trinta e dois?
+- Onde está o número trinta e nove?
+- Onde está o número trinta e oito?
+- Onde está o número trinta e quatro?
+- Onde está o número trinta e seis?
+- Onde está o número trinta e sete?
+- Onde está o número trinta e três?
+- Onde está o número trinta e um?
+- Onde está o número trinta?
+- Onde está o número um?
+- Onde está o número vinte e cinco?
+- Onde está o número vinte e dois?
+- Onde está o número vinte e nove?
+- Onde está o número vinte e oito?
+- Onde está o número vinte e quatro?
+- Onde está o número vinte e seis?
+- Onde está o número vinte e sete?
+- Onde está o número vinte e três?
+- Onde está o número vinte e um?
+- Onde está o número vinte?
+- Onde está o ó?
+- Onde está o pê?
+- Onde está o quê?
+- Onde está o tê?
+- Onde está o u?
+- Onde está o vê?
+- Onde está o xis?
+- Onde está o zê?
+- onze
+- pê
+- Quantos há? Cada tira tem dez.
+- quarenta
+- quarenta e cinco
+- quarenta e dois
+- quarenta e nove
+- quarenta e oito
+- quarenta e quatro
+- quarenta e seis
+- quarenta e sete
+- quarenta e três
+- quarenta e um
+- Quase! Tenta outra vez.
+- quatro
+- quê
+- Que letra falta?
+- Que letra vem antes do agá?
+- Que letra vem antes do bê?
+- Que letra vem antes do capa?
+- Que letra vem antes do cê?
+- Que letra vem antes do dâblio?
+- Que letra vem antes do dê?
+- Que letra vem antes do é?
+- Que letra vem antes do efe?
+- Que letra vem antes do ele?
+- Que letra vem antes do eme?
+- Que letra vem antes do ene?
+- Que letra vem antes do erre?
+- Que letra vem antes do esse?
+- Que letra vem antes do guê?
+- Que letra vem antes do i?
+- Que letra vem antes do ípsilon?
+- Que letra vem antes do jota?
+- Que letra vem antes do ó?
+- Que letra vem antes do pê?
+- Que letra vem antes do quê?
+- Que letra vem antes do tê?
+- Que letra vem antes do u?
+- Que letra vem antes do vê?
+- Que letra vem antes do xis?
+- Que letra vem antes do zê?
+- Que letra vem depois do á?
+- Que letra vem depois do agá?
+- Que letra vem depois do bê?
+- Que letra vem depois do capa?
+- Que letra vem depois do cê?
+- Que letra vem depois do dâblio?
+- Que letra vem depois do dê?
+- Que letra vem depois do é?
+- Que letra vem depois do efe?
+- Que letra vem depois do ele?
+- Que letra vem depois do eme?
+- Que letra vem depois do ene?
+- Que letra vem depois do erre?
+- Que letra vem depois do esse?
+- Que letra vem depois do guê?
+- Que letra vem depois do i?
+- Que letra vem depois do ípsilon?
+- Que letra vem depois do jota?
+- Que letra vem depois do ó?
+- Que letra vem depois do pê?
+- Que letra vem depois do quê?
+- Que letra vem depois do tê?
+- Que letra vem depois do u?
+- Que letra vem depois do vê?
+- Que letra vem depois do xis?
+- Que número vem antes do catorze?
+- Que número vem antes do cinco?
+- Que número vem antes do cinquenta?
+- Que número vem antes do dez?
+- Que número vem antes do dezanove?
+- Que número vem antes do dezasseis?
+- Que número vem antes do dezassete?
+- Que número vem antes do dezoito?
+- Que número vem antes do dois?
+- Que número vem antes do doze?
+- Que número vem antes do nove?
+- Que número vem antes do oito?
+- Que número vem antes do onze?
+- Que número vem antes do quarenta e cinco?
+- Que número vem antes do quarenta e dois?
+- Que número vem antes do quarenta e nove?
+- Que número vem antes do quarenta e oito?
+- Que número vem antes do quarenta e quatro?
+- Que número vem antes do quarenta e seis?
+- Que número vem antes do quarenta e sete?
+- Que número vem antes do quarenta e três?
+- Que número vem antes do quarenta e um?
+- Que número vem antes do quarenta?
+- Que número vem antes do quatro?
+- Que número vem antes do quinze?
+- Que número vem antes do seis?
+- Que número vem antes do sete?
+- Que número vem antes do três?
+- Que número vem antes do treze?
+- Que número vem antes do trinta e cinco?
+- Que número vem antes do trinta e dois?
+- Que número vem antes do trinta e nove?
+- Que número vem antes do trinta e oito?
+- Que número vem antes do trinta e quatro?
+- Que número vem antes do trinta e seis?
+- Que número vem antes do trinta e sete?
+- Que número vem antes do trinta e três?
+- Que número vem antes do trinta e um?
+- Que número vem antes do trinta?
+- Que número vem antes do vinte e cinco?
+- Que número vem antes do vinte e dois?
+- Que número vem antes do vinte e nove?
+- Que número vem antes do vinte e oito?
+- Que número vem antes do vinte e quatro?
+- Que número vem antes do vinte e seis?
+- Que número vem antes do vinte e sete?
+- Que número vem antes do vinte e três?
+- Que número vem antes do vinte e um?
+- Que número vem antes do vinte?
+- Que número vem depois do catorze?
+- Que número vem depois do cinco?
+- Que número vem depois do dez?
+- Que número vem depois do dezanove?
+- Que número vem depois do dezasseis?
+- Que número vem depois do dezassete?
+- Que número vem depois do dezoito?
+- Que número vem depois do dois?
+- Que número vem depois do doze?
+- Que número vem depois do nove?
+- Que número vem depois do oito?
+- Que número vem depois do onze?
+- Que número vem depois do quarenta e cinco?
+- Que número vem depois do quarenta e dois?
+- Que número vem depois do quarenta e nove?
+- Que número vem depois do quarenta e oito?
+- Que número vem depois do quarenta e quatro?
+- Que número vem depois do quarenta e seis?
+- Que número vem depois do quarenta e sete?
+- Que número vem depois do quarenta e três?
+- Que número vem depois do quarenta e um?
+- Que número vem depois do quarenta?
+- Que número vem depois do quatro?
+- Que número vem depois do quinze?
+- Que número vem depois do seis?
+- Que número vem depois do sete?
+- Que número vem depois do três?
+- Que número vem depois do treze?
+- Que número vem depois do trinta e cinco?
+- Que número vem depois do trinta e dois?
+- Que número vem depois do trinta e nove?
+- Que número vem depois do trinta e oito?
+- Que número vem depois do trinta e quatro?
+- Que número vem depois do trinta e seis?
+- Que número vem depois do trinta e sete?
+- Que número vem depois do trinta e três?
+- Que número vem depois do trinta e um?
+- Que número vem depois do trinta?
+- Que número vem depois do um?
+- Que número vem depois do vinte e cinco?
+- Que número vem depois do vinte e dois?
+- Que número vem depois do vinte e nove?
+- Que número vem depois do vinte e oito?
+- Que número vem depois do vinte e quatro?
+- Que número vem depois do vinte e seis?
+- Que número vem depois do vinte e sete?
+- Que número vem depois do vinte e três?
+- Que número vem depois do vinte e um?
+- Que número vem depois do vinte?
+- quinze
+- seis
+- sete
+- Sim! Á de abelha.
+- Sim! Agá de helicóptero.
+- Sim! Bê de bola.
+- Sim! Capa de kiwi.
+- Sim! Catorze.
+- Sim! Cê de casa.
+- Sim! Cinco.
+- Sim! Cinquenta.
+- Sim! Dâblio de waffle.
+- Sim! Dê de dado.
+- Sim! Dez.
+- Sim! Dezanove.
+- Sim! Dezasseis.
+- Sim! Dezassete.
+- Sim! Dezoito.
+- Sim! Dois.
+- Sim! Doze.
+- Sim! É de elefante.
+- Sim! Efe de flor.
+- Sim! Ele de leão.
+- Sim! Eme de maçã.
+- Sim! Ene de nuvem.
+- Sim! Erre de rato.
+- Sim! Esse de sol.
+- Sim! Guê de gato.
+- Sim! I de ilha.
+- Sim! Ípsilon de yoga.
+- Sim! Jota de joaninha.
+- Sim! Nove.
+- Sim! Ó de ovo.
+- Sim! Oito.
+- Sim! Onze.
+- Sim! Pê de pato.
+- Sim! Quarenta e cinco.
+- Sim! Quarenta e dois.
+- Sim! Quarenta e nove.
+- Sim! Quarenta e oito.
+- Sim! Quarenta e quatro.
+- Sim! Quarenta e seis.
+- Sim! Quarenta e sete.
+- Sim! Quarenta e três.
+- Sim! Quarenta e um.
+- Sim! Quarenta.
+- Sim! Quatro.
+- Sim! Quê de queijo.
+- Sim! Quinze.
+- Sim! Seis.
+- Sim! Sete.
+- Sim! Tê de tartaruga.
+- Sim! Três.
+- Sim! Treze.
+- Sim! Trinta e cinco.
+- Sim! Trinta e dois.
+- Sim! Trinta e nove.
+- Sim! Trinta e oito.
+- Sim! Trinta e quatro.
+- Sim! Trinta e seis.
+- Sim! Trinta e sete.
+- Sim! Trinta e três.
+- Sim! Trinta e um.
+- Sim! Trinta.
+- Sim! U de uvas.
+- Sim! Um.
+- Sim! Vê de vaca.
+- Sim! Vinte e cinco.
+- Sim! Vinte e dois.
+- Sim! Vinte e nove.
+- Sim! Vinte e oito.
+- Sim! Vinte e quatro.
+- Sim! Vinte e seis.
+- Sim! Vinte e sete.
+- Sim! Vinte e três.
+- Sim! Vinte e um.
+- Sim! Vinte.
+- Sim! Xis de xilofone.
+- Sim! Zê de zebra.
+- tê
+- Toca nas letras por ordem, como no alfabeto.
+- Toca nos números do mais pequeno ao maior.
+- três
+- treze
+- trinta
+- trinta e cinco
+- trinta e dois
+- trinta e nove
+- trinta e oito
+- trinta e quatro
+- trinta e seis
+- trinta e sete
+- trinta e três
+- trinta e um
+- u
+- um
+- vê
+- vinte
+- vinte e cinco
+- vinte e dois
+- vinte e nove
+- vinte e oito
+- vinte e quatro
+- vinte e seis
+- vinte e sete
+- vinte e três
+- vinte e um
+- xis
+- zê
 
 </details>
 
@@ -5912,6 +7082,394 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - Oui ! U comme usine !
 - Oui ! Vé comme vache !
 - Oui ! Zède comme zèbre !
+
+</details>
+
+<details><summary>lettersNumbers (383)</summary>
+
+- a
+- ache
+- bé
+- Bravo ! Ils sont dans l'ordre !
+- cé
+- cinq
+- cinquante
+- Combien y en a-t-il ? Chaque bande en a dix.
+- dé
+- deux
+- dix
+- dix-huit
+- dix-neuf
+- dix-sept
+- double vé
+- douze
+- e
+- effe
+- elle
+- emme
+- enne
+- erre
+- esse
+- gé
+- huit
+- i
+- i grec
+- ixe
+- ji
+- ka
+- ku
+- neuf
+- Niveau réussi ! Bravo !
+- o
+- onze
+- Où est la lettre a ?
+- Où est la lettre ache ?
+- Où est la lettre bé ?
+- Où est la lettre cé ?
+- Où est la lettre dé ?
+- Où est la lettre double vé ?
+- Où est la lettre e ?
+- Où est la lettre effe ?
+- Où est la lettre elle ?
+- Où est la lettre emme ?
+- Où est la lettre enne ?
+- Où est la lettre erre ?
+- Où est la lettre esse ?
+- Où est la lettre gé ?
+- Où est la lettre i ?
+- Où est la lettre i grec ?
+- Où est la lettre ixe ?
+- Où est la lettre ji ?
+- Où est la lettre ka ?
+- Où est la lettre ku ?
+- Où est la lettre o ?
+- Où est la lettre pé ?
+- Où est la lettre té ?
+- Où est la lettre u ?
+- Où est la lettre vé ?
+- Où est la lettre zède ?
+- Où est le nombre cinq ?
+- Où est le nombre cinquante ?
+- Où est le nombre deux ?
+- Où est le nombre dix ?
+- Où est le nombre dix-huit ?
+- Où est le nombre dix-neuf ?
+- Où est le nombre dix-sept ?
+- Où est le nombre douze ?
+- Où est le nombre huit ?
+- Où est le nombre neuf ?
+- Où est le nombre onze ?
+- Où est le nombre quarante ?
+- Où est le nombre quarante et un ?
+- Où est le nombre quarante-cinq ?
+- Où est le nombre quarante-deux ?
+- Où est le nombre quarante-huit ?
+- Où est le nombre quarante-neuf ?
+- Où est le nombre quarante-quatre ?
+- Où est le nombre quarante-sept ?
+- Où est le nombre quarante-six ?
+- Où est le nombre quarante-trois ?
+- Où est le nombre quatorze ?
+- Où est le nombre quatre ?
+- Où est le nombre quinze ?
+- Où est le nombre seize ?
+- Où est le nombre sept ?
+- Où est le nombre six ?
+- Où est le nombre treize ?
+- Où est le nombre trente ?
+- Où est le nombre trente et un ?
+- Où est le nombre trente-cinq ?
+- Où est le nombre trente-deux ?
+- Où est le nombre trente-huit ?
+- Où est le nombre trente-neuf ?
+- Où est le nombre trente-quatre ?
+- Où est le nombre trente-sept ?
+- Où est le nombre trente-six ?
+- Où est le nombre trente-trois ?
+- Où est le nombre trois ?
+- Où est le nombre un ?
+- Où est le nombre vingt ?
+- Où est le nombre vingt et un ?
+- Où est le nombre vingt-cinq ?
+- Où est le nombre vingt-deux ?
+- Où est le nombre vingt-huit ?
+- Où est le nombre vingt-neuf ?
+- Où est le nombre vingt-quatre ?
+- Où est le nombre vingt-sept ?
+- Où est le nombre vingt-six ?
+- Où est le nombre vingt-trois ?
+- Oui ! A comme avion !
+- Oui ! Ache comme hibou !
+- Oui ! Bé comme ballon !
+- Oui ! Cé comme chat !
+- Oui ! Cinq !
+- Oui ! Cinquante !
+- Oui ! Dé comme dauphin !
+- Oui ! Deux !
+- Oui ! Dix !
+- Oui ! Dix-huit !
+- Oui ! Dix-neuf !
+- Oui ! Dix-sept !
+- Oui ! Double vé comme wagon !
+- Oui ! Douze !
+- Oui ! E comme éléphant !
+- Oui ! Effe comme fraise !
+- Oui ! Elle comme lion !
+- Oui ! Emme comme maison !
+- Oui ! Enne comme nez !
+- Oui ! Erre comme renard !
+- Oui ! Esse comme soleil !
+- Oui ! Gé comme girafe !
+- Oui ! Huit !
+- Oui ! I comme île !
+- Oui ! I grec comme yoyo !
+- Oui ! Ixe comme xylophone !
+- Oui ! Ji comme jus !
+- Oui ! Ka comme kiwi !
+- Oui ! Ku comme quatre !
+- Oui ! Neuf !
+- Oui ! O comme orange !
+- Oui ! Onze !
+- Oui ! Pé comme poisson !
+- Oui ! Quarante !
+- Oui ! Quarante et un !
+- Oui ! Quarante-cinq !
+- Oui ! Quarante-deux !
+- Oui ! Quarante-huit !
+- Oui ! Quarante-neuf !
+- Oui ! Quarante-quatre !
+- Oui ! Quarante-sept !
+- Oui ! Quarante-six !
+- Oui ! Quarante-trois !
+- Oui ! Quatorze !
+- Oui ! Quatre !
+- Oui ! Quinze !
+- Oui ! Seize !
+- Oui ! Sept !
+- Oui ! Six !
+- Oui ! Té comme tortue !
+- Oui ! Treize !
+- Oui ! Trente !
+- Oui ! Trente et un !
+- Oui ! Trente-cinq !
+- Oui ! Trente-deux !
+- Oui ! Trente-huit !
+- Oui ! Trente-neuf !
+- Oui ! Trente-quatre !
+- Oui ! Trente-sept !
+- Oui ! Trente-six !
+- Oui ! Trente-trois !
+- Oui ! Trois !
+- Oui ! U comme usine !
+- Oui ! Un !
+- Oui ! Vé comme vache !
+- Oui ! Vingt !
+- Oui ! Vingt et un !
+- Oui ! Vingt-cinq !
+- Oui ! Vingt-deux !
+- Oui ! Vingt-huit !
+- Oui ! Vingt-neuf !
+- Oui ! Vingt-quatre !
+- Oui ! Vingt-sept !
+- Oui ! Vingt-six !
+- Oui ! Vingt-trois !
+- Oui ! Zède comme zèbre !
+- pé
+- Presque ! Essaie encore.
+- quarante
+- quarante et un
+- quarante-cinq
+- quarante-deux
+- quarante-huit
+- quarante-neuf
+- quarante-quatre
+- quarante-sept
+- quarante-six
+- quarante-trois
+- quatorze
+- quatre
+- Quel nombre vient après cinq ?
+- Quel nombre vient après deux ?
+- Quel nombre vient après dix ?
+- Quel nombre vient après dix-huit ?
+- Quel nombre vient après dix-neuf ?
+- Quel nombre vient après dix-sept ?
+- Quel nombre vient après douze ?
+- Quel nombre vient après huit ?
+- Quel nombre vient après neuf ?
+- Quel nombre vient après onze ?
+- Quel nombre vient après quarante ?
+- Quel nombre vient après quarante et un ?
+- Quel nombre vient après quarante-cinq ?
+- Quel nombre vient après quarante-deux ?
+- Quel nombre vient après quarante-huit ?
+- Quel nombre vient après quarante-neuf ?
+- Quel nombre vient après quarante-quatre ?
+- Quel nombre vient après quarante-sept ?
+- Quel nombre vient après quarante-six ?
+- Quel nombre vient après quarante-trois ?
+- Quel nombre vient après quatorze ?
+- Quel nombre vient après quatre ?
+- Quel nombre vient après quinze ?
+- Quel nombre vient après seize ?
+- Quel nombre vient après sept ?
+- Quel nombre vient après six ?
+- Quel nombre vient après treize ?
+- Quel nombre vient après trente ?
+- Quel nombre vient après trente et un ?
+- Quel nombre vient après trente-cinq ?
+- Quel nombre vient après trente-deux ?
+- Quel nombre vient après trente-huit ?
+- Quel nombre vient après trente-neuf ?
+- Quel nombre vient après trente-quatre ?
+- Quel nombre vient après trente-sept ?
+- Quel nombre vient après trente-six ?
+- Quel nombre vient après trente-trois ?
+- Quel nombre vient après trois ?
+- Quel nombre vient après un ?
+- Quel nombre vient après vingt ?
+- Quel nombre vient après vingt et un ?
+- Quel nombre vient après vingt-cinq ?
+- Quel nombre vient après vingt-deux ?
+- Quel nombre vient après vingt-huit ?
+- Quel nombre vient après vingt-neuf ?
+- Quel nombre vient après vingt-quatre ?
+- Quel nombre vient après vingt-sept ?
+- Quel nombre vient après vingt-six ?
+- Quel nombre vient après vingt-trois ?
+- Quel nombre vient avant cinq ?
+- Quel nombre vient avant cinquante ?
+- Quel nombre vient avant deux ?
+- Quel nombre vient avant dix ?
+- Quel nombre vient avant dix-huit ?
+- Quel nombre vient avant dix-neuf ?
+- Quel nombre vient avant dix-sept ?
+- Quel nombre vient avant douze ?
+- Quel nombre vient avant huit ?
+- Quel nombre vient avant neuf ?
+- Quel nombre vient avant onze ?
+- Quel nombre vient avant quarante ?
+- Quel nombre vient avant quarante et un ?
+- Quel nombre vient avant quarante-cinq ?
+- Quel nombre vient avant quarante-deux ?
+- Quel nombre vient avant quarante-huit ?
+- Quel nombre vient avant quarante-neuf ?
+- Quel nombre vient avant quarante-quatre ?
+- Quel nombre vient avant quarante-sept ?
+- Quel nombre vient avant quarante-six ?
+- Quel nombre vient avant quarante-trois ?
+- Quel nombre vient avant quatorze ?
+- Quel nombre vient avant quatre ?
+- Quel nombre vient avant quinze ?
+- Quel nombre vient avant seize ?
+- Quel nombre vient avant sept ?
+- Quel nombre vient avant six ?
+- Quel nombre vient avant treize ?
+- Quel nombre vient avant trente ?
+- Quel nombre vient avant trente et un ?
+- Quel nombre vient avant trente-cinq ?
+- Quel nombre vient avant trente-deux ?
+- Quel nombre vient avant trente-huit ?
+- Quel nombre vient avant trente-neuf ?
+- Quel nombre vient avant trente-quatre ?
+- Quel nombre vient avant trente-sept ?
+- Quel nombre vient avant trente-six ?
+- Quel nombre vient avant trente-trois ?
+- Quel nombre vient avant trois ?
+- Quel nombre vient avant vingt ?
+- Quel nombre vient avant vingt et un ?
+- Quel nombre vient avant vingt-cinq ?
+- Quel nombre vient avant vingt-deux ?
+- Quel nombre vient avant vingt-huit ?
+- Quel nombre vient avant vingt-neuf ?
+- Quel nombre vient avant vingt-quatre ?
+- Quel nombre vient avant vingt-sept ?
+- Quel nombre vient avant vingt-six ?
+- Quel nombre vient avant vingt-trois ?
+- Quelle lettre manque ?
+- Quelle lettre vient après a ?
+- Quelle lettre vient après ache ?
+- Quelle lettre vient après bé ?
+- Quelle lettre vient après cé ?
+- Quelle lettre vient après dé ?
+- Quelle lettre vient après double vé ?
+- Quelle lettre vient après e ?
+- Quelle lettre vient après effe ?
+- Quelle lettre vient après elle ?
+- Quelle lettre vient après emme ?
+- Quelle lettre vient après enne ?
+- Quelle lettre vient après erre ?
+- Quelle lettre vient après esse ?
+- Quelle lettre vient après gé ?
+- Quelle lettre vient après i ?
+- Quelle lettre vient après i grec ?
+- Quelle lettre vient après ixe ?
+- Quelle lettre vient après ji ?
+- Quelle lettre vient après ka ?
+- Quelle lettre vient après ku ?
+- Quelle lettre vient après o ?
+- Quelle lettre vient après pé ?
+- Quelle lettre vient après té ?
+- Quelle lettre vient après u ?
+- Quelle lettre vient après vé ?
+- Quelle lettre vient avant ache ?
+- Quelle lettre vient avant bé ?
+- Quelle lettre vient avant cé ?
+- Quelle lettre vient avant dé ?
+- Quelle lettre vient avant double vé ?
+- Quelle lettre vient avant e ?
+- Quelle lettre vient avant effe ?
+- Quelle lettre vient avant elle ?
+- Quelle lettre vient avant emme ?
+- Quelle lettre vient avant enne ?
+- Quelle lettre vient avant erre ?
+- Quelle lettre vient avant esse ?
+- Quelle lettre vient avant gé ?
+- Quelle lettre vient avant i ?
+- Quelle lettre vient avant i grec ?
+- Quelle lettre vient avant ixe ?
+- Quelle lettre vient avant ji ?
+- Quelle lettre vient avant ka ?
+- Quelle lettre vient avant ku ?
+- Quelle lettre vient avant o ?
+- Quelle lettre vient avant pé ?
+- Quelle lettre vient avant té ?
+- Quelle lettre vient avant u ?
+- Quelle lettre vient avant vé ?
+- Quelle lettre vient avant zède ?
+- quinze
+- seize
+- sept
+- six
+- té
+- Touche les lettres dans l'ordre de l'alphabet.
+- Touche les nombres du plus petit au plus grand.
+- treize
+- trente
+- trente et un
+- trente-cinq
+- trente-deux
+- trente-huit
+- trente-neuf
+- trente-quatre
+- trente-sept
+- trente-six
+- trente-trois
+- trois
+- u
+- un
+- vé
+- vingt
+- vingt et un
+- vingt-cinq
+- vingt-deux
+- vingt-huit
+- vingt-neuf
+- vingt-quatre
+- vingt-sept
+- vingt-six
+- vingt-trois
+- zède
 
 </details>
 

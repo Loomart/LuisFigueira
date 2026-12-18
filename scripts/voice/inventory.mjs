@@ -17,7 +17,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import i18next from 'i18next';
 import { voiceKey, normalizeText } from '../../src/lib/voice/key.js';
-import { splitSentences, voiceLine, numberParts, MAX_SPELLED } from '../../src/lib/voice/text.js';
+import { splitSentences, voiceLine, numberParts, numberWord, MAX_SPELLED } from '../../src/lib/voice/text.js';
 import { GAME_SETTINGS } from '../../src/data/gameSettings.js';
 import { COLORS } from '../../src/data/colors.js';
 import { GROUPS } from '../../src/data/oddOneOut.js';
@@ -204,6 +204,27 @@ const GAMES = {
       letters.forEach((tapped) => {
         if (tapped !== target) say.sentences(t('games.alphabet.tryAgain', { name: tapped.name, target: target.name }));
       });
+    });
+  },
+  lettersNumbers: (t, say, lang) => {
+    ['missingLetter', 'count', 'orderLetters', 'orderNumbers', 'orderDone', 'tryAgain', 'levelDone']
+      .forEach((k) => say(t(`games.lettersNumbers.${k}`)));
+    const letters = t('games.alphabet.letters', { returnObjects: true }) || [];
+    letters.forEach((l, i) => {
+      say(t('games.alphabet.prompt', { name: l.name }));
+      say(t('games.alphabet.correct', { name: capitalize(l.name), word: l.word }));
+      if (i > 0) say(t('games.lettersNumbers.beforeLetter', { name: l.name }));
+      if (i < letters.length - 1) say(t('games.lettersNumbers.afterLetter', { name: l.name }));
+      say(l.name); // ordenar: dice cada letra al colocarla
+    });
+    const max = GAME_SETTINGS.lettersNumbers.maxNumber.max;
+    range(1, max).forEach((n) => {
+      const number = numberWord(n, lang);
+      say(t('games.lettersNumbers.findNumber', { number }));
+      say(t('games.lettersNumbers.correctNumber', { number: capitalize(number) }));
+      if (n > 1) say(t('games.lettersNumbers.beforeNumber', { number }));
+      if (n < max) say(t('games.lettersNumbers.afterNumber', { number }));
+      say(number); // ordenar
     });
   },
   tapTheFly: (t, say, lang) => {

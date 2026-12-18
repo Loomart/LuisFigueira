@@ -375,6 +375,10 @@
         "title": "O abecedário",
         "description": "Ouve a letra e toca nela. A, B, C… com desenhos!"
       },
+      "lettersNumbers": {
+        "title": "Letras e números",
+        "description": "O alfabeto inteiro e os números até 50, em 8 níveis."
+      },
       "drawNumbers": {
         "title": "Desenha números e vogais",
         "description": "Segue os números e as vogais a tracejado com o dedo ou o rato."
@@ -1079,6 +1083,57 @@
           "emoji": "🦓"
         }
       ]
+    },
+    "lettersNumbers": {
+      "intro": "Oito níveis: primeiro as letras, depois os números até 50.",
+      "menuProgress": "Níveis superados: {{done}} de {{total}}",
+      "noSave": "Sem cookies de preferências, o progresso perde-se ao fechar a página.",
+      "groups": {
+        "letters": "Letras",
+        "numbers": "Números"
+      },
+      "names": {
+        "findLetter": "Procura a letra",
+        "missingLetter": "A letra que falta",
+        "nextLetter": "Antes e depois",
+        "orderLetters": "Ordena as letras",
+        "findNumber": "Procura o número",
+        "countTens": "Dezenas e unidades",
+        "nextNumber": "Antes e depois",
+        "orderNumbers": "Ordena os números"
+      },
+      "hints": {
+        "findLetter": "Ouve e toca na letra",
+        "missingLetter": "Qual falta na fila?",
+        "nextLetter": "Que letra vem antes ou depois?",
+        "orderLetters": "Como no alfabeto",
+        "findNumber": "Do 1 ao 50",
+        "countTens": "Conta de dez em dez",
+        "nextNumber": "Que número vem antes ou depois?",
+        "orderNumbers": "Do mais pequeno ao maior"
+      },
+      "level": "Nível {{n}}",
+      "levels": "Níveis",
+      "solved": "superado",
+      "listen": "Ouve!",
+      "listenAgain": "Ouvir outra vez",
+      "findNumber": "Onde está o número {{number}}?",
+      "missingLetter": "Que letra falta?",
+      "beforeLetter": "Que letra vem antes do {{name}}?",
+      "afterLetter": "Que letra vem depois do {{name}}?",
+      "beforeNumber": "Que número vem antes do {{number}}?",
+      "afterNumber": "Que número vem depois do {{number}}?",
+      "count": "Quantos há? Cada tira tem dez.",
+      "countLabel": "{{tens}} tiras de dez e {{units}} soltos",
+      "orderLetters": "Toca nas letras por ordem, como no alfabeto.",
+      "orderNumbers": "Toca nos números do mais pequeno ao maior.",
+      "orderDone": "Muito bem! Estão por ordem!",
+      "correctNumber": "Sim! {{number}}.",
+      "tryAgain": "Quase! Tenta outra vez.",
+      "levelDone": "Nível superado! Muito bem!",
+      "progress": "Pergunta {{round}} de {{total}}",
+      "playAgain": "Outra vez",
+      "nextLevel": "Nível seguinte"
     },
     "drawNumbers": {
       "prompt": "Desenha o número {{number}}",
@@ -1890,6 +1945,12 @@
           "rounds": "Rondas por jogo",
           "options": "Letras para escolher",
           "letterCount": "Letras em jogo, a contar do A (todas = abecedário completo)"
+        },
+        "lettersNumbers": {
+          "rounds": "Rondas por nível (nos de ordenar, metade)",
+          "options": "Peças para escolher",
+          "maxNumber": "Número mais alto",
+          "orderCount": "Peças para ordenar"
         },
         "polarGangsters": {
           "goal": "Moedas para ganhar",

@@ -1,0 +1,157 @@
+/* Letras y números: menú de 8 niveles + ronda (todo React). */
+.ln, .ln-menu { display: flex; flex-direction: column; align-items: center; gap: 0.9rem; text-align: center; }
+
+/* ---------- Menú ---------- */
+.ln-intro { margin: 0; font-size: 1.15rem; font-weight: 700; max-width: 560px; }
+.ln-progress { margin: 0; opacity: 0.8; }
+.ln-note { margin: 0; font-size: 0.85rem; opacity: 0.7; max-width: 520px; }
+.ln-group { width: min(620px, 100%); --ln-accent: #4f46e5; }
+.ln-group-numbers { --ln-accent: #ea580c; }
+.ln-group-title { margin: 0.4rem 0 0.5rem; font-size: 1.15rem; color: var(--ln-accent); text-align: left; }
+.ln-levels { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
+.ln-level {
+  display: grid; grid-template-columns: auto auto 1fr auto; align-items: center; gap: 0.55rem;
+  width: 100%; height: 100%; padding: 0.7rem 0.8rem;
+  font: inherit; text-align: left; color: var(--text-color);
+  background: var(--card-bg);
+  border: 2px solid var(--border-color); border-radius: 16px;
+  cursor: pointer; transition: transform 0.15s ease, border-color 0.15s ease;
+}
+.ln-level:hover, .ln-level:focus-visible { transform: translateY(-2px); border-color: var(--ln-accent); }
+.ln-level:focus-visible { outline: 3px solid var(--ln-accent); outline-offset: 2px; }
+.ln-level.is-next { border-color: var(--ln-accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--ln-accent) 30%, transparent); }
+.ln-level.is-done { background: color-mix(in srgb, #22c55e 12%, var(--card-bg)); }
+.ln-level-n {
+  display: grid; place-items: center; width: 1.9rem; height: 1.9rem;
+  border-radius: 50%; font-weight: 800; line-height: 1; color: #fff; background: var(--ln-accent);
+}
+.ln-level-emoji { font-size: 1.7rem; line-height: 1; }
+.ln-level-text { display: flex; flex-direction: column; gap: 0.1rem; min-width: 0; }
+.ln-level-text strong { font-size: 1rem; }
+.ln-level-text small { font-size: 0.8rem; opacity: 0.75; }
+.ln-level-mark { min-width: 1.2rem; font-size: 1.3rem; font-weight: 800; color: #16a34a; }
+
+/* ---------- Ronda ---------- */
+.ln-head { display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; width: min(620px, 100%); flex-wrap: wrap; }
+.ln-back, .ln-btn {
+  font: inherit; font-weight: 700; color: var(--text-color);
+  padding: 0.45rem 0.9rem; border-radius: 999px;
+  background: var(--card-bg); border: 2px solid var(--border-color); cursor: pointer;
+}
+.ln-back:hover, .ln-back:focus-visible, .ln-btn:hover, .ln-btn:focus-visible { border-color: var(--primary-color); }
+.ln-btn-main { color: #fff; background: var(--primary-color); border-color: var(--primary-color); }
+.ln-level-name { font-weight: 800; }
+.ln-stars { display: flex; gap: 0.3rem; font-size: 1.4rem; flex-wrap: wrap; justify-content: center; }
+.ln-stars span { filter: grayscale(1); opacity: 0.35; transition: all 0.3s ease; }
+.ln-stars span.on { filter: none; opacity: 1; transform: scale(1.15); }
+.ln-trophy { font-size: 6rem; line-height: 1; }
+.ln-done-text { margin: 0; font-size: 1.4rem; font-weight: 800; }
+.ln-end-actions { display: flex; gap: 0.7rem; flex-wrap: wrap; justify-content: center; }
+
+/* Bocadillo con la pregunta: la cola apunta hacia las fichas. */
+.ln-bubble {
+  position: relative;
+  display: flex; align-items: center; gap: 0.6rem;
+  max-width: 26rem;
+  padding: 0.75rem 1.2rem; margin-bottom: 0.5rem;
+  font: inherit; font-size: 1.2rem; font-weight: 700; text-align: left;
+  color: var(--text-color); background: var(--card-bg);
+  border: 3px solid var(--primary-color); border-radius: 22px;
+  box-shadow: 0 6px 14px var(--shadow-color);
+  cursor: pointer;
+}
+.ln-bubble::after {
+  content: ''; position: absolute; left: 50%; bottom: -0.8rem;
+  width: 1.1rem; height: 1.1rem; background: var(--card-bg);
+  border-right: 3px solid var(--primary-color); border-bottom: 3px solid var(--primary-color);
+  transform: translateX(-50%) rotate(45deg);
+}
+.ln-bubble-icon { font-size: 1.6rem; }
+.ln-bubble:hover, .ln-bubble:focus-visible { transform: scale(1.03); }
+.ln-bubble-solved { animation: ln-pop 0.5s ease-out; }
+
+/* Fila de casillas (la que falta, antes/después, ordenar). */
+.ln-row { display: flex; align-items: center; justify-content: center; gap: 0.45rem; flex-wrap: wrap; }
+.ln-slot {
+  display: grid; place-items: center;
+  min-width: 3.6rem; height: 3.6rem; padding: 0 0.4rem;
+  font-size: 2rem; font-weight: 800;
+  color: var(--text-color); background: var(--card-bg);
+  border: 3px solid var(--border-color); border-radius: 14px;
+}
+.ln-base { border-color: var(--primary-color); }
+.ln-gap { border-style: dashed; border-color: var(--primary-color); color: var(--primary-color); }
+.ln-gap-filled { border-style: solid; border-color: #2ecc71; color: var(--text-color); animation: ln-pop 0.45s ease-out; }
+.ln-slots .ln-slot { border-style: dashed; }
+.ln-slot-filled { border-style: solid !important; border-color: #2ecc71; animation: ln-pop 0.35s ease-out; }
+.ln-arrow { font-size: 2rem; font-weight: 800; opacity: 0.7; }
+
+/* Decenas y unidades: tiras de 10 y sueltos. */
+.ln-count { display: flex; flex-direction: column; align-items: center; gap: 0.35rem; }
+.ln-ten, .ln-units { display: flex; gap: 0.1rem; font-size: 1.3rem; line-height: 1.2; }
+.ln-ten {
+  position: relative; padding: 0.15rem 2.1rem 0.15rem 0.4rem;
+  border: 2px solid var(--border-color); border-radius: 10px;
+  background: color-mix(in srgb, var(--primary-color) 8%, var(--card-bg));
+}
+.ln-ten-badge {
+  position: absolute; right: 0.3rem; top: 50%; transform: translateY(-50%);
+  font-size: 0.85rem; font-weight: 800; padding: 0.05rem 0.35rem;
+  color: #fff; background: var(--primary-color); border-radius: 999px;
+}
+.ln-units { padding: 0.15rem 0.4rem; }
+
+/* Fichas de colores para elegir. */
+.ln-options {
+  display: grid; grid-template-columns: repeat(var(--ln-cols, 3), auto);
+  gap: 0.8rem; justify-content: center;
+}
+.ln-order { display: flex; flex-wrap: wrap; max-width: 30rem; }
+.ln-tile {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  width: 6.2rem; height: 6.2rem; padding: 0;
+  font: inherit; font-weight: 800; line-height: 1;
+  color: #fff; background: var(--ln-color);
+  border: 4px solid rgba(255, 255, 255, 0.55); border-radius: 20px;
+  box-shadow: 0 5px 12px var(--shadow-color);
+  cursor: pointer; transition: transform 0.2s ease, opacity 0.3s ease;
+}
+.ln-tile-small { width: 4.6rem; height: 4.6rem; border-radius: 16px; }
+.ln-upper { font-size: 3.6rem; }
+.ln-lower { font-size: 1.3rem; opacity: 0.9; margin-top: 0.1rem; }
+.ln-number { font-size: 3.2rem; }
+.ln-tile-small .ln-upper { font-size: 2.6rem; }
+.ln-tile-small .ln-lower { font-size: 1rem; }
+.ln-tile-small .ln-number { font-size: 2.3rem; }
+.ln-tile:hover:not(:disabled), .ln-tile:focus-visible { transform: scale(1.06); }
+.ln-tile:focus-visible { outline: 3px solid var(--primary-color); outline-offset: 3px; }
+.ln-right { border-color: #2ecc71; box-shadow: 0 0 0 6px rgba(46, 204, 113, 0.55); transform: scale(1.1); }
+.ln-dim { opacity: 0.35; }
+.ln-wrong { opacity: 0.25; cursor: default; }
+.ln-used { opacity: 0.2; cursor: default; transform: scale(0.9); }
+.ln-shake { animation: ln-shake 0.4s; }
+
+.ln-caption { min-height: 1.6rem; margin: 0; font-size: 1.15rem; font-weight: 700; color: var(--text-muted); }
+
+@keyframes ln-shake { 25% { transform: translateX(-8px); } 75% { transform: translateX(8px); } }
+@keyframes ln-pop { 0% { transform: scale(0.6); } 60% { transform: scale(1.15); } 100% { transform: scale(1); } }
+
+@media (max-width: 560px) {
+  .ln-levels { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 400px) {
+  .ln-tile { width: 5.2rem; height: 5.2rem; border-radius: 18px; }
+  .ln-upper { font-size: 3rem; }
+  .ln-number { font-size: 2.7rem; }
+  .ln-tile-small { width: 3.9rem; height: 3.9rem; }
+  .ln-tile-small .ln-upper { font-size: 2.2rem; }
+  .ln-tile-small .ln-number { font-size: 1.9rem; }
+  .ln-slot { min-width: 2.9rem; height: 2.9rem; font-size: 1.6rem; }
+  .ln-ten, .ln-units { font-size: 1.05rem; }
+  .ln-ten { padding-right: 1.9rem; }
+  .ln-bubble { font-size: 1.05rem; }
+  .ln-options { gap: 0.6rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ln-shake, .ln-bubble-solved, .ln-gap-filled, .ln-slot-filled { animation: none; }
+}

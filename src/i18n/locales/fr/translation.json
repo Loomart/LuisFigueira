@@ -375,6 +375,10 @@
         "title": "ABC",
         "description": "Écoute la lettre et touche-la. A, B, C… avec des images !"
       },
+      "lettersNumbers": {
+        "title": "Lettres et nombres",
+        "description": "Tout l'alphabet et les nombres jusqu'à 50, en 8 niveaux."
+      },
       "drawNumbers": {
         "title": "Dessiner chiffres et voyelles",
         "description": "Repasse sur les chiffres et les voyelles en pointillés avec ton doigt ou la souris."
@@ -1075,6 +1079,57 @@
           "emoji": "🦓"
         }
       ]
+    },
+    "lettersNumbers": {
+      "intro": "Huit niveaux : d'abord les lettres, puis les nombres jusqu'à 50.",
+      "menuProgress": "Niveaux réussis : {{done}} sur {{total}}",
+      "noSave": "Sans cookies de préférences, la progression est perdue à la fermeture de la page.",
+      "groups": {
+        "letters": "Lettres",
+        "numbers": "Nombres"
+      },
+      "names": {
+        "findLetter": "Trouve la lettre",
+        "missingLetter": "La lettre qui manque",
+        "nextLetter": "Avant et après",
+        "orderLetters": "Range les lettres",
+        "findNumber": "Trouve le nombre",
+        "countTens": "Dizaines et unités",
+        "nextNumber": "Avant et après",
+        "orderNumbers": "Range les nombres"
+      },
+      "hints": {
+        "findLetter": "Écoute et touche la lettre",
+        "missingLetter": "Laquelle manque ?",
+        "nextLetter": "Quelle lettre vient avant ou après ?",
+        "orderLetters": "Comme dans l'alphabet",
+        "findNumber": "De 1 à 50",
+        "countTens": "Compte par dizaines",
+        "nextNumber": "Quel nombre vient avant ou après ?",
+        "orderNumbers": "Du plus petit au plus grand"
+      },
+      "level": "Niveau {{n}}",
+      "levels": "Niveaux",
+      "solved": "réussi",
+      "listen": "Écoute !",
+      "listenAgain": "Écouter encore",
+      "findNumber": "Où est le nombre {{number}} ?",
+      "missingLetter": "Quelle lettre manque ?",
+      "beforeLetter": "Quelle lettre vient avant {{name}} ?",
+      "afterLetter": "Quelle lettre vient après {{name}} ?",
+      "beforeNumber": "Quel nombre vient avant {{number}} ?",
+      "afterNumber": "Quel nombre vient après {{number}} ?",
+      "count": "Combien y en a-t-il ? Chaque bande en a dix.",
+      "countLabel": "{{tens}} bandes de dix et {{units}} de plus",
+      "orderLetters": "Touche les lettres dans l'ordre de l'alphabet.",
+      "orderNumbers": "Touche les nombres du plus petit au plus grand.",
+      "orderDone": "Bravo ! Ils sont dans l'ordre !",
+      "correctNumber": "Oui ! {{number}} !",
+      "tryAgain": "Presque ! Essaie encore.",
+      "levelDone": "Niveau réussi ! Bravo !",
+      "progress": "Question {{round}} sur {{total}}",
+      "playAgain": "Rejouer",
+      "nextLevel": "Niveau suivant"
     },
     "drawNumbers": {
       "prompt": "Dessine le chiffre {{number}}",
@@ -1888,6 +1943,12 @@
           "rounds": "Manches par partie",
           "options": "Lettres au choix",
           "letterCount": "Lettres en jeu, à partir de A (toutes = l'alphabet entier)"
+        },
+        "lettersNumbers": {
+          "rounds": "Manches par niveau (moitié pour ranger)",
+          "options": "Tuiles au choix",
+          "maxNumber": "Nombre le plus grand",
+          "orderCount": "Tuiles à ranger"
         },
         "polarGangsters": {
           "goal": "Pièces pour gagner",

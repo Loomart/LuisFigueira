@@ -122,6 +122,9 @@ export const numberParts = (n, lang) => {
   return parts;
 };
 
+/** Un número en palabras, de una pieza: 23 → "veintitrés". Por encima de 99 une los trozos con espacios. */
+export const numberWord = (n, lang) => numberParts(n, lang).join(' ');
+
 /* ------------------------------------------------------------------ frases por trozos */
 
 const SENTINEL = '\u0001';
