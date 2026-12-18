@@ -22,13 +22,14 @@ Los audios van a `public/voice/<idioma>/<female|male>/<clave>.mp3`, con un `inde
 
 | Idioma | Femenina | Masculina |
 | --- | --- | --- |
-| es | Kokoro `ef_dora` | Kokoro `em_alex` |
+| es (España) | Azure `es-ES-Ximena:DragonHDLatestNeural` | Azure `es-ES-Tristan:DragonHDLatestNeural` |
 | en | Kokoro `af_heart` | Kokoro `am_michael` |
-| pt | Kokoro `pf_dora` | Kokoro `pm_alex` |
+| pt (Portugal) | Azure `pt-PT-FernandaNeural` | Azure `pt-PT-Rui:MAI-Voice-2` |
 | fr | Kokoro `ff_siwis` | Piper `fr_FR-upmc-medium`, voz «pierre» |
 
 - **Francés masculino**: Kokoro solo tiene una voz francesa (femenina), así que la masculina sale de Piper.
-- **Portugués**: las voces de Kokoro son de **Brasil** y la web está en portugués de Portugal. Se escucharon alternativas de Portugal y **se decidió seguir con las brasileñas** (`pf_dora` y `pm_alex`). Si algún día quieres cambiarlo: en `voices.json` → `alternatives` está `pt_PT-tugão-medium` de Piper (portugués de Portugal, datos CC0). Aunque antes se daba por masculina, **suena femenina**: su ficha dice que se afinó desde la voz inglesa de Cori Samuel (Hi-Fi TTS 92), y su tono medio ronda los 210 Hz, como `pf_dora`; sirve, por tanto, para `voices.pt.female`. Ojo: `generate.py` no consigue descargarla sola por la «ã» del nombre; bájala a mano a `scripts/voice/.models/` (`pt_PT-tugão-medium.onnx` y `.onnx.json`, de `pt/pt_PT/tug%C3%A3o/medium/` en https://huggingface.co/rhasspy/piper-voices). Otras voces de Portugal en Hugging Face (Dii, femenina; Miro, masculina) son solo para uso no comercial (CC BY-NC-ND 4.0).
+- **Azure (es y pt)**: estas cuatro voces vienen de Azure Speech (de pago, con 0,5 M de caracteres neuronales gratis al mes; las HD y MAI cuestan más). Hace falta `AZURE_SPEECH_KEY` y `AZURE_SPEECH_REGION` en el entorno (nunca en el repositorio) y `pip install requests`; el resto de idiomas sigue con Kokoro y Piper. `python scripts/voice/azure_samples.py` genera muestras de todas las voces de es-ES y pt-PT para compararlas. Al cambiar la voz, `generate.py` regenera solo ese idioma y género.
+- **Portugués (histórico, antes de Azure)**: las voces de Kokoro son de **Brasil** y la web está en portugués de Portugal. Se escucharon alternativas de Portugal y **se decidió seguir con las brasileñas** (`pf_dora` y `pm_alex`). Si algún día quieres cambiarlo: en `voices.json` → `alternatives` está `pt_PT-tugão-medium` de Piper (portugués de Portugal, datos CC0). Aunque antes se daba por masculina, **suena femenina**: su ficha dice que se afinó desde la voz inglesa de Cori Samuel (Hi-Fi TTS 92), y su tono medio ronda los 210 Hz, como `pf_dora`; sirve, por tanto, para `voices.pt.female`. Ojo: `generate.py` no consigue descargarla sola por la «ã» del nombre; bájala a mano a `scripts/voice/.models/` (`pt_PT-tugão-medium.onnx` y `.onnx.json`, de `pt/pt_PT/tug%C3%A3o/medium/` en https://huggingface.co/rhasspy/piper-voices). Otras voces de Portugal en Hugging Face (Dii, femenina; Miro, masculina) son solo para uso no comercial (CC BY-NC-ND 4.0).
 - Velocidad 0.9 (un poco más lenta que la normal, para niños). Se cambia con `speed` en `voices.json`.
 
 ## Generar los audios
