@@ -2,6 +2,10 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## Site status: read `ESTADO.md` first
+
+`ESTADO.md` (repo root) is the current state of the site on `main`: last CI results, deploy, routes, games and level counts, voice audio counts, open work and known problems. **Read it at the start of a task instead of re-checking the site**; only run a check when your task needs something the file doesn't cover or you change what it describes. **Any PR that changes that state must update `ESTADO.md` in the same PR** (the section, the "Última actualización" line and a line in its change log).
+
 ## Commands
 
 - `npm run dev`: Vite dev server (port 5173).
@@ -52,6 +56,7 @@ Deployment: GitHub Pages via `.github/workflows/deploy.yml` (Node 20, `npm ci`, 
 ## Gotchas
 
 - `npm run lint` is clean; keep it that way.
+- Keep `ESTADO.md` true: update it in any PR that changes a game, route, level count, CI check, deploy or known problem.
 - `server.js` and `api/` no longer exist. Don't reintroduce `express`, `cors`, `dotenv` or `create-react-app`; they were removed to clear `npm audit` findings.
 - Comments and UI strings mix Spanish and English.
 - **Polar Gangsters: Adventure** (Phaser, `src/games/polarGangsters/`): read `src/games/polarGangsters/GAME.md` before touching it, and update that file (including its changelog) with every change to the game.

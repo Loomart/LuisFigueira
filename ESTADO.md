@@ -1,0 +1,98 @@
+# Estado de la web
+
+Foto del estado actual de la web (rama `main`) para que los agentes no tengan que comprobarlo todo al empezar cada tarea. **Léelo antes de verificar nada**: si lo que necesitas está aquí, fíate de ello y no vuelvas a lanzar las comprobaciones.
+
+**Última actualización:** 2026-12-18, tras los PRs #51 (inicio de sesión) y #55 (Navidad).
+
+## Cómo mantenerlo
+
+- Todo PR que cambie el estado de la web (un juego, una ruta, un número de niveles, una comprobación de CI, el despliegue, un problema conocido…) actualiza este fichero **en el mismo PR**: cambia la sección afectada, pon la fecha y el PR en "Última actualización" y añade una línea al registro de cambios del final.
+- Si un PR no cambia nada de lo que aquí se cuenta (texto, estilos, refactor interno), no hace falta tocarlo.
+- Si encuentras algo aquí que ya no es verdad, corrígelo en tu PR y dilo en la descripción.
+- Solo se escribe lo que se ha comprobado (comando ejecutado o código leído), no lo que se supone.
+
+## Comprobaciones (CI)
+
+`.github/workflows/ci.yml` corre en cada PR. Último resultado en `main`, 2026-12-18:
+
+| Comando | Resultado |
+|---|---|
+| `npm run lint` | ✅ limpio |
+| `npm run build` | ✅ |
+| `npm run verify:traffic-jam` | ✅ 40 niveles |
+| `npm run verify:screw-jam` | ✅ 124 niveles |
+| `npm run verify:sudoku` | ✅ 124 niveles (31 por pestaña) |
+| `npm run voice:check` | ✅ inventario de voces al día |
+
+No hay tests unitarios. Mientras trabajas, lanza solo las comprobaciones que tocan lo que cambias; CI lanza el resto en el PR.
+
+## Despliegue
+
+- Dominio: `luis-figueira.net` (`public/CNAME`), servido por GitHub Pages (`.github/workflows/deploy.yml`, en cada push a `main`). Último despliegue: ✅ 2026-12-18.
+- Vercel (`vercel.json`) con CSP estricta: un origen externo nuevo necesita entrar en `connect-src`.
+- Supabase: si faltan las variables `VITE_SUPABASE_*`, la web funciona sin cuentas ni nada bloqueado.
+
+## Rutas
+
+| Ruta | Página | Acceso |
+|---|---|---|
+| `/` | Sobre mí | pública |
+| `/portfolio`, `/cv`, `/certificaciones`, `/contacto`, `/privacidad` | páginas profesionales | públicas |
+| `/games` | juegos | requiere cuenta (🔒) |
+| `/crypto` | criptomonedas | requiere cuenta (🔒), `noindex`, fuera del sitemap |
+| `/panel-privado-8743` | admin | login propio |
+
+## Juegos (`src/data/games.js`)
+
+Perfil: **P** = Peques (`kid`), **M** = Mayores (`adult`).
+
+| Sección | Juego (`id`) | Perfil | Notas |
+|---|---|---|---|
+| Aprender | `numbers` | P | |
+| | `drawNumbers` | P | |
+| | `vowels` | P | |
+| | `alphabet` | P | |
+| | `lettersNumbers` | P | 8 niveles (letras y números 1-50) |
+| | `colors` | P | |
+| | `shapeSorter` | P | |
+| | `clock` | P | ¿Qué hora es? |
+| | `trafficJam` | P+M | 40 niveles, Phaser |
+| | `screwJam` | P+M | 124 niveles, Phaser 2.5D |
+| | `sudoku` | P+M | 124 niveles en 4 pestañas |
+| Descubrir | `animalSounds` | P | |
+| | `schoolThings` | P | |
+| | `chores` | P | |
+| | `positions` | P | |
+| | `oddOneOut` | P | |
+| | `sameDifferent` | P | |
+| | `spotTheDifference` | P+M | |
+| | `whatIsIt` | P | |
+| Aventura | `polarGangstersAdventure` | M | Phaser, ver su `GAME.md` |
+| | `scoutBoy` | M | |
+| Arcade | `polarGangsters` | M | partida rápida |
+| | `ticTacToe` | P+M | |
+| | `tapTheFly` | P+M | |
+
+## Temporada
+
+- **Navidad** (del 1 de diciembre al 6 de enero, `src/config/christmas.js`): nieve ligera con el botón ❄️ para apagarla y un regalo mágico que cruza la pantalla (no en `/games` ni en el panel) y abre el cartel del sorteo, que lleva a `/contacto?tema=sorteo`. Fuera de esas fechas no se monta nada.
+
+## Voces
+
+Audios grabados en `public/voice/<idioma>/<female|male>/` (2026-12-18): en 1701, es 1682, fr 1707, pt 1694 por voz. Lo que no tiene audio se dice con `speechSynthesis`.
+
+## Trabajo en curso
+
+PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, confírmalo con `gh api repos/Loomart/LuisFigueira/pulls`):
+
+- #52 Motor de voz Azure Speech.
+
+## Problemas conocidos
+
+- `.github/copilot-instructions.md` y `.github/copilot-ingredients.md` están desfasados (hablan de `server.js` y `api/`, que ya no existen). La referencia buena es `CLAUDE.md`.
+
+## Registro de cambios
+
+- 2026-12-18: se crea este fichero (estado tras el PR #53).
+- 2026-12-18: PR #51 fusionado (inicio de sesión: explica el límite de correos y deja usar un código ya recibido).
+- 2026-12-18: PR #55 fusionado (Navidad: nieve y regalo del sorteo).
