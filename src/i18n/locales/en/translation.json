@@ -2141,7 +2141,7 @@
       {
         "title": "Saved on your device",
         "paragraphs": [
-          "With your consent to preference cookies, the site saves settings on your device, such as theme, language, music, voice, game progress, the game mode (Little ones or Older) and play-time limits. Without consent they are kept only while the page is open. If you sign in, the sign-in session is also saved on the device so you stay signed in. None of this is used to track you."
+          "With your consent to preference cookies, the site saves settings on your device, such as theme, language, music, voice, Christmas snow, game progress, the game mode (Little ones or Older) and play-time limits. Without consent they are kept only while the page is open. If you sign in, the sign-in session is also saved on the device so you stay signed in. None of this is used to track you."
         ]
       },
       {
@@ -2181,5 +2181,34 @@
     "locked": "Requires signing in",
     "lockedNote": "The professional pages (about me, portfolio, CV, certifications and contact) are open to everyone.",
     "loading": "Loading…"
+  },
+  "christmas": {
+    "snow": {
+      "turnOff": "Turn snow off",
+      "turnOn": "Turn snow on"
+    },
+    "gift": {
+      "label": "Magic Christmas gift: catch it!"
+    },
+    "raffle": {
+      "caught": "You caught it! 🎉",
+      "title": "The Big Christmas Giveaway is about to begin",
+      "text": "Few people spot it and even fewer manage to catch it. You did, so you're already one step ahead. Don't miss out on the giveaway.",
+      "clueTitle": "🔑 Today's clue",
+      "clues": [
+        "The details are revealed very soon. Those who come back find out first.",
+        "The gift never takes the same path. Catch it again for another clue.",
+        "This giveaway isn't for everyone: it's for those who pay attention.",
+        "Every day the gift brings a new clue. Tomorrow, another one.",
+        "The prize fits in a box like this one… and shines just as bright.",
+        "Sign up and you'll be among the first to know how to take part.",
+        "The big reveal is close. Will you be here?"
+      ],
+      "cta": "I want to take part!",
+      "later": "I'll be back tomorrow for another clue",
+      "close": "Close",
+      "footnote": "✨ Come back every day: the magic gift brings a new clue.",
+      "contactPrefill": "Hi! I caught the magic gift and I'd like to take part in the Christmas Giveaway. Please let me know when it starts."
+    }
   }
 }

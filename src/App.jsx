@@ -15,6 +15,7 @@ import Privacy from './pages/Privacy';
 import NotFound from './pages/NotFound';
 import { useAuth } from './context/useAuth';
 import ConsentBanner from './components/ConsentBanner';
+import Christmas from './components/Christmas';
 import RequireAccount from './components/Account/RequireAccount';
 
 function App() {
@@ -54,6 +55,7 @@ function App() {
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
+      <Christmas />
       <ConsentBanner />
     </Router>
   );
