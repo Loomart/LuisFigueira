@@ -35,7 +35,7 @@ const Contact = () => {
                     <div className="contact-details">
                         <div className="contact-item">
                             <span className="icon">📧</span>
-                            <a href="mailto:luisfigueira@outloo.com">@LuisFigueira</a>
+                            <a href="mailto:luisfigueira@outlook.com">@LuisFigueira</a>
                         </div>
                         <div className="contact-item">
                             <span className="icon">📍</span>
