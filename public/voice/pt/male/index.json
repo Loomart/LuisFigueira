@@ -1,9 +1,9 @@
 {
  "lang": "pt",
  "gender": "male",
- "engine": "kokoro",
- "voice": "pm_alex",
- "rev": "3703084938",
+ "engine": "azure",
+ "voice": "pt-PT-DuarteNeural",
+ "rev": "8e8810ae11",
  "ext": "mp3",
  "count": 1694,
  "keys": [

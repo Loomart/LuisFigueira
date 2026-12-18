@@ -1,25 +1,25 @@
 {
  "about": "Audios de voz de la web, generados por scripts/voice/generate.py. No editar a mano.",
- "generatedAt": "2026-12-18T13:31:05+00:00",
+ "generatedAt": "2026-12-18T15:51:13+00:00",
  "testTones": false,
- "megabytes": 108.22,
+ "megabytes": 119.28,
  "voices": {
   "es": {
    "female": {
-    "engine": "kokoro",
-    "voice": "ef_dora",
+    "engine": "azure",
+    "voice": "es-ES-IreneNeural",
     "audios": 1682,
     "phrases": 1682,
     "missing": 0,
-    "megabytes": 13.79
+    "megabytes": 18.47
    },
    "male": {
-    "engine": "kokoro",
-    "voice": "em_alex",
+    "engine": "azure",
+    "voice": "es-ES-ArnauNeural",
     "audios": 1682,
     "phrases": 1682,
     "missing": 0,
-    "megabytes": 14.21
+    "megabytes": 17.84
    }
   },
   "en": {
@@ -42,20 +42,20 @@
   },
   "pt": {
    "female": {
-    "engine": "kokoro",
-    "voice": "pf_dora",
+    "engine": "azure",
+    "voice": "pt-PT-FernandaNeural",
     "audios": 1694,
     "phrases": 1694,
     "missing": 0,
-    "megabytes": 13.54
+    "megabytes": 15.96
    },
    "male": {
-    "engine": "kokoro",
-    "voice": "pm_alex",
+    "engine": "azure",
+    "voice": "pt-PT-DuarteNeural",
     "audios": 1694,
     "phrases": 1694,
     "missing": 0,
-    "megabytes": 13.87
+    "megabytes": 14.2
    }
   },
   "fr": {
@@ -78,6 +78,7 @@
   }
  },
  "credits": [
+  "Español (España) y portugués (Portugal): voces neuronales de Azure Speech (Microsoft), generadas con generate.py y AZURE_SPEECH_KEY. Voces: es-ES-IreneNeural y es-ES-ArnauNeural, pt-PT-FernandaNeural y pt-PT-DuarteNeural. Audio sintético.",
   "Kokoro-82M (hexgrad), Apache 2.0: https://huggingface.co/hexgrad/Kokoro-82M",
   "Voz francesa femenina ff_siwis entrenada con SIWIS (CC BY 4.0): https://datashare.ed.ac.uk/handle/10283/2353",
   "Voz francesa masculina: Piper fr_FR-upmc-medium, voz «pierre» (UPMC/MaryTTS, CC BY-SA 4.0): https://huggingface.co/rhasspy/piper-voices",

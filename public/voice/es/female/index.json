@@ -1,9 +1,9 @@
 {
  "lang": "es",
  "gender": "female",
- "engine": "kokoro",
- "voice": "ef_dora",
- "rev": "466c89c35d",
+ "engine": "azure",
+ "voice": "es-ES-IreneNeural",
+ "rev": "5186bb540c",
  "ext": "mp3",
  "count": 1682,
  "keys": [

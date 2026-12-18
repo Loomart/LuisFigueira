@@ -1,9 +1,9 @@
 {
  "lang": "pt",
  "gender": "female",
- "engine": "kokoro",
- "voice": "pf_dora",
- "rev": "7481fcfb79",
+ "engine": "azure",
+ "voice": "pt-PT-FernandaNeural",
+ "rev": "32fb52fd1b",
  "ext": "mp3",
  "count": 1694,
  "keys": [
