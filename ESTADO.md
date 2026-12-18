@@ -2,7 +2,7 @@
 
 Foto del estado actual de la web (rama `main`) para que los agentes no tengan que comprobarlo todo al empezar cada tarea. **Léelo antes de verificar nada**: si lo que necesitas está aquí, fíate de ello y no vuelvas a lanzar las comprobaciones.
 
-**Última actualización:** 2026-12-18, tras los PRs #51, #55 y #52 (voces de Azure).
+**Última actualización:** 2026-12-18, tras los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad) y #52/#56 (voces de Azure).
 
 ## Cómo mantenerlo
 
@@ -75,7 +75,7 @@ Perfil: **P** = Peques (`kid`), **M** = Mayores (`adult`).
 
 ## Temporada
 
-- **Navidad** (del 1 de diciembre al 6 de enero, `src/config/christmas.js`): nieve ligera con el botón ❄️ para apagarla y un regalo mágico que cruza la pantalla (no en `/games` ni en el panel) y abre el cartel del sorteo, que lleva a `/contacto?tema=sorteo`. Fuera de esas fechas no se monta nada.
+- **Navidad** (del 1 de diciembre al 6 de enero, `src/config/christmas.js`): pino de Navidad decorativo abajo a la derecha (estrella, adornos, luces, regalos y confeti; pequeño y semitransparente en móvil; no en el panel), nieve ligera con el botón ❄️ para apagarla (no apaga el pino) y un regalo mágico que cruza la pantalla (no en `/games` ni en el panel) y abre el cartel del sorteo, que lleva a `/contacto?tema=sorteo`. Fuera de esas fechas no se monta nada.
 
 ## Voces
 
@@ -96,4 +96,5 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 - 2026-12-18: se crea este fichero (estado tras el PR #53).
 - 2026-12-18: PR #51 fusionado (inicio de sesión: explica el límite de correos y deja usar un código ya recibido).
 - 2026-12-18: PR #55 fusionado (Navidad: nieve y regalo del sorteo).
+- 2026-12-18: PR #58 (pino de Navidad de fondo con adornos, luces y regalos).
 - 2026-12-18: PR #52 fusionado (motor Azure Speech) y voces de es y pt fijadas en Azure (Irene, Arnau, Fernanda, Duarte).
