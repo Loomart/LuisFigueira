@@ -1,0 +1,138 @@
+import { useState } from 'react';
+import { useTranslation } from 'react-i18next';
+import { enabledProviders } from '../../config/authProviders';
+import { playerStore } from '../../lib/player';
+
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+/** Grown-up sign-in: quick social buttons plus an email link / code. */
+const SignIn = () => {
+  const { t } = useTranslation();
+  const [email, setEmail] = useState('');
+  const [code, setCode] = useState('');
+  const [step, setStep] = useState('email'); // email | code
+  const [busy, setBusy] = useState(false);
+  const [message, setMessage] = useState(null); // { type: 'error' | 'info', text }
+
+  const social = async (p) => {
+    setBusy(true);
+    setMessage(null);
+    const ok = await playerStore.signInWithProvider(p);
+    // If it worked the browser is already leaving for the provider's page.
+    if (!ok) {
+      setBusy(false);
+      setMessage({ type: 'error', text: t('games.player.signInError') });
+    }
+  };
+
+  const sendCode = async (e) => {
+    e.preventDefault();
+    const value = email.trim();
+    if (!EMAIL_RE.test(value)) {
+      setMessage({ type: 'error', text: t('games.player.emailInvalid') });
+      return;
+    }
+    setBusy(true);
+    setMessage(null);
+    const res = await playerStore.sendEmailCode(value);
+    setBusy(false);
+    if (res === 'ok') {
+      setStep('code');
+      setCode('');
+    } else {
+      setMessage({ type: 'error', text: t(res === 'rateLimited' ? 'games.player.emailWait' : 'games.player.signInError') });
+    }
+  };
+
+  const verify = async (e) => {
+    e.preventDefault();
+    setBusy(true);
+    setMessage(null);
+    const ok = await playerStore.verifyEmailCode(email.trim(), code);
+    setBusy(false);
+    if (!ok) {
+      setMessage({ type: 'error', text: t('games.player.codeWrong') });
+      setCode('');
+    }
+    // On success AuthContext sees the new session and the panel moves on.
+  };
+
+  return (
+    <div className="pl-signin">
+      <p className="pl-intro">{t('games.player.signInIntro')}</p>
+
+      {step === 'email' && enabledProviders.length > 0 && (
+        <>
+          <ul className="pl-providers">
+            {enabledProviders.map((p) => (
+              <li key={p.id}>
+                <button
+                  type="button"
+                  className="pl-provider"
+                  onClick={() => social(p)}
+                  disabled={busy}
+                >
+                  <span className="pl-provider-mark" style={{ background: p.color }} aria-hidden="true">{p.mark}</span>
+                  {t('games.player.continueWith', { provider: p.label })}
+                </button>
+              </li>
+            ))}
+          </ul>
+          <p className="pl-divider"><span>{t('games.player.orEmail')}</span></p>
+        </>
+      )}
+
+      {step === 'email' ? (
+        <form className="pl-email" onSubmit={sendCode}>
+          <label htmlFor="pl-email-input">{t('games.player.emailLabel')}</label>
+          <div className="pl-row">
+            <input
+              id="pl-email-input"
+              className="pl-input"
+              type="email"
+              autoComplete="email"
+              maxLength={254}
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+            />
+            <button type="submit" className="pt-btn pt-btn-primary" disabled={busy || !email.trim()}>
+              {t('games.player.emailSend')}
+            </button>
+          </div>
+        </form>
+      ) : (
+        <form className="pl-email" onSubmit={verify}>
+          <p className="pl-sent" role="status">{t('games.player.emailSent', { email: email.trim() })}</p>
+          <label htmlFor="pl-code-input">{t('games.player.codeLabel')}</label>
+          <div className="pl-row">
+            <input
+              id="pl-code-input"
+              className="pl-input pl-input-code"
+              type="text"
+              inputMode="numeric"
+              pattern="[0-9]*"
+              autoComplete="one-time-code"
+              maxLength={8}
+              value={code}
+              onChange={(e) => setCode(e.target.value.replace(/\D/g, ''))}
+            />
+            <button type="submit" className="pt-btn pt-btn-primary" disabled={busy || code.length < 6}>
+              {t('games.player.codeCheck')}
+            </button>
+          </div>
+          <button type="button" className="pl-link" onClick={() => { setStep('email'); setMessage(null); }}>
+            {t('games.player.emailOther')}
+          </button>
+        </form>
+      )}
+
+      {message && (
+        <p className={`pl-message is-${message.type}`} role="alert">{message.text}</p>
+      )}
+
+      <p className="pl-note">{t('games.player.privacyNote')}</p>
+    </div>
+  );
+};
+
+export default SignIn;

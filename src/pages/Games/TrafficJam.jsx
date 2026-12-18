@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
 import { useConsent } from '../../context/useConsent';
 import { STORAGE_KEYS } from '../../config/constants';
+import { useRankedScore } from '../../hooks/usePlayer';
 import { createBoard } from '../../games/trafficJam';
 import { LEVELS, TIERS, LEVELS_PER_TIER, starsFor } from '../../games/trafficJam/levels';
 import './TrafficJam.css';
@@ -185,6 +186,9 @@ const TrafficJam = () => {
   const [index, setIndex] = useState(null);
 
   useEffect(() => { setProgress(loadProgress(canPersist)); }, [canPersist]);
+
+  // Rankings: levels solved (only counts with a signed-in player).
+  useRankedScore('trafficJam', LEVELS.filter((_, i) => progress[i + 1] != null).length);
 
   const onSolved = useCallback((i, moves) => {
     setProgress((prev) => {

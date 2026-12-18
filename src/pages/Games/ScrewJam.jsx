@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
 import { useConsent } from '../../context/useConsent';
 import { STORAGE_KEYS } from '../../config/constants';
+import { useRankedScore } from '../../hooks/usePlayer';
 import { createBoard, WIDTH, HEIGHT } from '../../games/screwJam';
 import { LEVELS, TIERS, tierOf } from '../../games/screwJam/levels';
 import './ScrewJam.css';
@@ -211,6 +212,9 @@ const ScrewJam = () => {
   const pick = useCallback((i) => { setIndex(i); setLastIndex(i); }, []);
 
   useEffect(() => { setProgress(loadProgress(canPersist)); }, [canPersist]);
+
+  // Rankings: levels solved (only counts with a signed-in player).
+  useRankedScore('screwJam', LEVELS.filter((_, i) => progress[i + 1]).length);
 
   const onSolved = useCallback((i) => {
     setProgress((prev) => {
