@@ -1,33 +1,15 @@
-import { useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
 import { useTranslation } from 'react-i18next';
+import useDialog from '../../hooks/useDialog';
 import './Modal.css';
 
 /**
  * Accessible modal: closes on Esc / backdrop click, locks body scroll,
- * moves focus into the dialog and restores it on close.
+ * moves focus into the dialog, keeps Tab inside it and restores focus on close.
  */
 const Modal = ({ title, onClose, children }) => {
   const { t } = useTranslation();
-  const dialogRef = useRef(null);
-
-  useEffect(() => {
-    const previouslyFocused = document.activeElement;
-    const prevOverflow = document.body.style.overflow;
-    document.body.style.overflow = 'hidden';
-    dialogRef.current?.focus();
-
-    const onKeyDown = (e) => {
-      if (e.key === 'Escape') onClose();
-    };
-    document.addEventListener('keydown', onKeyDown);
-
-    return () => {
-      document.removeEventListener('keydown', onKeyDown);
-      document.body.style.overflow = prevOverflow;
-      previouslyFocused?.focus?.();
-    };
-  }, [onClose]);
+  const dialogRef = useDialog(onClose);
 
   return createPortal(
     <div className="modal-backdrop" onClick={onClose}>

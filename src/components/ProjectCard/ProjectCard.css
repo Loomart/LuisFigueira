@@ -13,6 +13,7 @@
 }
 
 .project-card:hover,
+.project-card:focus-visible,
 .project-card.open {
   transform: translateY(-5px);
   border-color: var(--primary-color);
