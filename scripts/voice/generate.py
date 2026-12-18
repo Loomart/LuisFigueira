@@ -384,7 +384,7 @@ def main() -> int:
     ap.add_argument("--lang", nargs="+", choices=["es", "en", "pt", "fr"], help="idiomas (por defecto, todos)")
     ap.add_argument("--gender", nargs="+", choices=["female", "male"], help="voces (por defecto, las dos)")
     ap.add_argument("--device", choices=["cuda", "mps", "cpu"], help="dónde ejecutar Kokoro (por defecto, la GPU si hay)")
-    ap.add_argument("--bitrate", type=int, default=40, help="kbps del mp3 (mono; por defecto 40)")
+    ap.add_argument("--bitrate", type=int, default=32, help="kbps del mp3 (mono; por defecto 32)")
     ap.add_argument("--limit", type=int, help="solo las N primeras frases de cada idioma (para probar)")
     ap.add_argument("--force", action="store_true", help="regenera aunque el audio ya exista")
     ap.add_argument("--prune", action="store_true", help="borra audios de frases que ya no están en el inventario")

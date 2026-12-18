@@ -19,7 +19,7 @@
   }
  },
  "alternatives": {
-  "pt.male (portugués de Portugal, sin probar)": { "engine": "piper", "model": "pt_PT-tugão-medium", "speed": 0.9 },
+  "pt.female (portugués de Portugal; suena femenina, ver README)": { "engine": "piper", "model": "pt_PT-tugão-medium", "speed": 0.9 },
   "en.male": { "engine": "kokoro", "lang_code": "a", "voice": "am_fenrir", "speed": 0.9 },
   "es.male": { "engine": "kokoro", "lang_code": "e", "voice": "em_santa", "speed": 0.9 }
  },
@@ -27,6 +27,6 @@
   "Kokoro-82M (hexgrad), Apache 2.0: https://huggingface.co/hexgrad/Kokoro-82M",
   "Voz francesa femenina ff_siwis entrenada con SIWIS (CC BY 4.0): https://datashare.ed.ac.uk/handle/10283/2353",
   "Voz francesa masculina: Piper fr_FR-upmc-medium, voz «pierre» (UPMC/MaryTTS, CC BY-SA 4.0): https://huggingface.co/rhasspy/piper-voices",
-  "Si usas la alternativa pt_PT-tugão-medium de Piper: datos CC0 (sin probar aún)"
+  "Si usas la alternativa pt_PT-tugão-medium de Piper: datos CC0, afinada desde hifi_tts_92 (Cori Samuel): https://huggingface.co/rhasspy/piper-voices"
  ]
 }
