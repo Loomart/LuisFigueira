@@ -6,6 +6,7 @@ Las frases con muchas combinaciones se graban por trozos y la web las encadena:
 
 - **Abecedario**, "Esa es la be. ¿Dónde está la a?": cada oración por separado (27 × 26 combinaciones → 54 audios).
 - **¿Igual o diferente?**, "¡Sí, son diferentes! Manzana roja y manzana verde.": "¡Sí, son diferentes!" + "Manzana roja" + "y manzana verde." (cada dibujo con cualquier otro).
+- **¿Qué hora es?**, "Pon el reloj en esta hora. Son las tres y cuarto.": la pregunta y la hora por separado (144 horas, de 5 en 5 minutos).
 - **Atrapa la mosca**, puntuación final: frase entera por oraciones hasta 100 puntos; por encima, "¡Has conseguido" + número en palabras por trozos ("trescientos" + "cincuenta y siete") + "puntos!".
 
 ## Audios por juego e idioma
@@ -32,10 +33,11 @@ Las frases con muchas combinaciones se graban por trozos y la web las encadena:
 | spotTheDifference | 12 | 12 | 12 | 12 |
 | alphabet | 82 | 105 | 79 | 105 |
 | tapTheFly | 229 | 228 | 246 | 236 |
+| clock | 151 | 151 | 151 | 151 |
 | trafficJam | 2 | 2 | 2 | 2 |
 | screwJam | 2 | 2 | 2 | 2 |
 | sudoku | 2 | 2 | 2 | 2 |
-| **Total sin repetir** | **1248** | **1270** | **1263** | **1276** |
+| **Total sin repetir** | **1398** | **1420** | **1413** | **1426** |
 
 Cada idioma se graba con dos voces (femenina y masculina).
 
@@ -1416,6 +1418,162 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - veintisiete
 - veintitrés
 - veintiuno
+
+</details>
+
+<details><summary>clock (151)</summary>
+
+- ¡Casi! Mira bien las agujas.
+- ¡Genial! Ya sabes leer la hora.
+- ¡Muy bien!
+- ¿Qué hora es?
+- ¿Qué reloj marca esta hora?
+- Es la una en punto.
+- Es la una menos cinco.
+- Es la una menos cuarto.
+- Es la una menos diez.
+- Es la una menos veinte.
+- Es la una menos veinticinco.
+- Es la una y cinco.
+- Es la una y cuarto.
+- Es la una y diez.
+- Es la una y media.
+- Es la una y veinte.
+- Es la una y veinticinco.
+- Pon el reloj en esta hora.
+- Son las cinco en punto.
+- Son las cinco menos cinco.
+- Son las cinco menos cuarto.
+- Son las cinco menos diez.
+- Son las cinco menos veinte.
+- Son las cinco menos veinticinco.
+- Son las cinco y cinco.
+- Son las cinco y cuarto.
+- Son las cinco y diez.
+- Son las cinco y media.
+- Son las cinco y veinte.
+- Son las cinco y veinticinco.
+- Son las cuatro en punto.
+- Son las cuatro menos cinco.
+- Son las cuatro menos cuarto.
+- Son las cuatro menos diez.
+- Son las cuatro menos veinte.
+- Son las cuatro menos veinticinco.
+- Son las cuatro y cinco.
+- Son las cuatro y cuarto.
+- Son las cuatro y diez.
+- Son las cuatro y media.
+- Son las cuatro y veinte.
+- Son las cuatro y veinticinco.
+- Son las diez en punto.
+- Son las diez menos cinco.
+- Son las diez menos cuarto.
+- Son las diez menos diez.
+- Son las diez menos veinte.
+- Son las diez menos veinticinco.
+- Son las diez y cinco.
+- Son las diez y cuarto.
+- Son las diez y diez.
+- Son las diez y media.
+- Son las diez y veinte.
+- Son las diez y veinticinco.
+- Son las doce en punto.
+- Son las doce menos cinco.
+- Son las doce menos cuarto.
+- Son las doce menos diez.
+- Son las doce menos veinte.
+- Son las doce menos veinticinco.
+- Son las doce y cinco.
+- Son las doce y cuarto.
+- Son las doce y diez.
+- Son las doce y media.
+- Son las doce y veinte.
+- Son las doce y veinticinco.
+- Son las dos en punto.
+- Son las dos menos cinco.
+- Son las dos menos cuarto.
+- Son las dos menos diez.
+- Son las dos menos veinte.
+- Son las dos menos veinticinco.
+- Son las dos y cinco.
+- Son las dos y cuarto.
+- Son las dos y diez.
+- Son las dos y media.
+- Son las dos y veinte.
+- Son las dos y veinticinco.
+- Son las nueve en punto.
+- Son las nueve menos cinco.
+- Son las nueve menos cuarto.
+- Son las nueve menos diez.
+- Son las nueve menos veinte.
+- Son las nueve menos veinticinco.
+- Son las nueve y cinco.
+- Son las nueve y cuarto.
+- Son las nueve y diez.
+- Son las nueve y media.
+- Son las nueve y veinte.
+- Son las nueve y veinticinco.
+- Son las ocho en punto.
+- Son las ocho menos cinco.
+- Son las ocho menos cuarto.
+- Son las ocho menos diez.
+- Son las ocho menos veinte.
+- Son las ocho menos veinticinco.
+- Son las ocho y cinco.
+- Son las ocho y cuarto.
+- Son las ocho y diez.
+- Son las ocho y media.
+- Son las ocho y veinte.
+- Son las ocho y veinticinco.
+- Son las once en punto.
+- Son las once menos cinco.
+- Son las once menos cuarto.
+- Son las once menos diez.
+- Son las once menos veinte.
+- Son las once menos veinticinco.
+- Son las once y cinco.
+- Son las once y cuarto.
+- Son las once y diez.
+- Son las once y media.
+- Son las once y veinte.
+- Son las once y veinticinco.
+- Son las seis en punto.
+- Son las seis menos cinco.
+- Son las seis menos cuarto.
+- Son las seis menos diez.
+- Son las seis menos veinte.
+- Son las seis menos veinticinco.
+- Son las seis y cinco.
+- Son las seis y cuarto.
+- Son las seis y diez.
+- Son las seis y media.
+- Son las seis y veinte.
+- Son las seis y veinticinco.
+- Son las siete en punto.
+- Son las siete menos cinco.
+- Son las siete menos cuarto.
+- Son las siete menos diez.
+- Son las siete menos veinte.
+- Son las siete menos veinticinco.
+- Son las siete y cinco.
+- Son las siete y cuarto.
+- Son las siete y diez.
+- Son las siete y media.
+- Son las siete y veinte.
+- Son las siete y veinticinco.
+- Son las tres en punto.
+- Son las tres menos cinco.
+- Son las tres menos cuarto.
+- Son las tres menos diez.
+- Son las tres menos veinte.
+- Son las tres menos veinticinco.
+- Son las tres y cinco.
+- Son las tres y cuarto.
+- Son las tres y diez.
+- Son las tres y media.
+- Son las tres y veinte.
+- Son las tres y veinticinco.
+- Todavía no. La aguja corta marca la hora y la larga, los minutos.
 
 </details>
 
@@ -2842,6 +3000,162 @@ Cada idioma se graba con dos voces (femenina y masculina).
 
 </details>
 
+<details><summary>clock (151)</summary>
+
+- Almost! Look closely at the hands.
+- Great! Now you can tell the time.
+- It's eight o'clock.
+- It's eleven o'clock.
+- It's five o'clock.
+- It's five past eight.
+- It's five past eleven.
+- It's five past five.
+- It's five past four.
+- It's five past nine.
+- It's five past one.
+- It's five past seven.
+- It's five past six.
+- It's five past ten.
+- It's five past three.
+- It's five past twelve.
+- It's five past two.
+- It's five to eight.
+- It's five to eleven.
+- It's five to five.
+- It's five to four.
+- It's five to nine.
+- It's five to one.
+- It's five to seven.
+- It's five to six.
+- It's five to ten.
+- It's five to three.
+- It's five to twelve.
+- It's five to two.
+- It's four o'clock.
+- It's half past eight.
+- It's half past eleven.
+- It's half past five.
+- It's half past four.
+- It's half past nine.
+- It's half past one.
+- It's half past seven.
+- It's half past six.
+- It's half past ten.
+- It's half past three.
+- It's half past twelve.
+- It's half past two.
+- It's nine o'clock.
+- It's one o'clock.
+- It's quarter past eight.
+- It's quarter past eleven.
+- It's quarter past five.
+- It's quarter past four.
+- It's quarter past nine.
+- It's quarter past one.
+- It's quarter past seven.
+- It's quarter past six.
+- It's quarter past ten.
+- It's quarter past three.
+- It's quarter past twelve.
+- It's quarter past two.
+- It's quarter to eight.
+- It's quarter to eleven.
+- It's quarter to five.
+- It's quarter to four.
+- It's quarter to nine.
+- It's quarter to one.
+- It's quarter to seven.
+- It's quarter to six.
+- It's quarter to ten.
+- It's quarter to three.
+- It's quarter to twelve.
+- It's quarter to two.
+- It's seven o'clock.
+- It's six o'clock.
+- It's ten o'clock.
+- It's ten past eight.
+- It's ten past eleven.
+- It's ten past five.
+- It's ten past four.
+- It's ten past nine.
+- It's ten past one.
+- It's ten past seven.
+- It's ten past six.
+- It's ten past ten.
+- It's ten past three.
+- It's ten past twelve.
+- It's ten past two.
+- It's ten to eight.
+- It's ten to eleven.
+- It's ten to five.
+- It's ten to four.
+- It's ten to nine.
+- It's ten to one.
+- It's ten to seven.
+- It's ten to six.
+- It's ten to ten.
+- It's ten to three.
+- It's ten to twelve.
+- It's ten to two.
+- It's three o'clock.
+- It's twelve o'clock.
+- It's twenty past eight.
+- It's twenty past eleven.
+- It's twenty past five.
+- It's twenty past four.
+- It's twenty past nine.
+- It's twenty past one.
+- It's twenty past seven.
+- It's twenty past six.
+- It's twenty past ten.
+- It's twenty past three.
+- It's twenty past twelve.
+- It's twenty past two.
+- It's twenty to eight.
+- It's twenty to eleven.
+- It's twenty to five.
+- It's twenty to four.
+- It's twenty to nine.
+- It's twenty to one.
+- It's twenty to seven.
+- It's twenty to six.
+- It's twenty to ten.
+- It's twenty to three.
+- It's twenty to twelve.
+- It's twenty to two.
+- It's twenty-five past eight.
+- It's twenty-five past eleven.
+- It's twenty-five past five.
+- It's twenty-five past four.
+- It's twenty-five past nine.
+- It's twenty-five past one.
+- It's twenty-five past seven.
+- It's twenty-five past six.
+- It's twenty-five past ten.
+- It's twenty-five past three.
+- It's twenty-five past twelve.
+- It's twenty-five past two.
+- It's twenty-five to eight.
+- It's twenty-five to eleven.
+- It's twenty-five to five.
+- It's twenty-five to four.
+- It's twenty-five to nine.
+- It's twenty-five to one.
+- It's twenty-five to seven.
+- It's twenty-five to six.
+- It's twenty-five to ten.
+- It's twenty-five to three.
+- It's twenty-five to twelve.
+- It's twenty-five to two.
+- It's two o'clock.
+- Not yet. The short hand shows the hour and the long hand shows the minutes.
+- Set the clock to this time.
+- Well done!
+- What time is it?
+- Which clock shows this time?
+
+</details>
+
 <details><summary>trafficJam (2)</summary>
 
 - Help the red car get out of the traffic jam!
@@ -4254,6 +4568,162 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - vinte e três
 - vinte e um
 - zero
+
+</details>
+
+<details><summary>clock (151)</summary>
+
+- Acerta o relógio para estas horas.
+- Ainda não. O ponteiro pequeno marca as horas e o grande, os minutos.
+- É uma e cinco.
+- É uma e dez.
+- É uma e meia.
+- É uma e um quarto.
+- É uma e vinte e cinco.
+- É uma e vinte.
+- É uma hora.
+- É uma menos cinco.
+- É uma menos dez.
+- É uma menos um quarto.
+- É uma menos vinte e cinco.
+- É uma menos vinte.
+- Fantástico! Já sabes ler as horas.
+- Muito bem!
+- Quase! Olha bem para os ponteiros.
+- Que horas são?
+- Que relógio marca estas horas?
+- São cinco e cinco.
+- São cinco e dez.
+- São cinco e meia.
+- São cinco e um quarto.
+- São cinco e vinte e cinco.
+- São cinco e vinte.
+- São cinco horas.
+- São cinco menos cinco.
+- São cinco menos dez.
+- São cinco menos um quarto.
+- São cinco menos vinte e cinco.
+- São cinco menos vinte.
+- São dez e cinco.
+- São dez e dez.
+- São dez e meia.
+- São dez e um quarto.
+- São dez e vinte e cinco.
+- São dez e vinte.
+- São dez horas.
+- São dez menos cinco.
+- São dez menos dez.
+- São dez menos um quarto.
+- São dez menos vinte e cinco.
+- São dez menos vinte.
+- São doze e cinco.
+- São doze e dez.
+- São doze e meia.
+- São doze e um quarto.
+- São doze e vinte e cinco.
+- São doze e vinte.
+- São doze horas.
+- São doze menos cinco.
+- São doze menos dez.
+- São doze menos um quarto.
+- São doze menos vinte e cinco.
+- São doze menos vinte.
+- São duas e cinco.
+- São duas e dez.
+- São duas e meia.
+- São duas e um quarto.
+- São duas e vinte e cinco.
+- São duas e vinte.
+- São duas horas.
+- São duas menos cinco.
+- São duas menos dez.
+- São duas menos um quarto.
+- São duas menos vinte e cinco.
+- São duas menos vinte.
+- São nove e cinco.
+- São nove e dez.
+- São nove e meia.
+- São nove e um quarto.
+- São nove e vinte e cinco.
+- São nove e vinte.
+- São nove horas.
+- São nove menos cinco.
+- São nove menos dez.
+- São nove menos um quarto.
+- São nove menos vinte e cinco.
+- São nove menos vinte.
+- São oito e cinco.
+- São oito e dez.
+- São oito e meia.
+- São oito e um quarto.
+- São oito e vinte e cinco.
+- São oito e vinte.
+- São oito horas.
+- São oito menos cinco.
+- São oito menos dez.
+- São oito menos um quarto.
+- São oito menos vinte e cinco.
+- São oito menos vinte.
+- São onze e cinco.
+- São onze e dez.
+- São onze e meia.
+- São onze e um quarto.
+- São onze e vinte e cinco.
+- São onze e vinte.
+- São onze horas.
+- São onze menos cinco.
+- São onze menos dez.
+- São onze menos um quarto.
+- São onze menos vinte e cinco.
+- São onze menos vinte.
+- São quatro e cinco.
+- São quatro e dez.
+- São quatro e meia.
+- São quatro e um quarto.
+- São quatro e vinte e cinco.
+- São quatro e vinte.
+- São quatro horas.
+- São quatro menos cinco.
+- São quatro menos dez.
+- São quatro menos um quarto.
+- São quatro menos vinte e cinco.
+- São quatro menos vinte.
+- São seis e cinco.
+- São seis e dez.
+- São seis e meia.
+- São seis e um quarto.
+- São seis e vinte e cinco.
+- São seis e vinte.
+- São seis horas.
+- São seis menos cinco.
+- São seis menos dez.
+- São seis menos um quarto.
+- São seis menos vinte e cinco.
+- São seis menos vinte.
+- São sete e cinco.
+- São sete e dez.
+- São sete e meia.
+- São sete e um quarto.
+- São sete e vinte e cinco.
+- São sete e vinte.
+- São sete horas.
+- São sete menos cinco.
+- São sete menos dez.
+- São sete menos um quarto.
+- São sete menos vinte e cinco.
+- São sete menos vinte.
+- São três e cinco.
+- São três e dez.
+- São três e meia.
+- São três e um quarto.
+- São três e vinte e cinco.
+- São três e vinte.
+- São três horas.
+- São três menos cinco.
+- São três menos dez.
+- São três menos um quarto.
+- São três menos vinte e cinco.
+- São três menos vinte.
 
 </details>
 
@@ -5683,6 +6153,162 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - vingt-six
 - vingt-trois
 - zéro
+
+</details>
+
+<details><summary>clock (151)</summary>
+
+- Bravo !
+- Il est cinq heures cinq.
+- Il est cinq heures dix.
+- Il est cinq heures et demie.
+- Il est cinq heures et quart.
+- Il est cinq heures moins cinq.
+- Il est cinq heures moins dix.
+- Il est cinq heures moins le quart.
+- Il est cinq heures moins vingt-cinq.
+- Il est cinq heures moins vingt.
+- Il est cinq heures vingt-cinq.
+- Il est cinq heures vingt.
+- Il est cinq heures.
+- Il est deux heures cinq.
+- Il est deux heures dix.
+- Il est deux heures et demie.
+- Il est deux heures et quart.
+- Il est deux heures moins cinq.
+- Il est deux heures moins dix.
+- Il est deux heures moins le quart.
+- Il est deux heures moins vingt-cinq.
+- Il est deux heures moins vingt.
+- Il est deux heures vingt-cinq.
+- Il est deux heures vingt.
+- Il est deux heures.
+- Il est dix heures cinq.
+- Il est dix heures dix.
+- Il est dix heures et demie.
+- Il est dix heures et quart.
+- Il est dix heures moins cinq.
+- Il est dix heures moins dix.
+- Il est dix heures moins le quart.
+- Il est dix heures moins vingt-cinq.
+- Il est dix heures moins vingt.
+- Il est dix heures vingt-cinq.
+- Il est dix heures vingt.
+- Il est dix heures.
+- Il est huit heures cinq.
+- Il est huit heures dix.
+- Il est huit heures et demie.
+- Il est huit heures et quart.
+- Il est huit heures moins cinq.
+- Il est huit heures moins dix.
+- Il est huit heures moins le quart.
+- Il est huit heures moins vingt-cinq.
+- Il est huit heures moins vingt.
+- Il est huit heures vingt-cinq.
+- Il est huit heures vingt.
+- Il est huit heures.
+- Il est midi cinq.
+- Il est midi dix.
+- Il est midi et demi.
+- Il est midi et quart.
+- Il est midi moins cinq.
+- Il est midi moins dix.
+- Il est midi moins le quart.
+- Il est midi moins vingt-cinq.
+- Il est midi moins vingt.
+- Il est midi vingt-cinq.
+- Il est midi vingt.
+- Il est midi.
+- Il est neuf heures cinq.
+- Il est neuf heures dix.
+- Il est neuf heures et demie.
+- Il est neuf heures et quart.
+- Il est neuf heures moins cinq.
+- Il est neuf heures moins dix.
+- Il est neuf heures moins le quart.
+- Il est neuf heures moins vingt-cinq.
+- Il est neuf heures moins vingt.
+- Il est neuf heures vingt-cinq.
+- Il est neuf heures vingt.
+- Il est neuf heures.
+- Il est onze heures cinq.
+- Il est onze heures dix.
+- Il est onze heures et demie.
+- Il est onze heures et quart.
+- Il est onze heures moins cinq.
+- Il est onze heures moins dix.
+- Il est onze heures moins le quart.
+- Il est onze heures moins vingt-cinq.
+- Il est onze heures moins vingt.
+- Il est onze heures vingt-cinq.
+- Il est onze heures vingt.
+- Il est onze heures.
+- Il est quatre heures cinq.
+- Il est quatre heures dix.
+- Il est quatre heures et demie.
+- Il est quatre heures et quart.
+- Il est quatre heures moins cinq.
+- Il est quatre heures moins dix.
+- Il est quatre heures moins le quart.
+- Il est quatre heures moins vingt-cinq.
+- Il est quatre heures moins vingt.
+- Il est quatre heures vingt-cinq.
+- Il est quatre heures vingt.
+- Il est quatre heures.
+- Il est sept heures cinq.
+- Il est sept heures dix.
+- Il est sept heures et demie.
+- Il est sept heures et quart.
+- Il est sept heures moins cinq.
+- Il est sept heures moins dix.
+- Il est sept heures moins le quart.
+- Il est sept heures moins vingt-cinq.
+- Il est sept heures moins vingt.
+- Il est sept heures vingt-cinq.
+- Il est sept heures vingt.
+- Il est sept heures.
+- Il est six heures cinq.
+- Il est six heures dix.
+- Il est six heures et demie.
+- Il est six heures et quart.
+- Il est six heures moins cinq.
+- Il est six heures moins dix.
+- Il est six heures moins le quart.
+- Il est six heures moins vingt-cinq.
+- Il est six heures moins vingt.
+- Il est six heures vingt-cinq.
+- Il est six heures vingt.
+- Il est six heures.
+- Il est trois heures cinq.
+- Il est trois heures dix.
+- Il est trois heures et demie.
+- Il est trois heures et quart.
+- Il est trois heures moins cinq.
+- Il est trois heures moins dix.
+- Il est trois heures moins le quart.
+- Il est trois heures moins vingt-cinq.
+- Il est trois heures moins vingt.
+- Il est trois heures vingt-cinq.
+- Il est trois heures vingt.
+- Il est trois heures.
+- Il est une heure cinq.
+- Il est une heure dix.
+- Il est une heure et demie.
+- Il est une heure et quart.
+- Il est une heure moins cinq.
+- Il est une heure moins dix.
+- Il est une heure moins le quart.
+- Il est une heure moins vingt-cinq.
+- Il est une heure moins vingt.
+- Il est une heure vingt-cinq.
+- Il est une heure vingt.
+- Il est une heure.
+- Pas encore. La petite aiguille montre l'heure et la grande, les minutes.
+- Presque ! Regarde bien les aiguilles.
+- Quelle heure est-il ?
+- Quelle horloge montre cette heure ?
+- Règle l'horloge à cette heure.
+- Super ! Tu sais lire l'heure.
 
 </details>
 

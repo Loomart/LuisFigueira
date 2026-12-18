@@ -87,6 +87,14 @@ export const games = [
     component: lazy(() => import('../pages/Games/ShapeSorter')),
   },
   {
+    id: 'clock',
+    emoji: '🕒',
+    category: 'learn',
+    audience: ['kid'],
+    cover: { colors: ['#fef3c7', '#60a5fa'], main: '🕒', extras: ['⏰', '🌞', '🌙'] },
+    component: lazy(() => import('../pages/Games/Clock')),
+  },
+  {
     id: 'trafficJam',
     emoji: '🚗',
     category: 'learn',

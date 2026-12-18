@@ -406,6 +406,10 @@
       "sudoku": {
         "title": "Sudoku",
         "description": "Preenche a grelha sem repetir desenho nem número numa linha, coluna ou caixa. 124 puzzles, de 4×4 com fruta e carros a 9×9 de especialista!"
+      },
+      "clock": {
+        "title": "Que horas são?",
+        "description": "Relógios de ponteiros e digitais: lê as horas, mexe os ponteiros e junta relógios."
       }
     },
     "ticTacToe": {
@@ -1651,6 +1655,52 @@
         "name": "Crescidos",
         "help": "Puzzles, aventuras e jogos arcade"
       }
+    },
+    "clock": {
+      "chooseLevel": "Escolhe um nível",
+      "chooseMode": "Escolhe como jogar",
+      "levels": {
+        "oclock": "Horas certas",
+        "half": "E meia",
+        "quarter": "E um quarto",
+        "five": "De 5 em 5"
+      },
+      "modes": {
+        "read": {
+          "title": "Lê o relógio",
+          "hint": "Olha para os ponteiros e toca nas horas."
+        },
+        "set": {
+          "title": "Acerta as horas",
+          "hint": "Mexe os ponteiros até às horas do relógio digital."
+        },
+        "match": {
+          "title": "Procura o relógio",
+          "hint": "Que relógio de ponteiros marca as horas digitais?"
+        }
+      },
+      "prompt": {
+        "read": "Que horas são?",
+        "set": "Acerta o relógio para estas horas.",
+        "match": "Que relógio marca estas horas?"
+      },
+      "correct": "Muito bem!",
+      "tryAgain": "Quase! Olha bem para os ponteiros.",
+      "tryAgainSet": "Ainda não. O ponteiro pequeno marca as horas e o grande, os minutos.",
+      "wellDone": "Fantástico! Já sabes ler as horas.",
+      "progress": "Pergunta {{round}} de {{total}}",
+      "playAgain": "Jogar outra vez",
+      "menu": "Voltar ao menu",
+      "nextLevel": "Nível seguinte",
+      "listen": "Ouvir outra vez",
+      "check": "Verificar",
+      "analogLabel": "Relógio de ponteiros",
+      "hourHand": "Horas",
+      "minuteHand": "Minutos",
+      "hourMinus": "Ponteiro pequeno para trás",
+      "hourPlus": "Ponteiro pequeno para a frente",
+      "minuteMinus": "Ponteiro grande para trás",
+      "minutePlus": "Ponteiro grande para a frente"
     }
   },
   "projects": {
@@ -1862,6 +1912,11 @@
           "ladybugPenalty": "Pontos perdidos ao tocar numa joaninha",
           "maxFlies": "Máximo de moscas ao mesmo tempo",
           "startSpeed": "Velocidade inicial (depois acelera)"
+        },
+        "clock": {
+          "rounds": "Perguntas por jogo",
+          "options": "Opções de resposta",
+          "minuteLabels": "Minutos à volta do relógio (1 = sim, 0 = não)"
         }
       },
       "pick": "Escolhe um jogo"

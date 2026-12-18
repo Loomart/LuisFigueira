@@ -89,6 +89,12 @@ export const GAME_SETTINGS = {
     // Las N primeras letras del abecedario del idioma (27 = todas, también con Ñ).
     letterCount: { default: 27, min: 3, max: 27, step: 1 },
   },
+  clock: {
+    rounds: { default: 6, min: 1, max: 20, step: 1 },
+    options: { default: 3, min: 2, max: 4, step: 1 },
+    // 1 = los minutos (00, 05, 10…) alrededor del reloj de agujas, de ayuda; 0 = sin ellos.
+    minuteLabels: { default: 1, min: 0, max: 1, step: 1 },
+  },
   tapTheFly: {
     seconds: { default: 45, min: 15, max: 120, step: 5, unit: 's' },
     bonusSeconds: { default: 5, min: 1, max: 15, step: 1, unit: 's' }, // segundos de la mosca del reloj

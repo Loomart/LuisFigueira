@@ -406,6 +406,10 @@
       "sudoku": {
         "title": "Sudoku",
         "description": "Fill the grid so no picture or number repeats in a row, column or box. 124 puzzles, from 4×4 fruit and cars to expert 9×9!"
+      },
+      "clock": {
+        "title": "What time is it?",
+        "description": "Analog and digital clocks: read the time, move the hands and match clocks."
       }
     },
     "ticTacToe": {
@@ -1634,6 +1638,52 @@
         "name": "Older",
         "help": "Puzzles, adventures and arcade games"
       }
+    },
+    "clock": {
+      "chooseLevel": "Pick a level",
+      "chooseMode": "Pick how to play",
+      "levels": {
+        "oclock": "O'clock",
+        "half": "Half past",
+        "quarter": "Quarters",
+        "five": "Every 5 minutes"
+      },
+      "modes": {
+        "read": {
+          "title": "Read the clock",
+          "hint": "Look at the hands and tap the time."
+        },
+        "set": {
+          "title": "Set the time",
+          "hint": "Move the hands to the time on the digital clock."
+        },
+        "match": {
+          "title": "Find the clock",
+          "hint": "Which analog clock shows the digital time?"
+        }
+      },
+      "prompt": {
+        "read": "What time is it?",
+        "set": "Set the clock to this time.",
+        "match": "Which clock shows this time?"
+      },
+      "correct": "Well done!",
+      "tryAgain": "Almost! Look closely at the hands.",
+      "tryAgainSet": "Not yet. The short hand shows the hour and the long hand shows the minutes.",
+      "wellDone": "Great! Now you can tell the time.",
+      "progress": "Question {{round}} of {{total}}",
+      "playAgain": "Play again",
+      "menu": "Back to the menu",
+      "nextLevel": "Next level",
+      "listen": "Listen again",
+      "check": "Check",
+      "analogLabel": "Analog clock",
+      "hourHand": "Hour",
+      "minuteHand": "Minutes",
+      "hourMinus": "Short hand back",
+      "hourPlus": "Short hand forward",
+      "minuteMinus": "Long hand back",
+      "minutePlus": "Long hand forward"
     }
   },
   "projects": {
@@ -1845,6 +1895,11 @@
           "ladybugPenalty": "Points lost for tapping a ladybug",
           "maxFlies": "Most flies at once",
           "startSpeed": "Starting speed (then it speeds up)"
+        },
+        "clock": {
+          "rounds": "Questions per game",
+          "options": "Answer options",
+          "minuteLabels": "Minutes around the clock (1 = yes, 0 = no)"
         }
       },
       "pick": "Pick a game"
