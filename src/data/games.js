@@ -153,6 +153,14 @@ export const games = [
     component: lazy(() => import('../pages/Games/SchoolThings')),
   },
   {
+    id: 'connectPaths',
+    emoji: '🛤️',
+    category: 'discover',
+    audience: ['kid'],
+    cover: { colors: ['#fde68a', '#38bdf8'], main: '🛤️', extras: ['🧸', '📦'] },
+    component: lazy(() => import('../pages/Games/ConnectPaths')),
+  },
+  {
     id: 'chores',
     emoji: '🧹',
     category: 'discover',

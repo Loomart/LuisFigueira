@@ -27,6 +27,7 @@ Las frases con muchas combinaciones se graban por trozos y la web las encadena:
 | colors | 61 | 61 | 61 | 61 |
 | animalSounds | 31 | 31 | 31 | 31 |
 | schoolThings | 37 | 37 | 37 | 37 |
+| connectPaths | 76 | 76 | 76 | 76 |
 | oddOneOut | 152 | 152 | 152 | 152 |
 | positions | 313 | 313 | 313 | 313 |
 | sameDifferent | 101 | 101 | 101 | 101 |
@@ -39,7 +40,7 @@ Las frases con muchas combinaciones se graban por trozos y la web las encadena:
 | screwJam | 2 | 2 | 2 | 2 |
 | sudoku | 2 | 2 | 2 | 2 |
 | maze | 19 | 19 | 19 | 19 |
-| **Total sin repetir** | **1701** | **1720** | **1713** | **1726** |
+| **Total sin repetir** | **1777** | **1796** | **1789** | **1802** |
 
 Cada idioma se graba con dos voces (femenina y masculina).
 
@@ -501,6 +502,87 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - Has tocado la mochila. ¡Inténtalo otra vez!
 - Has tocado la regla. ¡Inténtalo otra vez!
 - Has tocado las tijeras. ¡Inténtalo otra vez!
+
+</details>
+
+<details><summary>connectPaths (76)</summary>
+
+- ¡Lleva el balón a su sitio!
+- ¡Lleva el biberón a su sitio!
+- ¡Lleva el calcetín a su sitio!
+- ¡Lleva el casco a su sitio!
+- ¡Lleva el hueso a su sitio!
+- ¡Lleva el huevo a su sitio!
+- ¡Lleva el jabón a su sitio!
+- ¡Lleva el paraguas a su sitio!
+- ¡Lleva el pez a su sitio!
+- ¡Lleva la abeja a su sitio!
+- ¡Lleva la carta a su sitio!
+- ¡Lleva la fruta a su sitio!
+- ¡Lleva la llave a su sitio!
+- ¡Lleva la mochila a su sitio!
+- ¡Lleva la rueda a su sitio!
+- ¡Lleva la zanahoria a su sitio!
+- ¡Lleva las gafas a su sitio!
+- ¡Lleva los dientes a su sitio!
+- ¡Lleva los juguetes a su sitio!
+- ¡Muy bien! ¡Metemos el balón en la portería!
+- ¡Muy bien! Abrimos el paraguas cuando llueve.
+- ¡Muy bien! Abrimos la puerta con la llave.
+- ¡Muy bien! Al perro le encantan los huesos.
+- ¡Muy bien! Echamos la carta en el buzón.
+- ¡Muy bien! El bebé toma el biberón.
+- ¡Muy bien! El calcetín va en el pie.
+- ¡Muy bien! El conejo come zanahorias.
+- ¡Muy bien! Guardamos los juguetes en la caja.
+- ¡Muy bien! La abeja vuela de flor en flor.
+- ¡Muy bien! La bici tiene ruedas.
+- ¡Muy bien! La fruta va en el frutero.
+- ¡Muy bien! La gallina pone huevos.
+- ¡Muy bien! Llevamos la mochila al colegio.
+- ¡Muy bien! Los dientes están en la boca.
+- ¡Muy bien! Los peces viven en el agua.
+- ¡Muy bien! Nos lavamos las manos con jabón.
+- ¡Muy bien! Nos ponemos el casco para ir en bici.
+- ¡Muy bien! Nos ponemos las gafas delante de los ojos.
+- ¡Muy bien! Todo en su sitio.
+- ¡Uy, el agua no! Prueba otro camino.
+- ¡Uy, el bebé no! Prueba otro camino.
+- ¡Uy, el buzón no! Prueba otro camino.
+- ¡Uy, el colegio no! Prueba otro camino.
+- ¡Uy, el conejo no! Prueba otro camino.
+- ¡Uy, el frutero no! Prueba otro camino.
+- ¡Uy, el perro no! Prueba otro camino.
+- ¡Uy, el pie no! Prueba otro camino.
+- ¡Uy, la bici no! Prueba otro camino.
+- ¡Uy, la boca no! Prueba otro camino.
+- ¡Uy, la caja no! Prueba otro camino.
+- ¡Uy, la flor no! Prueba otro camino.
+- ¡Uy, la gallina no! Prueba otro camino.
+- ¡Uy, la lluvia no! Prueba otro camino.
+- ¡Uy, la portería no! Prueba otro camino.
+- ¡Uy, la puerta no! Prueba otro camino.
+- ¡Uy, las manos no! Prueba otro camino.
+- ¡Uy, los ojos no! Prueba otro camino.
+- ¡Uy! Te has salido del camino. Empieza otra vez.
+- el agua
+- el bebé
+- el buzón
+- el colegio
+- el conejo
+- el frutero
+- el perro
+- el pie
+- la bici
+- la boca
+- la caja
+- la flor
+- la gallina
+- la lluvia
+- la portería
+- la puerta
+- las manos
+- los ojos
 
 </details>
 
@@ -2475,6 +2557,87 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - Yes! It's the ruler. We draw straight lines with it.
 - Yes! It's the school bus. It takes us to school.
 - Yes! It's the scissors. We cut paper with them.
+
+</details>
+
+<details><summary>connectPaths (76)</summary>
+
+- Oops, not the baby! Try another path.
+- Oops, not the bike! Try another path.
+- Oops, not the box! Try another path.
+- Oops, not the dog! Try another path.
+- Oops, not the door! Try another path.
+- Oops, not the eyes! Try another path.
+- Oops, not the flower! Try another path.
+- Oops, not the foot! Try another path.
+- Oops, not the fruit bowl! Try another path.
+- Oops, not the goal! Try another path.
+- Oops, not the hands! Try another path.
+- Oops, not the hen! Try another path.
+- Oops, not the mailbox! Try another path.
+- Oops, not the mouth! Try another path.
+- Oops, not the rabbit! Try another path.
+- Oops, not the rain! Try another path.
+- Oops, not the school! Try another path.
+- Oops, not the water! Try another path.
+- Oops! You left the path. Start again.
+- Take the baby bottle to the right place!
+- Take the backpack to the right place!
+- Take the ball to the right place!
+- Take the bee to the right place!
+- Take the bone to the right place!
+- Take the carrot to the right place!
+- Take the egg to the right place!
+- Take the fish to the right place!
+- Take the fruit to the right place!
+- Take the glasses to the right place!
+- Take the helmet to the right place!
+- Take the key to the right place!
+- Take the letter to the right place!
+- Take the soap to the right place!
+- Take the sock to the right place!
+- Take the teeth to the right place!
+- Take the toys to the right place!
+- Take the umbrella to the right place!
+- Take the wheel to the right place!
+- the baby
+- the bike
+- the box
+- the dog
+- the door
+- the eyes
+- the flower
+- the foot
+- the fruit bowl
+- the goal
+- the hands
+- the hen
+- the mailbox
+- the mouth
+- the rabbit
+- the rain
+- the school
+- the water
+- Well done! A bike has wheels.
+- Well done! Dogs love bones.
+- Well done! Everything is in its place.
+- Well done! Fish live in the water.
+- Well done! Fruit goes in the fruit bowl.
+- Well done! Glasses help our eyes see.
+- Well done! Our teeth are in our mouth.
+- Well done! Rabbits eat carrots.
+- Well done! The baby drinks from the bottle.
+- Well done! The bee flies from flower to flower.
+- Well done! The hen lays eggs.
+- Well done! The sock goes on the foot.
+- Well done! We kick the ball into the goal!
+- Well done! We open the door with the key.
+- Well done! We open the umbrella when it rains.
+- Well done! We post the letter in the mailbox.
+- Well done! We put the toys away in the box.
+- Well done! We take the backpack to school.
+- Well done! We wash our hands with soap.
+- Well done! We wear a helmet to ride a bike.
 
 </details>
 
@@ -4469,6 +4632,87 @@ Cada idioma se graba con dos voces (femenina y masculina).
 
 </details>
 
+<details><summary>connectPaths (76)</summary>
+
+- a água
+- a baliza
+- a bicicleta
+- a boca
+- a caixa
+- a caixa do correio
+- a chuva
+- a escola
+- a flor
+- a fruteira
+- a galinha
+- a porta
+- as mãos
+- Leva a abelha para o sítio certo!
+- Leva a bola para o sítio certo!
+- Leva a carta para o sítio certo!
+- Leva a cenoura para o sítio certo!
+- Leva a chave para o sítio certo!
+- Leva a fruta para o sítio certo!
+- Leva a meia para o sítio certo!
+- Leva a mochila para o sítio certo!
+- Leva a roda para o sítio certo!
+- Leva o biberão para o sítio certo!
+- Leva o capacete para o sítio certo!
+- Leva o guarda-chuva para o sítio certo!
+- Leva o osso para o sítio certo!
+- Leva o ovo para o sítio certo!
+- Leva o peixe para o sítio certo!
+- Leva o sabonete para o sítio certo!
+- Leva os brinquedos para o sítio certo!
+- Leva os dentes para o sítio certo!
+- Leva os óculos para o sítio certo!
+- Muito bem! A abelha voa de flor em flor.
+- Muito bem! A bicicleta tem rodas.
+- Muito bem! A fruta vai para a fruteira.
+- Muito bem! A galinha põe ovos.
+- Muito bem! A meia vai no pé.
+- Muito bem! Abrimos a porta com a chave.
+- Muito bem! Abrimos o guarda-chuva quando chove.
+- Muito bem! Arrumamos os brinquedos na caixa.
+- Muito bem! Lavamos as mãos com sabonete.
+- Muito bem! Levamos a mochila para a escola.
+- Muito bem! Metemos a bola na baliza!
+- Muito bem! O bebé bebe pelo biberão.
+- Muito bem! O cão adora ossos.
+- Muito bem! O coelho come cenouras.
+- Muito bem! Os dentes estão na boca.
+- Muito bem! Os óculos ajudam os olhos a ver.
+- Muito bem! Os peixes vivem na água.
+- Muito bem! Pomos a carta na caixa do correio.
+- Muito bem! Pomos o capacete para andar de bicicleta.
+- Muito bem! Tudo no seu sítio.
+- o bebé
+- o cão
+- o coelho
+- o pé
+- os olhos
+- Ups, a água não! Experimenta outro caminho.
+- Ups, a baliza não! Experimenta outro caminho.
+- Ups, a bicicleta não! Experimenta outro caminho.
+- Ups, a boca não! Experimenta outro caminho.
+- Ups, a caixa do correio não! Experimenta outro caminho.
+- Ups, a caixa não! Experimenta outro caminho.
+- Ups, a chuva não! Experimenta outro caminho.
+- Ups, a escola não! Experimenta outro caminho.
+- Ups, a flor não! Experimenta outro caminho.
+- Ups, a fruteira não! Experimenta outro caminho.
+- Ups, a galinha não! Experimenta outro caminho.
+- Ups, a porta não! Experimenta outro caminho.
+- Ups, as mãos não! Experimenta outro caminho.
+- Ups, o bebé não! Experimenta outro caminho.
+- Ups, o cão não! Experimenta outro caminho.
+- Ups, o coelho não! Experimenta outro caminho.
+- Ups, o pé não! Experimenta outro caminho.
+- Ups, os olhos não! Experimenta outro caminho.
+- Ups! Saíste do caminho. Começa outra vez.
+
+</details>
+
 <details><summary>oddOneOut (152)</summary>
 
 - A banana é uma fruta. Tenta outra vez!
@@ -6447,6 +6691,87 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - Trouve le livre !
 - Trouve le pinceau !
 - Trouve les ciseaux !
+
+</details>
+
+<details><summary>connectPaths (76)</summary>
+
+- Bravo ! L'abeille vole de fleur en fleur.
+- Bravo ! La chaussette va sur le pied.
+- Bravo ! La poule pond des œufs.
+- Bravo ! Le bébé boit son biberon.
+- Bravo ! Le chien adore les os.
+- Bravo ! Le lapin mange des carottes.
+- Bravo ! Le vélo a des roues.
+- Bravo ! Les dents sont dans la bouche.
+- Bravo ! Les fruits vont dans la corbeille à fruits.
+- Bravo ! Les lunettes aident les yeux à voir.
+- Bravo ! Les poissons vivent dans l'eau.
+- Bravo ! On emporte le cartable à l'école.
+- Bravo ! On met la lettre dans la boîte aux lettres.
+- Bravo ! On met un casque pour faire du vélo.
+- Bravo ! On ouvre la porte avec la clé.
+- Bravo ! On ouvre le parapluie quand il pleut.
+- Bravo ! On range les jouets dans la boîte.
+- Bravo ! On se lave les mains avec du savon.
+- Bravo ! On tire le ballon dans le but !
+- Bravo ! Tout est à sa place.
+- Emmène l'abeille au bon endroit !
+- Emmène l'œuf au bon endroit !
+- Emmène l'os au bon endroit !
+- Emmène la carotte au bon endroit !
+- Emmène la chaussette au bon endroit !
+- Emmène la clé au bon endroit !
+- Emmène la lettre au bon endroit !
+- Emmène la roue au bon endroit !
+- Emmène le ballon au bon endroit !
+- Emmène le biberon au bon endroit !
+- Emmène le cartable au bon endroit !
+- Emmène le casque au bon endroit !
+- Emmène le parapluie au bon endroit !
+- Emmène le poisson au bon endroit !
+- Emmène le savon au bon endroit !
+- Emmène les dents au bon endroit !
+- Emmène les fruits au bon endroit !
+- Emmène les jouets au bon endroit !
+- Emmène les lunettes au bon endroit !
+- l'eau
+- l'école
+- la boîte
+- la boîte aux lettres
+- la bouche
+- la corbeille à fruits
+- la fleur
+- la pluie
+- la porte
+- la poule
+- le bébé
+- le but
+- le chien
+- le lapin
+- le pied
+- le vélo
+- les mains
+- les yeux
+- Oups ! Tu as quitté le chemin. Recommence.
+- Oups, pas l'eau ! Essaie un autre chemin.
+- Oups, pas l'école ! Essaie un autre chemin.
+- Oups, pas la boîte ! Essaie un autre chemin.
+- Oups, pas la boîte aux lettres ! Essaie un autre chemin.
+- Oups, pas la bouche ! Essaie un autre chemin.
+- Oups, pas la corbeille à fruits ! Essaie un autre chemin.
+- Oups, pas la fleur ! Essaie un autre chemin.
+- Oups, pas la pluie ! Essaie un autre chemin.
+- Oups, pas la porte ! Essaie un autre chemin.
+- Oups, pas la poule ! Essaie un autre chemin.
+- Oups, pas le bébé ! Essaie un autre chemin.
+- Oups, pas le but ! Essaie un autre chemin.
+- Oups, pas le chien ! Essaie un autre chemin.
+- Oups, pas le lapin ! Essaie un autre chemin.
+- Oups, pas le pied ! Essaie un autre chemin.
+- Oups, pas le vélo ! Essaie un autre chemin.
+- Oups, pas les mains ! Essaie un autre chemin.
+- Oups, pas les yeux ! Essaie un autre chemin.
 
 </details>
 
