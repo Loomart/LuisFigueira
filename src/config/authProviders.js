@@ -1,10 +1,12 @@
 /**
  * Quick sign-in buttons for player accounts (Supabase Auth).
  *
- * A button only shows when its id is listed in the VITE_AUTH_PROVIDERS build
- * variable (comma-separated, in the order wanted), e.g.
- *   VITE_AUTH_PROVIDERS=google,apple,microsoft,facebook,discord,github,reddit,amazon
- * so a provider that is not set up in Supabase yet never shows a broken button.
+ * A button shows when its provider is switched on in Supabase (read at run
+ * time from the public /auth/v1/settings endpoint, so no rebuild is needed),
+ * or when its id is listed in the optional VITE_AUTH_PROVIDERS build variable
+ * (comma-separated). Custom providers (Reddit, Amazon) may not be reported by
+ * Supabase, so list those in VITE_AUTH_PROVIDERS. A provider that is not set up
+ * never shows a broken button.
  * Sign-in by email link/code is always offered while Supabase is configured.
  *
  * - `provider`: Supabase provider name. Built-in ones are enabled in
@@ -25,12 +27,30 @@ export const AUTH_PROVIDERS = [
   { id: 'amazon', provider: 'custom:amazon', scopes: 'profile', label: 'Amazon', mark: 'a', color: '#232f3e' },
 ];
 
-const enabledIds = (import.meta.env.VITE_AUTH_PROVIDERS || '')
+const listedIds = (import.meta.env.VITE_AUTH_PROVIDERS || '')
   .split(',')
   .map((s) => s.trim().toLowerCase())
   .filter(Boolean);
 
-/** Providers turned on for this build, in the order listed in VITE_AUTH_PROVIDERS. */
-export const enabledProviders = enabledIds
-  .map((id) => AUTH_PROVIDERS.find((p) => p.id === id))
-  .filter(Boolean);
+let cached = null;
+
+/**
+ * Providers to show, in the order of AUTH_PROVIDERS: those switched on in
+ * Supabase plus those listed in VITE_AUTH_PROVIDERS.
+ */
+export function loadEnabledProviders() {
+  if (cached) return cached;
+  const url = import.meta.env.VITE_SUPABASE_URL;
+  const key = import.meta.env.VITE_SUPABASE_ANON_KEY;
+  const pick = (external = {}) =>
+    AUTH_PROVIDERS.filter((p) => listedIds.includes(p.id) || external[p.provider] === true);
+  if (!url || !key) return Promise.resolve(pick());
+  cached = fetch(`${url}/auth/v1/settings`, { headers: { apikey: key } })
+    .then((r) => (r.ok ? r.json() : {}))
+    .then((settings) => pick(settings.external || {}))
+    .catch(() => {
+      cached = null; // try again next time
+      return pick();
+    });
+  return cached;
+}

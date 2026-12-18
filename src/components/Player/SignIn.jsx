@@ -1,13 +1,19 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { enabledProviders } from '../../config/authProviders';
+import { loadEnabledProviders } from '../../config/authProviders';
 import { playerStore } from '../../lib/player';
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 /** Grown-up sign-in: quick social buttons plus an email link / code. */
-const SignIn = () => {
+const SignIn = ({ notice }) => {
   const { t } = useTranslation();
+  const [enabledProviders, setEnabledProviders] = useState([]);
+  useEffect(() => {
+    let active = true;
+    loadEnabledProviders().then((list) => { if (active) setEnabledProviders(list); });
+    return () => { active = false; };
+  }, []);
   const [email, setEmail] = useState('');
   const [code, setCode] = useState('');
   const [step, setStep] = useState('email'); // email | code
@@ -34,6 +40,7 @@ const SignIn = () => {
     }
     setBusy(true);
     setMessage(null);
+    playerStore.clearNotice();
     const res = await playerStore.sendEmailCode(value);
     setBusy(false);
     if (res === 'ok') {
@@ -59,6 +66,10 @@ const SignIn = () => {
 
   return (
     <div className="pl-signin">
+      {notice && (
+        <p className="pl-message is-error" role="alert">{t(`games.player.linkNotice.${notice}`)}</p>
+      )}
+
       <p className="pl-intro">{t('games.player.signInIntro')}</p>
 
       {step === 'email' && enabledProviders.length > 0 && (

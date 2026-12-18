@@ -1546,6 +1546,11 @@
         "frog": "female",
         "bee": "female",
         "whale": "female"
+      },
+      "linkNotice": {
+        "otherBrowser": "Essa ligação foi aberta noutro navegador ou app (por exemplo, o navegador da app de email), por isso não foi possível iniciar sessão. Abre-a no mesmo navegador onde a pediste, ou pede um email novo aqui em baixo e escreve o código.",
+        "expired": "Essa ligação expirou ou já foi usada. Pede uma nova aqui em baixo.",
+        "error": "Não foi possível iniciar sessão com essa ligação. Pede uma nova aqui em baixo."
       }
     },
     "rankings": {

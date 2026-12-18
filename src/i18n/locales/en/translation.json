@@ -1529,6 +1529,11 @@
         "dino": "Dino",
         "bee": "Bee",
         "whale": "Whale"
+      },
+      "linkNotice": {
+        "otherBrowser": "That sign-in link was opened in a different browser or app (for example, the browser inside your email app), so it couldn't sign you in. Open the link in the same browser where you asked for it, or ask for a new email below and type its code here.",
+        "expired": "That sign-in link has expired or was already used. Ask for a new one below.",
+        "error": "We couldn't sign you in with that link. Please ask for a new one below."
       }
     },
     "rankings": {
