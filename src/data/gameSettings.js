@@ -70,6 +70,10 @@ export const GAME_SETTINGS = {
     options: { default: 4, min: 3, max: 5, step: 1 },
     groupCount: { default: 4, min: 2, max: 5, step: 1 },
   },
+  positions: {
+    rounds: { default: 6, min: 1, max: 20, step: 1 },
+    options: { default: 3, min: 2, max: 4, step: 1 }, // la caja tiene 4 posiciones; los demás sitios, 3
+  },
   sameDifferent: {
     rounds: { default: 8, min: 1, max: 20, step: 1 },
     // % de las parejas diferentes que se parecen mucho (manzana roja y verde, oso y panda...).

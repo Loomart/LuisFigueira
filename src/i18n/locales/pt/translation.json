@@ -359,6 +359,10 @@
         "title": "O intruso",
         "description": "Vários desenhos e um não é do grupo. Consegues encontrá-lo?"
       },
+      "positions": {
+        "title": "Onde está?",
+        "description": "Em cima, debaixo, ao lado, à frente, atrás ou dentro. Consegues encontrá-lo?"
+      },
       "sameDifferent": {
         "title": "Iguais ou diferentes?",
         "description": "Olha para os dois desenhos. São iguais ou diferentes?"
@@ -794,6 +798,45 @@
         "shoe": "o sapato",
         "cap": "o boné",
         "dress": "o vestido"
+      }
+    },
+    "positions": {
+      "prompt": "Encontra {{item}} {{where}}.",
+      "correct": "Sim! {{Item}} está {{where}}.",
+      "tryAgain": "Aqui, {{item}} está {{where}}. Tenta outra vez!",
+      "wellDone": "Muito bem!",
+      "progress": "Pergunta {{round}} de {{total}}",
+      "playAgain": "Jogar outra vez",
+      "listen": "Ouvir outra vez",
+      "sceneLabel": "{{item}} {{where}}",
+      "items": {
+        "ball": "a bola",
+        "cat": "o gato",
+        "teddy": "o ursinho",
+        "dog": "o cão"
+      },
+      "where": {
+        "table": {
+          "on": "em cima da mesa",
+          "under": "debaixo da mesa",
+          "next": "ao lado da mesa"
+        },
+        "bed": {
+          "on": "em cima da cama",
+          "under": "debaixo da cama",
+          "next": "ao lado da cama"
+        },
+        "box": {
+          "on": "em cima da caixa",
+          "next": "ao lado da caixa",
+          "front": "à frente da caixa",
+          "behind": "atrás da caixa"
+        },
+        "basket": {
+          "in": "dentro do cesto",
+          "next": "ao lado do cesto",
+          "front": "à frente do cesto"
+        }
       }
     },
     "sameDifferent": {
@@ -1743,6 +1786,10 @@
           "rounds": "Rondas por jogo",
           "options": "Desenhos por ronda",
           "groupCount": "Grupos em jogo (frutas, animais, veículos, brinquedos, roupa)"
+        },
+        "positions": {
+          "rounds": "Rondas por jogo",
+          "options": "Cenas por ronda (a caixa admite 4; os outros sítios, 3)"
         },
         "sameDifferent": {
           "rounds": "Rondas por jogo",

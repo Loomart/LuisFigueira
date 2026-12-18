@@ -1,0 +1,100 @@
+.pos { display: flex; flex-direction: column; align-items: center; gap: 1rem; text-align: center; }
+.pos-stars { display: flex; gap: 0.35rem; font-size: 1.6rem; flex-wrap: wrap; justify-content: center; }
+.pos-stars span { filter: grayscale(1); opacity: 0.35; transition: all 0.3s ease; }
+.pos-stars span.on { filter: none; opacity: 1; transform: scale(1.15); }
+
+.pos-round-btn {
+  width: 4rem; height: 4rem; font-size: 2rem;
+  border-radius: 50%;
+  background: var(--card-bg);
+  border: 2px solid var(--border-color);
+  cursor: pointer;
+}
+.pos-round-btn:hover, .pos-round-btn:focus-visible { border-color: var(--primary-color); }
+.pos-trophy { font-size: 6rem; }
+
+/* Bocadillo con la pregunta; la cola apunta hacia las escenas. */
+.pos-bubble {
+  position: relative;
+  display: flex; align-items: center; gap: 0.6rem;
+  max-width: 24rem;
+  padding: 0.8rem 1.3rem;
+  margin-bottom: 0.6rem;
+  font: inherit; font-size: 1.25rem; font-weight: 700;
+  color: var(--text-color);
+  background: var(--card-bg);
+  border: 3px solid var(--primary-color);
+  border-radius: 24px;
+  box-shadow: 0 6px 14px var(--shadow-color);
+  cursor: pointer;
+}
+.pos-bubble::after {
+  content: '';
+  position: absolute; left: 50%; bottom: -0.85rem;
+  width: 1.2rem; height: 1.2rem;
+  background: var(--card-bg);
+  border-right: 3px solid var(--primary-color);
+  border-bottom: 3px solid var(--primary-color);
+  transform: translateX(-50%) rotate(45deg);
+}
+.pos-bubble-icon { font-size: 1.5rem; }
+.pos-bubble-text { flex: 1; }
+.pos-bubble:hover, .pos-bubble:focus-visible { transform: scale(1.04); }
+.pos-bubble-solved { animation: pos-pop 0.5s ease-out; }
+
+/* 2 o 3 escenas en una fila; 4 en cuadrícula 2×2. En el móvil, 3 caben más pequeñas. */
+.pos-options {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  gap: 0.9rem;
+  justify-content: center;
+}
+.pos-count-2 { grid-template-columns: repeat(2, auto); }
+.pos-count-4 { grid-template-columns: repeat(2, auto); }
+
+.pos-option {
+  width: 11rem; padding: 0;
+  overflow: hidden;
+  background: var(--card-bg);
+  border: 4px solid var(--border-color);
+  border-radius: 20px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px var(--shadow-color);
+  transition: transform 0.2s ease, opacity 0.3s ease;
+}
+.pos-option:hover:not(:disabled), .pos-option:focus-visible { border-color: var(--primary-color); transform: scale(1.04); }
+.pos-scene { display: block; width: 100%; height: auto; }
+.pos-right { border-color: #2ecc71; transform: scale(1.08); }
+.pos-other { opacity: 0.45; }
+.pos-wrong { opacity: 0.3; cursor: default; }
+.pos-shake { animation: pos-shake 0.4s; }
+.pos-hint { animation: pos-hint 1s ease-in-out infinite; border-color: #f5b301; }
+.pos-celebrate { font-size: 3rem; height: 3.5rem; line-height: 3.5rem; }
+
+/* La habitación: pared y suelo, con su versión oscura. */
+.pos-wall { fill: #fef3d6; }
+.pos-floor { fill: #e3c49a; }
+.pos-shadow { fill: rgba(0, 0, 0, 0.16); }
+[data-theme="dark"] .pos-wall { fill: #2f3a52; }
+[data-theme="dark"] .pos-floor { fill: #57483a; }
+[data-theme="dark"] .pos-shadow { fill: rgba(0, 0, 0, 0.35); }
+
+@keyframes pos-shake { 25% { transform: translateX(-8px); } 75% { transform: translateX(8px); } }
+@keyframes pos-pop { 50% { transform: scale(1.12); } }
+@keyframes pos-hint { 50% { transform: scale(1.06); box-shadow: 0 0 0 6px rgba(245, 179, 1, 0.35); } }
+
+@media (max-width: 560px) {
+  .pos-option { width: 8.2rem; border-width: 3px; border-radius: 16px; }
+  .pos-options { gap: 0.6rem; }
+  .pos-bubble { font-size: 1.1rem; }
+}
+@media (max-width: 440px) {
+  .pos-option { width: 26vw; }
+  .pos-count-2 .pos-option, .pos-count-4 .pos-option { width: 38vw; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pos-shake, .pos-bubble-solved, .pos-hint { animation: none; }
+}
+
+/* La frase en texto (para los padres); la voz la dice en alto. */
+.pos-caption { min-height: 1.6rem; margin: 0; font-size: 1.1rem; color: var(--text-muted); }

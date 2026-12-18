@@ -359,6 +359,10 @@
         "title": "L'intrus",
         "description": "Une des images n'est pas comme les autres. Sauras-tu la trouver ?"
       },
+      "positions": {
+        "title": "Où est-il ?",
+        "description": "Sur, sous, à côté, devant, derrière ou dans. Sauras-tu le trouver ?"
+      },
       "sameDifferent": {
         "title": "Pareil ou différent ?",
         "description": "Regarde les deux images. Sont-elles pareilles ou différentes ?"
@@ -790,6 +794,45 @@
         "shoe": "la chaussure",
         "cap": "la casquette",
         "dress": "la robe"
+      }
+    },
+    "positions": {
+      "prompt": "Trouve {{item}} {{where}}.",
+      "correct": "Oui ! {{Item}} est {{where}}.",
+      "tryAgain": "Ici, {{item}} est {{where}}. Essaie encore !",
+      "wellDone": "Bravo !",
+      "progress": "Question {{round}} sur {{total}}",
+      "playAgain": "Rejouer",
+      "listen": "Écouter encore",
+      "sceneLabel": "{{item}} {{where}}",
+      "items": {
+        "ball": "le ballon",
+        "cat": "le chat",
+        "teddy": "l'ourson",
+        "dog": "le chien"
+      },
+      "where": {
+        "table": {
+          "on": "sur la table",
+          "under": "sous la table",
+          "next": "à côté de la table"
+        },
+        "bed": {
+          "on": "sur le lit",
+          "under": "sous le lit",
+          "next": "à côté du lit"
+        },
+        "box": {
+          "on": "sur la boîte",
+          "next": "à côté de la boîte",
+          "front": "devant la boîte",
+          "behind": "derrière la boîte"
+        },
+        "basket": {
+          "in": "dans le panier",
+          "next": "à côté du panier",
+          "front": "devant le panier"
+        }
       }
     },
     "sameDifferent": {
@@ -1741,6 +1784,10 @@
           "rounds": "Manches par partie",
           "options": "Images par manche",
           "groupCount": "Groupes en jeu (fruits, animaux, véhicules, jouets, vêtements)"
+        },
+        "positions": {
+          "rounds": "Manches par partie",
+          "options": "Scènes par manche (la boîte en permet 4 ; les autres endroits, 3)"
         },
         "sameDifferent": {
           "rounds": "Manches par partie",

@@ -3,7 +3,7 @@
  "keyFormula": "voiceKey(texto) de src/lib/voice/key.js",
  "languages": {
   "es": {
-   "count": 936,
+   "count": 1092,
    "phrases": [
     {
      "key": "0000cc4a60183b",
@@ -115,6 +115,13 @@
      "text": "¡Has conseguido 36 puntos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "007f81adcda614",
+     "text": "Busca el perro al lado de la cama.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -314,6 +321,13 @@
      ]
     },
     {
+     "key": "0168cf871dd357",
+     "text": "Aquí el balón está encima de la mesa. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "019bc1cc708cd5",
      "text": "I de índice",
      "games": [
@@ -440,10 +454,31 @@
      ]
     },
     {
+     "key": "021c113a99c80b",
+     "text": "Aquí el balón está delante de la caja. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "022770b1805b0d",
      "text": "y un perro: son iguales.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "02296d8956595b",
+     "text": "Aquí el perro está al lado de la cesta. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "0234618e188364",
+     "text": "Busca el perro debajo de la cama.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -503,10 +538,38 @@
      ]
     },
     {
+     "key": "0297e623147be1",
+     "text": "¡Sí! El perro está al lado de la mesa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "029a769e6a5fdf",
+     "text": "Busca el balón debajo de la mesa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "029cee3af0970d",
+     "text": "Aquí el osito está encima de la cama. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "02a8104bf951e1",
      "text": "manzana",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "02b8e5c383469f",
+     "text": "¡Sí! El osito está debajo de la mesa.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -549,6 +612,13 @@
      "text": "y un sol.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "02eb6f52a5f810",
+     "text": "Busca el balón al lado de la cama.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -699,6 +769,13 @@
      ]
     },
     {
+     "key": "0387d8568f818a",
+     "text": "Busca el gato delante de la caja.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "038fa74db80210",
      "text": "Esa es la uve doble.",
      "games": [
@@ -717,6 +794,13 @@
      "text": "¡Has conseguido 88 puntos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "039ff36dbb8410",
+     "text": "Aquí el perro está debajo de la cama. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -752,6 +836,13 @@
      "text": "¡Sí! Ce de casa.",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "03e6d420a327b4",
+     "text": "Aquí el gato está encima de la caja. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -797,10 +888,24 @@
      ]
     },
     {
+     "key": "0402dab2b1da8e",
+     "text": "Busca el balón encima de la cama.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0403fd7b00df75",
      "text": "¡Has conseguido 64 puntos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "040fec448f1325",
+     "text": "Busca el balón detrás de la caja.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -896,6 +1001,13 @@
      ]
     },
     {
+     "key": "049703418c2519",
+     "text": "¡Sí! El osito está detrás de la caja.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "04993fe4fcc643",
      "text": "¿Con qué letra empieza iglesia?",
      "games": [
@@ -928,6 +1040,13 @@
      "text": "¿Dónde está la i?",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "04ab0c259ff013",
+     "text": "¡Sí! El balón está al lado de la cama.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -1005,6 +1124,13 @@
      "text": "¡Has conseguido 50 puntos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0504f1cdc7e0b6",
+     "text": "Busca el osito al lado de la cama.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -1120,6 +1246,13 @@
      ]
     },
     {
+     "key": "05648b8f699ecb",
+     "text": "Aquí el osito está delante de la caja. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "056c576d27a11c",
      "text": "¡Has conseguido 71 puntos!",
      "games": [
@@ -1155,10 +1288,24 @@
      ]
     },
     {
+     "key": "057a3f7de71300",
+     "text": "¡Sí! El osito está debajo de la cama.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "05806684eb9cc8",
      "text": "y un balón de fútbol.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "058311c2afdfe3",
+     "text": "Busca el osito al lado de la mesa.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -1211,6 +1358,13 @@
      ]
     },
     {
+     "key": "05a513fa8e3650",
+     "text": "¡Sí! El osito está al lado de la cama.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "05accd9122efaf",
      "text": "¡Rombo! ¡Muy bien!",
      "games": [
@@ -1236,6 +1390,20 @@
      "text": "¡Sí! El coche no es un juguete.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "05bf058e48b864",
+     "text": "Aquí el perro está al lado de la mesa. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "05c9c6223a81f6",
+     "text": "Aquí el perro está encima de la cama. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -1331,6 +1499,13 @@
      ]
     },
     {
+     "key": "062e906e996e36",
+     "text": "Aquí el balón está debajo de la mesa. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "06392c3964b6d8",
      "text": "¡Sí, es morado, como la berenjena!",
      "games": [
@@ -1352,6 +1527,13 @@
      ]
     },
     {
+     "key": "0644e7b566b7bf",
+     "text": "¡Sí! El balón está detrás de la caja.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "064946faab904a",
      "text": "Dibuja la vocal O",
      "games": [
@@ -1366,10 +1548,24 @@
      ]
     },
     {
+     "key": "065ad2731afd6d",
+     "text": "Busca el gato encima de la cama.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "065baccc9bef94",
      "text": "cerdo",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "066075c337fca8",
+     "text": "Aquí el gato está detrás de la caja. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -1499,6 +1695,20 @@
      ]
     },
     {
+     "key": "071b01edddcb6b",
+     "text": "Busca el balón al lado de la mesa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "071c277863a82f",
+     "text": "¡Sí! El osito está encima de la caja.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "071f688a9556d6",
      "text": "¡Busca algo marrón!",
      "games": [
@@ -1538,6 +1748,13 @@
      "text": "Ese es rosa. ¡Inténtalo otra vez!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "07423153a9d7d6",
+     "text": "Aquí el osito está encima de la mesa. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -1583,6 +1800,13 @@
      ]
     },
     {
+     "key": "078340037f9398",
+     "text": "Aquí el osito está delante de la cesta. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "07a0089450558b",
      "text": "¡Busca algo azul!",
      "games": [
@@ -1619,6 +1843,13 @@
      ]
     },
     {
+     "key": "07c78c7c1af0c1",
+     "text": "¡Sí! El gato está detrás de la caja.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "07d46b2e83eb01",
      "text": "¿Cuál es: Hacer la cama?",
      "games": [
@@ -1633,6 +1864,13 @@
      ]
     },
     {
+     "key": "07da7afcd47d3b",
+     "text": "Busca el gato debajo de la cama.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "07db75c87d5670",
      "text": "Has tocado el cuaderno. ¡Inténtalo otra vez!",
      "games": [
@@ -1644,6 +1882,13 @@
      "text": "¡Sí! El plátano no es ropa.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "07ddf1f2b06f06",
+     "text": "Aquí el perro está encima de la mesa. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -1686,6 +1931,20 @@
      "text": "I de imán",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "083b3052567f97",
+     "text": "¡Sí! El balón está debajo de la cama.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "084896d716c517",
+     "text": "¡Sí! El perro está al lado de la caja.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -1801,6 +2060,13 @@
      ]
     },
     {
+     "key": "08b517e3c19b97",
+     "text": "¡Sí! El balón está delante de la cesta.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "08b532ac49a93d",
      "text": "cinco! ¡Muy bien!",
      "games": [
@@ -1823,6 +2089,13 @@
      ]
     },
     {
+     "key": "08bfe7c4803ec5",
+     "text": "¡Sí! El gato está encima de la caja.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "08c05473a4ab05",
      "text": "veintiséis",
      "games": [
@@ -1841,6 +2114,13 @@
      "text": "¿Quién hace croac croac?",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "08d1a1a276aef3",
+     "text": "¡Sí! El gato está al lado de la cesta.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -1929,6 +2209,13 @@
      ]
     },
     {
+     "key": "09309416b222a9",
+     "text": "Aquí el balón está al lado de la cama. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "09351b005a8903",
      "text": "¡Has conseguido 81 puntos!",
      "games": [
@@ -1999,6 +2286,13 @@
      ]
     },
     {
+     "key": "098056c81c7e74",
+     "text": "Aquí el gato está delante de la cesta. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0991a626eda1b2",
      "text": "¡Pasar la aspiradora! ¡Muy bien!",
      "games": [
@@ -2031,6 +2325,13 @@
      "text": "La naranja es una fruta. ¡Inténtalo otra vez!",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "09b68d21889050",
+     "text": "Aquí el gato está encima de la cama. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -2069,6 +2370,13 @@
      "text": "¡Muy bien! ¡Cuadrícula completa!",
      "games": [
       "sudoku"
+     ]
+    },
+    {
+     "key": "09f609966f22b6",
+     "text": "Aquí el balón está al lado de la mesa. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -2121,6 +2429,13 @@
      ]
     },
     {
+     "key": "0a2fb6764aff21",
+     "text": "Aquí el osito está debajo de la mesa. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0a326565a8a469",
      "text": "¿Quién hace quiquiriquí?",
      "games": [
@@ -2128,10 +2443,24 @@
      ]
     },
     {
+     "key": "0a3923337b9f30",
+     "text": "¡Sí! El perro está delante de la cesta.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0a4ec5b4ced03f",
      "text": "¿Quién hace pío pío?",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "0a5b5b1eb01c1d",
+     "text": "Aquí el osito está detrás de la caja. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -2296,6 +2625,13 @@
      ]
     },
     {
+     "key": "0b0947fdcbb8a0",
+     "text": "Busca el balón al lado de la caja.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0b1407baa85bf5",
      "text": "¡Sí! El globo no es una fruta.",
      "games": [
@@ -2415,6 +2751,13 @@
      ]
     },
     {
+     "key": "0b8602025b875f",
+     "text": "Busca el osito delante de la caja.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0b8f74f816a2d7",
      "text": "¡Sí! La gorra no es un vehículo.",
      "games": [
@@ -2429,6 +2772,7 @@
       "colors",
       "numbers",
       "oddOneOut",
+      "positions",
       "sameDifferent",
       "schoolThings",
       "spotTheDifference",
@@ -2493,10 +2837,24 @@
      ]
     },
     {
+     "key": "0bd77d35e06e2b",
+     "text": "Busca el osito dentro de la cesta.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0bd8c05418ad4c",
      "text": "¡Sí! La rana hace croac croac.",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "0be13396d8256d",
+     "text": "Busca el perro encima de la caja.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -2570,6 +2928,13 @@
      ]
     },
     {
+     "key": "0c39ef923ea838",
+     "text": "¡Sí! El gato está encima de la cama.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0c3d35e9a1c9c9",
      "text": "U de unicornio",
      "games": [
@@ -2581,6 +2946,13 @@
      "text": "¡Has conseguido 67 puntos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0c597552544aca",
+     "text": "Aquí el balón está al lado de la caja. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -2613,6 +2985,13 @@
      ]
     },
     {
+     "key": "0c981ccafa642f",
+     "text": "¡Sí! El gato está delante de la cesta.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0c9998dcea4d73",
      "text": "¡Cuadrado! ¡Muy bien!",
      "games": [
@@ -2624,6 +3003,13 @@
      "text": "¡Sí, es naranja, como la calabaza!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "0cb1926babb593",
+     "text": "Aquí el perro está al lado de la cama. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -2645,6 +3031,13 @@
      "text": "¡Sí! El perro no es ropa.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "0cd3b89a8c9f10",
+     "text": "Aquí el perro está detrás de la caja. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -2704,6 +3097,13 @@
      ]
     },
     {
+     "key": "0d1d0011a8a0c8",
+     "text": "Aquí el gato está delante de la caja. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0d29381f496ddd",
      "text": "Dibuja la vocal A",
      "games": [
@@ -2753,6 +3153,13 @@
      ]
     },
     {
+     "key": "0d8b4f18098f25",
+     "text": "Aquí el osito está al lado de la cesta. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0d8dcd1f7ec54e",
      "text": "setenta y siete",
      "games": [
@@ -2797,10 +3204,24 @@
      ]
     },
     {
+     "key": "0dab3c9582c6ea",
+     "text": "Aquí el gato está debajo de la mesa. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0dabbc263ec391",
      "text": "¡Has conseguido 60 puntos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0dada78b5dcb3f",
+     "text": "¡Sí! El gato está al lado de la cama.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -2818,6 +3239,13 @@
      ]
     },
     {
+     "key": "0dc29a63c82687",
+     "text": "Aquí el perro está delante de la caja. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0dd1837883000a",
      "text": "¡Has conseguido 24 puntos!",
      "games": [
@@ -2829,6 +3257,13 @@
      "text": "El gallo hace quiquiriquí. ¡Inténtalo otra vez!",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "0dd74f09e450eb",
+     "text": "Aquí el osito está debajo de la cama. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -2899,6 +3334,13 @@
      "text": "setenta y seis",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0e12d8c3faef85",
+     "text": "¡Sí! El balón está al lado de la caja.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -3004,6 +3446,13 @@
      "text": "¡Sí! La vaca no es ropa.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "0e7f674034ae6d",
+     "text": "¡Sí! El osito está delante de la caja.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -3133,6 +3582,13 @@
      ]
     },
     {
+     "key": "0f35e571e3c8e8",
+     "text": "Busca el perro delante de la caja.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0f3d48134ea18c",
      "text": "Esa es la ka.",
      "games": [
@@ -3193,6 +3649,13 @@
      "text": "¡Sí! La naranja no es un juguete.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "0f6ef01c4e606c",
+     "text": "Busca el balón encima de la mesa.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -3287,6 +3750,13 @@
      ]
     },
     {
+     "key": "0fe12d5dc12504",
+     "text": "Busca el osito al lado de la cesta.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0fec15142fd2c2",
      "text": "seiscientos",
      "games": [
@@ -3298,6 +3768,13 @@
      "text": "cincuenta y cuatro",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0ff4c154e19461",
+     "text": "Busca el gato al lado de la cesta.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -3343,6 +3820,27 @@
      ]
     },
     {
+     "key": "102318784f4c8b",
+     "text": "Busca el balón debajo de la cama.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "10272fb7491440",
+     "text": "Aquí el gato está dentro de la cesta. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "102dae81c9e86b",
+     "text": "¡Sí! El osito está encima de la mesa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "102e347ec03ccd",
      "text": "ochenta",
      "games": [
@@ -3385,6 +3883,13 @@
      ]
     },
     {
+     "key": "10591d54f6a8db",
+     "text": "Busca el gato al lado de la caja.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "105952ab446059",
      "text": "¡Has conseguido 25 puntos!",
      "games": [
@@ -3420,6 +3925,13 @@
      ]
     },
     {
+     "key": "107e97b5ecc94e",
+     "text": "Aquí el perro está dentro de la cesta. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "107ffc33e55634",
      "text": "marrón",
      "games": [
@@ -3434,10 +3946,24 @@
      ]
     },
     {
+     "key": "10899cd861f463",
+     "text": "Busca el balón delante de la cesta.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "108c90b1a39a97",
      "text": "¡Has conseguido 33 puntos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "10a3203b30d8e4",
+     "text": "¡Sí! El perro está delante de la caja.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -3470,10 +3996,24 @@
      ]
     },
     {
+     "key": "10dd2cd3c128e6",
+     "text": "Busca el perro encima de la mesa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "10dfad859837a8",
      "text": "ochenta y nueve",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "10e8bbf6c96b19",
+     "text": "¡Sí! El perro está encima de la cama.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -3516,6 +4056,13 @@
      "text": "sesenta y tres",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1102324b51cc58",
+     "text": "¡Sí! El gato está al lado de la mesa.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -3582,10 +4129,38 @@
      ]
     },
     {
+     "key": "11251fa1e32a09",
+     "text": "¡Sí! El osito está delante de la cesta.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "11252a791eca13",
+     "text": "¡Sí! El balón está delante de la caja.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "1134a16560906b",
+     "text": "Busca el osito detrás de la caja.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "11454e66a5f36e",
      "text": "Ese es marrón. ¡Inténtalo otra vez!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "1149673c08e85b",
+     "text": "Aquí el balón está delante de la cesta. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -3614,6 +4189,13 @@
      "text": "y una manzana roja: son iguales.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "1160e76020c3c1",
+     "text": "Busca el gato al lado de la mesa.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -3743,6 +4325,13 @@
      ]
     },
     {
+     "key": "11e844296fc5ad",
+     "text": "¡Sí! El balón está encima de la mesa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "11ec0912c2a158",
      "text": "veintinueve",
      "games": [
@@ -3814,6 +4403,13 @@
      ]
     },
     {
+     "key": "1232e10c2a11a6",
+     "text": "¡Sí! El balón está encima de la caja.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "123e12cdc931a6",
      "text": "Un ratón",
      "games": [
@@ -3832,6 +4428,13 @@
      "text": "¿Con qué letra empieza ancla?",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "12625d7cd4e8da",
+     "text": "¡Sí! El osito está al lado de la mesa.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -3885,10 +4488,24 @@
      ]
     },
     {
+     "key": "1280d0d1d2dd54",
+     "text": "¡Sí! El perro está al lado de la cama.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1282bb17bb8e4b",
      "text": "Ese es negro. ¡Inténtalo otra vez!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "1285345a488b1e",
+     "text": "Busca el perro detrás de la caja.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -3949,6 +4566,13 @@
      ]
     },
     {
+     "key": "12ac0cd3f2a01d",
+     "text": "Busca el osito debajo de la cama.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "12b1aabef6af84",
      "text": "I! ¡Muy bien!",
      "games": [
@@ -3998,6 +4622,13 @@
      ]
     },
     {
+     "key": "12e94d60857c4c",
+     "text": "¡Sí! El gato está dentro de la cesta.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "12f73281d37e5d",
      "text": "tres! ¡Muy bien!",
      "games": [
@@ -4017,6 +4648,20 @@
      "text": "I de iglesia",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "1320adc641b191",
+     "text": "¡Sí! El osito está encima de la cama.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "13266610b45b4a",
+     "text": "Aquí el balón está al lado de la cesta. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -4090,6 +4735,20 @@
      ]
     },
     {
+     "key": "135309e2eac59c",
+     "text": "Aquí el gato está al lado de la cama. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "135c86a5c5227e",
+     "text": "Busca el perro delante de la cesta.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "137327a3ac4c80",
      "text": "¡Has conseguido 87 puntos!",
      "games": [
@@ -4153,6 +4812,13 @@
      ]
     },
     {
+     "key": "13b4aaf431c441",
+     "text": "Aquí el balón está dentro de la cesta. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "13bafa0a833525",
      "text": "rana",
      "games": [
@@ -4171,6 +4837,13 @@
      "text": "¡Sí! El león hace grrr.",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "13ce87a6015f89",
+     "text": "¡Sí! El balón está al lado de la mesa.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -4596,10 +5269,24 @@
      ]
     },
     {
+     "key": "1561c37245e052",
+     "text": "¡Sí! El perro está debajo de la mesa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "15659c389d8689",
      "text": "A de avión",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "156ecbd9c41c07",
+     "text": "Aquí el osito está dentro de la cesta. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -4666,6 +5353,13 @@
      ]
     },
     {
+     "key": "15c17a4faec5ec",
+     "text": "¡Sí! El perro está encima de la mesa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "15c64d516d1f40",
      "text": "Esa es la te.",
      "games": [
@@ -4684,6 +5378,13 @@
      "text": "El coche es un vehículo. ¡Inténtalo otra vez!",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "15d17dbd4461b7",
+     "text": "Aquí el balón está encima de la cama. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -4720,6 +5421,13 @@
      "text": "¿Dónde está la ese?",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "15f5979c89b928",
+     "text": "Aquí el perro está encima de la caja. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -4777,6 +5485,13 @@
      "text": "¡Has conseguido 83 puntos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "161765ad64f31c",
+     "text": "¡Sí! El balón está al lado de la cesta.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -4864,6 +5579,13 @@
      ]
     },
     {
+     "key": "167addf63b1bcf",
+     "text": "Busca el perro debajo de la mesa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "167c81c7c0e18d",
      "text": "¡Sí! Eme de manzana.",
      "games": [
@@ -4910,6 +5632,13 @@
      "text": "¡Muy bien! ¡Todas las piezas están sueltas!",
      "games": [
       "screwJam"
+     ]
+    },
+    {
+     "key": "16b18dbd5fad53",
+     "text": "Aquí el osito está al lado de la caja. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -4976,10 +5705,24 @@
      ]
     },
     {
+     "key": "16cf54fa149776",
+     "text": "¡Sí! El gato está delante de la caja.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "16d4ed7f02722d",
      "text": "quince",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "16e19c7e7fcb9a",
+     "text": "¡Sí! El gato está debajo de la mesa.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -5025,6 +5768,13 @@
      ]
     },
     {
+     "key": "17151636be13d8",
+     "text": "Busca el gato al lado de la cama.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "17178f6d9833e1",
      "text": "¡Trapecio!",
      "games": [
@@ -5039,6 +5789,13 @@
      ]
     },
     {
+     "key": "172fb42c35e96b",
+     "text": "Aquí el perro está delante de la cesta. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "17304ebb287377",
      "text": "Dibuja la vocal I",
      "games": [
@@ -5050,6 +5807,13 @@
      "text": "Esa es la ce.",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "173cc5a5d80c4d",
+     "text": "¡Sí! El perro está dentro de la cesta.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -5088,6 +5852,13 @@
      ]
     },
     {
+     "key": "177295a67e688c",
+     "text": "Aquí el balón está encima de la caja. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "177ae604d12f4c",
      "text": "azul",
      "games": [
@@ -5109,6 +5880,13 @@
      ]
     },
     {
+     "key": "17944ce9fc6bf7",
+     "text": "Aquí el balón está detrás de la caja. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "17a12295da6ab6",
      "text": "¿Con qué letra empieza universo?",
      "games": [
@@ -5120,6 +5898,13 @@
      "text": "¡Sí, es blanco, como la oveja!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "17a445ab45e271",
+     "text": "Aquí el gato está al lado de la cesta. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -5142,6 +5927,13 @@
      "games": [
       "numbers",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "17bd25de0d2a4d",
+     "text": "¡Sí! El perro está debajo de la cama.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -5264,6 +6056,13 @@
      ]
     },
     {
+     "key": "18582562875b58",
+     "text": "¡Sí! El gato está al lado de la caja.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "185bd8c7333591",
      "text": "¿Qué vehículo es?",
      "games": [
@@ -5345,6 +6144,13 @@
      "text": "y una manzana verde: son diferentes.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "18bb44a648fac9",
+     "text": "Busca el perro al lado de la cesta.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -5495,6 +6301,13 @@
      ]
     },
     {
+     "key": "195c6ba2f658c1",
+     "text": "Busca el balón al lado de la cesta.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "195fc6c3437ab7",
      "text": "panadería",
      "games": [
@@ -5530,10 +6343,24 @@
      ]
     },
     {
+     "key": "199ca51b57404e",
+     "text": "¡Sí! El osito está dentro de la cesta.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "199ed54d52ee63",
      "text": "¡Sí! El tren no es ropa.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "19a1ef28715724",
+     "text": "Busca el gato dentro de la cesta.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -5607,6 +6434,13 @@
      ]
     },
     {
+     "key": "1a17c30c394056",
+     "text": "¡Sí! El gato está encima de la mesa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1a244053d5e6e3",
      "text": "¡Sí! La rana no es ropa.",
      "games": [
@@ -5628,6 +6462,13 @@
      ]
     },
     {
+     "key": "1a3e110b9e0173",
+     "text": "Busca el gato encima de la caja.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1a420fa7dd864e",
      "text": "vaca",
      "games": [
@@ -5642,6 +6483,13 @@
      ]
     },
     {
+     "key": "1a6434f0b4851e",
+     "text": "Busca el osito debajo de la mesa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1a715b527b0997",
      "text": "¡Sí! La manzana no es un vehículo.",
      "games": [
@@ -5649,10 +6497,38 @@
      ]
     },
     {
+     "key": "1a73ca9b9f204a",
+     "text": "Aquí el gato está debajo de la cama. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "1a809019bf825d",
+     "text": "Busca el balón delante de la caja.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "1a84c10ca5407c",
+     "text": "Aquí el osito está encima de la caja. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1a87a0bf83b7e8",
      "text": "novecientos",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1ab3fe7fd0ce59",
+     "text": "¡Sí! El perro está al lado de la cesta.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -5667,6 +6543,13 @@
      "text": "¡Has conseguido 23 puntos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1ae4d7ca19e105",
+     "text": "¡Sí! El balón está encima de la cama.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -5698,6 +6581,13 @@
      ]
     },
     {
+     "key": "1b030b1c4717c6",
+     "text": "Busca el gato delante de la cesta.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1b0e9572de6a54",
      "text": "El avión es un vehículo. ¡Inténtalo otra vez!",
      "games": [
@@ -5709,6 +6599,13 @@
      "text": "¿Cuál es: Barrer el suelo?",
      "games": [
       "chores"
+     ]
+    },
+    {
+     "key": "1b127693f55ac5",
+     "text": "Busca el balón dentro de la cesta.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -5727,6 +6624,20 @@
      ]
     },
     {
+     "key": "1b348fab105dce",
+     "text": "Aquí el perro está al lado de la caja. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "1b3ea5a7f55f71",
+     "text": "Aquí el gato está al lado de la mesa. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1b42f8c8c42691",
      "text": "dos",
      "games": [
@@ -5739,6 +6650,13 @@
      "text": "perro",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "1b497e11a7e0a2",
+     "text": "Aquí el gato está encima de la mesa. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -5778,10 +6696,31 @@
      ]
     },
     {
+     "key": "1b5d31a225c5d5",
+     "text": "Aquí el balón está debajo de la cama. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1b5dc5fd069911",
      "text": "¡Sí! El pato hace cuac cuac.",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "1b64e8b671181b",
+     "text": "¡Sí! El balón está debajo de la mesa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "1b65d2d57f955c",
+     "text": "¡Sí! El osito está al lado de la cesta.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -5810,6 +6749,20 @@
      "text": "cuadrado",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "1b79d4bdaecdbd",
+     "text": "Busca el gato debajo de la mesa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "1b7cda0e53d70c",
+     "text": "Aquí el osito está al lado de la cama. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -5870,6 +6823,13 @@
      ]
     },
     {
+     "key": "1bca915df0e986",
+     "text": "¡Sí! El balón está dentro de la cesta.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1bd437f8d4dda8",
      "text": "y un oso: son diferentes.",
      "games": [
@@ -5898,6 +6858,13 @@
      ]
     },
     {
+     "key": "1befcbff58c360",
+     "text": "Busca el perro dentro de la cesta.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1bf336c87428ca",
      "text": "¿Cuál es: Quitar el polvo?",
      "games": [
@@ -5909,6 +6876,13 @@
      "text": "Esa es la jota.",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "1bfd0ae2407739",
+     "text": "Busca el osito delante de la cesta.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -5947,6 +6921,13 @@
      ]
     },
     {
+     "key": "1c2f4640bd6ff4",
+     "text": "Busca el osito encima de la cama.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1c337c106f870d",
      "text": "La pelota es un juguete. ¡Inténtalo otra vez!",
      "games": [
@@ -5958,6 +6939,13 @@
      "text": "¡Has conseguido 46 puntos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1c3c20cc85ebe2",
+     "text": "Busca el perro al lado de la caja.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -5979,6 +6967,13 @@
      "text": "y un ratón.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "1c49ddba293e79",
+     "text": "Busca el osito encima de la caja.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -6109,6 +7104,20 @@
      ]
     },
     {
+     "key": "1d196ab69cdd52",
+     "text": "Busca el gato detrás de la caja.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "1d218102b816d5",
+     "text": "Busca el balón encima de la caja.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1d3e3151ebedc8",
      "text": "Hexágono",
      "games": [
@@ -6172,6 +7181,13 @@
      ]
     },
     {
+     "key": "1d75dcfb8330ef",
+     "text": "¡Sí! El perro está detrás de la caja.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1d76f0741602e6",
      "text": "La vaca hace muuu. ¡Inténtalo otra vez!",
      "games": [
@@ -6193,10 +7209,24 @@
      ]
     },
     {
+     "key": "1d854eabf04902",
+     "text": "Busca el osito al lado de la caja.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1d869e74046bd6",
      "text": "¡Busca algo rosa!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "1d98c892cfb424",
+     "text": "Aquí el perro está debajo de la mesa. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -6270,10 +7300,24 @@
      ]
     },
     {
+     "key": "1e14cded61a298",
+     "text": "Aquí el osito está al lado de la mesa. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1e162abd0f7820",
      "text": "¡Has conseguido 97 puntos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1e17a43c9cb22f",
+     "text": "Busca el perro encima de la cama.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -6288,6 +7332,13 @@
      "text": "¿Qué forma es?",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "1e45cbe2edb514",
+     "text": "Aquí el gato está al lado de la caja. ¡Inténtalo otra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -6410,6 +7461,13 @@
      ]
     },
     {
+     "key": "1ebc6a5b620e5c",
+     "text": "¡Sí! El perro está encima de la caja.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1ec3baffcb81f9",
      "text": "¿Con qué letra empieza iguana?",
      "games": [
@@ -6431,10 +7489,31 @@
      ]
     },
     {
+     "key": "1eca3fa75c1eda",
+     "text": "¡Sí! El gato está debajo de la cama.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "1ecc3377167a73",
+     "text": "¡Sí! El osito está al lado de la caja.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1ee4fa279aedd3",
      "text": "y un limón: son iguales.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "1eee1b55bd648a",
+     "text": "Busca el osito encima de la mesa.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -6543,6 +7622,13 @@
      ]
     },
     {
+     "key": "1fc1287971bb70",
+     "text": "Busca el gato encima de la mesa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1fc9902f3ce65f",
      "text": "y una manzana verde.",
      "games": [
@@ -6578,6 +7664,13 @@
      ]
     },
     {
+     "key": "1ff1e22c53b3bd",
+     "text": "Busca el perro al lado de la mesa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1ff25d21a0c087",
      "text": "uno! ¡Muy bien!",
      "games": [
@@ -6595,7 +7688,7 @@
    ]
   },
   "en": {
-   "count": 958,
+   "count": 1114,
    "phrases": [
     {
      "key": "0004df75dacdf5",
@@ -6616,6 +7709,13 @@
      "text": "You got 57 points!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0029a23f64f123",
+     "text": "Here the ball is on the table. Try again!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -6640,6 +7740,13 @@
      ]
     },
     {
+     "key": "004b50ce1a2ff1",
+     "text": "Yes! The cat is in front of the box.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "00592ab6aa47cb",
      "text": "twelve",
      "games": [
@@ -6647,10 +7754,24 @@
      ]
     },
     {
+     "key": "0063e8d2cba729",
+     "text": "Here the ball is next to the box. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0065c025797ebc",
      "text": "Yes! The boat is not a toy.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "00751bf5753836",
+     "text": "Here the dog is on the table. Try again!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -6689,10 +7810,24 @@
      ]
     },
     {
+     "key": "00bb545aa3e17c",
+     "text": "Yes! The dog is on the bed.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "00bdf4bd2be217",
      "text": "Yes! The pig is not something to wear.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "00c187b47f2443",
+     "text": "Find the dog under the table.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -6865,6 +8000,13 @@
      ]
     },
     {
+     "key": "019473902ecbf2",
+     "text": "Yes! The teddy bear is next to the box.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "019d5c64910721",
      "text": "You got 58 points!",
      "games": [
@@ -6883,6 +8025,13 @@
      "text": "and a lemon: they're different.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "01afc73637da10",
+     "text": "Here the cat is next to the table. Try again!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -6949,10 +8098,24 @@
      ]
     },
     {
+     "key": "01f55ad2234d27",
+     "text": "Yes! The cat is next to the bed.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "01fde6a642605c",
      "text": "Yes! The plane is not a toy.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "01ffa8c87ac345",
+     "text": "Yes! The ball is behind the box.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -6974,6 +8137,13 @@
      "text": "A star",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "022910d1dd13b8",
+     "text": "Here the cat is behind the box. Try again!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -7037,6 +8207,13 @@
      "text": "twenty-six",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "02898ac1455815",
+     "text": "Yes! The ball is next to the basket.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -7138,6 +8315,13 @@
      ]
     },
     {
+     "key": "0302fb67d5d9d7",
+     "text": "Here the dog is next to the bed. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "03092322366534",
      "text": "Yes! The pig is not a toy.",
      "games": [
@@ -7145,10 +8329,24 @@
      ]
     },
     {
+     "key": "030b9ddc5880c0",
+     "text": "Yes! The ball is on the bed.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "030def0e0a819c",
      "text": "Yes! The puzzle is not a vehicle.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "03135075900575",
+     "text": "Yes! The cat is on the box.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -7170,6 +8368,13 @@
      "text": "Yes! The strawberry is not a toy.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "032fd6dc1348eb",
+     "text": "Find the ball next to the basket.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -7271,6 +8476,13 @@
      ]
     },
     {
+     "key": "03a1dc7f38b4ca",
+     "text": "Yes! The teddy bear is in front of the box.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "03a756feafae30",
      "text": "two hundred",
      "games": [
@@ -7282,6 +8494,13 @@
      "text": "fifty-two",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "03b02ec8a0483f",
+     "text": "Yes! The cat is under the bed.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -7355,6 +8574,13 @@
      ]
     },
     {
+     "key": "03e725e020fe18",
+     "text": "Here the cat is on the table. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "03e8017c028118",
      "text": "You got 32 points!",
      "games": [
@@ -7380,6 +8606,20 @@
      "text": "You got 71 points!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "041c2334d15f9f",
+     "text": "Here the ball is under the bed. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "0424516d23ef5d",
+     "text": "Here the dog is on the bed. Try again!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -7474,6 +8714,13 @@
      ]
     },
     {
+     "key": "048cef613a1ae5",
+     "text": "Yes! The teddy bear is in front of the basket.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0495bf1ab8e23e",
      "text": "You got 10 points!",
      "games": [
@@ -7488,10 +8735,24 @@
      ]
     },
     {
+     "key": "0497c54b196367",
+     "text": "Find the teddy bear next to the table.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "049ff572dab283",
      "text": "That's the notebook. Try again!",
      "games": [
       "schoolThings"
+     ]
+    },
+    {
+     "key": "04a390fc7b0344",
+     "text": "Find the dog on the bed.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -7551,6 +8812,13 @@
      ]
     },
     {
+     "key": "04dfd32d22c099",
+     "text": "Here the ball is next to the table. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "04e160244c736e",
      "text": "Yes! The cow is not a fruit.",
      "games": [
@@ -7590,6 +8858,13 @@
      "text": "That's the ruler. Try again!",
      "games": [
       "schoolThings"
+     ]
+    },
+    {
+     "key": "05014ed36760fe",
+     "text": "Yes! The cat is on the table.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -7635,10 +8910,31 @@
      ]
     },
     {
+     "key": "052fcc48744374",
+     "text": "Find the cat in the basket.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "0533731ff214ad",
+     "text": "Here the dog is under the table. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0533f715aa9082",
      "text": "E is for elephant",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "053660f237352c",
+     "text": "Yes! The dog is next to the bed.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -7691,10 +8987,24 @@
      ]
     },
     {
+     "key": "057f07dbea8d9d",
+     "text": "Yes! The ball is in front of the basket.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "059041c710897b",
      "text": "You got 24 points!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "059883f745c312",
+     "text": "Yes! The teddy bear is next to the bed.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -7740,6 +9050,7 @@
       "colors",
       "numbers",
       "oddOneOut",
+      "positions",
       "sameDifferent",
       "schoolThings",
       "spotTheDifference",
@@ -7755,6 +9066,13 @@
      ]
     },
     {
+     "key": "05af354a6a00ea",
+     "text": "Yes! The teddy bear is on the bed.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "05be53cdcdcf09",
      "text": "You got 76 points!",
      "games": [
@@ -7762,10 +9080,24 @@
      ]
     },
     {
+     "key": "05c8dbd35c1202",
+     "text": "Here the dog is next to the box. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "05c91cbc54d327",
      "text": "Yes! The rabbit is not a vehicle.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "05cc56f56c5b26",
+     "text": "Find the teddy bear next to the box.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -7808,6 +9140,13 @@
      "text": "The sock is something to wear. Try again!",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "05e6cf3003f14b",
+     "text": "Here the teddy bear is under the table. Try again!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -7986,6 +9325,41 @@
      ]
     },
     {
+     "key": "06cae1414f1db0",
+     "text": "Here the dog is next to the table. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "06cbbaf4d3e343",
+     "text": "Find the ball on the box.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "06d3e66ed7cf15",
+     "text": "Here the teddy bear is on the bed. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "06dd88c0fe22d6",
+     "text": "Here the ball is under the table. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "06ead4c40c273b",
+     "text": "Find the teddy bear in the basket.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "06ecbcb6fcb33c",
      "text": "That's ess.",
      "games": [
@@ -8128,6 +9502,20 @@
      ]
     },
     {
+     "key": "07311b789a8ce1",
+     "text": "Here the cat is on the box. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "073337b46b5b14",
+     "text": "Here the ball is in front of the basket. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "07359fe484004f",
      "text": "The cat is an animal. Try again!",
      "games": [
@@ -8139,6 +9527,13 @@
      "text": "Yes! The boat is not something to wear.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "074751a8cdd5f3",
+     "text": "Find the dog in the basket.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -8205,6 +9600,13 @@
      ]
     },
     {
+     "key": "077d758903dbf5",
+     "text": "Here the ball is next to the bed. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "078b0cfd8d2896",
      "text": "sixty",
      "games": [
@@ -8226,10 +9628,24 @@
      ]
     },
     {
+     "key": "079910bc075f00",
+     "text": "Here the ball is in front of the box. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "07993b843442f6",
      "text": "Yes! The dress is not a fruit.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "079ef9a8b3767d",
+     "text": "Find the ball on the bed.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -8360,6 +9776,13 @@
      ]
     },
     {
+     "key": "0836cc43ac16b7",
+     "text": "Find the ball next to the table.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "083a300681ed69",
      "text": "You got 52 points!",
      "games": [
@@ -8402,6 +9825,13 @@
      ]
     },
     {
+     "key": "087a099372073d",
+     "text": "Yes! The ball is in front of the box.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "087b0038b7abd1",
      "text": "purple",
      "games": [
@@ -8409,10 +9839,31 @@
      ]
     },
     {
+     "key": "088030df272fa0",
+     "text": "Find the ball next to the box.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "088e7d232e7324",
+     "text": "Here the teddy bear is next to the basket. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "08a3a8218610cb",
      "text": "You got 64 points!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "08a92de3aae262",
+     "text": "Here the dog is next to the basket. Try again!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -8458,6 +9909,13 @@
      ]
     },
     {
+     "key": "08d75af11d44dc",
+     "text": "Find the teddy bear behind the box.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "08d95fdb521051",
      "text": "That's ee.",
      "games": [
@@ -8472,6 +9930,13 @@
      ]
     },
     {
+     "key": "08f85dd7ba3d9a",
+     "text": "Yes! The cat is next to the basket.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "08fe230dbb19fe",
      "text": "fifty-seven",
      "games": [
@@ -8483,6 +9948,13 @@
      "text": "That one is orange. Try again!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "090ade8abb3eed",
+     "text": "Yes! The dog is in the basket.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -8612,6 +10084,13 @@
      ]
     },
     {
+     "key": "09a1c280df5267",
+     "text": "Find the cat next to the table.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "09a8de20600469",
      "text": "That's tee.",
      "games": [
@@ -8687,6 +10166,13 @@
      "text": "five hundred",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "09d5532e329a6d",
+     "text": "Yes! The cat is next to the box.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -8964,6 +10450,13 @@
      ]
     },
     {
+     "key": "0b38a78bafa24a",
+     "text": "Yes! The teddy bear is on the box.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0b3b95a7c6f5b1",
      "text": "forty-five",
      "games": [
@@ -8999,6 +10492,13 @@
      ]
     },
     {
+     "key": "0b4fd0e54d47b6",
+     "text": "Here the teddy bear is in front of the box. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0b539b5ce6e6de",
      "text": "nine",
      "games": [
@@ -9025,6 +10525,13 @@
      "text": "What letter does ink start with?",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "0b67f249bbdf78",
+     "text": "Yes! The ball is under the table.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -9137,6 +10644,13 @@
      "text": "Yes! Cue, like queen!",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "0bbf9b181dacaf",
+     "text": "Find the teddy bear on the bed.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -9302,6 +10816,13 @@
      ]
     },
     {
+     "key": "0c73810987ca43",
+     "text": "Find the teddy bear under the bed.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0c9d47b7e950d1",
      "text": "thirty-four",
      "games": [
@@ -9323,6 +10844,13 @@
      ]
     },
     {
+     "key": "0ca950be344b04",
+     "text": "Here the dog is under the bed. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0cadd509649be3",
      "text": "two",
      "games": [
@@ -9338,10 +10866,24 @@
      ]
     },
     {
+     "key": "0cb86e5f8ee3f9",
+     "text": "Here the teddy bear is behind the box. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0cbc94908d7158",
      "text": "Yes! The bike is not something to wear.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "0cbd9d4e142c8e",
+     "text": "Yes! The teddy bear is under the table.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -9363,6 +10905,13 @@
      "text": "one thousand",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0ccdff444b12c1",
+     "text": "Here the teddy bear is on the table. Try again!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -9513,6 +11062,13 @@
      ]
     },
     {
+     "key": "0d451c6bb8577b",
+     "text": "Yes! The teddy bear is under the bed.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0d4a353de731b1",
      "text": "Take out the trash! Well done!",
      "games": [
@@ -9626,6 +11182,13 @@
      ]
     },
     {
+     "key": "0dc94b37746cc4",
+     "text": "Here the cat is next to the basket. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0dc9534cb5f38d",
      "text": "The apple is a fruit. Try again!",
      "games": [
@@ -9717,6 +11280,13 @@
      ]
     },
     {
+     "key": "0e3cad7efdb45e",
+     "text": "Yes! The teddy bear is next to the table.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0e433d814f61e3",
      "text": "U is for umbrella",
      "games": [
@@ -9787,6 +11357,13 @@
      ]
     },
     {
+     "key": "0e7dcc99f67673",
+     "text": "Here the cat is next to the bed. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0e8317add2d13e",
      "text": "Yes! The apple is not a vehicle.",
      "games": [
@@ -9829,10 +11406,24 @@
      ]
     },
     {
+     "key": "0e9ac447dd6d9b",
+     "text": "Here the teddy bear is next to the table. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0ec88a7db939d9",
      "text": "Where is the letter ee?",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "0eca4c1ad47ae0",
+     "text": "Here the teddy bear is in the basket. Try again!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -9927,6 +11518,13 @@
      ]
     },
     {
+     "key": "0f55764dbe2ee6",
+     "text": "Find the cat under the bed.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0f70143424b5e2",
      "text": "Who says roar?",
      "games": [
@@ -9969,10 +11567,24 @@
      ]
     },
     {
+     "key": "0fbc3f9e276c24",
+     "text": "Here the teddy bear is next to the bed. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0fc6b60279fabe",
      "text": "The frog is an animal. Try again!",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "0fc9b6c1fe3c2a",
+     "text": "Find the dog in front of the basket.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -10187,6 +11799,20 @@
      ]
     },
     {
+     "key": "10b44133f30629",
+     "text": "Find the cat in front of the basket.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "10bb7943a6df3f",
+     "text": "Here the ball is in the basket. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "10c2d7b39861be",
      "text": "yellow",
      "games": [
@@ -10264,6 +11890,20 @@
      ]
     },
     {
+     "key": "11285d21084676",
+     "text": "Yes! The dog is behind the box.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "11287860930d40",
+     "text": "Yes! The dog is next to the table.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "112d0fa64e1c10",
      "text": "fire truck",
      "games": [
@@ -10296,6 +11936,13 @@
      "text": "U is for unicorn",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "1161401a92c215",
+     "text": "Find the dog on the table.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -10420,6 +12067,13 @@
      ]
     },
     {
+     "key": "120cef194f7db9",
+     "text": "Here the cat is in front of the basket. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1211820841291d",
      "text": "You got 29 points!",
      "games": [
@@ -10484,6 +12138,13 @@
      ]
     },
     {
+     "key": "125162ec592585",
+     "text": "Here the ball is on the box. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "12594837f60f4f",
      "text": "That's why.",
      "games": [
@@ -10502,6 +12163,13 @@
      "text": "Yes! The plane is not a fruit.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "126480768d1a60",
+     "text": "Find the ball under the bed.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -10645,6 +12313,13 @@
      ]
     },
     {
+     "key": "13084d261cc474",
+     "text": "Yes! The cat is in front of the basket.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1308a94db38db9",
      "text": "The pear is a fruit. Try again!",
      "games": [
@@ -10656,6 +12331,13 @@
      "text": "and a basketball.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "13150c73cdc024",
+     "text": "Yes! The ball is under the bed.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -10691,6 +12373,13 @@
      "text": "Yes! The plane is not an animal.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "133f1b0c8e4e99",
+     "text": "Yes! The ball is next to the bed.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -10750,6 +12439,13 @@
      ]
     },
     {
+     "key": "13a5cebfb7fcbb",
+     "text": "Here the teddy bear is under the bed. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "13aab517c8ccc7",
      "text": "Yes! El, like lion!",
      "games": [
@@ -10786,6 +12482,13 @@
      ]
     },
     {
+     "key": "13d04fcdbffe74",
+     "text": "Here the cat is under the bed. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "13d28f17bb61ce",
      "text": "Yes! The rabbit is not a toy.",
      "games": [
@@ -10818,6 +12521,13 @@
      "text": "What letter does eggplant start with?",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "13f5074cd23e9e",
+     "text": "Here the teddy bear is in front of the basket. Try again!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -10884,6 +12594,13 @@
      ]
     },
     {
+     "key": "141e8f11650b0f",
+     "text": "Here the ball is next to the basket. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1423ba31705353",
      "text": "Yes! It's the crayon. We color with it.",
      "games": [
@@ -10923,6 +12640,13 @@
      "text": "and a tiger: they're the same.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "144dd62ecee6cc",
+     "text": "Find the ball under the table.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -10989,6 +12713,27 @@
      ]
     },
     {
+     "key": "1496b20fcde94c",
+     "text": "Here the teddy bear is next to the box. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "1498c970c56f1e",
+     "text": "Here the teddy bear is on the box. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "149bb75120bfda",
+     "text": "Find the dog next to the bed.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "14a30f8ea1d60b",
      "text": "Yes, it's purple, like the grapes!",
      "games": [
@@ -11038,10 +12783,45 @@
      ]
     },
     {
+     "key": "15049e6aaa8fc5",
+     "text": "Find the ball in the basket.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "1505a1d4bd145e",
+     "text": "Yes! The dog is on the table.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "1508c7af498f0b",
+     "text": "Find the dog in front of the box.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "150d8b41c5215a",
      "text": "fifteen",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "150e582bf563d3",
+     "text": "Yes! The dog is in front of the basket.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "1518070263fa57",
+     "text": "Here the cat is next to the box. Try again!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -11056,6 +12836,13 @@
      "text": "Yes, it's orange, like the orange!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "153cc862c496d8",
+     "text": "Here the cat is in front of the box. Try again!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -11223,10 +13010,24 @@
      ]
     },
     {
+     "key": "15d07a16e4bd05",
+     "text": "Find the cat under the table.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "15d4153875d43e",
      "text": "Yes! The teddy bear is not a vehicle.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "15df43735d2fd1",
+     "text": "Find the cat in front of the box.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -11294,6 +13095,13 @@
      ]
     },
     {
+     "key": "160b39f3f595a3",
+     "text": "Here the dog is in front of the box. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "16110d77c4695a",
      "text": "Yes! The sock is not an animal.",
      "games": [
@@ -11301,10 +13109,24 @@
      ]
     },
     {
+     "key": "16162822c702f0",
+     "text": "Yes! The cat is under the table.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "161746debdba92",
      "text": "A is for astronaut",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "16214107035134",
+     "text": "Yes! The cat is behind the box.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -11319,6 +13141,13 @@
      "text": "Yes! The train is not a toy.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "1630539e348642",
+     "text": "Find the cat next to the box.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -11414,6 +13243,20 @@
      ]
     },
     {
+     "key": "16cb521683ca9e",
+     "text": "Find the cat next to the bed.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "16da0e2117cff9",
+     "text": "Yes! The teddy bear is in the basket.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "16de5dc21a263f",
      "text": "eighty-nine",
      "games": [
@@ -11446,6 +13289,20 @@
      "text": "Who says ribbit?",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "17069cbd22a3f7",
+     "text": "Find the cat on the bed.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "1708f434af8d66",
+     "text": "Yes! The teddy bear is on the table.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -11516,6 +13373,20 @@
      "text": "Fill every empty square so each row, each column and each box has every picture or number once.",
      "games": [
       "sudoku"
+     ]
+    },
+    {
+     "key": "1781be680df140",
+     "text": "Find the cat next to the basket.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "1786a150709422",
+     "text": "Yes! The dog is under the bed.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -11653,6 +13524,13 @@
      ]
     },
     {
+     "key": "18437aa94b45c6",
+     "text": "Yes! The cat is on the bed.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "18455b4a79ab55",
      "text": "Yes, it's pink, like the flamingo!",
      "games": [
@@ -11702,10 +13580,31 @@
      ]
     },
     {
+     "key": "18614f56953ac5",
+     "text": "Yes! The cat is in the basket.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "186d0ce9c91263",
      "text": "The sheep says baa. Try again!",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "186e1c852bbe3a",
+     "text": "Yes! The ball is on the box.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "188475887ecddd",
+     "text": "Find the dog on the box.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -11730,6 +13629,13 @@
      ]
     },
     {
+     "key": "1892533179d9a5",
+     "text": "Find the dog next to the table.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "18958e0e9e30e2",
      "text": "Yes! The banana is not a toy.",
      "games": [
@@ -11741,6 +13647,13 @@
      "text": "Water the plants! Well done!",
      "games": [
       "chores"
+     ]
+    },
+    {
+     "key": "18a146810d9ad1",
+     "text": "Here the cat is in the basket. Try again!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -11762,6 +13675,13 @@
      "text": "That's en.",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "18c40ffc14231f",
+     "text": "Find the teddy bear on the table.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -11849,10 +13769,24 @@
      ]
     },
     {
+     "key": "192d7837209455",
+     "text": "Here the dog is on the box. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "193618da113729",
      "text": "Same or different?",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "195a456150a95f",
+     "text": "Here the dog is behind the box. Try again!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -11919,6 +13853,13 @@
      ]
     },
     {
+     "key": "1988f85753501c",
+     "text": "Yes! The dog is in front of the box.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "198cdef8118a42",
      "text": "and a lemon: they're the same.",
      "games": [
@@ -11933,6 +13874,13 @@
      ]
     },
     {
+     "key": "19ae83d68b8d44",
+     "text": "Find the cat on the table.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "19af61e33af40f",
      "text": "Yes! It's the abacus. We count with it.",
      "games": [
@@ -11944,6 +13892,13 @@
      "text": "Find something orange!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "19b07625e605d3",
+     "text": "Yes! The dog is under the table.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -11972,6 +13927,20 @@
      "text": "Where is tee?",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "19d6d27fa1220a",
+     "text": "Here the dog is in the basket. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "19e5e20a7d9b98",
+     "text": "Find the teddy bear next to the basket.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -12066,6 +14035,13 @@
      ]
     },
     {
+     "key": "1a5ba88ec64aad",
+     "text": "Yes! The dog is next to the basket.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1a5c543a64ef77",
      "text": "Find something white!",
      "games": [
@@ -12140,6 +14116,13 @@
      "text": "You got 82 points!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1aab399d6636ce",
+     "text": "Find the dog behind the box.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -12235,6 +14218,13 @@
      ]
     },
     {
+     "key": "1b02a8b657658b",
+     "text": "Find the teddy bear on the box.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1b03712a600f5c",
      "text": "The plane is a vehicle. Try again!",
      "games": [
@@ -12263,10 +14253,24 @@
      ]
     },
     {
+     "key": "1b1e17cdc75897",
+     "text": "Yes! The teddy bear is behind the box.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1b25b8e3178ff4",
      "text": "Find the 4 differences!",
      "games": [
       "spotTheDifference"
+     ]
+    },
+    {
+     "key": "1b375c4637a88c",
+     "text": "Find the teddy bear next to the bed.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -12417,10 +14421,24 @@
      ]
     },
     {
+     "key": "1bef46e49d9fbf",
+     "text": "Here the cat is under the table. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1bf00559fa17d2",
      "text": "Yes! The watermelon is not a toy.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "1bf7e2ffe8a181",
+     "text": "Find the teddy bear in front of the box.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -12559,6 +14577,13 @@
      ]
     },
     {
+     "key": "1c713eaae7cd84",
+     "text": "Find the ball in front of the basket.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1c788ad002bdfd",
      "text": "Hexagon",
      "games": [
@@ -12598,6 +14623,13 @@
      "text": "Hexagon!",
      "games": [
       "shapeSorter"
+     ]
+    },
+    {
+     "key": "1c985b9bfaffaf",
+     "text": "Find the ball in front of the box.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -12685,6 +14717,13 @@
      ]
     },
     {
+     "key": "1cfc9c1202674e",
+     "text": "Here the ball is behind the box. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1d04c70e7ac7b0",
      "text": "New record!",
      "games": [
@@ -12718,6 +14757,13 @@
      "text": "and a hamster.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "1d259927f6e860",
+     "text": "Here the dog is in front of the basket. Try again!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -12791,6 +14837,20 @@
      ]
     },
     {
+     "key": "1d88e6460e079c",
+     "text": "Find the dog next to the box.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "1d917739113616",
+     "text": "Here the cat is on the bed. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1d9b58959ecea0",
      "text": "Do the laundry! Well done!",
      "games": [
@@ -12812,6 +14872,13 @@
      ]
     },
     {
+     "key": "1da2b46c7cf170",
+     "text": "Find the dog next to the basket.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1dbab674fdef17",
      "text": "Where is eye?",
      "games": [
@@ -12823,6 +14890,13 @@
      "text": "Yes! The cat is not a vehicle.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "1dc0a6c53c5953",
+     "text": "Yes! The ball is next to the box.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -12876,6 +14950,20 @@
      ]
     },
     {
+     "key": "1de1919310e8c7",
+     "text": "Find the ball on the table.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "1ded0c0c48b392",
+     "text": "Here the ball is on the bed. Try again!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1df878f61c5670",
      "text": "circle",
      "games": [
@@ -12911,6 +14999,13 @@
      ]
     },
     {
+     "key": "1e035f3288ae20",
+     "text": "Find the ball behind the box.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1e099e4a46c658",
      "text": "Find something red!",
      "games": [
@@ -12922,6 +15017,13 @@
      "text": "ambulance",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "1e163c0a511ed2",
+     "text": "Yes! The ball is on the table.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -12943,6 +15045,13 @@
      "text": "Triangle!",
      "games": [
       "shapeSorter"
+     ]
+    },
+    {
+     "key": "1e4ccb897a6847",
+     "text": "Yes! The ball is next to the table.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -13002,10 +15111,31 @@
      ]
     },
     {
+     "key": "1ead49c6b4bf8c",
+     "text": "Find the teddy bear in front of the basket.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1eb036c4426e28",
      "text": "and a basketball: they're different.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "1eb6c2461cc56c",
+     "text": "Yes! The ball is in the basket.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "1ebb6f059b788a",
+     "text": "Find the dog under the bed.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -13034,6 +15164,13 @@
      "text": "ninety-one",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1ed7285a8473cc",
+     "text": "Yes! The cat is next to the table.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -13105,6 +15242,13 @@
      "text": "The orange is a fruit. Try again!",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "1f27abd6416d4d",
+     "text": "Find the cat behind the box.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -13269,6 +15413,13 @@
      ]
     },
     {
+     "key": "1f9492ff5de5d2",
+     "text": "Yes! The dog is next to the box.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1f95f13d2dfac8",
      "text": "Yes! It's the backpack. We carry our things in it.",
      "games": [
@@ -13280,6 +15431,13 @@
      "text": "You got 14 points!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1fa4ba72e04829",
+     "text": "Find the teddy bear under the table.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -13304,6 +15462,27 @@
      ]
     },
     {
+     "key": "1fb63b61a67dc0",
+     "text": "Yes! The dog is on the box.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "1fba4ed6c9e75b",
+     "text": "Yes! The teddy bear is next to the basket.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "1fbb20456c3aaf",
+     "text": "Find the cat on the box.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1fc7e559bae7c3",
      "text": "Diamond! Well done!",
      "games": [
@@ -13315,6 +15494,13 @@
      "text": "six thousand",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1ff196c65423ee",
+     "text": "Find the ball next to the bed.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -13341,7 +15527,7 @@
    ]
   },
   "pt": {
-   "count": 951,
+   "count": 1107,
    "phrases": [
     {
      "key": "0002f540f27073",
@@ -13400,6 +15586,13 @@
      ]
     },
     {
+     "key": "003ad9a70a535e",
+     "text": "Encontra o ursinho debaixo da cama.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "003d8cd5c595d2",
      "text": "Esse é o quê.",
      "games": [
@@ -13421,6 +15614,13 @@
      ]
     },
     {
+     "key": "004cd6cebc32c0",
+     "text": "Sim! A bola está ao lado do cesto.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0050da9abe2f21",
      "text": "Onde está o eme?",
      "games": [
@@ -13439,6 +15639,13 @@
      "text": "pêra",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "006956f37fdc3e",
+     "text": "Encontra o gato debaixo da cama.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -13537,6 +15744,13 @@
      "text": "Conseguiste",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "00f4c47bfc60f1",
+     "text": "Encontra o cão dentro do cesto.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -13673,6 +15887,13 @@
      ]
     },
     {
+     "key": "01dc0e8ff81507",
+     "text": "Encontra o gato à frente da caixa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "01e05bf22ecb5c",
      "text": "Conseguiste 28 pontos!",
      "games": [
@@ -13698,6 +15919,13 @@
      "text": "retângulo",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "01febb5d933600",
+     "text": "Encontra o cão ao lado da caixa.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -13730,6 +15958,13 @@
      ]
     },
     {
+     "key": "021fc6b2c42df4",
+     "text": "Sim! O cão está dentro do cesto.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0224b3dc087d4f",
      "text": "Sim! A pera não é um animal.",
      "games": [
@@ -13748,6 +15983,13 @@
      "text": "Boa! É o lápis. Escrevemos com ele.",
      "games": [
       "schoolThings"
+     ]
+    },
+    {
+     "key": "02334eb25d13a6",
+     "text": "Encontra o ursinho em cima da cama.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -13783,6 +16025,13 @@
      "text": "e um tigre: são diferentes.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "0270a42e4761d4",
+     "text": "Encontra o gato em cima da cama.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -13912,6 +16161,13 @@
      ]
     },
     {
+     "key": "0304c3a38e02e4",
+     "text": "Encontra a bola à frente da caixa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "03095f38392d7e",
      "text": "Onde está o capa?",
      "games": [
@@ -13947,6 +16203,13 @@
      ]
     },
     {
+     "key": "03403eecd49299",
+     "text": "Aqui, o ursinho está à frente do cesto. Tenta outra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "034723563b699f",
      "text": "Sim! O gato não é roupa.",
      "games": [
@@ -13961,10 +16224,24 @@
      ]
     },
     {
+     "key": "034dc33fbe486c",
+     "text": "Sim! O ursinho está em cima da cama.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "035d7a2ea01251",
      "text": "Qual é: Arrumar os brinquedos?",
      "games": [
       "chores"
+     ]
+    },
+    {
+     "key": "0362844c192c62",
+     "text": "Sim! O gato está em cima da caixa.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -14081,6 +16358,13 @@
      ]
     },
     {
+     "key": "03ccedc4824f52",
+     "text": "Aqui, o cão está ao lado da mesa. Tenta outra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "03cf0831b087c4",
      "text": "Encontra o ábaco!",
      "games": [
@@ -14088,10 +16372,24 @@
      ]
     },
     {
+     "key": "03d7a486cbc216",
+     "text": "Encontra o gato ao lado da mesa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "03e9c3190a9a4a",
      "text": "Um gato",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "03ec15b0ee1459",
+     "text": "Aqui, a bola está debaixo da mesa. Tenta outra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -14186,6 +16484,13 @@
      ]
     },
     {
+     "key": "048159c34bae08",
+     "text": "Sim! A bola está em cima da mesa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "048551c5feb409",
      "text": "Sim! A meia não é uma fruta.",
      "games": [
@@ -14200,6 +16505,13 @@
      ]
     },
     {
+     "key": "0495917de5fc84",
+     "text": "Encontra a bola debaixo da mesa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "049981d1e41074",
      "text": "Sim, é verde, como os brócolos!",
      "games": [
@@ -14211,6 +16523,13 @@
      "text": "Qual é: Pôr a mesa?",
      "games": [
       "chores"
+     ]
+    },
+    {
+     "key": "04ae73e4cf2bf2",
+     "text": "Sim! O gato está atrás da caixa.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -14320,6 +16639,13 @@
      ]
     },
     {
+     "key": "05227d168bac9f",
+     "text": "Sim! O gato está ao lado do cesto.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0529cf215bd8ff",
      "text": "Onde está o guê?",
      "games": [
@@ -14338,6 +16664,13 @@
      "text": "A rã é um animal. Tenta outra vez!",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "053ba6d06cb694",
+     "text": "Aqui, o gato está em cima da caixa. Tenta outra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -14430,6 +16763,13 @@
      "text": "Um cão",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "058de15e64939b",
+     "text": "Encontra o ursinho atrás da caixa.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -14545,11 +16885,25 @@
      ]
     },
     {
+     "key": "05f23b74ab1da2",
+     "text": "Encontra o gato dentro do cesto.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "05f43ae4d84243",
      "text": "seis",
      "games": [
       "numbers",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "05ff07d12a4d4a",
+     "text": "Sim! A bola está em cima da cama.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -14812,6 +17166,13 @@
      ]
     },
     {
+     "key": "072332d0a04732",
+     "text": "Aqui, o cão está à frente da caixa. Tenta outra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "072ecf823f7fb0",
      "text": "Sim, é vermelho, como o camião dos bombeiros!",
      "games": [
@@ -14938,6 +17299,7 @@
       "colors",
       "numbers",
       "oddOneOut",
+      "positions",
       "sameDifferent",
       "schoolThings",
       "spotTheDifference",
@@ -14964,6 +17326,13 @@
      "text": "O de orelha",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "07bec5dc1bb7a6",
+     "text": "Encontra o gato ao lado da cama.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -15030,6 +17399,13 @@
      ]
     },
     {
+     "key": "0831d284420567",
+     "text": "Sim! O cão está debaixo da mesa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0834c496630a9b",
      "text": "Sim, é verde, como o trevo!",
      "games": [
@@ -15041,6 +17417,13 @@
      "text": "e uma maçã vermelha: são iguais.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "084d15b4314040",
+     "text": "Sim! O ursinho está ao lado da mesa.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -15058,10 +17441,24 @@
      ]
     },
     {
+     "key": "0860af43c298d7",
+     "text": "Encontra o ursinho debaixo da mesa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "086149a17bebea",
      "text": "Sim! Capa de kiwi.",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "0869719fd558d3",
+     "text": "Sim! O gato está ao lado da cama.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -15170,6 +17567,13 @@
      ]
     },
     {
+     "key": "0900f3d2aab4fa",
+     "text": "Aqui, a bola está à frente da caixa. Tenta outra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0906d2c63c285f",
      "text": "trinta e sete",
      "games": [
@@ -15205,6 +17609,13 @@
      ]
     },
     {
+     "key": "091f47c505f49e",
+     "text": "Sim! O cão está à frente do cesto.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "092ddf54f01408",
      "text": "Com que letra começa espelho?",
      "games": [
@@ -15223,6 +17634,13 @@
      "text": "Sim, é cor-de-rosa, como o laço!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "094832a9ff3149",
+     "text": "Sim! O cão está em cima da cama.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -15261,6 +17679,13 @@
      ]
     },
     {
+     "key": "09a9f29123f4e3",
+     "text": "Sim! O gato está à frente da caixa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "09b6bc8d235dea",
      "text": "Conseguiste 67 pontos!",
      "games": [
@@ -15289,6 +17714,13 @@
      ]
     },
     {
+     "key": "09df350a061261",
+     "text": "Aqui, o gato está dentro do cesto. Tenta outra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "09e24d5b01a55c",
      "text": "Sim! A vaca não é um brinquedo.",
      "games": [
@@ -15300,6 +17732,13 @@
      "text": "noventa e dois",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "09ff681d5cb01d",
+     "text": "Aqui, a bola está em cima da cama. Tenta outra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -15335,6 +17774,13 @@
      "text": "sete mil e",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0a2542e9aaf383",
+     "text": "Aqui, a bola está atrás da caixa. Tenta outra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -15467,6 +17913,13 @@
      ]
     },
     {
+     "key": "0aabef1f6b591e",
+     "text": "Aqui, a bola está dentro do cesto. Tenta outra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0aae9350cbe9be",
      "text": "e um pintainho.",
      "games": [
@@ -15492,6 +17945,13 @@
      "text": "Esse é o eme.",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "0ac89d25196bc7",
+     "text": "Sim! O cão está à frente da caixa.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -15567,6 +18027,27 @@
      ]
     },
     {
+     "key": "0b04f5f18c21a4",
+     "text": "Sim! O ursinho está à frente da caixa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "0b07bac1cf7cfb",
+     "text": "Encontra a bola à frente do cesto.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "0b189b425f49a7",
+     "text": "Aqui, a bola está debaixo da cama. Tenta outra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0b26381a647ed6",
      "text": "Losango",
      "games": [
@@ -15599,6 +18080,20 @@
      "text": "nove mil e",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0b3a4f836166da",
+     "text": "Aqui, o cão está em cima da caixa. Tenta outra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "0b3f7fd573542f",
+     "text": "Encontra o ursinho dentro do cesto.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -15644,6 +18139,13 @@
      ]
     },
     {
+     "key": "0b82a47c67fc64",
+     "text": "Encontra o cão ao lado da cama.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0b87b6f37a7063",
      "text": "oitenta e seis",
      "games": [
@@ -15683,6 +18185,13 @@
      "text": "noventa e nove",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0bb34066f4d5f8",
+     "text": "Sim! O ursinho está ao lado do cesto.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -15739,6 +18248,13 @@
      "text": "morango",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "0be4c21943a45c",
+     "text": "Aqui, a bola está em cima da mesa. Tenta outra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -15820,6 +18336,13 @@
      ]
     },
     {
+     "key": "0c2dda086fc56f",
+     "text": "Encontra a bola debaixo da cama.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0c307d3fbd4394",
      "text": "maçã",
      "games": [
@@ -15866,6 +18389,13 @@
      "text": "Esse é o vê.",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "0c58051adb9e79",
+     "text": "Sim! O ursinho está debaixo da cama.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -16009,6 +18539,13 @@
      ]
     },
     {
+     "key": "0cd447a591c02d",
+     "text": "Encontra a bola ao lado do cesto.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0cda8d2089411b",
      "text": "Sim! O morango não é um veículo.",
      "games": [
@@ -16128,6 +18665,13 @@
      ]
     },
     {
+     "key": "0d6b48bd2f722d",
+     "text": "Sim! O ursinho está ao lado da caixa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0d7243a9abe2c8",
      "text": "e um limão: são diferentes.",
      "games": [
@@ -16139,6 +18683,13 @@
      "text": "quatro mil",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0d740928d60e00",
+     "text": "Sim! A bola está atrás da caixa.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -16175,6 +18726,13 @@
      "text": "Conseguiste 97 pontos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0d9a76717e5330",
+     "text": "Sim! A bola está debaixo da mesa.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -16263,6 +18821,13 @@
      ]
     },
     {
+     "key": "0dbc8d75c900bb",
+     "text": "Sim! O ursinho está dentro do cesto.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0dc0c059f279bc",
      "text": "Sim! A banana não é um brinquedo.",
      "games": [
@@ -16337,6 +18902,13 @@
      "text": "O leão faz grrr. Tenta de novo!",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "0df7e99c792655",
+     "text": "Aqui, o ursinho está debaixo da mesa. Tenta outra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -16466,6 +19038,13 @@
      ]
     },
     {
+     "key": "0e440bc4be259b",
+     "text": "Aqui, o cão está em cima da cama. Tenta outra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0e45a5212c2bcf",
      "text": "Conseguiste 98 pontos!",
      "games": [
@@ -16484,6 +19063,13 @@
      "text": "Arrumar os brinquedos! Muito bem!",
      "games": [
       "chores"
+     ]
+    },
+    {
+     "key": "0e4ef2389e5bd2",
+     "text": "Sim! A bola está dentro do cesto.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -16562,6 +19148,13 @@
      "games": [
       "drawNumbers",
       "numbers"
+     ]
+    },
+    {
+     "key": "0e8a58f3516503",
+     "text": "Sim! O ursinho está à frente do cesto.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -16775,10 +19368,24 @@
      ]
     },
     {
+     "key": "0f7d0dee42f26c",
+     "text": "Aqui, o gato está à frente do cesto. Tenta outra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0f81bd10a00d76",
      "text": "Conseguiste 12 pontos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0f83619311bfc3",
+     "text": "Encontra o cão à frente do cesto.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -16800,6 +19407,20 @@
      "text": "Qual é: Fazer a cama?",
      "games": [
       "chores"
+     ]
+    },
+    {
+     "key": "0fad67ea4e6b3e",
+     "text": "Encontra o ursinho ao lado da cama.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "0fb3feab42a2ee",
+     "text": "Encontra o cão ao lado da mesa.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -16831,6 +19452,20 @@
      ]
     },
     {
+     "key": "0fd8125275aca0",
+     "text": "Encontra o ursinho em cima da mesa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "0fe54da8bd4505",
+     "text": "Sim! A bola está debaixo da cama.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0ff6423a5f5689",
      "text": "e um panda: são diferentes.",
      "games": [
@@ -16852,10 +19487,31 @@
      ]
     },
     {
+     "key": "100a50cf330254",
+     "text": "Sim! A bola está ao lado da mesa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1013f499c21748",
      "text": "vinte e quatro",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1017f4f0cbb03e",
+     "text": "Encontra a bola em cima da caixa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "102210b9c33bb8",
+     "text": "Aqui, o ursinho está ao lado do cesto. Tenta outra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -16950,6 +19606,13 @@
      ]
     },
     {
+     "key": "108c866e7b18ea",
+     "text": "Encontra o ursinho ao lado da caixa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "108f0617fa6111",
      "text": "Que animal é?",
      "games": [
@@ -17003,6 +19666,13 @@
      "text": "Sim! O cão faz ão ão!",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "10a9c0e1033b81",
+     "text": "Aqui, o gato está ao lado do cesto. Tenta outra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -17090,6 +19760,13 @@
      ]
     },
     {
+     "key": "111bf01ac20837",
+     "text": "Sim! O gato está debaixo da mesa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1148c1a90d5ca8",
      "text": "Esse é verde. Tenta de novo!",
      "games": [
@@ -17108,6 +19785,13 @@
      "text": "Esse é o zê.",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "11521123ee34a7",
+     "text": "Sim! A bola está à frente do cesto.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -17168,6 +19852,13 @@
      ]
     },
     {
+     "key": "118c28bb672578",
+     "text": "Encontra o cão à frente da caixa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "118e06f51558df",
      "text": "trinta e seis",
      "games": [
@@ -17179,6 +19870,13 @@
      "text": "Sim! O avião não é um animal.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "11a2e002cc139c",
+     "text": "Aqui, o ursinho está dentro do cesto. Tenta outra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -17196,10 +19894,31 @@
      ]
     },
     {
+     "key": "11c3fc37b6398b",
+     "text": "Aqui, o ursinho está em cima da mesa. Tenta outra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "11c967e97ea9a5",
      "text": "Desenha o número um",
      "games": [
       "drawNumbers"
+     ]
+    },
+    {
+     "key": "11d0a6d257a1d2",
+     "text": "Encontra o ursinho ao lado da mesa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "11eb0cb31fcaf9",
+     "text": "Aqui, o gato está atrás da caixa. Tenta outra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -17245,6 +19964,13 @@
      ]
     },
     {
+     "key": "121734bdb9196c",
+     "text": "Encontra o gato em cima da caixa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "12197014a98cd3",
      "text": "sessenta",
      "games": [
@@ -17256,6 +19982,13 @@
      "text": "Quem faz cocorocó?",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "1226d8ab9a4496",
+     "text": "Encontra o gato à frente do cesto.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -17285,6 +20018,13 @@
      "games": [
       "drawNumbers",
       "numbers"
+     ]
+    },
+    {
+     "key": "123c90fad4d3a8",
+     "text": "Sim! O cão está debaixo da cama.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -17331,6 +20071,13 @@
      ]
     },
     {
+     "key": "1264963910c963",
+     "text": "Sim! O gato está debaixo da cama.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "12656f52be7618",
      "text": "U de uniforme",
      "games": [
@@ -17342,6 +20089,13 @@
      "text": "Conseguiste 50 pontos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1267c1f80aa497",
+     "text": "Encontra a bola ao lado da caixa.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -17366,10 +20120,24 @@
      ]
     },
     {
+     "key": "127b1449295799",
+     "text": "Aqui, o gato está debaixo da cama. Tenta outra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "127b9c2728aebe",
      "text": "Qual não é do grupo?",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "1283f7ccd1adbd",
+     "text": "Encontra o gato ao lado da caixa.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -17415,6 +20183,13 @@
      ]
     },
     {
+     "key": "12e621453465e5",
+     "text": "Aqui, a bola está ao lado do cesto. Tenta outra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "12e84ed25db304",
      "text": "e uma rosa.",
      "games": [
@@ -17450,10 +20225,24 @@
      ]
     },
     {
+     "key": "130c963af2530c",
+     "text": "Encontra o gato atrás da caixa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "13116ba06a0d78",
      "text": "Conseguiste 56 pontos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "131b36b8e90576",
+     "text": "Sim! O cão está ao lado do cesto.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -17517,6 +20306,20 @@
      "text": "Esse é o bê.",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "135011f574af2a",
+     "text": "Encontra o cão em cima da caixa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "1353a9f336bc0d",
+     "text": "Sim! O gato está em cima da cama.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -17668,6 +20471,13 @@
      ]
     },
     {
+     "key": "140bb63087ff96",
+     "text": "Sim! O cão está ao lado da caixa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1425dc4e9b265f",
      "text": "noventa",
      "games": [
@@ -17686,6 +20496,13 @@
      "text": "Com que letra começa escada?",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "14470ef76ede9c",
+     "text": "Encontra o ursinho ao lado do cesto.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -17808,6 +20625,13 @@
      ]
     },
     {
+     "key": "14c21a0460272c",
+     "text": "Aqui, o gato está em cima da cama. Tenta outra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "14c31e04828413",
      "text": "Boa! É o pincel. Pintamos com ele.",
      "games": [
@@ -17836,6 +20660,13 @@
      ]
     },
     {
+     "key": "14da7bfbbd9cdd",
+     "text": "Encontra o cão atrás da caixa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "14e3b912a84ee3",
      "text": "Conseguiste 64 pontos!",
      "games": [
@@ -17854,6 +20685,13 @@
      "text": "Um tigre",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "14f63d47359695",
+     "text": "Aqui, o gato está à frente da caixa. Tenta outra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -17962,6 +20800,13 @@
      ]
     },
     {
+     "key": "1563b6143029b8",
+     "text": "Encontra o ursinho à frente da caixa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1567faec67475e",
      "text": "e uma maçã vermelha.",
      "games": [
@@ -17983,10 +20828,24 @@
      ]
     },
     {
+     "key": "157625424ce9cc",
+     "text": "Aqui, o cão está atrás da caixa. Tenta outra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1576a9e9f5c507",
      "text": "Conseguiste 92 pontos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1587b13897dc31",
+     "text": "Aqui, a bola está ao lado da caixa. Tenta outra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -18004,10 +20863,24 @@
      ]
     },
     {
+     "key": "159de0565262b7",
+     "text": "Aqui, o ursinho está à frente da caixa. Tenta outra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "15a0697710adb9",
      "text": "oitenta e um",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "15a2dbccf4733f",
+     "text": "Sim! O gato está ao lado da mesa.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -18032,6 +20905,13 @@
      ]
     },
     {
+     "key": "15c390b0245a14",
+     "text": "Encontra o gato debaixo da mesa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "15c3940efdc8d2",
      "text": "Desenha o número oito",
      "games": [
@@ -18053,10 +20933,24 @@
      ]
     },
     {
+     "key": "15d539703c6a7d",
+     "text": "Aqui, o ursinho está atrás da caixa. Tenta outra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "15e0ccd5db7c81",
      "text": "Conseguiste 7 pontos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "15e34fd1fc118c",
+     "text": "Aqui, o gato está debaixo da mesa. Tenta outra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -18071,6 +20965,13 @@
      "text": "Triângulo!",
      "games": [
       "shapeSorter"
+     ]
+    },
+    {
+     "key": "15ee5b18869409",
+     "text": "Aqui, a bola está em cima da caixa. Tenta outra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -18123,6 +21024,13 @@
      ]
     },
     {
+     "key": "16205bf8e727a9",
+     "text": "Aqui, o cão está em cima da mesa. Tenta outra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1630c60618c560",
      "text": "cinco mil",
      "games": [
@@ -18141,6 +21049,13 @@
      "text": "Um táxi",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "16349cdd939b21",
+     "text": "Encontra o cão ao lado do cesto.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -18214,10 +21129,24 @@
      ]
     },
     {
+     "key": "169b0454eea333",
+     "text": "Aqui, o ursinho está em cima da caixa. Tenta outra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "16a21ae56f2c57",
      "text": "seis mil e",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "16a63b5cc63586",
+     "text": "Aqui, a bola está ao lado da mesa. Tenta outra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -18226,6 +21155,20 @@
      "games": [
       "numbers",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "16b7ca136eae13",
+     "text": "Encontra a bola atrás da caixa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "16bb93e973d4bd",
+     "text": "Aqui, o cão está ao lado do cesto. Tenta outra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -18240,6 +21183,20 @@
      "text": "vinte e três",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "16c17179bec869",
+     "text": "Encontra a bola ao lado da cama.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "16ca15ccfde821",
+     "text": "Encontra o ursinho à frente do cesto.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -18356,6 +21313,13 @@
      ]
     },
     {
+     "key": "173a81fc6a537e",
+     "text": "Encontra o ursinho em cima da caixa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "173ae58d5b8102",
      "text": "Conseguiste 58 pontos!",
      "games": [
@@ -18370,10 +21334,31 @@
      ]
     },
     {
+     "key": "17435bd68cf1cc",
+     "text": "Aqui, o ursinho está ao lado da caixa. Tenta outra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "17463bdf5c9d61",
      "text": "Conseguiste 21 pontos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "174ea768db5034",
+     "text": "Aqui, o ursinho está ao lado da cama. Tenta outra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "175c90f73b85e0",
+     "text": "Aqui, o ursinho está ao lado da mesa. Tenta outra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -18454,10 +21439,24 @@
      ]
     },
     {
+     "key": "1781e1bf7f76a0",
+     "text": "Sim! O ursinho está atrás da caixa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "17825faedee0af",
      "text": "setenta e um",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "17884c83743226",
+     "text": "Encontra a bola em cima da cama.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -18575,6 +21574,13 @@
      ]
     },
     {
+     "key": "1808ec491ffe90",
+     "text": "Sim! O cão está ao lado da cama.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1809ac87a12b55",
      "text": "seiscentos",
      "games": [
@@ -18621,6 +21627,13 @@
      "text": "vinte e dois",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "187088a369e7b7",
+     "text": "Sim! A bola está ao lado da cama.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -18715,6 +21728,20 @@
      ]
     },
     {
+     "key": "18e0064e6dc1fb",
+     "text": "Sim! A bola está ao lado da caixa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "18e138aca78676",
+     "text": "Sim! O cão está atrás da caixa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "18e3190076c462",
      "text": "Com que letra começa unicórnio?",
      "games": [
@@ -18771,6 +21798,13 @@
      ]
     },
     {
+     "key": "19344af8bbad4b",
+     "text": "Sim! O ursinho está ao lado da cama.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "19350b10fecf04",
      "text": "Sim! A pera não é um brinquedo.",
      "games": [
@@ -18792,10 +21826,24 @@
      ]
     },
     {
+     "key": "1954eaf0bf52e9",
+     "text": "Encontra o gato ao lado do cesto.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "196634d5542ccf",
      "text": "O vestido é roupa. Tenta outra vez!",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "19690645f65a58",
+     "text": "Encontra a bola ao lado da mesa.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -18932,6 +21980,20 @@
      ]
     },
     {
+     "key": "19eb01e799e342",
+     "text": "Sim! A bola está em cima da caixa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "19f25dff50908d",
+     "text": "Aqui, o cão está debaixo da cama. Tenta outra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "19f7633d2a272d",
      "text": "Conseguiste 77 pontos!",
      "games": [
@@ -18967,6 +22029,13 @@
      ]
     },
     {
+     "key": "1a1315b57cf7dc",
+     "text": "Aqui, o cão está à frente do cesto. Tenta outra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1a2c0ca5b1c94f",
      "text": "Sim! O balão não é um veículo.",
      "games": [
@@ -18992,6 +22061,13 @@
      "text": "Conseguiste 91 pontos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1a380594da4720",
+     "text": "Encontra o cão em cima da cama.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -19045,6 +22121,20 @@
      ]
     },
     {
+     "key": "1a831aefd7321c",
+     "text": "Aqui, o gato está em cima da mesa. Tenta outra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "1a854829d280a8",
+     "text": "Sim! O gato está dentro do cesto.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1a9447c0f9b184",
      "text": "Sim, é laranja, como a cenoura!",
      "games": [
@@ -19056,6 +22146,13 @@
      "text": "Sim! O puzzle não é um veículo.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "1aaea886c73f89",
+     "text": "Sim! O gato está ao lado da caixa.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -19087,6 +22184,13 @@
      ]
     },
     {
+     "key": "1ab6ebdf8d4bb3",
+     "text": "Encontra o cão em cima da mesa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1abbe76353e36a",
      "text": "Sim! O comboio não é roupa.",
      "games": [
@@ -19105,6 +22209,13 @@
      "text": "Com que letra começa abelha?",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "1b06e5da8781cf",
+     "text": "Sim! O ursinho está em cima da caixa.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -19158,6 +22269,13 @@
      ]
     },
     {
+     "key": "1b40b58abc0ac7",
+     "text": "Aqui, o cão está ao lado da caixa. Tenta outra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1b430e359f00f4",
      "text": "Sim! O carro não é roupa.",
      "games": [
@@ -19207,6 +22325,13 @@
      ]
     },
     {
+     "key": "1b6890854bbb62",
+     "text": "Sim! O cão está ao lado da mesa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1b6ca594e11b4c",
      "text": "pentágono",
      "games": [
@@ -19218,6 +22343,13 @@
      "text": "Desenha o número dois",
      "games": [
       "drawNumbers"
+     ]
+    },
+    {
+     "key": "1b6ef7d1358959",
+     "text": "Encontra o cão debaixo da cama.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -19267,6 +22399,13 @@
      "text": "noventa e quatro",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1ba038af7aca43",
+     "text": "Encontra o cão debaixo da mesa.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -19333,6 +22472,13 @@
      ]
     },
     {
+     "key": "1bd8d59044c6a2",
+     "text": "Encontra o gato em cima da mesa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1bdd8175ebe756",
      "text": "Boa! É o ábaco. Contamos com ele.",
      "games": [
@@ -19375,10 +22521,24 @@
      ]
     },
     {
+     "key": "1c1b296527b06a",
+     "text": "Aqui, a bola está à frente do cesto. Tenta outra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1c20f8a60cbf02",
      "text": "vinte e sete",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1c232b3083bc65",
+     "text": "Sim! O gato está à frente do cesto.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -19480,6 +22640,13 @@
      ]
     },
     {
+     "key": "1ca4ac2e91e2fc",
+     "text": "Sim! O gato está em cima da mesa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1cb3c2a84c2a74",
      "text": "Sim! O comboio não é um animal.",
      "games": [
@@ -19550,6 +22717,13 @@
      ]
     },
     {
+     "key": "1d04ef09f8e0c9",
+     "text": "Sim! A bola está à frente da caixa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1d12e4aa1ca6ed",
      "text": "Sim! A t-shirt não é uma fruta.",
      "games": [
@@ -19589,6 +22763,13 @@
      "text": "Hexágono",
      "games": [
       "shapeSorter"
+     ]
+    },
+    {
+     "key": "1d402bb2976a6d",
+     "text": "Sim! O cão está em cima da mesa.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -19648,6 +22829,20 @@
      ]
     },
     {
+     "key": "1d90c73f913bf8",
+     "text": "Aqui, o ursinho está debaixo da cama. Tenta outra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "1d94190f8eada4",
+     "text": "Encontra a bola em cima da mesa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1d9de918c729e5",
      "text": "Conseguiste 47 pontos!",
      "games": [
@@ -19666,6 +22861,13 @@
      "text": "Boa! É o autocarro da escola. Leva-nos à escola.",
      "games": [
       "schoolThings"
+     ]
+    },
+    {
+     "key": "1db41fdeeaeb85",
+     "text": "Sim! O ursinho está debaixo da mesa.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -19704,6 +22906,27 @@
      ]
     },
     {
+     "key": "1deb13f0581a02",
+     "text": "Sim! O cão está em cima da caixa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "1deb5a7e6890db",
+     "text": "Aqui, o cão está dentro do cesto. Tenta outra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "1df485b2d6d897",
+     "text": "Aqui, o gato está ao lado da mesa. Tenta outra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1df76c044b88f2",
      "text": "Onde está o ene?",
      "games": [
@@ -19715,6 +22938,27 @@
      "text": "Isso é a campainha. Tenta outra vez!",
      "games": [
       "schoolThings"
+     ]
+    },
+    {
+     "key": "1e10fb1829ca38",
+     "text": "Sim! O ursinho está em cima da mesa.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "1e1939e80ac2e9",
+     "text": "Aqui, o cão está debaixo da mesa. Tenta outra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "1e1cdfbbee43ad",
+     "text": "Aqui, o gato está ao lado da caixa. Tenta outra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -19767,6 +23011,13 @@
      ]
     },
     {
+     "key": "1e7558c1a89e3e",
+     "text": "Aqui, o cão está ao lado da cama. Tenta outra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1e7968d9fba18e",
      "text": "Conseguiste 34 pontos!",
      "games": [
@@ -19792,6 +23043,13 @@
      "text": "e uma túlipa.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "1ea7c735d77cfb",
+     "text": "Aqui, o gato está ao lado da cama. Tenta outra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -19900,6 +23158,13 @@
      ]
     },
     {
+     "key": "1f670a88602b45",
+     "text": "Aqui, a bola está ao lado da cama. Tenta outra vez!",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1f6bf7e8dfbd91",
      "text": "Encontra algo vermelho!",
      "games": [
@@ -19933,6 +23198,13 @@
      "text": "Isso é o pincel. Tenta outra vez!",
      "games": [
       "schoolThings"
+     ]
+    },
+    {
+     "key": "1fa273d4540e4e",
+     "text": "Aqui, o ursinho está em cima da cama. Tenta outra vez!",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -20000,6 +23272,13 @@
      ]
     },
     {
+     "key": "1fd1daacaedd22",
+     "text": "Encontra a bola dentro do cesto.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1fd58f4631378a",
      "text": "Conseguiste 78 pontos!",
      "games": [
@@ -20037,7 +23316,7 @@
    ]
   },
   "fr": {
-   "count": 964,
+   "count": 1120,
    "phrases": [
     {
      "key": "00051b1d7aef33",
@@ -20058,6 +23337,13 @@
      "text": "zoo",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "001663497a4cc0",
+     "text": "Oui ! Le chien est devant le panier.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -20166,6 +23452,20 @@
      ]
     },
     {
+     "key": "006dcff1dcffc9",
+     "text": "Trouve le chien sur la boîte.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "007c86b80a9957",
+     "text": "Oui ! L'ourson est à côté de la table.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "00802b68acc25f",
      "text": "soixante et un",
      "games": [
@@ -20184,6 +23484,13 @@
      "text": "Où est la lettre u ?",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "0083b7fb449904",
+     "text": "Oui ! L'ourson est sous la table.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -20215,6 +23522,13 @@
      ]
     },
     {
+     "key": "00c0c0790fa645",
+     "text": "Oui ! L'ourson est devant le panier.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "00cb706dc01375",
      "text": "Trouve le livre !",
      "games": [
@@ -20240,6 +23554,13 @@
      "text": "Où est emme ?",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "00e7fadab222f6",
+     "text": "Oui ! Le chien est derrière la boîte.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -20292,6 +23613,20 @@
      ]
     },
     {
+     "key": "0122af70ebfc86",
+     "text": "Ici, le chat est à côté du panier. Essaie encore !",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "0123f2c7d9bc97",
+     "text": "Oui ! Le ballon est sous le lit.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0125f2d5d921d2",
      "text": "Tu as gagné 94 points !",
      "games": [
@@ -20334,6 +23669,13 @@
      ]
     },
     {
+     "key": "01740ce8b15bc2",
+     "text": "Ici, le chien est à côté du lit. Essaie encore !",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0178ab31fbf02a",
      "text": "sept cents",
      "games": [
@@ -20345,6 +23687,13 @@
      "text": "orange",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "018109537193fd",
+     "text": "Ici, le chat est derrière la boîte. Essaie encore !",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -20411,6 +23760,13 @@
      ]
     },
     {
+     "key": "01d552704f46d8",
+     "text": "Ici, le ballon est sur la boîte. Essaie encore !",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "01d5cbdc6014c9",
      "text": "Trouve le globe !",
      "games": [
@@ -20432,10 +23788,24 @@
      ]
     },
     {
+     "key": "01f59d47e221cd",
+     "text": "Trouve le ballon derrière la boîte.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "01f5e623dc1553",
      "text": "Arroser les plantes ! Bravo !",
      "games": [
       "chores"
+     ]
+    },
+    {
+     "key": "01ff6bc40dc818",
+     "text": "Trouve le chat sur le lit.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -20502,6 +23872,13 @@
      ]
     },
     {
+     "key": "026a30bfa61534",
+     "text": "Ici, le chat est sous la table. Essaie encore !",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "02774cd24c2eef",
      "text": "Oui ! La chaussure, ce n'est pas un véhicule.",
      "games": [
@@ -20513,6 +23890,13 @@
      "text": "U comme univers",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "027f98eff6ba7c",
+     "text": "Ici, le chien est devant le panier. Essaie encore !",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -20558,6 +23942,13 @@
      ]
     },
     {
+     "key": "02e18fd4fc6c7b",
+     "text": "Trouve le chat à côté de la boîte.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "02e7457d08dd33",
      "text": "Trouve les 6 différences !",
      "games": [
@@ -20576,6 +23967,13 @@
      "text": "Le robot, c'est un jouet. Essaie encore !",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "02f146d2187863",
+     "text": "Trouve le chien à côté du lit.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -20614,6 +24012,13 @@
      ]
     },
     {
+     "key": "0338f35c464d06",
+     "text": "Trouve le chien à côté de la table.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "033e956a043476",
      "text": "Touche les mouches ! Mais ne touche pas les coccinelles !",
      "games": [
@@ -20625,6 +24030,13 @@
      "text": "soixante-douze",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "035d0bd5743871",
+     "text": "Trouve le chat à côté du panier.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -20670,6 +24082,13 @@
      ]
     },
     {
+     "key": "038410bf236fd5",
+     "text": "Trouve le ballon devant la boîte.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0389ca57f9a313",
      "text": "Oui, c'est rose, comme la fleur !",
      "games": [
@@ -20688,6 +24107,13 @@
      "text": "Oui, c'est noir, comme le chapeau haut-de-forme !",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "039a645909bfed",
+     "text": "Ici, le chat est devant la boîte. Essaie encore !",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -20747,6 +24173,13 @@
      ]
     },
     {
+     "key": "03cf706ed5ba4d",
+     "text": "Oui ! Le ballon est derrière la boîte.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "03d2c02f0149f8",
      "text": "quatre-vingt-dix-neuf",
      "games": [
@@ -20786,6 +24219,13 @@
      "text": "et des cerises.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "03f782a2e981a3",
+     "text": "Trouve le ballon sous la table.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -20943,6 +24383,13 @@
      ]
     },
     {
+     "key": "046dbd0b72a857",
+     "text": "Oui ! L'ourson est sur le lit.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0470983ed45141",
      "text": "soixante-quinze",
      "games": [
@@ -20986,6 +24433,13 @@
      ]
     },
     {
+     "key": "04810d8d046bce",
+     "text": "Oui ! L'ourson est sur la table.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "048b751aa9faaf",
      "text": "Quel est cet animal ?",
      "games": [
@@ -20997,6 +24451,13 @@
      "text": "Mettre la table ! Bravo !",
      "games": [
       "chores"
+     ]
+    },
+    {
+     "key": "0494ffc5b73062",
+     "text": "Trouve l'ourson devant la boîte.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -21056,6 +24517,13 @@
      ]
     },
     {
+     "key": "04d41f87813c24",
+     "text": "Trouve le ballon devant le panier.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "04d8bc065d9250",
      "text": "soixante-dix-sept",
      "games": [
@@ -21074,6 +24542,13 @@
      "text": "Oui ! Le chien, ce n'est pas un fruit.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "04eae3052ec7cf",
+     "text": "Oui ! Le ballon est sur le lit.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -21196,6 +24671,13 @@
      ]
     },
     {
+     "key": "057cdc413592c5",
+     "text": "Ici, l'ourson est à côté de la table. Essaie encore !",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "057cecccd37527",
      "text": "et une souris : ce n'est pas pareil.",
      "games": [
@@ -21238,6 +24720,13 @@
      ]
     },
     {
+     "key": "059b8aef947ddf",
+     "text": "Ici, l'ourson est devant la boîte. Essaie encore !",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "059d4d39db1236",
      "text": "Oui, c'est noir, comme le chat !",
      "games": [
@@ -21249,6 +24738,20 @@
      "text": "Oui ! Le chat, ce n'est pas un vêtement.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "05a708190b3f48",
+     "text": "Oui ! Le chat est sur la boîte.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "05a8c4bab9faa9",
+     "text": "Trouve le ballon à côté de la table.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -21336,6 +24839,13 @@
      ]
     },
     {
+     "key": "0625d3439d1616",
+     "text": "Ici, le ballon est sous le lit. Essaie encore !",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "062ca3d16671b2",
      "text": "Le cochon fait groin groin. Essaie encore !",
      "games": [
@@ -21347,6 +24857,13 @@
      "text": "Oui ! La casquette, ce n'est pas un fruit.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "0633cfc7a31a55",
+     "text": "Ici, le chat est devant le panier. Essaie encore !",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -21403,6 +24920,13 @@
      "text": "Tu as gagné 84 points !",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0697d27fb82e16",
+     "text": "Ici, le ballon est à côté du lit. Essaie encore !",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -21476,6 +25000,13 @@
      ]
     },
     {
+     "key": "06f2e5eb16a7f5",
+     "text": "Oui ! L'ourson est sur la boîte.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "06fa15e5d66324",
      "text": "Quelle est cette forme ?",
      "games": [
@@ -21539,6 +25070,13 @@
      ]
     },
     {
+     "key": "0732c18b90b9a8",
+     "text": "Ici, l'ourson est devant le panier. Essaie encore !",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "073a39d5661409",
      "text": "Ça, c'est double vé.",
      "games": [
@@ -21564,6 +25102,13 @@
      "text": "Où est la lettre ache ?",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "0742618366ea6c",
+     "text": "Ici, le chat est à côté de la table. Essaie encore !",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -21637,6 +25182,27 @@
      ]
     },
     {
+     "key": "077dd11806ebcf",
+     "text": "Oui ! Le ballon est à côté de la boîte.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "078ab89c8c8aad",
+     "text": "Trouve le chien devant le panier.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "079143a3677a8c",
+     "text": "Oui ! L'ourson est devant la boîte.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "07963e1c287999",
      "text": "Trouve le crayon !",
      "games": [
@@ -21655,6 +25221,13 @@
      "text": "Oui ! A comme avion !",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "079d03790f8921",
+     "text": "Trouve l'ourson sous le lit.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -21700,6 +25273,13 @@
      ]
     },
     {
+     "key": "07c5a441949239",
+     "text": "Oui ! Le ballon est à côté de la table.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "07d596396b79f3",
      "text": "Oui ! Le lion fait grrr !",
      "games": [
@@ -21728,6 +25308,27 @@
      ]
     },
     {
+     "key": "080f4d4ae19935",
+     "text": "Ici, le chien est sous la table. Essaie encore !",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "081435bae221a4",
+     "text": "Trouve l'ourson à côté du lit.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "081a17f09d1239",
+     "text": "Ici, l'ourson est derrière la boîte. Essaie encore !",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "081a2d27f143a7",
      "text": "quatre-vingt-quatorze",
      "games": [
@@ -21739,6 +25340,13 @@
      "text": "cheval",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "082cdd0fc98ae1",
+     "text": "Ici, le chat est à côté de la boîte. Essaie encore !",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -21833,6 +25441,20 @@
      ]
     },
     {
+     "key": "0877ae04be6381",
+     "text": "Trouve l'ourson sous la table.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "087c7030811a4b",
+     "text": "Trouve le chat sur la boîte.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "08840aea123c41",
      "text": "Oui ! Le vélo, ce n'est pas un fruit.",
      "games": [
@@ -21858,6 +25480,20 @@
      "text": "Tu as gagné 91 points !",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "08936661d9c1f1",
+     "text": "Ici, le chat est sous le lit. Essaie encore !",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "089df9e781cb64",
+     "text": "Ici, le chien est sur la table. Essaie encore !",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -21901,6 +25537,13 @@
      "text": "Oui ! Le ballon, ce n'est pas un animal.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "08ca8454fdbe9f",
+     "text": "Oui ! Le chat est sous le lit.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -21954,6 +25597,13 @@
      ]
     },
     {
+     "key": "090636dc468fc2",
+     "text": "Oui ! L'ourson est à côté du lit.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0909f88fe81e54",
      "text": "Dessine le chiffre un",
      "games": [
@@ -22000,6 +25650,13 @@
      "text": "et une rose.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "095b1537f555a6",
+     "text": "Trouve le chat à côté du lit.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -22136,6 +25793,13 @@
      ]
     },
     {
+     "key": "0a29c86dcaadcc",
+     "text": "Ici, le ballon est sur le lit. Essaie encore !",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0a34ba45a7e51e",
      "text": "Tu as gagné 88 points !",
      "games": [
@@ -22154,6 +25818,13 @@
      "text": "Oui ! Vé comme vache !",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "0a51bbd2f9dfa0",
+     "text": "Trouve le ballon à côté du panier.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -22249,6 +25920,13 @@
      ]
     },
     {
+     "key": "0adbdc10e256d4",
+     "text": "Ici, l'ourson est sur le lit. Essaie encore !",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0adc6971ae7942",
      "text": "trois cents",
      "games": [
@@ -22277,6 +25955,13 @@
      ]
     },
     {
+     "key": "0af6ecaa01236f",
+     "text": "Ici, le chien est sous le lit. Essaie encore !",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0afe3a0ca9f156",
      "text": "Un chat",
      "games": [
@@ -22295,6 +25980,13 @@
      "text": "Le chien fait ouaf ouaf. Essaie encore !",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "0b17566ab90c25",
+     "text": "Trouve le chien devant la boîte.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -22368,6 +26060,13 @@
      ]
     },
     {
+     "key": "0b4498656c5046",
+     "text": "Trouve le chat sous la table.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0b48a58b9b06a0",
      "text": "Oui ! Le chat, ce n'est pas un jouet.",
      "games": [
@@ -22403,6 +26102,13 @@
      ]
     },
     {
+     "key": "0b5d894aa61e10",
+     "text": "Ici, le chien est sur le lit. Essaie encore !",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0b5e74dd4046e1",
      "text": "Oui ! Le robot, ce n'est pas un véhicule.",
      "games": [
@@ -22414,6 +26120,13 @@
      "text": "et une pomme rouge.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "0b62d10de7b1b4",
+     "text": "Oui ! Le chat est devant le panier.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -22551,6 +26264,13 @@
      ]
     },
     {
+     "key": "0c05f58a86ae32",
+     "text": "Trouve le chien à côté de la boîte.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0c0b33b9a63d4a",
      "text": "Tu as gagné 44 points !",
      "games": [
@@ -22593,6 +26313,13 @@
      ]
     },
     {
+     "key": "0c2ac4e6891414",
+     "text": "Oui ! Le ballon est sur la table.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0c37c238f5a870",
      "text": "Par quelle lettre commence étoile ?",
      "games": [
@@ -22621,6 +26348,13 @@
       "numbers",
       "shapeSorter",
       "vowels"
+     ]
+    },
+    {
+     "key": "0c4f1d44180003",
+     "text": "Oui ! L'ourson est dans le panier.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -22656,6 +26390,20 @@
      "text": "Oui, c'est bleu, comme la baleine !",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "0c841902ec21ce",
+     "text": "Trouve le chat dans le panier.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "0c8c803ac74827",
+     "text": "Trouve le chien sous le lit.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -22715,6 +26463,13 @@
      ]
     },
     {
+     "key": "0ceed3c24f79f2",
+     "text": "Trouve l'ourson sur la table.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0cef4092f1ea3b",
      "text": "huit cent",
      "games": [
@@ -22726,6 +26481,13 @@
      "text": "Une tulipe",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "0cf56ab9aa811c",
+     "text": "Trouve le ballon à côté de la boîte.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -22806,10 +26568,24 @@
      ]
     },
     {
+     "key": "0d341c53f8651a",
+     "text": "Ici, le ballon est derrière la boîte. Essaie encore !",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0d43c02e41636a",
      "text": "Par quelle lettre commence univers ?",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "0d441684bf628b",
+     "text": "Oui ! Le ballon est sur la boîte.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -22869,6 +26645,13 @@
      ]
     },
     {
+     "key": "0da3d766978b16",
+     "text": "Oui ! Le ballon est à côté du panier.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0db0583df80f31",
      "text": "Oui ! Le vélo, ce n'est pas un animal.",
      "games": [
@@ -22883,10 +26666,24 @@
      ]
     },
     {
+     "key": "0dbb65bf91befa",
+     "text": "Oui ! Le chat est à côté de la table.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0dbbc63ffcebbd",
      "text": "Oups ! Laisse la coccinelle tranquille !",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0dc65f8d61cbe9",
+     "text": "Ici, le ballon est sur la table. Essaie encore !",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -22922,6 +26719,13 @@
      "text": "Tu as gagné 49 points !",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0e05bc1e038bf0",
+     "text": "Ici, le chat est à côté du lit. Essaie encore !",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -22967,10 +26771,24 @@
      ]
     },
     {
+     "key": "0e11990d699ec3",
+     "text": "Oui ! Le chat est sur le lit.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0e11aec1846a11",
      "text": "Trouve quelque chose de blanc !",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "0e164fe0d26b5b",
+     "text": "Oui ! L'ourson est derrière la boîte.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -23006,6 +26824,20 @@
      "text": "Par quelle lettre commence usine ?",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "0e2fb542a9b835",
+     "text": "Oui ! Le chat est à côté du panier.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "0e3cdd1caafa89",
+     "text": "Oui ! Le chat est à côté de la boîte.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -23136,6 +26968,13 @@
      ]
     },
     {
+     "key": "0ec776c7df659b",
+     "text": "Trouve le chien à côté du panier.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0ecd745a7685a3",
      "text": "quatre-vingt-deux",
      "games": [
@@ -23150,10 +26989,24 @@
      ]
     },
     {
+     "key": "0ed1e0303ad1fc",
+     "text": "Trouve le chien derrière la boîte.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0ed3bd9e624902",
      "text": "Où est gé ?",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "0ed82c010c1b2d",
+     "text": "Oui ! L'ourson est à côté de la boîte.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -23234,6 +27087,13 @@
      ]
     },
     {
+     "key": "0f3f9ddf957cad",
+     "text": "Trouve le chat derrière la boîte.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0f457a793c9fd3",
      "text": "et une voiture.",
      "games": [
@@ -23252,6 +27112,13 @@
      "text": "Dessine la voyelle I",
      "games": [
       "drawNumbers"
+     ]
+    },
+    {
+     "key": "0f61c3057d7490",
+     "text": "Ici, le chien est sur la boîte. Essaie encore !",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -23305,6 +27172,13 @@
      ]
     },
     {
+     "key": "0f9348096f51d5",
+     "text": "Trouve le ballon dans le panier.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "0f9a06b39e8a21",
      "text": "Tu as gagné 45 points !",
      "games": [
@@ -23345,6 +27219,13 @@
      "games": [
       "drawNumbers",
       "numbers"
+     ]
+    },
+    {
+     "key": "0fe0728aaa2f59",
+     "text": "Trouve le chien sur la table.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -23394,6 +27275,13 @@
      "text": "Une souris",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "1046cacd856cd0",
+     "text": "Ici, le chat est sur le lit. Essaie encore !",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -23474,6 +27362,13 @@
      ]
     },
     {
+     "key": "10a4554abbeabc",
+     "text": "Ici, le chien est à côté du panier. Essaie encore !",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "10ada5d16ffb16",
      "text": "trente-sept",
      "games": [
@@ -23485,6 +27380,13 @@
      "text": "et un hamster.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "10ca8105d34861",
+     "text": "Trouve le chien dans le panier.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -23520,6 +27422,13 @@
      "text": "Oui ! Le cochon, ce n'est pas un vêtement.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "10f1e1597ca873",
+     "text": "Oui ! L'ourson est sous le lit.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -23819,10 +27728,24 @@
      ]
     },
     {
+     "key": "11d994152b93ff",
+     "text": "Ici, le ballon est à côté du panier. Essaie encore !",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "11ec9207d74045",
      "text": "soixante-dix-huit",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "11f06f6fa6c891",
+     "text": "Oui ! Le chat est sous la table.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -23868,6 +27791,13 @@
      ]
     },
     {
+     "key": "1218d96464f7ce",
+     "text": "Oui ! Le chien est sur le lit.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "12190de212c269",
      "text": "Oui ! Ixe comme xylophone !",
      "games": [
@@ -23893,6 +27823,13 @@
      "text": "et un citron : ce n'est pas pareil.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "1227de582764e8",
+     "text": "Ici, le ballon est dans le panier. Essaie encore !",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -23939,10 +27876,24 @@
      ]
     },
     {
+     "key": "124e3f0918e254",
+     "text": "Trouve le ballon sur le lit.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1258c73c01853d",
      "text": "Ça, c'est le livre. Essaie encore !",
      "games": [
       "schoolThings"
+     ]
+    },
+    {
+     "key": "125ecceb8fb92b",
+     "text": "Oui ! Le ballon est devant le panier.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -23953,10 +27904,24 @@
      ]
     },
     {
+     "key": "1270cc593c426b",
+     "text": "Oui ! Le chien est sous la table.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "127af5edfcf9b8",
      "text": "et une poule : c'est pareil.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "127bf6d2315c62",
+     "text": "Ici, le ballon est devant la boîte. Essaie encore !",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -24072,6 +28037,7 @@
       "colors",
       "numbers",
       "oddOneOut",
+      "positions",
       "sameDifferent",
       "schoolThings",
       "spotTheDifference",
@@ -24147,6 +28113,13 @@
      "text": "Où est esse ?",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "1337023b608b17",
+     "text": "Ici, l'ourson est sous la table. Essaie encore !",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -24234,6 +28207,13 @@
      ]
     },
     {
+     "key": "13920d1af03f0e",
+     "text": "Trouve l'ourson derrière la boîte.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "13a1f4a6eeaa0e",
      "text": "quatre-vingt-sept",
      "games": [
@@ -24245,6 +28225,13 @@
      "text": "Oui ! Le train, ce n'est pas un jouet.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "13b97e372f9df4",
+     "text": "Ici, le chat est dans le panier. Essaie encore !",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -24273,6 +28260,13 @@
      "text": "cent",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "13db2535eb2ad7",
+     "text": "Ici, l'ourson est dans le panier. Essaie encore !",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -24489,6 +28483,13 @@
      ]
     },
     {
+     "key": "14be744239a4d2",
+     "text": "Ici, le chien est dans le panier. Essaie encore !",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "14c2f29ae8c482",
      "text": "Ça, c'est le globe. Essaie encore !",
      "games": [
@@ -24500,6 +28501,13 @@
      "text": "Trouve quelque chose de orange !",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "14cf45bc504268",
+     "text": "Ici, le chien est devant la boîte. Essaie encore !",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -24636,6 +28644,20 @@
      ]
     },
     {
+     "key": "158fe78ed0ca4b",
+     "text": "Ici, le ballon est à côté de la boîte. Essaie encore !",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "15907f1913ccdf",
+     "text": "Trouve le chat devant la boîte.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1593a016cf26f0",
      "text": "Tu as gagné 16 points !",
      "games": [
@@ -24685,6 +28707,13 @@
      ]
     },
     {
+     "key": "15bc7aba204826",
+     "text": "Trouve l'ourson sur le lit.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "15e06ad244e100",
      "text": "Tu as gagné 20 points !",
      "games": [
@@ -24717,6 +28746,20 @@
      "text": "Par quelle lettre commence image ?",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "15f6f25172392b",
+     "text": "Ici, le ballon est devant le panier. Essaie encore !",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "15f8a25768187f",
+     "text": "Oui ! Le chat est à côté du lit.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -24768,6 +28811,13 @@
      "games": [
       "polarGangsters",
       "ticTacToe"
+     ]
+    },
+    {
+     "key": "162c233f73dc07",
+     "text": "Ici, l'ourson est à côté de la boîte. Essaie encore !",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -24891,6 +28941,13 @@
      ]
     },
     {
+     "key": "1695079b490139",
+     "text": "Ici, le chat est sur la boîte. Essaie encore !",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "169bc1e7c8ced3",
      "text": "et un ours : c'est pareil.",
      "games": [
@@ -24902,6 +28959,13 @@
      "text": "Oui, c'est marron, comme le chocolat !",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "169e07a625ad82",
+     "text": "Oui ! Le chat est sur la table.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -24961,6 +29025,20 @@
      ]
     },
     {
+     "key": "16dd1e14cc93af",
+     "text": "Oui ! Le ballon est sous la table.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "16ff85bba9d260",
+     "text": "Trouve l'ourson à côté de la table.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1705a9c942c3bb",
      "text": "Le chat fait miaou. Essaie encore !",
      "games": [
@@ -25015,6 +29093,13 @@
      "text": "Qui fait groin groin ?",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "173d56417d9637",
+     "text": "Ici, l'ourson est à côté du panier. Essaie encore !",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -25103,10 +29188,24 @@
      ]
     },
     {
+     "key": "179428b6d1a769",
+     "text": "Ici, le ballon est sous la table. Essaie encore !",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "17a0d199068e4b",
      "text": "Le cerf-volant, c'est un jouet. Essaie encore !",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "17acac6cd18d98",
+     "text": "Ici, le chien est à côté de la boîte. Essaie encore !",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -25149,6 +29248,20 @@
      "text": "Par quelle lettre commence ananas ?",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "17f90d69d98fba",
+     "text": "Ici, l'ourson est sur la boîte. Essaie encore !",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "17fa6616b9c260",
+     "text": "Ici, le ballon est à côté de la table. Essaie encore !",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -25315,6 +29428,13 @@
      ]
     },
     {
+     "key": "188562574da172",
+     "text": "Ici, le chat est sur la table. Essaie encore !",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "188564c0fc8ad1",
      "text": "Oui, c'est bleu, comme la goutte d'eau !",
      "games": [
@@ -25378,6 +29498,13 @@
      ]
     },
     {
+     "key": "18d8ad460a7805",
+     "text": "Oui ! Le ballon est à côté du lit.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "18dc9b13ceb98c",
      "text": "avion",
      "games": [
@@ -25424,6 +29551,13 @@
      "text": "Qui fait meuh ?",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "19136d7195079e",
+     "text": "Oui ! Le chat est devant la boîte.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -25483,10 +29617,31 @@
      ]
     },
     {
+     "key": "195d7c93cb95b9",
+     "text": "Trouve l'ourson à côté du panier.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1960c9372c7b08",
      "text": "Tu as gagné 64 points !",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "196c13fd477763",
+     "text": "Trouve le chat à côté de la table.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "1972ca39a5ad66",
+     "text": "Trouve l'ourson à côté de la boîte.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -25560,6 +29715,20 @@
      ]
     },
     {
+     "key": "19c51c56f8fb2a",
+     "text": "Ici, le chien est derrière la boîte. Essaie encore !",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "19d0b278c2a92c",
+     "text": "Ici, l'ourson est sous le lit. Essaie encore !",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "19d4a57fbb2999",
      "text": "vert",
      "games": [
@@ -25571,6 +29740,13 @@
      "text": "Trouve quelque chose de rose !",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "19e9219d612ad8",
+     "text": "Trouve le chat devant le panier.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -25602,6 +29778,13 @@
      ]
     },
     {
+     "key": "1a1c2825d11d25",
+     "text": "Oui ! Le chat est dans le panier.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1a1c440f4ca90c",
      "text": "Le bateau, c'est un véhicule. Essaie encore !",
      "games": [
@@ -25627,6 +29810,13 @@
      "text": "Oui ! I grec comme yoyo !",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "1a3cff271c52d2",
+     "text": "Trouve l'ourson devant le panier.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -25693,6 +29883,13 @@
      ]
     },
     {
+     "key": "1a6f41b9fdc92d",
+     "text": "Oui ! Le chien est à côté du panier.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1a7012a9b0a684",
      "text": "lion",
      "games": [
@@ -25704,6 +29901,13 @@
      "text": "Le cochon, c'est un animal. Essaie encore !",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "1a8773821ea38a",
+     "text": "Oui ! Le chien est sur la boîte.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -25805,6 +30009,13 @@
      ]
     },
     {
+     "key": "1b1ac703b82c00",
+     "text": "Trouve l'ourson dans le panier.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1b26d4b27b1624",
      "text": "et un ballon de basket : ce n'est pas pareil.",
      "games": [
@@ -25851,6 +30062,13 @@
      "text": "douze",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1b47b04bef0942",
+     "text": "Oui ! Le chat est derrière la boîte.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -25968,6 +30186,13 @@
      ]
     },
     {
+     "key": "1bbaf58d426df1",
+     "text": "Trouve le ballon sous le lit.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1bc1fb7539ff25",
      "text": "Tu as gagné 83 points !",
      "games": [
@@ -25993,6 +30218,13 @@
      "text": "Qui fait cocorico ?",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "1bd3950d9b8637",
+     "text": "Oui ! Le chien est à côté de la boîte.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -26031,6 +30263,13 @@
      ]
     },
     {
+     "key": "1bfff5724af85f",
+     "text": "Oui ! Le chien est devant la boîte.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1c00fdae3ffc1e",
      "text": "et un ballon de foot : c'est pareil.",
      "games": [
@@ -26059,6 +30298,13 @@
      ]
     },
     {
+     "key": "1c20fa6a757bde",
+     "text": "Trouve l'ourson sur la boîte.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1c2898d63f1e76",
      "text": "Par quelle lettre commence olive ?",
      "games": [
@@ -26080,6 +30326,13 @@
      ]
     },
     {
+     "key": "1c4d56d9772a81",
+     "text": "Ici, l'ourson est à côté du lit. Essaie encore !",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1c5426ac2324b1",
      "text": "Oui ! Enne comme nez !",
      "games": [
@@ -26091,6 +30344,13 @@
      "text": "La grenouille fait croâ croâ. Essaie encore !",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "1c63a956427707",
+     "text": "Oui ! Le ballon est dans le panier.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -26119,6 +30379,13 @@
      "text": "Tu as gagné 34 points !",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1c8747d9218bbe",
+     "text": "Oui ! L'ourson est à côté du panier.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -26154,6 +30421,13 @@
      "text": "soixante-sept",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1cb00b4c17457a",
+     "text": "Trouve le ballon à côté du lit.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -26214,10 +30488,38 @@
      ]
     },
     {
+     "key": "1ccb7d5230f424",
+     "text": "Ici, l'ourson est sur la table. Essaie encore !",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "1ccdd8a43cd6a2",
+     "text": "Oui ! Le chien est à côté du lit.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "1ce56637cca15d",
+     "text": "Trouve le ballon sur la table.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1cf200ede3b58b",
      "text": "Oui ! L'orange, ce n'est pas un vêtement.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "1d21c51ba4e38b",
+     "text": "Trouve le chien sous la table.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -26263,10 +30565,31 @@
      ]
     },
     {
+     "key": "1d449f1148decf",
+     "text": "Trouve le chat sur la table.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1d5acc5b41c243",
      "text": "Oui ! La chaussure, ce n'est pas un animal.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "1d5c05d100fc42",
+     "text": "Oui ! Le chien est sous le lit.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "1d5f0a9892b2c2",
+     "text": "Ici, le chien est à côté de la table. Essaie encore !",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -26312,6 +30635,13 @@
      ]
     },
     {
+     "key": "1d9187796c683c",
+     "text": "Trouve le chat sous le lit.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1d963cd05d4307",
      "text": "Trouve les 4 différences !",
      "games": [
@@ -26323,6 +30653,13 @@
      "text": "I comme insecte",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "1da6e497f6b7fe",
+     "text": "Oui ! Le chien est à côté de la table.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -26470,6 +30807,13 @@
      "text": "soixante-treize",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1e48f1d328a1e3",
+     "text": "Oui ! Le ballon est devant la boîte.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -26634,6 +30978,13 @@
      ]
     },
     {
+     "key": "1f168b584e71b4",
+     "text": "Trouve le ballon sur la boîte.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
      "key": "1f2965f37848a3",
      "text": "et un tigre : ce n'est pas pareil.",
      "games": [
@@ -26673,6 +31024,20 @@
      "text": "camion de pompiers",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "1f4846e1bf430e",
+     "text": "Oui ! Le chien est dans le panier.",
+     "games": [
+      "positions"
+     ]
+    },
+    {
+     "key": "1f5cf855a169e1",
+     "text": "Trouve le chien sur le lit.",
+     "games": [
+      "positions"
      ]
     },
     {
@@ -26792,6 +31157,13 @@
      "text": "pomme",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "1fe86836d52705",
+     "text": "Oui ! Le chien est sur la table.",
+     "games": [
+      "positions"
      ]
     },
     {

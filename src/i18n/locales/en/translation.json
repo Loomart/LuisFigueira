@@ -359,6 +359,10 @@
         "title": "Odd One Out",
         "description": "One of the pictures doesn't belong. Can you find it?"
       },
+      "positions": {
+        "title": "Where Is It?",
+        "description": "On, under, next to, in front, behind or in. Can you find it?"
+      },
       "sameDifferent": {
         "title": "Same or Different?",
         "description": "Look at the two pictures. Are they the same or different?"
@@ -794,6 +798,45 @@
         "shoe": "the shoe",
         "cap": "the cap",
         "dress": "the dress"
+      }
+    },
+    "positions": {
+      "prompt": "Find {{item}} {{where}}.",
+      "correct": "Yes! {{Item}} is {{where}}.",
+      "tryAgain": "Here {{item}} is {{where}}. Try again!",
+      "wellDone": "Well done!",
+      "progress": "Question {{round}} of {{total}}",
+      "playAgain": "Play again",
+      "listen": "Listen again",
+      "sceneLabel": "{{item}} {{where}}",
+      "items": {
+        "ball": "the ball",
+        "cat": "the cat",
+        "teddy": "the teddy bear",
+        "dog": "the dog"
+      },
+      "where": {
+        "table": {
+          "on": "on the table",
+          "under": "under the table",
+          "next": "next to the table"
+        },
+        "bed": {
+          "on": "on the bed",
+          "under": "under the bed",
+          "next": "next to the bed"
+        },
+        "box": {
+          "on": "on the box",
+          "next": "next to the box",
+          "front": "in front of the box",
+          "behind": "behind the box"
+        },
+        "basket": {
+          "in": "in the basket",
+          "next": "next to the basket",
+          "front": "in front of the basket"
+        }
       }
     },
     "sameDifferent": {
@@ -1726,6 +1769,10 @@
           "rounds": "Rounds per game",
           "options": "Pictures per round",
           "groupCount": "Groups in play (fruits, animals, vehicles, toys, clothes)"
+        },
+        "positions": {
+          "rounds": "Rounds per game",
+          "options": "Scenes per round (the box allows 4; the other places, 3)"
         },
         "sameDifferent": {
           "rounds": "Rounds per game",
