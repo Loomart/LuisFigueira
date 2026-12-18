@@ -9,7 +9,11 @@ const supabaseConfigured = Boolean(supabaseUrl && supabaseAnonKey);
 let supabaseInstance;
 
 if (supabaseConfigured) {
-  supabaseInstance = createClient(supabaseUrl, supabaseAnonKey);
+  // PKCE: social and email-link sign-ins come back with a one-time ?code= that
+  // supabase-js swaps for a session (safer than tokens in the URL hash).
+  supabaseInstance = createClient(supabaseUrl, supabaseAnonKey, {
+    auth: { flowType: 'pkce' },
+  });
 } else {
   const makeStubQueryBuilder = () => {
     const builder = {
@@ -19,6 +23,8 @@ if (supabaseConfigured) {
       single: () => Promise.resolve({ data: null, error: { message: "Servicio no disponible" } }),
       order: () => Promise.resolve({ data: [], error: { message: "Servicio no disponible" } }),
       insert: () => Promise.reject(new Error("Servicio no disponible")),
+      delete: () => builder,
+      maybeSingle: () => Promise.resolve({ data: null, error: { message: "Servicio no disponible" } }),
     };
     return builder;
   };
@@ -34,8 +40,12 @@ if (supabaseConfigured) {
       signUp: () => Promise.reject(new Error("Servicio no disponible")),
       signInWithPassword: () => Promise.reject(new Error("Servicio no disponible")),
       signOut: () => Promise.resolve(),
+      signInWithOAuth: () => Promise.resolve({ data: null, error: { message: "Servicio no disponible" } }),
+      signInWithOtp: () => Promise.resolve({ data: null, error: { message: "Servicio no disponible" } }),
+      verifyOtp: () => Promise.resolve({ data: null, error: { message: "Servicio no disponible" } }),
     },
-    from: () => makeStubQueryBuilder()
+    from: () => makeStubQueryBuilder(),
+    rpc: () => Promise.resolve({ data: null, error: { message: "Servicio no disponible" } }),
   };
 }
 

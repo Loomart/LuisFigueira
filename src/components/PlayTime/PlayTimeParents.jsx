@@ -9,8 +9,8 @@ const randomQuestion = () => {
   return { a: n(), b: n() };
 };
 
-/** Pregunta de mates para que solo un adulto pueda cambiar el límite. */
-const ParentGate = ({ onPass }) => {
+/** Pregunta de mates para que solo un adulto pueda seguir (límite de juego, cuenta de jugador). */
+export const ParentGate = ({ onPass, intro }) => {
   const { t } = useTranslation();
   const [question, setQuestion] = useState(randomQuestion);
   const [answer, setAnswer] = useState('');
@@ -29,7 +29,7 @@ const ParentGate = ({ onPass }) => {
 
   return (
     <form className="pt-gate" onSubmit={submit}>
-      <p className="pt-gate-intro">{t('games.playTime.gateIntro')}</p>
+      <p className="pt-gate-intro">{intro ?? t('games.playTime.gateIntro')}</p>
       <label className="pt-gate-question" htmlFor="pt-gate-answer">
         {t('games.playTime.gateQuestion', { a: question.a, b: question.b })}
       </label>

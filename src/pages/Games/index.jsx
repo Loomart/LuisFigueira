@@ -1,13 +1,17 @@
 import { Suspense, useCallback, useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import Modal from '../../components/Modal';
+import PlayerPanel from '../../components/Player/PlayerPanel';
+import Rankings from '../../components/Player/Rankings';
 import PlayTimeParents from '../../components/PlayTime/PlayTimeParents';
 import PlayTimeWarning from '../../components/PlayTime/PlayTimeWarning';
 import TimeUpScreen from '../../components/PlayTime/TimeUpScreen';
 import { COOKIE_KEYS } from '../../config/constants';
 import { useConsent } from '../../context/useConsent';
 import { gameCategories, games } from '../../data/games';
+import usePlayer from '../../hooks/usePlayer';
 import usePlayTime from '../../hooks/usePlayTime';
+import { ANIMALS, formatNickname } from '../../data/playerNames';
 import { playTime } from '../../lib/playTime';
 import GameCover from './GameCover';
 import useDocumentTitle from '../../hooks/useDocumentTitle';
@@ -50,6 +54,17 @@ const Games = () => {
   const restored = useRef(false);
   const closeModal = useCallback(() => setSelectedId(null), []);
   const timeLimit = usePlayTime();
+  const player = usePlayer();
+  // Back from a social / email sign-in (?player=1): reopen the player panel, past the grown-up question.
+  const [returning] = useState(() => new URLSearchParams(window.location.search).get('player') === '1');
+  const [panel, setPanel] = useState(returning ? 'player' : null); // null | 'player' | 'rankings'
+  const closePanel = useCallback(() => setPanel(null), []);
+  useEffect(() => {
+    if (!returning) return;
+    const url = new URL(window.location.href);
+    url.searchParams.delete('player');
+    window.history.replaceState(window.history.state, '', url.pathname + url.search + url.hash);
+  }, [returning]);
   const [parentsOpen, setParentsOpen] = useState(false);
   const closeParents = useCallback(() => setParentsOpen(false), []);
 
@@ -127,6 +142,17 @@ const Games = () => {
                 : t('games.playTime.off')}
             </span>
           </button>
+          {player.status !== 'unavailable' && (
+            <>
+              <button type="button" className="games-playtime-btn" onClick={() => setPanel('rankings')}>
+                <span aria-hidden="true">🏆</span> {t('games.rankings.button')}
+              </button>
+              <button type="button" className="games-playtime-btn" onClick={() => setPanel('player')}>
+                <span aria-hidden="true">{player.status === 'ready' ? ANIMALS[player.player.animal] : '👤'}</span>
+                {player.status === 'ready' ? formatNickname(t, player.player) : t('games.player.button')}
+              </button>
+            </>
+          )}
         </div>
 
         {timeLimit.locked && (
@@ -213,6 +239,18 @@ const Games = () => {
       {parentsOpen && (
         <Modal title={t('games.playTime.parentsTitle')} onClose={closeParents}>
           <PlayTimeParents canPersist={canPersist} onDone={closeParents} />
+        </Modal>
+      )}
+
+      {panel === 'player' && (
+        <Modal title={t('games.player.title')} onClose={closePanel}>
+          <PlayerPanel state={player} skipGate={returning} onRankings={() => setPanel('rankings')} />
+        </Modal>
+      )}
+
+      {panel === 'rankings' && (
+        <Modal title={t('games.rankings.title')} onClose={closePanel}>
+          <Rankings state={player} onSignIn={() => setPanel('player')} />
         </Modal>
       )}
 

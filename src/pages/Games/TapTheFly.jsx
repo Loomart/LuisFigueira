@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 import GameSettingsGate from '../../components/GameSettingsGate';
 import MusicControl from '../../components/MusicControl';
 import { STORAGE_KEYS } from '../../config/constants';
+import { useRankedScore } from '../../hooks/usePlayer';
 import { useConsent } from '../../context/useConsent';
 import useSpeech from '../../hooks/useSpeech';
 import { voiceLine } from '../../lib/voice/text';
@@ -182,6 +183,9 @@ const TapTheFly = ({ settings }) => {
     return () => backgroundMusic.setGameTrack(null);
   }, [track]);
   useEffect(() => { backgroundMusic.setGameTrackMuted(prefs.muted); }, [prefs.muted, track]);
+
+  // Rankings: best score (only counts with a signed-in player).
+  useRankedScore('tapTheFly', prefs.best);
 
   // El consentimiento llega de forma asíncrona: recarga al cambiar.
   useEffect(() => { setPrefs(loadPrefs(canPersist)); }, [canPersist]);
