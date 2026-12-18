@@ -375,6 +375,10 @@
         "title": "ABC",
         "description": "Listen to the letter and tap it. A, B, C… with pictures!"
       },
+      "lettersNumbers": {
+        "title": "Letters and numbers",
+        "description": "The whole alphabet and numbers up to 50, in 8 levels."
+      },
       "drawNumbers": {
         "title": "Draw Numbers & Vowels",
         "description": "Trace dotted numbers and vowels with your finger or mouse."
@@ -1075,6 +1079,57 @@
           "emoji": "🦓"
         }
       ]
+    },
+    "lettersNumbers": {
+      "intro": "Eight levels: letters first, then numbers up to 50.",
+      "menuProgress": "Levels completed: {{done}} of {{total}}",
+      "noSave": "Without preference cookies, progress is lost when you close the page.",
+      "groups": {
+        "letters": "Letters",
+        "numbers": "Numbers"
+      },
+      "names": {
+        "findLetter": "Find the letter",
+        "missingLetter": "The missing letter",
+        "nextLetter": "Before and after",
+        "orderLetters": "Letters in order",
+        "findNumber": "Find the number",
+        "countTens": "Tens and ones",
+        "nextNumber": "Before and after",
+        "orderNumbers": "Numbers in order"
+      },
+      "hints": {
+        "findLetter": "Listen and tap the letter",
+        "missingLetter": "Which one is missing?",
+        "nextLetter": "Which letter comes before or after?",
+        "orderLetters": "Just like the alphabet",
+        "findNumber": "From 1 to 50",
+        "countTens": "Count in tens",
+        "nextNumber": "Which number comes before or after?",
+        "orderNumbers": "From smallest to biggest"
+      },
+      "level": "Level {{n}}",
+      "levels": "Levels",
+      "solved": "completed",
+      "listen": "Listen!",
+      "listenAgain": "Listen again",
+      "findNumber": "Where is number {{number}}?",
+      "missingLetter": "Which letter is missing?",
+      "beforeLetter": "Which letter comes before {{name}}?",
+      "afterLetter": "Which letter comes after {{name}}?",
+      "beforeNumber": "Which number comes before {{number}}?",
+      "afterNumber": "Which number comes after {{number}}?",
+      "count": "How many are there? Each strip has ten.",
+      "countLabel": "{{tens}} strips of ten and {{units}} more",
+      "orderLetters": "Tap the letters in alphabet order.",
+      "orderNumbers": "Tap the numbers from smallest to biggest.",
+      "orderDone": "Well done! They're in order!",
+      "correctNumber": "Yes! {{number}}!",
+      "tryAgain": "Almost! Try again.",
+      "levelDone": "Level complete! Well done!",
+      "progress": "Question {{round}} of {{total}}",
+      "playAgain": "Play again",
+      "nextLevel": "Next level"
     },
     "drawNumbers": {
       "prompt": "Draw the number {{number}}",
@@ -1823,6 +1878,12 @@
           "rounds": "Rounds per game",
           "options": "Letters to choose from",
           "letterCount": "Letters in play, counting from A (all = whole alphabet)"
+        },
+        "lettersNumbers": {
+          "rounds": "Rounds per level (half in the ordering levels)",
+          "options": "Tiles to choose from",
+          "maxNumber": "Highest number",
+          "orderCount": "Tiles to put in order"
         },
         "polarGangsters": {
           "goal": "Coins to win",
