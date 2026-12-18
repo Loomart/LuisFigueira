@@ -2,7 +2,8 @@
  * Genera puzles de "Atasco" por escalada (hill climbing) y los guarda en un JSON:
  * parte de un tablero aleatorio y lo muta (añadir, quitar o mover un vehículo), quedándose con
  * el cambio si el mínimo de movimientos (BFS) no baja. Guarda el mejor tablero de cada
- * combinación (movimientos, nº de vehículos).
+ * combinación (movimientos, nº de vehículos) por cada escalada, hasta PER_KEY tableros distintos por
+ * combinación (de escaladas distintas, para que pick.mjs pueda elegir niveles que no se parezcan).
  *
  * Uso: node scripts/trafficJam/generate.mjs <salida.json> [segundos=60] [semilla=1]
  * Después: node scripts/trafficJam/pick.mjs <salida.json> para elegir los 40 niveles.
@@ -71,16 +72,23 @@ const score = (vs) => {
   return s ? s.moves : -1;
 };
 
+const PER_KEY = 8;
 const pool = existsSync(out) ? JSON.parse(readFileSync(out, 'utf8')) : {};
+let runs = 0;
+const seenInRun = new Set();
 const record = (vs, moves) => {
   const key = `${moves}:${vs.length}`;
-  if (!pool[key]) pool[key] = toString(vs);
+  if (seenInRun.has(key)) return; // uno por escalada: los de la misma escalada se parecen demasiado
+  const list = (pool[key] = [].concat(pool[key] || []));
+  if (list.length >= PER_KEY) return;
+  seenInRun.add(key);
+  list.push(toString(vs));
 };
 
 const end = Date.now() + Number(secs) * 1000;
-let runs = 0;
 while (Date.now() < end) {
   runs += 1;
+  seenInRun.clear();
   const maxVehicles = 4 + ri(12); // de 4 a 15 vehículos
   let cur = [{ row: EXIT_ROW, col: ri(3), len: 2, horiz: true }];
   let curScore = score(cur);

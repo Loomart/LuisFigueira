@@ -6,27 +6,31 @@
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 import { solve, parseBoard } from '../../src/games/trafficJam/solver.js';
-import { TARGETS } from './targets.mjs';
+import { TARGETS, MAX_STEP } from './targets.mjs';
+import { tooSimilar } from './similar.mjs';
 
 const pool = {};
 for (const file of process.argv.slice(2)) {
-  for (const [key, board] of Object.entries(JSON.parse(readFileSync(file, 'utf8')))) {
+  for (const [key, boards] of Object.entries(JSON.parse(readFileSync(file, 'utf8')))) {
     const [moves, count] = key.split(':').map(Number);
-    (pool[moves] ||= []).push({ board, count, moves });
+    for (const board of [].concat(boards)) (pool[moves] ||= []).push({ board, count, moves });
   }
 }
 
-const used = new Set();
-const levels = TARGETS.map(({ moves, minCars, maxCars }, i) => {
+const picked = [];
+let prevCars = 0;
+const levels = TARGETS.map(({ moves, cars }, i) => {
+  // Lo más cerca posible de los vehículos buscados, sin subir más de MAX_STEP.cars respecto al anterior
+  // y sin parecerse a ningún nivel ya elegido (ver similar.mjs).
   const options = (pool[moves] || [])
-    .filter((o) => !used.has(o.board) && o.count >= minCars && o.count <= maxCars)
-    .sort((a, b) => a.count - b.count || a.board.localeCompare(b.board));
-  if (!options.length) throw new Error(`No board with ${moves} moves and ${minCars}-${maxCars} vehicles for level ${i + 1}`);
-  // Niveles fáciles: el de menos vehículos. Difíciles: el más lleno (como las cartas del juego de mesa).
-  const pick = i < 10 ? options[0] : options[options.length - 1];
+    .filter((o) => (i === 0 || o.count <= prevCars + MAX_STEP.cars) && !picked.some((b) => tooSimilar(o.board, b)))
+    .sort((a, b) => Math.abs(a.count - cars) - Math.abs(b.count - cars) || a.count - b.count || a.board.localeCompare(b.board));
+  if (!options.length) throw new Error(`No board with ${moves} moves for level ${i + 1} (generate more)`);
+  const pick = options[0];
   const check = solve(pick.board);
   if (!check || check.moves !== moves) throw new Error(`Level ${i + 1} does not check out`);
-  used.add(pick.board);
+  picked.push(pick.board);
+  prevCars = pick.count;
   return { board: pick.board, min: moves, vehicles: parseBoard(pick.board).length };
 });
 
