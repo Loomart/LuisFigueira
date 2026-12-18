@@ -47,6 +47,8 @@ const Adventure = ({ settings, onClose }) => {
       boss: k('boss'),
       boss1: k('boss1'),
       resume: k('resume'),
+      retryLevel: k('retryLevel'), // contiene {{n}}; lo rellena el juego
+      menu: k('menu'),
       credits: k('credits'),
       creditsDesign: k('creditsDesign'),
       creditsArt: k('creditsArt'),
@@ -79,6 +81,7 @@ const Adventure = ({ settings, onClose }) => {
     };
     const game = createGame({ parent: ref.current, assets: ASSETS, tx, speak, settings, dev: isDev(), prefsStore });
     gameRef.current = game;
+    if (import.meta.env.DEV) window.__pga = game; // solo en `npm run dev`: acceso al juego para pruebas automáticas (ver GAME.md)
     return () => { gameRef.current = null; game.destroy(true); };
   }, [settings, t, speak]);
 

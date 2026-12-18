@@ -1339,7 +1339,9 @@
       "creditsArt": "Personnages et graphismes",
       "creditsSound": "Musique et effets",
       "creditsSynth": "Synthétisés en direct dans ton navigateur",
-      "creditsThanks": "Fait avec amour dans la neige. Merci d'avoir joué !"
+      "creditsThanks": "Fait avec amour dans la neige. Merci d'avoir joué !",
+      "retryLevel": "Rejouer le niveau {{n}}",
+      "menu": "Menu"
     },
     "scoutBoy": {
       "play": "Jouer",

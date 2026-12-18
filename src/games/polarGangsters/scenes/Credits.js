@@ -11,6 +11,7 @@ export default class Credits extends Phaser.Scene {
     const tx = this.registry.get('tx');
     const { width: W, height: H } = this.scale;
     const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    this.tweens.timeScale = 1; // el toque para acelerar no debe quedarse puesto para la próxima vez
     this.registry.get('music')?.start('menu');
     this.add.rectangle(0, 0, W, H, 0x0a1f33).setOrigin(0);
     // Estrellas
