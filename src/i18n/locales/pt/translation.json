@@ -1685,5 +1685,106 @@
     "male": "Masculina",
     "listen": "Ouvir",
     "sample": "Olá! É assim que a voz vai soar nos jogos."
+  },
+  "crypto": {
+    "title": "Crypto",
+    "subtitle": "As 20 principais criptomoedas por capitalização, em direto.",
+    "currency": "Moeda",
+    "loading": "A carregar dados…",
+    "updated": "Atualizado {{time}}",
+    "rateLimited": "a fonte de dados está sobrecarregada, nova tentativa dentro de um minuto",
+    "error": "Não foi possível carregar os preços. Verifica a ligação e tenta de novo.",
+    "retry": "Tentar de novo",
+    "h24": "24 h",
+    "low24": "Mínimo 24 h",
+    "high24": "Máximo 24 h",
+    "athLabel": "Máximo histórico",
+    "rangeLabel": "Período",
+    "metricLabel": "Dado",
+    "scaleLabel": "Escala",
+    "chartLabel": "Gráfico de {{metric}} de {{coin}}, {{range}}",
+    "chartHint": "Passa o rato ou o dedo pelo gráfico para ver cada valor; com o teclado, usa as setas.",
+    "chartRate": "A fonte de dados recebeu demasiados pedidos. Espera um minuto e tenta de novo.",
+    "chartError": "Não foi possível carregar o histórico.",
+    "fallbackNote": "A mostrar a curva de 7 dias da tabela enquanto o histórico não está disponível.",
+    "maxLimited": "O histórico completo não está disponível gratuitamente: mostra-se o último ano.",
+    "dataSource": "Preços e histórico:",
+    "disclaimer": "Apenas informativo, não é aconselhamento financeiro.",
+    "range": {
+      "1": "últimas 24 horas",
+      "7": "últimos 7 dias",
+      "30": "últimos 30 dias",
+      "90": "últimos 90 dias",
+      "365": "último ano",
+      "max": "todo o histórico"
+    },
+    "rangeShort": {
+      "1": "24 h",
+      "7": "7 d",
+      "30": "1 m",
+      "90": "3 m",
+      "365": "1 a",
+      "max": "Máx"
+    },
+    "metric": {
+      "price": "Preço",
+      "cap": "Capitalização",
+      "volume": "Volume"
+    },
+    "scale": {
+      "linear": "Linear",
+      "log": "Logarítmica"
+    },
+    "period": {
+      "open": "Início do período",
+      "close": "Agora",
+      "high": "Máximo do período",
+      "low": "Mínimo do período"
+    },
+    "news": {
+      "title": "Notícias",
+      "live": "Em direto",
+      "autoRefresh": "Atualizam-se sozinhas a cada 2 minutos",
+      "scope": "Que notícias ver",
+      "all": "Todas",
+      "updated": "Atualizadas {{time}}",
+      "english": "títulos em inglês",
+      "error": "Não foi possível carregar as notícias. Nova tentativa dentro de 2 minutos.",
+      "empty": "Não há notícias recentes.",
+      "source": "Notícias de"
+    },
+    "table": {
+      "title": "Top 20 criptomoedas",
+      "search": "Procurar moeda",
+      "hint": "Toca numa linha para a ver no gráfico. Toca num cabeçalho para ordenar.",
+      "noMatch": "Nenhuma moeda corresponde à pesquisa.",
+      "rank": "#",
+      "name": "Moeda",
+      "price": "Preço",
+      "h1": "1 h",
+      "h24": "24 h",
+      "d7": "7 d",
+      "d30": "30 d",
+      "y1": "1 ano",
+      "cap": "Capitalização",
+      "volume": "Volume 24 h",
+      "supply": "Em circulação",
+      "ath": "Desde máx.",
+      "spark": "7 dias",
+      "trend": "Tendência",
+      "prob": "Prob. 24 h"
+    },
+    "trend": {
+      "up": "A subir",
+      "down": "A descer",
+      "flat": "Lateral",
+      "stable": "Estável"
+    },
+    "prob": {
+      "up": "{{pct}} sobe",
+      "down": "{{pct}} desce",
+      "title": "Probabilidade estimada de subir em 24 h: {{up}}",
+      "note": "Tendência: direção das últimas 24 horas face à sua oscilação normal. Prob. 24 h: probabilidade estimada de o preço estar mais alto (ou mais baixo) dentro de 24 horas se continuasse a comportar-se como nos últimos 7 dias. É uma estatística do passado, não uma previsão nem um conselho de investimento."
+    }
   }
 }
