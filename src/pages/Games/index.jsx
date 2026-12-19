@@ -13,6 +13,7 @@ import usePlayer from '../../hooks/usePlayer';
 import usePlayTime from '../../hooks/usePlayTime';
 import { ANIMALS, formatNickname } from '../../data/playerNames';
 import { playTime } from '../../lib/playTime';
+import { startGamepadKeys } from '../../lib/gamepad';
 import { gameProfile, PROFILE_EMOJI } from '../../lib/gameProfile';
 import ProfilePicker from './ProfilePicker';
 import GameCover from './GameCover';
@@ -121,6 +122,9 @@ const Games = () => {
 
   // Con el límite alcanzado, el juego se desmonta y se muestra la pantalla de descanso.
   const timeUp = selectedId !== null && timeLimit.locked;
+  // Mando de consola (Xbox, PlayStation…): mientras hay un juego abierto, sus botones se convierten en teclas.
+  const gameOpen = selectedId !== null && !timeUp;
+  useEffect(() => (gameOpen ? startGamepadKeys() : undefined), [gameOpen]);
   const openParentsFromTimeUp = useCallback(() => {
     setSelectedId(null);
     setParentsOpen(true);

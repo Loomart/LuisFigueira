@@ -116,9 +116,10 @@ export const openLock = (scene, code, tx, onClose, title = tx.lockTitle) => {
     .setOrigin(0.5)), tryCode);
   closeX(p, CX + (100 + n * 90) / 2 - 26, CY - 140 + 26, () => p.close(false));
   h.fn = (e) => {
-    if (e.repeat && (e.code === 'Enter' || e.code === 'NumpadEnter')) return;
+    const ok = e.code === 'Enter' || e.code === 'NumpadEnter' || e.code === 'Space'; // Espacio = botón A del mando
+    if (e.repeat && ok) return;
     if (e.code === 'Escape') p.close(false);
-    else if (e.code === 'Enter' || e.code === 'NumpadEnter') tryCode();
+    else if (ok) tryCode();
     else if (e.code === 'ArrowLeft' || e.code === 'KeyA') { sel = (sel + n - 1) % n; paint(); }
     else if (e.code === 'ArrowRight' || e.code === 'KeyD') { sel = (sel + 1) % n; paint(); }
     else if (e.code === 'ArrowUp' || e.code === 'KeyW') change(1);
