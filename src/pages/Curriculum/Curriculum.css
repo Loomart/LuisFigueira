@@ -206,3 +206,34 @@
 @media (prefers-reduced-motion: reduce) {
   .cv .reveal { opacity: 1; transform: none; }
 }
+
+/* ---- Exportar ---- */
+.cv-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.5rem; }
+.cv-export {
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  border: 1px solid var(--primary-color);
+  background: transparent;
+  color: var(--primary-color);
+  cursor: pointer;
+}
+.cv-export:hover, .cv-export:focus-visible { background: var(--primary-color); color: #fff; }
+.cv-export-hint { margin-top: 0.7rem; font-size: 0.8rem; color: var(--text-muted); }
+
+/* ---- Impresión / PDF: solo el CV, en claro y sin adornos ---- */
+@media print {
+  body:has(.cv) > *:not(#root) { display: none !important; }
+  body:has(.cv) #root > *:not(main) { display: none !important; }
+  body:has(.cv) { background: #fff !important; color: #000 !important; }
+  body:has(.cv) main { padding-top: 0 !important; }
+  .cv { max-width: none; padding: 0; color: #000; }
+  .cv-actions, .cv-export-hint { display: none !important; }
+  .cv .reveal { opacity: 1 !important; transform: none !important; }
+  .cv-hero h1 { background: none; -webkit-text-fill-color: #000; color: #000; }
+  .cv-profile, .plain-list span, .plain-list small { color: #333; }
+  .cv-layout { grid-template-columns: 1fr; gap: 1.5rem; }
+  .tl-item, .cv-card { break-inside: avoid; }
+}

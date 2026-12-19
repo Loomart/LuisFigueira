@@ -177,12 +177,14 @@
       "frameworks": "Frameworks",
       "tools": "Herramientas",
       "os": "Sistemas Operativos",
-      "other": "Otros"
+      "other": "Otros",
+      "thisSite": "Este sitio web (luisfigueira.pt)"
     },
     "skills": {
       "languages": [
         "Java",
         "PHP",
+        "Python",
         "SQL",
         "MySQL",
         "VB.NET (básico)",
@@ -226,7 +228,34 @@
         "Microservicios",
         "Tests unitarios",
         "Integración continua"
+      ],
+      "thisSite": [
+        "React 19",
+        "Vite",
+        "React Router",
+        "i18next",
+        "Phaser",
+        "Supabase (Auth, PostgreSQL, RLS)",
+        "OAuth / PKCE",
+        "Web Audio API",
+        "Canvas y SVG",
+        "IndexedDB",
+        "Kokoro TTS",
+        "GitHub Actions",
+        "GitHub Pages",
+        "Vercel",
+        "Next.js",
+        "Spring Boot + Render (genealogia-api)",
+        "ESLint",
+        "Claude Code (asistente de IA)"
       ]
+    },
+    "export": {
+      "title": "Exportar CV",
+      "pdf": "Descargar PDF",
+      "csv": "Descargar CSV",
+      "europass": "Descargar Europass (JSON)",
+      "hint": "El PDF usa el cuadro de impresión del navegador: elige «Guardar como PDF». El JSON sigue la estructura de secciones de Europass, pero no es un fichero certificado por Europass."
     }
   },
   "certifications": {
