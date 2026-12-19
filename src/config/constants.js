@@ -26,6 +26,7 @@ export const STORAGE_KEYS = {
   PLAY_TIME: 'games.playTime', // límite diario de juego y tiempo jugado hoy (solo con consentimiento de preferencias)
   SNOW: 'site.snow', // nieve navideña: 'on' u 'off' (solo con consentimiento de preferencias)
   INSTALL_HINT: 'site.installHint', // aviso «añadir a la pantalla de inicio» ya visto: 'seen' (solo con consentimiento de preferencias)
+  GAME_RESUME: 'game.resume.', // prefijo de las partidas a medias (nivel, tablero, ronda) para seguir donde se dejó (solo con consentimiento de preferencias; si no, en memoria)
   GAME_PROFILE: 'games.profile', // modo de /games en este dispositivo: 'kid' (Peques) o 'adult' (Mayores) (solo con consentimiento de preferencias)
 };
 

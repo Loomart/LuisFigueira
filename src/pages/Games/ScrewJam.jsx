@@ -7,6 +7,7 @@ import { useRankedScore } from '../../hooks/usePlayer';
 import { createBoard, WIDTH, HEIGHT } from '../../games/screwJam';
 import { LEVELS, TIERS, tierOf } from '../../games/screwJam/levels';
 import './ScrewJam.css';
+import { useResumeState } from '../../lib/gameResume';
 
 // Progreso: { [nº de nivel]: 1 } (niveles resueltos). Se guarda en localStorage solo con consentimiento
 // de preferencias; si no, vive en memoria mientras la página siga abierta.
@@ -207,9 +208,9 @@ const ScrewJam = () => {
   const { consent } = useConsent() || { consent: { preferences: false } };
   const canPersist = !!consent?.preferences;
   const [progress, setProgress] = useState(() => loadProgress(canPersist));
-  const [index, setIndex] = useState(null);
+  const [index, setIndex] = useResumeState('screwJam', 'level', null);
   const [lastIndex, setLastIndex] = useState(null);
-  const pick = useCallback((i) => { setIndex(i); setLastIndex(i); }, []);
+  const pick = useCallback((i) => { setIndex(i); setLastIndex(i); }, [setIndex]);
 
   useEffect(() => { setProgress(loadProgress(canPersist)); }, [canPersist]);
 

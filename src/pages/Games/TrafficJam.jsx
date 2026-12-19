@@ -7,6 +7,7 @@ import { useRankedScore } from '../../hooks/usePlayer';
 import { createBoard } from '../../games/trafficJam';
 import { LEVELS, TIERS, LEVELS_PER_TIER, starsFor } from '../../games/trafficJam/levels';
 import './TrafficJam.css';
+import { useResumeState } from '../../lib/gameResume';
 
 // Progreso: { [nº de nivel]: menos movimientos conseguidos }. Se guarda en localStorage solo con
 // consentimiento de preferencias; si no, vive en memoria mientras la página siga abierta.
@@ -183,7 +184,7 @@ const TrafficJam = () => {
   const { consent } = useConsent() || { consent: { preferences: false } };
   const canPersist = !!consent?.preferences;
   const [progress, setProgress] = useState(() => loadProgress(canPersist));
-  const [index, setIndex] = useState(null);
+  const [index, setIndex] = useResumeState('trafficJam', 'level', null);
 
   useEffect(() => { setProgress(loadProgress(canPersist)); }, [canPersist]);
 
