@@ -225,6 +225,14 @@ export const games = [
     component: lazy(() => import('../pages/Games/QuizRocket')),
   },
   {
+    id: 'storyMaker',
+    emoji: '📖',
+    category: 'discover',
+    audience: ['kid'],
+    cover: { colors: ['#fde68a', '#c084fc'], main: '🎲', extras: ['🐉', '🏰', '💭'] },
+    component: lazy(() => import('../pages/Games/StoryMaker')),
+  },
+  {
     id: 'spotTheDifference',
     emoji: '🔍',
     category: 'discover',

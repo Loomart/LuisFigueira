@@ -3,7 +3,7 @@
  "keyFormula": "voiceKey(texto) de src/lib/voice/key.js",
  "languages": {
   "es": {
-   "count": 2393,
+   "count": 2462,
    "phrases": [
     {
      "key": "0000cc4a60183b",
@@ -144,6 +144,13 @@
      "text": "¿Cuánto es cinco por nueve?",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "00568d505ef707",
+     "text": "¿Y si el cielo fuera verde? ¿De qué color sería la hierba?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -344,6 +351,13 @@
      ]
     },
     {
+     "key": "00ba1235310912",
+     "text": "¡Inventa tú el final!",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "00bb87c5ee25f5",
      "text": "¿Qué letra falta?",
      "games": [
@@ -390,6 +404,13 @@
      "text": "¡Sí, es verde, como el trébol!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "00d580c540e103",
+     "text": "¿Y si fueras del tamaño de una hormiga? ¿Qué verías?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -595,6 +616,13 @@
      "text": "Busca el osito arriba del árbol.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0123536dde719e",
+     "text": "Había una vez un fantasma.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -933,6 +961,13 @@
      "text": "Arrastra cada forma a su contorno.",
      "games": [
       "shapeSorter"
+     ]
+    },
+    {
+     "key": "01d12db677f734",
+     "text": "De repente, ¡salió un arcoíris!",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -1288,6 +1323,13 @@
      "text": "¿Cuánto es uno por nueve?",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "0284390401ea9c",
+     "text": "Un día apareció un regalo misterioso.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -1657,6 +1699,13 @@
      ]
     },
     {
+     "key": "0326216af8bccd",
+     "text": "Había una vez una princesa.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "032771e7c3e967",
      "text": "¡Cuadrado!",
      "games": [
@@ -1994,6 +2043,13 @@
      ]
     },
     {
+     "key": "03d2b0bfce641c",
+     "text": "¡Vamos a inventar historias! Elige un juego.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "03d48007981994",
      "text": "¡Medalla para la tabla del nueve!",
      "games": [
@@ -2219,6 +2275,13 @@
      ]
     },
     {
+     "key": "043a448d47d4e5",
+     "text": "Había una vez un robot.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "0443d17be12b2c",
      "text": "Nunca",
      "games": [
@@ -2275,10 +2338,24 @@
      ]
     },
     {
+     "key": "045fb4ce527a0e",
+     "text": "De repente, ¡llegó una tormenta!",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "046689296d4d37",
      "text": "Diez por diez, cien.",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "046fee187f595f",
+     "text": "De repente, ¡todo empezó a flotar!",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -2328,6 +2405,13 @@
      "text": "Un balón de fútbol",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "04844f697c3943",
+     "text": "Un día apareció una llave.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -3549,6 +3633,20 @@
      ]
     },
     {
+     "key": "069358bf2edd1b",
+     "text": "Había una vez un unicornio.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
+     "key": "06946a8a21e124",
+     "text": "De repente, ¡se abrió una puerta secreta!",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "069566c057e292",
      "text": "I de iguana",
      "games": [
@@ -4070,6 +4168,13 @@
      ]
     },
     {
+     "key": "078af7a4c6c944",
+     "text": "Había una vez un dragón.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "07942afc9e4248",
      "text": "La tortuga",
      "games": [
@@ -4125,6 +4230,20 @@
       "lettersNumbers",
       "numbers",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "07b86bfe18e78a",
+     "text": "Había una vez un mago.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
+     "key": "07c0d1d4af5cd4",
+     "text": "Había una vez un dinosaurio.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -4240,6 +4359,20 @@
      ]
     },
     {
+     "key": "07f7a501ccf7f2",
+     "text": "Un día apareció un libro que hablaba.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
+     "key": "0807cec1738c08",
+     "text": "De repente, ¡los animales empezaron a hablar!",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "080b89342aec0b",
      "text": "¿Qué número va después del cuarenta y cinco?",
      "games": [
@@ -4252,6 +4385,13 @@
      "games": [
       "alphabet",
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "08148be9b5ffec",
+     "text": "Todo pasó en una isla.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -4375,6 +4515,13 @@
      ]
     },
     {
+     "key": "0855cfb69824af",
+     "text": "Había una vez un extraterrestre.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "08597f4e234a97",
      "text": "¡Sí! El perro está lejos del árbol.",
      "games": [
@@ -4436,6 +4583,13 @@
      "text": "O de ojo",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "0883c000d9429f",
+     "text": "Un día apareció una corona.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -4613,6 +4767,13 @@
      "text": "¡Muy bien, la campana! Suena a la hora del recreo.",
      "games": [
       "schoolThings"
+     ]
+    },
+    {
+     "key": "08e010e0bad946",
+     "text": "Un día apareció una tarta gigante.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -5185,6 +5346,13 @@
      ]
     },
     {
+     "key": "09deec2f0cfc9f",
+     "text": "Todo pasó en el fondo del mar.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "09e4f7b61f5893",
      "text": "¡Sí! El osito está detrás de las cajas.",
      "games": [
@@ -5472,6 +5640,13 @@
      "text": "¡Has conseguido 37 puntos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0a761e67e57a43",
+     "text": "¿Y si pudieras respirar bajo el agua? ¿Qué encontrarías?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -6266,6 +6441,13 @@
      ]
     },
     {
+     "key": "0bf2313008ff39",
+     "text": "Todo pasó en un bosque.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "0bf628a6c84b27",
      "text": "¡Muy bien! El bebé toma el biberón.",
      "games": [
@@ -6482,6 +6664,13 @@
      "text": "El Sol",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "0c6a277afffa3a",
+     "text": "Todo pasó en un circo.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -6948,6 +7137,13 @@
      ]
     },
     {
+     "key": "0d65daa5e8e66c",
+     "text": "Todo pasó en un desierto.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "0d6859de1b765d",
      "text": "setenta y tres",
      "games": [
@@ -7076,6 +7272,13 @@
      "text": "¡Sí! El gato está al lado de la cama.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0db097bcc1626a",
+     "text": "Todo pasó en la Luna.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -7453,6 +7656,13 @@
      ]
     },
     {
+     "key": "0e645ae7044bfa",
+     "text": "De repente, ¡se apagaron todas las luces!",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "0e64a7dfaf18dd",
      "text": "¿Dónde está la de?",
      "games": [
@@ -7486,6 +7696,13 @@
      "text": "¡Uy! ¡Deja tranquila a la mariquita!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0e70836eeb528e",
+     "text": "De repente, ¡empezó a nevar!",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -7724,6 +7941,13 @@
      "text": "Son las once menos veinticinco.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "0ef6069daba519",
+     "text": "De repente, ¡llovieron caramelos!",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -8040,6 +8264,13 @@
      "text": "Aquí el osito está lejos del árbol. ¡Inténtalo otra vez!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0f8410d925ec7e",
+     "text": "Un día apareció un paraguas.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -8561,6 +8792,13 @@
      "text": "¡Aterrizaje! Te quedas con 200 estrellas.",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "106577f38be6b7",
+     "text": "¿Y si tuvieras un dinosaurio de mascota? ¿Cómo lo cuidarías?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -9359,6 +9597,13 @@
      ]
     },
     {
+     "key": "119402f0c5d861",
+     "text": "¿Y si los animales hablaran? ¿Qué te diría un perro?",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "119df87b4fc7fe",
      "text": "Son las seis y veinte.",
      "games": [
@@ -9496,6 +9741,13 @@
      "text": "zeta",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "11e32bb6684200",
+     "text": "Todo pasó en una montaña nevada.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -9841,6 +10093,13 @@
      ]
     },
     {
+     "key": "1280b04951fa3b",
+     "text": "Un día apareció un globo rojo.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "1280d0d1d2dd54",
      "text": "¡Sí! El perro está al lado de la cama.",
      "games": [
@@ -10087,6 +10346,13 @@
      ]
     },
     {
+     "key": "12db9d87440244",
+     "text": "¿Y si pudieras hacerte invisible durante un día? ¿Qué harías?",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "12dbe65c6abf8b",
      "text": "el agua",
      "games": [
@@ -10126,6 +10392,13 @@
      "text": "¿Qué número va antes del veintisiete?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "12e871788bcbbe",
+     "text": "¿Y si tu casa fuera de chocolate? ¿Qué parte te comerías?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -10387,6 +10660,13 @@
      "text": "Busca el perro delante de la cesta.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "136504caa70eba",
+     "text": "Todo pasó en una gran ciudad.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -10658,6 +10938,13 @@
      ]
     },
     {
+     "key": "140f2dcb4f4b46",
+     "text": "De repente, ¡todo se hizo diminuto!",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "140f84add0094a",
      "text": "¿Cuánto es siete por cuatro?",
      "games": [
@@ -10719,6 +11006,13 @@
      "text": "¡Has conseguido 65 puntos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "14353a06dc1ef5",
+     "text": "Había una vez un astronauta.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -10790,6 +11084,13 @@
      "text": "Son las dos menos cinco.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "14557921e19c17",
+     "text": "¿Y si pudieras inventar un animal nuevo? ¿Cómo sería y cómo se llamaría?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -10971,6 +11272,13 @@
      ]
     },
     {
+     "key": "14a32e6dbb0930",
+     "text": "¿Y si pudieras volar? ¿Adónde irías primero?",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "14a4eb11611164",
      "text": "noventa y uno",
      "games": [
@@ -11080,6 +11388,13 @@
      "text": "cereza",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "14eea3940858d6",
+     "text": "Un día apareció un telescopio.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -11474,6 +11789,13 @@
      "text": "Busca el gato detrás del árbol.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "158617384fc82f",
+     "text": "Todo pasó en un castillo.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -11908,6 +12230,13 @@
      ]
     },
     {
+     "key": "1642294f69d802",
+     "text": "De repente, ¡todo se puso del revés!",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "1642dd5b876d1e",
      "text": "¡Has conseguido 500 estrellas!",
      "games": [
@@ -12132,6 +12461,13 @@
      "text": "Un balón de baloncesto",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "16b40c538c9bcd",
+     "text": "De repente, ¡alguien estornudó muy fuerte!",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -12452,6 +12788,13 @@
      ]
     },
     {
+     "key": "173ba7daf23cd1",
+     "text": "¿Y si vivieras en la Luna? ¿Cómo sería un día allí?",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "173cc5a5d80c4d",
      "text": "¡Sí! El perro está dentro de la cesta.",
      "games": [
@@ -12635,6 +12978,13 @@
      ]
     },
     {
+     "key": "17a0bcc1cfeb85",
+     "text": "¿Y si tus juguetes despertaran por la noche? ¿A qué jugarían?",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "17a12295da6ab6",
      "text": "¿Con qué letra empieza universo?",
      "games": [
@@ -12646,6 +12996,13 @@
      "text": "¡Sí, es blanco, como la oveja!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "17acb60eb3378d",
+     "text": "Un día apareció una varita mágica.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -12690,6 +13047,13 @@
       "lettersNumbers",
       "numbers",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "17ba8061fc9efa",
+     "text": "¿Y si tuvieras un robot? ¿Qué le pedirías que hiciera?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -12910,6 +13274,13 @@
      ]
     },
     {
+     "key": "18432338aefeb2",
+     "text": "¿Y si encontraras una puerta mágica en tu cuarto? ¿Adónde llevaría?",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "184349b83fadc6",
      "text": "la gallina",
      "games": [
@@ -13111,6 +13482,13 @@
      "text": "¡Has conseguido 1000 estrellas!",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "18a9dd67621ee2",
+     "text": "Había una vez un gato.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -13930,6 +14308,13 @@
      ]
     },
     {
+     "key": "1a3ba92750c11a",
+     "text": "¿Y si pudieras dormir en una nube? ¿Qué soñarías?",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "1a3db1544045d6",
      "text": "La jirafa",
      "games": [
@@ -14060,6 +14445,13 @@
      "text": "Busca el balón delante de la caja.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1a815cc7a8bfc3",
+     "text": "Un día apareció una piedra brillante.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -14578,6 +14970,13 @@
      "text": "Aquí el perro está a la derecha de la silla. ¡Inténtalo otra vez!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1b85e6d7bebe21",
+     "text": "¿Y si vivieras en lo alto de un árbol? ¿Cómo subirías?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -15209,6 +15608,13 @@
      ]
     },
     {
+     "key": "1cb0da55ff7eda",
+     "text": "Había una vez un superhéroe.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "1cb48f8afe59a2",
      "text": "La respuesta era: 7",
      "games": [
@@ -15255,6 +15661,13 @@
      "text": "¡Sí! El globo no es un animal.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "1cd7c15e87575b",
+     "text": "Todo pasó encima de una nube.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -15318,6 +15731,13 @@
      "text": "La respuesta era: 12",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "1cefd4ffeec73d",
+     "text": "Había una vez un hada.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -15713,6 +16133,13 @@
      ]
     },
     {
+     "key": "1d9f85392c4c54",
+     "text": "¿Y qué pasó después?",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "1da121586a6a7a",
      "text": "¡Busca el ábaco!",
      "games": [
@@ -15752,6 +16179,13 @@
      "text": "i",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1dc6f42d1b8109",
+     "text": "Un día apareció un huevo enorme.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -15822,6 +16256,13 @@
      "text": "¿Con qué letra empieza araña?",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "1df3489e5da4d2",
+     "text": "¿Y si nunca se hiciera de noche? ¿Cuándo dormirías?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -16079,6 +16520,13 @@
      ]
     },
     {
+     "key": "1e6b8f5c104221",
+     "text": "Todo pasó junto a un volcán.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "1e6c8c344344ad",
      "text": "blanco",
      "games": [
@@ -16163,10 +16611,24 @@
      ]
     },
     {
+     "key": "1e856f4b25f591",
+     "text": "¿Y si un dragón llamara a tu puerta? ¿Qué le dirías?",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "1e8779cb074d87",
      "text": "La respuesta era: 60",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "1e87d6e6cdf3f1",
+     "text": "Todo pasó en una escuela.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -16275,6 +16737,13 @@
      ]
     },
     {
+     "key": "1ebdb1ea36ff35",
+     "text": "De repente, ¡sonó una música mágica!",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "1ec113a317c1fe",
      "text": "¿Cuánto es cinco por siete?",
      "games": [
@@ -16308,6 +16777,13 @@
      "text": "¡Uy, el bebé no! Prueba otro camino.",
      "games": [
       "connectPaths"
+     ]
+    },
+    {
+     "key": "1ec9cc3371c9ef",
+     "text": "Un día apareció un mapa del tesoro.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -16469,6 +16945,13 @@
      "text": "Aquí el balón está arriba del árbol. ¡Inténtalo otra vez!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1f0a25f68cb07c",
+     "text": "¿Y si llovieran caramelos? ¿Cómo los recogerías?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -16911,7 +17394,7 @@
    ]
   },
   "en": {
-   "count": 2412,
+   "count": 2481,
    "phrases": [
     {
      "key": "000056d6379bba",
@@ -17387,6 +17870,13 @@
      ]
     },
     {
+     "key": "011961633a42ae",
+     "text": "What if you lived at the top of a tree? How would you climb up?",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "0120cee0b0c5f0",
      "text": "and a rose.",
      "games": [
@@ -17497,6 +17987,13 @@
      "text": "Seven times one is seven.",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "015cb92dbdf804",
+     "text": "Once upon a time there was a dragon.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -17638,6 +18135,13 @@
      "text": "You got 58 points!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "019f52f904b56c",
+     "text": "One day, a huge egg appeared.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -17967,6 +18471,13 @@
      "text": "It's seven o'clock.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "025329c25c6074",
+     "text": "It all happened at the bottom of the sea.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -19142,6 +19653,13 @@
      ]
     },
     {
+     "key": "04763093fa9d2c",
+     "text": "What if you could fly? Where would you go first?",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "047a020aabc530",
      "text": "It's a tie! Duel!",
      "games": [
@@ -19174,6 +19692,13 @@
      "text": "Ten times five is fifty.",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "0489de0a36dd57",
+     "text": "What if animals could talk? What would a dog tell you?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -19616,6 +20141,13 @@
      ]
     },
     {
+     "key": "0548ddb9c22be2",
+     "text": "Suddenly, it started to snow!",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "05511e68db0960",
      "text": "Where is the letter cue?",
      "games": [
@@ -19635,6 +20167,13 @@
      "text": "The answer was: Earth",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "055d935164d6da",
+     "text": "One day, an umbrella appeared.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -20135,6 +20674,13 @@
      ]
     },
     {
+     "key": "063e2c84bfd866",
+     "text": "One day, a red balloon appeared.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "064464df2aa5ea",
      "text": "What is eight times ten?",
      "games": [
@@ -20251,6 +20797,13 @@
      "text": "Which number comes after thirty-four?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "06940f35544d11",
+     "text": "Suddenly, the animals started to talk!",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -20683,6 +21236,13 @@
      ]
     },
     {
+     "key": "07561671797600",
+     "text": "Let's make up stories! Pick a game.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "0757efeeb936d8",
      "text": "Circle!",
      "games": [
@@ -20708,6 +21268,13 @@
      "text": "The salmon",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "07636117ef5c84",
+     "text": "One day, a magic wand appeared.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -21435,6 +22002,13 @@
      ]
     },
     {
+     "key": "08d12ff7a0cfe3",
+     "text": "Suddenly, a rainbow came out!",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "08d1853a16ec35",
      "text": "Which one is: Tidy the toys?",
      "games": [
@@ -21461,6 +22035,13 @@
      "text": "Find the cat between the boxes.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "08d49609aa4027",
+     "text": "It all happened at a school.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -21587,6 +22168,13 @@
      "text": "Yes! The dog is in the basket.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "09107fd12a62c2",
+     "text": "What if night never came? When would you sleep?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -22296,6 +22884,13 @@
      ]
     },
     {
+     "key": "0a558a971eec1f",
+     "text": "One day, a crown appeared.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "0a584b78afe598",
      "text": "Which number comes before forty-four?",
      "games": [
@@ -22314,6 +22909,13 @@
      "text": "Neptune",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "0a5b862001c690",
+     "text": "One day, a telescope appeared.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -22547,6 +23149,13 @@
      "text": "fifty-three",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0add61334054ad",
+     "text": "What if a dragon knocked on your door? What would you say?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -23443,10 +24052,24 @@
      ]
     },
     {
+     "key": "0c7d8693a4d708",
+     "text": "Once upon a time there was a superhero.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "0c7f5531e86a07",
      "text": "Which letter comes after ess?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0c956d91379127",
+     "text": "What if you could breathe underwater? What would you find?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -23593,6 +24216,13 @@
      ]
     },
     {
+     "key": "0cc3d038577913",
+     "text": "It all happened next to a volcano.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "0cc7797c684ece",
      "text": "Well done! Every piece is loose!",
      "games": [
@@ -23689,6 +24319,13 @@
      "text": "You got 90 points!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0cec4be2524b0b",
+     "text": "What if your toys woke up at night? What would they play?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -23805,6 +24442,13 @@
      ]
     },
     {
+     "key": "0d132ac9655707",
+     "text": "Once upon a time there was a ghost.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "0d1431369ac5a2",
      "text": "Yes! The plane is not something to wear.",
      "games": [
@@ -23837,6 +24481,13 @@
      "text": "The balloon is a toy. Try again!",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "0d22df3643d626",
+     "text": "What if you had a robot? What would you ask it to do?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -24100,6 +24751,13 @@
      ]
     },
     {
+     "key": "0da1c13e29647a",
+     "text": "Suddenly, a secret door opened!",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "0da54e2227ab75",
      "text": "and some cherries: they're the same.",
      "games": [
@@ -24125,6 +24783,13 @@
      "text": "You got 22 points!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0dcc48ad4b8531",
+     "text": "It all happened in a big city.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -24433,6 +25098,13 @@
      ]
     },
     {
+     "key": "0e502eb90a3db8",
+     "text": "What if you lived on the Moon? What would a day there be like?",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "0e503c073beefb",
      "text": "What is four times three?",
      "games": [
@@ -24444,6 +25116,13 @@
      "text": "The North Star",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "0e5289f17166a6",
+     "text": "Suddenly, everything began to float!",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -24551,6 +25230,13 @@
      "text": "Where is number ten?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0e7626ec727f6f",
+     "text": "It all happened on the Moon.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -25281,6 +25967,13 @@
      "text": "A banana",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "100386a9884126",
+     "text": "It all happened on an island.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -26030,6 +26723,13 @@
      ]
     },
     {
+     "key": "1166f19c06ef7a",
+     "text": "What if you were as small as an ant? What would you see?",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "117132be11a4f6",
      "text": "0 °C",
      "games": [
@@ -26308,6 +27008,13 @@
      "text": "It's quarter to ten.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "11ed9da6945f6a",
+     "text": "One day, a key appeared.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -26688,6 +27395,13 @@
      ]
     },
     {
+     "key": "12792bbbf6df75",
+     "text": "What if it rained sweets? How would you catch them?",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "127976280698e5",
      "text": "It's twenty past three.",
      "games": [
@@ -26730,6 +27444,13 @@
      ]
     },
     {
+     "key": "128ee32f21ca4f",
+     "text": "It all happened in a desert.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "1293f04ce13200",
      "text": "Yes! The cap is not a fruit.",
      "games": [
@@ -26748,6 +27469,13 @@
      "text": "Our ears",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "12988106d6f8b2",
+     "text": "Once upon a time there was a cat.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -26804,6 +27532,13 @@
      "text": "The answer was: An astronaut",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "12b80d257e0a91",
+     "text": "Suddenly, someone sneezed very loudly!",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -27246,6 +27981,13 @@
      ]
     },
     {
+     "key": "13c10d916f5b27",
+     "text": "Once upon a time there was a princess.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "13c15bd798977b",
      "text": "At night",
      "games": [
@@ -27288,6 +28030,13 @@
      ]
     },
     {
+     "key": "13d910d407565d",
+     "text": "Once upon a time there was a robot.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "13dd7e431b15e2",
      "text": "What letter does ukulele start with?",
      "games": [
@@ -27307,6 +28056,13 @@
      "games": [
       "lettersNumbers",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "13e1b18b7d1be0",
+     "text": "Once upon a time there was an alien.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -27487,6 +28243,13 @@
      ]
     },
     {
+     "key": "141a2db08fe9c8",
+     "text": "What if the sky were green? What colour would the grass be?",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "141b2b59d452fa",
      "text": "Take the helmet to the right place!",
      "games": [
@@ -27505,6 +28268,13 @@
      "text": "pear",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "141dfa83e05d30",
+     "text": "Once upon a time there was an astronaut.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -27930,6 +28700,13 @@
      ]
     },
     {
+     "key": "14e6f56c6af1a9",
+     "text": "You make up the ending!",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "14ea1ff14f2012",
      "text": "Find the ball out of the basket.",
      "games": [
@@ -27983,6 +28760,13 @@
      "text": "What is six times ten?",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "15042cfd26ca08",
+     "text": "Suddenly, everything turned upside down!",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -28076,6 +28860,13 @@
      "text": "Oops, not the school! Try another path.",
      "games": [
       "connectPaths"
+     ]
+    },
+    {
+     "key": "1526021af1c6c3",
+     "text": "It all happened in a forest.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -28509,6 +29300,13 @@
      ]
     },
     {
+     "key": "15e44f96a0d2fd",
+     "text": "One day, a mystery gift appeared.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "15ed2160fa0d13",
      "text": "The answer was: Water",
      "games": [
@@ -28541,6 +29339,13 @@
      "text": "What is one times ten?",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "15f4ad5a47a045",
+     "text": "What if you found a magic door in your room? Where would it lead?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -28751,6 +29556,13 @@
      "text": "In a nest",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "1646bc15fa0acc",
+     "text": "What if your house were made of chocolate? Which part would you eat?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -28998,6 +29810,13 @@
      "text": "It's twenty to seven.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "16cfa7c148d8bc",
+     "text": "Once upon a time there was a fairy.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -29296,6 +30115,13 @@
      ]
     },
     {
+     "key": "17568d75738ab0",
+     "text": "It all happened on a snowy mountain.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "175dc267ffd81d",
      "text": "sixty-five",
      "games": [
@@ -29429,10 +30255,24 @@
      ]
     },
     {
+     "key": "17d2c291d45b81",
+     "text": "Suddenly, it rained sweets!",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "17d47ffb333f10",
      "text": "Yes! The strawberry is not a vehicle.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "17d7b2f69c01aa",
+     "text": "One day, a giant cake appeared.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -29769,6 +30609,13 @@
      ]
     },
     {
+     "key": "1862c653687f0b",
+     "text": "Once upon a time there was a dinosaur.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "186b1e67aca6f3",
      "text": "Yes! Thirty-four!",
      "games": [
@@ -29949,6 +30796,13 @@
      "text": "Five times eight is forty.",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "18b8e7f6c185f6",
+     "text": "What if you could invent a new animal? What would it look like and what would it be called?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -30487,6 +31341,13 @@
      "text": "Which number comes before thirty?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "19b7a398919303",
+     "text": "Suddenly, everything became tiny!",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -31036,6 +31897,20 @@
      ]
     },
     {
+     "key": "1ace53c8db1201",
+     "text": "It all happened in a castle.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
+     "key": "1ad1bc504f5f12",
+     "text": "And what happened next?",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "1ad408b79ddbf1",
      "text": "What is six times two?",
      "games": [
@@ -31089,6 +31964,13 @@
      "text": "Well done! They're in order!",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1aecfa0051bd70",
+     "text": "One day, a talking book appeared.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -31194,6 +32076,13 @@
      "text": "It's twenty-five past eight.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "1b0d571bdef45b",
+     "text": "Suddenly, a storm came!",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -31334,6 +32223,13 @@
      "text": "Yes! The cat is behind the boxes.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1b56a61a8a05a5",
+     "text": "Suddenly, magic music started to play!",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -31645,6 +32541,13 @@
      "text": "Which number comes before forty-six?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1bf665314afcbd",
+     "text": "What if you could sleep on a cloud? What would you dream about?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -33002,6 +33905,13 @@
      ]
     },
     {
+     "key": "1e512aa0f324d3",
+     "text": "One day, a shiny stone appeared.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "1e51a6cd8a8df4",
      "text": "ninety-three",
      "games": [
@@ -33126,6 +34036,13 @@
      "text": "The lungs",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "1e898b54286c21",
+     "text": "One day, a treasure map appeared.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -33404,6 +34321,13 @@
      ]
     },
     {
+     "key": "1f18142e45de57",
+     "text": "Once upon a time there was a wizard.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "1f19958111bcd2",
      "text": "The answer was: In a nest",
      "games": [
@@ -33464,6 +34388,13 @@
      "text": "Where is you?",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "1f2c50e67653a3",
+     "text": "It all happened on top of a cloud.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -33587,6 +34518,13 @@
      ]
     },
     {
+     "key": "1f5c944ebc5400",
+     "text": "What if you could be invisible for a day? What would you do?",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "1f60949e67565c",
      "text": "A strawberry",
      "games": [
@@ -33619,6 +34557,13 @@
      "text": "What shape is it?",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "1f660caeb6d491",
+     "text": "What if you had a pet dinosaur? How would you look after it?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -33834,6 +34779,13 @@
      ]
     },
     {
+     "key": "1fbf3a203b8047",
+     "text": "Once upon a time there was a unicorn.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "1fc4e8bc8ec2d3",
      "text": "Blue",
      "games": [
@@ -33873,6 +34825,13 @@
      "text": "Landing! You keep 10 stars.",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "1fd9862bd63274",
+     "text": "It all happened in a circus.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -33944,11 +34903,18 @@
      "games": [
       "oddOneOut"
      ]
+    },
+    {
+     "key": "1ffef4772aaae4",
+     "text": "Suddenly, all the lights went out!",
+     "games": [
+      "storyMaker"
+     ]
     }
    ]
   },
   "pt": {
-   "count": 2405,
+   "count": 2474,
    "phrases": [
     {
      "key": "0002f540f27073",
@@ -34027,6 +34993,13 @@
      "text": "quinhentos e",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "00220e546b2fb7",
+     "text": "Inventa tu o final!",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -34151,6 +35124,13 @@
      ]
     },
     {
+     "key": "005b6278eda6c6",
+     "text": "Um dia, apareceu um livro que falava.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "005d75584834f1",
      "text": "Que letra vem depois do ó?",
      "games": [
@@ -34177,6 +35157,13 @@
      "games": [
       "lettersNumbers",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0084d98cf10a70",
+     "text": "De repente, ficou tudo de pernas para o ar!",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -34557,6 +35544,13 @@
      "text": "Isso é o autocarro da escola. Tenta outra vez!",
      "games": [
       "schoolThings"
+     ]
+    },
+    {
+     "key": "0154b3e01ce921",
+     "text": "Era uma vez um astronauta.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -35061,6 +36055,13 @@
      ]
     },
     {
+     "key": "02566b2de64f6b",
+     "text": "Era uma vez um robô.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "025d46ecdae7ea",
      "text": "Dez vezes quatro, quarenta.",
      "games": [
@@ -35521,6 +36522,13 @@
      ]
     },
     {
+     "key": "035628d008a8f4",
+     "text": "De repente, tudo começou a flutuar!",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "03578afd7589f2",
      "text": "Encontra o ursinho debaixo da árvore.",
      "games": [
@@ -35574,6 +36582,13 @@
      "text": "Que veículo é?",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "03740573fe2889",
+     "text": "E se tivesses o tamanho de uma formiga? O que verias?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -35719,6 +36734,13 @@
      ]
     },
     {
+     "key": "03a6ea960b8cc5",
+     "text": "Era uma vez um fantasma.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "03a8851808f0aa",
      "text": "quarenta",
      "games": [
@@ -35808,6 +36830,13 @@
      "text": "Encontra o gato ao lado da mesa.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "03e2aba3ad1b23",
+     "text": "Um dia, apareceu uma chave.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -37188,6 +38217,13 @@
      ]
     },
     {
+     "key": "0692a606c213ff",
+     "text": "E se vivesses na Lua? Como seria um dia lá?",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "0693607fb08ece",
      "text": "Que número vem depois do quarenta e quatro?",
      "games": [
@@ -37258,6 +38294,13 @@
      ]
     },
     {
+     "key": "06bddf4009e425",
+     "text": "De repente, tocou uma música mágica!",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "06c02cddc69cfe",
      "text": "quarenta e oito",
      "games": [
@@ -37298,6 +38341,13 @@
      "text": "São onze menos vinte.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "06d073ee3f3639",
+     "text": "E se o céu fosse verde? De que cor seria a relva?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -37411,6 +38461,20 @@
      "text": "O piano",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "06ff6e26b6b1b3",
+     "text": "E se encontrasses uma porta mágica no teu quarto? Onde iria dar?",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
+     "key": "07073cb6bb44df",
+     "text": "E se chovessem rebuçados? Como os apanharias?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -37589,6 +38653,13 @@
      ]
     },
     {
+     "key": "0755662549c75e",
+     "text": "Tudo aconteceu num circo.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "0755891a65bab9",
      "text": "Esse é o ele.",
      "games": [
@@ -37708,6 +38779,13 @@
      ]
     },
     {
+     "key": "077af08250b7e7",
+     "text": "De repente, apareceu um arco-íris!",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "077b4741ad133e",
      "text": "Sim! A maçã não é um brinquedo.",
      "games": [
@@ -37740,6 +38818,13 @@
      "text": "Um pintainho",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "0789690f08b8b6",
+     "text": "Tudo aconteceu num deserto.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -37789,6 +38874,13 @@
      ]
     },
     {
+     "key": "07a3c9cc59836e",
+     "text": "Tudo aconteceu em cima de uma nuvem.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "07a96d17df1619",
      "text": "O de orelha",
      "games": [
@@ -37835,6 +38927,13 @@
      "text": "Quanto é dez vezes nove?",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "07dbf1d3f6f64b",
+     "text": "E se nunca fosse de noite? Quando dormirias?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -38105,6 +39204,13 @@
      ]
     },
     {
+     "key": "08824e35d878db",
+     "text": "De repente, os animais começaram a falar!",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "088379d695abb6",
      "text": "Sim! Trinta e seis.",
      "games": [
@@ -38200,6 +39306,13 @@
      "text": "O círculo",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "08cc9eaa24b1f0",
+     "text": "Tudo aconteceu no fundo do mar.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -40431,6 +41544,13 @@
      ]
     },
     {
+     "key": "0cd018ddf5d89a",
+     "text": "De repente, chegou uma tempestade!",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "0cd032ced270da",
      "text": "Chegaste às estrelas!",
      "games": [
@@ -40449,6 +41569,13 @@
      "text": "Procura o animal que está na tua carta e na do meio. Toca nele e levas a carta do meio! Ganha quem tiver mais cartas no fim.",
      "games": [
       "twinAnimals"
+     ]
+    },
+    {
+     "key": "0cd618c78b70ea",
+     "text": "Era uma vez um dragão.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -40618,6 +41745,13 @@
      "games": [
       "alphabet",
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0d2b83af312003",
+     "text": "Um dia, apareceu um guarda-chuva.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -41073,6 +42207,13 @@
      ]
     },
     {
+     "key": "0dbf0df2283ebd",
+     "text": "E se tivesses um dinossauro de estimação? Como tratarias dele?",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "0dc0c059f279bc",
      "text": "Sim! A banana não é um brinquedo.",
      "games": [
@@ -41105,6 +42246,13 @@
      "text": "Um morango",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "0dcd8cb661eb84",
+     "text": "De repente, abriu-se uma porta secreta!",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -41715,6 +42863,20 @@
      ]
     },
     {
+     "key": "0ebda12dd7d39d",
+     "text": "Era uma vez um gato.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
+     "key": "0ec0a8706af0d1",
+     "text": "E se pudesses voar? Para onde irias primeiro?",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "0ec58bb397ce3c",
      "text": "Onde está o número dezanove?",
      "games": [
@@ -41839,6 +43001,20 @@
      "text": "Que número vem depois do oito?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0efd8ed0a16bb4",
+     "text": "Um dia, apareceu uma pedra brilhante.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
+     "key": "0efe0cc387041b",
+     "text": "Tudo aconteceu ao pé de um vulcão.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -41972,6 +43148,13 @@
      "text": "Quantas patas tem um gato?",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "0f3267c81e27f9",
+     "text": "E se pudesses ficar invisível durante um dia? O que farias?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -42144,6 +43327,20 @@
      ]
     },
     {
+     "key": "0f779231403ffc",
+     "text": "Era uma vez um unicórnio.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
+     "key": "0f78c9bd9ba51d",
+     "text": "De repente, tudo ficou minúsculo!",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "0f7af56811e26d",
      "text": "O balão é um brinquedo. Tenta outra vez!",
      "games": [
@@ -42211,6 +43408,13 @@
      "text": "Sim, é laranja, como a abóbora!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "0f8f5640a3ffe8",
+     "text": "E se pudesses respirar debaixo de água? O que encontrarias?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -42910,6 +44114,13 @@
      ]
     },
     {
+     "key": "10d3a912afb7cd",
+     "text": "De repente, alguém espirrou muito alto!",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "10d438dc0eb392",
      "text": "Octógono! Muito bem!",
      "games": [
@@ -42978,6 +44189,13 @@
      "text": "setenta e dois",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1103158c72cf6d",
+     "text": "De repente, choveram rebuçados!",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -43189,6 +44407,13 @@
      "text": "Que letra vem antes do pê?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "11600f5e4494b2",
+     "text": "Um dia, apareceu um ovo enorme.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -43473,6 +44698,13 @@
      ]
     },
     {
+     "key": "11de6b6cd3b63b",
+     "text": "Um dia, apareceu uma varinha mágica.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "11e50063aec4ea",
      "text": "Que relógio marca estas horas?",
      "games": [
@@ -43484,6 +44716,13 @@
      "text": "Sim! Quarenta e quatro.",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "11e93f42fbb3ad",
+     "text": "Era uma vez uma princesa.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -43920,10 +45159,24 @@
      ]
     },
     {
+     "key": "1296d70f281e4c",
+     "text": "Um dia, apareceu um balão vermelho.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "129774752e0105",
      "text": "Quantos jogadores de uma equipa de futebol estão ao mesmo tempo em campo?",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "12a431eaf623db",
+     "text": "E o que aconteceu a seguir?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -44427,6 +45680,13 @@
      ]
     },
     {
+     "key": "13b10320760663",
+     "text": "E se os teus brinquedos acordassem à noite? A que brincariam?",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "13b1d2572eeb47",
      "text": "Que número vem antes do dezassete?",
      "games": [
@@ -44516,6 +45776,13 @@
      "text": "São oito menos cinco.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "13d767b43c2f40",
+     "text": "Tudo aconteceu num castelo.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -44699,6 +45966,13 @@
      "text": "São seis e meia.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "144e2bbf7eae36",
+     "text": "Tudo aconteceu numa grande cidade.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -45385,6 +46659,13 @@
      ]
     },
     {
+     "key": "15770c171d0bc0",
+     "text": "Um dia, apareceu um presente misterioso.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "1578cd8ce43292",
      "text": "Ups, o coelho não! Experimenta outro caminho.",
      "games": [
@@ -45771,6 +47052,13 @@
      ]
     },
     {
+     "key": "162ffe6465ad25",
+     "text": "De repente, começou a nevar!",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "1630c60618c560",
      "text": "cinco mil",
      "games": [
@@ -45904,6 +47192,13 @@
      ]
     },
     {
+     "key": "167077434034bf",
+     "text": "Um dia, apareceu um telescópio.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "16780f5c7a1f62",
      "text": "trinta e nove",
      "games": [
@@ -45979,6 +47274,13 @@
      "text": "Sim! O porco não é roupa.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "169a7a935cc995",
+     "text": "Era uma vez um extraterrestre.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -47006,6 +48308,13 @@
      ]
     },
     {
+     "key": "182b0220e511a5",
+     "text": "Tudo aconteceu numa floresta.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "18347e9da6f81e",
      "text": "Onde está o vê?",
      "games": [
@@ -47232,6 +48541,13 @@
      ]
     },
     {
+     "key": "18b070541be565",
+     "text": "E se os animais falassem? O que te diria um cão?",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "18b32341e18d5c",
      "text": "Sim! O porco faz oinc oinc!",
      "games": [
@@ -47422,6 +48738,13 @@
      ]
     },
     {
+     "key": "18f7fdcfb71722",
+     "text": "Era uma vez um super-herói.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "18f9cb5cc11f28",
      "text": "Sim! A rã não é um brinquedo.",
      "games": [
@@ -47454,6 +48777,13 @@
      "text": "Ups, a chuva não! Experimenta outro caminho.",
      "games": [
       "connectPaths"
+     ]
+    },
+    {
+     "key": "190a10432f4fe7",
+     "text": "E se a tua casa fosse de chocolate? Que parte comerias?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -47566,6 +48896,13 @@
      "text": "Sim! A pera não é um brinquedo.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "193817c7b41d61",
+     "text": "Um dia, apareceu um bolo gigante.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -47693,6 +49030,13 @@
      "text": "Dez vezes um, dez.",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "1971d4a01ecba4",
+     "text": "Tudo aconteceu numa ilha.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -48337,6 +49681,13 @@
      ]
     },
     {
+     "key": "1a913f24dece6d",
+     "text": "Tudo aconteceu na Lua.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "1a9447c0f9b184",
      "text": "Sim, é laranja, como a cenoura!",
      "games": [
@@ -48348,6 +49699,13 @@
      "text": "esse",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1a9827533f3718",
+     "text": "E se um dragão batesse à tua porta? O que lhe dirias?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -48369,6 +49727,13 @@
      "text": "Muito bem! Os dentes estão na boca.",
      "games": [
       "connectPaths"
+     ]
+    },
+    {
+     "key": "1aa4afc93a8563",
+     "text": "Um dia, apareceu um mapa do tesouro.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -48569,6 +49934,13 @@
      ]
     },
     {
+     "key": "1b155e06192199",
+     "text": "E se tivesses um robô? O que lhe pedirias para fazer?",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "1b16f03f154a55",
      "text": "Procura o animal que está numa das tuas cartas e na do meio. Toca nele e essa carta vira-se! Ganha quem virar todas primeiro.",
      "games": [
@@ -48754,6 +50126,13 @@
      ]
     },
     {
+     "key": "1b6b79867cc471",
+     "text": "E se pudesses inventar um animal novo? Como seria e como se chamaria?",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "1b6c96023a7aaa",
      "text": "A resposta era: Marte",
      "games": [
@@ -48839,6 +50218,13 @@
      ]
     },
     {
+     "key": "1b8128085684a5",
+     "text": "Vamos inventar histórias! Escolhe um jogo.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "1b81ae77e7e1ca",
      "text": "sessenta e oito",
      "games": [
@@ -48885,6 +50271,13 @@
      "text": "É a tua vez, foguetão verde!",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "1b9064e5873fea",
+     "text": "E se pudesses dormir numa nuvem? O que sonharias?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -49184,6 +50577,13 @@
      ]
     },
     {
+     "key": "1c4227b3b07cf5",
+     "text": "De repente, apagaram-se todas as luzes!",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "1c455eada1f3b5",
      "text": "Aqui, o ursinho está em cima da cadeira. Tenta outra vez!",
      "games": [
@@ -49280,6 +50680,13 @@
      "text": "Sim! O porco não é uma fruta.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "1c6d8bdf908347",
+     "text": "E se vivesses no alto de uma árvore? Como subirias?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -49593,6 +51000,13 @@
      ]
     },
     {
+     "key": "1d0aea19e21733",
+     "text": "Tudo aconteceu numa montanha cheia de neve.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "1d0b642fa9ed84",
      "text": "Ups, a bicicleta não! Experimenta outro caminho.",
      "games": [
@@ -49770,6 +51184,13 @@
      ]
     },
     {
+     "key": "1d7746a5139a80",
+     "text": "Era uma vez uma fada.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "1d77f98fdd1d25",
      "text": "Sim! Zê de zebra.",
      "games": [
@@ -49789,6 +51210,13 @@
      "text": "O que mede um termómetro?",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "1d855b2b6d9fbc",
+     "text": "Um dia, apareceu uma coroa.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -50036,6 +51464,13 @@
      "text": "Que letra vem antes do quê?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1e29cc8188a03e",
+     "text": "Era uma vez um dinossauro.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -50496,6 +51931,13 @@
      ]
     },
     {
+     "key": "1f0af52a93005c",
+     "text": "Tudo aconteceu numa escola.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "1f0d0171eb6a9c",
      "text": "O de ônibus",
      "games": [
@@ -50536,6 +51978,13 @@
      "games": [
       "quizRocket",
       "shapeSorter"
+     ]
+    },
+    {
+     "key": "1f1a5799792ced",
+     "text": "Era uma vez um feiticeiro.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -50937,7 +52386,7 @@
    ]
   },
   "fr": {
-   "count": 2423,
+   "count": 2492,
    "phrases": [
     {
      "key": "00051b1d7aef33",
@@ -50965,6 +52414,13 @@
      "text": "zoo",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "000fba6141411b",
+     "text": "Un jour, on trouva une couronne.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -51028,6 +52484,13 @@
      "text": "Oui ! Le manteau, ce n'est pas un animal.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "002e296e04b3e0",
+     "text": "Un jour, on trouva une baguette magique.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -51349,6 +52812,13 @@
      ]
     },
     {
+     "key": "00c2e0e399619e",
+     "text": "Et si tu vivais sur la Lune ? Comment serait une journée là-bas ?",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "00c2e2c6bdd31a",
      "text": "Six fois dix, soixante.",
      "games": [
@@ -51558,6 +53028,13 @@
      "text": "Il est neuf heures moins vingt.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "0145c5c2920915",
+     "text": "Tout s'est passé sur une montagne enneigée.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -52094,6 +53571,13 @@
      ]
     },
     {
+     "key": "027c33487b7e57",
+     "text": "Il était une fois une princesse.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "027cd939a5e3c8",
      "text": "Il est quatre heures vingt-cinq.",
      "games": [
@@ -52192,6 +53676,13 @@
      ]
     },
     {
+     "key": "02beb71768e0b4",
+     "text": "Soudain, tout s’est mis à flotter !",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "02c288e1559624",
      "text": "Tu as gagné 13 points !",
      "games": [
@@ -52217,6 +53708,13 @@
      "text": "Quel nombre vient après vingt-huit ?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "02d542e5ace5e5",
+     "text": "Et si la nuit ne tombait jamais ? Quand dormirais-tu ?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -52785,6 +54283,13 @@
      "text": "deux mille",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "03ea1c38fdd6b7",
+     "text": "Et si tu pouvais inventer un nouvel animal ? À quoi ressemblerait-il et comment s’appellerait-il ?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -53566,6 +55071,13 @@
      ]
     },
     {
+     "key": "0524bb4b1d6328",
+     "text": "Soudain, tout s’est retrouvé à l’envers !",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "05260b87366a8e",
      "text": "Oui ! Le cochon fait groin groin !",
      "games": [
@@ -53584,6 +55096,13 @@
      "text": "Six fois un, six.",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "0529f66e33dda9",
+     "text": "Soudain, il a plu des bonbons !",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -53967,6 +55486,13 @@
      ]
     },
     {
+     "key": "05ba4f969be380",
+     "text": "Il était une fois un fantôme.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "05ba58cf411b95",
      "text": "Ça, c'est elle.",
      "games": [
@@ -54175,6 +55701,13 @@
      "text": "Ici, le chat est devant le panier. Essaie encore !",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0639ac3dc17739",
+     "text": "Il était une fois un robot.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -54637,6 +56170,13 @@
      ]
     },
     {
+     "key": "0722648cf3c4ef",
+     "text": "Soudain, toutes les lumières se sont éteintes !",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "0732c18b90b9a8",
      "text": "Ici, l'ourson est devant le panier. Essaie encore !",
      "games": [
@@ -54832,6 +56372,13 @@
      "text": "Oui ! L'ourson est près de l'arbre.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0785fcf8fa4d02",
+     "text": "Tout s'est passé dans une forêt.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -55109,6 +56656,13 @@
      ]
     },
     {
+     "key": "08137ffca083e1",
+     "text": "Tout s'est passé sur la Lune.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "081435bae221a4",
      "text": "Trouve l'ourson à côté du lit.",
      "games": [
@@ -55207,6 +56761,13 @@
      ]
     },
     {
+     "key": "083c5d6f2af9d2",
+     "text": "Un jour, on trouva un œuf énorme.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "083cbac4db96ba",
      "text": "Oui ! Elle comme lion !",
      "games": [
@@ -55226,6 +56787,13 @@
      "text": "Oui ! La pomme, ce n'est pas un jouet.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "083dab55eacaa3",
+     "text": "Il était une fois une fée.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -56100,6 +57668,13 @@
      ]
     },
     {
+     "key": "09d81d2720105e",
+     "text": "Tout s'est passé sur une île.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "09dd5e16d38895",
      "text": "Le Kilimandjaro",
      "games": [
@@ -56320,6 +57895,13 @@
      ]
     },
     {
+     "key": "0a4da70ddac440",
+     "text": "Soudain, une porte secrète s’est ouverte !",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "0a573b022d5e2e",
      "text": "Oui ! Le lapin, ce n'est pas un fruit.",
      "games": [
@@ -56334,10 +57916,24 @@
      ]
     },
     {
+     "key": "0a610eda94510a",
+     "text": "Un jour, on trouva une clé.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "0a652d774d9285",
      "text": "Combien font quatre fois six ?",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "0a68c706057fde",
+     "text": "Et si les animaux parlaient ? Que te dirait un chien ?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -56523,6 +58119,13 @@
      "text": "Quel nombre vient avant trois ?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0ad524aed39744",
+     "text": "Tout s'est passé près d’un volcan.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -57433,6 +59036,13 @@
      ]
     },
     {
+     "key": "0c72c9da192cf5",
+     "text": "Un jour, on trouva un gâteau géant.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "0c7677baa54f06",
      "text": "Combien font huit fois six ?",
      "games": [
@@ -57535,6 +59145,13 @@
      "text": "Tu as gagné 2 points !",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0ca2cce9c4dacd",
+     "text": "Soudain, une musique magique a retenti !",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -57656,6 +59273,13 @@
      "text": "Ici, le chien est devant les boîtes. Essaie encore !",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0ce8960661e23d",
+     "text": "Et s’il pleuvait des bonbons ? Comment les attraperais-tu ?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -57914,6 +59538,13 @@
      ]
     },
     {
+     "key": "0d636f04c1019c",
+     "text": "Tout s'est passé dans une grande ville.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "0d64692ca0f72f",
      "text": "trente",
      "games": [
@@ -58083,6 +59714,13 @@
      ]
     },
     {
+     "key": "0dbe0139a4de8e",
+     "text": "Et si tu avais un dinosaure de compagnie ? Comment t’en occuperais-tu ?",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "0dc03fb4e1bee9",
      "text": "Oui ! Le ballon est sur une boîte.",
      "games": [
@@ -58101,6 +59739,13 @@
      "text": "Combien font sept fois six ?",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "0dccc4a6f325a6",
+     "text": "Et si tu pouvais devenir invisible pendant une journée ? Que ferais-tu ?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -58432,6 +60077,13 @@
      "text": "Ici, l'ourson est devant les boîtes. Essaie encore !",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0e611ce38d0b5d",
+     "text": "Soudain, les animaux se sont mis à parler !",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -58881,6 +60533,13 @@
      ]
     },
     {
+     "key": "0f28470bbb7a65",
+     "text": "Et si le ciel était vert ? De quelle couleur serait l’herbe ?",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "0f2d72f3829822",
      "text": "Oui ! Le ballon est entre les boîtes.",
      "games": [
@@ -58983,6 +60642,13 @@
      "text": "Ici, le chien est sur la boîte. Essaie encore !",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0f6b8ce9fcc33f",
+     "text": "Soudain, un arc-en-ciel est apparu !",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -60224,6 +61890,13 @@
      ]
     },
     {
+     "key": "11a63b93a8f2a8",
+     "text": "Et si tu pouvais dormir sur un nuage ? De quoi rêverais-tu ?",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "11aab6d65c73f7",
      "text": "La réponse était : La température",
      "games": [
@@ -60462,6 +62135,13 @@
      "text": "Il est deux heures et demie.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "121eb5f10e949a",
+     "text": "Un jour, on trouva un télescope.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -60765,6 +62445,13 @@
      "text": "Bravo ! La fusée est arrivée sur la planète !",
      "games": [
       "maze"
+     ]
+    },
+    {
+     "key": "12978334727525",
+     "text": "Un jour, on trouva un parapluie.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -61150,6 +62837,13 @@
      ]
     },
     {
+     "key": "133e002f6e085c",
+     "text": "Il était une fois un chat.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "133f60bc697588",
      "text": "Oui ! La pastèque, ce n'est pas un vêtement.",
      "games": [
@@ -61190,6 +62884,13 @@
      "games": [
       "lettersNumbers",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "135046fa0da38a",
+     "text": "Il était une fois une licorne.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -61804,6 +63505,13 @@
      ]
     },
     {
+     "key": "145cabd0d2115c",
+     "text": "Soudain, quelqu’un a éternué très fort !",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "14622590a89271",
      "text": "Oui ! C'est les ciseaux. On découpe le papier avec.",
      "games": [
@@ -62254,6 +63962,13 @@
      "text": "Tu as gagné 72 points !",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "156c0c9e5d6f04",
+     "text": "Et si un dragon frappait à ta porte ? Que lui dirais-tu ?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -62728,6 +64443,13 @@
      ]
     },
     {
+     "key": "1637c05e6c21c8",
+     "text": "Un jour, on trouva un livre qui parlait.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "1638751e2bc552",
      "text": "Aide la voiture rouge à sortir de l'embouteillage !",
      "games": [
@@ -62739,6 +64461,13 @@
      "text": "quatre-vingt-quinze",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1638c80bde6271",
+     "text": "Et si tu avais un robot ? Que lui demanderais-tu de faire ?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -62798,6 +64527,13 @@
      ]
     },
     {
+     "key": "16546470694d9f",
+     "text": "Et si tu avais la taille d’une fourmi ? Que verrais-tu ?",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "165822ef66376e",
      "text": "Tu as gagné 68 points !",
      "games": [
@@ -62817,6 +64553,13 @@
      "text": "Il est deux heures dix.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "16606ebc8c00f9",
+     "text": "Tout s'est passé sur un nuage.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -63007,6 +64750,13 @@
      "text": "25",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "16a85bd2223e99",
+     "text": "Un jour, on trouva une carte au trésor.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -63235,6 +64985,13 @@
      ]
     },
     {
+     "key": "171c70d68ced48",
+     "text": "Soudain, un orage est arrivé !",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "171ca491b501c5",
      "text": "Il est cinq heures et demie.",
      "games": [
@@ -63419,6 +65176,13 @@
      ]
     },
     {
+     "key": "1769440dc4b2ba",
+     "text": "Un jour, on trouva une pierre brillante.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "176b2245ac4a46",
      "text": "Combien font neuf fois huit ?",
      "games": [
@@ -63475,6 +65239,13 @@
      ]
     },
     {
+     "key": "178a6af36c17e6",
+     "text": "Un jour, on trouva un ballon rouge.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "178c371445e856",
      "text": "O comme oiseau",
      "games": [
@@ -63507,6 +65278,13 @@
      "text": "E! Bravo !",
      "games": [
       "drawNumbers"
+     ]
+    },
+    {
+     "key": "17915a3f0af6e3",
+     "text": "Il était une fois un extraterrestre.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -63570,6 +65348,13 @@
      "text": "Ici, le chien est à côté de la boîte. Essaie encore !",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "17ae96149810f6",
+     "text": "Soudain, tout est devenu minuscule !",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -63712,6 +65497,13 @@
      "text": "Il est trois heures moins vingt.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "17f7756716f49d",
+     "text": "Tout s'est passé dans une école.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -64361,6 +66153,13 @@
      ]
     },
     {
+     "key": "1924488f707ea3",
+     "text": "C'est toi qui inventes la fin !",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "1924bf75a9e1de",
      "text": "Oui ! Le ballon, ce n'est pas un vêtement.",
      "games": [
@@ -64449,6 +66248,13 @@
      "text": "Ramasse les étoiles et emmène le chien jusqu'à l'os.",
      "games": [
       "maze"
+     ]
+    },
+    {
+     "key": "194ad15a5160cb",
+     "text": "Tout s'est passé dans un château.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -64547,6 +66353,13 @@
      "text": "Quel nombre vient après quarante et un ?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "197757387db39c",
+     "text": "Un jour, on trouva un cadeau mystérieux.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -64673,6 +66486,20 @@
      "text": "Quel nombre vient avant quarante-deux ?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "19aa15616ce888",
+     "text": "Il était une fois un dinosaure.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
+     "key": "19ab76b50f15ef",
+     "text": "Et si tu vivais en haut d’un arbre ? Comment monterais-tu ?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -65189,6 +67016,13 @@
      ]
     },
     {
+     "key": "1aa799364e395f",
+     "text": "Et si tu pouvais voler ? Où irais-tu en premier ?",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "1aa8d004761dcd",
      "text": "Montre-moi : Arroser les plantes",
      "games": [
@@ -65200,6 +67034,13 @@
      "text": "Ça, c'est pé.",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "1aa961aca5ef25",
+     "text": "Soudain, il s’est mis à neiger !",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -65697,6 +67538,13 @@
      ]
     },
     {
+     "key": "1bbc878c258714",
+     "text": "Il était une fois un super-héros.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "1bc18c56629f55",
      "text": "la pluie",
      "games": [
@@ -65951,10 +67799,31 @@
      ]
     },
     {
+     "key": "1c22ae765b72ac",
+     "text": "Tout s'est passé dans un cirque.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
+     "key": "1c282c043d53c9",
+     "text": "Il était une fois un magicien.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "1c2898d63f1e76",
      "text": "Par quelle lettre commence olive ?",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "1c297ddde910a4",
+     "text": "Inventons des histoires ! Choisis un jeu.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -66004,6 +67873,13 @@
      "text": "Quel nombre vient après quarante-huit ?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1c3d14f436e544",
+     "text": "Tout s'est passé au fond de la mer.",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -66173,6 +68049,13 @@
      "text": "Montre-moi : Faire le lit",
      "games": [
       "chores"
+     ]
+    },
+    {
+     "key": "1c9531cfc7b50f",
+     "text": "Et si tu pouvais respirer sous l’eau ? Que trouverais-tu ?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -66696,6 +68579,13 @@
      ]
     },
     {
+     "key": "1d6cac5b3ffad0",
+     "text": "Il était une fois un dragon.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "1d766e0ce152f5",
      "text": "Où est le nombre quarante-quatre ?",
      "games": [
@@ -66770,6 +68660,13 @@
      "text": "I comme insecte",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "1da148061f5254",
+     "text": "Et si ta maison était en chocolat ? Quel morceau mangerais-tu ?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -67133,6 +69030,13 @@
      ]
     },
     {
+     "key": "1e40c6a921114f",
+     "text": "Tout s'est passé dans un désert.",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "1e45777140a12f",
      "text": "L’océan Austral",
      "games": [
@@ -67386,10 +69290,24 @@
      ]
     },
     {
+     "key": "1ed36152a5f861",
+     "text": "Et que s'est-il passé ensuite ?",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "1ed55063ad650b",
      "text": "quatre-vingt-six",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1edad2a65e82f9",
+     "text": "Et si tes jouets se réveillaient la nuit ? À quoi joueraient-ils ?",
+     "games": [
+      "storyMaker"
      ]
     },
     {
@@ -67589,6 +69507,13 @@
      ]
     },
     {
+     "key": "1f2bd63dabadbe",
+     "text": "Et si tu trouvais une porte magique dans ta chambre ? Où mènerait-elle ?",
+     "games": [
+      "storyMaker"
+     ]
+    },
+    {
      "key": "1f302d66258752",
      "text": "L'ours en peluche, c'est un jouet. Essaie encore !",
      "games": [
@@ -67608,6 +69533,13 @@
      "text": "La réponse était : La vache",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "1f34e0a72cd2fa",
+     "text": "Il était une fois un astronaute.",
+     "games": [
+      "storyMaker"
      ]
     },
     {

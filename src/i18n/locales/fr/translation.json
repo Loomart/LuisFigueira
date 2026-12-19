@@ -245,6 +245,7 @@
         "Web Audio API",
         "Canvas & SVG",
         "IndexedDB",
+        "MediaRecorder API (enregistrer du son dans le navigateur)",
         "Kokoro TTS",
         "GitHub Actions",
         "GoatCounter (statistiques sans cookies)",
@@ -477,6 +478,10 @@
       "quizRocket": {
         "title": "Fusée futée",
         "description": "Un quiz pour 1 à 4 joueurs chacun son tour : réponds juste pour faire monter ta fusée jusqu’aux étoiles."
+      },
+      "storyMaker": {
+        "title": "Invente des histoires",
+        "description": "Lance les dés à histoires ou réponds à un « Et si… ? » et laisse parler ton imagination. Tu peux enregistrer ton histoire et l’écouter."
       }
     },
     "ticTacToe": {
@@ -2872,6 +2877,116 @@
           ]
         }
       }
+    },
+    "storyMaker": {
+      "intro": "Inventons des histoires ! Choisis un jeu.",
+      "modes": {
+        "dice": {
+          "title": "Dés à histoires",
+          "text": "Lance les dés et raconte la suite de l'histoire."
+        },
+        "whatIf": {
+          "title": "Et si… ?",
+          "text": "Des questions farfelues pour imaginer."
+        }
+      },
+      "diceNames": {
+        "hero": "Qui ?",
+        "place": "Où ?",
+        "thing": "Quoi ?",
+        "surprise": "Surprise !"
+      },
+      "yourTurn": "Et que s'est-il passé ensuite ? C'est toi qui inventes la fin !",
+      "rollAll": "Lancer les dés",
+      "tapToChange": "Touche un dé pour le changer.",
+      "listen": "Écouter",
+      "menu": "Menu",
+      "another": "Une autre question",
+      "record": "Enregistrer mon histoire",
+      "recordAgain": "Enregistrer à nouveau",
+      "stop": "Arrêter",
+      "listenMine": "Écouter mon histoire",
+      "deleteRecording": "Effacer l'enregistrement",
+      "micDenied": "Impossible d'utiliser le micro. Un adulte peut l'autoriser dans le navigateur.",
+      "micNote": "L'enregistrement reste seulement sur cet écran : il n'est ni gardé ni envoyé.",
+      "dice": {
+        "hero": {
+          "dragon": "Il était une fois un dragon.",
+          "princess": "Il était une fois une princesse.",
+          "robot": "Il était une fois un robot.",
+          "astronaut": "Il était une fois un astronaute.",
+          "wizard": "Il était une fois un magicien.",
+          "dinosaur": "Il était une fois un dinosaure.",
+          "unicorn": "Il était une fois une licorne.",
+          "cat": "Il était une fois un chat.",
+          "ghost": "Il était une fois un fantôme.",
+          "fairy": "Il était une fois une fée.",
+          "alien": "Il était une fois un extraterrestre.",
+          "superhero": "Il était une fois un super-héros."
+        },
+        "place": {
+          "castle": "Tout s'est passé dans un château.",
+          "forest": "Tout s'est passé dans une forêt.",
+          "moon": "Tout s'est passé sur la Lune.",
+          "sea": "Tout s'est passé au fond de la mer.",
+          "desert": "Tout s'est passé dans un désert.",
+          "volcano": "Tout s'est passé près d’un volcan.",
+          "island": "Tout s'est passé sur une île.",
+          "city": "Tout s'est passé dans une grande ville.",
+          "mountain": "Tout s'est passé sur une montagne enneigée.",
+          "circus": "Tout s'est passé dans un cirque.",
+          "school": "Tout s'est passé dans une école.",
+          "cloud": "Tout s'est passé sur un nuage."
+        },
+        "thing": {
+          "umbrella": "Un jour, on trouva un parapluie.",
+          "key": "Un jour, on trouva une clé.",
+          "map": "Un jour, on trouva une carte au trésor.",
+          "gem": "Un jour, on trouva une pierre brillante.",
+          "balloon": "Un jour, on trouva un ballon rouge.",
+          "wand": "Un jour, on trouva une baguette magique.",
+          "egg": "Un jour, on trouva un œuf énorme.",
+          "book": "Un jour, on trouva un livre qui parlait.",
+          "crown": "Un jour, on trouva une couronne.",
+          "telescope": "Un jour, on trouva un télescope.",
+          "cake": "Un jour, on trouva un gâteau géant.",
+          "gift": "Un jour, on trouva un cadeau mystérieux."
+        },
+        "surprise": {
+          "snow": "Soudain, il s’est mis à neiger !",
+          "candy": "Soudain, il a plu des bonbons !",
+          "storm": "Soudain, un orage est arrivé !",
+          "upsideDown": "Soudain, tout s’est retrouvé à l’envers !",
+          "rainbow": "Soudain, un arc-en-ciel est apparu !",
+          "door": "Soudain, une porte secrète s’est ouverte !",
+          "dark": "Soudain, toutes les lumières se sont éteintes !",
+          "talking": "Soudain, les animaux se sont mis à parler !",
+          "float": "Soudain, tout s’est mis à flotter !",
+          "sneeze": "Soudain, quelqu’un a éternué très fort !",
+          "music": "Soudain, une musique magique a retenti !",
+          "tiny": "Soudain, tout est devenu minuscule !"
+        }
+      },
+      "whatIf": {
+        "animalsTalk": "Et si les animaux parlaient ? Que te dirait un chien ?",
+        "fly": "Et si tu pouvais voler ? Où irais-tu en premier ?",
+        "ant": "Et si tu avais la taille d’une fourmi ? Que verrais-tu ?",
+        "chocolateHouse": "Et si ta maison était en chocolat ? Quel morceau mangerais-tu ?",
+        "invisible": "Et si tu pouvais devenir invisible pendant une journée ? Que ferais-tu ?",
+        "candyRain": "Et s’il pleuvait des bonbons ? Comment les attraperais-tu ?",
+        "dinoPet": "Et si tu avais un dinosaure de compagnie ? Comment t’en occuperais-tu ?",
+        "moonHome": "Et si tu vivais sur la Lune ? Comment serait une journée là-bas ?",
+        "underwater": "Et si tu pouvais respirer sous l’eau ? Que trouverais-tu ?",
+        "toysAlive": "Et si tes jouets se réveillaient la nuit ? À quoi joueraient-ils ?",
+        "greenSky": "Et si le ciel était vert ? De quelle couleur serait l’herbe ?",
+        "magicDoor": "Et si tu trouvais une porte magique dans ta chambre ? Où mènerait-elle ?",
+        "dragonVisit": "Et si un dragon frappait à ta porte ? Que lui dirais-tu ?",
+        "noNight": "Et si la nuit ne tombait jamais ? Quand dormirais-tu ?",
+        "treeHouse": "Et si tu vivais en haut d’un arbre ? Comment monterais-tu ?",
+        "robotHelper": "Et si tu avais un robot ? Que lui demanderais-tu de faire ?",
+        "cloudBed": "Et si tu pouvais dormir sur un nuage ? De quoi rêverais-tu ?",
+        "newAnimal": "Et si tu pouvais inventer un nouvel animal ? À quoi ressemblerait-il et comment s’appellerait-il ?"
+      }
     }
   },
   "projects": {
@@ -3724,7 +3839,8 @@
         "title": "Ce qui est enregistré sur ton appareil",
         "paragraphs": [
           "Si tu acceptes les cookies de préférences, le site enregistre des réglages sur ton appareil, comme le thème, la langue, la musique, la voix, la neige de Noël, le fait d'avoir vu l'astuce « ajouter à l'écran d'accueil », la progression dans les jeux, le mode de jeu (Petits ou Grands) et la limite de temps de jeu. Sans consentement, ils ne sont gardés que tant que la page est ouverte. Si tu te connectes, la session est aussi enregistrée sur l'appareil pour que tu restes connecté. Rien de tout cela ne sert à te suivre.",
-          "Les photos que tu ajoutes au jeu de puzzles ne quittent jamais ton appareil : elles sont recadrées et découpées en pièces dans ton navigateur. Si tu acceptes les cookies de préférences, les puzzles en cours (avec leur photo) sont gardés dans le stockage de ton navigateur pour que tu puisses les reprendre un autre jour, et ils sont supprimés quand tu termines le puzzle ou le supprimes. Sans consentement, ils ne durent que tant que la page est ouverte."
+          "Les photos que tu ajoutes au jeu de puzzles ne quittent jamais ton appareil : elles sont recadrées et découpées en pièces dans ton navigateur. Si tu acceptes les cookies de préférences, les puzzles en cours (avec leur photo) sont gardés dans le stockage de ton navigateur pour que tu puisses les reprendre un autre jour, et ils sont supprimés quand tu termines le puzzle ou le supprimes. Sans consentement, ils ne durent que tant que la page est ouverte.",
+          "Le jeu « Invente des histoires » peut enregistrer avec le micro l’histoire que raconte l’enfant, seulement si l’on appuie sur « Enregistrer » et que le navigateur le permet. L’enregistrement reste dans la mémoire de la page pour l’écouter : il n’est jamais envoyé ni gardé, et il est effacé quand on change d’histoire ou qu’on ferme le jeu."
         ]
       },
       {
