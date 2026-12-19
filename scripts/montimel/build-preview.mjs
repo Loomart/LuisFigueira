@@ -44,17 +44,20 @@ delete env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
 execSync('npm install --no-audit --no-fund', { cwd: work, stdio: 'inherit', env });
 execSync('npx next build', { cwd: work, stdio: 'inherit', env });
 
-// Vista previa privada: que los buscadores no la indexen.
-const addNoindex = (dir) => {
+// next/image con `unoptimized` no añade el basePath a las rutas de public/, así que
+// se lo ponemos a mano. Y la vista previa no se indexa.
+const fixFiles = (dir) => {
   for (const name of readdirSync(dir)) {
     const p = join(dir, name);
-    if (statSync(p).isDirectory()) addNoindex(p);
-    else if (name.endsWith('.html')) {
-      writeFileSync(p, readFileSync(p, 'utf8').replace('<head>', '<head><meta name="robots" content="noindex"/>'));
+    if (statSync(p).isDirectory()) fixFiles(p);
+    else if (/\.(html|txt|js)$/.test(name)) {
+      let text = readFileSync(p, 'utf8').replaceAll('"/images/', `"${BASE}/images/`);
+      if (name.endsWith('.html')) text = text.replace('<head>', '<head><meta name="robots" content="noindex"/>');
+      writeFileSync(p, text);
     }
   }
 };
-addNoindex(join(work, 'out'));
+fixFiles(join(work, 'out'));
 
 rmSync(dest, { recursive: true, force: true });
 cpSync(join(work, 'out'), dest, { recursive: true });

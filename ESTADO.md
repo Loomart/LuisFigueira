@@ -2,7 +2,7 @@
 
 Foto del estado actual de la web (rama `main`) para que los agentes no tengan que comprobarlo todo al empezar cada tarea. **Léelo antes de verificar nada**: si lo que necesitas está aquí, fíate de ello y no vuelvas a lanzar las comprobaciones.
 
-**Última actualización:** 2026-12-19, tras el soporte de mando de consola en los juegos, la auditoría de datos sensibles (`docs/SEGURIDAD_DATOS_SENSIBLES.md`) y tras los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad), #52/#56 (voces de Azure), el de los niveles nuevos de Atasco, el del juego de Laberintos y el del juego «Cada cosa a su sitio» y el de las pistas desactivables, el de la pestaña Predictor del panel (#64, comprobada en producción contra Render) y el del análisis de compra/venta de Crypto, la página Genealogía y la pestaña Montimel del panel.
+**Última actualización:** 2026-12-19, tras el soporte de mando de consola en los juegos, la auditoría de datos sensibles (`docs/SEGURIDAD_DATOS_SENSIBLES.md`) y tras los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad), #52/#56 (voces de Azure), el de los niveles nuevos de Atasco, el del juego de Laberintos y el del juego «Cada cosa a su sitio» y el de las pistas desactivables, el de la pestaña Predictor del panel (#64, comprobada en producción contra Render) y el del análisis de compra/venta de Crypto, la página Genealogía y el botón de Montimel (bote de miel con abejas).
 
 ## Cómo mantenerlo
 
@@ -42,12 +42,14 @@ No hay tests unitarios. Mientras trabajas, lanza solo las comprobaciones que toc
 | `/games` | juegos | requiere cuenta (🔒) |
 | `/crypto` | criptomonedas | requiere cuenta (🔒), `noindex`, fuera del sitemap; con análisis de compra/venta de la moneda elegida (ver abajo) |
 | `/genealogia` | buscador genealógico | requiere cuenta (🔒), `noindex`, fuera del sitemap (ver abajo) |
-| `/panel-privado-8743` | admin (Mensajes, Usuarios, Juegos, Predictor, Montimel) | login propio |
-| `/montimel-preview/` | copia estática del sitio Montimel, la muestra la pestaña Montimel del panel | sin enlace, `noindex` y `Disallow` en `robots.txt` |
+| `/panel-privado-8743` | admin (Mensajes, Usuarios, Juegos, Predictor) | login propio |
+| `/montimel-preview/` | copia estática del sitio Montimel, la abre el botón del bote de miel | `noindex` y `Disallow` en `robots.txt` |
 
 La pestaña **Predictor** (`?s=predictor`, solo con el permiso `system_settings`) lee la API de `predictator-back` (`VITE_PREDICTOR_API_URL`, por defecto `https://predictator-api.onrender.com`, en la CSP de Vercel) con la sesión de Supabase del admin. Muestra el estado, «¿Acierta el predictor?», posiciones, señales, órdenes simuladas y pasadas; permite apagar o encender el operar y lanzar una pasada. Dinero ficticio. El plan gratis de Render se duerme: la primera carga puede tardar cerca de un minuto.
 
-La pestaña **Montimel** (`?s=montimel`, solo con el permiso `system_settings`) enseña en un iframe la vista previa del sitio de la cooperativa Montimel (repo `Loomart/montimel`, Next.js): páginas, vista ordenador/móvil y botón para abrirla en otra pestaña. Son ficheros estáticos en `public/montimel-preview/`, generados con `node scripts/montimel/build-preview.mjs <checkout-de-montimel>` (solo las páginas públicas, sin Supabase: la lista de méis son los de ejemplo). No se actualiza sola: hay que volver a lanzar el script cuando cambie Montimel. ESLint ignora esa carpeta y en Vercel tiene su propia CSP (Next mete scripts en línea) y permite el iframe del mismo origen.
+## Montimel
+
+Botón flotante abajo a la izquierda en todas las páginas (`src/components/Montimel/`): un bote de miel con tres abejas que vuelan a su alrededor (quietas con movimiento reducido). Abre un modal con el sitio de la cooperativa Montimel (repo `Loomart/montimel`, Next.js) en un iframe y un botón «Abrir en página nueva». La dirección sale de `VITE_MONTIMEL_URL` (variable del repo en GitHub, para cuando Montimel tenga su despliegue en Vercel); sin ella, abre la copia estática de `public/montimel-preview/`, generada con `node scripts/montimel/build-preview.mjs <checkout-de-montimel>` (solo páginas públicas, sin Supabase). La copia no se actualiza sola. En Vercel la CSP permite `frame-src` a `https://*.vercel.app` y la copia tiene cabeceras propias (Next mete scripts en línea).
 
 ## Juegos (`src/data/games.js`)
 
@@ -140,4 +142,4 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 - 2026-12-19: juego nuevo Puzzles (`jigsaw`, Peques y Mayores, Aprender): dibujos de inicio o foto propia, de 9 a ~1000 piezas, partidas a medias guardadas en el navegador; la política de privacidad lo explica.
 - 2026-12-19: página nueva Genealogía (`/genealogia`, requiere cuenta): buscador de personas y antepasados en WikiTree a través del servicio `genealogia-api`; origen nuevo en la CSP y variable `VITE_GENEALOGY_API_URL`; política de privacidad actualizada.
 - 2026-12-19: Genealogía comprobada en producción contra el servicio de Render (variables de CORS y Supabase puestas en Render).
-- 2026-12-19: pestaña Montimel en el panel de admin: vista previa estática del sitio de la cooperativa en `public/montimel-preview/` (script `scripts/montimel/build-preview.mjs`), `noindex` y fuera de `robots.txt`; cabeceras propias en `vercel.json`.
+- 2026-12-19: botón de Montimel (bote de miel con abejas) en todas las páginas: abre el sitio de la cooperativa en un modal, con botón para abrirlo en página nueva; `VITE_MONTIMEL_URL` o copia estática en `public/montimel-preview/` (script `scripts/montimel/build-preview.mjs`), `noindex` y fuera de `robots.txt`; `frame-src` y cabeceras propias en `vercel.json`.

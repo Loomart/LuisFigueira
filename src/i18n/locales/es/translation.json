@@ -2248,8 +2248,7 @@
       "messages": "Mensajes",
       "users": "Usuarios",
       "games": "Juegos",
-      "predictor": "Predictor",
-      "montimel": "Montimel"
+      "predictor": "Predictor"
     },
     "predictor": {
       "title": "Predictor",
@@ -2351,20 +2350,6 @@
         "ok": "Correcta",
         "failed": "Fallida"
       }
-    },
-    "montimel": {
-      "title": "Montimel",
-      "badge": "Vista previa",
-      "subtitle": "Así se ve el sitio de la cooperativa Montimel. Es una copia estática de la última versión, solo para revisarla.",
-      "device": {
-        "desktop": "Ordenador",
-        "phone": "Móvil"
-      },
-      "reload": "Recargar",
-      "open": "Abrir en otra pestaña",
-      "pages": "Páginas del sitio",
-      "frameTitle": "Vista previa del sitio Montimel",
-      "note": "Los textos, contactos y fotos son provisionales. La lista de mieles muestra ejemplos porque la vista previa no se conecta a la base de datos."
     }
   },
   "music": {
@@ -2876,5 +2861,12 @@
       "footnote": "✨ Vuelve cada día: el regalo mágico trae una pista nueva.",
       "contactPrefill": "¡Hola! He pillado el regalo mágico y quiero participar en el Sorteo de Navidad. Avísame cuando empiece, por favor."
     }
+  },
+  "montimel": {
+    "button": "Montimel, cooperativa de miel: ver el sitio",
+    "title": "Montimel · cooperativa de apicultores",
+    "open": "Abrir en página nueva",
+    "frameTitle": "Sitio de la cooperativa Montimel",
+    "note": "Vista previa: los textos y las fotos aún son provisionales."
   }
 }

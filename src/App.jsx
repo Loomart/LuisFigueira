@@ -17,6 +17,7 @@ import NotFound from './pages/NotFound';
 import { useAuth } from './context/useAuth';
 import ConsentBanner from './components/ConsentBanner';
 import Christmas from './components/Christmas';
+import Montimel from './components/Montimel';
 import RequireAccount from './components/Account/RequireAccount';
 
 function App() {
@@ -58,6 +59,7 @@ function App() {
         </Routes>
       </main>
       <Christmas />
+      <Montimel />
       <ConsentBanner />
     </Router>
   );

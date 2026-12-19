@@ -41,6 +41,8 @@ jobs:
           VITE_PREDICTOR_API_URL: ${{ vars.VITE_PREDICTOR_API_URL || 'https://predictator-api.onrender.com' }}
           # API de genealogía (repo genealogia-api). No es secreta: exige sesión iniciada.
           VITE_GENEALOGY_API_URL: ${{ vars.VITE_GENEALOGY_API_URL || 'https://genealogia-api.onrender.com' }}
+          # Sitio de Montimel que abre el bote de miel. Vacío: la copia de public/montimel-preview/.
+          VITE_MONTIMEL_URL: ${{ vars.VITE_MONTIMEL_URL }}
         run: npm run build
 
       - name: Upload Pages artifact
