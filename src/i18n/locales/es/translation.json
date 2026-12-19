@@ -2861,5 +2861,12 @@
       "footnote": "✨ Vuelve cada día: el regalo mágico trae una pista nueva.",
       "contactPrefill": "¡Hola! He pillado el regalo mágico y quiero participar en el Sorteo de Navidad. Avísame cuando empiece, por favor."
     }
+  },
+  "montimel": {
+    "button": "Montimel, cooperativa de miel: ver el sitio",
+    "title": "Montimel · cooperativa de apicultores",
+    "open": "Abrir en página nueva",
+    "frameTitle": "Sitio de la cooperativa Montimel",
+    "note": "Vista previa: los textos y las fotos aún son provisionales."
   }
 }

@@ -2855,5 +2855,12 @@
       "footnote": "✨ Reviens chaque jour : le cadeau magique apporte un nouvel indice.",
       "contactPrefill": "Bonjour ! J'ai attrapé le cadeau magique et je voudrais participer au tirage au sort de Noël. Préviens-moi quand il commence, s'il te plaît."
     }
+  },
+  "montimel": {
+    "button": "Montimel, coopérative de miel : voir le site",
+    "title": "Montimel · coopérative d’apiculteurs",
+    "open": "Ouvrir dans une nouvelle page",
+    "frameTitle": "Site de la coopérative Montimel",
+    "note": "Aperçu : les textes et les photos sont encore provisoires."
   }
 }

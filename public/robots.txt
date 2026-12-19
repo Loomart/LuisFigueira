@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /montimel-preview/
 
 Sitemap: https://luis-figueira.net/sitemap.xml

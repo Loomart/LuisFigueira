@@ -2840,5 +2840,12 @@
       "footnote": "✨ Come back every day: the magic gift brings a new clue.",
       "contactPrefill": "Hi! I caught the magic gift and I'd like to take part in the Christmas Giveaway. Please let me know when it starts."
     }
+  },
+  "montimel": {
+    "button": "Montimel, honey cooperative: see the site",
+    "title": "Montimel · beekeepers’ cooperative",
+    "open": "Open in a new page",
+    "frameTitle": "Montimel cooperative site",
+    "note": "Preview: texts and photos are still placeholders."
   }
 }
