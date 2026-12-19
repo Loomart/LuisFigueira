@@ -247,6 +247,7 @@
         "IndexedDB",
         "Kokoro TTS",
         "GitHub Actions",
+        "GoatCounter (statistiques sans cookies)",
         "GitHub Pages",
         "Vercel",
         "Next.js",
@@ -2785,7 +2786,7 @@
   "privacy": {
     "title": "Politique de confidentialité",
     "updated": "Dernière mise à jour : 19 décembre 2026",
-    "intro": "Cette page explique quelles données personnelles luis-figueira.net collecte, pourquoi, et ce que tu peux faire. Le site est un portfolio personnel avec des jeux gratuits pour les enfants. Il n'a ni publicité, ni mesure d'audience, ni pistage, et ne vend jamais de données.",
+    "intro": "Cette page explique quelles données personnelles luis-figueira.net collecte, pourquoi, et ce que tu peux faire. Le site est un portfolio personnel avec des jeux gratuits pour les enfants. Il n'a ni publicité ni pistage, seulement un compteur de visites sans cookies, et ne vend jamais de données.",
     "contactText": "Des questions, ou envie de voir, corriger ou supprimer tes données ? Écris via le",
     "contactLink": "formulaire de contact",
     "sections": [
@@ -2826,6 +2827,12 @@
         "paragraphs": [
           "Si tu acceptes les cookies de préférences, le site enregistre des réglages sur ton appareil, comme le thème, la langue, la musique, la voix, la neige de Noël, le fait d'avoir vu l'astuce « ajouter à l'écran d'accueil », la progression dans les jeux, le mode de jeu (Petits ou Grands) et la limite de temps de jeu. Sans consentement, ils ne sont gardés que tant que la page est ouverte. Si tu te connectes, la session est aussi enregistrée sur l'appareil pour que tu restes connecté. Rien de tout cela ne sert à te suivre.",
           "Les photos que tu ajoutes au jeu de puzzles ne quittent jamais ton appareil : elles sont recadrées et découpées en pièces dans ton navigateur. Si tu acceptes les cookies de préférences, les puzzles en cours (avec leur photo) sont gardés dans le stockage de ton navigateur pour que tu puisses les reprendre un autre jour, et ils sont supprimés quand tu termines le puzzle ou le supprimes. Sans consentement, ils ne durent que tant que la page est ouverte."
+        ]
+      },
+      {
+        "title": "Statistiques de visites",
+        "paragraphs": [
+          "Pour savoir combien de personnes visitent le site, nous utilisons GoatCounter, un compteur sans cookies ni identifiants. Pour chaque page vue, il reçoit la page visitée, le site d'origine, la taille d'écran, le navigateur et le pays approximatif ; il ne garde pas ton adresse IP complète, ne te suit pas d'un site à l'autre et ne compte pas le panneau privé. Si ton navigateur envoie « Ne pas suivre », rien n'est compté."
         ]
       },
       {

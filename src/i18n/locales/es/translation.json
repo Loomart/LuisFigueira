@@ -247,6 +247,7 @@
         "IndexedDB",
         "Kokoro TTS",
         "GitHub Actions",
+        "GoatCounter (estadísticas sin cookies)",
         "GitHub Pages",
         "Vercel",
         "Next.js",
@@ -2791,7 +2792,7 @@
   "privacy": {
     "title": "Política de privacidad",
     "updated": "Última actualización: 19 de diciembre de 2026",
-    "intro": "Esta página explica qué datos personales recoge luis-figueira.net, para qué y qué puedes hacer con ellos. La web es un portfolio personal con juegos gratuitos para niños. No tiene anuncios, ni analítica ni seguimiento, y nunca vende datos.",
+    "intro": "Esta página explica qué datos personales recoge luis-figueira.net, para qué y qué puedes hacer con ellos. La web es un portfolio personal con juegos gratuitos para niños. No tiene anuncios ni seguimiento, solo un contador de visitas que no usa cookies, y nunca vende datos.",
     "contactText": "¿Tienes dudas o quieres ver, corregir o borrar tus datos? Escribe a través del",
     "contactLink": "formulario de contacto",
     "sections": [
@@ -2832,6 +2833,12 @@
         "paragraphs": [
           "Si aceptas las cookies de preferencias, la web guarda ajustes en tu dispositivo, como el tema, el idioma, la música, la voz, la nieve de Navidad, si ya has visto el aviso de «añadir a la pantalla de inicio», el progreso de los juegos, el modo de juego (Peques o Mayores) y el límite de tiempo de juego. Sin consentimiento solo se mantienen mientras la página está abierta. Si inicias sesión, la sesión también se guarda en el dispositivo para que no tengas que volver a entrar. Nada de esto se usa para seguirte.",
           "Las fotos que subes al juego de puzzles nunca salen de tu dispositivo: se recortan y se cortan en piezas en tu navegador. Si aceptas las cookies de preferencias, las partidas a medias (con su foto) se guardan en el almacenamiento de tu navegador para poder seguirlas otro día, y se borran al terminar el puzzle o al borrar la partida. Sin consentimiento solo se mantienen mientras la página está abierta."
+        ]
+      },
+      {
+        "title": "Estadísticas de visitas",
+        "paragraphs": [
+          "Para saber cuánta gente visita la web usamos GoatCounter, un contador sin cookies ni identificadores. Por cada página vista recibe la página visitada, la web de procedencia, el tamaño de pantalla, el navegador y el país aproximado; no guarda tu dirección IP completa ni te sigue entre webs, y no cuenta el panel privado. Si tu navegador envía «No rastrear», no se cuenta nada."
         ]
       },
       {

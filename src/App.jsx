@@ -20,6 +20,7 @@ import Christmas from './components/Christmas';
 import Montimel from './components/Montimel';
 import InstallApp from './components/InstallApp';
 import RequireAccount from './components/Account/RequireAccount';
+import AnalyticsTracker from './components/AnalyticsTracker';
 
 function App() {
   const ProtectedRoute = ({ children }) => {
@@ -42,6 +43,7 @@ function App() {
 
   return (
     <Router>
+      <AnalyticsTracker />
       <Header />
 
       <main style={{ paddingTop: '100px' }}>
