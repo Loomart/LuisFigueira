@@ -88,12 +88,12 @@
 }
 
 /* Tablet and up: 7 menu items, their locks and the account button must fit on one line */
-@media (min-width: 769px) {
+@media (min-width: 901px) {
   .nav ul { gap: 0; }
   .nav a { padding: 0.4rem 0.5rem; font-size: 0.88rem; }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 900px) {
   .site-header {
     padding-left: max(1rem, env(safe-area-inset-left));
     padding-right: max(1rem, env(safe-area-inset-right));
@@ -145,4 +145,30 @@
 
 @media (min-width: 1400px) {
   .header-inner { max-width: 1240px; }
+}
+
+/* "More" dropdown (desktop): keeps the header on one line so the account button never wraps below */
+.nav-more { position: relative; }
+.nav-more-btn {
+  background: none; border: none; cursor: pointer; font: inherit;
+  padding: 0.4rem 0.5rem; border-radius: 999px; color: var(--text-muted);
+  font-weight: 500; font-size: 0.88rem; white-space: nowrap;
+}
+.nav-more-btn:hover { color: var(--text-color); background: var(--bg-alt); }
+.nav-more-btn.active { color: var(--primary-color); background: var(--badge-bg); }
+.nav .nav-more-list { display: none; }
+@media (min-width: 901px) {
+  .nav-wrapper { min-width: 0; }
+  .nav .nav-more.open .nav-more-list {
+    display: flex; flex-direction: column; gap: 0.15rem;
+    position: absolute; top: calc(100% + 0.4rem); right: 0; min-width: 11rem;
+    padding: 0.4rem; background: var(--card-bg);
+    border: 1px solid var(--border-color); border-radius: 12px;
+    box-shadow: 0 12px 24px var(--shadow-color); z-index: 1001;
+  }
+  .nav-more-list a { white-space: nowrap; }
+}
+@media (max-width: 900px) {
+  .nav-more-btn { display: none; }
+  .nav .nav-more-list { display: flex; flex-direction: column; gap: 0.25rem; padding: 0; }
 }
