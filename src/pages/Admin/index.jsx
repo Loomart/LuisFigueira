@@ -11,11 +11,19 @@ import AdminNav from './components/AdminNav';
 import MessagesPanel from './components/MessagesPanel';
 import UsersPanel from './components/UsersPanel';
 import GameSettingsPanel from './components/GameSettingsPanel';
+import PredictorPanel from './components/PredictorPanel';
 import { useAllGameSettings } from '../../hooks/useGameSettings';
 import { useAdminPermissions } from './hooks/useAdminPermissions';
 import { useMessages } from './hooks/useMessages';
 import { useUsers } from './hooks/useUsers';
+import { usePredictor } from './hooks/usePredictor';
 import './Admin.css';
+
+// Its own component so the predictor API is only called while this section is open.
+const PredictorSection = ({ onNotice }) => {
+  const data = usePredictor(true);
+  return <PredictorPanel data={data} onNotice={onNotice} />;
+};
 
 /**
  * Admin page. Renders its own login / limited-access states (ProtectedRoute does not redirect).
@@ -82,11 +90,14 @@ const Admin = () => {
     can(PERMISSIONS.VIEW_MESSAGES) && { id: 'messages', icon: '📬', badge: messagesData.messages.length },
     can(PERMISSIONS.MANAGE_USERS) && { id: 'users', icon: '👥' },
     can(PERMISSIONS.EDIT_CONTENT) && { id: 'games', icon: '🎮' },
+    // Solo admin: la API del predictor vuelve a comprobarlo con la sesión.
+    can(PERMISSIONS.SYSTEM_SETTINGS) && { id: 'predictor', icon: '🔮' },
   ].filter(Boolean);
   const requested = params.get('s');
   const active = sections.some((x) => x.id === requested) ? requested : sections[0]?.id;
 
   const selectSection = (id) => setParams({ s: id });
+  const showPredictor = Boolean(user) && hasAccess && active === 'predictor' && realCan(PERMISSIONS.SYSTEM_SETTINGS);
   const selectGame = (g) => setParams({ s: 'games', g }, { replace: true });
 
   return (
@@ -139,6 +150,7 @@ const Admin = () => {
                 onSave={handleSaveGameSettings}
               />
             )}
+            {showPredictor && <PredictorSection onNotice={setNotice} />}
             {!active && <p className="admin-muted">{t('admin.noModules')}</p>}
           </main>
         </div>

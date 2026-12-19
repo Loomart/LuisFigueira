@@ -2134,7 +2134,109 @@
       "label": "Admin menu",
       "messages": "Messages",
       "users": "Users",
-      "games": "Games"
+      "games": "Games",
+      "predictor": "Predictor"
+    },
+    "predictor": {
+      "title": "Predictor",
+      "paper": "Play money",
+      "subtitle": "Watches Polymarket markets, spots trends and trades in a simulator.",
+      "refresh": "Refresh",
+      "waking": "The server was asleep and is waking up. This can take up to a minute…",
+      "actionError": "The action could not be completed.",
+      "errors": {
+        "notConfigured": "The predictor API address is missing (VITE_PREDICTOR_API_URL).",
+        "noSession": "Your session has expired. Sign in again.",
+        "forbidden": "The API does not recognise this account as an administrator.",
+        "unreachable": "Could not reach the predictor API. Try again in a moment.",
+        "server": "The predictor API returned an error."
+      },
+      "trading": {
+        "label": "Trading",
+        "on": "On",
+        "off": "Off",
+        "turnOn": "Turn on",
+        "turnOff": "Turn off",
+        "enabled": "Trading turned on.",
+        "disabled": "Trading turned off. The predictor keeps watching markets but opens no orders."
+      },
+      "run": {
+        "button": "Run a pass now",
+        "running": "Running…",
+        "done": "Pass completed."
+      },
+      "status": {
+        "lastData": "Latest data",
+        "never": "Never",
+        "minutesAgo": "{{count}} min ago",
+        "hoursAgo": "{{count}} h ago",
+        "markets": "Markets",
+        "signals": "Signals",
+        "orders": "Orders",
+        "openOrders": "Open: {{count}}",
+        "realized": "Realized profit"
+      },
+      "performance": {
+        "title": "Is the predictor right?",
+        "subtitle": "For every signal with a direction, we look at the price some time later and how far it moved the predicted way.",
+        "period": "Period",
+        "horizon": "Check the price after",
+        "hours": "{{count}} h",
+        "days_one": "{{count}} day",
+        "days_other": "{{count}} days",
+        "signals": "Signals",
+        "evaluated": "Evaluated",
+        "pending": "Pending: {{count}}",
+        "hitRate": "Right direction",
+        "hitRateHint": "The price went the predicted way",
+        "profitableRate": "Profitable",
+        "profitableHint": "The move was bigger than the spread",
+        "avgNet": "Average result",
+        "avgNetHint": "Per share, after the spread",
+        "byType": "By signal type",
+        "byStatus": "By status",
+        "verdictFew": "Not enough data yet to draw conclusions: {{count}} signals evaluated of the {{min}} needed.",
+        "verdictGood": "So far the signals earn more than the spread costs.",
+        "verdictBad": "So far the signals do not cover the spread: trading like this would lose money."
+      },
+      "columns": {
+        "market": "Market",
+        "when": "When"
+      },
+      "positions": {
+        "title": "Positions",
+        "empty": "No open positions.",
+        "quantity": "Quantity",
+        "avgPrice": "Average price",
+        "markPrice": "Current price",
+        "unrealized": "Unrealized",
+        "realized": "Realized"
+      },
+      "signals": {
+        "title": "Latest signals",
+        "empty": "No signals yet.",
+        "type": "Type",
+        "status": "Status",
+        "direction": "Direction",
+        "price": "Price"
+      },
+      "orders": {
+        "title": "Simulated orders",
+        "empty": "No orders yet.",
+        "side": "Side",
+        "buy": "Buy",
+        "sell": "Sell"
+      },
+      "runs": {
+        "title": "Passes",
+        "subtitle": "Every 15 minutes the markets are downloaded and scanned for signals.",
+        "empty": "No passes yet.",
+        "job": "Job",
+        "result": "Result",
+        "duration": "Duration",
+        "ok": "OK",
+        "failed": "Failed"
+      }
     }
   },
   "music": {
