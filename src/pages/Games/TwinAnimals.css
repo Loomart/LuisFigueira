@@ -39,10 +39,14 @@
 /* ---- Tablero ---- */
 .ta-board {
   position: relative; display: flex; flex-direction: column; gap: 0.4rem;
-  height: min(76dvh, 820px); min-height: 320px;
-  user-select: none; -webkit-user-select: none; touch-action: manipulation;
+  /* Cabe en la ventana del juego sin hacer scroll (90dvh menos cabecera y márgenes). */
+  height: min(calc(90dvh - 9.5rem), 820px); min-height: 300px;
+  user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
+  /* Arrastrar el dedo por las cartas no mueve la página ni la ventana de detrás. */
+  touch-action: none; overscroll-behavior: contain;
 }
-.modal-dialog:fullscreen .ta-board { height: calc(100dvh - 5.5rem); }
+.ta-board * { touch-action: none; -webkit-user-drag: none; }
+.modal-dialog:fullscreen .ta-board { height: calc(100dvh - 6rem); }
 .ta-row { flex: 1; display: flex; gap: 0.4rem; min-height: 0; }
 .ta-mid { display: flex; align-items: center; justify-content: center; gap: 0.5rem; }
 .ta-score { display: flex; flex-wrap: wrap; gap: 0.35rem; justify-content: center; }
@@ -93,9 +97,11 @@
 }
 .ta-center .ta-card { width: var(--c); border-color: #facc15; border-width: 3px; }
 .ta-card-back {
-  display: grid; place-items: center; font-size: 38cqi;
+  display: grid; place-items: center; overflow: hidden;
   background: repeating-linear-gradient(45deg, #fde68a 0 8%, #fcd34d 8% 16%);
 }
+/* cqi va contra el contenedor de fuera, así que el emoji va en un hijo de la carta. */
+.ta-card-back span { font-size: 38cqi; line-height: 1; opacity: 0.55; pointer-events: none; }
 .ta-animal {
   position: absolute; transform: translate(-50%, -50%) rotate(var(--rot));
   padding: 0; margin: 0; line-height: 1; background: none; border: none; cursor: pointer;
@@ -113,7 +119,7 @@
   position: absolute; top: 50%; left: 50%; font-size: 3rem; pointer-events: none;
   animation: ta-burst 0.7s forwards;
 }
-.ta-burst-bad { animation-duration: 1.4s; }
+.ta-burst-bad { font-size: 2.2rem; animation-duration: 0.6s; }
 @keyframes ta-burst {
   0% { transform: translate(-50%, -50%) scale(0.4); opacity: 1; }
   60% { transform: translate(-50%, -50%) scale(1.2); opacity: 1; }
@@ -143,3 +149,6 @@
 @media (prefers-reduced-motion: reduce) {
   .ta-hit, .ta-burst, .ta-chip-hit, .ta-trophy, .ta-countdown span { animation: none; }
 }
+
+/* Mientras se juega, la ventana del juego tampoco hace scroll ni "rebota". */
+.modal-body:has(.ta-board) { overflow: hidden; overscroll-behavior: contain; }
