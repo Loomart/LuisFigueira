@@ -156,19 +156,24 @@
     "languages": [
       {
         "language": "Portugais",
-        "level": "Langue maternelle"
+        "level": "Langue maternelle",
+        "code": "pt",
+        "native": true
       },
       {
         "language": "Espagnol",
-        "level": "C1"
+        "level": "C1",
+        "code": "es"
       },
       {
         "language": "Anglais",
-        "level": "C1"
+        "level": "C1",
+        "code": "en"
       },
       {
         "language": "Français",
-        "level": "B1"
+        "level": "B1",
+        "code": "fr"
       }
     ],
     "skillsTitle": "Compétences techniques",
@@ -177,12 +182,14 @@
       "frameworks": "Frameworks",
       "tools": "Outils",
       "os": "Systèmes d'exploitation",
-      "other": "Autres"
+      "other": "Autres",
+      "thisSite": "Ce site web (luisfigueira.pt)"
     },
     "skills": {
       "languages": [
         "Java",
         "PHP",
+        "Python",
         "SQL",
         "MySQL",
         "VB.NET (notions)",
@@ -226,7 +233,35 @@
         "Microservices",
         "Tests unitaires",
         "Intégration continue"
+      ],
+      "thisSite": [
+        "React 19",
+        "Vite",
+        "React Router",
+        "i18next",
+        "Phaser",
+        "Supabase (Auth, PostgreSQL, RLS)",
+        "OAuth / PKCE",
+        "Web Audio API",
+        "Canvas & SVG",
+        "IndexedDB",
+        "Kokoro TTS",
+        "GitHub Actions",
+        "GitHub Pages",
+        "Vercel",
+        "Next.js",
+        "Spring Boot + Render (genealogia-api)",
+        "ESLint",
+        "Claude Code (AI)"
       ]
+    },
+    "export": {
+      "title": "Exporter le CV",
+      "pdf": "Télécharger le PDF",
+      "csv": "Télécharger le CSV",
+      "europass": "Europass (XML)",
+      "hint": "Le PDF utilise la boîte d'impression du navigateur : choisissez « Enregistrer au format PDF ». Le XML suit le schéma d'import d'Europass (v3.3) ; sur Europass, lors de la création du profil ou d'un CV, choisissez « Importer » et envoyez ce fichier.",
+      "xml": "Télécharger le XML"
     }
   },
   "certifications": {
