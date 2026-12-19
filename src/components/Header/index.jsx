@@ -7,6 +7,7 @@ import ThemeToggle from '../ThemeToggle';
 import SnowToggle from '../Christmas/SnowToggle';
 import MusicControl from '../MusicControl';
 import AccountButton from '../Account/AccountButton';
+import InstallMenuItem from '../InstallApp/InstallMenuItem';
 import useAccess from '../../hooks/useAccess';
 import '../Account/Account.css';
 
@@ -91,6 +92,7 @@ const Header = () => {
                   <li><NavLink to="/games" onClick={handleClose}>{t('games.title')}{lock}</NavLink></li>
                   <li><NavLink to="/crypto" onClick={handleClose}>{t('crypto.title')}{lock}</NavLink></li>
                   <li><NavLink to="/genealogia" onClick={handleClose}>{t('genealogy.title')}{lock}</NavLink></li>
+                  <InstallMenuItem onOpen={handleClose} />
                 </ul>
               </li>
               <SnowToggle variant="menu" />

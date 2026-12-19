@@ -1,0 +1,64 @@
+/* Aviso «añadir a la pantalla de inicio», guía y entrada del menú. */
+
+.install-banner {
+  position: fixed;
+  left: 50%;
+  bottom: calc(1rem + env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  z-index: 1050;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.5rem 0.8rem;
+  align-items: center;
+  width: min(30rem, calc(100% - 2rem));
+  padding: 0.9rem 2.4rem 0.9rem 1rem;
+  color: var(--text-color);
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  box-shadow: 0 12px 32px var(--shadow-color);
+}
+.install-banner-icon { font-size: 1.8rem; }
+.install-banner p { margin: 0; font-size: 0.95rem; }
+.install-banner-actions { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: flex-end; }
+.install-banner-close {
+  position: absolute; top: 0.35rem; right: 0.5rem; width: 2rem; height: 2rem;
+  font-size: 1.4rem; line-height: 1; color: var(--text-muted);
+  background: none; border: none; border-radius: 50%; cursor: pointer;
+}
+.install-banner-close:hover { background: var(--bg-alt); }
+
+.install-btn, .install-native {
+  padding: 0.5rem 0.9rem; font: inherit; font-weight: 600; font-size: 0.9rem;
+  color: var(--text-color); background: var(--card-bg);
+  border: 1px solid var(--border-color); border-radius: 999px; cursor: pointer;
+}
+.install-btn.primary, .install-native { color: #ffffff; background: var(--primary-color); border-color: var(--primary-color); }
+[data-theme="dark"] .install-btn.primary, [data-theme="dark"] .install-native { color: #0a0c14; }
+.install-btn:focus-visible, .install-native:focus-visible, .install-tab:focus-visible, .nav-install:focus-visible,
+.install-banner-close:focus-visible { outline: 3px solid var(--accent-color); outline-offset: 2px; }
+
+.install-modal { max-width: 560px; }
+.install-guide { display: flex; flex-direction: column; gap: 0.9rem; }
+.install-intro, .install-tip, .install-later { margin: 0; }
+.install-tip { padding: 0.7rem 0.9rem; background: var(--badge-bg); border-radius: 12px; }
+.install-later { color: var(--text-muted); font-size: 0.9rem; }
+.install-native { align-self: flex-start; padding: 0.7rem 1.2rem; font-size: 1rem; }
+.install-tabs { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.install-tab {
+  padding: 0.45rem 0.8rem; font: inherit; font-size: 0.9rem; font-weight: 600;
+  color: var(--text-muted); background: none; border: 1px solid var(--border-color);
+  border-radius: 999px; cursor: pointer;
+}
+.install-tab.is-active { color: var(--primary-color); background: var(--badge-bg); border-color: var(--primary-color); }
+.install-section h3 { margin: 0 0 0.3rem; font-size: 1rem; }
+.install-section ol { margin: 0 0 0.6rem; padding-left: 1.3rem; display: flex; flex-direction: column; gap: 0.25rem; }
+
+.nav-install {
+  display: flex; align-items: center; gap: 0.5rem; width: 100%;
+  padding: 0.5rem 0.7rem; font: inherit; font-size: 0.9rem; font-weight: 500;
+  color: var(--text-muted); background: none; border: none; border-radius: 10px;
+  text-align: left; white-space: nowrap; cursor: pointer;
+}
+.nav-install:hover { color: var(--text-color); background: var(--bg-alt); }
+@media (max-width: 900px) { .nav-install { padding: 0.7rem 0.9rem; font-size: 1rem; } }

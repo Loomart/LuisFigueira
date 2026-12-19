@@ -252,6 +252,7 @@
         "Next.js",
         "Spring Boot + Render (genealogia-api)",
         "ESLint",
+        "Web App Manifest (PWA instalável)",
         "Claude Code (assistente de IA)"
       ]
     },
@@ -2825,7 +2826,7 @@
       {
         "title": "O que fica guardado no teu dispositivo",
         "paragraphs": [
-          "Se aceitares os cookies de preferências, o site guarda definições no teu dispositivo, como o tema, o idioma, a música, a voz, a neve de Natal, o progresso nos jogos, o modo de jogo (Pequenos ou Crescidos) e o limite de tempo de jogo. Sem consentimento, só se mantêm enquanto a página está aberta. Se iniciares sessão, a sessão também fica guardada no dispositivo para não teres de voltar a entrar. Nada disto é usado para te seguir.",
+          "Se aceitares os cookies de preferências, o site guarda definições no teu dispositivo, como o tema, o idioma, a música, a voz, a neve de Natal, se já viste o aviso de «adicionar ao ecrã inicial», o progresso nos jogos, o modo de jogo (Pequenos ou Crescidos) e o limite de tempo de jogo. Sem consentimento, só se mantêm enquanto a página está aberta. Se iniciares sessão, a sessão também fica guardada no dispositivo para não teres de voltar a entrar. Nada disto é usado para te seguir.",
           "As fotos que carregas no jogo de puzzles nunca saem do teu dispositivo: são recortadas e cortadas em peças no teu navegador. Se aceitares os cookies de preferências, os puzzles a meio (com a sua foto) guardam-se no armazenamento do teu navegador para os continuares noutro dia, e apagam-se ao terminar o puzzle ou ao apagá-lo. Sem consentimento só se mantêm enquanto a página está aberta."
         ]
       },
@@ -2902,5 +2903,108 @@
     "open": "Abrir numa página nova",
     "frameTitle": "Site da cooperativa Montimel",
     "note": "Pré-visualização: os textos e as fotos ainda são provisórios."
+  },
+  "installApp": {
+    "menu": "Adicionar ao ecrã inicial",
+    "title": "Adiciona este site ao ecrã inicial",
+    "intro": "Põe um ícone deste site no telemóvel, tablet ou computador e abre-o com um toque, como qualquer outra app. Sem procurar o site nem voltar a iniciar sessão de cada vez.",
+    "installNow": "Instalar agora",
+    "device": "Dispositivo",
+    "tabs": {
+      "ios": "iPhone / iPad",
+      "android": "Android",
+      "desktop": "Computador"
+    },
+    "tip": "Dica: à primeira vez, inicia sessão a partir do próprio ícone. A app mantém a tua sessão e não tens de entrar em cada visita.",
+    "later": "Podes voltar a abrir este guia quando quiseres no menu «Mais».",
+    "banner": {
+      "text": "Dica: adiciona este site ao ecrã inicial e abre-o com um toque, como uma app.",
+      "show": "Mostra-me como",
+      "never": "Não mostrar mais"
+    },
+    "ios": {
+      "sections": [
+        {
+          "name": "Safari",
+          "steps": [
+            "Abre este site no Safari.",
+            "Toca no botão Partilhar (um quadrado com uma seta para cima).",
+            "Desce e toca em «Adicionar ao ecrã principal».",
+            "Toca em «Adicionar». O ícone aparece no ecrã inicial."
+          ]
+        },
+        {
+          "name": "Chrome ou Edge no iPhone / iPad",
+          "steps": [
+            "Toca no botão Partilhar (junto à barra de endereços) ou no menu ⋯.",
+            "Toca em «Adicionar ao ecrã principal».",
+            "Toca em «Adicionar»."
+          ]
+        }
+      ]
+    },
+    "android": {
+      "sections": [
+        {
+          "name": "Chrome",
+          "steps": [
+            "Toca no menu ⋮ (canto superior direito).",
+            "Toca em «Instalar aplicação» ou «Adicionar ao ecrã inicial».",
+            "Confirma com «Instalar» ou «Adicionar»."
+          ]
+        },
+        {
+          "name": "Samsung Internet",
+          "steps": [
+            "Toca no menu ☰ (canto inferior direito).",
+            "Toca em «Adicionar página a» e depois em «Ecrã inicial».",
+            "Toca em «Adicionar»."
+          ]
+        },
+        {
+          "name": "Firefox",
+          "steps": [
+            "Toca no menu ⋮.",
+            "Toca em «Instalar» ou «Adicionar ao ecrã inicial».",
+            "Confirma."
+          ]
+        }
+      ]
+    },
+    "desktop": {
+      "sections": [
+        {
+          "name": "Chrome",
+          "steps": [
+            "Clica no ícone de instalar, à direita da barra de endereços, ou abre o menu ⋮.",
+            "Escolhe «Transmitir, guardar e partilhar» e depois «Instalar página como aplicação…».",
+            "Clica em «Instalar». Abre numa janela própria e podes fixá-la na barra de tarefas ou no Dock."
+          ]
+        },
+        {
+          "name": "Edge",
+          "steps": [
+            "Abre o menu ⋯.",
+            "Escolhe «Aplicações» e depois «Instalar este site como aplicação».",
+            "Clica em «Instalar»."
+          ]
+        },
+        {
+          "name": "Safari (Mac)",
+          "steps": [
+            "Na barra de menus escolhe «Ficheiro».",
+            "Clica em «Adicionar ao Dock…».",
+            "Clica em «Adicionar»."
+          ]
+        },
+        {
+          "name": "Firefox",
+          "steps": [
+            "O Firefox no computador não consegue instalar sites como apps.",
+            "Carrega em Ctrl+D (Cmd+D no Mac) para guardar esta página nos marcadores, ou usa o Chrome, o Edge ou o Safari."
+          ]
+        }
+      ]
+    }
   }
 }
