@@ -2,7 +2,7 @@
 
 Foto del estado actual de la web (rama `main`) para que los agentes no tengan que comprobarlo todo al empezar cada tarea. **Léelo antes de verificar nada**: si lo que necesitas está aquí, fíate de ello y no vuelvas a lanzar las comprobaciones.
 
-**Última actualización:** 2026-12-19, tras el juego nuevo «Mi granja» (`farm`, Peques, Phaser), tras el juego nuevo «Cohete sabio» (`quizRocket`, concurso de preguntas para 1-4 jugadores por turnos), tras el juego nuevo «Tabuada / Tablas de multiplicar» (`timesTables`), tras el arreglo de jugabilidad de «Animales gemelos» y el juego nuevo «Animales gemelos» (`twinAnimals`, 2-4 niños en la misma pantalla), tras el tiempo por sección y por usuario (panel Visitas, requiere `supabase/page_time.sql`), tras las estadísticas de visitas (GoatCounter, pendiente de activar con `VITE_GOATCOUNTER_CODE`), tras el aviso «añadir a la pantalla de inicio» (manifiesto web y guía por navegador), tras el botón de pantalla completa en todos los juegos, tras la exportación del CV (PDF, CSV, XML, Europass), el soporte de mando de consola en los juegos, la auditoría de datos sensibles (`docs/SEGURIDAD_DATOS_SENSIBLES.md`) y tras los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad), #52/#56 (voces de Azure), el de los niveles nuevos de Atasco, el del juego de Laberintos y el del juego «Cada cosa a su sitio» y el de las pistas desactivables, el de la pestaña Predictor del panel (#64, comprobada en producción contra Render) y el del análisis de compra/venta de Crypto, la página Genealogía y el botón de Montimel (bote de miel con abejas); y el arreglo de la voz en iOS (iPad) de «Cada cosa a su sitio».
+**Última actualización:** 2026-12-19, tras el juego nuevo «Superpoderes de los sentidos» (`senseCheck`, pistas sobre vista, colores y oído), tras el juego nuevo «Mi granja» (`farm`, Peques, Phaser), tras el juego nuevo «Cohete sabio» (`quizRocket`, concurso de preguntas para 1-4 jugadores por turnos), tras el juego nuevo «Tabuada / Tablas de multiplicar» (`timesTables`), tras el arreglo de jugabilidad de «Animales gemelos» y el juego nuevo «Animales gemelos» (`twinAnimals`, 2-4 niños en la misma pantalla), tras el tiempo por sección y por usuario (panel Visitas, requiere `supabase/page_time.sql`), tras las estadísticas de visitas (GoatCounter, pendiente de activar con `VITE_GOATCOUNTER_CODE`), tras el aviso «añadir a la pantalla de inicio» (manifiesto web y guía por navegador), tras el botón de pantalla completa en todos los juegos, tras la exportación del CV (PDF, CSV, XML, Europass), el soporte de mando de consola en los juegos, la auditoría de datos sensibles (`docs/SEGURIDAD_DATOS_SENSIBLES.md`) y tras los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad), #52/#56 (voces de Azure), el de los niveles nuevos de Atasco, el del juego de Laberintos y el del juego «Cada cosa a su sitio» y el de las pistas desactivables, el de la pestaña Predictor del panel (#64, comprobada en producción contra Render) y el del análisis de compra/venta de Crypto, la página Genealogía y el botón de Montimel (bote de miel con abejas); y el arreglo de la voz en iOS (iPad) de «Cada cosa a su sitio».
 
 ## Cómo mantenerlo
 
@@ -96,6 +96,7 @@ Perfil: **P** = Peques (`kid`), **M** = Mayores (`adult`).
 | | `twinAnimals` | P | Animales gemelos: 2-4 niños en la misma tableta, 31 cartas (cada dos comparten un animal), 5 modos; ver su `GAME.md` |
 | | `quizRocket` | P+M | Cohete sabio: concurso de preguntas para 1-4 jugadores por turnos en el mismo aparato, escalera de 12 peldaños (3 niveles), 2 bases espaciales, aterrizar y 3 ayudas; 72 preguntas; ver su `GAME.md` |
 | | `farm` | P | Mi granja: plantar, regar, cosechar, monedas, tienda (animales, adornos, huertos) y niveles; Phaser; ver su `GAME.md` |
+| | `senseCheck` | P+M | Superpoderes de los sentidos: vista (figuras cada vez más pequeñas, un ojo cada vez, ajuste de tamaño con tarjeta), colores (7 láminas de puntos generadas: práctica, rojo-verde, azul-amarillo) y oído (pitidos a izquierda/derecha con auriculares, 4 tonos × 3 volúmenes, pruebas sin sonido). No es diagnóstico: solo pistas y, si sale flojo, sugiere hablar con el médico. Nada se guarda ni se envía; ver su `GAME.md` |
 | | `spotTheDifference` | P+M | |
 | | `whatIsIt` | P | |
 | Aventura | `polarGangstersAdventure` | M | Phaser, ver su `GAME.md` |
@@ -147,6 +148,8 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 
 - Sorteo de Navidad: `supabase/raffle.sql` ya ejecutado en Supabase (2026-12-19). El 6 de enero hay que poner el primer premio con `update public.raffle_settings set winning_number = '12345' where id;` (ver el final del SQL).
 
+- Superpoderes de los sentidos: sus 11 frases (explicaciones) suenan con `speechSynthesis` hasta que se graben con `npm run voice:missing`. Los umbrales son orientativos y sin calibrar (pantalla y volumen de cada aparato); no probado en dispositivos reales.
+
 - Cohete sabio: sus frases (reglas, 72 preguntas con sus respuestas, turnos y final) suenan con `speechSynthesis` hasta que se graben con `npm run voice:missing`.
 
 ## Problemas conocidos
@@ -192,3 +195,4 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 - 2026-12-19: botón 🔗 «Compartir esta web» en la cabecera (entrada del menú en móviles): abre la hoja de compartir del sistema o copia el enlace (`src/components/ShareButton/`, textos `share.*`).
 - 2026-12-19: juego nuevo «Cohete sabio» (`quizRocket`) y `verify:quiz-rocket` en CI.
 - 2026-12-19: juego nuevo «Mi granja» (`farm`, Peques, Descubrir): plantar, regar, cosechar, animales, adornos, huertos que se compran y niveles; Phaser; guardado en el dispositivo con consentimiento; parámetro `speed` en el panel; frases en el inventario, audios pendientes.
+- 2026-12-19: juego nuevo «Superpoderes de los sentidos» (`senseCheck`, Peques y Mayores, Descubrir): pistas de juego sobre vista, colores y oído, con aviso de que no es una prueba médica y consejo de ir al médico si sale flojo; resultados solo en memoria; frases en el inventario, audios pendientes.

@@ -481,6 +481,10 @@
       "farm": {
         "title": "My Farm",
         "description": "Plant seeds, water them, harvest and earn coins to buy animals and decorations."
+      },
+      "senseCheck": {
+        "title": "Super senses",
+        "description": "Eagle eyes, hidden colours and bunny ears: games that give clues about sight, colours and hearing."
       }
     },
     "ticTacToe": {
@@ -2923,6 +2927,113 @@
         "dog": "Dog",
         "cat": "Cat",
         "fountain": "Fountain"
+      }
+    },
+    "senseCheck": {
+      "notMedical": "This is a game, not a medical test. It only gives clues. If you have any doubts about sight or hearing, talk to a doctor.",
+      "privacy": "Nothing is saved or sent: the results disappear when you close the game.",
+      "grownUp": "For grown-ups",
+      "back": "Back",
+      "start": "Start",
+      "ready": "Ready",
+      "next": "Continue",
+      "eyes": {
+        "left": "left eye",
+        "right": "right eye"
+      },
+      "ears": {
+        "left": "left ear",
+        "right": "right ear"
+      },
+      "shapes": {
+        "circle": "Circle",
+        "square": "Square",
+        "heart": "Heart",
+        "house": "House",
+        "star": "Star",
+        "triangle": "Triangle"
+      },
+      "menu": {
+        "pick": "Which superpower shall we try?",
+        "vision": {
+          "title": "Eagle eyes",
+          "desc": "Shapes that keep getting smaller"
+        },
+        "colors": {
+          "title": "Hidden colours",
+          "desc": "Find the shape hidden in the dots"
+        },
+        "hearing": {
+          "title": "Bunny ears",
+          "desc": "Quiet sounds on the left or the right"
+        },
+        "done": "Done",
+        "results": "See the results"
+      },
+      "vision": {
+        "intro": "Let's see if you have eagle eyes! Say which shape you see, even when it gets tiny.",
+        "setupDistance": "Hold the screen about 40 centimetres from your face (about a child's arm stretched out) and don't move closer during the game.",
+        "setupLight": "In good light, with the screen brightness up.",
+        "setupGlasses": "If you wear glasses, keep them on.",
+        "calibrate": "Set the size with a card (grown-ups)",
+        "calibrateHelp": "Hold the short side of a bank card against the screen and move the slider until the strip is as wide as the card. Then the shapes are the right size.",
+        "coverRight": "Cover your right eye with your hand, without pressing. Now only your left eye looks!",
+        "coverLeft": "Now cover your left eye with your hand. Only your right eye looks!",
+        "lookingWith": "Looking with your {{eye}}",
+        "question": "Which shape is it?",
+        "cantSee": "I can't see it",
+        "level": "Level {{n}} of {{total}}"
+      },
+      "colors": {
+        "intro": "There is a shape hidden in the coloured dots. Can you find it?",
+        "setupLight": "In good daylight, if possible.",
+        "setupScreen": "Turn off the screen's night or blue light mode, because it changes the colours.",
+        "question": "Which shape is hidden?",
+        "nothing": "I can't see one",
+        "plate": "Picture {{n}} of {{total}}"
+      },
+      "hearing": {
+        "intro": "Let's see if you have bunny ears! You will hear a little bird in one ear. Tap the side where you heard it.",
+        "setupHeadphones": "Put on headphones, with the left side on the left ear.",
+        "setupQuiet": "Find a quiet place, with no TV or talking.",
+        "setupVolume": "A grown-up plays the test sound and sets the device volume so it is easy to hear but not loud. Then don't touch the volume again.",
+        "testSound": "Play the test sound",
+        "practice": "Let's practise. Where did the little bird sing? Tap that side.",
+        "swapped": "Hmm, it was on the other side. Are the headphones on the right way? Let's try again.",
+        "listen": "Listen…",
+        "where": "Where did you hear the little bird?",
+        "left": "Left",
+        "right": "Right",
+        "none": "I heard nothing",
+        "noAudio": "This browser can't play the sounds of this game."
+      },
+      "result": {
+        "title": "Results",
+        "wellDone": "Well done! You finished.",
+        "vision": {
+          "good": "Your eagle eyes saw very tiny shapes.",
+          "ok": "You saw the middle-sized shapes well. That is normal for young children; you can try again in a few months.",
+          "check": "Some small shapes were hard to see.",
+          "checkEye": "With the {{eye}} the small shapes were harder to see.",
+          "notCalibrated": "The size was not set with a card, so the result is less precise.",
+          "eyeDetail": "With the {{eye}}: level {{n}} of {{total}} (about {{acuity}} decimal acuity at 40 cm)."
+        },
+        "colors": {
+          "good": "You found the hidden shapes.",
+          "checkRedGreen": "Some shapes with reds and greens were hard to see.",
+          "checkBlueYellow": "The shapes with blues and yellows were hard to see.",
+          "retry": "The practice picture didn't go well. Maybe the screen or the light isn't helping: try again calmly."
+        },
+        "hearing": {
+          "good": "Your bunny ears heard the quiet sounds on both sides.",
+          "check": "Some quiet sounds were hard to hear.",
+          "checkEar": "With the {{ear}} the quiet sounds were harder to hear.",
+          "retry": "There were answers when no sound was playing. Try again calmly in a quiet place.",
+          "tableHelp": "How many volume levels were heard for each tone (3 = down to the quietest). The volume is relative to the test sound, not calibrated."
+        },
+        "doctor": "It may be a good idea to talk to your paediatrician or family doctor, who can refer you to an eye or ear specialist.",
+        "allGood": "Everything went well in these games!",
+        "always": "This does not replace a check-up: if you notice anything odd in everyday life, talk to a doctor even if everything went well here."
       }
     }
   },
