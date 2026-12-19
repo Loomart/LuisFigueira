@@ -2257,6 +2257,196 @@
     "locked": {
       "text": "Live prices for the top 20 cryptocurrencies, history charts, news and trend statistics. Sign in to see it.",
       "button": "Sign in to see Crypto"
+    },
+    "fgSource": "Fear & Greed Index:",
+    "analysis": {
+      "title": "{{coin}} analysis: buy or sell?",
+      "subtitle": "Built from the last {{days}} days of daily prices, the live price and the market mood. Tap each signal to see what it means.",
+      "short": "This coin has too little history to analyse.",
+      "error": "Could not load the one-year history for the analysis.",
+      "verdictTitle": "What the signals say",
+      "gaugeLabel": "Score {{score}} from −100 to +100: {{verdict}}",
+      "scoreScale": "from −100 (sell) to +100 (buy)",
+      "agreement": {
+        "high": "signals agree",
+        "medium": "signals somewhat split",
+        "low": "signals very split"
+      },
+      "group": {
+        "trend": "Trend",
+        "momentum": "Momentum",
+        "value": "Valuation",
+        "sentiment": "Sentiment"
+      },
+      "pros": "For:",
+      "cons": "Against:",
+      "factorsTitle": "The signals, one by one",
+      "factorsHint": "The bar runs from sell (left) to buy (right). Tap a signal for the explanation.",
+      "factor": {
+        "aboveSma200": {
+          "name": "Price vs 200-day average",
+          "help": "The 200-day average shows the long-term trend. Above it, the market has been rising for months; below it, falling. This signal weighs the most."
+        },
+        "aboveSma50": {
+          "name": "Price vs 50-day average",
+          "help": "Without a full year of data, the 50-day average stands in for the long-term trend."
+        },
+        "cross": {
+          "name": "50/200 moving-average cross",
+          "help": "When the 50-day average is above the 200-day one it is a \"golden cross\", which usually comes with uptrends; the other way round is a \"death cross\"."
+        },
+        "macd": {
+          "name": "MACD",
+          "help": "Compares a fast (12-day) and a slow (26-day) average. A positive histogram means short-term momentum is speeding up."
+        },
+        "momentum30": {
+          "name": "30-day return",
+          "help": "How much it moved in a month, measured against its normal volatility. Crypto trends tend to last weeks."
+        },
+        "rsi": {
+          "name": "RSI (14 days)",
+          "help": "Strength of gains against losses, from 0 to 100. Above 70 is \"overbought\" (pullback risk); below 30 is \"oversold\" (possible bounce)."
+        },
+        "volume": {
+          "name": "Volume",
+          "help": "When last week's volume is above normal it confirms the price move: rises with volume are more reliable than rises without it."
+        },
+        "relStrength": {
+          "name": "Strength vs Bitcoin",
+          "help": "This coin's 30-day move minus Bitcoin's. Coins that beat Bitcoin tend to keep doing so for a while."
+        },
+        "mayer": {
+          "name": "Mayer multiple",
+          "help": "Price divided by the 200-day average. Above 2.4 has matched past bubbles; below 1, good long-term buying zones."
+        },
+        "bollinger": {
+          "name": "Bollinger Bands",
+          "help": "The bands hold 95 % of the normal 20-day movement. Above the upper band the price is stretched; below the lower one, oversold."
+        },
+        "fearGreed": {
+          "name": "Market fear & greed",
+          "help": "Index from 0 (extreme fear) to 100 (extreme greed). It is read the other way round: buying in fear and selling in euphoria has worked better than following the crowd."
+        }
+      },
+      "val": {
+        "aboveSma200": "{{v}} vs the average",
+        "aboveSma50": "{{v}} vs the average",
+        "golden": "Golden cross: 50-day is {{v}}",
+        "death": "Death cross: 50-day is {{v}}",
+        "macdUp": "Positive histogram, momentum up",
+        "macdDown": "Negative histogram, momentum down",
+        "momentum30": "{{v}} in 30 days",
+        "rsi": "RSI {{v}}, {{zone}}",
+        "volume": "7-day volume ×{{v}} normal",
+        "relStrength": "{{v}} points vs BTC over 30 days",
+        "mayer": "Multiple {{v}}",
+        "bollinger": "{{v}} % within the bands",
+        "fearGreed": "{{v}}/100, {{zone}}"
+      },
+      "rsiZone": {
+        "overbought": "overbought",
+        "oversold": "oversold",
+        "strong": "buyers in control",
+        "weak": "sellers in control"
+      },
+      "lean": {
+        "strongUp": "Very bullish",
+        "up": "Bullish",
+        "neutral": "Neutral",
+        "down": "Bearish",
+        "strongDown": "Very bearish"
+      },
+      "verdict": {
+        "strongBuy": "Strong buy",
+        "buy": "Buy",
+        "hold": "Hold",
+        "sell": "Sell",
+        "strongSell": "Strong sell"
+      },
+      "fg": {
+        "extremeFear": "extreme fear",
+        "fear": "fear",
+        "neutral": "neutral",
+        "greed": "greed",
+        "extremeGreed": "extreme greed"
+      },
+      "levelsTitle": "Key levels and scenarios",
+      "support": "Support",
+      "supportHint": "A price where it has bounced or stalled several times in the last year.",
+      "resistance": "Resistance",
+      "noResistance": "None: at yearly highs",
+      "touches_one": "{{count}} touch",
+      "touches_other": "{{count}} touches",
+      "rewardRisk": "Reward / risk",
+      "rewardRiskHint": "Distance to resistance divided by distance to support.",
+      "rrGood": "attractive",
+      "rrOk": "balanced",
+      "rrBad": "unattractive",
+      "sma50": "50-day average",
+      "sma200": "200-day average",
+      "range1y": "Yearly range",
+      "fromHigh": "{{v}} from the high",
+      "scenariosTitle": "Where could it be?",
+      "horizon": "Horizon",
+      "likely": "Likely (68 %)",
+      "wide": "Wide (95 %)",
+      "touchUp": "Hits +10 %",
+      "touchDown": "Hits −10 %",
+      "inDays_one": "In {{count}} day",
+      "inDays_other": "In {{count}} days",
+      "scenariosNote": "Ranges if the price moves like in the last 30 days (annual volatility {{vol}} %), assuming neither a rise nor a fall. \"Hits\" is the chance of passing that price at some point within the horizon.",
+      "riskTitle": "Risk",
+      "volAnnual": "Annual volatility",
+      "volHint": "How much the price moves in a typical year (standard deviation, last 30 days).",
+      "maxDrawdown": "Worst fall this year",
+      "maxDrawdownHint": "The largest drop from a high to the following low in the last year.",
+      "var95": "Bad day (1 in 20)",
+      "var95Hint": "One day in twenty over the last year was worse than this.",
+      "sharpe": "Sharpe ratio",
+      "sharpeHint": "Yearly return per unit of risk. Above 1 is good; negative means it lost money.",
+      "sortino": "Sortino ratio",
+      "sortinoHint": "Like Sharpe, but only falls count as risk.",
+      "upDays": "Green days",
+      "investTitle": "If you invest…",
+      "investRange": "In 30 days it would likely be worth between {{lo}} and {{hi}}.",
+      "investBadDay": "On a bad day (1 in 20) you would lose {{v}} or more.",
+      "investDrawdown": "With last year's worst fall you would have been down {{v}}.",
+      "btTitle": "How often has this signal been right?",
+      "btIntro": "We replayed the technical part of the score day by day since {{from}}: in after a \"Buy\", out after a \"Sell\". Hits look at the price {{horizon}} days later.",
+      "btStrategy": "Following the signal",
+      "btHold": "Buy and hold",
+      "btChartLabel": "Cumulative return following the signal vs buy and hold",
+      "btDd": "worst fall {{v}}",
+      "btExposure": "Time invested",
+      "btTrades_one": "{{count}} entry",
+      "btTrades_other": "{{count}} entries",
+      "btBuyHits": "Buy hit rate ({{horizon}} d)",
+      "btSellHits": "Sell hit rate ({{horizon}} d)",
+      "btVsBase": "chance: {{base}} · {{n}} days",
+      "btNone": "no signals",
+      "btBetter": "For this coin, following the signal beat buy and hold.",
+      "btSafer": "For this coin, the signal made less than holding, but with smaller falls.",
+      "btWorse": "For this coin, the signal did not beat buy and hold: treat it with extra caution.",
+      "btNote": "No fees or taxes, and tested on the same data it was designed with: real results would be worse. The past does not guarantee the future.",
+      "moodTitle": "Market mood",
+      "fgWeek": "7 days ago: {{v}}",
+      "fgMonth": "30 days ago: {{v}}",
+      "fgShort": "Index",
+      "fgChartLabel": "Fear & Greed Index, last 30 days",
+      "fgNote": "Fear & Greed Index for the whole crypto market (volatility, volume, social media, dominance and searches).",
+      "fgMissing": "The Fear & Greed Index is not available right now.",
+      "totalCap": "Total market cap",
+      "btcDom": "BTC dominance",
+      "btcDomHint": "Share of the whole market's value that is Bitcoin. Rising: money is sheltering in BTC; falling: it flows into the rest (\"altseason\").",
+      "ethDom": "ETH dominance",
+      "rsiTitle": "RSI over the last 90 days",
+      "rsiChartLabel": "14-day RSI over the last 90 days, with the 30 and 70 zones",
+      "rsiNote": "Above 70, overbought; below 30, oversold.",
+      "disclaimer": "This analysis is automatically computed statistics about the past: it is not a forecast or investment advice. Cryptocurrencies can lose most of their value; only invest what you can afford to lose.",
+      "indicators": "Indicators",
+      "sma50Short": "50-day avg",
+      "sma200Short": "200-day avg",
+      "bands": "Bollinger Bands"
     }
   },
   "privacy": {

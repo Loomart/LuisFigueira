@@ -1,7 +1,9 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useSearchParams } from 'react-router-dom';
-import { fetchChart, fetchMarkets, RateLimitError } from '../../lib/crypto/api';
+import { fetchChart, fetchFearGreed, fetchGlobal, fetchMarkets, RateLimitError } from '../../lib/crypto/api';
+import { analyze } from '../../lib/crypto/analysis';
+import Analysis from './Analysis';
 import PriceChart from './PriceChart';
 import NewsPanel from './NewsPanel';
 import CoinTable from './CoinTable';
@@ -13,6 +15,7 @@ const MARKETS_REFRESH_MS = 60_000;
 const CURRENCIES = ['usd', 'eur'];
 const RANGES = ['1', '7', '30', '90', '365', 'max'];
 const METRICS = ['price', 'cap', 'volume'];
+const OVERLAY_RANGES = new Set(['30', '90', '365', 'max']);
 
 function Change({ v, locale }) {
   if (v == null || !Number.isFinite(v)) return <span className="cx-muted">—</span>;
@@ -41,6 +44,7 @@ export default function Crypto() {
   const [range, setRange] = useState('7');
   const [metric, setMetric] = useState('price');
   const [log, setLog] = useState(false);
+  const [showIndicators, setShowIndicators] = useState(true);
 
   const [coins, setCoins] = useState([]);
   const [marketsState, setMarketsState] = useState({ status: 'loading', updatedAt: null, limited: false });
@@ -94,6 +98,70 @@ export default function Crypto() {
       });
     return () => ctrl.abort();
   }, [coinId, currency, range, retry]);
+
+  /* ---- One year of daily history for the analysis (same URL as the 1-year chart, so it shares the cache) ---- */
+  const [history, setHistory] = useState({ status: 'loading', data: null, id: null });
+  const [historyRetry, setHistoryRetry] = useState(0);
+  useEffect(() => {
+    const ctrl = new AbortController();
+    setHistory((h) => ({ ...h, status: 'loading' }));
+    // Let the chart ask first: the keyless API allows only a few calls a minute.
+    const timer = setTimeout(() => {
+      fetchChart(coinId, currency, '365', { signal: ctrl.signal })
+        .then((data) => setHistory({ status: 'ok', data, id: coinId }))
+        .catch((err) => {
+          if (err.name === 'AbortError') return;
+          setHistory({ status: err instanceof RateLimitError ? 'rate' : 'error', data: null, id: null });
+        });
+    }, range === '365' ? 0 : 600);
+    return () => {
+      ctrl.abort();
+      clearTimeout(timer);
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- the range only sets the delay
+  }, [coinId, currency, historyRetry]);
+
+  /* ---- Market context: global numbers and Fear & Greed ---- */
+  const [market, setMarket] = useState(null);
+  const [fearGreed, setFearGreed] = useState(null);
+  useEffect(() => {
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => {
+      fetchGlobal(currency, { signal: ctrl.signal }).then(setMarket).catch(() => {});
+    }, 1500);
+    return () => {
+      ctrl.abort();
+      clearTimeout(timer);
+    };
+  }, [currency]);
+  useEffect(() => {
+    const ctrl = new AbortController();
+    fetchFearGreed({ signal: ctrl.signal }).then((list) => setFearGreed(list.length ? list : null)).catch(() => {});
+    return () => ctrl.abort();
+  }, []);
+
+  const analysis = useMemo(() => {
+    if (!history.data || history.id !== coinId) return null;
+    const btc = coins.find((c) => c.id === 'bitcoin');
+    const rel = coin && btc && coin.id !== 'bitcoin'
+      && Number.isFinite(coin.price_change_percentage_30d_in_currency) && Number.isFinite(btc.price_change_percentage_30d_in_currency)
+      ? coin.price_change_percentage_30d_in_currency - btc.price_change_percentage_30d_in_currency
+      : null;
+    return analyze({
+      history: history.data,
+      livePrice: coin?.id === coinId ? coin.current_price : null,
+      relStrength: rel,
+      fearGreed: fearGreed?.[0]?.value ?? null,
+    });
+  }, [history, coinId, coin, coins, fearGreed]);
+  const analysisStatus = analysis ? 'ok' : history.status === 'ok' ? 'short' : history.status;
+
+  const indicatorsOn = showIndicators && metric === 'price' && OVERLAY_RANGES.has(range) && !!analysis;
+  const overlays = useMemo(() => (indicatorsOn ? [
+    { key: 'sma50', points: analysis.overlays.sma50, className: 'cx-s1', label: t('crypto.analysis.sma50Short') },
+    { key: 'sma200', points: analysis.overlays.sma200, className: 'cx-s2', label: t('crypto.analysis.sma200Short') },
+  ] : null), [indicatorsOn, analysis, t]);
+  const band = useMemo(() => (indicatorsOn ? { upper: analysis.overlays.upper, lower: analysis.overlays.lower } : null), [indicatorsOn, analysis]);
 
   // While the history is not available (rate limit), the 7-day view can use the table's sparkline.
   const fallback7d = useMemo(() => {
@@ -242,6 +310,13 @@ export default function Crypto() {
                 <button type="button" aria-pressed={!log} onClick={() => setLog(false)}>{t('crypto.scale.linear')}</button>
                 <button type="button" aria-pressed={log} onClick={() => setLog(true)}>{t('crypto.scale.log')}</button>
               </div>
+              {metric === 'price' && OVERLAY_RANGES.has(range) && (
+                <div className="cx-seg" role="group" aria-label={t('crypto.analysis.indicators')}>
+                  <button type="button" aria-pressed={showIndicators} onClick={() => setShowIndicators((v) => !v)} disabled={!analysis}>
+                    {t('crypto.analysis.indicators')}
+                  </button>
+                </div>
+              )}
             </div>
 
             <div className={`cx-chart-box ${chart.status === 'loading' && series ? 'is-loading' : ''}`}>
@@ -253,6 +328,8 @@ export default function Crypto() {
                   currency={cur}
                   money={metric === 'price'}
                   log={log}
+                  overlays={overlays}
+                  band={band}
                   trend={stats && stats.change < 0 ? 'down' : 'up'}
                   label={t('crypto.chartLabel', { coin: coin?.name || '', metric: metricLabel, range: rangeLabel })}
                 />
@@ -265,6 +342,14 @@ export default function Crypto() {
                 </div>
               )}
             </div>
+            {indicatorsOn && (
+              <ul className="cx-legend">
+                <li><i className={`cx-key ${stats && stats.change < 0 ? 'cx-key-down' : 'cx-key-up'}`} aria-hidden="true" />{metricLabel}</li>
+                <li><i className="cx-key cx-s1" aria-hidden="true" />{t('crypto.analysis.sma50Short')}</li>
+                <li><i className="cx-key cx-s2" aria-hidden="true" />{t('crypto.analysis.sma200Short')}</li>
+                <li><i className="cx-key cx-key-band" aria-hidden="true" />{t('crypto.analysis.bands')}</li>
+              </ul>
+            )}
             {!chart.data && series && chart.status !== 'loading' && (
               <p className="cx-small cx-muted">{t('crypto.fallbackNote')}</p>
             )}
@@ -291,6 +376,17 @@ export default function Crypto() {
         <NewsPanel coin={coin} locale={locale} />
       </div>
 
+      <Analysis
+        coin={coin}
+        analysis={analysis}
+        status={analysisStatus}
+        onRetry={() => setHistoryRetry((n) => n + 1)}
+        market={market}
+        fearGreed={fearGreed}
+        currency={cur}
+        locale={locale}
+      />
+
       {coins.length > 0 ? (
         <CoinTable coins={coins} currency={cur} locale={locale} selectedId={coin?.id} onSelect={selectCoin} />
       ) : marketsState.status === 'loading' ? (
@@ -299,7 +395,8 @@ export default function Crypto() {
 
       <p className="cx-source cx-disclaimer">
         {t('crypto.dataSource')}{' '}
-        <a href="https://www.coingecko.com" target="_blank" rel="noopener noreferrer">CoinGecko</a>. {t('crypto.disclaimer')}
+        <a href="https://www.coingecko.com" target="_blank" rel="noopener noreferrer">CoinGecko</a>. {t('crypto.fgSource')}{' '}
+        <a href="https://alternative.me/crypto/fear-and-greed-index/" target="_blank" rel="noopener noreferrer">alternative.me</a>. {t('crypto.disclaimer')}
       </p>
     </section>
   );

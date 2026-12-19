@@ -2274,6 +2274,196 @@
     "locked": {
       "text": "Preços em direto das 20 principais criptomoedas, gráficos históricos, notícias e estatísticas de tendência. Inicia sessão para ver.",
       "button": "Entrar para ver o Crypto"
+    },
+    "fgSource": "Índice de medo e ganância:",
+    "analysis": {
+      "title": "Análise de {{coin}}: comprar ou vender?",
+      "subtitle": "Calculada com os últimos {{days}} dias de preços diários, o preço em direto e o ânimo do mercado. Toque em cada sinal para ver o que significa.",
+      "short": "Esta moeda tem muito pouco histórico para ser analisada.",
+      "error": "Não foi possível carregar o histórico de um ano para a análise.",
+      "verdictTitle": "O que dizem os sinais",
+      "gaugeLabel": "Pontuação {{score}} de −100 a +100: {{verdict}}",
+      "scoreScale": "de −100 (vender) a +100 (comprar)",
+      "agreement": {
+        "high": "os sinais coincidem",
+        "medium": "sinais algo divididos",
+        "low": "sinais muito divididos"
+      },
+      "group": {
+        "trend": "Tendência",
+        "momentum": "Impulso",
+        "value": "Valorização",
+        "sentiment": "Sentimento"
+      },
+      "pros": "A favor:",
+      "cons": "Contra:",
+      "factorsTitle": "Os sinais, um a um",
+      "factorsHint": "A barra vai de vender (esquerda) a comprar (direita). Toque num sinal para ver a explicação.",
+      "factor": {
+        "aboveSma200": {
+          "name": "Preço face à média de 200 dias",
+          "help": "A média de 200 dias marca a tendência de fundo. Acima dela, o mercado está a subir há meses; abaixo, a descer. É o sinal com mais peso."
+        },
+        "aboveSma50": {
+          "name": "Preço face à média de 50 dias",
+          "help": "Sem um ano inteiro de dados usa-se a média de 50 dias como tendência de fundo."
+        },
+        "cross": {
+          "name": "Cruzamento das médias 50/200",
+          "help": "Quando a média de 50 dias está acima da de 200 chama-se «cruz dourada» e costuma acompanhar tendências de subida; ao contrário, «cruz da morte»."
+        },
+        "macd": {
+          "name": "MACD",
+          "help": "Compara uma média rápida (12 dias) com uma lenta (26 dias). Se o histograma é positivo, o impulso de curto prazo está a acelerar para cima."
+        },
+        "momentum30": {
+          "name": "Rentabilidade a 30 dias",
+          "help": "Quanto subiu ou desceu num mês, medido face à sua volatilidade normal. As tendências em cripto costumam durar semanas."
+        },
+        "rsi": {
+          "name": "RSI (14 dias)",
+          "help": "Mede a força das subidas face às descidas, de 0 a 100. Acima de 70 está «sobrecomprado» (risco de correção); abaixo de 30, «sobrevendido» (possível ressalto)."
+        },
+        "volume": {
+          "name": "Volume",
+          "help": "Se o volume da última semana é maior do que o normal, confirma o movimento do preço: subidas com volume são mais fiáveis."
+        },
+        "relStrength": {
+          "name": "Força face à Bitcoin",
+          "help": "Diferença entre o que esta moeda e a Bitcoin fizeram em 30 dias. As moedas que batem a Bitcoin costumam continuar a fazê-lo durante algum tempo."
+        },
+        "mayer": {
+          "name": "Múltiplo de Mayer",
+          "help": "Preço a dividir pela média de 200 dias. Acima de 2,4 coincidiu historicamente com bolhas; abaixo de 1, com boas zonas de compra a longo prazo."
+        },
+        "bollinger": {
+          "name": "Bandas de Bollinger",
+          "help": "As bandas contêm 95 % do movimento normal de 20 dias. Acima da banda superior o preço está esticado; abaixo da inferior, sobrevendido."
+        },
+        "fearGreed": {
+          "name": "Medo e ganância do mercado",
+          "help": "Índice de 0 (medo extremo) a 100 (ganância extrema). Lê-se ao contrário: comprar com medo e vender com euforia funcionou melhor do que seguir a multidão."
+        }
+      },
+      "val": {
+        "aboveSma200": "{{v}} face à média",
+        "aboveSma50": "{{v}} face à média",
+        "golden": "Cruz dourada: a de 50 d está {{v}}",
+        "death": "Cruz da morte: a de 50 d está {{v}}",
+        "macdUp": "Histograma positivo, impulso de subida",
+        "macdDown": "Histograma negativo, impulso de descida",
+        "momentum30": "{{v}} em 30 dias",
+        "rsi": "RSI {{v}}, {{zone}}",
+        "volume": "Volume de 7 dias ×{{v}} o normal",
+        "relStrength": "{{v}} pontos face à BTC em 30 dias",
+        "mayer": "Múltiplo {{v}}",
+        "bollinger": "{{v}} % dentro das bandas",
+        "fearGreed": "{{v}}/100, {{zone}}"
+      },
+      "rsiZone": {
+        "overbought": "sobrecomprado",
+        "oversold": "sobrevendido",
+        "strong": "força compradora",
+        "weak": "força vendedora"
+      },
+      "lean": {
+        "strongUp": "Muito altista",
+        "up": "Altista",
+        "neutral": "Neutro",
+        "down": "Baixista",
+        "strongDown": "Muito baixista"
+      },
+      "verdict": {
+        "strongBuy": "Compra forte",
+        "buy": "Comprar",
+        "hold": "Manter",
+        "sell": "Vender",
+        "strongSell": "Venda forte"
+      },
+      "fg": {
+        "extremeFear": "medo extremo",
+        "fear": "medo",
+        "neutral": "neutro",
+        "greed": "ganância",
+        "extremeGreed": "ganância extrema"
+      },
+      "levelsTitle": "Níveis-chave e cenários",
+      "support": "Suporte",
+      "supportHint": "Preço onde ressaltou ou travou várias vezes no último ano.",
+      "resistance": "Resistência",
+      "noResistance": "Nenhuma: máximos do ano",
+      "touches_one": "{{count}} toque",
+      "touches_other": "{{count}} toques",
+      "rewardRisk": "Ganho / risco",
+      "rewardRiskHint": "Distância até à resistência a dividir pela distância até ao suporte.",
+      "rrGood": "atrativo",
+      "rrOk": "equilibrado",
+      "rrBad": "pouco atrativo",
+      "sma50": "Média 50 dias",
+      "sma200": "Média 200 dias",
+      "range1y": "Intervalo do ano",
+      "fromHigh": "{{v}} desde o máximo",
+      "scenariosTitle": "Onde poderá estar?",
+      "horizon": "Prazo",
+      "likely": "Provável (68 %)",
+      "wide": "Amplo (95 %)",
+      "touchUp": "Toca +10 %",
+      "touchDown": "Toca −10 %",
+      "inDays_one": "Em {{count}} dia",
+      "inDays_other": "Em {{count}} dias",
+      "scenariosNote": "Intervalos se o preço se mover como nos últimos 30 dias (volatilidade anual {{vol}} %), sem supor subida nem descida. «Toca» é a probabilidade de passar por esse preço em algum momento do prazo.",
+      "riskTitle": "Risco",
+      "volAnnual": "Volatilidade anual",
+      "volHint": "Quanto o preço se move num ano típico (desvio-padrão, últimos 30 dias).",
+      "maxDrawdown": "Pior queda do ano",
+      "maxDrawdownHint": "A maior descida de um máximo até ao mínimo seguinte no último ano.",
+      "var95": "Dia mau (1 em 20)",
+      "var95Hint": "Um dia em cada vinte do último ano foi pior do que isto.",
+      "sharpe": "Rácio de Sharpe",
+      "sharpeHint": "Rentabilidade do ano por unidade de risco. Acima de 1 é bom; negativo, perdeu dinheiro.",
+      "sortino": "Rácio de Sortino",
+      "sortinoHint": "Como o Sharpe, mas só conta as descidas como risco.",
+      "upDays": "Dias no verde",
+      "investTitle": "Se investir…",
+      "investRange": "Em 30 dias valeria provavelmente entre {{lo}} e {{hi}}.",
+      "investBadDay": "Num dia mau (1 em 20) perderia {{v}} ou mais.",
+      "investDrawdown": "Com a pior queda do último ano teria chegado a perder {{v}}.",
+      "btTitle": "Quanto acertou este sinal?",
+      "btIntro": "Repassámos a parte técnica da pontuação dia a dia desde {{from}}: entrar depois de um «Comprar» e sair depois de um «Vender». O acerto olha para o preço {{horizon}} dias depois.",
+      "btStrategy": "Seguindo o sinal",
+      "btHold": "Comprar e manter",
+      "btChartLabel": "Rentabilidade acumulada seguindo o sinal face a comprar e manter",
+      "btDd": "pior queda {{v}}",
+      "btExposure": "Tempo investido",
+      "btTrades_one": "{{count}} entrada",
+      "btTrades_other": "{{count}} entradas",
+      "btBuyHits": "Acerto ao comprar ({{horizon}} d)",
+      "btSellHits": "Acerto ao vender ({{horizon}} d)",
+      "btVsBase": "acaso: {{base}} · {{n}} dias",
+      "btNone": "sem sinais",
+      "btBetter": "Nesta moeda, seguir o sinal ganhou a comprar e manter.",
+      "btSafer": "Nesta moeda, o sinal ganhou menos do que manter, mas com quedas mais pequenas.",
+      "btWorse": "Nesta moeda, o sinal não melhorou comprar e manter: use-o com mais cautela.",
+      "btNote": "Sem comissões nem impostos, e com os mesmos dados com que foi desenhado: o resultado real seria pior. O passado não garante o futuro.",
+      "moodTitle": "Ânimo do mercado",
+      "fgWeek": "há 7 dias: {{v}}",
+      "fgMonth": "há 30 dias: {{v}}",
+      "fgShort": "Índice",
+      "fgChartLabel": "Índice de medo e ganância, últimos 30 dias",
+      "fgNote": "Índice de medo e ganância de todo o mercado cripto (volatilidade, volume, redes sociais, dominância e pesquisas).",
+      "fgMissing": "O índice de medo e ganância não está disponível agora.",
+      "totalCap": "Capitalização total",
+      "btcDom": "Dominância BTC",
+      "btcDomHint": "Parte do valor de todo o mercado que é Bitcoin. Se sobe, o dinheiro refugia-se na BTC; se desce, entra no resto («altseason»).",
+      "ethDom": "Dominância ETH",
+      "rsiTitle": "RSI dos últimos 90 dias",
+      "rsiChartLabel": "RSI de 14 dias, últimos 90 dias, com as zonas de 30 e 70",
+      "rsiNote": "Acima de 70, sobrecomprado; abaixo de 30, sobrevendido.",
+      "disclaimer": "Esta análise são estatísticas do passado calculadas automaticamente: não é uma previsão nem um conselho de investimento. As criptomoedas podem perder grande parte do seu valor; invista apenas o que pode perder.",
+      "indicators": "Indicadores",
+      "sma50Short": "Média 50 d",
+      "sma200Short": "Média 200 d",
+      "bands": "Bandas de Bollinger"
     }
   },
   "privacy": {

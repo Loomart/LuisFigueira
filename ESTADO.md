@@ -2,7 +2,7 @@
 
 Foto del estado actual de la web (rama `main`) para que los agentes no tengan que comprobarlo todo al empezar cada tarea. **Léelo antes de verificar nada**: si lo que necesitas está aquí, fíate de ello y no vuelvas a lanzar las comprobaciones.
 
-**Última actualización:** 2026-12-18, tras los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad), #52/#56 (voces de Azure), el de los niveles nuevos de Atasco, el del juego de Laberintos y el del juego «Cada cosa a su sitio» y el de las pistas desactivables.
+**Última actualización:** 2026-12-19, tras el PR del análisis de compra/venta de Crypto y, antes, los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad), #52/#56 (voces de Azure), el de los niveles nuevos de Atasco, el del juego de Laberintos y el del juego «Cada cosa a su sitio» y el de las pistas desactivables.
 
 ## Cómo mantenerlo
 
@@ -40,7 +40,7 @@ No hay tests unitarios. Mientras trabajas, lanza solo las comprobaciones que toc
 | `/` | Sobre mí | pública |
 | `/portfolio`, `/cv`, `/certificaciones`, `/contacto`, `/privacidad` | páginas profesionales | públicas |
 | `/games` | juegos | requiere cuenta (🔒) |
-| `/crypto` | criptomonedas | requiere cuenta (🔒), `noindex`, fuera del sitemap |
+| `/crypto` | criptomonedas | requiere cuenta (🔒), `noindex`, fuera del sitemap; con análisis de compra/venta de la moneda elegida (ver abajo) |
 | `/panel-privado-8743` | admin | login propio |
 
 ## Juegos (`src/data/games.js`)
@@ -75,6 +75,10 @@ Perfil: **P** = Peques (`kid`), **M** = Mayores (`adult`).
 | Arcade | `polarGangsters` | M | partida rápida |
 | | `ticTacToe` | P+M | |
 | | `tapTheFly` | P+M | |
+
+## Crypto
+
+`/crypto` (`src/pages/Crypto/`): top 20 en directo, gráfico, noticias, tabla y, desde el 2026-12-19, un **análisis de compra/venta** de la moneda elegida (`src/lib/crypto/analysis.js`, `Analysis.jsx`), calculado en el navegador con un año de precios diarios de CoinGecko: puntuación de −100 a +100 con veredicto (venta fuerte → compra fuerte) a partir de 11 señales en 4 grupos (tendencia, impulso, valoración, sentimiento), niveles de soporte/resistencia, escenarios a 7 y 30 días, riesgo (volatilidad, peor caída, Sharpe/Sortino), calculadora «Si inviertes…», histórico de aciertos de la señal (backtest sin comisiones) y ánimo del mercado (índice de miedo y codicia de alternative.me, dominancia BTC/ETH de CoinGecko `/global`). El gráfico de 1 m/3 m/1 a/Máx muestra medias de 50 y 200 días y bandas de Bollinger (botón «Indicadores»). Orígenes externos: `api.coingecko.com`, `cryptocurrency.cv` y `api.alternative.me` (los tres en la CSP de `vercel.json`). Comprobado con datos simulados en el navegador; con los datos reales solo se verá en producción.
 
 ## Pistas
 
@@ -112,3 +116,4 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 - 2026-12-18: juego nuevo Laberintos (`maze`): 108 niveles en 3 tipos y 6 temáticas; `verify:maze` en CI.
 - 2026-12-18: juego nuevo «Cada cosa a su sitio» (`connectPaths`, Peques, Descubrir): 19 parejas, caminos que se curvan más en cada ronda; frases en el inventario, audios pendientes.
 - 2026-12-18: pistas tras fallar apagadas por defecto y activables por juego en el panel (`positions`, `clock`, `maze`); casillas sí/no en el panel.
+- 2026-12-19: Crypto con análisis de compra/venta (puntuación, señales, escenarios, riesgo, backtest, miedo y codicia) e indicadores en el gráfico; `api.alternative.me` añadido a la CSP.
