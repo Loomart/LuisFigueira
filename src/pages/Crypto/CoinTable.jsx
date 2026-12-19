@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 import Sparkline from './Sparkline';
 import { coinSignals } from './signals';
 import { fmtCompact, fmtCompactMoney, fmtPct, fmtPrice } from './format';
+import VerdictPill from './VerdictPill';
 
 const TREND_ORDER = { down: 0, flat: 1, stable: 2, up: 3 };
 
@@ -12,6 +13,7 @@ const COLUMNS = [
   { key: 'price', get: (c) => c.current_price, num: true },
   { key: 'trend', get: (c, s) => TREND_ORDER[s?.trend] },
   { key: 'prob', get: (c, s) => s?.upProbability, num: true },
+  { key: 'signal', get: (c, s, r) => r?.score },
   { key: 'h1', get: (c) => c.price_change_percentage_1h_in_currency, num: true },
   { key: 'h24', get: (c) => c.price_change_percentage_24h_in_currency ?? c.price_change_percentage_24h, num: true },
   { key: 'd7', get: (c) => c.price_change_percentage_7d_in_currency, num: true },
@@ -64,7 +66,7 @@ function Pct({ v, locale }) {
 }
 
 /** Sortable table of the top 20 coins. A row click selects the coin for the chart. */
-export default function CoinTable({ coins, currency, locale, selectedId, onSelect }) {
+export default function CoinTable({ coins, currency, locale, selectedId, onSelect, radar }) {
   const { t } = useTranslation();
   const [sort, setSort] = useState({ key: 'rank', dir: 'asc' });
   const [filter, setFilter] = useState('');
@@ -80,15 +82,15 @@ export default function CoinTable({ coins, currency, locale, selectedId, onSelec
     const list = q ? coins.filter((c) => c.name.toLowerCase().includes(q) || c.symbol.toLowerCase().includes(q)) : [...coins];
     const col = COLUMNS.find((c) => c.key === sort.key);
     list.sort((a, b) => {
-      const va = col.get(a, signals.get(a.id));
-      const vb = col.get(b, signals.get(b.id));
+      const va = col.get(a, signals.get(a.id), radar?.get(a.id));
+      const vb = col.get(b, signals.get(b.id), radar?.get(b.id));
       if (va == null) return 1;
       if (vb == null) return -1;
       const r = va < vb ? -1 : va > vb ? 1 : 0;
       return sort.dir === 'asc' ? r : -r;
     });
     return list;
-  }, [coins, sort, filter, signals]);
+  }, [coins, sort, filter, signals, radar]);
 
   const toggleSort = (key) => {
     setSort((s) => (s.key === key ? { key, dir: s.dir === 'asc' ? 'desc' : 'asc' } : { key, dir: key === 'rank' || key === 'name' ? 'asc' : 'desc' }));
@@ -152,6 +154,11 @@ export default function CoinTable({ coins, currency, locale, selectedId, onSelec
                   <td className="cx-num">{fmtPrice(c.current_price, locale, currency)}</td>
                   <td><Trend trend={signals.get(c.id)?.trend} t={t} /></td>
                   <td className="cx-num"><Prob p={signals.get(c.id)?.upProbability} locale={locale} t={t} /></td>
+                  <td>
+                    {radar?.get(c.id)
+                      ? <VerdictPill verdict={radar.get(c.id).verdict} score={radar.get(c.id).score} t={t} />
+                      : <span className="cx-muted" title={t(signals.get(c.id)?.trend === 'stable' ? 'crypto.radar.stable' : 'crypto.radar.pending')}>{signals.get(c.id)?.trend === 'stable' ? '—' : '…'}</span>}
+                  </td>
                   <td className="cx-num"><Pct v={c.price_change_percentage_1h_in_currency} locale={locale} /></td>
                   <td className="cx-num"><Pct v={c.price_change_percentage_24h_in_currency ?? c.price_change_percentage_24h} locale={locale} /></td>
                   <td className="cx-num"><Pct v={d7} locale={locale} /></td>
