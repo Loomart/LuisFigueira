@@ -2,7 +2,7 @@
 
 Foto del estado actual de la web (rama `main`) para que los agentes no tengan que comprobarlo todo al empezar cada tarea. **Léelo antes de verificar nada**: si lo que necesitas está aquí, fíate de ello y no vuelvas a lanzar las comprobaciones.
 
-**Última actualización:** 2026-12-19, tras el juego nuevo «Cohete sabio» (`quizRocket`, concurso de preguntas para 1-4 jugadores por turnos), tras el arreglo de jugabilidad de «Animales gemelos» y el juego nuevo «Animales gemelos» (`twinAnimals`, 2-4 niños en la misma pantalla), tras el tiempo por sección y por usuario (panel Visitas, requiere `supabase/page_time.sql`), tras las estadísticas de visitas (GoatCounter, pendiente de activar con `VITE_GOATCOUNTER_CODE`), tras el aviso «añadir a la pantalla de inicio» (manifiesto web y guía por navegador), tras el botón de pantalla completa en todos los juegos, tras la exportación del CV (PDF, CSV, XML, Europass), el soporte de mando de consola en los juegos, la auditoría de datos sensibles (`docs/SEGURIDAD_DATOS_SENSIBLES.md`) y tras los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad), #52/#56 (voces de Azure), el de los niveles nuevos de Atasco, el del juego de Laberintos y el del juego «Cada cosa a su sitio» y el de las pistas desactivables, el de la pestaña Predictor del panel (#64, comprobada en producción contra Render) y el del análisis de compra/venta de Crypto, la página Genealogía y el botón de Montimel (bote de miel con abejas); y el arreglo de la voz en iOS (iPad) de «Cada cosa a su sitio».
+**Última actualización:** 2026-12-19, tras el juego nuevo «Cohete sabio» (`quizRocket`, concurso de preguntas para 1-4 jugadores por turnos), tras el juego nuevo «Tabuada / Tablas de multiplicar» (`timesTables`), tras el arreglo de jugabilidad de «Animales gemelos» y el juego nuevo «Animales gemelos» (`twinAnimals`, 2-4 niños en la misma pantalla), tras el tiempo por sección y por usuario (panel Visitas, requiere `supabase/page_time.sql`), tras las estadísticas de visitas (GoatCounter, pendiente de activar con `VITE_GOATCOUNTER_CODE`), tras el aviso «añadir a la pantalla de inicio» (manifiesto web y guía por navegador), tras el botón de pantalla completa en todos los juegos, tras la exportación del CV (PDF, CSV, XML, Europass), el soporte de mando de consola en los juegos, la auditoría de datos sensibles (`docs/SEGURIDAD_DATOS_SENSIBLES.md`) y tras los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad), #52/#56 (voces de Azure), el de los niveles nuevos de Atasco, el del juego de Laberintos y el del juego «Cada cosa a su sitio» y el de las pistas desactivables, el de la pestaña Predictor del panel (#64, comprobada en producción contra Render) y el del análisis de compra/venta de Crypto, la página Genealogía y el botón de Montimel (bote de miel con abejas); y el arreglo de la voz en iOS (iPad) de «Cada cosa a su sitio».
 
 ## Cómo mantenerlo
 
@@ -77,6 +77,7 @@ Perfil: **P** = Peques (`kid`), **M** = Mayores (`adult`).
 | | `vowels` | P | |
 | | `alphabet` | P | |
 | | `lettersNumbers` | P | 8 niveles (letras y números 1-50) |
+| | `timesTables` | P | Tablas de multiplicar: tablas del 1 al 5, del 1 al 10 o sueltas; bolitas para contar (se pueden quitar); 3 modos (ver la tabla, elegir, escribir con teclado); medalla 🏅 por tabla al acertar a la primera cada una de sus cuentas |
 | | `colors` | P | |
 | | `shapeSorter` | P | |
 | | `clock` | P | ¿Qué hora es? |
@@ -137,6 +138,8 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 - Laberintos en el ranking: hay que volver a ejecutar `supabase/players.sql` en Supabase para que `score_limit()` acepte `maze`; hasta entonces sus puntuaciones se rechazan (el juego funciona igual).
 - Laberintos: sus 19 frases nuevas por idioma suenan con `speechSynthesis` hasta que se graben con `npm run voice:missing`.
 
+- Tablas de multiplicar: sus frases nuevas (100 preguntas, 100 resultados y medallas por idioma) suenan con `speechSynthesis` hasta que se graben con `npm run voice:missing`.
+
 - Animales gemelos: sus frases (31 animales, reglas de los 5 modos, quién gana) suenan con `speechSynthesis` hasta que se graben con `npm run voice:missing`. Jugadores del ordenador: el motor ya los sabe mover (`botAction`), falta la interfaz; Luis lo quiere más adelante.
 
 - Sorteo de Navidad: `supabase/raffle.sql` ya ejecutado en Supabase (2026-12-19). El 6 de enero hay que poner el primer premio con `update public.raffle_settings set winning_number = '12345' where id;` (ver el final del SQL).
@@ -182,4 +185,6 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 - 2026-12-19: tiempo por sección y por usuario con cuenta (`activity.js`, `supabase/page_time.sql`, pestaña Visitas del panel); privacidad actualizada en 4 idiomas.
 - 2026-12-19: juego nuevo «Animales gemelos» (`twinAnimals`, Peques, Descubrir): 2-4 niños en la misma pantalla, baraja de plano proyectivo de orden 5, 5 modos y duelo de desempate; `verify:twin-animals` en CI; frases en el inventario, audios pendientes.
 - 2026-12-19: «Animales gemelos»: la carta boca abajo salía con una pata gigante que tapaba las demás cartas; sin pausa ⏳ tras fallar (por defecto 0, ajustable); un toque repetido al acertar no cuenta como fallo; arrastrar el dedo ya no mueve la página.
+- 2026-12-19: juego nuevo «Tablas de multiplicar» (`timesTables`, Peques): elegir tablas (1-5, 1-10 o sueltas), bolitas, ver/elegir/escribir y medallas por tabla.
+- 2026-12-19: botón 🔗 «Compartir esta web» en la cabecera (entrada del menú en móviles): abre la hoja de compartir del sistema o copia el enlace (`src/components/ShareButton/`, textos `share.*`).
 - 2026-12-19: juego nuevo «Cohete sabio» (`quizRocket`) y `verify:quiz-rocket` en CI.

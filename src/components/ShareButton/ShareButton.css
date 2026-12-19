@@ -1,0 +1,22 @@
+.share-wrap { position: relative; display: inline-flex; }
+.share-tip {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  white-space: nowrap;
+  padding: 0.35rem 0.7rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-color);
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px var(--shadow-color);
+  z-index: 50;
+}
+.nav-share-item { display: none; }
+.nav-share-item .share-live { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+@media (max-width: 900px) {
+  .header-actions .share-wrap { display: none; }
+  .nav-share-item { display: block; }
+}

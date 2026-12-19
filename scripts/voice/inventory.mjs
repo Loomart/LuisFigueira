@@ -278,6 +278,20 @@ const GAMES = {
       say(number); // ordenar
     });
   },
+  timesTables: (t, say, lang) => {
+    const w = (n) => numberWord(n, lang);
+    ['tryAgain', 'wellDone', 'keepGoing'].forEach((k) => say(t(`games.timesTables.${k}`)));
+    // Al acertar: "¡Muy bien! Tres por cuatro, doce." → se graba por oraciones.
+    (t('games.timesTables.praise', { returnObjects: true }) || []).forEach((p) => say(p));
+    const max = GAME_SETTINGS.timesTables.maxFactor.max;
+    range(1, 10).forEach((a) => {
+      say(t('games.timesTables.newMedal', { n: w(a) }));
+      range(1, max).forEach((b) => {
+        say(t('games.timesTables.question', { a: w(a), b: w(b) }));
+        say(t('games.timesTables.fact', { a: capitalize(w(a)), b: w(b), c: w(a * b) }));
+      });
+    });
+  },
   tapTheFly: (t, say, lang) => {
     ['startSpeech', 'ladybugOops', 'hurry', 'newRecord'].forEach((k) => say(t(`games.tapTheFly.${k}`)));
     [2, 3].forEach((n) => say(t('games.tapTheFly.comboSpeech', { n }))); // multiplicador x2 y x3

@@ -79,6 +79,14 @@ export const games = [
     component: lazy(() => import('../pages/Games/LettersNumbers')),
   },
   {
+    id: 'timesTables',
+    emoji: '✖️',
+    category: 'learn',
+    audience: ['kid'],
+    cover: { colors: ['#fde68a', '#38bdf8'], main: '✖️', extras: ['3', '12', '🏅'] },
+    component: lazy(() => import('../pages/Games/TimesTables')),
+  },
+  {
     id: 'colors',
     emoji: '🎨',
     category: 'learn',
