@@ -38,3 +38,6 @@ examples/
 scripts/voice/.models/
 scripts/voice/.samples/
 __pycache__/
+
+# Vercel CLI link (project/org ids; local only)
+.vercel
