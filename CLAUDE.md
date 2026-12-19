@@ -66,7 +66,7 @@ Deployment: GitHub Pages via `.github/workflows/deploy.yml` (Node 20, `npm ci`, 
 
 ## Gotchas
 
-- **CV al día (obligatorio para agentes):** el dueño revisa todo el código y tiene que entender cada tecnología. Siempre que uses una tecnología, librería, servicio o herramienta **nueva** en este proyecto (no usada antes), añádela en el mismo PR a la lista `cv.skills.thisSite` (y a `cv.skills.languages` si es un lenguaje) en los cuatro `translation.json`, y di en la descripción del PR qué es y para qué se usa. Solo tecnologías realmente usadas. Los botones de exportar del CV (PDF, CSV, Europass JSON; `src/lib/cvExport.js`) leen esas mismas listas.
+- **CV al día (obligatorio para agentes):** el dueño revisa todo el código y tiene que entender cada tecnología. Siempre que uses una tecnología, librería, servicio o herramienta **nueva** en este proyecto (no usada antes), añádela en el mismo PR a la lista `cv.skills.thisSite` (y a `cv.skills.languages` si es un lenguaje) en los cuatro `translation.json`, y di en la descripción del PR qué es y para qué se usa. Solo tecnologías realmente usadas. Los botones de exportar del CV (PDF, CSV, XML, Europass XML; `src/lib/cvExport.js`) leen esas mismas listas.
 - `npm run lint` is clean; keep it that way.
 - Keep `ESTADO.md` true: update it in any PR that changes a game, route, level count, CI check, deploy or known problem.
 - `server.js` and `api/` no longer exist. Don't reintroduce `express`, `cors`, `dotenv` or `create-react-app`; they were removed to clear `npm audit` findings.

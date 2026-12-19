@@ -156,19 +156,24 @@
     "languages": [
       {
         "language": "Portugais",
-        "level": "Langue maternelle"
+        "level": "Langue maternelle",
+        "code": "pt",
+        "native": true
       },
       {
         "language": "Espagnol",
-        "level": "C1"
+        "level": "C1",
+        "code": "es"
       },
       {
         "language": "Anglais",
-        "level": "C1"
+        "level": "C1",
+        "code": "en"
       },
       {
         "language": "Français",
-        "level": "B1"
+        "level": "B1",
+        "code": "fr"
       }
     ],
     "skillsTitle": "Compétences techniques",
@@ -254,8 +259,9 @@
       "title": "Exporter le CV",
       "pdf": "Télécharger le PDF",
       "csv": "Télécharger le CSV",
-      "europass": "Télécharger Europass (JSON)",
-      "hint": "Le PDF utilise la boîte d'impression du navigateur : choisissez « Enregistrer au format PDF ». Le JSON suit la structure des sections Europass, mais n'est pas un fichier certifié par Europass."
+      "europass": "Europass (XML)",
+      "hint": "Le PDF utilise la boîte d'impression du navigateur : choisissez « Enregistrer au format PDF ». Le XML suit le schéma d'import d'Europass (v3.3) ; sur Europass, lors de la création du profil ou d'un CV, choisissez « Importer » et envoyez ce fichier.",
+      "xml": "Télécharger le XML"
     }
   },
   "certifications": {

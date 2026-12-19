@@ -156,19 +156,24 @@
     "languages": [
       {
         "language": "Portuguese",
-        "level": "Native"
+        "level": "Native",
+        "code": "pt",
+        "native": true
       },
       {
         "language": "Spanish",
-        "level": "C1"
+        "level": "C1",
+        "code": "es"
       },
       {
         "language": "English",
-        "level": "C1"
+        "level": "C1",
+        "code": "en"
       },
       {
         "language": "French",
-        "level": "B1"
+        "level": "B1",
+        "code": "fr"
       }
     ],
     "skillsTitle": "Technical Skills",
@@ -254,8 +259,9 @@
       "title": "Export CV",
       "pdf": "Download PDF",
       "csv": "Download CSV",
-      "europass": "Download Europass (JSON)",
-      "hint": "The PDF uses your browser's print dialog: choose “Save as PDF”. The JSON follows the Europass section structure, but it is not a file certified by Europass."
+      "europass": "Europass (XML)",
+      "hint": "The PDF uses your browser's print dialog: choose “Save as PDF”. The XML follows the Europass import schema (v3.3); on Europass, when creating your profile or a CV, choose “Import” and upload this file.",
+      "xml": "Download XML"
     }
   },
   "certifications": {
