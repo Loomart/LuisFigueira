@@ -55,6 +55,7 @@ export default class End extends Phaser.Scene {
       this.button(W / 2 + 120, H - 104, tx.menuBtn, 0x6b2f14, () => this.scene.start('Menu'));
     }
     this.input.keyboard.once('keydown-ENTER', primary);
+    this.input.keyboard?.once('keydown-SPACE', primary); // botón A del mando (src/lib/gamepad.js)
 
     sfx(win ? 'win' : 'die');
   }
