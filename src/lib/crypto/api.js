@@ -6,12 +6,14 @@
  *   per-IP pool (~5 calls/min), so every call goes through a cache and callers
  *   refresh slowly.
  * - News: cryptocurrency.cv free news API (no key, CORS enabled).
+ * - Market mood: alternative.me Crypto Fear & Greed Index (no key, CORS enabled).
  *
  * Any new origin here must also be added to `connect-src` in vercel.json.
  */
 
 const COINGECKO = 'https://api.coingecko.com/api/v3';
 const NEWS = 'https://cryptocurrency.cv/api';
+const FEAR_GREED = 'https://api.alternative.me/fng/';
 
 export class RateLimitError extends Error {
   constructor() {
@@ -93,8 +95,18 @@ function chartTtl(days) {
  * `days` = '1' | '7' | '30' | '90' | '365' | 'max'. If the keyless API refuses
  * the full history it falls back to one year and sets `limited`.
  */
+function chartUrl(id, currency, days) {
+  return `${COINGECKO}/coins/${encodeURIComponent(id)}/market_chart?vs_currency=${currency}&days=${days}`;
+}
+
+/** True when fetchChart() would answer from the cache without a network call. */
+export function chartIsCached(id, currency, days) {
+  const hit = cache.get(chartUrl(id, currency, days));
+  return !!hit && Date.now() - hit.at < chartTtl(days);
+}
+
 export async function fetchChart(id, currency, days, { signal } = {}) {
-  const url = `${COINGECKO}/coins/${encodeURIComponent(id)}/market_chart?vs_currency=${currency}&days=${days}`;
+  const url = chartUrl(id, currency, days);
   try {
     const d = await getJson(url, { ttl: chartTtl(days), signal });
     return { prices: d.prices || [], caps: d.market_caps || [], volumes: d.total_volumes || [], limited: false };
@@ -108,6 +120,44 @@ export async function fetchChart(id, currency, days, { signal } = {}) {
     }
     throw err;
   }
+}
+
+/** Calls a getter and, if it fails for any reason but an abort, returns the last cached data for that URL. */
+async function withStale(url, ttl, signal) {
+  try {
+    return await getJson(url, { ttl, signal });
+  } catch (err) {
+    const old = stale(url);
+    if (old && err.name !== 'AbortError') return old;
+    throw err;
+  }
+}
+
+/**
+ * Whole-market numbers: total market cap and volume, its 24 h change and the
+ * BTC / ETH dominance. Returns { totalCap, totalVolume, capChange24h, btcDominance, ethDominance }.
+ */
+export async function fetchGlobal(currency, { signal } = {}) {
+  const d = (await withStale(`${COINGECKO}/global`, 10 * 60_000, signal))?.data;
+  if (!d) throw new Error('bad data');
+  return {
+    totalCap: d.total_market_cap?.[currency] ?? null,
+    totalVolume: d.total_volume?.[currency] ?? null,
+    capChange24h: d.market_cap_change_percentage_24h_usd ?? null,
+    btcDominance: d.market_cap_percentage?.btc ?? null,
+    ethDominance: d.market_cap_percentage?.eth ?? null,
+  };
+}
+
+/**
+ * Crypto Fear & Greed Index (0 = extreme fear, 100 = extreme greed), last 31 days,
+ * newest first: [{ value, time }].
+ */
+export async function fetchFearGreed({ signal } = {}) {
+  const d = await withStale(`${FEAR_GREED}?limit=31`, 30 * 60_000, signal);
+  return (d?.data || [])
+    .map((x) => ({ value: Number(x.value), time: Number(x.timestamp) * 1000 }))
+    .filter((x) => Number.isFinite(x.value) && Number.isFinite(x.time));
 }
 
 /* ---------- News ---------- */

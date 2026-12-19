@@ -81,7 +81,12 @@ function nearestIndex(points, t) {
  * Line + area chart drawn in SVG with a crosshair tooltip.
  * One series, so no legend: the title above the chart names it.
  */
-export default function PriceChart({ points, days, locale, currency, money = true, log = false, trend = 'up', label, height: heightProp }) {
+/**
+ * `overlays` (optional): extra lines drawn over the price, [{ key, points, className }],
+ * and `band`: { upper, lower } shaded area (Bollinger). Only the part inside the
+ * chart's time window is drawn; they join the y scale so they never get cut.
+ */
+export default function PriceChart({ points, days, locale, currency, money = true, log = false, trend = 'up', label, height: heightProp, overlays = null, band = null }) {
   const wrapRef = useRef(null);
   const [width, setWidth] = useState(720);
   const [hover, setHover] = useState(null);
@@ -111,6 +116,18 @@ export default function PriceChart({ points, days, locale, currency, money = tru
       if (v < min) min = v;
       if (v > max) max = v;
     }
+    const tStart = valid[0][0];
+    const tEnd = valid[valid.length - 1][0];
+    const inWindow = (list) => (list || []).filter(([t, v]) => t >= tStart && t <= tEnd && Number.isFinite(v) && (!log || v > 0));
+    const lines = (overlays || []).map((o) => ({ ...o, points: inWindow(o.points) })).filter((o) => o.points.length > 1);
+    const bandUp = band ? inWindow(band.upper) : [];
+    const bandLo = band ? inWindow(band.lower) : [];
+    for (const list of [...lines.map((o) => o.points), bandUp, bandLo]) {
+      for (const [, v] of list) {
+        if (v < min) min = v;
+        if (v > max) max = v;
+      }
+    }
     const y = log ? logScale(min, max) : linearScale(min, max, compact ? 4 : 5);
     const yLabels = y.ticks.map((v) => fmtAxis(v, locale, currency, { step: y.step }));
     // Room for the longest y label (11px tabular digits ≈ 6.5px each).
@@ -126,10 +143,13 @@ export default function PriceChart({ points, days, locale, currency, money = tru
       line += `${i ? 'L' : 'M'}${xOf(t).toFixed(1)},${yOf(v).toFixed(1)}`;
     });
     const area = `${line}L${plotW.toFixed(1)},${plotH}L0,${plotH}Z`;
+    const pathOf = (list) => list.map(([t, v], i) => `${i ? 'L' : 'M'}${xOf(t).toFixed(1)},${yOf(v).toFixed(1)}`).join('');
+    const overlayPaths = lines.map((o) => ({ key: o.key, className: o.className, d: pathOf(o.points) }));
+    const bandPath = bandUp.length > 1 && bandLo.length > 1 ? `${pathOf(bandUp)}${pathOf([...bandLo].reverse()).replace(/^M/, 'L')}Z` : null;
     const xTickCount = compact ? 3 : 6;
     const xTicks = Array.from({ length: xTickCount }, (_, i) => t0 + ((t1 - t0) * (i + 0.5)) / xTickCount);
-    return { valid, y, yLabels, pad, plotW, xOf, yOf, line, area, xTicks, t0, t1 };
-  }, [points, log, width, plotH, compact, locale, currency]);
+    return { valid, y, yLabels, pad, plotW, xOf, yOf, line, area, xTicks, t0, t1, overlayPaths, bandPath, lines };
+  }, [points, log, width, plotH, compact, locale, currency, overlays, band]);
 
   if (!model) return <div ref={wrapRef} className="cx-chart cx-chart-empty" />;
 
@@ -201,7 +221,10 @@ export default function PriceChart({ points, days, locale, currency, money = tru
               {fmtDate(t, locale, days)}
             </text>
           ))}
-          <path d={model.area} fill={`url(#${gradId})`} />
+          {model.bandPath ? <path d={model.bandPath} className="cx-band" /> : <path d={model.area} fill={`url(#${gradId})`} />}
+          {model.overlayPaths.map((o) => (
+            <path key={o.key} d={o.d} className={`cx-overlay ${o.className || ''}`} fill="none" />
+          ))}
           <path d={model.line} fill="none" stroke={color} strokeWidth="2" strokeLinejoin="round" strokeLinecap="round" />
           {hp && (
             <g className="cx-cursor" pointerEvents="none">
@@ -219,6 +242,17 @@ export default function PriceChart({ points, days, locale, currency, money = tru
         >
           <strong>{fmtValue(hp[1])}</strong>
           <span>{fmtDateTime(hp[0], locale, days)}</span>
+          {model.lines.map((o) => {
+            const k = nearestIndex(o.points, hp[0]);
+            const p = o.points[k];
+            if (!o.label || Math.abs(p[0] - hp[0]) > 1.5 * 86400_000) return null;
+            return (
+              <span key={o.key} className="cx-tip-row">
+                <i className={`cx-key ${o.className || ''}`} aria-hidden="true" />
+                {o.label}: {fmtValue(p[1])}
+              </span>
+            );
+          })}
         </div>
       )}
     </div>
