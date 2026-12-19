@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import { Link, NavLink } from 'react-router-dom';
+import React, { useEffect, useRef, useState } from 'react';
+import { Link, NavLink, useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import './Header.css';
 import LanguageSelector from '../LanguageSelector';
@@ -29,6 +29,20 @@ const Header = () => {
 
   // State for mobile menu visibility
   const [menuOpen, setMenuOpen] = useState(false);
+  // Desktop "More" dropdown (extra pages that do not fit on one line)
+  const [moreOpen, setMoreOpen] = useState(false);
+  const moreRef = useRef(null);
+  const { pathname } = useLocation();
+  const moreActive = pathname.startsWith('/crypto') || pathname.startsWith('/genealogia');
+
+  useEffect(() => {
+    if (!moreOpen) return undefined;
+    const onDown = (e) => { if (moreRef.current && !moreRef.current.contains(e.target)) setMoreOpen(false); };
+    const onKey = (e) => { if (e.key === 'Escape') setMoreOpen(false); };
+    document.addEventListener('mousedown', onDown);
+    document.addEventListener('keydown', onKey);
+    return () => { document.removeEventListener('mousedown', onDown); document.removeEventListener('keydown', onKey); };
+  }, [moreOpen]);
 
   /**
    * Toggles the mobile menu open/closed state.
@@ -41,7 +55,7 @@ const Header = () => {
    * Closes the mobile menu.
    * Used when a navigation link is clicked to improve UX.
    */
-  const handleClose = () => setMenuOpen(false);
+  const handleClose = () => { setMenuOpen(false); setMoreOpen(false); };
   // Clicking the brand always returns to the top, even when already on "/" (where <Link> alone would not scroll).
   const handleBrandClick = () => {
     handleClose();
@@ -64,8 +78,21 @@ const Header = () => {
               <li><NavLink to="/certificaciones" onClick={handleClose}>{t('certifications.title')}</NavLink></li>
               <li><NavLink to="/contacto" onClick={handleClose}>{t('contact.title')}</NavLink></li>
               <li><NavLink to="/games" onClick={handleClose}>{t('games.title')}{lock}</NavLink></li>
-              <li><NavLink to="/crypto" onClick={handleClose}>{t('crypto.title')}{lock}</NavLink></li>
-              <li><NavLink to="/genealogia" onClick={handleClose}>{t('genealogy.title')}{lock}</NavLink></li>
+              <li className={`nav-more ${moreOpen ? 'open' : ''}`} ref={moreRef}>
+                <button
+                  type="button"
+                  className={`nav-more-btn ${moreActive ? 'active' : ''}`}
+                  aria-expanded={moreOpen}
+                  aria-haspopup="true"
+                  onClick={() => setMoreOpen(prev => !prev)}
+                >
+                  {t('nav.more')} ▾
+                </button>
+                <ul className="nav-more-list">
+                  <li><NavLink to="/crypto" onClick={handleClose}>{t('crypto.title')}{lock}</NavLink></li>
+                  <li><NavLink to="/genealogia" onClick={handleClose}>{t('genealogy.title')}{lock}</NavLink></li>
+                </ul>
+              </li>
               <SnowToggle variant="menu" />
               <li className="nav-account-item"><AccountButton variant="menu" onOpen={handleClose} /></li>
             </ul>

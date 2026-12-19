@@ -2042,7 +2042,8 @@
     "viewPortfolio": "Tous les projets"
   },
   "nav": {
-    "menu": "Menu"
+    "menu": "Menu",
+    "more": "Plus"
   },
   "notFound": {
     "title": "Page introuvable",
