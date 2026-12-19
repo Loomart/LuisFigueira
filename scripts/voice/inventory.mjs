@@ -28,6 +28,8 @@ import { THEMES as MAZE_THEMES } from '../../src/games/maze/themes.js';
 import { LEVELS as CLOCK_LEVELS, timesOf, sayTime } from '../../src/games/clock/time.js';
 import { ANIMALS as TWIN_ANIMALS } from '../../src/games/twinAnimals/deck.js';
 import { COLORS as TWIN_COLORS, MODES as TWIN_MODES } from '../../src/games/twinAnimals/engine.js';
+import { QUESTIONS as QUIZ_QUESTIONS } from '../../src/games/quizRocket/questions.js';
+import { COLORS as QUIZ_COLORS, LADDER as QUIZ_LADDER } from '../../src/games/quizRocket/engine.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const OUT_JSON = path.join(ROOT, 'scripts/voice/phrases.json');
@@ -191,6 +193,27 @@ const GAMES = {
       say(t('games.twinAnimals.wins', { player, Player: capitalize(player) }));
     });
     TWIN_MODES.forEach(({ id }) => say(t(`games.twinAnimals.modes.${id}.rule`)));
+  },
+  quizRocket: (t, say) => {
+    // Como en QuizRocket.jsx: reglas, turno de cada cohete, cada pregunta y sus respuestas
+    // (el 🔊 las lee una a una), acierto/fallo, aterrizar, llegar arriba y el final.
+    say(t('games.quizRocket.rules'));
+    QUIZ_COLORS.forEach((c) => {
+      const player = t(`games.quizRocket.colors.${c}`);
+      say(t('games.quizRocket.turn', { player }));
+      say(t('games.quizRocket.wins', { player }));
+    });
+    QUIZ_QUESTIONS.forEach(({ id }) => {
+      const { q, a } = t(`games.quizRocket.questions.${id}`, { returnObjects: true });
+      say(q);
+      a.forEach((answer) => say(answer));
+      say(t('games.quizRocket.wrongWas', { answer: a[0] }));
+    });
+    say(t('games.quizRocket.correct'));
+    say(t('games.quizRocket.top'));
+    say(t('games.quizRocket.tie'));
+    QUIZ_LADDER.forEach((count) => say(t('games.quizRocket.landed', { count })));
+    [0, ...QUIZ_LADDER].forEach((count) => say(t('games.quizRocket.solo', { count })));
   },
   positions: (t, say) => {
     say(t('games.positions.wellDone'));

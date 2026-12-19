@@ -30,6 +30,7 @@ Las frases con muchas combinaciones se graban por trozos y la web las encadena:
 | connectPaths | 76 | 76 | 76 | 76 |
 | oddOneOut | 152 | 152 | 152 | 152 |
 | twinAnimals | 42 | 42 | 42 | 42 |
+| quizRocket | 369 | 367 | 369 | 371 |
 | positions | 313 | 313 | 313 | 313 |
 | sameDifferent | 101 | 101 | 101 | 101 |
 | spotTheDifference | 12 | 12 | 12 | 12 |
@@ -42,7 +43,7 @@ Las frases con muchas combinaciones se graban por trozos y la web las encadena:
 | screwJam | 2 | 2 | 2 | 2 |
 | sudoku | 2 | 2 | 2 | 2 |
 | maze | 19 | 19 | 19 | 19 |
-| **Total sin repetir** | **2033** | **2052** | **2045** | **2058** |
+| **Total sin repetir** | **2393** | **2412** | **2405** | **2423** |
 
 Cada idioma se graba con dos voces (femenina y masculina).
 
@@ -789,6 +790,380 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - Tortuga
 - Vaca
 - Zorro
+
+</details>
+
+<details><summary>quizRocket (369)</summary>
+
+- ¡Aterrizaje! Te quedas con 10 estrellas.
+- ¡Aterrizaje! Te quedas con 100 estrellas.
+- ¡Aterrizaje! Te quedas con 1000 estrellas.
+- ¡Aterrizaje! Te quedas con 150 estrellas.
+- ¡Aterrizaje! Te quedas con 20 estrellas.
+- ¡Aterrizaje! Te quedas con 200 estrellas.
+- ¡Aterrizaje! Te quedas con 30 estrellas.
+- ¡Aterrizaje! Te quedas con 300 estrellas.
+- ¡Aterrizaje! Te quedas con 5 estrellas.
+- ¡Aterrizaje! Te quedas con 50 estrellas.
+- ¡Aterrizaje! Te quedas con 500 estrellas.
+- ¡Aterrizaje! Te quedas con 75 estrellas.
+- ¡Correcto!
+- ¡Empate!
+- ¡Ganador: cohete amarillo!
+- ¡Ganador: cohete azul!
+- ¡Ganador: cohete rojo!
+- ¡Ganador: cohete verde!
+- ¡Has conseguido 0 estrellas!
+- ¡Has conseguido 10 estrellas!
+- ¡Has conseguido 100 estrellas!
+- ¡Has conseguido 1000 estrellas!
+- ¡Has conseguido 150 estrellas!
+- ¡Has conseguido 20 estrellas!
+- ¡Has conseguido 200 estrellas!
+- ¡Has conseguido 30 estrellas!
+- ¡Has conseguido 300 estrellas!
+- ¡Has conseguido 5 estrellas!
+- ¡Has conseguido 50 estrellas!
+- ¡Has conseguido 500 estrellas!
+- ¡Has conseguido 75 estrellas!
+- ¡Has llegado a las estrellas!
+- ¡Te toca, cohete amarillo!
+- ¡Te toca, cohete azul!
+- ¡Te toca, cohete rojo!
+- ¡Te toca, cohete verde!
+- ¿A cuántos grados hierve el agua al nivel del mar?
+- ¿A qué planeta llaman «el planeta rojo»?
+- ¿Cómo se llama la cría de la rana?
+- ¿Cómo se llama quien viaja al espacio?
+- ¿Cómo se llama un animal que solo come plantas?
+- ¿Cómo se llama una figura de 8 lados?
+- ¿Con qué nos lavamos los dientes?
+- ¿Con qué vemos?
+- ¿Cuál de estas cosas es una fruta?
+- ¿Cuál de estos animales del mar es un mamífero?
+- ¿Cuál de estos animales es el más grande?
+- ¿Cuál de estos animales es un reptil?
+- ¿Cuál de estos animales puede volar?
+- ¿Cuál es el animal más grande del mundo?
+- ¿Cuál es el material natural más duro?
+- ¿Cuál es el océano más grande?
+- ¿Cuál es el planeta más grande del sistema solar?
+- ¿Cuál es la estación más fría del año?
+- ¿Cuál es la estrella más cercana a la Tierra?
+- ¿Cuál es la montaña más alta del mundo?
+- ¿Cuándo vemos las estrellas en el cielo?
+- ¿Cuántas horas tiene un día?
+- ¿Cuántas patas tiene un gato?
+- ¿Cuántas patas tiene un insecto?
+- ¿Cuántas patas tiene una araña?
+- ¿Cuántas ruedas tiene una bicicleta?
+- ¿Cuánto es 10 − 4?
+- ¿Cuánto es 2 + 2?
+- ¿Cuánto es 3 × 2?
+- ¿Cuánto es 5 − 1?
+- ¿Cuánto es 7 × 8?
+- ¿Cuánto es 9 × 9?
+- ¿Cuánto es la cuarta parte de 100?
+- ¿Cuánto es la mitad de 10?
+- ¿Cuántos colores se suelen contar en el arcoíris?
+- ¿Cuántos dedos tiene una mano?
+- ¿Cuántos días tiene una semana?
+- ¿Cuántos huesos tiene una persona adulta?
+- ¿Cuántos jugadores de un equipo de fútbol hay a la vez en el campo?
+- ¿Cuántos lados tiene un cuadrado?
+- ¿Cuántos lados tiene un hexágono?
+- ¿Cuántos meses tiene un año?
+- ¿Cuántos metros hay en un kilómetro?
+- ¿Cuántos minutos tiene una hora?
+- ¿Cuántos planetas tiene el sistema solar?
+- ¿De qué color es el cielo en un día de sol?
+- ¿De qué color es un plátano maduro?
+- ¿De qué color es una esmeralda?
+- ¿Dónde ponen los huevos muchos pájaros?
+- ¿En qué país están las famosas pirámides de Guiza?
+- ¿En qué planeta vivimos?
+- ¿En qué se convierte una oruga?
+- ¿Qué animal duerme colgado boca abajo?
+- ¿Qué animal es famoso por cambiar de color?
+- ¿Qué animal hace «muu»?
+- ¿Qué animal lleva a su cría en una bolsa de la barriga?
+- ¿Qué animal lleva su casa a cuestas?
+- ¿Qué animal tiene el cuello muy largo?
+- ¿Qué animal vive en el agua y tiene aletas?
+- ¿Qué cae de las nubes cuando llueve?
+- ¿Qué color sale al mezclar azul y amarillo?
+- ¿Qué forma tiene 3 lados?
+- ¿Qué gas sueltan las plantas que nosotros respiramos?
+- ¿Qué hacen las abejas?
+- ¿Qué instrumento tiene teclas blancas y negras?
+- ¿Qué mide un termómetro?
+- ¿Qué necesitan las plantas para crecer?
+- ¿Qué nos ponemos en los pies?
+- ¿Qué número va después del 9?
+- ¿Qué océano está entre Europa y América?
+- ¿Qué parte del cuerpo bombea la sangre?
+- 0 °C
+- 1
+- 10
+- 10 000
+- 100
+- 100 °C
+- 1000
+- 106
+- 11
+- 12
+- 15
+- 19
+- 2
+- 20
+- 200 °C
+- 206
+- 24
+- 25
+- 3
+- 30
+- 306
+- 4
+- 40
+- 48
+- 5
+- 50
+- 50 °C
+- 54
+- 56
+- 6
+- 60
+- 64
+- 7
+- 72
+- 8
+- 81
+- 89
+- 9
+- 99
+- A mediodía
+- Agua
+- Agua y luz
+- Amarilla
+- Amarillo
+- Arena
+- Astronauta
+- Australia
+- Azúcar
+- Azul
+- Blanco
+- Bombero
+- Brasil
+- Cachorro
+- Canadá
+- Caramelos
+- Carnívoro
+- Con la nariz
+- Con las orejas
+- Con los ojos
+- Con los pies
+- Con un cepillo de dientes
+- Con un peine
+- Con un tenedor
+- Con una cuchara
+- Cuando el agua se congela, se convierte en…
+- Decágono
+- Dióxido de carbono
+- Egipto
+- El Aconcagua
+- El Antártico
+- El Ártico
+- El Atlántico
+- El atún
+- El búho
+- El caballo
+- El camaleón
+- El canguro
+- El caracol
+- El cerebro
+- El círculo
+- El cocodrilo
+- El conejo
+- El corazón
+- El cristal
+- El cuadrado
+- El delfín
+- El diamante
+- El elefante
+- El elefante africano
+- El estómago
+- El Everest
+- El gato
+- El hierro
+- El Índico
+- El invierno
+- El Kilimanjaro
+- El lápiz
+- El león
+- El lobo
+- El Mont Blanc
+- El murciélago
+- El oro
+- El otoño
+- El Pacífico
+- El panda
+- El pato
+- El perro
+- El peso
+- El pez
+- El piano
+- El pingüino
+- El plátano
+- El ratón
+- El rectángulo
+- El salmón
+- El Sol
+- El tambor
+- El tiburón
+- El tiburón blanco
+- El tiempo
+- El triángulo
+- El verano
+- El zapato
+- En abeja
+- En araña
+- En lombriz
+- En mariposa
+- En un coche
+- En un nido
+- En un zapato
+- En una bañera
+- Guantes
+- Helio
+- Herbívoro
+- Hexágono
+- Hielo
+- Hojas
+- Humo
+- Insectívoro
+- Júpiter
+- La ballena
+- La ballena azul
+- La cebra
+- La distancia
+- La Estrella Polar
+- La gallina
+- La guitarra
+- La hormiga
+- La jirafa
+- La mariposa
+- La medusa
+- La oveja
+- La primavera
+- La rana
+- La respuesta era: 10
+- La respuesta era: 100 °C
+- La respuesta era: 1000
+- La respuesta era: 11
+- La respuesta era: 12
+- La respuesta era: 2
+- La respuesta era: 206
+- La respuesta era: 24
+- La respuesta era: 25
+- La respuesta era: 4
+- La respuesta era: 5
+- La respuesta era: 56
+- La respuesta era: 6
+- La respuesta era: 60
+- La respuesta era: 7
+- La respuesta era: 8
+- La respuesta era: 81
+- La respuesta era: Agua
+- La respuesta era: Agua y luz
+- La respuesta era: Amarillo
+- La respuesta era: Astronauta
+- La respuesta era: Azul
+- La respuesta era: Con los ojos
+- La respuesta era: Con un cepillo de dientes
+- La respuesta era: Egipto
+- La respuesta era: El Atlántico
+- La respuesta era: El camaleón
+- La respuesta era: El canguro
+- La respuesta era: El caracol
+- La respuesta era: El cocodrilo
+- La respuesta era: El corazón
+- La respuesta era: El delfín
+- La respuesta era: El diamante
+- La respuesta era: El elefante
+- La respuesta era: El Everest
+- La respuesta era: El invierno
+- La respuesta era: El murciélago
+- La respuesta era: El Pacífico
+- La respuesta era: El pez
+- La respuesta era: El piano
+- La respuesta era: El plátano
+- La respuesta era: El Sol
+- La respuesta era: El triángulo
+- La respuesta era: En mariposa
+- La respuesta era: En un nido
+- La respuesta era: Herbívoro
+- La respuesta era: Hielo
+- La respuesta era: Júpiter
+- La respuesta era: La ballena azul
+- La respuesta era: La jirafa
+- La respuesta era: La mariposa
+- La respuesta era: La temperatura
+- La respuesta era: La Tierra
+- La respuesta era: La vaca
+- La respuesta era: Marte
+- La respuesta era: Miel
+- La respuesta era: Octógono
+- La respuesta era: Oxígeno
+- La respuesta era: Por la noche
+- La respuesta era: Renacuajo
+- La respuesta era: Verde
+- La respuesta era: Zapatos
+- La silla
+- La temperatura
+- La Tierra
+- La tortuga
+- La trompeta
+- La vaca
+- Leche
+- Los pulmones
+- Marinero
+- Marte
+- Mercurio
+- Miel
+- Morado
+- Música
+- Naranja
+- Negro
+- Neptuno
+- Nunca
+- Octógono
+- Omnívoro
+- Oxígeno
+- Pan
+- Panadero
+- Pentágono
+- Pollito
+- Por la mañana
+- Por la noche
+- Por turnos, cada cohete responde una pregunta. Si aciertas, subes un peldaño y ganas más estrellas. Las bases espaciales guardan tus estrellas. Si fallas, vuelves a la última base y tu viaje termina. Puedes aterrizar antes y quedarte con lo que llevas.
+- Queso
+- Renacuajo
+- Roja
+- Rojo
+- Rosa
+- Sal
+- Saturno
+- Sirio
+- Solo oscuridad
+- Ternero
+- Un gorro
+- Una bufanda
+- Vapor
+- Vega
+- Venus
+- Verde
+- Zapatos
+- Zumo
 
 </details>
 
@@ -3112,6 +3487,378 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - Whale
 - Yellow wins!
 - Zebra
+
+</details>
+
+<details><summary>quizRocket (367)</summary>
+
+- 0 °C
+- 1
+- 10
+- 10,000
+- 100
+- 100 °C
+- 1000
+- 106
+- 11
+- 12
+- 15
+- 19
+- 2
+- 20
+- 200 °C
+- 206
+- 24
+- 25
+- 3
+- 30
+- 306
+- 4
+- 40
+- 48
+- 5
+- 50
+- 50 °C
+- 54
+- 56
+- 6
+- 60
+- 64
+- 7
+- 72
+- 8
+- 81
+- 89
+- 9
+- 99
+- A baker
+- A banana
+- A bee
+- A butterfly
+- A calf
+- A carnivore
+- A chair
+- A chick
+- A circle
+- A comb
+- A decagon
+- A firefighter
+- A fork
+- A hat
+- A herbivore
+- A hexagon
+- A pencil
+- A pentagon
+- A puppy
+- A rectangle
+- A sailor
+- A scarf
+- A shoe
+- A spider
+- A spoon
+- A square
+- A tadpole
+- A toothbrush
+- A triangle
+- A worm
+- Aconcagua
+- An astronaut
+- An insectivore
+- An octagon
+- An omnivore
+- At midday
+- At night
+- At what temperature does water boil at sea level?
+- Australia
+- Autumn
+- Black
+- Blue
+- Brazil
+- Bread
+- Canada
+- Carbon dioxide
+- Cheese
+- Correct!
+- Diamond
+- Distance
+- Earth
+- Egypt
+- Everest
+- Glass
+- Gloves
+- Gold
+- Green
+- Helium
+- Honey
+- How many bones does an adult have?
+- How many colours do we usually count in a rainbow?
+- How many days are there in a week?
+- How many fingers are there on one hand?
+- How many hours are there in a day?
+- How many legs does a cat have?
+- How many legs does a spider have?
+- How many legs does an insect have?
+- How many metres are there in a kilometre?
+- How many minutes are there in an hour?
+- How many months are there in a year?
+- How many planets are there in the solar system?
+- How many players from one football (soccer) team are on the pitch at once?
+- How many sides does a hexagon have?
+- How many sides does a square have?
+- How many wheels does a bicycle have?
+- Ice
+- In a bathtub
+- In a car
+- In a nest
+- In a shoe
+- In the morning
+- In which country are the famous pyramids of Giza?
+- Iron
+- It’s a tie!
+- Juice
+- Jupiter
+- Kilimanjaro
+- Landing! You keep 10 stars.
+- Landing! You keep 100 stars.
+- Landing! You keep 1000 stars.
+- Landing! You keep 150 stars.
+- Landing! You keep 20 stars.
+- Landing! You keep 200 stars.
+- Landing! You keep 30 stars.
+- Landing! You keep 300 stars.
+- Landing! You keep 5 stars.
+- Landing! You keep 50 stars.
+- Landing! You keep 500 stars.
+- Landing! You keep 75 stars.
+- Leaves
+- Mars
+- Mercury
+- Milk
+- Mont Blanc
+- Music
+- Neptune
+- Never
+- Only darkness
+- Orange
+- Our ears
+- Our eyes
+- Our feet
+- Our nose
+- Oxygen
+- Pink
+- Purple
+- Red
+- Salt
+- Sand
+- Saturn
+- Shoes
+- Sirius
+- Smoke
+- Spring
+- Steam
+- Sugar
+- Summer
+- Sweets
+- Take turns: each rocket answers one question. Get it right and you climb a step and win more stars. Stations keep your stars safe. Get it wrong and you drop back to the last station and your trip is over. You can land early and keep what you have.
+- Temperature
+- The African elephant
+- The answer was: 10
+- The answer was: 100 °C
+- The answer was: 1000
+- The answer was: 11
+- The answer was: 12
+- The answer was: 2
+- The answer was: 206
+- The answer was: 24
+- The answer was: 25
+- The answer was: 4
+- The answer was: 5
+- The answer was: 56
+- The answer was: 6
+- The answer was: 60
+- The answer was: 7
+- The answer was: 8
+- The answer was: 81
+- The answer was: A banana
+- The answer was: A butterfly
+- The answer was: A herbivore
+- The answer was: A tadpole
+- The answer was: A toothbrush
+- The answer was: A triangle
+- The answer was: An astronaut
+- The answer was: An octagon
+- The answer was: At night
+- The answer was: Blue
+- The answer was: Diamond
+- The answer was: Earth
+- The answer was: Egypt
+- The answer was: Everest
+- The answer was: Green
+- The answer was: Honey
+- The answer was: Ice
+- The answer was: In a nest
+- The answer was: Jupiter
+- The answer was: Mars
+- The answer was: Our eyes
+- The answer was: Oxygen
+- The answer was: Shoes
+- The answer was: Temperature
+- The answer was: The Atlantic
+- The answer was: The bat
+- The answer was: The blue whale
+- The answer was: The butterfly
+- The answer was: The chameleon
+- The answer was: The cow
+- The answer was: The crocodile
+- The answer was: The dolphin
+- The answer was: The elephant
+- The answer was: The fish
+- The answer was: The giraffe
+- The answer was: The heart
+- The answer was: The kangaroo
+- The answer was: The Pacific
+- The answer was: The piano
+- The answer was: The snail
+- The answer was: The Sun
+- The answer was: Water
+- The answer was: Water and light
+- The answer was: Winter
+- The answer was: Yellow
+- The ant
+- The Arctic
+- The Atlantic
+- The bat
+- The blue whale
+- The brain
+- The butterfly
+- The cat
+- The chameleon
+- The cow
+- The crocodile
+- The dog
+- The dolphin
+- The drum
+- The duck
+- The elephant
+- The fish
+- The frog
+- The giraffe
+- The great white shark
+- The guitar
+- The heart
+- The hen
+- The horse
+- The Indian
+- The jellyfish
+- The kangaroo
+- The lion
+- The lungs
+- The mouse
+- The North Star
+- The owl
+- The Pacific
+- The panda
+- The penguin
+- The piano
+- The rabbit
+- The salmon
+- The shark
+- The sheep
+- The snail
+- The Southern
+- The stomach
+- The Sun
+- The tortoise
+- The trumpet
+- The tuna
+- The whale
+- The wolf
+- The zebra
+- Time
+- Vega
+- Venus
+- Water
+- Water and light
+- Weight
+- What colour do you get by mixing blue and yellow?
+- What colour is a ripe banana?
+- What colour is an emerald?
+- What colour is the sky on a sunny day?
+- What do bees make?
+- What do plants need to grow?
+- What do we brush our teeth with?
+- What do we call a person who travels into space?
+- What do we call an animal that only eats plants?
+- What do we see with?
+- What do we wear on our feet?
+- What does a caterpillar turn into?
+- What does a thermometer measure?
+- What falls from the clouds when it rains?
+- What is 10 − 4?
+- What is 2 + 2?
+- What is 3 × 2?
+- What is 5 − 1?
+- What is 7 × 8?
+- What is 9 × 9?
+- What is a baby frog called?
+- What is a quarter of 100?
+- What is a shape with 8 sides called?
+- What is half of 10?
+- When can we see the stars in the sky?
+- When water freezes, it turns into…
+- Where do many birds lay their eggs?
+- Which animal carries its baby in a pouch on its tummy?
+- Which animal carries its house on its back?
+- Which animal has a very long neck?
+- Which animal is famous for changing colour?
+- Which animal lives in water and has fins?
+- Which animal says “moo”?
+- Which animal sleeps hanging upside down?
+- Which gas do plants give off that we breathe?
+- Which instrument has black and white keys?
+- Which is the closest star to Earth?
+- Which is the coldest season of the year?
+- Which is the hardest natural material?
+- Which is the highest mountain in the world?
+- Which is the largest animal in the world?
+- Which is the largest ocean?
+- Which is the largest planet in the solar system?
+- Which number comes after 9?
+- Which ocean lies between Europe and America?
+- Which of these animals can fly?
+- Which of these animals is a reptile?
+- Which of these animals is the biggest?
+- Which of these is a fruit?
+- Which of these sea animals is a mammal?
+- Which part of the body pumps blood?
+- Which planet do we live on?
+- Which planet is called “the red planet”?
+- Which shape has 3 sides?
+- White
+- Winner: blue rocket!
+- Winner: green rocket!
+- Winner: red rocket!
+- Winner: yellow rocket!
+- Winter
+- Yellow
+- You got 0 stars!
+- You got 10 stars!
+- You got 100 stars!
+- You got 1000 stars!
+- You got 150 stars!
+- You got 20 stars!
+- You got 200 stars!
+- You got 30 stars!
+- You got 300 stars!
+- You got 5 stars!
+- You got 50 stars!
+- You got 500 stars!
+- You got 75 stars!
+- You reached the stars!
+- Your turn, blue rocket!
+- Your turn, green rocket!
+- Your turn, red rocket!
+- Your turn, yellow rocket!
 
 </details>
 
@@ -5455,6 +6202,380 @@ Cada idioma se graba con dos voces (femenina y masculina).
 
 </details>
 
+<details><summary>quizRocket (369)</summary>
+
+- 0 °C
+- 1
+- 10
+- 10 000
+- 100
+- 100 °C
+- 1000
+- 106
+- 11
+- 12
+- 15
+- 19
+- 2
+- 20
+- 200 °C
+- 206
+- 24
+- 25
+- 3
+- 30
+- 306
+- 4
+- 40
+- 48
+- 5
+- 50
+- 50 °C
+- 54
+- 56
+- 6
+- 60
+- 64
+- 7
+- 72
+- 8
+- 81
+- 89
+- 9
+- 99
+- A baleia
+- A baleia-azul
+- A banana
+- A borboleta
+- A cadeira
+- A distância
+- A Estrela Polar
+- A formiga
+- A galinha
+- A girafa
+- A guitarra
+- A medusa
+- À noite
+- A ovelha
+- A primavera
+- A quantos graus ferve a água ao nível do mar?
+- A que planeta chamam «o planeta vermelho»?
+- A rã
+- A resposta era: 10
+- A resposta era: 100 °C
+- A resposta era: 1000
+- A resposta era: 11
+- A resposta era: 12
+- A resposta era: 2
+- A resposta era: 206
+- A resposta era: 24
+- A resposta era: 25
+- A resposta era: 4
+- A resposta era: 5
+- A resposta era: 56
+- A resposta era: 6
+- A resposta era: 60
+- A resposta era: 7
+- A resposta era: 8
+- A resposta era: 81
+- A resposta era: A baleia-azul
+- A resposta era: A banana
+- A resposta era: A borboleta
+- A resposta era: A girafa
+- A resposta era: À noite
+- A resposta era: A temperatura
+- A resposta era: A Terra
+- A resposta era: A vaca
+- A resposta era: Água
+- A resposta era: Água e luz
+- A resposta era: Amarela
+- A resposta era: Astronauta
+- A resposta era: Azul
+- A resposta era: Com os olhos
+- A resposta era: Com uma escova de dentes
+- A resposta era: Egito
+- A resposta era: Gelo
+- A resposta era: Girino
+- A resposta era: Herbívoro
+- A resposta era: Júpiter
+- A resposta era: Marte
+- A resposta era: Mel
+- A resposta era: Num ninho
+- A resposta era: Numa borboleta
+- A resposta era: O Atlântico
+- A resposta era: O camaleão
+- A resposta era: O canguru
+- A resposta era: O caracol
+- A resposta era: O coração
+- A resposta era: O crocodilo
+- A resposta era: O diamante
+- A resposta era: O elefante
+- A resposta era: O Evereste
+- A resposta era: O golfinho
+- A resposta era: O inverno
+- A resposta era: O morcego
+- A resposta era: O Pacífico
+- A resposta era: O peixe
+- A resposta era: O piano
+- A resposta era: O Sol
+- A resposta era: O triângulo
+- A resposta era: Octógono
+- A resposta era: Oxigénio
+- A resposta era: Sapatos
+- A resposta era: Verde
+- A tartaruga
+- A temperatura
+- A Terra
+- A vaca
+- À vez, cada foguetão responde a uma pergunta. Se acertares, sobes um degrau e ganhas mais estrelas. As bases espaciais guardam as tuas estrelas. Se errares, voltas à última base e a tua viagem acaba. Podes aterrar antes e ficar com o que já tens.
+- A zebra
+- Açúcar
+- Água
+- Água e luz
+- Amarela
+- Ao meio-dia
+- Areia
+- Astronauta
+- Aterragem! Ficas com 10 estrelas.
+- Aterragem! Ficas com 100 estrelas.
+- Aterragem! Ficas com 1000 estrelas.
+- Aterragem! Ficas com 150 estrelas.
+- Aterragem! Ficas com 20 estrelas.
+- Aterragem! Ficas com 200 estrelas.
+- Aterragem! Ficas com 30 estrelas.
+- Aterragem! Ficas com 300 estrelas.
+- Aterragem! Ficas com 5 estrelas.
+- Aterragem! Ficas com 50 estrelas.
+- Aterragem! Ficas com 500 estrelas.
+- Aterragem! Ficas com 75 estrelas.
+- Austrália
+- Azul
+- Bombeiro
+- Branca
+- Brasil
+- Cachorro
+- Canadá
+- Carnívoro
+- Certo!
+- Chegaste às estrelas!
+- Com as orelhas
+- Com o nariz
+- Com os olhos
+- Com os pés
+- Com que é que lavamos os dentes?
+- Com que é que vemos?
+- Com um garfo
+- Com um pente
+- Com uma colher
+- Com uma escova de dentes
+- Como se chama a cria da rã?
+- Como se chama quem viaja até ao espaço?
+- Como se chama um animal que só come plantas?
+- Como se chama uma figura com 8 lados?
+- Conseguiste 0 estrela!
+- Conseguiste 10 estrelas!
+- Conseguiste 100 estrelas!
+- Conseguiste 1000 estrelas!
+- Conseguiste 150 estrelas!
+- Conseguiste 20 estrelas!
+- Conseguiste 200 estrelas!
+- Conseguiste 30 estrelas!
+- Conseguiste 300 estrelas!
+- Conseguiste 5 estrelas!
+- Conseguiste 50 estrelas!
+- Conseguiste 500 estrelas!
+- Conseguiste 75 estrelas!
+- Cor-de-rosa
+- De manhã
+- De que cor é o céu num dia de sol?
+- De que cor é uma banana madura?
+- De que cor é uma esmeralda?
+- De que precisam as plantas para crescer?
+- Decágono
+- Dióxido de carbono
+- É a tua vez, foguetão amarelo!
+- É a tua vez, foguetão azul!
+- É a tua vez, foguetão verde!
+- É a tua vez, foguetão vermelho!
+- Egito
+- Em que país ficam as famosas pirâmides de Gizé?
+- Em que planeta vivemos?
+- Em que se transforma uma lagarta?
+- Empate!
+- Folhas
+- Fumo
+- Gelo
+- Girino
+- Hélio
+- Herbívoro
+- Hexágono
+- Insetívoro
+- Júpiter
+- Laranja
+- Leite
+- Luvas
+- Marinheiro
+- Marte
+- Mel
+- Mercúrio
+- Música
+- Neptuno
+- Num carro
+- Num ninho
+- Num sapato
+- Numa abelha
+- Numa aranha
+- Numa banheira
+- Numa borboleta
+- Numa minhoca
+- Nunca
+- O Aconcágua
+- O Antártico
+- O Ártico
+- O Atlântico
+- O atum
+- O camaleão
+- O canguru
+- O cão
+- O caracol
+- O cavalo
+- O cérebro
+- O círculo
+- O coelho
+- O coração
+- O crocodilo
+- O diamante
+- O elefante
+- O elefante-africano
+- O estômago
+- O Evereste
+- O ferro
+- O gato
+- O golfinho
+- O Índico
+- O inverno
+- O Kilimanjaro
+- O lápis
+- O leão
+- O lobo
+- O mocho
+- O Monte Branco
+- O morcego
+- O ouro
+- O outono
+- O Pacífico
+- O panda
+- O pato
+- O peixe
+- O peso
+- O piano
+- O pinguim
+- O quadrado
+- O que cai das nuvens quando chove?
+- O que calçamos nos pés?
+- O que fazem as abelhas?
+- O que mede um termómetro?
+- O rato
+- O retângulo
+- O salmão
+- O sapato
+- O Sol
+- O tambor
+- O tempo
+- O triângulo
+- O trompete
+- O tubarão
+- O tubarão-branco
+- O verão
+- O vidro
+- Octógono
+- Omnívoro
+- Onde põem os ovos muitos pássaros?
+- Os pulmões
+- Oxigénio
+- Padeiro
+- Pão
+- Pentágono
+- Pintainho
+- Preto
+- Qual destas coisas é uma fruta?
+- Qual destes animais consegue voar?
+- Qual destes animais do mar é um mamífero?
+- Qual destes animais é o maior?
+- Qual destes animais é um réptil?
+- Qual é a estação mais fria do ano?
+- Qual é a estrela mais próxima da Terra?
+- Qual é a montanha mais alta do mundo?
+- Qual é o maior animal do mundo?
+- Qual é o maior oceano?
+- Qual é o maior planeta do sistema solar?
+- Qual é o material natural mais duro?
+- Quando a água congela, transforma-se em…
+- Quando vemos as estrelas no céu?
+- Quantas cores se costumam contar no arco-íris?
+- Quantas horas tem um dia?
+- Quantas patas tem um gato?
+- Quantas patas tem um inseto?
+- Quantas patas tem uma aranha?
+- Quantas rodas tem uma bicicleta?
+- Quanto é 10 − 4?
+- Quanto é 2 + 2?
+- Quanto é 3 × 2?
+- Quanto é 5 − 1?
+- Quanto é 7 × 8?
+- Quanto é 9 × 9?
+- Quanto é a quarta parte de 100?
+- Quanto é metade de 10?
+- Quantos dedos tem uma mão?
+- Quantos dias tem uma semana?
+- Quantos jogadores de uma equipa de futebol estão ao mesmo tempo em campo?
+- Quantos lados tem um hexágono?
+- Quantos lados tem um quadrado?
+- Quantos meses tem um ano?
+- Quantos metros há num quilómetro?
+- Quantos minutos tem uma hora?
+- Quantos ossos tem uma pessoa adulta?
+- Quantos planetas tem o sistema solar?
+- Que animal anda com a casa às costas?
+- Que animal dorme pendurado de cabeça para baixo?
+- Que animal é famoso por mudar de cor?
+- Que animal faz «muu»?
+- Que animal leva a cria numa bolsa na barriga?
+- Que animal tem o pescoço muito comprido?
+- Que animal vive na água e tem barbatanas?
+- Que cor obtemos ao misturar azul e amarelo?
+- Que forma tem 3 lados?
+- Que gás libertam as plantas que nós respiramos?
+- Que instrumento tem teclas brancas e pretas?
+- Que número vem depois do 9?
+- Que oceano fica entre a Europa e a América?
+- Que parte do corpo bombeia o sangue?
+- Queijo
+- Rebuçados
+- Roxa
+- Roxo
+- Sal
+- Sapatos
+- Saturno
+- Sírio
+- Só escuridão
+- Sumo
+- Um cachecol
+- Um gorro
+- Vapor
+- Vega
+- Vencedor: foguetão amarelo!
+- Vencedor: foguetão azul!
+- Vencedor: foguetão verde!
+- Vencedor: foguetão vermelho!
+- Vénus
+- Verde
+- Vermelha
+- Vermelho
+- Vitelo
+
+</details>
+
 <details><summary>positions (313)</summary>
 
 - Aqui, a bola está à direita da cadeira. Tenta outra vez!
@@ -7782,6 +8903,382 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - Toutes les cartes sont distribuées. Cherche l'animal qui est sur ta carte et sur celle du milieu. Touche-le et ta carte va au milieu ! Le premier qui n'a plus de cartes gagne.
 - Vache
 - Zèbre
+
+</details>
+
+<details><summary>quizRocket (371)</summary>
+
+- 0 °C
+- 1
+- 10
+- 10 000
+- 100
+- 100 °C
+- 1000
+- 106
+- 11
+- 12
+- 15
+- 19
+- 2
+- 20
+- 200 °C
+- 206
+- 24
+- 25
+- 3
+- 30
+- 306
+- 4
+- 40
+- 48
+- 5
+- 50
+- 50 °C
+- 54
+- 56
+- 6
+- 60
+- 64
+- 7
+- 72
+- 8
+- 81
+- 89
+- 9
+- 99
+- À midi
+- À quelle température l’eau bout-elle au niveau de la mer ?
+- À toi, fusée bleue !
+- À toi, fusée jaune !
+- À toi, fusée rouge !
+- À toi, fusée verte !
+- Atterrissage ! Tu gardes 10 étoiles.
+- Atterrissage ! Tu gardes 100 étoiles.
+- Atterrissage ! Tu gardes 1000 étoiles.
+- Atterrissage ! Tu gardes 150 étoiles.
+- Atterrissage ! Tu gardes 20 étoiles.
+- Atterrissage ! Tu gardes 200 étoiles.
+- Atterrissage ! Tu gardes 30 étoiles.
+- Atterrissage ! Tu gardes 300 étoiles.
+- Atterrissage ! Tu gardes 5 étoiles.
+- Atterrissage ! Tu gardes 50 étoiles.
+- Atterrissage ! Tu gardes 500 étoiles.
+- Atterrissage ! Tu gardes 75 étoiles.
+- Avec le nez
+- Avec les oreilles
+- Avec les pieds
+- Avec les yeux
+- Avec quoi se brosse-t-on les dents ?
+- Avec quoi voit-on ?
+- Avec un peigne
+- Avec une brosse à dents
+- Avec une cuillère
+- Avec une fourchette
+- Blanche
+- Bleu
+- Bleue
+- Bravo, c’est juste !
+- Chacun son tour, chaque fusée répond à une question. Bonne réponse : tu montes d’une marche et tu gagnes plus d’étoiles. Les stations gardent tes étoiles. Mauvaise réponse : tu redescends à la dernière station et ton voyage est fini. Tu peux atterrir avant et garder ce que tu as.
+- Combien d’heures y a-t-il dans une journée ?
+- Combien d’os a un adulte ?
+- Combien de côtés a un carré ?
+- Combien de côtés a un hexagone ?
+- Combien de couleurs compte-t-on d’habitude dans un arc-en-ciel ?
+- Combien de doigts a une main ?
+- Combien de joueurs d’une équipe de football sont sur le terrain en même temps ?
+- Combien de jours y a-t-il dans une semaine ?
+- Combien de mètres y a-t-il dans un kilomètre ?
+- Combien de minutes y a-t-il dans une heure ?
+- Combien de mois y a-t-il dans une année ?
+- Combien de pattes a un chat ?
+- Combien de pattes a un insecte ?
+- Combien de pattes a une araignée ?
+- Combien de planètes y a-t-il dans le système solaire ?
+- Combien de roues a un vélo ?
+- Combien fait la moitié de 10 ?
+- Combien fait le quart de 100 ?
+- Combien font 10 − 4 ?
+- Combien font 2 + 2 ?
+- Combien font 3 × 2 ?
+- Combien font 5 − 1 ?
+- Combien font 7 × 8 ?
+- Combien font 9 × 9 ?
+- Comment appelle-t-on un animal qui ne mange que des plantes ?
+- Comment appelle-t-on une personne qui voyage dans l’espace ?
+- Comment s’appelle le petit de la grenouille ?
+- Comment s’appelle une figure à 8 côtés ?
+- D’eau et de lumière
+- Dans quel pays se trouvent les célèbres pyramides de Gizeh ?
+- Dans un nid
+- Dans une baignoire
+- Dans une chaussure
+- Dans une voiture
+- De bonbons
+- De l’eau
+- De la glace
+- De la vapeur
+- De musique
+- De quelle couleur est le ciel quand il fait beau ?
+- De quelle couleur est une banane mûre ?
+- De quelle couleur est une émeraude ?
+- De quoi les plantes ont-elles besoin pour pousser ?
+- Des chaussures
+- Des feuilles
+- Des gants
+- Du fromage
+- Du jus
+- Du lait
+- Du miel
+- Du pain
+- Du sable
+- Du sel
+- Du sucre
+- Égalité !
+- En abeille
+- En araignée
+- En papillon
+- En quoi se transforme une chenille ?
+- En ver de terre
+- Gagnante : fusée bleue !
+- Gagnante : fusée jaune !
+- Gagnante : fusée rouge !
+- Gagnante : fusée verte !
+- Jamais
+- Jaune
+- Jupiter
+- L’Aconcagua
+- L’Arctique
+- L’Atlantique
+- L’Australie
+- L’automne
+- L’Égypte
+- L’éléphant
+- L’éléphant d’Afrique
+- L’escargot
+- L’estomac
+- L’été
+- L’étoile Polaire
+- L’Everest
+- L’hélium
+- L’hiver
+- L’océan Austral
+- L’océan Indien
+- L’or
+- L’oxygène
+- La baleine
+- La baleine bleue
+- La banane
+- La chaise
+- La chaussure
+- La chauve-souris
+- La chouette
+- La distance
+- La fourmi
+- La fumée
+- La girafe
+- La grenouille
+- La guitare
+- La méduse
+- La nuit
+- La poule
+- La réponse était : 10
+- La réponse était : 100 °C
+- La réponse était : 1000
+- La réponse était : 11
+- La réponse était : 12
+- La réponse était : 2
+- La réponse était : 206
+- La réponse était : 24
+- La réponse était : 25
+- La réponse était : 4
+- La réponse était : 5
+- La réponse était : 56
+- La réponse était : 6
+- La réponse était : 60
+- La réponse était : 7
+- La réponse était : 8
+- La réponse était : 81
+- La réponse était : Avec les yeux
+- La réponse était : Avec une brosse à dents
+- La réponse était : Bleu
+- La réponse était : D’eau et de lumière
+- La réponse était : Dans un nid
+- La réponse était : De l’eau
+- La réponse était : De la glace
+- La réponse était : Des chaussures
+- La réponse était : Du miel
+- La réponse était : En papillon
+- La réponse était : Jaune
+- La réponse était : Jupiter
+- La réponse était : L’Atlantique
+- La réponse était : L’Égypte
+- La réponse était : L’éléphant
+- La réponse était : L’escargot
+- La réponse était : L’Everest
+- La réponse était : L’hiver
+- La réponse était : L’oxygène
+- La réponse était : La baleine bleue
+- La réponse était : La banane
+- La réponse était : La chauve-souris
+- La réponse était : La girafe
+- La réponse était : La nuit
+- La réponse était : La température
+- La réponse était : La Terre
+- La réponse était : La vache
+- La réponse était : Le caméléon
+- La réponse était : Le cœur
+- La réponse était : Le crocodile
+- La réponse était : Le dauphin
+- La réponse était : Le diamant
+- La réponse était : Le kangourou
+- La réponse était : Le Pacifique
+- La réponse était : Le papillon
+- La réponse était : Le piano
+- La réponse était : Le poisson
+- La réponse était : Le Soleil
+- La réponse était : Le têtard
+- La réponse était : Le triangle
+- La réponse était : Mars
+- La réponse était : Un astronaute
+- La réponse était : Un herbivore
+- La réponse était : Un octogone
+- La réponse était : Vert
+- La réponse était : Verte
+- La souris
+- La température
+- La Terre
+- La tortue
+- La trompette
+- La vache
+- Le Brésil
+- Le caméléon
+- Le Canada
+- Le canard
+- Le carré
+- Le cercle
+- Le cerveau
+- Le chat
+- Le cheval
+- Le chien
+- Le chiot
+- Le cœur
+- Le crayon
+- Le crocodile
+- Le dauphin
+- Le diamant
+- Le dioxyde de carbone
+- Le fer
+- Le grand requin blanc
+- Le kangourou
+- Le Kilimandjaro
+- Le lapin
+- Le lion
+- Le loup
+- Le manchot
+- Le matin
+- Le mont Blanc
+- Le mouton
+- Le Pacifique
+- Le panda
+- Le papillon
+- Le piano
+- Le poids
+- Le poisson
+- Le poussin
+- Le printemps
+- Le rectangle
+- Le requin
+- Le saumon
+- Le Soleil
+- Le tambour
+- Le temps
+- Le têtard
+- Le thon
+- Le triangle
+- Le veau
+- Le verre
+- Le zèbre
+- Lequel de ces animaux est le plus grand ?
+- Lequel de ces animaux est un reptile ?
+- Lequel de ces animaux marins est un mammifère ?
+- Lequel de ces animaux sait voler ?
+- Lequel de ces objets est un fruit ?
+- Les poumons
+- Mars
+- Mercure
+- Neptune
+- Noir
+- Orange
+- Où beaucoup d’oiseaux pondent-ils leurs œufs ?
+- Quand l’eau gèle, elle devient…
+- Quand voit-on les étoiles dans le ciel ?
+- Que fabriquent les abeilles ?
+- Que mesure un thermomètre ?
+- Que met-on aux pieds ?
+- Que tombe des nuages quand il pleut ?
+- Quel animal a un très long cou ?
+- Quel animal dort suspendu la tête en bas ?
+- Quel animal est célèbre pour changer de couleur ?
+- Quel animal fait « meuh » ?
+- Quel animal porte sa maison sur son dos ?
+- Quel animal porte son petit dans une poche sur son ventre ?
+- Quel animal vit dans l’eau et a des nageoires ?
+- Quel est le matériau naturel le plus dur ?
+- Quel est le plus grand animal du monde ?
+- Quel est le plus grand océan ?
+- Quel gaz les plantes rejettent-elles, que nous respirons ?
+- Quel instrument a des touches blanches et noires ?
+- Quel nombre vient après 9 ?
+- Quel océan se trouve entre l’Europe et l’Amérique ?
+- Quelle couleur obtient-on en mélangeant du bleu et du jaune ?
+- Quelle est l’étoile la plus proche de la Terre ?
+- Quelle est la plus grande planète du système solaire ?
+- Quelle est la plus haute montagne du monde ?
+- Quelle est la saison la plus froide de l’année ?
+- Quelle forme a 3 côtés ?
+- Quelle partie du corps pompe le sang ?
+- Quelle planète appelle-t-on « la planète rouge » ?
+- Rose
+- Rouge
+- Saturne
+- Seulement de noir
+- Sirius
+- Sur quelle planète vivons-nous ?
+- Tu as atteint les étoiles !
+- Tu as gagné 0 étoile !
+- Tu as gagné 10 étoiles !
+- Tu as gagné 100 étoiles !
+- Tu as gagné 1000 étoiles !
+- Tu as gagné 150 étoiles !
+- Tu as gagné 20 étoiles !
+- Tu as gagné 200 étoiles !
+- Tu as gagné 30 étoiles !
+- Tu as gagné 300 étoiles !
+- Tu as gagné 5 étoiles !
+- Tu as gagné 50 étoiles !
+- Tu as gagné 500 étoiles !
+- Tu as gagné 75 étoiles !
+- Un astronaute
+- Un bonnet
+- Un boulanger
+- Un carnivore
+- Un décagone
+- Un herbivore
+- Un hexagone
+- Un insectivore
+- Un marin
+- Un octogone
+- Un omnivore
+- Un pentagone
+- Un pompier
+- Une écharpe
+- Véga
+- Vénus
+- Vert
+- Verte
+- Violet
+- Violette
 
 </details>
 
