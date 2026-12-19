@@ -33,7 +33,7 @@ const Header = () => {
   const [moreOpen, setMoreOpen] = useState(false);
   const moreRef = useRef(null);
   const { pathname } = useLocation();
-  const moreActive = pathname.startsWith('/crypto') || pathname.startsWith('/genealogia');
+  const moreActive = pathname.startsWith('/games') || pathname.startsWith('/crypto') || pathname.startsWith('/genealogia');
 
   useEffect(() => {
     if (!moreOpen) return undefined;
@@ -77,7 +77,6 @@ const Header = () => {
               <li><NavLink to="/cv" onClick={handleClose}>{t('cv.title')}</NavLink></li>
               <li><NavLink to="/certificaciones" onClick={handleClose}>{t('certifications.title')}</NavLink></li>
               <li><NavLink to="/contacto" onClick={handleClose}>{t('contact.title')}</NavLink></li>
-              <li><NavLink to="/games" onClick={handleClose}>{t('games.title')}{lock}</NavLink></li>
               <li className={`nav-more ${moreOpen ? 'open' : ''}`} ref={moreRef}>
                 <button
                   type="button"
@@ -89,6 +88,7 @@ const Header = () => {
                   {t('nav.more')} ▾
                 </button>
                 <ul className="nav-more-list">
+                  <li><NavLink to="/games" onClick={handleClose}>{t('games.title')}{lock}</NavLink></li>
                   <li><NavLink to="/crypto" onClick={handleClose}>{t('crypto.title')}{lock}</NavLink></li>
                   <li><NavLink to="/genealogia" onClick={handleClose}>{t('genealogy.title')}{lock}</NavLink></li>
                 </ul>
