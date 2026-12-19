@@ -45,7 +45,7 @@
 
 /* Phones: the header row is full, so the account is an entry of the burger menu. */
 .nav-account-item { display: none; }
-@media (max-width: 768px) {
+@media (max-width: 900px) {
   .header-actions .acc-btn { display: none; }
   .nav-account-item { display: block; border-top: 1px solid var(--border-color); margin-top: 0.25rem; padding-top: 0.25rem; }
 }
