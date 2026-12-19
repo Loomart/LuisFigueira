@@ -25,6 +25,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - `VITE_ALLOW_SIGNUP`: set to `'true'` to allow sign-up on the Admin page.
 - `VITE_AUTH_PROVIDERS`: optional comma-separated extra quick sign-in buttons for player accounts (`reddit,amazon`, …). Built-in providers switched on in Supabase show by themselves (read from `/auth/v1/settings`). Email sign-in is always on.
 - `VITE_PREDICTOR_API_URL`: base URL of the `predictator-back` API used by the admin Predictor tab (the Pages deploy defaults to `https://predictator-api.onrender.com`). If missing, the tab says it is not configured.
+- `VITE_GOATCOUNTER_CODE`: optional GoatCounter site code (the `<code>` of `<code>.goatcounter.com`). If set, `src/lib/analytics.js` sends a cookieless 1-pixel image hit per route change (no script, no CSP change); skipped on localhost, the admin panel and with Do Not Track. If missing, no analytics.
 - `VITE_MONTIMEL_URL`: URL of the deployed Montimel site for the honey-jar modal (the Pages deploy defaults to `https://montimel.vercel.app/`); if missing, it opens `/montimel-preview/`.
 - `VITE_GENEALOGY_API_URL`: base URL of the `genealogia-api` service used by `/genealogia` (the Pages deploy defaults to `https://genealogia-api.onrender.com`). If missing, the page says it is not configured.
 

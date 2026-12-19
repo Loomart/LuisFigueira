@@ -247,6 +247,7 @@
         "IndexedDB",
         "Kokoro TTS",
         "GitHub Actions",
+        "GoatCounter (cookie-free visit statistics)",
         "GitHub Pages",
         "Vercel",
         "Next.js",
@@ -2770,7 +2771,7 @@
   "privacy": {
     "title": "Privacy policy",
     "updated": "Last updated: 19 December 2026",
-    "intro": "This page explains what personal data luis-figueira.net collects, why, and what you can do about it. The site is a personal portfolio with free games for children. It has no ads, no analytics or tracking, and never sells data.",
+    "intro": "This page explains what personal data luis-figueira.net collects, why, and what you can do about it. The site is a personal portfolio with free games for children. It has no ads and no tracking, only a visit counter that uses no cookies, and never sells data.",
     "contactText": "Questions, or want to see, fix or delete your data? Write through the",
     "contactLink": "contact form",
     "sections": [
@@ -2811,6 +2812,12 @@
         "paragraphs": [
           "With your consent to preference cookies, the site saves settings on your device, such as theme, language, music, voice, Christmas snow, whether you have seen the “add to home screen” hint, game progress, the game mode (Little ones or Older) and play-time limits. Without consent they are kept only while the page is open. If you sign in, the sign-in session is also saved on the device so you stay signed in. None of this is used to track you.",
           "Photos you upload to the jigsaw game never leave your device: they are cropped and cut into pieces in your browser. If you accept preference cookies, unfinished puzzles (with their photo) are kept in your browser storage so you can continue another day, and they are deleted when you finish the puzzle or delete it. Without consent they only last while the page is open."
+        ]
+      },
+      {
+        "title": "Visit statistics",
+        "paragraphs": [
+          "To know how many people visit the site we use GoatCounter, a counter with no cookies or identifiers. For each page view it receives the page visited, the referring site, the screen size, the browser and the approximate country; it does not store your full IP address or follow you across sites, and it does not count the private panel. If your browser sends \"Do Not Track\", nothing is counted."
         ]
       },
       {
