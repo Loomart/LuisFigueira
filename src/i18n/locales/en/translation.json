@@ -245,6 +245,7 @@
         "Web Audio API",
         "Canvas & SVG",
         "IndexedDB",
+        "MediaRecorder API (recording audio in the browser)",
         "Kokoro TTS",
         "GitHub Actions",
         "GoatCounter (cookie-free visit statistics)",
@@ -481,6 +482,10 @@
       "farm": {
         "title": "My Farm",
         "description": "Plant seeds, water them, harvest and earn coins to buy animals and decorations."
+      },
+      "storyMaker": {
+        "title": "Story Maker",
+        "description": "Roll the story dice or answer a “What if…?” and let your imagination fly. You can record your story and listen to it."
       }
     },
     "ticTacToe": {
@@ -2924,6 +2929,116 @@
         "cat": "Cat",
         "fountain": "Fountain"
       }
+    },
+    "storyMaker": {
+      "intro": "Let's make up stories! Pick a game.",
+      "modes": {
+        "dice": {
+          "title": "Story dice",
+          "text": "Roll the dice and tell how the story goes on."
+        },
+        "whatIf": {
+          "title": "What if…?",
+          "text": "Silly questions to imagine."
+        }
+      },
+      "diceNames": {
+        "hero": "Who?",
+        "place": "Where?",
+        "thing": "What appears?",
+        "surprise": "Surprise!"
+      },
+      "yourTurn": "And what happened next? You make up the ending!",
+      "rollAll": "Roll the dice",
+      "tapToChange": "Tap a die to change it.",
+      "listen": "Listen",
+      "menu": "Menu",
+      "another": "Another question",
+      "record": "Record my story",
+      "recordAgain": "Record again",
+      "stop": "Stop",
+      "listenMine": "Listen to my story",
+      "deleteRecording": "Delete the recording",
+      "micDenied": "The microphone can't be used. A grown-up can allow it in the browser.",
+      "micNote": "The recording stays only on this screen: it is not saved or sent.",
+      "dice": {
+        "hero": {
+          "dragon": "Once upon a time there was a dragon.",
+          "princess": "Once upon a time there was a princess.",
+          "robot": "Once upon a time there was a robot.",
+          "astronaut": "Once upon a time there was an astronaut.",
+          "wizard": "Once upon a time there was a wizard.",
+          "dinosaur": "Once upon a time there was a dinosaur.",
+          "unicorn": "Once upon a time there was a unicorn.",
+          "cat": "Once upon a time there was a cat.",
+          "ghost": "Once upon a time there was a ghost.",
+          "fairy": "Once upon a time there was a fairy.",
+          "alien": "Once upon a time there was an alien.",
+          "superhero": "Once upon a time there was a superhero."
+        },
+        "place": {
+          "castle": "It all happened in a castle.",
+          "forest": "It all happened in a forest.",
+          "moon": "It all happened on the Moon.",
+          "sea": "It all happened at the bottom of the sea.",
+          "desert": "It all happened in a desert.",
+          "volcano": "It all happened next to a volcano.",
+          "island": "It all happened on an island.",
+          "city": "It all happened in a big city.",
+          "mountain": "It all happened on a snowy mountain.",
+          "circus": "It all happened in a circus.",
+          "school": "It all happened at a school.",
+          "cloud": "It all happened on top of a cloud."
+        },
+        "thing": {
+          "umbrella": "One day, an umbrella appeared.",
+          "key": "One day, a key appeared.",
+          "map": "One day, a treasure map appeared.",
+          "gem": "One day, a shiny stone appeared.",
+          "balloon": "One day, a red balloon appeared.",
+          "wand": "One day, a magic wand appeared.",
+          "egg": "One day, a huge egg appeared.",
+          "book": "One day, a talking book appeared.",
+          "crown": "One day, a crown appeared.",
+          "telescope": "One day, a telescope appeared.",
+          "cake": "One day, a giant cake appeared.",
+          "gift": "One day, a mystery gift appeared."
+        },
+        "surprise": {
+          "snow": "Suddenly, it started to snow!",
+          "candy": "Suddenly, it rained sweets!",
+          "storm": "Suddenly, a storm came!",
+          "upsideDown": "Suddenly, everything turned upside down!",
+          "rainbow": "Suddenly, a rainbow came out!",
+          "door": "Suddenly, a secret door opened!",
+          "dark": "Suddenly, all the lights went out!",
+          "talking": "Suddenly, the animals started to talk!",
+          "float": "Suddenly, everything began to float!",
+          "sneeze": "Suddenly, someone sneezed very loudly!",
+          "music": "Suddenly, magic music started to play!",
+          "tiny": "Suddenly, everything became tiny!"
+        }
+      },
+      "whatIf": {
+        "animalsTalk": "What if animals could talk? What would a dog tell you?",
+        "fly": "What if you could fly? Where would you go first?",
+        "ant": "What if you were as small as an ant? What would you see?",
+        "chocolateHouse": "What if your house were made of chocolate? Which part would you eat?",
+        "invisible": "What if you could be invisible for a day? What would you do?",
+        "candyRain": "What if it rained sweets? How would you catch them?",
+        "dinoPet": "What if you had a pet dinosaur? How would you look after it?",
+        "moonHome": "What if you lived on the Moon? What would a day there be like?",
+        "underwater": "What if you could breathe underwater? What would you find?",
+        "toysAlive": "What if your toys woke up at night? What would they play?",
+        "greenSky": "What if the sky were green? What colour would the grass be?",
+        "magicDoor": "What if you found a magic door in your room? Where would it lead?",
+        "dragonVisit": "What if a dragon knocked on your door? What would you say?",
+        "noNight": "What if night never came? When would you sleep?",
+        "treeHouse": "What if you lived at the top of a tree? How would you climb up?",
+        "robotHelper": "What if you had a robot? What would you ask it to do?",
+        "cloudBed": "What if you could sleep on a cloud? What would you dream about?",
+        "newAnimal": "What if you could invent a new animal? What would it look like and what would it be called?"
+      }
     }
   },
   "projects": {
@@ -3779,7 +3894,8 @@
         "title": "Saved on your device",
         "paragraphs": [
           "With your consent to preference cookies, the site saves settings on your device, such as theme, language, music, voice, Christmas snow, whether you have seen the “add to home screen” hint, game progress, the game mode (Little ones or Older) and play-time limits. Without consent they are kept only while the page is open. If you sign in, the sign-in session is also saved on the device so you stay signed in. None of this is used to track you.",
-          "Photos you upload to the jigsaw game never leave your device: they are cropped and cut into pieces in your browser. If you accept preference cookies, unfinished puzzles (with their photo) are kept in your browser storage so you can continue another day, and they are deleted when you finish the puzzle or delete it. Without consent they only last while the page is open."
+          "Photos you upload to the jigsaw game never leave your device: they are cropped and cut into pieces in your browser. If you accept preference cookies, unfinished puzzles (with their photo) are kept in your browser storage so you can continue another day, and they are deleted when you finish the puzzle or delete it. Without consent they only last while the page is open.",
+          "The “Story Maker” game can record the story a child tells with the microphone, only if “Record” is pressed and the browser gives permission. The recording stays in the page memory so you can listen to it: it is never sent or saved, and it is deleted when you change story or close the game."
         ]
       },
       {
