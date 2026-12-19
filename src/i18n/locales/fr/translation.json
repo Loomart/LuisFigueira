@@ -252,6 +252,7 @@
         "Next.js",
         "Spring Boot + Render (genealogia-api)",
         "ESLint",
+        "Web App Manifest (PWA installable)",
         "Claude Code (AI)"
       ]
     },
@@ -2823,7 +2824,7 @@
       {
         "title": "Ce qui est enregistré sur ton appareil",
         "paragraphs": [
-          "Si tu acceptes les cookies de préférences, le site enregistre des réglages sur ton appareil, comme le thème, la langue, la musique, la voix, la neige de Noël, la progression dans les jeux, le mode de jeu (Petits ou Grands) et la limite de temps de jeu. Sans consentement, ils ne sont gardés que tant que la page est ouverte. Si tu te connectes, la session est aussi enregistrée sur l'appareil pour que tu restes connecté. Rien de tout cela ne sert à te suivre.",
+          "Si tu acceptes les cookies de préférences, le site enregistre des réglages sur ton appareil, comme le thème, la langue, la musique, la voix, la neige de Noël, le fait d'avoir vu l'astuce « ajouter à l'écran d'accueil », la progression dans les jeux, le mode de jeu (Petits ou Grands) et la limite de temps de jeu. Sans consentement, ils ne sont gardés que tant que la page est ouverte. Si tu te connectes, la session est aussi enregistrée sur l'appareil pour que tu restes connecté. Rien de tout cela ne sert à te suivre.",
           "Les photos que tu ajoutes au jeu de puzzles ne quittent jamais ton appareil : elles sont recadrées et découpées en pièces dans ton navigateur. Si tu acceptes les cookies de préférences, les puzzles en cours (avec leur photo) sont gardés dans le stockage de ton navigateur pour que tu puisses les reprendre un autre jour, et ils sont supprimés quand tu termines le puzzle ou le supprimes. Sans consentement, ils ne durent que tant que la page est ouverte."
         ]
       },
@@ -2900,5 +2901,108 @@
     "open": "Ouvrir dans une nouvelle page",
     "frameTitle": "Site de la coopérative Montimel",
     "note": "Aperçu : les textes et les photos sont encore provisoires."
+  },
+  "installApp": {
+    "menu": "Ajouter à l'écran d'accueil",
+    "title": "Ajoute ce site à ton écran d'accueil",
+    "intro": "Mets une icône de ce site sur ton téléphone, ta tablette ou ton ordinateur et ouvre-le d'un geste, comme n'importe quelle appli. Plus besoin de chercher le site ni de te reconnecter à chaque fois.",
+    "installNow": "Installer maintenant",
+    "device": "Appareil",
+    "tabs": {
+      "ios": "iPhone / iPad",
+      "android": "Android",
+      "desktop": "Ordinateur"
+    },
+    "tip": "Astuce : la première fois, connecte-toi depuis l'icône elle-même. L'appli garde ta session, tu n'auras pas à te connecter à chaque visite.",
+    "later": "Tu peux rouvrir ce guide quand tu veux depuis le menu « Plus ».",
+    "banner": {
+      "text": "Astuce : ajoute ce site à ton écran d'accueil et ouvre-le d'un geste, comme une appli.",
+      "show": "Montre-moi comment",
+      "never": "Ne plus afficher"
+    },
+    "ios": {
+      "sections": [
+        {
+          "name": "Safari",
+          "steps": [
+            "Ouvre ce site dans Safari.",
+            "Appuie sur le bouton Partager (un carré avec une flèche vers le haut).",
+            "Fais défiler et appuie sur « Sur l'écran d'accueil ».",
+            "Appuie sur « Ajouter ». L'icône apparaît sur ton écran d'accueil."
+          ]
+        },
+        {
+          "name": "Chrome ou Edge sur iPhone / iPad",
+          "steps": [
+            "Appuie sur le bouton Partager (à côté de la barre d'adresse) ou sur le menu ⋯.",
+            "Appuie sur « Sur l'écran d'accueil ».",
+            "Appuie sur « Ajouter »."
+          ]
+        }
+      ]
+    },
+    "android": {
+      "sections": [
+        {
+          "name": "Chrome",
+          "steps": [
+            "Appuie sur le menu ⋮ (en haut à droite).",
+            "Appuie sur « Installer l'application » ou « Ajouter à l'écran d'accueil ».",
+            "Confirme avec « Installer » ou « Ajouter »."
+          ]
+        },
+        {
+          "name": "Samsung Internet",
+          "steps": [
+            "Appuie sur le menu ☰ (en bas à droite).",
+            "Appuie sur « Ajouter la page à » puis « Écran d'accueil ».",
+            "Appuie sur « Ajouter »."
+          ]
+        },
+        {
+          "name": "Firefox",
+          "steps": [
+            "Appuie sur le menu ⋮.",
+            "Appuie sur « Installer » ou « Ajouter à l'écran d'accueil ».",
+            "Confirme."
+          ]
+        }
+      ]
+    },
+    "desktop": {
+      "sections": [
+        {
+          "name": "Chrome",
+          "steps": [
+            "Clique sur l'icône d'installation, à droite de la barre d'adresse, ou ouvre le menu ⋮.",
+            "Choisis « Caster, enregistrer et partager » puis « Installer la page en tant qu'appli… ».",
+            "Clique sur « Installer ». Elle s'ouvre dans sa propre fenêtre et tu peux l'épingler à la barre des tâches ou au Dock."
+          ]
+        },
+        {
+          "name": "Edge",
+          "steps": [
+            "Ouvre le menu ⋯.",
+            "Choisis « Applications » puis « Installer ce site en tant qu'application ».",
+            "Clique sur « Installer »."
+          ]
+        },
+        {
+          "name": "Safari (Mac)",
+          "steps": [
+            "Dans la barre des menus, choisis « Fichier ».",
+            "Clique sur « Ajouter au Dock… ».",
+            "Clique sur « Ajouter »."
+          ]
+        },
+        {
+          "name": "Firefox",
+          "steps": [
+            "Firefox sur ordinateur ne peut pas installer de sites comme des applis.",
+            "Appuie sur Ctrl+D (Cmd+D sur Mac) pour mettre cette page en favori, ou utilise Chrome, Edge ou Safari."
+          ]
+        }
+      ]
+    }
   }
 }

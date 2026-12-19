@@ -252,6 +252,7 @@
         "Next.js",
         "Spring Boot + Render (genealogia-api)",
         "ESLint",
+        "Web App Manifest (installable PWA)",
         "Claude Code (AI)"
       ]
     },
@@ -2808,7 +2809,7 @@
       {
         "title": "Saved on your device",
         "paragraphs": [
-          "With your consent to preference cookies, the site saves settings on your device, such as theme, language, music, voice, Christmas snow, game progress, the game mode (Little ones or Older) and play-time limits. Without consent they are kept only while the page is open. If you sign in, the sign-in session is also saved on the device so you stay signed in. None of this is used to track you.",
+          "With your consent to preference cookies, the site saves settings on your device, such as theme, language, music, voice, Christmas snow, whether you have seen the “add to home screen” hint, game progress, the game mode (Little ones or Older) and play-time limits. Without consent they are kept only while the page is open. If you sign in, the sign-in session is also saved on the device so you stay signed in. None of this is used to track you.",
           "Photos you upload to the jigsaw game never leave your device: they are cropped and cut into pieces in your browser. If you accept preference cookies, unfinished puzzles (with their photo) are kept in your browser storage so you can continue another day, and they are deleted when you finish the puzzle or delete it. Without consent they only last while the page is open."
         ]
       },
@@ -2885,5 +2886,108 @@
     "open": "Open in a new page",
     "frameTitle": "Montimel cooperative site",
     "note": "Preview: texts and photos are still placeholders."
+  },
+  "installApp": {
+    "menu": "Add to home screen",
+    "title": "Add this site to your home screen",
+    "intro": "Put an icon of this site on your phone, tablet or computer and open it in one tap, like any other app. No need to look for the site and sign in again every time.",
+    "installNow": "Install now",
+    "device": "Device",
+    "tabs": {
+      "ios": "iPhone / iPad",
+      "android": "Android",
+      "desktop": "Computer"
+    },
+    "tip": "Tip: the first time, sign in from the icon itself. The app keeps you signed in, so you won't have to log in on every visit.",
+    "later": "You can open this guide again any time from the “More” menu.",
+    "banner": {
+      "text": "Tip: add this site to your home screen and open it in one tap, like an app.",
+      "show": "Show me how",
+      "never": "Don't show again"
+    },
+    "ios": {
+      "sections": [
+        {
+          "name": "Safari",
+          "steps": [
+            "Open this site in Safari.",
+            "Tap the Share button (a square with an arrow pointing up).",
+            "Scroll down and tap “Add to Home Screen”.",
+            "Tap “Add”. The icon appears on your home screen."
+          ]
+        },
+        {
+          "name": "Chrome or Edge on iPhone / iPad",
+          "steps": [
+            "Tap the Share button (next to the address bar) or the ⋯ menu.",
+            "Tap “Add to Home Screen”.",
+            "Tap “Add”."
+          ]
+        }
+      ]
+    },
+    "android": {
+      "sections": [
+        {
+          "name": "Chrome",
+          "steps": [
+            "Tap the ⋮ menu (top right).",
+            "Tap “Install app” or “Add to Home screen”.",
+            "Confirm with “Install” or “Add”."
+          ]
+        },
+        {
+          "name": "Samsung Internet",
+          "steps": [
+            "Tap the ☰ menu (bottom right).",
+            "Tap “Add page to” and then “Home screen”.",
+            "Tap “Add”."
+          ]
+        },
+        {
+          "name": "Firefox",
+          "steps": [
+            "Tap the ⋮ menu.",
+            "Tap “Install” or “Add to Home screen”.",
+            "Confirm."
+          ]
+        }
+      ]
+    },
+    "desktop": {
+      "sections": [
+        {
+          "name": "Chrome",
+          "steps": [
+            "Click the install icon at the right end of the address bar, or open the ⋮ menu.",
+            "Choose “Cast, save and share”, then “Install page as app…”.",
+            "Click “Install”. It opens in its own window and you can pin it to the taskbar or the Dock."
+          ]
+        },
+        {
+          "name": "Edge",
+          "steps": [
+            "Open the ⋯ menu.",
+            "Choose “Apps” and then “Install this site as an app”.",
+            "Click “Install”."
+          ]
+        },
+        {
+          "name": "Safari (Mac)",
+          "steps": [
+            "In the menu bar choose “File”.",
+            "Click “Add to Dock…”.",
+            "Click “Add”."
+          ]
+        },
+        {
+          "name": "Firefox",
+          "steps": [
+            "Firefox on computers cannot install sites as apps.",
+            "Press Ctrl+D (Cmd+D on Mac) to bookmark this page, or use Chrome, Edge or Safari."
+          ]
+        }
+      ]
+    }
   }
 }

@@ -18,6 +18,7 @@ import { useAuth } from './context/useAuth';
 import ConsentBanner from './components/ConsentBanner';
 import Christmas from './components/Christmas';
 import Montimel from './components/Montimel';
+import InstallApp from './components/InstallApp';
 import RequireAccount from './components/Account/RequireAccount';
 
 function App() {
@@ -60,6 +61,7 @@ function App() {
       </main>
       <Christmas />
       <Montimel />
+      <InstallApp />
       <ConsentBanner />
     </Router>
   );
