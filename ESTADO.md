@@ -2,7 +2,7 @@
 
 Foto del estado actual de la web (rama `main`) para que los agentes no tengan que comprobarlo todo al empezar cada tarea. **Léelo antes de verificar nada**: si lo que necesitas está aquí, fíate de ello y no vuelvas a lanzar las comprobaciones.
 
-**Última actualización:** 2026-12-19, tras el arreglo de jugabilidad de «Animales gemelos» y el juego nuevo «Animales gemelos» (`twinAnimals`, 2-4 niños en la misma pantalla), tras el tiempo por sección y por usuario (panel Visitas, requiere `supabase/page_time.sql`), tras las estadísticas de visitas (GoatCounter, pendiente de activar con `VITE_GOATCOUNTER_CODE`), tras el aviso «añadir a la pantalla de inicio» (manifiesto web y guía por navegador), tras el botón de pantalla completa en todos los juegos, tras la exportación del CV (PDF, CSV, XML, Europass), el soporte de mando de consola en los juegos, la auditoría de datos sensibles (`docs/SEGURIDAD_DATOS_SENSIBLES.md`) y tras los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad), #52/#56 (voces de Azure), el de los niveles nuevos de Atasco, el del juego de Laberintos y el del juego «Cada cosa a su sitio» y el de las pistas desactivables, el de la pestaña Predictor del panel (#64, comprobada en producción contra Render) y el del análisis de compra/venta de Crypto, la página Genealogía y el botón de Montimel (bote de miel con abejas); y el arreglo de la voz en iOS (iPad) de «Cada cosa a su sitio».
+**Última actualización:** 2026-12-19, tras el juego nuevo «Mi granja» (`farm`, Peques, Phaser), tras el arreglo de jugabilidad de «Animales gemelos» y el juego nuevo «Animales gemelos» (`twinAnimals`, 2-4 niños en la misma pantalla), tras el tiempo por sección y por usuario (panel Visitas, requiere `supabase/page_time.sql`), tras las estadísticas de visitas (GoatCounter, pendiente de activar con `VITE_GOATCOUNTER_CODE`), tras el aviso «añadir a la pantalla de inicio» (manifiesto web y guía por navegador), tras el botón de pantalla completa en todos los juegos, tras la exportación del CV (PDF, CSV, XML, Europass), el soporte de mando de consola en los juegos, la auditoría de datos sensibles (`docs/SEGURIDAD_DATOS_SENSIBLES.md`) y tras los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad), #52/#56 (voces de Azure), el de los niveles nuevos de Atasco, el del juego de Laberintos y el del juego «Cada cosa a su sitio» y el de las pistas desactivables, el de la pestaña Predictor del panel (#64, comprobada en producción contra Render) y el del análisis de compra/venta de Crypto, la página Genealogía y el botón de Montimel (bote de miel con abejas); y el arreglo de la voz en iOS (iPad) de «Cada cosa a su sitio».
 
 ## Cómo mantenerlo
 
@@ -92,6 +92,7 @@ Perfil: **P** = Peques (`kid`), **M** = Mayores (`adult`).
 | | `oddOneOut` | P | |
 | | `sameDifferent` | P | |
 | | `twinAnimals` | P | Animales gemelos: 2-4 niños en la misma tableta, 31 cartas (cada dos comparten un animal), 5 modos; ver su `GAME.md` |
+| | `farm` | P | Mi granja: plantar, regar, cosechar, monedas, tienda (animales, adornos, huertos) y niveles; Phaser; ver su `GAME.md` |
 | | `spotTheDifference` | P+M | |
 | | `whatIsIt` | P | |
 | Aventura | `polarGangstersAdventure` | M | Phaser, ver su `GAME.md` |
@@ -137,6 +138,8 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 
 - Animales gemelos: sus frases (31 animales, reglas de los 5 modos, quién gana) suenan con `speechSynthesis` hasta que se graben con `npm run voice:missing`. Jugadores del ordenador: el motor ya los sabe mover (`botAction`), falta la interfaz; Luis lo quiere más adelante.
 
+- Mi granja: sus 2 frases (objetivo y subir de nivel) suenan con `speechSynthesis` hasta que se graben con `npm run voice:missing`. Es una primera versión: Luis la quiere ir mejorando.
+
 - Sorteo de Navidad: `supabase/raffle.sql` ya ejecutado en Supabase (2026-12-19). El 6 de enero hay que poner el primer premio con `update public.raffle_settings set winning_number = '12345' where id;` (ver el final del SQL).
 
 ## Problemas conocidos
@@ -178,3 +181,4 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 - 2026-12-19: tiempo por sección y por usuario con cuenta (`activity.js`, `supabase/page_time.sql`, pestaña Visitas del panel); privacidad actualizada en 4 idiomas.
 - 2026-12-19: juego nuevo «Animales gemelos» (`twinAnimals`, Peques, Descubrir): 2-4 niños en la misma pantalla, baraja de plano proyectivo de orden 5, 5 modos y duelo de desempate; `verify:twin-animals` en CI; frases en el inventario, audios pendientes.
 - 2026-12-19: «Animales gemelos»: la carta boca abajo salía con una pata gigante que tapaba las demás cartas; sin pausa ⏳ tras fallar (por defecto 0, ajustable); un toque repetido al acertar no cuenta como fallo; arrastrar el dedo ya no mueve la página.
+- 2026-12-19: juego nuevo «Mi granja» (`farm`, Peques, Descubrir): plantar, regar, cosechar, animales, adornos, huertos que se compran y niveles; Phaser; guardado en el dispositivo con consentimiento; parámetro `speed` en el panel; frases en el inventario, audios pendientes.

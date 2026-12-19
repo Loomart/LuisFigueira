@@ -469,6 +469,10 @@
       "twinAnimals": {
         "title": "Animais gémeos",
         "description": "De 2 a 4 no mesmo tablet: cada duas cartas partilham um animal. Encontra-o primeiro!"
+      },
+      "farm": {
+        "title": "A minha quinta",
+        "description": "Planta sementes, rega, colhe e ganha moedas para comprar animais e enfeites."
       }
     },
     "ticTacToe": {
@@ -2123,6 +2127,69 @@
         "giraffe": "girafa",
         "zebra": "zebra"
       }
+    },
+    "farm": {
+      "goal": "Planta, rega e colhe para fazer crescer a tua quinta!",
+      "help": "Escolhe uma semente em baixo e toca na terra para plantar. Toca na gota 💧 para regar (cresce duas vezes mais depressa). Quando brilhar ✨, toca para colher. Os animais comem quando lhes tocas 🌾 e depois dão-te um presente.",
+      "boardLabel": "Quinta: hortas à esquerda e cercado dos animais à direita",
+      "coinsLabel_one": "{{count}} moeda",
+      "coinsLabel_other": "{{count}} moedas",
+      "xpLabel": "Estrelas para o próximo nível",
+      "level": "Nível {{n}}",
+      "shop": "Loja",
+      "close": "Fechar",
+      "seeds": "Sementes",
+      "tabs": {
+        "animals": "Animais",
+        "decor": "Enfeites",
+        "land": "Terra"
+      },
+      "buyPlot": "Comprar horta",
+      "askPlot": "Comprar esta horta por {{price}} moedas?",
+      "landText": "Tens {{done}} de {{total}} hortas.",
+      "yes": "Sim",
+      "no": "Não",
+      "continue": "Continuar",
+      "restart": "Começar uma quinta nova",
+      "restartConfirm": "Tens a certeza? Apaga a quinta toda.",
+      "levelUp": "Subiste de nível!",
+      "bonus_one": "+{{count}} moeda de presente",
+      "bonus_other": "+{{count}} moedas de presente",
+      "newThings": "Novo:",
+      "noSave": "Os cookies de preferências estão desligados: a quinta é esquecida ao fechar a página.",
+      "msg": {
+        "pickSeed": "Escolhe uma semente em baixo.",
+        "noCoins": "Não tens moedas suficientes.",
+        "seedLocked": "Ainda não: sobe de nível para o teres.",
+        "lockedFar": "Compra primeiro a horta do cadeado com preço.",
+        "growing": "Está a crescer. Faltam {{seconds}} s.",
+        "busy": "Está a preparar o presente.",
+        "full": "Sem espaço",
+        "landFull": "Já tens todas as hortas!"
+      },
+      "crops": {
+        "carrot": "Cenoura",
+        "tomato": "Tomate",
+        "corn": "Milho",
+        "strawberry": "Morango",
+        "sunflower": "Girassol",
+        "pumpkin": "Abóbora",
+        "watermelon": "Melancia"
+      },
+      "animals": {
+        "chicken": "Galinha",
+        "cow": "Vaca",
+        "sheep": "Ovelha",
+        "bee": "Abelhas"
+      },
+      "decor": {
+        "tulips": "Túlipas",
+        "mushroom": "Cogumelo",
+        "tree": "Árvore",
+        "dog": "Cão",
+        "cat": "Gato",
+        "fountain": "Fonte"
+      }
     }
   },
   "projects": {
@@ -2361,6 +2428,9 @@
         "twinAnimals": {
           "handSize": "Cartas de cada jogador em «Vira-as todas» e «Larga as cartas»",
           "penaltyMs": "Pausa depois de tocar no animal errado"
+        },
+        "farm": {
+          "speed": "Velocidade: as plantas e os animais vão tantas vezes mais depressa"
         }
       },
       "pick": "Escolhe um jogo",

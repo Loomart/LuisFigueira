@@ -3,7 +3,7 @@
  "keyFormula": "voiceKey(texto) de src/lib/voice/key.js",
  "languages": {
   "es": {
-   "count": 1819,
+   "count": 1821,
    "phrases": [
     {
      "key": "0000cc4a60183b",
@@ -1416,6 +1416,13 @@
      "text": "Busca el animal que está en una de tus cartas y en la del centro. ¡Tócalo y esa carta va al centro! Gana quien se quede sin cartas primero.",
      "games": [
       "twinAnimals"
+     ]
+    },
+    {
+     "key": "03658fcc829a40",
+     "text": "¡Planta, riega y cosecha para hacer crecer tu granja!",
+     "games": [
+      "farm"
      ]
     },
     {
@@ -7252,6 +7259,13 @@
      ]
     },
     {
+     "key": "11d33e2f14ad95",
+     "text": "¡Has subido de nivel!",
+     "games": [
+      "farm"
+     ]
+    },
+    {
      "key": "11d64fa3a1412f",
      "text": "¡Has conseguido 2 puntos!",
      "games": [
@@ -12882,7 +12896,7 @@
    ]
   },
   "en": {
-   "count": 1838,
+   "count": 1840,
    "phrases": [
     {
      "key": "0004df75dacdf5",
@@ -13377,6 +13391,13 @@
      "text": "Yes! The teddy bear is out of the basket.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0180ea88affa97",
+     "text": "Level up!",
+     "games": [
+      "farm"
      ]
     },
     {
@@ -22609,6 +22630,13 @@
      ]
     },
     {
+     "key": "18337d4a941acc",
+     "text": "Plant, water and harvest to grow your farm!",
+     "games": [
+      "farm"
+     ]
+    },
+    {
      "key": "1834b815db0050",
      "text": "Which number comes after thirty-one?",
      "games": [
@@ -25892,7 +25920,7 @@
    ]
   },
   "pt": {
-   "count": 1831,
+   "count": 1833,
    "phrases": [
     {
      "key": "0002f540f27073",
@@ -28861,6 +28889,13 @@
      ]
     },
     {
+     "key": "07d1023f6a6bfb",
+     "text": "Planta, rega e colhe para fazer crescer a tua quinta!",
+     "games": [
+      "farm"
+     ]
+    },
+    {
      "key": "07dde3c36e9ec1",
      "text": "Qual é: Aspirar?",
      "games": [
@@ -29352,6 +29387,13 @@
      "text": "Sim, é cor-de-rosa, como o laço!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "093734eef55941",
+     "text": "Subiste de nível!",
+     "games": [
+      "farm"
      ]
     },
     {
@@ -38852,7 +38894,7 @@
    ]
   },
   "fr": {
-   "count": 1844,
+   "count": 1846,
    "phrases": [
     {
      "key": "00051b1d7aef33",
@@ -39149,6 +39191,13 @@
      "text": "Oui ! L'ourson est devant le panier.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "00c8c486295bba",
+     "text": "Tu passes au niveau supérieur !",
+     "games": [
+      "farm"
      ]
     },
     {
@@ -49200,6 +49249,13 @@
      "text": "Tu as gagné 64 points !",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1961af3c37df63",
+     "text": "Plante, arrose et récolte pour faire grandir ta ferme !",
+     "games": [
+      "farm"
      ]
     },
     {

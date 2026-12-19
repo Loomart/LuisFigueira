@@ -1,0 +1,37 @@
+# Mi granja (`farm`)
+
+Juego de granja para Peques (sección Descubrir): plantar, esperar, cosechar, ganar monedas y comprar más cosas. Primera versión, pensada para ir mejorándola. Todo es original: nombre genérico, dibujos hechos con Phaser (granero, tierra, corral, nubes) y emojis del sistema. No hay parte social ni online.
+
+## Archivos
+
+- `catalog.js`: semillas, animales, adornos, precio de los huertos, niveles (XP) y regalo al subir de nivel.
+- `model.js`: reglas como funciones puras (`tapPlot`, `tapPen`, `buyPlot`, `buyItem`, `sanitize`…). Reciben el estado y `now`, y devuelven `{ state, fx, msg, levelUp }`.
+- `Field.js`: escena de Phaser. Solo dibuja el estado que le pasa React y avisa de los toques (`onTap({ type: 'plot'|'pen', index })`).
+- `index.js`: `createFarm({ parent, onTap })` → `{ setFarm, effect, shake, destroy }`.
+- `src/pages/Games/Farm.jsx` + `Farm.css`: barra de monedas y nivel, semillas, tienda, avisos y cartel de subir de nivel (React).
+
+## Reglas
+
+- 16 huertos (4 × 4); se empieza con 6 y 50 monedas. El siguiente huerto cuesta 50, 100, 150…; solo se puede comprar el que sigue (el candado con precio).
+- Tocar tierra vacía planta la semilla elegida (cuesta monedas). Mientras crece sale una gota 💧: regar hace que crezca el doble de rápido desde ese momento. Cuando brilla ✨, tocar cosecha: monedas y estrellas (XP).
+- Corral con 4 sitios. Un animal tiene hambre (🌾): tocar le da de comer; pasado su tiempo da su producto (🥚 🥛 🧶 🍯) y tocar lo recoge. Un sitio vacío abre la tienda.
+- Adornos (6 sitios): solo decoran y dan un poco de XP.
+- Niveles: XP necesaria `5·n·(n−1)` (nivel 2 con 10, 3 con 30, 4 con 60…). Cada nivel da `10·n` monedas de regalo y desbloquea semillas, animales o adornos (`level` en el catálogo).
+- El tiempo va con `Date.now()`: las plantas y los animales siguen creciendo con el juego cerrado.
+- Parámetro del panel: `speed` (1-10, por defecto 1) multiplica la velocidad de crecer.
+
+## Guardado
+
+Todo el estado en `localStorage` (`STORAGE_KEYS.FARM`, `game.farm.state`) solo con consentimiento de preferencias; si no, en memoria mientras la página siga abierta. `sanitize()` descarta un estado de otra versión (`v`) o con datos raros.
+
+## Voz
+
+Dice el objetivo al abrir y «¡Has subido de nivel!». Ambas frases están en `scripts/voice/inventory.mjs`; los audios aún no están grabados (`npm run voice:missing`).
+
+## Ideas para siguientes versiones
+
+Sonidos, más semillas y animales, pedidos (entregar cosechas a cambio de premios), granero con lo cosechado, mover adornos, cosechar varias cosas con un gesto, temporadas.
+
+## Registro de cambios
+
+- 2026-12-19: primera versión.
