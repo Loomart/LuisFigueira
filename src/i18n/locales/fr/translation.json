@@ -382,6 +382,10 @@
         "title": "Voyelles",
         "description": "Écoute et trouve par quelle voyelle commence chaque image : A, E, I, O, U."
       },
+      "timesTables": {
+        "title": "Tables de multiplication",
+        "description": "De 1 à 5 ou de 1 à 10 : regarde la table, choisis ou écris la réponse."
+      },
       "colors": {
         "title": "Couleurs",
         "description": "Écoute la couleur et touche l'image qui correspond."
@@ -1258,6 +1262,55 @@
       "progress": "Question {{round}} sur {{total}}",
       "playAgain": "Rejouer",
       "nextLevel": "Niveau suivant"
+    },
+    "timesTables": {
+      "intro": "On s'entraîne aux tables de multiplication !",
+      "pickTables": "Quelles tables ?",
+      "presets": {
+        "small": "De 1 à 5",
+        "all": "De 1 à 10"
+      },
+      "known": "Tu en sais {{known}} sur {{total}}",
+      "dots": "Des points pour compter",
+      "modes": {
+        "learn": {
+          "title": "Voir la table",
+          "hint": "Touche chaque calcul et écoute"
+        },
+        "choose": {
+          "title": "Choisis la réponse",
+          "hint": "Quel est le résultat ?"
+        },
+        "type": {
+          "title": "Écris la réponse",
+          "hint": "Avec le pavé de chiffres"
+        }
+      },
+      "noSave": "Sans cookies de préférences, les tables choisies et les médailles sont perdues à la fermeture de la page.",
+      "menu": "Menu",
+      "tableOf": "Table de {{n}}",
+      "learnHelp": "Touche chaque calcul pour voir le résultat.",
+      "showAll": "Tout voir",
+      "hideAll": "Tout cacher",
+      "progress": "Question {{n}} sur {{total}}",
+      "listenAgain": "Écouter encore",
+      "keypad": "Pavé de chiffres",
+      "delete": "Effacer",
+      "check": "Vérifier",
+      "dotsLabel": "{{rows}} rangées de {{cols}} points",
+      "question": "Combien font {{a}} fois {{b}} ?",
+      "fact": "{{a}} fois {{b}}, {{c}}.",
+      "praise": [
+        "Très bien !",
+        "C'est ça !",
+        "Bravo !"
+      ],
+      "tryAgain": "Presque ! Essaie encore.",
+      "wellDone": "Tu as été génial !",
+      "keepGoing": "Continue à t'entraîner, c'est de mieux en mieux !",
+      "score": "Du premier coup : {{right}} sur {{total}}",
+      "newMedal": "Une médaille pour la table de {{n}} !",
+      "playAgain": "Rejouer"
     },
     "drawNumbers": {
       "prompt": "Dessine le chiffre {{number}}",
@@ -2359,6 +2412,11 @@
         "twinAnimals": {
           "handSize": "Cartes par joueur dans « Retourne-les » et « Pose tes cartes »",
           "penaltyMs": "Pause après avoir touché le mauvais animal"
+        },
+        "timesTables": {
+          "rounds": "Questions par partie",
+          "options": "Réponses au choix",
+          "maxFactor": "Chaque table va jusqu'à ×"
         }
       },
       "pick": "Choisissez un jeu",

@@ -382,6 +382,10 @@
         "title": "Las vocales",
         "description": "Escucha y descubre con qué vocal empieza cada dibujo: A, E, I, O, U."
       },
+      "timesTables": {
+        "title": "Tablas de multiplicar",
+        "description": "Del 1 al 5 o del 1 al 10: mira la tabla, elige o escribe la respuesta."
+      },
       "colors": {
         "title": "Colores",
         "description": "Escucha el color y toca el dibujo que es de ese color."
@@ -1268,6 +1272,55 @@
       "progress": "Pregunta {{round}} de {{total}}",
       "playAgain": "Otra vez",
       "nextLevel": "Siguiente nivel"
+    },
+    "timesTables": {
+      "intro": "¡Vamos a practicar las tablas de multiplicar!",
+      "pickTables": "¿Qué tablas?",
+      "presets": {
+        "small": "Del 1 al 5",
+        "all": "Del 1 al 10"
+      },
+      "known": "Sabes {{known}} de {{total}}",
+      "dots": "Bolitas para contar",
+      "modes": {
+        "learn": {
+          "title": "Ver la tabla",
+          "hint": "Toca cada cuenta y escúchala"
+        },
+        "choose": {
+          "title": "Elige la respuesta",
+          "hint": "¿Cuál es el resultado?"
+        },
+        "type": {
+          "title": "Escribe la respuesta",
+          "hint": "Con el teclado de números"
+        }
+      },
+      "noSave": "Sin cookies de preferencias, las tablas elegidas y las medallas se pierden al cerrar la página.",
+      "menu": "Menú",
+      "tableOf": "Tabla del {{n}}",
+      "learnHelp": "Toca cada cuenta para ver el resultado.",
+      "showAll": "Ver todo",
+      "hideAll": "Tapar todo",
+      "progress": "Pregunta {{n}} de {{total}}",
+      "listenAgain": "Escuchar otra vez",
+      "keypad": "Teclado de números",
+      "delete": "Borrar",
+      "check": "Comprobar",
+      "dotsLabel": "{{rows}} filas de {{cols}} bolitas",
+      "question": "¿Cuánto es {{a}} por {{b}}?",
+      "fact": "{{a}} por {{b}}, {{c}}.",
+      "praise": [
+        "¡Muy bien!",
+        "¡Eso es!",
+        "¡Genial!"
+      ],
+      "tryAgain": "¡Casi! Prueba otra vez.",
+      "wellDone": "¡Lo has hecho genial!",
+      "keepGoing": "¡Sigue practicando, cada vez te sale mejor!",
+      "score": "A la primera: {{right}} de {{total}}",
+      "newMedal": "¡Medalla para la tabla del {{n}}!",
+      "playAgain": "Otra vez"
     },
     "drawNumbers": {
       "prompt": "Dibuja el número {{number}}",
@@ -2365,6 +2418,11 @@
         "twinAnimals": {
           "handSize": "Cartas de cada jugador en «Dales la vuelta» y «Suelta tus cartas»",
           "penaltyMs": "Pausa tras tocar un animal que no es"
+        },
+        "timesTables": {
+          "rounds": "Preguntas por partida",
+          "options": "Respuestas para elegir",
+          "maxFactor": "Cada tabla llega hasta ×"
         }
       },
       "pick": "Elige un juego",
