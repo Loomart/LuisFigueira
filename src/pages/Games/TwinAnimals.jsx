@@ -7,6 +7,7 @@ import {
   MAX_PLAYERS, MODES, centerCard, modeOf, newGame, scoreOf, tap, topCard,
 } from '../../games/twinAnimals/engine';
 import './TwinAnimals.css';
+import { useResumeState } from '../../lib/gameResume';
 
 // "Animales gemelos": juego de rapidez para 2-4 niños en la misma pantalla
 // (una tableta en la mesa, cada uno toca en su lado). Dos cartas cualesquiera comparten un
@@ -147,8 +148,8 @@ const Scoreboard = ({ game }) => {
 const TwinAnimals = ({ settings }) => {
   const { t } = useTranslation();
   const speak = useSpeech();
-  const [mode, setMode] = useState('flip');
-  const [kids, setKids] = useState(2);
+  const [mode, setMode] = useResumeState('twinAnimals', 'mode', 'flip');
+  const [kids, setKids] = useResumeState('twinAnimals', 'kids', 2);
   const [stage, setStage] = useState('setup'); // setup | countdown | play
   const [count, setCount] = useState(3);
   const [game, setGame] = useState(null);

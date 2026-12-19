@@ -1,8 +1,9 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
 import GameSettingsGate from '../../components/GameSettingsGate';
 import './SpotTheDifference.css';
+import { useResumeState } from '../../lib/gameResume';
 
 // Para niños de 5 años: dos dibujos casi iguales, uno junto al otro.
 // La voz dice "¡Busca las 3 diferencias!" y el niño toca donde ve algo distinto,
@@ -243,11 +244,11 @@ const SpotTheDifference = ({ settings }) => {
   const { t } = useTranslation();
   const { rounds: ROUNDS, differences: DIFFS } = settings;
   const speak = useSpeech();
-  const [round, setRound] = useState(() => newRound(DIFFS, null));
-  const [roundNo, setRoundNo] = useState(1);
-  const [found, setFound] = useState([]);
-  const [misses, setMisses] = useState([]);
-  const [finished, setFinished] = useState(false);
+  const [round, setRound] = useResumeState('spotTheDifference', 'round', () => newRound(DIFFS, null));
+  const [roundNo, setRoundNo] = useResumeState('spotTheDifference', 'roundNo', 1);
+  const [found, setFound] = useResumeState('spotTheDifference', 'found', []);
+  const [misses, setMisses] = useResumeState('spotTheDifference', 'misses', []);
+  const [finished, setFinished] = useResumeState('spotTheDifference', 'finished', false);
   const timer = useRef(null);
   const missKey = useRef(0);
   // Identifica el avance pendiente, para que un fin de frase tardío no avance dos veces.

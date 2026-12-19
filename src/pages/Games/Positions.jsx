@@ -5,6 +5,7 @@ import { ITEMS, PLACES, compatible } from '../../data/positions';
 import GameSettingsGate from '../../components/GameSettingsGate';
 import PositionScene from './PositionScene';
 import './Positions.css';
+import { useResumeState } from '../../lib/gameResume';
 
 // Para niños de 3 a 5 años: aprender encima, debajo, al lado, delante, detrás, dentro, fuera,
 // entre, cerca, lejos, arriba, a la izquierda y a la derecha.
@@ -49,12 +50,12 @@ const Positions = ({ settings }) => {
   const { rounds: ROUNDS, options: OPTIONS } = settings;
   const hintsOn = settings.hints > 0;
   const speak = useSpeech();
-  const [q, setQ] = useState(() => newQuestion(OPTIONS, null));
-  const [round, setRound] = useState(1);
+  const [q, setQ] = useResumeState('positions', 'q', () => newQuestion(OPTIONS, null));
+  const [round, setRound] = useResumeState('positions', 'round', 1);
   const [solved, setSolved] = useState(false);
   const [wrongs, setWrongs] = useState([]);
   const [shake, setShake] = useState(null);
-  const [finished, setFinished] = useState(false);
+  const [finished, setFinished] = useResumeState('positions', 'finished', false);
   const [caption, setCaption] = useState('');
   const timer = useRef(null);
   const shakeTimer = useRef(null);

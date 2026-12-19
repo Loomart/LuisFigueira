@@ -4,6 +4,7 @@ import useSpeech from '../../hooks/useSpeech';
 import { voiceLine } from '../../lib/voice/text';
 import GameSettingsGate from '../../components/GameSettingsGate';
 import './SameDifferent.css';
+import { useResumeState } from '../../lib/gameResume';
 
 // Para niños de 3 a 5 años: aparecen dos dibujos y la voz pregunta
 // "¿Iguales o diferentes?". Se contesta con dos botones grandes (= y ≠).
@@ -67,16 +68,16 @@ const SameDifferent = ({ settings }) => {
   const { rounds: ROUNDS, similarChance } = settings;
   const speak = useSpeech();
   const history = useRef(FIRST);
-  const [q, setQ] = useState(() => {
+  const [q, setQ] = useResumeState('sameDifferent', 'q', () => {
     const first = newQuestion(similarChance, FIRST);
     history.current = remember(FIRST, first);
     return first;
   });
-  const [round, setRound] = useState(1);
+  const [round, setRound] = useResumeState('sameDifferent', 'round', 1);
   const [solved, setSolved] = useState(false);
   const [wrong, setWrong] = useState(null);
   const [shake, setShake] = useState(null);
-  const [finished, setFinished] = useState(false);
+  const [finished, setFinished] = useResumeState('sameDifferent', 'finished', false);
   const [caption, setCaption] = useState('');
   const timer = useRef(null);
   const shakeTimer = useRef(null);

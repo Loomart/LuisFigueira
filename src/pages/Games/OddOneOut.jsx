@@ -4,6 +4,7 @@ import useSpeech from '../../hooks/useSpeech';
 import { GROUPS } from '../../data/oddOneOut';
 import GameSettingsGate from '../../components/GameSettingsGate';
 import './OddOneOut.css';
+import { useResumeState } from '../../lib/gameResume';
 
 // Para niños de 5 años: la voz pregunta "¿Cuál no es del grupo?" y aparecen
 // varios dibujos de una misma familia (frutas, animales...) y uno que no encaja.
@@ -41,12 +42,12 @@ const OddOneOut = ({ settings }) => {
   const { rounds: ROUNDS, options: OPTIONS } = settings;
   const groups = GROUPS.slice(0, Math.max(2, settings.groupCount));
   const speak = useSpeech();
-  const [q, setQ] = useState(() => newQuestion(groups, OPTIONS, null));
-  const [round, setRound] = useState(1);
+  const [q, setQ] = useResumeState('oddOneOut', 'q', () => newQuestion(groups, OPTIONS, null));
+  const [round, setRound] = useResumeState('oddOneOut', 'round', 1);
   const [solved, setSolved] = useState(false);
   const [wrongs, setWrongs] = useState([]);
   const [shake, setShake] = useState(null);
-  const [finished, setFinished] = useState(false);
+  const [finished, setFinished] = useResumeState('oddOneOut', 'finished', false);
   const [caption, setCaption] = useState('');
   const timer = useRef(null);
   const shakeTimer = useRef(null);

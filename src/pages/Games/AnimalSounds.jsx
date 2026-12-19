@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
 import GameSettingsGate from '../../components/GameSettingsGate';
 import './AnimalSounds.css';
+import { useResumeState } from '../../lib/gameResume';
 
 // Para niños de 2-5 años que aún no leen: la voz dice un sonido ("¿Quién hace
 // muu?"), un bocadillo lo muestra, y el niño toca el animal que lo hace.
@@ -47,13 +48,13 @@ const AnimalSounds = ({ settings }) => {
   const { rounds: ROUNDS, options: OPTIONS } = settings;
   const pool = ANIMALS.slice(0, Math.max(settings.animalCount, OPTIONS));
   const speak = useSpeech();
-  const [q, setQ] = useState(() => newQuestion(pool, [], OPTIONS));
+  const [q, setQ] = useResumeState('animalSounds', 'q', () => newQuestion(pool, [], OPTIONS));
   const used = useRef([q.target.id]);
-  const [round, setRound] = useState(1);
+  const [round, setRound] = useResumeState('animalSounds', 'round', 1);
   const [solved, setSolved] = useState(false);
   const [wrongs, setWrongs] = useState([]);
   const [shake, setShake] = useState(null);
-  const [finished, setFinished] = useState(false);
+  const [finished, setFinished] = useResumeState('animalSounds', 'finished', false);
   const timer = useRef(null);
   const shakeTimer = useRef(null);
 

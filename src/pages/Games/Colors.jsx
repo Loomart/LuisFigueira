@@ -4,6 +4,7 @@ import useSpeech from '../../hooks/useSpeech';
 import { COLORS } from '../../data/colors';
 import GameSettingsGate from '../../components/GameSettingsGate';
 import './Colors.css';
+import { useResumeState } from '../../lib/gameResume';
 
 // Para niños de 3-5 años que aún no leen: la voz dice un color, un círculo
 // grande lo muestra, y el niño toca el dibujo de ese color.
@@ -40,13 +41,13 @@ const Colors = ({ settings }) => {
   const { rounds: ROUNDS, options: OPTIONS } = settings;
   const palette = COLORS.slice(0, Math.max(settings.colorCount, OPTIONS));
   const speak = useSpeech();
-  const [q, setQ] = useState(() => newQuestion(palette, [], OPTIONS));
+  const [q, setQ] = useResumeState('colors', 'q', () => newQuestion(palette, [], OPTIONS));
   const used = useRef([q.target.id]);
-  const [round, setRound] = useState(1);
+  const [round, setRound] = useResumeState('colors', 'round', 1);
   const [solved, setSolved] = useState(false);
   const [wrongs, setWrongs] = useState([]);
   const [shake, setShake] = useState(null);
-  const [finished, setFinished] = useState(false);
+  const [finished, setFinished] = useResumeState('colors', 'finished', false);
   const timer = useRef(null);
   const shakeTimer = useRef(null);
 

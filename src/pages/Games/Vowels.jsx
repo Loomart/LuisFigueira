@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
 import GameSettingsGate from '../../components/GameSettingsGate';
 import './Vowels.css';
+import { useResumeState } from '../../lib/gameResume';
 
 // Para niños que empiezan con las letras: se ve el dibujo, se oye la palabra
 // y hay que elegir la vocal con la que empieza.
@@ -46,12 +47,12 @@ const Vowels = ({ settings }) => {
     return deck.current.pop();
   };
 
-  const [idx, setIdx] = useState(pick);
-  const [round, setRound] = useState(1);
+  const [idx, setIdx] = useResumeState('vowels', 'idx', pick);
+  const [round, setRound] = useResumeState('vowels', 'round', 1);
   const [solved, setSolved] = useState(false);
   const [wrongs, setWrongs] = useState([]);
   const [shake, setShake] = useState(null);
-  const [finished, setFinished] = useState(false);
+  const [finished, setFinished] = useResumeState('vowels', 'finished', false);
   const timer = useRef(null);
 
   const item = items[idx] || items[0];

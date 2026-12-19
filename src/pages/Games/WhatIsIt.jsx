@@ -1,9 +1,10 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
 import { useGameSettings } from '../../hooks/useGameSettings';
 import { CATEGORIES } from '../../data/whatIsIt';
 import './WhatIsIt.css';
+import { useResumeState } from '../../lib/gameResume';
 
 // Sin interacción del niño: se muestra una imagen, hay una cuenta atrás y al
 // acabar se revela (texto + voz) la respuesta para que un adulto la verifique.
@@ -55,12 +56,12 @@ const WhatIsIt = () => {
   const speak = useSpeech();
   const { settings, loading } = useGameSettings('whatIsIt');
 
-  const [category, setCategory] = useState(null); // null = menú
-  const [deck, setDeck] = useState([]);
-  const [index, setIndex] = useState(0);
-  const [revealed, setRevealed] = useState(false);
-  const [left, setLeft] = useState(0);
-  const [done, setDone] = useState(false);
+  const [category, setCategory] = useResumeState('whatIsIt', 'category', null); // null = menú
+  const [deck, setDeck] = useResumeState('whatIsIt', 'deck', []);
+  const [index, setIndex] = useResumeState('whatIsIt', 'index', 0);
+  const [revealed, setRevealed] = useResumeState('whatIsIt', 'revealed', false);
+  const [left, setLeft] = useResumeState('whatIsIt', 'left', 0);
+  const [done, setDone] = useResumeState('whatIsIt', 'done', false);
   const timer = useRef(null);
 
   const item = deck[index];
@@ -95,7 +96,7 @@ const WhatIsIt = () => {
       });
     }, 1000);
     return () => clearInterval(timer.current);
-  }, [item, revealed, settings.seconds, speak, t]);
+  }, [item, revealed, settings.seconds, speak, t, setLeft, setRevealed]);
 
   // Al revelar, se dice el nombre en voz alta.
   useEffect(() => {
@@ -109,7 +110,7 @@ const WhatIsIt = () => {
     }
     setIndex((i) => i + 1);
     setRevealed(false);
-  }, [index, deck.length]);
+  }, [index, deck.length, setDone, setIndex, setRevealed]);
 
   if (!category) {
     return (

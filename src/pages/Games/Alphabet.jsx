@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
 import GameSettingsGate from '../../components/GameSettingsGate';
 import './Alphabet.css';
+import { useResumeState } from '../../lib/gameResume';
 
 // Para niños de 4 años: la voz dice "¿Dónde está la be?" y aparecen unas pocas
 // letras grandes. Al acertar se ve un dibujo con su palabra ("B de barco").
@@ -62,12 +63,12 @@ const Alphabet = ({ settings }) => {
     return { deck: d, q: newQuestion(pool, OPTIONS, drawFrom(d, pool, -1)) };
   });
   const deck = useRef(initial.deck);
-  const [q, setQ] = useState(initial.q);
-  const [round, setRound] = useState(1);
+  const [q, setQ] = useResumeState('alphabet', 'q', initial.q);
+  const [round, setRound] = useResumeState('alphabet', 'round', 1);
   const [solved, setSolved] = useState(false);
   const [wrongs, setWrongs] = useState([]);
   const [shake, setShake] = useState(null);
-  const [finished, setFinished] = useState(false);
+  const [finished, setFinished] = useResumeState('alphabet', 'finished', false);
   const [caption, setCaption] = useState('');
   const timer = useRef(null);
   const shakeTimer = useRef(null);

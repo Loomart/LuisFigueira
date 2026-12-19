@@ -4,6 +4,7 @@ import useSpeech from '../../hooks/useSpeech';
 import GameSettingsGate from '../../components/GameSettingsGate';
 import { PAIRS, PLACES } from '../../data/connectPaths';
 import './ConnectPaths.css';
+import { useResumeState } from '../../lib/gameResume';
 
 // "Cada cosa a su sitio", para niños de 3-6 años: arriba hay una cosa (los juguetes,
 // la rueda...) y abajo varios sitios, cada uno al final de su camino. El niño arrastra
@@ -81,11 +82,11 @@ const ConnectPaths = ({ settings }) => {
   const { t } = useTranslation();
   const { rounds: ROUNDS, options: OPTIONS, curves: MAX_CURVES, pathWidth: TOL } = settings;
   const speak = useSpeech();
-  const [q, setQ] = useState(() => newQuestion([], OPTIONS, curvesFor(1, ROUNDS, MAX_CURVES)));
+  const [q, setQ] = useResumeState('connectPaths', 'q', () => newQuestion([], OPTIONS, curvesFor(1, ROUNDS, MAX_CURVES)));
   const used = useRef([q.pair.id]);
-  const [round, setRound] = useState(1);
+  const [round, setRound] = useResumeState('connectPaths', 'round', 1);
   const [solved, setSolved] = useState(false);
-  const [finished, setFinished] = useState(false);
+  const [finished, setFinished] = useResumeState('connectPaths', 'finished', false);
   const [tried, setTried] = useState([]); // caminos que ya llevaron a un sitio que no era
   const [item, setItem] = useState(START); // dónde se dibuja la cosa
   const [dragging, setDragging] = useState(false);
