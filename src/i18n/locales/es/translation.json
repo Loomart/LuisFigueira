@@ -302,6 +302,8 @@
     "title": "Juegos",
     "subtitle": "¡Juegos divertidos para pequeños aprendices!",
     "close": "Cerrar",
+    "fullscreen": "Pantalla completa",
+    "exitFullscreen": "Salir de pantalla completa",
     "loading": "Cargando…",
     "comingSoon": "¡Próximamente!",
     "categories": {

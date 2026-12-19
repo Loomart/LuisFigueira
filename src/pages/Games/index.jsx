@@ -298,7 +298,7 @@ const Games = () => {
       )}
 
       {selected && !timeUp && (
-        <Modal title={t(`games.items.${selected.id}.title`)} onClose={closeModal}>
+        <Modal title={t(`games.items.${selected.id}.title`)} onClose={closeModal} fullscreenButton>
           {GameComponent ? (
             <Suspense fallback={<p>{t('games.loading')}</p>}>
               <GameComponent onClose={closeModal} />

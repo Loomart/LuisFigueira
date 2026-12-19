@@ -302,6 +302,8 @@
     "title": "Games",
     "subtitle": "Fun games for little learners!",
     "close": "Close",
+    "fullscreen": "Full screen",
+    "exitFullscreen": "Exit full screen",
     "loading": "Loading…",
     "comingSoon": "Coming soon!",
     "categories": {
