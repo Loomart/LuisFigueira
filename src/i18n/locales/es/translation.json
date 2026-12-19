@@ -2407,7 +2407,11 @@
     "female": "Femenina",
     "male": "Masculina",
     "listen": "Escuchar",
-    "sample": "¡Hola! Así sonará la voz en los juegos."
+    "sample": "¡Hola! Así sonará la voz en los juegos.",
+    "on": "Voz de ayuda activada",
+    "off": "Voz de ayuda desactivada",
+    "turnOff": "Silenciar la voz de ayuda",
+    "turnOn": "Activar la voz de ayuda"
   },
   "crypto": {
     "title": "Crypto",

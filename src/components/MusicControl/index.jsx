@@ -6,6 +6,7 @@ import { STORAGE_KEYS } from '../../config/constants';
 import { useConsent } from '../../context/useConsent';
 import { voicePreference } from '../../lib/voice/player';
 import VoicePicker from './VoicePicker';
+import { saveVoiceEnabled } from './saveVoiceEnabled';
 import './MusicControl.css';
 
 // Iconos en SVG (los emojis ⏸/🎶 se ven distintos o apagados según el sistema y el tema).
@@ -59,6 +60,7 @@ const MusicControl = ({ variant = 'header' }) => {
     try {
       const saved = localStorage.getItem(STORAGE_KEYS.VOICE);
       if (saved) voicePreference.set(saved);
+      if (localStorage.getItem(STORAGE_KEYS.VOICE_OFF) === '1') voicePreference.setEnabled(false);
     } catch { /* sin preferencia */ }
   }, [consent?.preferences]);
 
@@ -168,7 +170,7 @@ const MusicControl = ({ variant = 'header' }) => {
               {status && <p className="music-panel__status" role="status">{status}</p>}
             </>
           )}
-          <VoicePicker onChange={saveVoice} />
+          <VoicePicker onChange={saveVoice} onToggle={(on) => saveVoiceEnabled(on, consent)} />
         </div>
       )}
     </div>
