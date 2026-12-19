@@ -267,6 +267,8 @@
     "title": "Jeux",
     "subtitle": "Des jeux amusants pour les petits apprentis !",
     "close": "Fermer",
+    "fullscreen": "Plein écran",
+    "exitFullscreen": "Quitter le plein écran",
     "loading": "Chargement…",
     "comingSoon": "Bientôt disponible !",
     "categories": {

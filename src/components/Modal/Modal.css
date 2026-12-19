@@ -76,3 +76,35 @@
   display: flex;
   gap: 0.5rem;
 }
+
+.modal-fullscreen {
+  background: none;
+  border: none;
+  color: var(--text-color);
+  cursor: pointer;
+  padding: 0.35rem;
+  margin-right: 0.25rem;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.modal-fullscreen:hover,
+.modal-fullscreen:focus-visible {
+  background: var(--bg-alt);
+}
+
+/* Dialog in full screen: fills the screen, the body takes the rest. */
+.modal-dialog:fullscreen {
+  max-width: none;
+  max-height: none;
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+  border: none;
+}
+
+.modal-dialog:fullscreen .modal-body {
+  flex: 1;
+  min-height: 0;
+}
