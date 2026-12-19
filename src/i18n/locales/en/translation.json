@@ -2676,6 +2676,58 @@
       "pending": "Waiting to be analysed"
     }
   },
+  "genealogy": {
+    "title": "Genealogy",
+    "subtitle": "Search for people and their ancestors on WikiTree, a collaborative family tree.",
+    "locked": {
+      "text": "A search for people and their ancestors in a collaborative family tree. Sign in to use it.",
+      "button": "Sign in to search"
+    },
+    "form": {
+      "firstName": "First name",
+      "lastName": "Last name",
+      "place": "Place of birth",
+      "search": "Search",
+      "needName": "Enter at least a first name or a last name."
+    },
+    "loading": "Searching…",
+    "slow": "The service was asleep and is waking up. The first search can take about a minute.",
+    "results": {
+      "count_one": "{{count}} person found",
+      "count_other": "{{count}} people found",
+      "showing": "Showing {{shown}} of {{total}}.",
+      "more": "Show more",
+      "none": "Nobody matches those details. Try fewer details or another spelling of the last name."
+    },
+    "person": {
+      "born": "Born",
+      "died": "Died",
+      "unknown": "no data",
+      "noName": "No name",
+      "ancestors": "Show ancestors",
+      "profile": "Open on WikiTree"
+    },
+    "ancestors": {
+      "title": "Ancestors of {{name}}",
+      "loading": "Loading ancestors…",
+      "none": "WikiTree has no ancestors for this person.",
+      "close": "Close",
+      "generation": {
+        "1": "Parents",
+        "2": "Grandparents",
+        "3": "Great-grandparents",
+        "4": "Great-great-grandparents"
+      }
+    },
+    "errors": {
+      "notConfigured": "The search is not set up in this version of the site.",
+      "forbidden": "Your session is not valid. Sign out and sign in again.",
+      "unreachable": "Could not reach the service. Try again in a minute.",
+      "source": "WikiTree is not answering right now. Try again later.",
+      "server": "The service failed. Try again later."
+    },
+    "note": "Data comes from WikiTree and only includes public profiles: living people are not shown. What you search for is sent to our service and to WikiTree; it is not stored."
+  },
   "privacy": {
     "title": "Privacy policy",
     "updated": "Last updated: 19 December 2026",
@@ -2698,7 +2750,7 @@
       {
         "title": "Accounts",
         "paragraphs": [
-          "A grown-up must sign in to use the games and the Crypto page. Inside the games, creating a player is optional: it only lets a child's scores be saved and shown in the rankings, and it must be done by a parent or guardian.",
+          "A grown-up must sign in to use the games and the Crypto and Genealogy pages. Inside the games, creating a player is optional: it only lets a child's scores be saved and shown in the rankings, and it must be done by a parent or guardian.",
           "When a grown-up signs in, we store their email address or the account ID of the service they choose (Google, Apple, Microsoft and others). That service may also share the name and profile picture of the grown-up's account; we never show or use them.",
           "For the child we store only a nickname made from fixed words (an animal, a word and a number, with nothing typed by hand), the best score in each ranked game, and the date the grown-up gave consent. We do not collect the child's real name, age, photo, location or contact details."
         ]
@@ -2725,7 +2777,7 @@
       {
         "title": "Services we use",
         "paragraphs": [
-          "Supabase stores the contact messages, accounts and scores, and handles sign-in. The site is hosted on GitHub Pages, whose servers see your IP address when they deliver the pages. If you choose a sign-in service, its own privacy policy applies to that step. The Crypto page loads prices and news directly from CoinGecko and cryptocurrency.cv, which also see your IP address."
+          "Supabase stores the contact messages, accounts and scores, and handles sign-in. The site is hosted on GitHub Pages, whose servers see your IP address when they deliver the pages. If you choose a sign-in service, its own privacy policy applies to that step. The Crypto page loads prices and news directly from CoinGecko and cryptocurrency.cv, which also see your IP address. The Genealogy page sends what you search for (first name, last name and place) to our search service, hosted on Render, which passes it to WikiTree; neither stores it on our behalf and both see the IP address of whoever makes the request."
         ]
       },
       {
@@ -2754,7 +2806,7 @@
     "signedInAs": "You are signed in as",
     "help": "This account opens the games and Crypto. Players for the rankings are created on the games page.",
     "signOut": "Sign out",
-    "signInIntro": "Sign in to open the games and the Crypto page. It's free, and we only store your email address or the ID of the service you choose.",
+    "signInIntro": "Sign in to open the games and the Crypto and Genealogy pages. It's free, and we only store your email address or the ID of the service you choose.",
     "gateIntro": "Signing in is for grown-ups. First, answer this question:",
     "locked": "Requires signing in",
     "lockedNote": "The professional pages (about me, portfolio, CV, certifications and contact) are open to everyone.",

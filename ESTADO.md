@@ -2,7 +2,7 @@
 
 Foto del estado actual de la web (rama `main`) para que los agentes no tengan que comprobarlo todo al empezar cada tarea. **Léelo antes de verificar nada**: si lo que necesitas está aquí, fíate de ello y no vuelvas a lanzar las comprobaciones.
 
-**Última actualización:** 2026-12-19, tras el soporte de mando de consola en los juegos, la auditoría de datos sensibles (`docs/SEGURIDAD_DATOS_SENSIBLES.md`) y tras los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad), #52/#56 (voces de Azure), el de los niveles nuevos de Atasco, el del juego de Laberintos y el del juego «Cada cosa a su sitio» y el de las pistas desactivables, el de la pestaña Predictor del panel (#64, comprobada en producción contra Render) y el del análisis de compra/venta de Crypto.
+**Última actualización:** 2026-12-19, tras el soporte de mando de consola en los juegos, la auditoría de datos sensibles (`docs/SEGURIDAD_DATOS_SENSIBLES.md`) y tras los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad), #52/#56 (voces de Azure), el de los niveles nuevos de Atasco, el del juego de Laberintos y el del juego «Cada cosa a su sitio» y el de las pistas desactivables, el de la pestaña Predictor del panel (#64, comprobada en producción contra Render) y el del análisis de compra/venta de Crypto, y la página Genealogía.
 
 ## Cómo mantenerlo
 
@@ -41,6 +41,7 @@ No hay tests unitarios. Mientras trabajas, lanza solo las comprobaciones que toc
 | `/portfolio`, `/cv`, `/certificaciones`, `/contacto`, `/privacidad` | páginas profesionales | públicas |
 | `/games` | juegos | requiere cuenta (🔒) |
 | `/crypto` | criptomonedas | requiere cuenta (🔒), `noindex`, fuera del sitemap; con análisis de compra/venta de la moneda elegida (ver abajo) |
+| `/genealogia` | buscador genealógico | requiere cuenta (🔒), `noindex`, fuera del sitemap (ver abajo) |
 | `/panel-privado-8743` | admin (Mensajes, Usuarios, Juegos, Predictor) | login propio |
 
 La pestaña **Predictor** (`?s=predictor`, solo con el permiso `system_settings`) lee la API de `predictator-back` (`VITE_PREDICTOR_API_URL`, por defecto `https://predictator-api.onrender.com`, en la CSP de Vercel) con la sesión de Supabase del admin. Muestra el estado, «¿Acierta el predictor?», posiciones, señales, órdenes simuladas y pasadas; permite apagar o encender el operar y lanzar una pasada. Dinero ficticio. El plan gratis de Render se duerme: la primera carga puede tardar cerca de un minuto.
@@ -87,6 +88,10 @@ Perfil: **P** = Peques (`kid`), **M** = Mayores (`adult`).
 
 `/crypto` (`src/pages/Crypto/`): top 20 en directo, gráfico, noticias, tabla y, desde el 2026-12-19, un **análisis de compra/venta** de la moneda elegida (`src/lib/crypto/analysis.js`, `Analysis.jsx`), calculado en el navegador con un año de precios diarios de CoinGecko: puntuación de −100 a +100 con veredicto (venta fuerte → compra fuerte) a partir de 11 señales en 4 grupos (tendencia, impulso, valoración, sentimiento), niveles de soporte/resistencia, escenarios a 7 y 30 días, riesgo (volatilidad, peor caída, Sharpe/Sortino), calculadora «Si inviertes…», simulador «¿Todo de golpe o poco a poco?» (todo el primer día, aportación fija semanal o mensual, y aportación guiada por la señal), histórico de aciertos de la señal (backtest sin comisiones) y ánimo del mercado (índice de miedo y codicia de alternative.me, dominancia BTC/ETH de CoinGecko `/global`). Un **radar** (`useRadar.js`, `Radar.jsx`) puntúa las monedas del top 20 que no son estables con la misma señal y las ordena; también sale como columna «Señal» en la tabla. Carga un año de histórico por moneda, una cada 20 s (límite gratuito de CoinGecko), espera un minuto tras un 429 y se para con la pestaña oculta; todo queda en memoria. El gráfico de 1 m/3 m/1 a/Máx muestra medias de 50 y 200 días y bandas de Bollinger (botón «Indicadores»). Orígenes externos: `api.coingecko.com`, `cryptocurrency.cv` y `api.alternative.me` (los tres en la CSP de `vercel.json`). Comprobado con datos simulados en el navegador; con los datos reales solo se verá en producción.
 
+## Genealogía
+
+`/genealogia` (`src/pages/Genealogy/`, cliente en `src/lib/genealogy/api.js`): formulario (nombre, apellido, lugar de nacimiento) que busca personas en WikiTree a través del servicio `genealogia-api` (Spring Boot en el plan gratis de Render; `VITE_GENEALOGY_API_URL`, por defecto `https://genealogia-api.onrender.com`, en la CSP de Vercel). Cada resultado enlaza a su perfil de WikiTree y tiene un botón «Ver antepasados» que lista hasta 4 generaciones. La web manda la sesión de Supabase del usuario; el servicio la comprueba si tiene `SUPABASE_URL` y `SUPABASE_ANON_KEY`, y solo responde a navegadores de los orígenes de su `CORS_ALLOWED_ORIGINS`. No se guarda nada. Solo salen perfiles públicos de WikiTree (no personas vivas). Comprobado con un servicio simulado en local; falta probarlo en producción contra Render.
+
 ## Pistas
 
 Las pistas que salen tras fallar están **desactivadas por defecto** y se encienden por juego en el panel (Parámetros de los juegos, casilla "Pistas"; `hints` en `src/data/gameSettings.js`, parámetro con `toggle: true`). Juegos con pista: `positions` (la escena buena late tras 2 fallos), `clock` (agujas buenas en gris tras 2 fallos) y `maze` (botón 💡 Pista, que no aparece si está apagada). Un juego nuevo con pistas debe usar el mismo parámetro.
@@ -110,6 +115,7 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 
 ## Problemas conocidos
 
+- Genealogía: para que funcione en producción, el servicio de Render necesita `CORS_ALLOWED_ORIGINS=https://luis-figueira.net` (y `SUPABASE_URL` / `SUPABASE_ANON_KEY` para exigir sesión). Falta confirmar que su dirección es `https://genealogia-api.onrender.com`; si es otra, hay que cambiarla en la variable `VITE_GENEALOGY_API_URL` del repositorio y en la CSP de `vercel.json`.
 - `.github/copilot-instructions.md` y `.github/copilot-ingredients.md` están desfasados (hablan de `server.js` y `api/`, que ya no existen). La referencia buena es `CLAUDE.md`.
 
 ## Registro de cambios
@@ -130,3 +136,4 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 - 2026-12-19: mando de consola (Xbox, PlayStation…) en los juegos que se manejan con teclado (`src/lib/gamepad.js`); menús de Scout Boy y Polar Gangsters aceptan Espacio.
 - 2026-12-19: pestaña Predictor comprobada en producción contra la API de Render (tras fusionar `predictator-back` #5 y ajustar `SUPABASE_URL`/`SUPABASE_ANON_KEY` en Render).
 - 2026-12-19: juego nuevo Puzzles (`jigsaw`, Peques y Mayores, Aprender): dibujos de inicio o foto propia, de 9 a ~1000 piezas, partidas a medias guardadas en el navegador; la política de privacidad lo explica.
+- 2026-12-19: página nueva Genealogía (`/genealogia`, requiere cuenta): buscador de personas y antepasados en WikiTree a través del servicio `genealogia-api`; origen nuevo en la CSP y variable `VITE_GENEALOGY_API_URL`; política de privacidad actualizada.

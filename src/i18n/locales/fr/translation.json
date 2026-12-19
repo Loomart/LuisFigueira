@@ -2691,6 +2691,58 @@
       "pending": "En attente d’analyse"
     }
   },
+  "genealogy": {
+    "title": "Généalogie",
+    "subtitle": "Cherche des personnes et leurs ancêtres sur WikiTree, un arbre généalogique collaboratif.",
+    "locked": {
+      "text": "Une recherche de personnes et d'ancêtres dans un arbre généalogique collaboratif. Connecte-toi pour l'utiliser.",
+      "button": "Se connecter pour chercher"
+    },
+    "form": {
+      "firstName": "Prénom",
+      "lastName": "Nom",
+      "place": "Lieu de naissance",
+      "search": "Chercher",
+      "needName": "Écris au moins un prénom ou un nom."
+    },
+    "loading": "Recherche…",
+    "slow": "Le service dormait et se réveille. La première recherche peut prendre environ une minute.",
+    "results": {
+      "count_one": "{{count}} personne trouvée",
+      "count_other": "{{count}} personnes trouvées",
+      "showing": "{{shown}} sur {{total}} affichées.",
+      "more": "Voir plus",
+      "none": "Personne ne correspond à ces données. Essaie avec moins de données ou une autre orthographe du nom."
+    },
+    "person": {
+      "born": "Naissance",
+      "died": "Décès",
+      "unknown": "sans données",
+      "noName": "Sans nom",
+      "ancestors": "Voir les ancêtres",
+      "profile": "Voir sur WikiTree"
+    },
+    "ancestors": {
+      "title": "Ancêtres de {{name}}",
+      "loading": "Chargement des ancêtres…",
+      "none": "WikiTree n'a pas d'ancêtres pour cette personne.",
+      "close": "Fermer",
+      "generation": {
+        "1": "Parents",
+        "2": "Grands-parents",
+        "3": "Arrière-grands-parents",
+        "4": "Arrière-arrière-grands-parents"
+      }
+    },
+    "errors": {
+      "notConfigured": "La recherche n'est pas configurée dans cette version du site.",
+      "forbidden": "Ta session n'est pas valide. Déconnecte-toi puis reconnecte-toi.",
+      "unreachable": "Impossible de joindre le service. Réessaie dans une minute.",
+      "source": "WikiTree ne répond pas pour le moment. Réessaie plus tard.",
+      "server": "Le service a échoué. Réessaie plus tard."
+    },
+    "note": "Les données viennent de WikiTree et ne comprennent que les profils publics : les personnes vivantes n'apparaissent pas. Ce que tu cherches est envoyé à notre service et à WikiTree ; ce n'est pas enregistré."
+  },
   "privacy": {
     "title": "Politique de confidentialité",
     "updated": "Dernière mise à jour : 19 décembre 2026",
@@ -2713,7 +2765,7 @@
       {
         "title": "Comptes",
         "paragraphs": [
-          "Un adulte doit se connecter pour utiliser les jeux et la page Crypto. Dans les jeux, créer un joueur est facultatif : cela sert seulement à enregistrer les scores d'un enfant et à les afficher dans les classements, et doit être fait par un parent ou un tuteur.",
+          "Un adulte doit se connecter pour utiliser les jeux et les pages Crypto et Généalogie. Dans les jeux, créer un joueur est facultatif : cela sert seulement à enregistrer les scores d'un enfant et à les afficher dans les classements, et doit être fait par un parent ou un tuteur.",
           "Quand un adulte se connecte, nous enregistrons son adresse e-mail ou l'identifiant du compte du service qu'il choisit (Google, Apple, Microsoft et d'autres). Ce service peut aussi transmettre le nom et la photo de profil du compte de l'adulte ; nous ne les affichons ni ne les utilisons jamais.",
           "Pour l'enfant, nous enregistrons seulement un surnom fait de mots fixes (un animal, un mot et un numéro, rien n'est tapé à la main), son meilleur score dans chaque jeu classé et la date du consentement de l'adulte. Nous ne collectons ni le vrai nom, ni l'âge, ni la photo, ni la localisation, ni les coordonnées de l'enfant."
         ]
@@ -2740,7 +2792,7 @@
       {
         "title": "Services utilisés",
         "paragraphs": [
-          "Supabase stocke les messages de contact, les comptes et les scores, et gère la connexion. Le site est hébergé sur GitHub Pages, dont les serveurs voient ton adresse IP quand ils envoient les pages. Si tu choisis un service de connexion, sa propre politique de confidentialité s'applique à cette étape. La page Crypto charge les prix et les actualités directement depuis CoinGecko et cryptocurrency.cv, qui voient aussi ton adresse IP."
+          "Supabase stocke les messages de contact, les comptes et les scores, et gère la connexion. Le site est hébergé sur GitHub Pages, dont les serveurs voient ton adresse IP quand ils envoient les pages. Si tu choisis un service de connexion, sa propre politique de confidentialité s'applique à cette étape. La page Crypto charge les prix et les actualités directement depuis CoinGecko et cryptocurrency.cv, qui voient aussi ton adresse IP. La page Généalogie envoie ce que tu cherches (prénom, nom et lieu) à notre service de recherche, hébergé chez Render, qui le transmet à WikiTree ; aucun des deux ne l'enregistre pour notre compte et tous deux voient l'adresse IP de l'auteur de la requête."
         ]
       },
       {
@@ -2769,7 +2821,7 @@
     "signedInAs": "Tu es connecté en tant que",
     "help": "Ce compte ouvre les jeux et Crypto. Les joueurs pour les classements se créent sur la page des jeux.",
     "signOut": "Se déconnecter",
-    "signInIntro": "Connecte-toi pour ouvrir les jeux et la page Crypto. C'est gratuit, et nous n'enregistrons que ton adresse e-mail ou l'identifiant du service choisi.",
+    "signInIntro": "Connecte-toi pour ouvrir les jeux et les pages Crypto et Généalogie. C'est gratuit, et nous n'enregistrons que ton adresse e-mail ou l'identifiant du service choisi.",
     "gateIntro": "La connexion est réservée aux adultes. Réponds d'abord à cette question :",
     "locked": "Connexion requise",
     "lockedNote": "La partie professionnelle (à propos, portfolio, CV, certifications et contact) est visible sans compte.",

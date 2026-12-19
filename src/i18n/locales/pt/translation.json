@@ -2693,6 +2693,58 @@
       "pending": "À espera de análise"
     }
   },
+  "genealogy": {
+    "title": "Genealogia",
+    "subtitle": "Procura pessoas e os seus antepassados no WikiTree, uma árvore genealógica colaborativa.",
+    "locked": {
+      "text": "Um motor de busca de pessoas e antepassados numa árvore genealógica colaborativa. Inicia sessão para o usar.",
+      "button": "Entrar para procurar"
+    },
+    "form": {
+      "firstName": "Nome",
+      "lastName": "Apelido",
+      "place": "Local de nascimento",
+      "search": "Procurar",
+      "needName": "Escreve pelo menos um nome ou um apelido."
+    },
+    "loading": "A procurar…",
+    "slow": "O serviço estava a dormir e está a acordar. A primeira pesquisa pode demorar cerca de um minuto.",
+    "results": {
+      "count_one": "{{count}} pessoa encontrada",
+      "count_other": "{{count}} pessoas encontradas",
+      "showing": "A mostrar {{shown}} de {{total}}.",
+      "more": "Ver mais",
+      "none": "Não há ninguém com esses dados. Experimenta com menos dados ou com outra forma de escrever o apelido."
+    },
+    "person": {
+      "born": "Nascimento",
+      "died": "Óbito",
+      "unknown": "sem dados",
+      "noName": "Sem nome",
+      "ancestors": "Ver antepassados",
+      "profile": "Ver no WikiTree"
+    },
+    "ancestors": {
+      "title": "Antepassados de {{name}}",
+      "loading": "A carregar antepassados…",
+      "none": "O WikiTree não tem antepassados desta pessoa.",
+      "close": "Fechar",
+      "generation": {
+        "1": "Pais",
+        "2": "Avós",
+        "3": "Bisavós",
+        "4": "Trisavós"
+      }
+    },
+    "errors": {
+      "notConfigured": "A pesquisa não está configurada nesta versão do site.",
+      "forbidden": "A tua sessão não é válida. Termina a sessão e volta a entrar.",
+      "unreachable": "Não foi possível ligar ao serviço. Tenta de novo daqui a um minuto.",
+      "source": "O WikiTree não está a responder. Tenta mais tarde.",
+      "server": "O serviço falhou. Tenta mais tarde."
+    },
+    "note": "Os dados vêm do WikiTree e só incluem perfis públicos: as pessoas vivas não aparecem. O que procuras é enviado ao nosso serviço e ao WikiTree; não fica guardado."
+  },
   "privacy": {
     "title": "Política de privacidade",
     "updated": "Última atualização: 19 de dezembro de 2026",
@@ -2715,7 +2767,7 @@
       {
         "title": "Contas",
         "paragraphs": [
-          "Para usar os jogos e a página Crypto é preciso que um adulto inicie sessão. Dentro dos jogos, criar um jogador é opcional: serve apenas para guardar as pontuações de uma criança e mostrá-las nas classificações, e tem de ser feito pelo pai, mãe ou tutor.",
+          "Para usar os jogos e as páginas Crypto e Genealogia é preciso que um adulto inicie sessão. Dentro dos jogos, criar um jogador é opcional: serve apenas para guardar as pontuações de uma criança e mostrá-las nas classificações, e tem de ser feito pelo pai, mãe ou tutor.",
           "Quando um adulto inicia sessão, guardamos o seu email ou o identificador da conta do serviço que escolher (Google, Apple, Microsoft e outros). Esse serviço pode partilhar também o nome e a foto de perfil da conta do adulto; nunca os mostramos nem usamos.",
           "Da criança guardamos apenas uma alcunha formada por palavras fixas (um animal, uma palavra e um número, sem nada escrito à mão), a melhor pontuação em cada jogo com classificação e a data em que o adulto deu o consentimento. Não recolhemos o nome real, a idade, a foto, a localização nem dados de contacto da criança."
         ]
@@ -2742,7 +2794,7 @@
       {
         "title": "Serviços que usamos",
         "paragraphs": [
-          "O Supabase guarda as mensagens de contacto, as contas e as pontuações, e gere o início de sessão. O site está alojado no GitHub Pages, cujos servidores veem o teu endereço IP ao entregar as páginas. Se escolheres um serviço para iniciar sessão, nesse passo aplica-se a política de privacidade dele. A página Crypto carrega preços e notícias diretamente do CoinGecko e do cryptocurrency.cv, que também veem o teu endereço IP."
+          "O Supabase guarda as mensagens de contacto, as contas e as pontuações, e gere o início de sessão. O site está alojado no GitHub Pages, cujos servidores veem o teu endereço IP ao entregar as páginas. Se escolheres um serviço para iniciar sessão, nesse passo aplica-se a política de privacidade dele. A página Crypto carrega preços e notícias diretamente do CoinGecko e do cryptocurrency.cv, que também veem o teu endereço IP. A página Genealogia envia o que procuras (nome, apelido e local) ao nosso serviço de pesquisa, alojado no Render, e este ao WikiTree; nenhum dos dois o guarda em nosso nome e ambos veem o endereço IP de quem faz o pedido."
         ]
       },
       {
@@ -2771,7 +2823,7 @@
     "signedInAs": "Tens sessão iniciada como",
     "help": "Com esta conta podes usar os jogos e o Crypto. Os jogadores para as classificações criam-se na página de jogos.",
     "signOut": "Terminar sessão",
-    "signInIntro": "Inicia sessão para abrir os jogos e a página Crypto. É grátis e só guardamos o teu email ou o identificador do serviço que escolheres.",
+    "signInIntro": "Inicia sessão para abrir os jogos e as páginas Crypto e Genealogia. É grátis e só guardamos o teu email ou o identificador do serviço que escolheres.",
     "gateIntro": "Iniciar sessão é para adultos. Responde primeiro a esta pergunta:",
     "locked": "Requer iniciar sessão",
     "lockedNote": "A parte profissional (sobre mim, portfólio, CV, certificações e contacto) pode ver-se sem conta.",

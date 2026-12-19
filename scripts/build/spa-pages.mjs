@@ -9,10 +9,10 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 // Keep in step with the public routes in src/App.jsx and public/sitemap.xml.
-const ROUTES = ['portfolio', 'cv', 'certificaciones', 'contacto', 'games', 'crypto', 'privacidad'];
+const ROUTES = ['portfolio', 'cv', 'certificaciones', 'contacto', 'games', 'crypto', 'genealogia', 'privacidad'];
 // Routes that only show a "sign in" notice to visitors (and search engines): still
 // answered with 200, but marked noindex and left out of the sitemap.
-const NOINDEX = new Set(['crypto']);
+const NOINDEX = new Set(['crypto', 'genealogia']);
 const ORIGIN = 'https://luis-figueira.net';
 
 const dist = 'dist';

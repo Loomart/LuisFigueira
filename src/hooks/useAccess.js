@@ -2,7 +2,7 @@ import { useAuth } from '../context/useAuth';
 import { supabaseConfigured } from '../lib/supabase';
 
 /**
- * Whether the pages that need an account (/games, /crypto) can be shown:
+ * Whether the pages that need an account (/games, /crypto, /genealogia) can be shown:
  *   'open'    – signed in, or Supabase is not configured in this build (local dev
  *               without keys: nobody could sign in, so nothing is locked)
  *   'loading' – the session is still being read

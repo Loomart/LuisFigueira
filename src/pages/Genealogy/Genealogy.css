@@ -1,0 +1,122 @@
+/* ---------- Genealogy page ---------- */
+/* .page.gn-page beats the global `section` / `.page` centering rules */
+.page.gn-page {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  font-size: 1rem;
+  min-height: 0;
+  width: 100%;
+  gap: 1.25rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding-top: 2rem;
+}
+
+.gn-page h1 {
+  font-size: clamp(1.9rem, 4vw, 2.6rem);
+  line-height: 1.1;
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.gn-page h2 { font-size: 1.15rem; line-height: 1.3; }
+.gn-page h3 { font-size: 1.02rem; line-height: 1.3; }
+
+.gn-muted { color: var(--text-muted); }
+.gn-small { font-size: 0.82rem; font-weight: 400; }
+.gn-error { color: #dc2626; }
+[data-theme="dark"] .gn-error { color: #f87171; }
+.gn-status { padding: 0.25rem 0; }
+
+.gn-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  box-shadow: 0 8px 24px var(--shadow-color);
+  padding: 1.25rem;
+  min-width: 0;
+}
+
+.gn-form {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) auto;
+  gap: 0.9rem;
+  align-items: end;
+}
+.gn-form label { display: flex; flex-direction: column; gap: 0.3rem; font-size: 0.85rem; color: var(--text-muted); min-width: 0; }
+.gn-form input {
+  font: inherit;
+  font-size: 1rem;
+  color: var(--text-color);
+  background: var(--bg-color);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 0.6rem 0.75rem;
+  min-width: 0;
+}
+.gn-form input:focus-visible { outline: 2px solid var(--primary-color); outline-offset: 1px; }
+.gn-form-error { grid-column: 1 / -1; margin: 0; }
+
+.gn-btn {
+  font: inherit;
+  font-weight: 600;
+  color: #fff;
+  background: var(--primary-color);
+  border: 1px solid var(--primary-color);
+  border-radius: 10px;
+  padding: 0.6rem 1.1rem;
+  cursor: pointer;
+}
+[data-theme="dark"] .gn-btn { color: #0a0c14; }
+.gn-btn:disabled { opacity: 0.6; cursor: default; }
+.gn-btn-ghost,
+[data-theme="dark"] .gn-btn-ghost {
+  color: var(--primary-color);
+  background: transparent;
+  border-color: var(--border-color);
+  padding: 0.4rem 0.8rem;
+  font-size: 0.9rem;
+}
+.gn-btn:focus-visible { outline: 2px solid var(--accent-color); outline-offset: 2px; }
+.gn-more { align-self: center; margin-top: 1rem; }
+
+.gn-results { display: flex; flex-direction: column; gap: 0.9rem; }
+
+.gn-people {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 0.9rem;
+}
+.gn-person {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 0.9rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.gn-ancestors .gn-person { background: var(--bg-alt); }
+.gn-fact { margin: 0; font-size: 0.9rem; }
+.gn-fact-label { color: var(--text-muted); }
+.gn-fact-label::after { content: ':'; }
+.gn-person-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; margin-top: 0.4rem; }
+.gn-link { font-size: 0.9rem; color: var(--primary-color); }
+
+.gn-ancestors-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem; }
+.gn-generation + .gn-generation { margin-top: 1rem; }
+.gn-generation-title { color: var(--text-muted); font-weight: 600; margin-bottom: 0.5rem; }
+
+.gn-note { margin-top: 0.5rem; }
+
+@media (max-width: 760px) {
+  .gn-form { grid-template-columns: 1fr; }
+}

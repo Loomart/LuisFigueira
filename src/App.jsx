@@ -11,6 +11,7 @@ import Contact from './pages/Contact';
 import Admin from './pages/Admin';
 import Games from './pages/Games';
 import Crypto from './pages/Crypto';
+import Genealogy from './pages/Genealogy';
 import Privacy from './pages/Privacy';
 import NotFound from './pages/NotFound';
 import { useAuth } from './context/useAuth';
@@ -51,6 +52,7 @@ function App() {
           <Route path="/panel-privado-8743" element={<ProtectedRoute><Admin /></ProtectedRoute>} />
           <Route path="/games" element={<RequireAccount area="games" emoji="🎮"><Games /></RequireAccount>} />
           <Route path="/crypto" element={<RequireAccount area="crypto" emoji="📈"><Crypto /></RequireAccount>} />
+          <Route path="/genealogia" element={<RequireAccount area="genealogy" emoji="🌳"><Genealogy /></RequireAccount>} />
           <Route path="/privacidad" element={<Privacy />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
