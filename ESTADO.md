@@ -161,3 +161,4 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 - 2026-12-19: estadísticas de visitas con GoatCounter (`VITE_GOATCOUNTER_CODE`, en `deploy.yml`); sección nueva en la política de privacidad y «GoatCounter» en el CV.
 - 2026-12-19: Laberintos: ninguna estrella detrás de la meta (niveles regenerados, mismos ids).
 - 2026-12-19: opción para desactivar la voz de ayuda, dentro y fuera de los juegos.
+- 2026-12-19: voz: una frase del navegador que no llegaba a empezar (iOS espera un toque) se quedaba en cola y hablaba con el siguiente toque aunque el juego estuviera cerrado; ahora se descarta al saltar el tope y al cerrar el juego (`src/lib/voice/player.js`).
