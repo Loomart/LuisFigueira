@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
 import GameSettingsGate from '../../components/GameSettingsGate';
 import './Numbers.css';
+import { useResumeState } from '../../lib/gameResume';
 
 // Pensado para niños de 3-5 años que aún no leen: todo es visual y se
 // refuerza con voz (Web Speech API). El texto solo sirve para accesibilidad.
@@ -36,13 +37,13 @@ const newQuestion = (prev, { options, maxNumber }) => {
 const Numbers = ({ settings }) => {
   const { t } = useTranslation();
   const ROUNDS = settings.rounds;
-  const [q, setQ] = useState(() => newQuestion(-1, settings));
-  const [round, setRound] = useState(1);
+  const [q, setQ] = useResumeState('numbers', 'q', () => newQuestion(-1, settings));
+  const [round, setRound] = useResumeState('numbers', 'round', 1);
   const [counted, setCounted] = useState(0);
   const [solved, setSolved] = useState(false);
   const [wrongs, setWrongs] = useState([]);
   const [shake, setShake] = useState(null);
-  const [finished, setFinished] = useState(false);
+  const [finished, setFinished] = useResumeState('numbers', 'finished', false);
   const timer = useRef(null);
 
   const speak = useSpeech();

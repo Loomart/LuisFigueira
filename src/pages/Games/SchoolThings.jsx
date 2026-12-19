@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
 import GameSettingsGate from '../../components/GameSettingsGate';
 import './SchoolThings.css';
+import { useResumeState } from '../../lib/gameResume';
 
 // Para niños de 2-5 años que aún no leen: la voz pide una cosa del cole
 // ("¡Busca el lápiz!"), un bocadillo muestra el nombre, y el niño toca el dibujo.
@@ -50,13 +51,13 @@ const SchoolThings = ({ settings }) => {
   const { rounds: ROUNDS, options: OPTIONS } = settings;
   const pool = ITEMS.slice(0, Math.max(settings.itemCount, OPTIONS));
   const speak = useSpeech();
-  const [q, setQ] = useState(() => newQuestion(pool, [], OPTIONS));
+  const [q, setQ] = useResumeState('schoolThings', 'q', () => newQuestion(pool, [], OPTIONS));
   const used = useRef([q.target.id]);
-  const [round, setRound] = useState(1);
+  const [round, setRound] = useResumeState('schoolThings', 'round', 1);
   const [solved, setSolved] = useState(false);
   const [wrongs, setWrongs] = useState([]);
   const [shake, setShake] = useState(null);
-  const [finished, setFinished] = useState(false);
+  const [finished, setFinished] = useResumeState('schoolThings', 'finished', false);
   const timer = useRef(null);
   const shakeTimer = useRef(null);
   // Identifica el avance pendiente, para que un fin de frase tardío no avance dos veces.

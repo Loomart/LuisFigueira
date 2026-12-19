@@ -10,6 +10,7 @@ import {
   mergeKnown, knownCount, hasMedal, cleanTables, cleanProgress,
 } from '../../games/timesTables/engine';
 import './TimesTables.css';
+import { useResumeState } from '../../lib/gameResume';
 
 // Tablas de multiplicar para peques. Un grown-up elige las tablas (del 1 al 5, del 1 al 10 o
 // sueltas) y si se ven bolitas para contar. Tres modos: ver la tabla (toca cada cuenta y la oye),
@@ -163,20 +164,22 @@ const Learn = ({ tables, maxFactor, dots, onBack }) => {
 
 /* ------------------------------------------------------------------ practicar */
 
-const Practice = ({ mode, tables, settings, dots, onFinish, onBack }) => {
+const Practice = ({ gameKey, mode, tables, settings, dots, onFinish, onBack }) => {
   const { t } = useTranslation();
   const speak = useSpeech();
   const lines = useLines();
-  const [rounds] = useState(() => makeRounds(tables, settings.maxFactor, settings.rounds));
-  const [index, setIndex] = useState(0);
+  // La partida a medias se recuerda (por `game`, la clave de partida) para seguir donde se dejó.
+  const [rounds] = useResumeState('timesTables', 'rounds', () => makeRounds(tables, settings.maxFactor, settings.rounds), gameKey);
+  const [index, setIndex] = useResumeState('timesTables', 'index', 0, gameKey);
   const q = rounds[index];
-  const [options, setOptions] = useState(() => makeOptions(q, settings.options));
+  const [options, setOptions] = useResumeState('timesTables', 'options', () => makeOptions(q, settings.options), `${gameKey}.${index}`);
   const [wrongs, setWrongs] = useState([]);
   const [typed, setTyped] = useState('');
   const [solved, setSolved] = useState(null); // 'right' | 'shown'
   const [shake, setShake] = useState(false);
   const [caption, setCaption] = useState('');
-  const results = useRef([]);
+  const [savedResults, setSavedResults] = useResumeState('timesTables', 'results', [], gameKey);
+  const results = useRef(savedResults);
   const timer = useRef(null);
   const shakeTimer = useRef(null);
   const pending = useRef(0); // identifica el avance pendiente (un fin de frase tardío no avanza dos veces)
@@ -205,6 +208,7 @@ const Practice = ({ mode, tables, settings, dots, onFinish, onBack }) => {
   // Dice la frase y pasa a la siguiente al terminarla (con tope por si el navegador nunca avisa).
   const finishQuestion = (kind, line, first) => {
     results.current.push({ table: q.table, factor: q.factor, first });
+    setSavedResults(results.current.slice());
     setSolved(kind);
     setCaption(`${q.table} × ${q.factor} = ${q.answer}`);
     const id = ++pending.current;
@@ -451,8 +455,8 @@ const TimesTables = ({ settings }) => {
   const { consent } = useConsent() || { consent: { preferences: false } };
   const canPersist = !!consent?.preferences;
   const [prefs, setPrefs] = useState(() => loadPrefs(canPersist));
-  const [screen, setScreen] = useState({ name: 'menu' });
-  const [game, setGame] = useState(0); // clave para empezar una partida nueva
+  const [screen, setScreen] = useResumeState('timesTables', 'screen', { name: 'menu' });
+  const [game, setGame] = useResumeState('timesTables', 'game', 0); // clave para empezar una partida nueva
 
   useEffect(() => { setPrefs(loadPrefs(canPersist)); }, [canPersist]);
 
@@ -482,6 +486,7 @@ const TimesTables = ({ settings }) => {
     return (
       <Practice
         key={game}
+        gameKey={game}
         mode={screen.name}
         tables={prefs.tables}
         settings={settings}

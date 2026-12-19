@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
 import GameSettingsGate from '../../components/GameSettingsGate';
 import './Chores.css';
+import { useResumeState } from '../../lib/gameResume';
 
 // Para niños de 3-5 años que aún no leen: la voz dice la tarea y el niño
 // elige la imagen correcta (sin texto que leer).
@@ -47,13 +48,13 @@ const Chores = ({ settings }) => {
   const { t } = useTranslation();
   const ROUNDS = settings.rounds;
   const speak = useSpeech();
-  const [q, setQ] = useState(() => newQuestion([], settings.options));
+  const [q, setQ] = useResumeState('chores', 'q', () => newQuestion([], settings.options));
   const used = useRef([q.chore.id]);
-  const [round, setRound] = useState(1);
+  const [round, setRound] = useResumeState('chores', 'round', 1);
   const [solved, setSolved] = useState(false);
   const [wrongs, setWrongs] = useState([]);
   const [shake, setShake] = useState(null);
-  const [finished, setFinished] = useState(false);
+  const [finished, setFinished] = useResumeState('chores', 'finished', false);
   const timer = useRef(null);
 
   const name = (id) => t(`games.chores.names.${id}`);

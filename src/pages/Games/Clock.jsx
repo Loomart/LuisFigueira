@@ -8,6 +8,7 @@ import {
   LEVELS, MODES, levelById, randomTime, optionsFor, sameTime, timeId, sayTime, toTotal, fromTotal,
 } from '../../games/clock/time';
 import './Clock.css';
+import { useResumeState } from '../../lib/gameResume';
 
 // "¿Qué hora es?": aprender a leer el reloj de agujas y relacionarlo con el digital.
 // Tres modos (leer el reloj, poner las agujas, buscar el reloj de una hora digital) y
@@ -50,12 +51,12 @@ const Clock = ({ settings }) => {
   const showMinutes = settings.minuteLabels > 0;
   const hintsOn = settings.hints > 0;
 
-  const [screen, setScreen] = useState('menu'); // 'menu' | 'play' | 'done'
-  const [levelId, setLevelId] = useState(LEVELS[0].id);
-  const [mode, setMode] = useState('read');
+  const [screen, setScreen] = useResumeState('clock', 'screen', 'menu'); // 'menu' | 'play' | 'done'
+  const [levelId, setLevelId] = useResumeState('clock', 'levelId', LEVELS[0].id);
+  const [mode, setMode] = useResumeState('clock', 'mode', 'read');
   const level = levelById(levelId);
-  const [q, setQ] = useState(null);
-  const [round, setRound] = useState(1);
+  const [q, setQ] = useResumeState('clock', 'q', null);
+  const [round, setRound] = useResumeState('clock', 'round', 1);
   const [solved, setSolved] = useState(false);
   const [wrongs, setWrongs] = useState([]);
   const [shake, setShake] = useState(null);
@@ -89,7 +90,7 @@ const Clock = ({ settings }) => {
     setWrongs([]);
     setMisses(0);
     setHands(START);
-  }, [settings.options]);
+  }, [settings.options, setQ]);
 
   const start = (m, lvl = level) => {
     clearTimeout(timer.current);
