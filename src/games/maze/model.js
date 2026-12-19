@@ -204,7 +204,8 @@ export const bestTour = (links, start, goal, items) => {
   return best;
 };
 
-// Estrellas: en callejones sin salida fuera del camino bueno (a 2 pasos o más de él) y separadas entre sí.
+// Estrellas: en callejones sin salida fuera del camino bueno (a 2 pasos o más de él), nunca detrás de la
+// meta, y separadas entre sí.
 // La semilla decide cuáles; el generador elige luego el laberinto cuya dificultad encaja con el nivel.
 const placeItems = (grid, links, rand, count) => {
   if (!count) return [];
@@ -215,7 +216,15 @@ const placeItems = (grid, links, rand, count) => {
   for (let h = 0; h < q.length; h++) {
     for (const j of links[q[h]]) if (off[j] < 0) { off[j] = off[q[h]] + 1; q.push(j); }
   }
-  const leaves = links.map((l, i) => i).filter((i) => links[i].length === 1 && off[i] >= 2);
+  // Nunca detrás de la meta: para llegar a una estrella no se puede tener que cruzar la meta.
+  const beyond = new Set();
+  const fromStart = distances(links, grid.start);
+  const stack = [grid.goal];
+  while (stack.length) {
+    const c = stack.pop();
+    for (const j of links[c]) if (fromStart[j] > fromStart[c] && !beyond.has(j)) { beyond.add(j); stack.push(j); }
+  }
+  const leaves = links.map((l, i) => i).filter((i) => links[i].length === 1 && off[i] >= 2 && !beyond.has(i));
   const ranked = leaves.map((i) => ({ i, w: rand() })).sort((a, b) => a.w - b.w).map((o) => o.i);
   const picked = [];
   for (const i of ranked) {
