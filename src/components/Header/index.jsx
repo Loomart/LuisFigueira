@@ -5,6 +5,7 @@ import './Header.css';
 import LanguageSelector from '../LanguageSelector';
 import ThemeToggle from '../ThemeToggle';
 import SnowToggle from '../Christmas/SnowToggle';
+import ShareButton from '../ShareButton';
 import MusicControl from '../MusicControl';
 import AccountButton from '../Account/AccountButton';
 import InstallMenuItem from '../InstallApp/InstallMenuItem';
@@ -95,6 +96,7 @@ const Header = () => {
                   <InstallMenuItem onOpen={handleClose} />
                 </ul>
               </li>
+              <ShareButton variant="menu" onDone={handleClose} />
               <SnowToggle variant="menu" />
               <li className="nav-account-item"><AccountButton variant="menu" onOpen={handleClose} /></li>
             </ul>
@@ -105,6 +107,7 @@ const Header = () => {
         <div className="header-actions">
           <MusicControl />
           <SnowToggle />
+          <ShareButton />
           <ThemeToggle />
           <LanguageSelector />
           <AccountButton />
