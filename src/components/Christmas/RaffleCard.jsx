@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { CHRISTMAS, isDrawDay } from '../../config/christmas';
+import { CHRISTMAS, clueDayIndex, isDrawDay } from '../../config/christmas';
 import usePlayer from '../../hooks/usePlayer';
 import { fetchMyRaffle } from '../../lib/raffle';
 import GiftBox from './GiftBox';
@@ -14,6 +14,10 @@ export default function RaffleCard({ onClose }) {
   const { t } = useTranslation();
   const ctaRef = useRef(null);
   const { status } = usePlayer();
+  const clues = t('christmas.raffle.clues', { returnObjects: true });
+  const clueList = Array.isArray(clues) ? clues.slice(0, clueDayIndex() + 1) : [];
+  const todayClue = clueList[clueList.length - 1];
+  const earlier = clueList.slice(0, -1).reverse();
   const [raffle, setRaffle] = useState(null); // null = aún sin datos
   const [failed, setFailed] = useState(false);
 
@@ -75,6 +79,18 @@ export default function RaffleCard({ onClose }) {
         <p className="xmas-raffle-kicker">{t('christmas.raffle.caught')}</p>
         <h2 id="xmas-raffle-title">{t('christmas.raffle.title')}</h2>
         <p className="xmas-raffle-text">{t('christmas.raffle.text')}</p>
+        {todayClue && (
+          <div className="xmas-raffle-clue">
+            <span className="xmas-raffle-clue-title">{t('christmas.raffle.clueTitle')}</span>
+            <span>{todayClue}</span>
+            {earlier.length > 0 && (
+              <details className="xmas-raffle-earlier">
+                <summary>{t('christmas.raffle.earlierClues')}</summary>
+                <ul>{earlier.map((c) => <li key={c}>{c}</li>)}</ul>
+              </details>
+            )}
+          </div>
+        )}
         <div className="xmas-raffle-clue">
           <span className="xmas-raffle-clue-title">{t('christmas.raffle.ticketTitle')}</span>
           {raffle?.ticket && <span className="xmas-raffle-ticket" aria-label={raffle.ticket.split('').join(' ')}>{raffle.ticket}</span>}

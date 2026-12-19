@@ -200,6 +200,11 @@
   color: #ffe08a;
 }
 
+.xmas-raffle-earlier { font-style: normal; font-size: 0.9em; margin-top: 6px; }
+.xmas-raffle-earlier summary { cursor: pointer; color: #ffe08a; }
+.xmas-raffle-earlier ul { margin: 6px 0 0; padding-left: 18px; max-height: 120px; overflow-y: auto; }
+.xmas-raffle-earlier li { margin-bottom: 4px; }
+
 .xmas-raffle-ticket {
   font-style: normal;
   font-weight: 800;
