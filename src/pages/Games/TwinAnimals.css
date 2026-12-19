@@ -46,7 +46,7 @@
   touch-action: none; overscroll-behavior: contain;
 }
 .ta-board * { touch-action: none; -webkit-user-drag: none; }
-.modal-dialog:fullscreen .ta-board { height: calc(100dvh - 6rem); }
+.modal-dialog--full .ta-board { height: calc(100dvh - 6rem); }
 .ta-row { flex: 1; display: flex; gap: 0.4rem; min-height: 0; }
 .ta-mid { display: flex; align-items: center; justify-content: center; gap: 0.5rem; }
 .ta-score { display: flex; flex-wrap: wrap; gap: 0.35rem; justify-content: center; }

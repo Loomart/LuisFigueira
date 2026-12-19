@@ -94,8 +94,8 @@
   background: var(--bg-alt);
 }
 
-/* Dialog in full screen: fills the screen, the body takes the rest. */
-.modal-dialog:fullscreen {
+/* Page in full screen: the dialog fills it, the body takes the rest. */
+.modal-dialog--full {
   max-width: none;
   max-height: none;
   width: 100%;
@@ -104,7 +104,9 @@
   border: none;
 }
 
-.modal-dialog:fullscreen .modal-body {
+.modal-dialog--full .modal-body {
   flex: 1;
   min-height: 0;
 }
+
+.modal-backdrop:has(.modal-dialog--full) { padding: 0; }
