@@ -465,6 +465,10 @@
       "clock": {
         "title": "What time is it?",
         "description": "Analog and digital clocks: read the time, move the hands and match clocks."
+      },
+      "twinAnimals": {
+        "title": "Twin Animals",
+        "description": "2 to 4 players on one tablet: any two cards share one animal. Find it first!"
       }
     },
     "ticTacToe": {
@@ -2022,6 +2026,86 @@
       "hourPlus": "Short hand forward",
       "minuteMinus": "Long hand back",
       "minutePlus": "Long hand forward"
+    },
+    "twinAnimals": {
+      "chooseGame": "Choose a game",
+      "kids": "How many players?",
+      "players_one": "{{count}} player",
+      "players_other": "{{count}} players",
+      "play": "Let's play!",
+      "playAgain": "Play again",
+      "changeGame": "Change game",
+      "go": "Go!",
+      "tie": "It's a tie! Duel!",
+      "duel": "Duel",
+      "watchDuel": "Watch the duel!",
+      "wins": "{{Player}} wins!",
+      "yourCard": "Your card",
+      "centerCard": "Middle card",
+      "flipped": "Card face down",
+      "cardOf": "{{Player}}'s card",
+      "zoneOf": "{{Player}}'s area",
+      "colors": {
+        "red": "red",
+        "blue": "blue",
+        "green": "green",
+        "yellow": "yellow"
+      },
+      "modes": {
+        "flip": {
+          "title": "Flip them all",
+          "rule": "Find the animal that is on one of your cards and on the middle card. Tap it and that card turns over! The first to turn over all their cards wins."
+        },
+        "handOut": {
+          "title": "Drop your cards",
+          "rule": "Find the animal that is on one of your cards and on the middle card. Tap it and that card goes to the middle! The first to run out of cards wins."
+        },
+        "collect": {
+          "title": "Card catcher",
+          "rule": "Find the animal that is on your card and on the middle card. Tap it and you take the middle card! Whoever has the most cards at the end wins."
+        },
+        "race": {
+          "title": "Race to the middle",
+          "rule": "All the cards are dealt. Find the animal that is on your card and on the middle card. Tap it and your card goes to the middle! The first to run out of cards wins."
+        },
+        "gift": {
+          "title": "This one's for you!",
+          "rule": "Find the animal that is on the middle card and on another player's card. Tap it and you give it to them! Whoever has the fewest cards at the end wins."
+        }
+      },
+      "animals": {
+        "dog": "dog",
+        "cat": "cat",
+        "rabbit": "rabbit",
+        "fox": "fox",
+        "bear": "bear",
+        "panda": "panda",
+        "koala": "koala",
+        "tiger": "tiger",
+        "lion": "lion",
+        "cow": "cow",
+        "pig": "pig",
+        "frog": "frog",
+        "monkey": "monkey",
+        "hen": "hen",
+        "penguin": "penguin",
+        "duck": "duck",
+        "owl": "owl",
+        "horse": "horse",
+        "bee": "bee",
+        "ladybug": "ladybird",
+        "butterfly": "butterfly",
+        "turtle": "turtle",
+        "snake": "snake",
+        "octopus": "octopus",
+        "crab": "crab",
+        "fish": "fish",
+        "dolphin": "dolphin",
+        "whale": "whale",
+        "elephant": "elephant",
+        "giraffe": "giraffe",
+        "zebra": "zebra"
+      }
     }
   },
   "projects": {
@@ -2256,6 +2340,10 @@
         },
         "maze": {
           "hints": "Hints: 💡 button that shows a few steps of the way"
+        },
+        "twinAnimals": {
+          "handSize": "Cards per player in \"Flip them all\" and \"Drop your cards\"",
+          "penaltyMs": "Pause after tapping the wrong animal"
         }
       },
       "pick": "Pick a game",

@@ -29,6 +29,7 @@ Las frases con muchas combinaciones se graban por trozos y la web las encadena:
 | schoolThings | 37 | 37 | 37 | 37 |
 | connectPaths | 76 | 76 | 76 | 76 |
 | oddOneOut | 152 | 152 | 152 | 152 |
+| twinAnimals | 42 | 42 | 42 | 42 |
 | positions | 313 | 313 | 313 | 313 |
 | sameDifferent | 101 | 101 | 101 | 101 |
 | spotTheDifference | 12 | 12 | 12 | 12 |
@@ -40,7 +41,7 @@ Las frases con muchas combinaciones se graban por trozos y la web las encadena:
 | screwJam | 2 | 2 | 2 | 2 |
 | sudoku | 2 | 2 | 2 | 2 |
 | maze | 19 | 19 | 19 | 19 |
-| **Total sin repetir** | **1777** | **1796** | **1789** | **1802** |
+| **Total sin repetir** | **1819** | **1838** | **1831** | **1844** |
 
 Cada idioma se graba con dos voces (femenina y masculina).
 
@@ -740,6 +741,53 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - La sandía es una fruta. ¡Inténtalo otra vez!
 - La vaca es un animal. ¡Inténtalo otra vez!
 - La zapatilla es ropa. ¡Inténtalo otra vez!
+
+</details>
+
+<details><summary>twinAnimals (42)</summary>
+
+- ¡Empate! ¡Duelo!
+- ¡Gana el amarillo!
+- ¡Gana el azul!
+- ¡Gana el rojo!
+- ¡Gana el verde!
+- ¡Ya!
+- Abeja
+- Ballena
+- Búho
+- Busca el animal que está en la carta del centro y en la de otro jugador. ¡Tócalo y se la regalas! Gana quien tenga menos cartas al final.
+- Busca el animal que está en tu carta y en la del centro. ¡Tócalo y te llevas la carta del centro! Gana quien tenga más cartas al final.
+- Busca el animal que está en una de tus cartas y en la del centro. ¡Tócalo y esa carta se da la vuelta! Gana quien dé la vuelta a todas primero.
+- Busca el animal que está en una de tus cartas y en la del centro. ¡Tócalo y esa carta va al centro! Gana quien se quede sin cartas primero.
+- Caballo
+- Cangrejo
+- Cebra
+- Cerdo
+- Conejo
+- Delfín
+- Elefante
+- Gallina
+- Gato
+- Jirafa
+- Koala
+- León
+- Mariposa
+- Mariquita
+- Mono
+- Oso
+- Panda
+- Pato
+- Perro
+- Pez
+- Pingüino
+- Pulpo
+- Rana
+- Serpiente
+- Tigre
+- Todas las cartas están repartidas. Busca el animal que está en tu carta y en la del centro. ¡Tócalo y tu carta va al centro! Gana quien se quede sin cartas primero.
+- Tortuga
+- Vaca
+- Zorro
 
 </details>
 
@@ -2795,6 +2843,53 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - Yes! The watermelon is not a vehicle.
 - Yes! The watermelon is not an animal.
 - Yes! The watermelon is not something to wear.
+
+</details>
+
+<details><summary>twinAnimals (42)</summary>
+
+- All the cards are dealt. Find the animal that is on your card and on the middle card. Tap it and your card goes to the middle! The first to run out of cards wins.
+- Bear
+- Bee
+- Blue wins!
+- Butterfly
+- Cat
+- Cow
+- Crab
+- Dog
+- Dolphin
+- Duck
+- Elephant
+- Find the animal that is on one of your cards and on the middle card. Tap it and that card goes to the middle! The first to run out of cards wins.
+- Find the animal that is on one of your cards and on the middle card. Tap it and that card turns over! The first to turn over all their cards wins.
+- Find the animal that is on the middle card and on another player's card. Tap it and you give it to them! Whoever has the fewest cards at the end wins.
+- Find the animal that is on your card and on the middle card. Tap it and you take the middle card! Whoever has the most cards at the end wins.
+- Fish
+- Fox
+- Frog
+- Giraffe
+- Go!
+- Green wins!
+- Hen
+- Horse
+- It's a tie! Duel!
+- Koala
+- Ladybird
+- Lion
+- Monkey
+- Octopus
+- Owl
+- Panda
+- Penguin
+- Pig
+- Rabbit
+- Red wins!
+- Snake
+- Tiger
+- Turtle
+- Whale
+- Yellow wins!
+- Zebra
 
 </details>
 
@@ -4870,6 +4965,53 @@ Cada idioma se graba con dos voces (femenina y masculina).
 
 </details>
 
+<details><summary>twinAnimals (42)</summary>
+
+- Abelha
+- Baleia
+- Borboleta
+- Cão
+- Caranguejo
+- Cavalo
+- Coala
+- Cobra
+- Coelho
+- Elefante
+- Empate! Duelo!
+- Galinha
+- Ganha o amarelo!
+- Ganha o azul!
+- Ganha o verde!
+- Ganha o vermelho!
+- Gato
+- Girafa
+- Golfinho
+- Já!
+- Joaninha
+- Leão
+- Macaco
+- Mocho
+- Panda
+- Pato
+- Peixe
+- Pinguim
+- Polvo
+- Porco
+- Procura o animal que está na carta do meio e na de outro jogador. Toca nele e ofereces-lha! Ganha quem tiver menos cartas no fim.
+- Procura o animal que está na tua carta e na do meio. Toca nele e levas a carta do meio! Ganha quem tiver mais cartas no fim.
+- Procura o animal que está numa das tuas cartas e na do meio. Toca nele e essa carta vai para o meio! Ganha quem ficar sem cartas primeiro.
+- Procura o animal que está numa das tuas cartas e na do meio. Toca nele e essa carta vira-se! Ganha quem virar todas primeiro.
+- Rã
+- Raposa
+- Tartaruga
+- Tigre
+- Todas as cartas estão distribuídas. Procura o animal que está na tua carta e na do meio. Toca nele e a tua carta vai para o meio! Ganha quem ficar sem cartas primeiro.
+- Urso
+- Vaca
+- Zebra
+
+</details>
+
 <details><summary>positions (313)</summary>
 
 - Aqui, a bola está à direita da cadeira. Tenta outra vez!
@@ -6929,6 +7071,53 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - Oui ! Le vélo, ce n'est pas un fruit.
 - Oui ! Le vélo, ce n'est pas un jouet.
 - Oui ! Le vélo, ce n'est pas un vêtement.
+
+</details>
+
+<details><summary>twinAnimals (42)</summary>
+
+- Abeille
+- Baleine
+- Canard
+- Chat
+- Cherche l'animal qui est sur la carte du milieu et sur celle d'un autre joueur. Touche-le et tu la lui donnes ! Celui qui a le moins de cartes à la fin gagne.
+- Cherche l'animal qui est sur ta carte et sur celle du milieu. Touche-le et tu prends la carte du milieu ! Celui qui a le plus de cartes à la fin gagne.
+- Cherche l'animal qui est sur une de tes cartes et sur celle du milieu. Touche-le et cette carte se retourne ! Le premier à toutes les retourner gagne.
+- Cherche l'animal qui est sur une de tes cartes et sur celle du milieu. Touche-le et cette carte va au milieu ! Le premier qui n'a plus de cartes gagne.
+- Cheval
+- Chien
+- Coccinelle
+- Cochon
+- Crabe
+- Dauphin
+- Égalité ! Duel !
+- Éléphant
+- Girafe
+- Grenouille
+- Hibou
+- Koala
+- Lapin
+- Le bleu gagne !
+- Le jaune gagne !
+- Le rouge gagne !
+- Le vert gagne !
+- Lion
+- Ours
+- Panda
+- Papillon
+- Partez !
+- Pieuvre
+- Pingouin
+- Poisson
+- Poule
+- Renard
+- Serpent
+- Singe
+- Tigre
+- Tortue
+- Toutes les cartes sont distribuées. Cherche l'animal qui est sur ta carte et sur celle du milieu. Touche-le et ta carte va au milieu ! Le premier qui n'a plus de cartes gagne.
+- Vache
+- Zèbre
 
 </details>
 

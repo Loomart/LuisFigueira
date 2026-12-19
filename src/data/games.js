@@ -201,6 +201,14 @@ export const games = [
     component: lazy(() => import('../pages/Games/SameDifferent')),
   },
   {
+    id: 'twinAnimals',
+    emoji: '🐾',
+    category: 'discover',
+    audience: ['kid'],
+    cover: { colors: ['#fef08a', '#4ade80'], main: '🦁', extras: ['🐸', '🦁', '🐙'] },
+    component: lazy(() => import('../pages/Games/TwinAnimals')),
+  },
+  {
     id: 'spotTheDifference',
     emoji: '🔍',
     category: 'discover',

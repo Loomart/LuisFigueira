@@ -465,6 +465,10 @@
       "clock": {
         "title": "Quelle heure est-il ?",
         "description": "Horloges à aiguilles et numériques : lis l'heure, bouge les aiguilles et associe les horloges."
+      },
+      "twinAnimals": {
+        "title": "Animaux jumeaux",
+        "description": "De 2 à 4 sur la même tablette : deux cartes ont toujours un animal en commun. Trouve-le le premier !"
       }
     },
     "ticTacToe": {
@@ -2037,6 +2041,86 @@
       "hourPlus": "Petite aiguille en avant",
       "minuteMinus": "Grande aiguille en arrière",
       "minutePlus": "Grande aiguille en avant"
+    },
+    "twinAnimals": {
+      "chooseGame": "Choisis un jeu",
+      "kids": "Combien de joueurs ?",
+      "players_one": "{{count}} joueur",
+      "players_other": "{{count}} joueurs",
+      "play": "On joue !",
+      "playAgain": "Rejouer",
+      "changeGame": "Changer de jeu",
+      "go": "Partez !",
+      "tie": "Égalité ! Duel !",
+      "duel": "Duel",
+      "watchDuel": "Regarde le duel !",
+      "wins": "Le {{player}} gagne !",
+      "yourCard": "Ta carte",
+      "centerCard": "Carte du milieu",
+      "flipped": "Carte retournée",
+      "cardOf": "Carte du {{player}}",
+      "zoneOf": "Zone du {{player}}",
+      "colors": {
+        "red": "rouge",
+        "blue": "bleu",
+        "green": "vert",
+        "yellow": "jaune"
+      },
+      "modes": {
+        "flip": {
+          "title": "Retourne-les",
+          "rule": "Cherche l'animal qui est sur une de tes cartes et sur celle du milieu. Touche-le et cette carte se retourne ! Le premier à toutes les retourner gagne."
+        },
+        "handOut": {
+          "title": "Pose tes cartes",
+          "rule": "Cherche l'animal qui est sur une de tes cartes et sur celle du milieu. Touche-le et cette carte va au milieu ! Le premier qui n'a plus de cartes gagne."
+        },
+        "collect": {
+          "title": "Attrape-cartes",
+          "rule": "Cherche l'animal qui est sur ta carte et sur celle du milieu. Touche-le et tu prends la carte du milieu ! Celui qui a le plus de cartes à la fin gagne."
+        },
+        "race": {
+          "title": "Course au milieu",
+          "rule": "Toutes les cartes sont distribuées. Cherche l'animal qui est sur ta carte et sur celle du milieu. Touche-le et ta carte va au milieu ! Le premier qui n'a plus de cartes gagne."
+        },
+        "gift": {
+          "title": "C'est pour toi !",
+          "rule": "Cherche l'animal qui est sur la carte du milieu et sur celle d'un autre joueur. Touche-le et tu la lui donnes ! Celui qui a le moins de cartes à la fin gagne."
+        }
+      },
+      "animals": {
+        "dog": "chien",
+        "cat": "chat",
+        "rabbit": "lapin",
+        "fox": "renard",
+        "bear": "ours",
+        "panda": "panda",
+        "koala": "koala",
+        "tiger": "tigre",
+        "lion": "lion",
+        "cow": "vache",
+        "pig": "cochon",
+        "frog": "grenouille",
+        "monkey": "singe",
+        "hen": "poule",
+        "penguin": "pingouin",
+        "duck": "canard",
+        "owl": "hibou",
+        "horse": "cheval",
+        "bee": "abeille",
+        "ladybug": "coccinelle",
+        "butterfly": "papillon",
+        "turtle": "tortue",
+        "snake": "serpent",
+        "octopus": "pieuvre",
+        "crab": "crabe",
+        "fish": "poisson",
+        "dolphin": "dauphin",
+        "whale": "baleine",
+        "elephant": "éléphant",
+        "giraffe": "girafe",
+        "zebra": "zèbre"
+      }
     }
   },
   "projects": {
@@ -2271,6 +2355,10 @@
         },
         "maze": {
           "hints": "Indices : bouton 💡 qui montre quelques pas du chemin"
+        },
+        "twinAnimals": {
+          "handSize": "Cartes par joueur dans « Retourne-les » et « Pose tes cartes »",
+          "penaltyMs": "Pause après avoir touché le mauvais animal"
         }
       },
       "pick": "Choisissez un jeu",

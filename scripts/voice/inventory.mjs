@@ -26,6 +26,8 @@ import { ITEMS, PLACES } from '../../src/data/positions.js';
 import { CATEGORIES as WHAT_IS_IT } from '../../src/data/whatIsIt.js';
 import { THEMES as MAZE_THEMES } from '../../src/games/maze/themes.js';
 import { LEVELS as CLOCK_LEVELS, timesOf, sayTime } from '../../src/games/clock/time.js';
+import { ANIMALS as TWIN_ANIMALS } from '../../src/games/twinAnimals/deck.js';
+import { COLORS as TWIN_COLORS, MODES as TWIN_MODES } from '../../src/games/twinAnimals/engine.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const OUT_JSON = path.join(ROOT, 'scripts/voice/phrases.json');
@@ -178,6 +180,17 @@ const GAMES = {
         say(t('games.oddOneOut.correct', { item, group: t(`games.oddOneOut.groups.${other.id}`) }));
       });
     }));
+  },
+  twinAnimals: (t, say) => {
+    // Como en TwinAnimals.jsx: el nombre del animal encontrado, ¡Ya!, empate, quién gana y las reglas.
+    TWIN_ANIMALS.forEach(({ id }) => say(capitalize(t(`games.twinAnimals.animals.${id}`))));
+    say(t('games.twinAnimals.go'));
+    say(t('games.twinAnimals.tie'));
+    TWIN_COLORS.forEach((c) => {
+      const player = t(`games.twinAnimals.colors.${c}`);
+      say(t('games.twinAnimals.wins', { player, Player: capitalize(player) }));
+    });
+    TWIN_MODES.forEach(({ id }) => say(t(`games.twinAnimals.modes.${id}.rule`)));
   },
   positions: (t, say) => {
     say(t('games.positions.wellDone'));

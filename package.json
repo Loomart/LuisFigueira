@@ -12,6 +12,7 @@
     "verify:screw-jam": "node scripts/screwJam/verify.mjs",
     "verify:sudoku": "node scripts/sudoku/verify.mjs",
     "verify:maze": "node scripts/maze/verify.mjs",
+    "verify:twin-animals": "node scripts/twinAnimals/verify.mjs",
     "voice:inventory": "node scripts/voice/inventory.mjs",
     "voice:check": "node scripts/voice/inventory.mjs --check",
     "voice:missing": "node scripts/voice/missing.mjs"

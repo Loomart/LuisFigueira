@@ -465,6 +465,10 @@
       "clock": {
         "title": "¿Qué hora es?",
         "description": "Relojes de agujas y digitales: lee la hora, mueve las agujas y empareja relojes."
+      },
+      "twinAnimals": {
+        "title": "Animales gemelos",
+        "description": "De 2 a 4 en la misma tableta: cada dos cartas comparten un animal. ¡Encuéntralo antes que nadie!"
       }
     },
     "ticTacToe": {
@@ -2043,6 +2047,86 @@
       "hourPlus": "Aguja corta hacia delante",
       "minuteMinus": "Aguja larga hacia atrás",
       "minutePlus": "Aguja larga hacia delante"
+    },
+    "twinAnimals": {
+      "chooseGame": "Elige un juego",
+      "kids": "¿Cuántos jugáis?",
+      "players_one": "{{count}} jugador",
+      "players_other": "{{count}} jugadores",
+      "play": "¡A jugar!",
+      "playAgain": "Jugar otra vez",
+      "changeGame": "Cambiar de juego",
+      "go": "¡Ya!",
+      "tie": "¡Empate! ¡Duelo!",
+      "duel": "Duelo",
+      "watchDuel": "¡Mira el duelo!",
+      "wins": "¡Gana el {{player}}!",
+      "yourCard": "Tu carta",
+      "centerCard": "Carta del centro",
+      "flipped": "Carta boca abajo",
+      "cardOf": "Carta del {{player}}",
+      "zoneOf": "Zona del {{player}}",
+      "colors": {
+        "red": "rojo",
+        "blue": "azul",
+        "green": "verde",
+        "yellow": "amarillo"
+      },
+      "modes": {
+        "flip": {
+          "title": "Dales la vuelta",
+          "rule": "Busca el animal que está en una de tus cartas y en la del centro. ¡Tócalo y esa carta se da la vuelta! Gana quien dé la vuelta a todas primero."
+        },
+        "handOut": {
+          "title": "Suelta tus cartas",
+          "rule": "Busca el animal que está en una de tus cartas y en la del centro. ¡Tócalo y esa carta va al centro! Gana quien se quede sin cartas primero."
+        },
+        "collect": {
+          "title": "Atrapa cartas",
+          "rule": "Busca el animal que está en tu carta y en la del centro. ¡Tócalo y te llevas la carta del centro! Gana quien tenga más cartas al final."
+        },
+        "race": {
+          "title": "Carrera al centro",
+          "rule": "Todas las cartas están repartidas. Busca el animal que está en tu carta y en la del centro. ¡Tócalo y tu carta va al centro! Gana quien se quede sin cartas primero."
+        },
+        "gift": {
+          "title": "¡Para ti!",
+          "rule": "Busca el animal que está en la carta del centro y en la de otro jugador. ¡Tócalo y se la regalas! Gana quien tenga menos cartas al final."
+        }
+      },
+      "animals": {
+        "dog": "perro",
+        "cat": "gato",
+        "rabbit": "conejo",
+        "fox": "zorro",
+        "bear": "oso",
+        "panda": "panda",
+        "koala": "koala",
+        "tiger": "tigre",
+        "lion": "león",
+        "cow": "vaca",
+        "pig": "cerdo",
+        "frog": "rana",
+        "monkey": "mono",
+        "hen": "gallina",
+        "penguin": "pingüino",
+        "duck": "pato",
+        "owl": "búho",
+        "horse": "caballo",
+        "bee": "abeja",
+        "ladybug": "mariquita",
+        "butterfly": "mariposa",
+        "turtle": "tortuga",
+        "snake": "serpiente",
+        "octopus": "pulpo",
+        "crab": "cangrejo",
+        "fish": "pez",
+        "dolphin": "delfín",
+        "whale": "ballena",
+        "elephant": "elefante",
+        "giraffe": "jirafa",
+        "zebra": "cebra"
+      }
     }
   },
   "projects": {
@@ -2277,6 +2361,10 @@
         },
         "maze": {
           "hints": "Pistas: botón 💡 que enseña unos pasos del camino"
+        },
+        "twinAnimals": {
+          "handSize": "Cartas de cada jugador en «Dales la vuelta» y «Suelta tus cartas»",
+          "penaltyMs": "Pausa tras tocar un animal que no es"
         }
       },
       "pick": "Elige un juego",
