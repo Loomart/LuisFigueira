@@ -2151,7 +2151,109 @@
       "label": "Menu de administração",
       "messages": "Mensagens",
       "users": "Utilizadores",
-      "games": "Jogos"
+      "games": "Jogos",
+      "predictor": "Preditor"
+    },
+    "predictor": {
+      "title": "Preditor",
+      "paper": "Dinheiro fictício",
+      "subtitle": "Vigia mercados da Polymarket, deteta tendências e opera num simulador.",
+      "refresh": "Atualizar",
+      "waking": "O servidor estava a dormir e está a acordar. Pode demorar até um minuto…",
+      "actionError": "Não foi possível concluir a ação.",
+      "errors": {
+        "notConfigured": "Falta o endereço da API do preditor (VITE_PREDICTOR_API_URL).",
+        "noSession": "A sua sessão expirou. Inicie sessão novamente.",
+        "forbidden": "A API não reconhece esta conta como administrador.",
+        "unreachable": "Não foi possível ligar à API do preditor. Tente novamente daqui a pouco.",
+        "server": "A API do preditor devolveu um erro."
+      },
+      "trading": {
+        "label": "Operar",
+        "on": "Ligado",
+        "off": "Desligado",
+        "turnOn": "Ligar",
+        "turnOff": "Desligar",
+        "enabled": "Operações ligadas.",
+        "disabled": "Operações desligadas. O preditor continua a vigiar mercados, mas não abre ordens."
+      },
+      "run": {
+        "button": "Lançar uma passagem",
+        "running": "A lançar…",
+        "done": "Passagem concluída."
+      },
+      "status": {
+        "lastData": "Últimos dados",
+        "never": "Nunca",
+        "minutesAgo": "há {{count}} min",
+        "hoursAgo": "há {{count}} h",
+        "markets": "Mercados",
+        "signals": "Sinais",
+        "orders": "Ordens",
+        "openOrders": "Abertas: {{count}}",
+        "realized": "Ganho realizado"
+      },
+      "performance": {
+        "title": "O preditor acerta?",
+        "subtitle": "Para cada sinal com direção, vê-se o preço passado algum tempo e quanto se moveu para onde indicou.",
+        "period": "Período",
+        "horizon": "Ver o preço após",
+        "hours": "{{count}} h",
+        "days_one": "{{count}} dia",
+        "days_other": "{{count}} dias",
+        "signals": "Sinais",
+        "evaluated": "Avaliados",
+        "pending": "Pendentes: {{count}}",
+        "hitRate": "Acerta a direção",
+        "hitRateHint": "O preço foi para onde indicou",
+        "profitableRate": "Rentáveis",
+        "profitableHint": "O movimento superou o spread",
+        "avgNet": "Resultado médio",
+        "avgNetHint": "Por participação, descontado o spread",
+        "byType": "Por tipo de sinal",
+        "byStatus": "Por estado",
+        "verdictFew": "Ainda há poucos dados para tirar conclusões: {{count}} sinais avaliados dos {{min}} necessários.",
+        "verdictGood": "Por agora os sinais ganham mais do que custa o spread.",
+        "verdictBad": "Por agora os sinais não cobrem o spread: operar assim perderia dinheiro."
+      },
+      "columns": {
+        "market": "Mercado",
+        "when": "Quando"
+      },
+      "positions": {
+        "title": "Posições",
+        "empty": "Não há posições abertas.",
+        "quantity": "Quantidade",
+        "avgPrice": "Preço médio",
+        "markPrice": "Preço atual",
+        "unrealized": "Por realizar",
+        "realized": "Realizado"
+      },
+      "signals": {
+        "title": "Últimos sinais",
+        "empty": "Ainda não há sinais.",
+        "type": "Tipo",
+        "status": "Estado",
+        "direction": "Direção",
+        "price": "Preço"
+      },
+      "orders": {
+        "title": "Ordens simuladas",
+        "empty": "Ainda não há ordens.",
+        "side": "Operação",
+        "buy": "Compra",
+        "sell": "Venda"
+      },
+      "runs": {
+        "title": "Passagens",
+        "subtitle": "A cada 15 minutos descarregam-se os mercados e procuram-se sinais.",
+        "empty": "Ainda não há passagens.",
+        "job": "Tarefa",
+        "result": "Resultado",
+        "duration": "Duração",
+        "ok": "Correta",
+        "failed": "Falhada"
+      }
     }
   },
   "music": {

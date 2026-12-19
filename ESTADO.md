@@ -2,7 +2,7 @@
 
 Foto del estado actual de la web (rama `main`) para que los agentes no tengan que comprobarlo todo al empezar cada tarea. **Léelo antes de verificar nada**: si lo que necesitas está aquí, fíate de ello y no vuelvas a lanzar las comprobaciones.
 
-**Última actualización:** 2026-12-19, tras el PR del análisis de compra/venta de Crypto y, antes, los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad), #52/#56 (voces de Azure), el de los niveles nuevos de Atasco, el del juego de Laberintos y el del juego «Cada cosa a su sitio» y el de las pistas desactivables.
+**Última actualización:** 2026-12-19, tras los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad), #52/#56 (voces de Azure), el de los niveles nuevos de Atasco, el del juego de Laberintos y el del juego «Cada cosa a su sitio» y el de las pistas desactivables, el de la pestaña Predictor del panel y el del análisis de compra/venta de Crypto.
 
 ## Cómo mantenerlo
 
@@ -41,7 +41,9 @@ No hay tests unitarios. Mientras trabajas, lanza solo las comprobaciones que toc
 | `/portfolio`, `/cv`, `/certificaciones`, `/contacto`, `/privacidad` | páginas profesionales | públicas |
 | `/games` | juegos | requiere cuenta (🔒) |
 | `/crypto` | criptomonedas | requiere cuenta (🔒), `noindex`, fuera del sitemap; con análisis de compra/venta de la moneda elegida (ver abajo) |
-| `/panel-privado-8743` | admin | login propio |
+| `/panel-privado-8743` | admin (Mensajes, Usuarios, Juegos, Predictor) | login propio |
+
+La pestaña **Predictor** (`?s=predictor`, solo con el permiso `system_settings`) lee la API de `predictator-back` (`VITE_PREDICTOR_API_URL`, por defecto `https://predictator-api.onrender.com`, en la CSP de Vercel) con la sesión de Supabase del admin. Muestra el estado, «¿Acierta el predictor?», posiciones, señales, órdenes simuladas y pasadas; permite apagar o encender el operar y lanzar una pasada. Dinero ficticio. El plan gratis de Render se duerme: la primera carga puede tardar cerca de un minuto.
 
 ## Juegos (`src/data/games.js`)
 
@@ -103,6 +105,7 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 
 ## Problemas conocidos
 
+- Pestaña Predictor: probada contra un back local; falta confirmarla en producción contra la API de Render (necesita el PR #5 de `predictator-back` fusionado, que añade `/admin/overview` y `/admin/performance`).
 - `.github/copilot-instructions.md` y `.github/copilot-ingredients.md` están desfasados (hablan de `server.js` y `api/`, que ya no existen). La referencia buena es `CLAUDE.md`.
 
 ## Registro de cambios
@@ -116,4 +119,5 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 - 2026-12-18: juego nuevo Laberintos (`maze`): 108 niveles en 3 tipos y 6 temáticas; `verify:maze` en CI.
 - 2026-12-18: juego nuevo «Cada cosa a su sitio» (`connectPaths`, Peques, Descubrir): 19 parejas, caminos que se curvan más en cada ronda; frases en el inventario, audios pendientes.
 - 2026-12-18: pistas tras fallar apagadas por defecto y activables por juego en el panel (`positions`, `clock`, `maze`); casillas sí/no en el panel.
+- 2026-12-19: pestaña Predictor en el panel de admin (estado, aciertos de las señales, posiciones, órdenes simuladas y controles) contra la API de `predictator-back`; origen nuevo en la CSP y variable `VITE_PREDICTOR_API_URL`.
 - 2026-12-19: Crypto con análisis de compra/venta (puntuación, señales, escenarios, riesgo, backtest, miedo y codicia) e indicadores en el gráfico; `api.alternative.me` añadido a la CSP.
