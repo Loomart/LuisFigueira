@@ -469,6 +469,10 @@
       "twinAnimals": {
         "title": "Animais gémeos",
         "description": "De 2 a 4 no mesmo tablet: cada duas cartas partilham um animal. Encontra-o primeiro!"
+      },
+      "quizRocket": {
+        "title": "Foguetão sabichão",
+        "description": "Concurso de perguntas para 1 a 4 jogadores à vez: acerta para levar o teu foguetão até às estrelas."
       }
     },
     "ticTacToe": {
@@ -2122,6 +2126,700 @@
         "elephant": "elefante",
         "giraffe": "girafa",
         "zebra": "zebra"
+      }
+    },
+    "quizRocket": {
+      "howMany": "Quantos vão jogar?",
+      "players_one": "{{count}} jogador",
+      "players_other": "{{count}} jogadores",
+      "rules": "À vez, cada foguetão responde a uma pergunta. Se acertares, sobes um degrau e ganhas mais estrelas. As bases espaciais guardam as tuas estrelas. Se errares, voltas à última base e a tua viagem acaba. Podes aterrar antes e ficar com o que já tens.",
+      "listenRules": "Ouvir as regras",
+      "play": "Descolar!",
+      "colors": {
+        "red": "foguetão vermelho",
+        "blue": "foguetão azul",
+        "green": "foguetão verde",
+        "yellow": "foguetão amarelo"
+      },
+      "turn": "É a tua vez, {{player}}!",
+      "ready": "Vamos!",
+      "forStars": "Pergunta {{step}} de {{total}} · {{stars}} ⭐",
+      "ladder": "Escada de estrelas",
+      "station": "Base espacial",
+      "listen": "Ouvir a pergunta",
+      "answer": "Resposta {{letter}}: {{text}}",
+      "helps": "Ajudas",
+      "help": {
+        "half": "Tirar duas",
+        "martians": "Perguntar aos marcianos",
+        "swap": "Outra pergunta"
+      },
+      "martiansSay": "Os marcianos votaram",
+      "land": "Aterrar com {{stars}} ⭐",
+      "correct": "Certo!",
+      "wrongWas": "A resposta era: {{answer}}",
+      "fell": "A tua viagem acaba com {{stars}} ⭐",
+      "landed_one": "Aterragem! Ficas com {{count}} estrela.",
+      "landed_other": "Aterragem! Ficas com {{count}} estrelas.",
+      "top": "Chegaste às estrelas!",
+      "next": "Seguinte",
+      "results": "Ver resultados",
+      "wins": "Vencedor: {{player}}!",
+      "tie": "Empate!",
+      "solo_one": "Conseguiste {{count}} estrela!",
+      "solo_other": "Conseguiste {{count}} estrelas!",
+      "playAgain": "Jogar outra vez",
+      "changePlayers": "Mudar jogadores",
+      "out": "Viagem acabada",
+      "questions": {
+        "catLegs": {
+          "q": "Quantas patas tem um gato?",
+          "a": [
+            "4",
+            "2",
+            "6",
+            "8"
+          ]
+        },
+        "skyColor": {
+          "q": "De que cor é o céu num dia de sol?",
+          "a": [
+            "Azul",
+            "Verde",
+            "Vermelho",
+            "Preto"
+          ]
+        },
+        "cowSound": {
+          "q": "Que animal faz «muu»?",
+          "a": [
+            "A vaca",
+            "O cão",
+            "O gato",
+            "O pato"
+          ]
+        },
+        "twoPlusTwo": {
+          "q": "Quanto é 2 + 2?",
+          "a": [
+            "4",
+            "3",
+            "5",
+            "6"
+          ]
+        },
+        "fruit": {
+          "q": "Qual destas coisas é uma fruta?",
+          "a": [
+            "A banana",
+            "A cadeira",
+            "O sapato",
+            "O lápis"
+          ]
+        },
+        "beesMake": {
+          "q": "O que fazem as abelhas?",
+          "a": [
+            "Mel",
+            "Leite",
+            "Pão",
+            "Queijo"
+          ]
+        },
+        "weekDays": {
+          "q": "Quantos dias tem uma semana?",
+          "a": [
+            "7",
+            "5",
+            "10",
+            "12"
+          ]
+        },
+        "fins": {
+          "q": "Que animal vive na água e tem barbatanas?",
+          "a": [
+            "O peixe",
+            "O cão",
+            "A vaca",
+            "A galinha"
+          ]
+        },
+        "weSee": {
+          "q": "Com que é que vemos?",
+          "a": [
+            "Com os olhos",
+            "Com as orelhas",
+            "Com o nariz",
+            "Com os pés"
+          ]
+        },
+        "bananaColor": {
+          "q": "De que cor é uma banana madura?",
+          "a": [
+            "Amarela",
+            "Azul",
+            "Roxa",
+            "Branca"
+          ]
+        },
+        "biggest": {
+          "q": "Qual destes animais é o maior?",
+          "a": [
+            "O elefante",
+            "O rato",
+            "A formiga",
+            "O coelho"
+          ]
+        },
+        "coldSeason": {
+          "q": "Qual é a estação mais fria do ano?",
+          "a": [
+            "O inverno",
+            "O verão",
+            "A primavera",
+            "O outono"
+          ]
+        },
+        "fiveMinusOne": {
+          "q": "Quanto é 5 − 1?",
+          "a": [
+            "4",
+            "3",
+            "5",
+            "6"
+          ]
+        },
+        "nest": {
+          "q": "Onde põem os ovos muitos pássaros?",
+          "a": [
+            "Num ninho",
+            "Numa banheira",
+            "Num sapato",
+            "Num carro"
+          ]
+        },
+        "threeSides": {
+          "q": "Que forma tem 3 lados?",
+          "a": [
+            "O triângulo",
+            "O círculo",
+            "O quadrado",
+            "O retângulo"
+          ]
+        },
+        "feet": {
+          "q": "O que calçamos nos pés?",
+          "a": [
+            "Sapatos",
+            "Luvas",
+            "Um gorro",
+            "Um cachecol"
+          ]
+        },
+        "rain": {
+          "q": "O que cai das nuvens quando chove?",
+          "a": [
+            "Água",
+            "Areia",
+            "Açúcar",
+            "Folhas"
+          ]
+        },
+        "canFly": {
+          "q": "Qual destes animais consegue voar?",
+          "a": [
+            "A borboleta",
+            "O caracol",
+            "A tartaruga",
+            "A vaca"
+          ]
+        },
+        "bikeWheels": {
+          "q": "Quantas rodas tem uma bicicleta?",
+          "a": [
+            "2",
+            "3",
+            "4",
+            "1"
+          ]
+        },
+        "teeth": {
+          "q": "Com que é que lavamos os dentes?",
+          "a": [
+            "Com uma escova de dentes",
+            "Com um garfo",
+            "Com um pente",
+            "Com uma colher"
+          ]
+        },
+        "afterNine": {
+          "q": "Que número vem depois do 9?",
+          "a": [
+            "10",
+            "8",
+            "11",
+            "19"
+          ]
+        },
+        "stars": {
+          "q": "Quando vemos as estrelas no céu?",
+          "a": [
+            "À noite",
+            "De manhã",
+            "Ao meio-dia",
+            "Nunca"
+          ]
+        },
+        "longNeck": {
+          "q": "Que animal tem o pescoço muito comprido?",
+          "a": [
+            "A girafa",
+            "O leão",
+            "O pinguim",
+            "A rã"
+          ]
+        },
+        "handFingers": {
+          "q": "Quantos dedos tem uma mão?",
+          "a": [
+            "5",
+            "4",
+            "6",
+            "10"
+          ]
+        },
+        "blueYellow": {
+          "q": "Que cor obtemos ao misturar azul e amarelo?",
+          "a": [
+            "Verde",
+            "Roxo",
+            "Laranja",
+            "Cor-de-rosa"
+          ]
+        },
+        "ourPlanet": {
+          "q": "Em que planeta vivemos?",
+          "a": [
+            "A Terra",
+            "Marte",
+            "Júpiter",
+            "Vénus"
+          ]
+        },
+        "yearMonths": {
+          "q": "Quantos meses tem um ano?",
+          "a": [
+            "12",
+            "10",
+            "7",
+            "24"
+          ]
+        },
+        "threeTimesTwo": {
+          "q": "Quanto é 3 × 2?",
+          "a": [
+            "6",
+            "5",
+            "8",
+            "9"
+          ]
+        },
+        "caterpillar": {
+          "q": "Em que se transforma uma lagarta?",
+          "a": [
+            "Numa borboleta",
+            "Numa abelha",
+            "Numa aranha",
+            "Numa minhoca"
+          ]
+        },
+        "mammal": {
+          "q": "Qual destes animais do mar é um mamífero?",
+          "a": [
+            "O golfinho",
+            "O tubarão",
+            "O atum",
+            "A medusa"
+          ]
+        },
+        "freeze": {
+          "q": "Quando a água congela, transforma-se em…",
+          "a": [
+            "Gelo",
+            "Vapor",
+            "Sal",
+            "Sumo"
+          ]
+        },
+        "spiderLegs": {
+          "q": "Quantas patas tem uma aranha?",
+          "a": [
+            "8",
+            "6",
+            "4",
+            "10"
+          ]
+        },
+        "biggestOcean": {
+          "q": "Qual é o maior oceano?",
+          "a": [
+            "O Pacífico",
+            "O Atlântico",
+            "O Índico",
+            "O Ártico"
+          ]
+        },
+        "plantsNeed": {
+          "q": "De que precisam as plantas para crescer?",
+          "a": [
+            "Água e luz",
+            "Rebuçados",
+            "Só escuridão",
+            "Música"
+          ]
+        },
+        "hourMinutes": {
+          "q": "Quantos minutos tem uma hora?",
+          "a": [
+            "60",
+            "100",
+            "30",
+            "24"
+          ]
+        },
+        "tenMinusFour": {
+          "q": "Quanto é 10 − 4?",
+          "a": [
+            "6",
+            "5",
+            "7",
+            "4"
+          ]
+        },
+        "chameleon": {
+          "q": "Que animal é famoso por mudar de cor?",
+          "a": [
+            "O camaleão",
+            "O elefante",
+            "O cavalo",
+            "A ovelha"
+          ]
+        },
+        "squareSides": {
+          "q": "Quantos lados tem um quadrado?",
+          "a": [
+            "4",
+            "3",
+            "5",
+            "6"
+          ]
+        },
+        "snailHouse": {
+          "q": "Que animal anda com a casa às costas?",
+          "a": [
+            "O caracol",
+            "O cão",
+            "O cavalo",
+            "O mocho"
+          ]
+        },
+        "babyFrog": {
+          "q": "Como se chama a cria da rã?",
+          "a": [
+            "Girino",
+            "Cachorro",
+            "Pintainho",
+            "Vitelo"
+          ]
+        },
+        "dayHours": {
+          "q": "Quantas horas tem um dia?",
+          "a": [
+            "24",
+            "12",
+            "60",
+            "7"
+          ]
+        },
+        "piano": {
+          "q": "Que instrumento tem teclas brancas e pretas?",
+          "a": [
+            "O piano",
+            "O tambor",
+            "A guitarra",
+            "O trompete"
+          ]
+        },
+        "upsideDown": {
+          "q": "Que animal dorme pendurado de cabeça para baixo?",
+          "a": [
+            "O morcego",
+            "A vaca",
+            "O pato",
+            "O cão"
+          ]
+        },
+        "halfOfTen": {
+          "q": "Quanto é metade de 10?",
+          "a": [
+            "5",
+            "2",
+            "4",
+            "20"
+          ]
+        },
+        "emerald": {
+          "q": "De que cor é uma esmeralda?",
+          "a": [
+            "Verde",
+            "Vermelha",
+            "Azul",
+            "Amarela"
+          ]
+        },
+        "astronaut": {
+          "q": "Como se chama quem viaja até ao espaço?",
+          "a": [
+            "Astronauta",
+            "Padeiro",
+            "Marinheiro",
+            "Bombeiro"
+          ]
+        },
+        "rainbow": {
+          "q": "Quantas cores se costumam contar no arco-íris?",
+          "a": [
+            "7",
+            "3",
+            "5",
+            "10"
+          ]
+        },
+        "heart": {
+          "q": "Que parte do corpo bombeia o sangue?",
+          "a": [
+            "O coração",
+            "O estômago",
+            "Os pulmões",
+            "O cérebro"
+          ]
+        },
+        "biggestPlanet": {
+          "q": "Qual é o maior planeta do sistema solar?",
+          "a": [
+            "Júpiter",
+            "Saturno",
+            "A Terra",
+            "Marte"
+          ]
+        },
+        "sevenTimesEight": {
+          "q": "Quanto é 7 × 8?",
+          "a": [
+            "56",
+            "54",
+            "48",
+            "64"
+          ]
+        },
+        "hexagon": {
+          "q": "Quantos lados tem um hexágono?",
+          "a": [
+            "6",
+            "5",
+            "7",
+            "8"
+          ]
+        },
+        "plantsGive": {
+          "q": "Que gás libertam as plantas que nós respiramos?",
+          "a": [
+            "Oxigénio",
+            "Dióxido de carbono",
+            "Hélio",
+            "Fumo"
+          ]
+        },
+        "biggestAnimal": {
+          "q": "Qual é o maior animal do mundo?",
+          "a": [
+            "A baleia-azul",
+            "O elefante-africano",
+            "A girafa",
+            "O tubarão-branco"
+          ]
+        },
+        "pyramids": {
+          "q": "Em que país ficam as famosas pirâmides de Gizé?",
+          "a": [
+            "Egito",
+            "Brasil",
+            "Canadá",
+            "Austrália"
+          ]
+        },
+        "closestStar": {
+          "q": "Qual é a estrela mais próxima da Terra?",
+          "a": [
+            "O Sol",
+            "A Estrela Polar",
+            "Sírio",
+            "Vega"
+          ]
+        },
+        "boiling": {
+          "q": "A quantos graus ferve a água ao nível do mar?",
+          "a": [
+            "100 °C",
+            "50 °C",
+            "0 °C",
+            "200 °C"
+          ]
+        },
+        "bones": {
+          "q": "Quantos ossos tem uma pessoa adulta?",
+          "a": [
+            "206",
+            "106",
+            "306",
+            "56"
+          ]
+        },
+        "redPlanet": {
+          "q": "A que planeta chamam «o planeta vermelho»?",
+          "a": [
+            "Marte",
+            "Vénus",
+            "Neptuno",
+            "Mercúrio"
+          ]
+        },
+        "herbivore": {
+          "q": "Como se chama um animal que só come plantas?",
+          "a": [
+            "Herbívoro",
+            "Carnívoro",
+            "Omnívoro",
+            "Insetívoro"
+          ]
+        },
+        "insectLegs": {
+          "q": "Quantas patas tem um inseto?",
+          "a": [
+            "6",
+            "8",
+            "4",
+            "10"
+          ]
+        },
+        "quarter": {
+          "q": "Quanto é a quarta parte de 100?",
+          "a": [
+            "25",
+            "50",
+            "20",
+            "40"
+          ]
+        },
+        "highestMountain": {
+          "q": "Qual é a montanha mais alta do mundo?",
+          "a": [
+            "O Evereste",
+            "O Kilimanjaro",
+            "O Monte Branco",
+            "O Aconcágua"
+          ]
+        },
+        "atlantic": {
+          "q": "Que oceano fica entre a Europa e a América?",
+          "a": [
+            "O Atlântico",
+            "O Pacífico",
+            "O Índico",
+            "O Antártico"
+          ]
+        },
+        "football": {
+          "q": "Quantos jogadores de uma equipa de futebol estão ao mesmo tempo em campo?",
+          "a": [
+            "11",
+            "9",
+            "7",
+            "15"
+          ]
+        },
+        "octagon": {
+          "q": "Como se chama uma figura com 8 lados?",
+          "a": [
+            "Octógono",
+            "Hexágono",
+            "Pentágono",
+            "Decágono"
+          ]
+        },
+        "pouch": {
+          "q": "Que animal leva a cria numa bolsa na barriga?",
+          "a": [
+            "O canguru",
+            "O panda",
+            "A zebra",
+            "O lobo"
+          ]
+        },
+        "planets": {
+          "q": "Quantos planetas tem o sistema solar?",
+          "a": [
+            "8",
+            "9",
+            "7",
+            "10"
+          ]
+        },
+        "hardest": {
+          "q": "Qual é o material natural mais duro?",
+          "a": [
+            "O diamante",
+            "O ouro",
+            "O ferro",
+            "O vidro"
+          ]
+        },
+        "kilometre": {
+          "q": "Quantos metros há num quilómetro?",
+          "a": [
+            "1000",
+            "100",
+            "10",
+            "10 000"
+          ]
+        },
+        "reptile": {
+          "q": "Qual destes animais é um réptil?",
+          "a": [
+            "O crocodilo",
+            "A rã",
+            "O salmão",
+            "A baleia"
+          ]
+        },
+        "nineTimesNine": {
+          "q": "Quanto é 9 × 9?",
+          "a": [
+            "81",
+            "72",
+            "99",
+            "89"
+          ]
+        },
+        "thermometer": {
+          "q": "O que mede um termómetro?",
+          "a": [
+            "A temperatura",
+            "O peso",
+            "O tempo",
+            "A distância"
+          ]
+        }
       }
     }
   },
