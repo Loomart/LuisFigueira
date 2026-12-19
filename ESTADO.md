@@ -90,7 +90,7 @@ Perfil: **P** = Peques (`kid`), **M** = Mayores (`adult`).
 
 ## Genealogía
 
-`/genealogia` (`src/pages/Genealogy/`, cliente en `src/lib/genealogy/api.js`): formulario (nombre, apellido, lugar de nacimiento) que busca personas en WikiTree a través del servicio `genealogia-api` (Spring Boot en el plan gratis de Render; `VITE_GENEALOGY_API_URL`, por defecto `https://genealogia-api.onrender.com`, en la CSP de Vercel). Cada resultado enlaza a su perfil de WikiTree y tiene un botón «Ver antepasados» que lista hasta 4 generaciones. La web manda la sesión de Supabase del usuario; el servicio la comprueba si tiene `SUPABASE_URL` y `SUPABASE_ANON_KEY`, y solo responde a navegadores de los orígenes de su `CORS_ALLOWED_ORIGINS`. No se guarda nada. Solo salen perfiles públicos de WikiTree (no personas vivas). Comprobado con un servicio simulado en local; falta probarlo en producción contra Render.
+`/genealogia` (`src/pages/Genealogy/`, cliente en `src/lib/genealogy/api.js`): formulario (nombre, apellido, lugar de nacimiento) que busca personas en WikiTree a través del servicio `genealogia-api` (Spring Boot en el plan gratis de Render; `VITE_GENEALOGY_API_URL`, por defecto `https://genealogia-api.onrender.com`, en la CSP de Vercel). Cada resultado enlaza a su perfil de WikiTree y tiene un botón «Ver antepasados» que lista hasta 4 generaciones. La web manda la sesión de Supabase del usuario; el servicio la comprueba si tiene `SUPABASE_URL` y `SUPABASE_ANON_KEY`, y solo responde a navegadores de los orígenes de su `CORS_ALLOWED_ORIGINS`. No se guarda nada. Solo salen perfiles públicos de WikiTree (no personas vivas). Comprobado en producción el 2026-12-19 contra el servicio de Render (`https://genealogia-api.onrender.com`, con `CORS_ALLOWED_ORIGINS`, `SUPABASE_URL` y `SUPABASE_ANON_KEY` puestos allí): búsqueda con sesión iniciada correcta.
 
 ## Pistas
 
@@ -115,7 +115,6 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 
 ## Problemas conocidos
 
-- Genealogía: para que funcione en producción, el servicio de Render necesita `CORS_ALLOWED_ORIGINS=https://luis-figueira.net` (y `SUPABASE_URL` / `SUPABASE_ANON_KEY` para exigir sesión). Falta confirmar que su dirección es `https://genealogia-api.onrender.com`; si es otra, hay que cambiarla en la variable `VITE_GENEALOGY_API_URL` del repositorio y en la CSP de `vercel.json`.
 - `.github/copilot-instructions.md` y `.github/copilot-ingredients.md` están desfasados (hablan de `server.js` y `api/`, que ya no existen). La referencia buena es `CLAUDE.md`.
 
 ## Registro de cambios
@@ -137,3 +136,4 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 - 2026-12-19: pestaña Predictor comprobada en producción contra la API de Render (tras fusionar `predictator-back` #5 y ajustar `SUPABASE_URL`/`SUPABASE_ANON_KEY` en Render).
 - 2026-12-19: juego nuevo Puzzles (`jigsaw`, Peques y Mayores, Aprender): dibujos de inicio o foto propia, de 9 a ~1000 piezas, partidas a medias guardadas en el navegador; la política de privacidad lo explica.
 - 2026-12-19: página nueva Genealogía (`/genealogia`, requiere cuenta): buscador de personas y antepasados en WikiTree a través del servicio `genealogia-api`; origen nuevo en la CSP y variable `VITE_GENEALOGY_API_URL`; política de privacidad actualizada.
+- 2026-12-19: Genealogía comprobada en producción contra el servicio de Render (variables de CORS y Supabase puestas en Render).
