@@ -134,6 +134,14 @@ export const games = [
     cover: { colors: ['#fef3c7', '#84cc16'], main: '🐭', extras: ['🧀', '⭐'] },
     component: lazy(() => import('../pages/Games/Maze')),
   },
+  {
+    id: 'jigsaw',
+    emoji: '🧩',
+    category: 'learn',
+    audience: ['kid', 'adult'],
+    cover: { colors: ['#fbcfe8', '#7c3aed'], main: '🧩', extras: ['📷', '🦕'] },
+    component: lazy(() => import('../pages/Games/Jigsaw')),
+  },
 
   // Descubrir: el mundo que les rodea
   {

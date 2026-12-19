@@ -419,6 +419,10 @@
         "title": "Labirintos",
         "description": "Leva o rato ao queijo, o coelho à cenoura… 108 labirintos quadrados, em favo de mel e redondos, cada um um pouco mais difícil."
       },
+      "jigsaw": {
+        "title": "Puzzles",
+        "description": "Escolhe um desenho ou carrega uma foto e corta-a em peças: de 9 a 1000, com peças clássicas, onduladas, em cauda de andorinha ou quadradas. Cada jogo é cortado de forma diferente!"
+      },
       "clock": {
         "title": "Que horas são?",
         "description": "Relógios de ponteiros e digitais: lê as horas, mexe os ponteiros e junta relógios."
@@ -1722,6 +1726,94 @@
         }
       }
     },
+    "jigsaw": {
+      "intro": "Escolhe um desenho ou carrega uma foto, o número de peças e a sua forma. É cortado de forma diferente de cada vez!",
+      "saved": "Puzzles a meio",
+      "continue": "Continuar",
+      "delete": "Apagar este puzzle",
+      "progress": "{{pct}} % unido",
+      "pieces_one": "{{count}} peça",
+      "pieces_other": "{{count}} peças",
+      "pick": "Escolhe uma imagem",
+      "upload": "Carregar uma foto",
+      "uploadHint": "As fotos não saem deste dispositivo: o puzzle é feito no teu navegador.",
+      "noSave": "Os cookies de preferências estão desativados: os puzzles a meio esquecem-se ao fechar a página.",
+      "badImage": "Não conseguimos abrir essa imagem. Experimenta outra foto (JPG ou PNG).",
+      "loading": "A cortar as peças…",
+      "back": "Voltar",
+      "starters": {
+        "farm": "A quinta",
+        "ocean": "O fundo do mar",
+        "space": "O espaço",
+        "dino": "Dinossauros",
+        "jungle": "A selva",
+        "castle": "O castelo",
+        "sweets": "Guloseimas",
+        "garden": "O jardim",
+        "winter": "Inverno",
+        "balloons": "Balões"
+      },
+      "crop": {
+        "title": "Enquadra a tua foto",
+        "hint": "Arrasta a moldura para escolher que parte da foto será o puzzle.",
+        "rotateLeft": "Rodar",
+        "rotateRight": "Rodar",
+        "frame": "Forma do puzzle",
+        "zoom": "Aproximar",
+        "ok": "Usar esta foto",
+        "aspects": {
+          "original": "Como a foto",
+          "landscape": "Horizontal",
+          "portrait": "Vertical",
+          "square": "Quadrada",
+          "wide": "Panorâmica"
+        }
+      },
+      "options": {
+        "size": "Número de peças",
+        "style": "Forma das peças",
+        "difficulty": "Dificuldade",
+        "rotateOff": "Peças direitas",
+        "rotateOn": "Peças rodadas",
+        "theme": "Mesa",
+        "start": "Vamos jogar!"
+      },
+      "styles": {
+        "classic": "Clássicas",
+        "wavy": "Onduladas",
+        "dovetail": "Cauda de andorinha",
+        "square": "Quadradas"
+      },
+      "themes": {
+        "wood": "Madeira",
+        "felt": "Feltro",
+        "night": "Noite",
+        "candy": "Rebuçado",
+        "paper": "Papel"
+      },
+      "play": {
+        "tools": "Ferramentas do puzzle",
+        "menu": "Menu",
+        "preview": "Ver a imagem",
+        "ghost": "Imagem de fundo na moldura",
+        "edges": "Só peças da borda",
+        "zoomIn": "Aproximar",
+        "zoomOut": "Afastar",
+        "fit": "Ver a mesa toda",
+        "full": "Ecrã inteiro",
+        "exitFull": "Sair do ecrã inteiro",
+        "joined": "{{pct}} % unido",
+        "boardLabel": "Mesa do puzzle com {{n}} peças.",
+        "help": "Arrasta as peças até encaixarem. Para aproximar ou mover a mesa, usa dois dedos, a roda do rato ou arrasta fora das peças. O jogo guarda-se sozinho.",
+        "rotateHelp": "Toca numa peça para a rodar."
+      },
+      "done": {
+        "title": "Puzzle terminado!",
+        "stats": "{{n}} peças em {{time}}",
+        "again": "Outra vez (corte novo)",
+        "other": "Outro puzzle"
+      }
+    },
     "player": {
       "button": "Jogador",
       "title": "Jogador",
@@ -2603,7 +2695,7 @@
   },
   "privacy": {
     "title": "Política de privacidade",
-    "updated": "Última atualização: 18 de dezembro de 2026",
+    "updated": "Última atualização: 19 de dezembro de 2026",
     "intro": "Esta página explica que dados pessoais o luis-figueira.net recolhe, para quê e o que podes fazer com eles. O site é um portefólio pessoal com jogos gratuitos para crianças. Não tem anúncios, nem análise nem rastreio, e nunca vende dados.",
     "contactText": "Tens dúvidas ou queres ver, corrigir ou apagar os teus dados? Escreve através do",
     "contactLink": "formulário de contacto",
@@ -2643,7 +2735,8 @@
       {
         "title": "O que fica guardado no teu dispositivo",
         "paragraphs": [
-          "Se aceitares os cookies de preferências, o site guarda definições no teu dispositivo, como o tema, o idioma, a música, a voz, a neve de Natal, o progresso nos jogos, o modo de jogo (Pequenos ou Crescidos) e o limite de tempo de jogo. Sem consentimento, só se mantêm enquanto a página está aberta. Se iniciares sessão, a sessão também fica guardada no dispositivo para não teres de voltar a entrar. Nada disto é usado para te seguir."
+          "Se aceitares os cookies de preferências, o site guarda definições no teu dispositivo, como o tema, o idioma, a música, a voz, a neve de Natal, o progresso nos jogos, o modo de jogo (Pequenos ou Crescidos) e o limite de tempo de jogo. Sem consentimento, só se mantêm enquanto a página está aberta. Se iniciares sessão, a sessão também fica guardada no dispositivo para não teres de voltar a entrar. Nada disto é usado para te seguir.",
+          "As fotos que carregas no jogo de puzzles nunca saem do teu dispositivo: são recortadas e cortadas em peças no teu navegador. Se aceitares os cookies de preferências, os puzzles a meio (com a sua foto) guardam-se no armazenamento do teu navegador para os continuares noutro dia, e apagam-se ao terminar o puzzle ou ao apagá-lo. Sem consentimento só se mantêm enquanto a página está aberta."
         ]
       },
       {
