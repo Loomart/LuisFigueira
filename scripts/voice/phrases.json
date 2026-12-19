@@ -3,7 +3,7 @@
  "keyFormula": "voiceKey(texto) de src/lib/voice/key.js",
  "languages": {
   "es": {
-   "count": 2462,
+   "count": 2464,
    "phrases": [
     {
      "key": "0000cc4a60183b",
@@ -1857,6 +1857,13 @@
      "text": "Busca el animal que está en una de tus cartas y en la del centro. ¡Tócalo y esa carta va al centro! Gana quien se quede sin cartas primero.",
      "games": [
       "twinAnimals"
+     ]
+    },
+    {
+     "key": "03658fcc829a40",
+     "text": "¡Planta, riega y cosecha para hacer crecer tu granja!",
+     "games": [
+      "farm"
      ]
     },
     {
@@ -9681,6 +9688,13 @@
      ]
     },
     {
+     "key": "11d33e2f14ad95",
+     "text": "¡Has subido de nivel!",
+     "games": [
+      "farm"
+     ]
+    },
+    {
      "key": "11d3b246b7b9fc",
      "text": "La respuesta era: El plátano",
      "games": [
@@ -17394,7 +17408,7 @@
    ]
   },
   "en": {
-   "count": 2481,
+   "count": 2483,
    "phrases": [
     {
      "key": "000056d6379bba",
@@ -18079,6 +18093,13 @@
      "text": "Yes! The teddy bear is out of the basket.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0180ea88affa97",
+     "text": "Level up!",
+     "games": [
+      "farm"
      ]
     },
     {
@@ -30454,6 +30475,13 @@
      ]
     },
     {
+     "key": "18337d4a941acc",
+     "text": "Plant, water and harvest to grow your farm!",
+     "games": [
+      "farm"
+     ]
+    },
+    {
      "key": "1834b815db0050",
      "text": "Which number comes after thirty-one?",
      "games": [
@@ -34914,7 +34942,7 @@
    ]
   },
   "pt": {
-   "count": 2474,
+   "count": 2476,
    "phrases": [
     {
      "key": "0002f540f27073",
@@ -38930,6 +38958,13 @@
      ]
     },
     {
+     "key": "07d1023f6a6bfb",
+     "text": "Planta, rega e colhe para fazer crescer a tua quinta!",
+     "games": [
+      "farm"
+     ]
+    },
+    {
      "key": "07dbf1d3f6f64b",
      "text": "E se nunca fosse de noite? Quando dormirias?",
      "games": [
@@ -39561,6 +39596,13 @@
      "text": "Sim, é cor-de-rosa, como o laço!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "093734eef55941",
+     "text": "Subiste de nível!",
+     "games": [
+      "farm"
      ]
     },
     {
@@ -52386,7 +52428,7 @@
    ]
   },
   "fr": {
-   "count": 2492,
+   "count": 2494,
    "phrases": [
     {
      "key": "00051b1d7aef33",
@@ -52830,6 +52872,13 @@
      "text": "La réponse était : Le diamant",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "00c8c486295bba",
+     "text": "Tu passes au niveau supérieur !",
+     "games": [
+      "farm"
      ]
     },
     {
@@ -66297,6 +66346,13 @@
      "text": "Tu as gagné 64 points !",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1961af3c37df63",
+     "text": "Plante, arrose et récolte pour faire grandir ta ferme !",
+     "games": [
+      "farm"
      ]
     },
     {

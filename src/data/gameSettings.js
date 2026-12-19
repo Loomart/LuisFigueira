@@ -76,6 +76,9 @@ export const GAME_SETTINGS = {
     curves: { default: 3, min: 0, max: 5, step: 1 }, // curvas del camino en la última ronda (la primera es recta)
     pathWidth: { default: 28, min: 16, max: 44, step: 2 }, // cuánto se puede separar el dedo del centro del camino
   },
+  farm: {
+    speed: { default: 1, min: 1, max: 10, step: 1, unit: '×' }, // las plantas y los animales van tantas veces más rápido
+  },
   twinAnimals: {
     handSize: { default: 4, min: 2, max: 6, step: 1 }, // cartas de cada niño en "Dales la vuelta" y "Suelta tus cartas"
     // Pausa tras tocar un animal que no es. 0 por defecto: con 1,5 s los peques se quedaban

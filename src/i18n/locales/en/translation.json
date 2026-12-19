@@ -479,6 +479,10 @@
         "title": "Brainy Rocket",
         "description": "A quiz for 1 to 4 players taking turns: answer right to fly your rocket up to the stars."
       },
+      "farm": {
+        "title": "My Farm",
+        "description": "Plant seeds, water them, harvest and earn coins to buy animals and decorations."
+      },
       "storyMaker": {
         "title": "Story Maker",
         "description": "Roll the story dice or answer a “What if…?” and let your imagination fly. You can record your story and listen to it."
@@ -2863,6 +2867,69 @@
         }
       }
     },
+    "farm": {
+      "goal": "Plant, water and harvest to grow your farm!",
+      "help": "Pick a seed below and tap the soil to plant it. Tap the drop 💧 to water it (it grows twice as fast). When it sparkles ✨, tap it to harvest. Tap animals to feed them 🌾 and they will give you a present.",
+      "boardLabel": "Farm: vegetable plots on the left and animal pen on the right",
+      "coinsLabel_one": "{{count}} coin",
+      "coinsLabel_other": "{{count}} coins",
+      "xpLabel": "Stars for the next level",
+      "level": "Level {{n}}",
+      "shop": "Shop",
+      "close": "Close",
+      "seeds": "Seeds",
+      "tabs": {
+        "animals": "Animals",
+        "decor": "Decorations",
+        "land": "Land"
+      },
+      "buyPlot": "Buy plot",
+      "askPlot": "Buy this plot for {{price}} coins?",
+      "landText": "You have {{done}} of {{total}} plots.",
+      "yes": "Yes",
+      "no": "No",
+      "continue": "Continue",
+      "restart": "Start a new farm",
+      "restartConfirm": "Are you sure? The whole farm will be deleted.",
+      "levelUp": "Level up!",
+      "bonus_one": "+{{count}} bonus coin",
+      "bonus_other": "+{{count}} bonus coins",
+      "newThings": "New:",
+      "noSave": "Preference cookies are off: the farm is forgotten when you close the page.",
+      "msg": {
+        "pickSeed": "Pick a seed below.",
+        "noCoins": "You don't have enough coins.",
+        "seedLocked": "Not yet: level up to get it.",
+        "lockedFar": "First buy the padlocked plot that shows a price.",
+        "growing": "It's growing. {{seconds}} s to go.",
+        "busy": "It's getting its present ready.",
+        "full": "No room left",
+        "landFull": "You already have every plot!"
+      },
+      "crops": {
+        "carrot": "Carrot",
+        "tomato": "Tomato",
+        "corn": "Corn",
+        "strawberry": "Strawberry",
+        "sunflower": "Sunflower",
+        "pumpkin": "Pumpkin",
+        "watermelon": "Watermelon"
+      },
+      "animals": {
+        "chicken": "Hen",
+        "cow": "Cow",
+        "sheep": "Sheep",
+        "bee": "Bees"
+      },
+      "decor": {
+        "tulips": "Tulips",
+        "mushroom": "Mushroom",
+        "tree": "Tree",
+        "dog": "Dog",
+        "cat": "Cat",
+        "fountain": "Fountain"
+      }
+    },
     "storyMaker": {
       "intro": "Let's make up stories! Pick a game.",
       "modes": {
@@ -3222,6 +3289,9 @@
           "rounds": "Questions per game",
           "options": "Answers to choose from",
           "maxFactor": "Each table goes up to ×"
+        },
+        "farm": {
+          "speed": "Speed: plants and animals go this many times faster"
         }
       },
       "pick": "Pick a game",

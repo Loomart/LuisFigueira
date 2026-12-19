@@ -1,0 +1,115 @@
+/* Mi granja: barra de arriba, ventanas y semillas en React; el campo en Phaser. */
+.farm { --farm-green: #16a34a; --farm-wood: #a16207; display: flex; flex-direction: column; align-items: center; gap: 0.6rem; text-align: center; }
+
+.farm-hud { display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; width: min(900px, 100%); flex-wrap: wrap; }
+.farm-coins {
+  font-size: 1.25rem; font-weight: 800; padding: 0.3rem 0.8rem; border-radius: 999px;
+  background: color-mix(in srgb, #facc15 25%, var(--card-bg)); border: 2px solid #eab308;
+}
+.farm-level { display: inline-flex; align-items: center; gap: 0.5rem; font-weight: 800; }
+.farm-xp { width: 120px; height: 12px; border-radius: 999px; overflow: hidden; background: var(--border-color); }
+.farm-xp span { display: block; height: 100%; background: linear-gradient(90deg, #facc15, #f97316); transition: width 0.4s; }
+
+.farm-board-wrap {
+  position: relative;
+  /* El lienzo mide 1000 × 640; que quepa también en pantallas bajas. */
+  width: min(100%, 900px, max(280px, calc((90dvh - 330px) * 1.5625)));
+  aspect-ratio: 1000 / 640;
+  border-radius: 18px; overflow: hidden;
+  box-shadow: 0 6px 20px var(--shadow-color, rgba(0, 0, 0, 0.2));
+}
+.farm-board { width: 100%; height: 100%; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+.farm-board canvas { display: block; }
+
+.farm-toast {
+  position: absolute; left: 50%; bottom: 6%; transform: translateX(-50%); z-index: 3;
+  padding: 0.5rem 1rem; border-radius: 999px; font-weight: 700; pointer-events: none;
+  color: #fff; background: rgba(31, 41, 55, 0.88); animation: farm-pop 0.25s ease-out;
+  max-width: 90%; font-size: clamp(0.8rem, 2.4vw, 1rem);
+}
+
+.farm-overlay {
+  position: absolute; inset: 0; z-index: 4; display: flex; align-items: center; justify-content: center;
+  padding: 0.6rem; background: rgba(15, 23, 42, 0.35);
+}
+.farm-ask, .farm-levelup, .farm-shop {
+  background: var(--card-bg); color: var(--text-color); border: 3px solid var(--farm-green);
+  border-radius: 20px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3); animation: farm-pop 0.25s ease-out;
+}
+.farm-ask { padding: 1rem 1.2rem; font-weight: 700; }
+.farm-ask p { margin: 0 0 0.8rem; font-size: 1.1rem; }
+.farm-ask-actions { display: flex; gap: 0.6rem; justify-content: center; flex-wrap: wrap; }
+
+.farm-levelup { padding: 1rem 1.6rem; display: flex; flex-direction: column; align-items: center; gap: 0.35rem; }
+.farm-levelup p { margin: 0; }
+.farm-levelup-title { font-size: 1.5rem; font-weight: 800; color: var(--farm-green); }
+.farm-levelup-n { font-size: 1.2rem; font-weight: 800; }
+.farm-levelup-new { font-size: 1.3rem; }
+.farm-confetti { font-size: 1.8rem; letter-spacing: 0.2em; animation: farm-bounce 0.8s ease-in-out infinite alternate; }
+
+.farm-shop { width: min(560px, 100%); max-height: 100%; overflow: auto; padding: 0.7rem; }
+.farm-shop-head { display: flex; align-items: center; gap: 0.6rem; }
+.farm-shop-head h3 { margin: 0; flex: 1; text-align: left; font-size: 1.2rem; }
+.farm-x { font: inherit; font-size: 1.1rem; width: 2.2rem; height: 2.2rem; border-radius: 50%; cursor: pointer; border: 2px solid var(--border-color); background: var(--card-bg); color: var(--text-color); }
+.farm-tabs { display: flex; gap: 0.4rem; margin: 0.6rem 0; }
+.farm-tab {
+  flex: 1; font: inherit; font-weight: 700; padding: 0.45rem; cursor: pointer; border-radius: 12px;
+  color: var(--text-color); background: var(--card-bg); border: 2px solid var(--border-color);
+}
+.farm-tab.is-on { color: #fff; background: var(--farm-green); border-color: var(--farm-green); }
+.farm-items { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 0.5rem; }
+.farm-item {
+  width: 100%; display: flex; flex-direction: column; align-items: center; gap: 0.15rem; padding: 0.5rem 0.3rem;
+  font: inherit; cursor: pointer; border-radius: 14px; color: var(--text-color);
+  background: color-mix(in srgb, var(--farm-green) 8%, var(--card-bg)); border: 2px solid var(--border-color);
+  transition: transform 0.12s;
+}
+.farm-item:hover:not(:disabled) { transform: scale(1.04); border-color: var(--farm-green); }
+.farm-item:disabled { cursor: default; opacity: 0.55; }
+.farm-item-emoji { font-size: 2.2rem; line-height: 1.2; }
+.farm-item-name { font-weight: 700; font-size: 0.95rem; }
+.farm-item-price { font-weight: 800; font-size: 0.9rem; }
+.farm-land { display: flex; flex-direction: column; align-items: center; gap: 0.6rem; padding: 0.4rem; }
+.farm-land p { margin: 0; }
+.farm-restart { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.5rem; margin-top: 0.8rem; opacity: 0.9; }
+
+.farm-seeds { display: flex; gap: 0.4rem; width: min(900px, 100%); overflow-x: auto; padding: 0.2rem 0.1rem 0.4rem; justify-content: safe center; }
+.farm-seed {
+  flex: 0 0 auto; min-width: 84px; display: flex; flex-direction: column; align-items: center; gap: 0.05rem; padding: 0.35rem 0.5rem;
+  font: inherit; cursor: pointer; border-radius: 14px; color: var(--text-color);
+  background: var(--card-bg); border: 3px solid var(--border-color); transition: transform 0.12s;
+}
+.farm-seed.is-on { border-color: var(--farm-green); background: color-mix(in srgb, var(--farm-green) 16%, var(--card-bg)); transform: translateY(-3px); }
+.farm-seed.is-poor .farm-seed-cost { color: #dc2626; }
+.farm-seed:disabled { cursor: default; opacity: 0.5; }
+.farm-seed-emoji { font-size: 1.9rem; line-height: 1.2; }
+.farm-seed-name { font-size: 0.8rem; font-weight: 700; }
+.farm-seed-cost { font-size: 0.8rem; font-weight: 800; }
+
+.farm-help { margin: 0; max-width: 640px; font-size: 0.95rem; opacity: 0.85; }
+.farm-note { margin: 0; font-size: 0.8rem; opacity: 0.7; max-width: 520px; }
+
+.farm-btn {
+  font: inherit; font-weight: 700; padding: 0.5rem 1rem; cursor: pointer;
+  color: var(--text-color); background: var(--card-bg);
+  border: 2px solid var(--border-color); border-radius: 999px;
+}
+.farm-btn:disabled { opacity: 0.45; cursor: default; }
+.farm-btn--primary { color: #fff; background: var(--farm-green); border-color: var(--farm-green); }
+.farm-btn--danger { color: #fff; background: #dc2626; border-color: #dc2626; }
+.farm-btn--ghost { font-size: 0.9rem; padding: 0.35rem 0.8rem; }
+
+@keyframes farm-pop { from { transform: scale(0.85); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+.farm-toast { animation-name: farm-toast-in; }
+@keyframes farm-toast-in { from { transform: translate(-50%, 8px); opacity: 0; } to { transform: translate(-50%, 0); opacity: 1; } }
+@keyframes farm-bounce { from { transform: translateY(0); } to { transform: translateY(-6px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .farm-confetti, .farm-toast, .farm-ask, .farm-levelup, .farm-shop { animation: none; }
+}
+@media (max-width: 520px) {
+  .farm-coins { font-size: 1.05rem; }
+  .farm-xp { width: 80px; }
+  .farm-seed { min-width: 70px; }
+  .farm-seed-emoji { font-size: 1.6rem; }
+}

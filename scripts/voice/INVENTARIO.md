@@ -29,6 +29,7 @@ Las frases con muchas combinaciones se graban por trozos y la web las encadena:
 | schoolThings | 37 | 37 | 37 | 37 |
 | connectPaths | 76 | 76 | 76 | 76 |
 | oddOneOut | 152 | 152 | 152 | 152 |
+| farm | 2 | 2 | 2 | 2 |
 | twinAnimals | 42 | 42 | 42 | 42 |
 | quizRocket | 369 | 367 | 369 | 371 |
 | storyMaker | 69 | 69 | 69 | 69 |
@@ -44,7 +45,7 @@ Las frases con muchas combinaciones se graban por trozos y la web las encadena:
 | screwJam | 2 | 2 | 2 | 2 |
 | sudoku | 2 | 2 | 2 | 2 |
 | maze | 19 | 19 | 19 | 19 |
-| **Total sin repetir** | **2462** | **2481** | **2474** | **2492** |
+| **Total sin repetir** | **2464** | **2483** | **2476** | **2494** |
 
 Cada idioma se graba con dos voces (femenina y masculina).
 
@@ -744,6 +745,13 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - La sandía es una fruta. ¡Inténtalo otra vez!
 - La vaca es un animal. ¡Inténtalo otra vez!
 - La zapatilla es ropa. ¡Inténtalo otra vez!
+
+</details>
+
+<details><summary>farm (2)</summary>
+
+- ¡Has subido de nivel!
+- ¡Planta, riega y cosecha para hacer crecer tu granja!
 
 </details>
 
@@ -3515,6 +3523,13 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - Yes! The watermelon is not a vehicle.
 - Yes! The watermelon is not an animal.
 - Yes! The watermelon is not something to wear.
+
+</details>
+
+<details><summary>farm (2)</summary>
+
+- Level up!
+- Plant, water and harvest to grow your farm!
 
 </details>
 
@@ -6304,6 +6319,13 @@ Cada idioma se graba con dos voces (femenina y masculina).
 
 </details>
 
+<details><summary>farm (2)</summary>
+
+- Planta, rega e colhe para fazer crescer a tua quinta!
+- Subiste de nível!
+
+</details>
+
 <details><summary>twinAnimals (42)</summary>
 
 - Abelha
@@ -9079,6 +9101,13 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - Oui ! Le vélo, ce n'est pas un fruit.
 - Oui ! Le vélo, ce n'est pas un jouet.
 - Oui ! Le vélo, ce n'est pas un vêtement.
+
+</details>
+
+<details><summary>farm (2)</summary>
+
+- Plante, arrose et récolte pour faire grandir ta ferme !
+- Tu passes au niveau supérieur !
 
 </details>
 
