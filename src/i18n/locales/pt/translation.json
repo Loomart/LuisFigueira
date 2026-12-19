@@ -382,6 +382,10 @@
         "title": "As vogais",
         "description": "Ouve e descobre com que vogal começa cada desenho: A, E, I, O, U."
       },
+      "timesTables": {
+        "title": "Tabuada",
+        "description": "Do 1 ao 5 ou do 1 ao 10: vê a tabuada, escolhe ou escreve a resposta."
+      },
       "colors": {
         "title": "Cores",
         "description": "Ouve a cor e toca no desenho dessa cor."
@@ -1266,6 +1270,55 @@
       "progress": "Pergunta {{round}} de {{total}}",
       "playAgain": "Outra vez",
       "nextLevel": "Nível seguinte"
+    },
+    "timesTables": {
+      "intro": "Vamos praticar a tabuada!",
+      "pickTables": "Que tabuadas?",
+      "presets": {
+        "small": "Do 1 ao 5",
+        "all": "Do 1 ao 10"
+      },
+      "known": "Sabes {{known}} de {{total}}",
+      "dots": "Bolinhas para contar",
+      "modes": {
+        "learn": {
+          "title": "Ver a tabuada",
+          "hint": "Toca em cada conta e ouve"
+        },
+        "choose": {
+          "title": "Escolhe a resposta",
+          "hint": "Qual é o resultado?"
+        },
+        "type": {
+          "title": "Escreve a resposta",
+          "hint": "Com o teclado de números"
+        }
+      },
+      "noSave": "Sem cookies de preferências, as tabuadas escolhidas e as medalhas perdem-se ao fechar a página.",
+      "menu": "Menu",
+      "tableOf": "Tabuada do {{n}}",
+      "learnHelp": "Toca em cada conta para ver o resultado.",
+      "showAll": "Ver tudo",
+      "hideAll": "Tapar tudo",
+      "progress": "Pergunta {{n}} de {{total}}",
+      "listenAgain": "Ouvir outra vez",
+      "keypad": "Teclado de números",
+      "delete": "Apagar",
+      "check": "Verificar",
+      "dotsLabel": "{{rows}} filas de {{cols}} bolinhas",
+      "question": "Quanto é {{a}} vezes {{b}}?",
+      "fact": "{{a}} vezes {{b}}, {{c}}.",
+      "praise": [
+        "Muito bem!",
+        "Isso mesmo!",
+        "Boa!"
+      ],
+      "tryAgain": "Quase! Tenta outra vez.",
+      "wellDone": "Fizeste um ótimo trabalho!",
+      "keepGoing": "Continua a praticar, cada vez corre melhor!",
+      "score": "À primeira: {{right}} de {{total}}",
+      "newMedal": "Medalha para a tabuada do {{n}}!",
+      "playAgain": "Outra vez"
     },
     "drawNumbers": {
       "prompt": "Desenha o número {{number}}",
@@ -2237,6 +2290,13 @@
     "menu": "Menu",
     "more": "Mais"
   },
+  "share": {
+    "button": "Partilhar este site",
+    "title": "Luis Figueira",
+    "text": "Vê este site",
+    "copied": "Ligação copiada",
+    "failed": "Não foi possível copiar a ligação"
+  },
   "notFound": {
     "title": "Página não encontrada",
     "text": "A página que procura não existe ou foi movida.",
@@ -2428,6 +2488,11 @@
         "twinAnimals": {
           "handSize": "Cartas de cada jogador em «Vira-as todas» e «Larga as cartas»",
           "penaltyMs": "Pausa depois de tocar no animal errado"
+        },
+        "timesTables": {
+          "rounds": "Perguntas por jogo",
+          "options": "Respostas para escolher",
+          "maxFactor": "Cada tabuada vai até ×"
         },
         "farm": {
           "speed": "Velocidade: as plantas e os animais vão tantas vezes mais depressa"

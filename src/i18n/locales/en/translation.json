@@ -382,6 +382,10 @@
         "title": "Vowels",
         "description": "Listen and find which vowel each picture starts with: A, E, I, O, U."
       },
+      "timesTables": {
+        "title": "Times tables",
+        "description": "1 to 5 or 1 to 10: look at the table, pick or type the answer."
+      },
       "colors": {
         "title": "Colors",
         "description": "Listen to the color and tap the picture that matches."
@@ -1266,6 +1270,55 @@
       "progress": "Question {{round}} of {{total}}",
       "playAgain": "Play again",
       "nextLevel": "Next level"
+    },
+    "timesTables": {
+      "intro": "Let's practise the times tables!",
+      "pickTables": "Which tables?",
+      "presets": {
+        "small": "1 to 5",
+        "all": "1 to 10"
+      },
+      "known": "You know {{known}} of {{total}}",
+      "dots": "Dots to count",
+      "modes": {
+        "learn": {
+          "title": "Look at the table",
+          "hint": "Tap each sum and listen"
+        },
+        "choose": {
+          "title": "Pick the answer",
+          "hint": "What's the result?"
+        },
+        "type": {
+          "title": "Type the answer",
+          "hint": "With the number pad"
+        }
+      },
+      "noSave": "Without preference cookies, the chosen tables and medals are lost when you close the page.",
+      "menu": "Menu",
+      "tableOf": "{{n}} times table",
+      "learnHelp": "Tap each sum to see the result.",
+      "showAll": "Show all",
+      "hideAll": "Hide all",
+      "progress": "Question {{n}} of {{total}}",
+      "listenAgain": "Listen again",
+      "keypad": "Number pad",
+      "delete": "Delete",
+      "check": "Check",
+      "dotsLabel": "{{rows}} rows of {{cols}} dots",
+      "question": "What is {{a}} times {{b}}?",
+      "fact": "{{a}} times {{b}} is {{c}}.",
+      "praise": [
+        "Well done!",
+        "That's right!",
+        "Great!"
+      ],
+      "tryAgain": "Almost! Try again.",
+      "wellDone": "You did brilliantly!",
+      "keepGoing": "Keep practising, you're getting better every time!",
+      "score": "First try: {{right}} of {{total}}",
+      "newMedal": "A medal for the {{n}} times table!",
+      "playAgain": "Play again"
     },
     "drawNumbers": {
       "prompt": "Draw the number {{number}}",
@@ -2220,6 +2273,13 @@
     "menu": "Menu",
     "more": "More"
   },
+  "share": {
+    "button": "Share this site",
+    "title": "Luis Figueira",
+    "text": "Have a look at this website",
+    "copied": "Link copied",
+    "failed": "Could not copy the link"
+  },
   "notFound": {
     "title": "Page not found",
     "text": "The page you're looking for doesn't exist or has been moved.",
@@ -2411,6 +2471,11 @@
         "twinAnimals": {
           "handSize": "Cards per player in \"Flip them all\" and \"Drop your cards\"",
           "penaltyMs": "Pause after tapping the wrong animal"
+        },
+        "timesTables": {
+          "rounds": "Questions per game",
+          "options": "Answers to choose from",
+          "maxFactor": "Each table goes up to ×"
         },
         "farm": {
           "speed": "Speed: plants and animals go this many times faster"

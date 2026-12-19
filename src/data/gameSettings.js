@@ -123,6 +123,11 @@ export const GAME_SETTINGS = {
     maxNumber: { default: 50, min: 20, max: 50, step: 5 }, // números del 1 a este
     orderCount: { default: 5, min: 3, max: 7, step: 1 }, // fichas que hay que ordenar
   },
+  timesTables: {
+    rounds: { default: 10, min: 3, max: 30, step: 1 }, // preguntas por partida
+    options: { default: 4, min: 2, max: 6, step: 1 }, // respuestas para elegir
+    maxFactor: { default: 10, min: 5, max: 10, step: 1 }, // cada tabla llega hasta × este número
+  },
   tapTheFly: {
     seconds: { default: 45, min: 15, max: 120, step: 5, unit: 's' },
     bonusSeconds: { default: 5, min: 1, max: 15, step: 1, unit: 's' }, // segundos de la mosca del reloj
