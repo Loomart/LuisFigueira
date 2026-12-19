@@ -78,7 +78,9 @@ export const GAME_SETTINGS = {
   },
   twinAnimals: {
     handSize: { default: 4, min: 2, max: 6, step: 1 }, // cartas de cada niño en "Dales la vuelta" y "Suelta tus cartas"
-    penaltyMs: { default: 1500, min: 0, max: 5000, step: 250, unit: 'ms' }, // pausa tras tocar un animal que no es
+    // Pausa tras tocar un animal que no es. 0 por defecto: con 1,5 s los peques se quedaban
+    // bloqueados (tocaban dos veces o con varios dedos) y parecía que el juego no respondía.
+    penaltyMs: { default: 0, min: 0, max: 5000, step: 250, unit: 'ms' },
   },
   oddOneOut: {
     rounds: { default: 6, min: 1, max: 20, step: 1 },

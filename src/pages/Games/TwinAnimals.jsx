@@ -25,7 +25,7 @@ const who = (t, color) => {
 const Card = ({ card, onTap, down, label, small, highlight }) => {
   const { t } = useTranslation();
   if (down) {
-    return <div className={`ta-card ta-card-back${small ? ' ta-small' : ''}`} role="img" aria-label={t('games.twinAnimals.flipped')}>🐾</div>;
+    return <div className={`ta-card ta-card-back${small ? ' ta-small' : ''}`} role="img" aria-label={t('games.twinAnimals.flipped')}><span>🐾</span></div>;
   }
   return (
     <div className={`ta-card${small ? ' ta-small' : ''}`} role="group" aria-label={label}>
@@ -118,7 +118,11 @@ const Panel = ({ game, seat, rotated, onTap, now }) => {
         {side}
       </div>
       <span className="ta-tag">{capitalize(color)} · {scoreOf(game, seat)} 🃏</span>
-      {mine && <span key={last.n} className={`ta-burst${last.ok ? '' : ' ta-burst-bad'}`} aria-hidden="true">{last.ok ? '✔️' : '⏳'}</span>}
+      {mine && (
+        <span key={last.n} className={`ta-burst${last.ok ? '' : ' ta-burst-bad'}`} aria-hidden="true">
+          {last.ok ? '✔️' : frozen ? '⏳' : '❌'}
+        </span>
+      )}
     </div>
   );
 };
@@ -174,10 +178,18 @@ const TwinAnimals = ({ settings }) => {
     }
   }, [speak, t, animalName]);
 
+  // Último acierto de cada niño: un segundo toque al mismo animal justo después (dedo que
+  // rebota, o tocarlo también en la otra carta) no cuenta como fallo.
+  const lastHit = useRef({});
   const onTap = useCallback((seat, animal, source) => {
     const g = gameRef.current;
     if (!g || stageRef.current !== 'play') return;
-    apply(tap(g, seat, animal, source, { now: Date.now(), penaltyMs }));
+    const now = Date.now();
+    const prev = lastHit.current[seat];
+    if (prev && prev.animal === animal && now - prev.at < 1200) return;
+    const next = tap(g, seat, animal, source, { now, penaltyMs });
+    if (next.last?.ok && next.last.seat === seat) lastHit.current[seat] = { animal, at: now };
+    apply(next);
   }, [apply, penaltyMs]);
 
   // Quita el "congelado" de un niño que ha fallado cuando se acaba su pausa.

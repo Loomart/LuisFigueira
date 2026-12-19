@@ -26,9 +26,11 @@ Juego de rapidez para **2 a 4 niños en la misma pantalla** (una tableta en la m
 ## Reglas de la interfaz
 
 - Cada niño tiene su zona con su color (rojo, azul, verde, amarillo): una copia de la carta del centro mirando hacia él y sus cartas (en `gift`, las de los demás, con el borde de su color). Con 2 niños: uno abajo y otro arriba girado 180°; con 3-4: dos abajo y el resto arriba girados. Entre medias, el marcador.
-- Se toca con `pointerdown` (varios dedos a la vez, en zonas distintas, funcionan). Vale tocar el animal en la carta propia o en la copia del centro.
-- Fallo: la zona se queda gris `penaltyMs` (⏳). Acierto: el animal salta, ✔️ y la voz dice su nombre.
-- Ajustes del panel (`GAME_SETTINGS.twinAnimals`): `handSize` (2-6, por defecto 4) y `penaltyMs` (0-5000, por defecto 1500).
+- Se toca con `pointerdown` (varios dedos a la vez, en zonas distintas, funcionan). Vale tocar el animal en la carta propia o en la copia del centro. Volver a tocar el mismo animal en 1,2 s tras acertar (dedo que rebota, o tocarlo también en la otra carta) no cuenta.
+- El tablero lleva `touch-action: none` y la ventana no hace scroll: arrastrar el dedo no mueve la página.
+- Fallo: ❌. Si el panel pone `penaltyMs` > 0, además la zona se queda gris ese tiempo (⏳). Acierto: el animal salta, ✔️ y la voz dice su nombre.
+- Ajustes del panel (`GAME_SETTINGS.twinAnimals`): `handSize` (2-6, por defecto 4) y `penaltyMs` (0-5000, por defecto 0: con 1,5 s los peques se quedaban bloqueados).
+- Ojo con `cqi`: se mide contra el contenedor de fuera, nunca contra el propio elemento; por eso el 🐾 de la carta boca abajo va en un `span` hijo (si no, salía gigante y tapaba las demás cartas).
 - Voz (bloque `twinAnimals` de `scripts/voice/inventory.mjs`): nombre de cada animal, «¡Ya!», empate, quién gana (4 colores) y las reglas de los 5 modos.
 - No guarda nada.
 
