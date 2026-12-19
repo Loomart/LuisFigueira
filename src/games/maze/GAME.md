@@ -8,7 +8,7 @@
 | `hex` | Panal | 3×3 → 9×12 hexágonos | arriba a la izquierda → abajo a la derecha |
 | `round` | Redondos | 2 → 8 anillos alrededor del centro | arriba, en el anillo de fuera → el centro |
 
-En los tres tipos la dificultad crece igual (`shapes.js`): el laberinto crece, hay más cruces (`branchy` baja de 1 a 0,45: de pasillos largos a muchos callejones) y aparecen estrellas ⭐ que hay que recoger antes de la meta (niveles 1-10: ninguna; 11-20: 1; 21-28: 2; 29-36: 3). Las estrellas están en callejones sin salida, al menos a 2 pasos del camino bueno. Todos los laberintos son **perfectos**: un solo camino entre dos casillas.
+En los tres tipos la dificultad crece igual (`shapes.js`): el laberinto crece, hay más cruces (`branchy` baja de 1 a 0,45: de pasillos largos a muchos callejones) y aparecen estrellas ⭐ que hay que recoger antes de la meta (niveles 1-10: ninguna; 11-20: 1; 21-28: 2; 29-36: 3). Las estrellas están en callejones sin salida, al menos a 2 pasos del camino bueno y nunca detrás de la meta (no hay que cruzar la meta para llegar a una estrella). Todos los laberintos son **perfectos**: un solo camino entre dos casillas.
 
 Temáticas (`themes.js`, solo aspecto y frases): ratón → queso, conejo → zanahoria, abeja → flor, pingüino → pez, cohete → planeta, perro → hueso.
 
@@ -53,3 +53,4 @@ Cambiar `model.js` (tallado, estrellas, rejillas) cambia los laberintos de las s
 - 2026-12-18: primera versión (108 niveles: cuadrados, panal y redondos; 6 temáticas; estrellas desde el nivel 11; pista).
 - 2026-12-18: el botón de pista solo aparece si se activa en el panel (`hints`, apagado por defecto).
 - 2026-12-18: la meta y las estrellas ya no se mueven (pedido de Luis).
+- 2026-12-19: ninguna estrella queda detrás de la meta (21 niveles la tenían: había que pasar por la meta para cogerla); niveles regenerados y `verify:maze` lo comprueba.
