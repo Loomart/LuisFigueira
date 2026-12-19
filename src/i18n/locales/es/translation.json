@@ -2376,7 +2376,8 @@
       "messages": "Mensajes",
       "users": "Usuarios",
       "games": "Juegos",
-      "predictor": "Predictor"
+      "predictor": "Predictor",
+      "visits": "Visitas"
     },
     "predictor": {
       "title": "Predictor",
@@ -2477,6 +2478,47 @@
         "duration": "Duración",
         "ok": "Correcta",
         "failed": "Fallida"
+      }
+    },
+    "visits": {
+      "title": "Visitas y tiempo por sección",
+      "subtitle": "Cuánto tiempo pasa cada visita en cada parte de la web (solo con la pestaña visible), con o sin cuenta.",
+      "period": "Periodo",
+      "days": "{{count}} días",
+      "reload": "Actualizar",
+      "empty": "Aún no hay datos en este periodo.",
+      "loadError": "No se pudo cargar el informe.",
+      "notInstalled": "Falta ejecutar supabase/page_time.sql en Supabase (SQL Editor).",
+      "visits": "Visitas",
+      "signedVisits": "Con cuenta",
+      "totalTime": "Tiempo total",
+      "avgTime": "Tiempo medio por visita",
+      "whereTitle": "Dónde pasan el tiempo",
+      "whereHint": "Reparto del tiempo total por sección.",
+      "gamesTitle": "Juegos",
+      "game": "Juego",
+      "time": "Tiempo",
+      "entriesTitle": "Por dónde entran y dónde se van",
+      "entriesHint": "«Rebote»: visitas que entraron por esa sección, no vieron otra y se fueron en menos de 15 segundos.",
+      "section": "Sección",
+      "entries": "Entradas",
+      "bounced": "Rebote",
+      "exits": "Salidas",
+      "usersTitle": "Usuarios con cuenta",
+      "usersHint": "Actividad de las cuentas que iniciaron sesión (un adulto puede usar la cuenta para varios niños).",
+      "noUsers": "Ninguna cuenta con actividad en este periodo.",
+      "last": "Última vez",
+      "sections": {
+        "about": "Sobre mí",
+        "portfolio": "Portfolio",
+        "cv": "Currículum",
+        "certifications": "Certificaciones",
+        "contact": "Contacto",
+        "games": "Juegos",
+        "crypto": "Cripto",
+        "genealogy": "Genealogía",
+        "privacy": "Privacidad",
+        "other": "Otras páginas"
       }
     }
   },
@@ -2884,7 +2926,7 @@
   "privacy": {
     "title": "Política de privacidad",
     "updated": "Última actualización: 19 de diciembre de 2026",
-    "intro": "Esta página explica qué datos personales recoge luis-figueira.net, para qué y qué puedes hacer con ellos. La web es un portfolio personal con juegos gratuitos para niños. No tiene anuncios ni seguimiento, solo un contador de visitas que no usa cookies, y nunca vende datos.",
+    "intro": "Esta página explica qué datos personales recoge luis-figueira.net, para qué y qué puedes hacer con ellos. La web es un portfolio personal con juegos gratuitos para niños. No tiene anuncios ni seguimiento, solo un contador de visitas y una medición del tiempo por sección, ambos sin cookies, y nunca vende datos.",
     "contactText": "¿Tienes dudas o quieres ver, corregir o borrar tus datos? Escribe a través del",
     "contactLink": "formulario de contacto",
     "sections": [
@@ -2932,6 +2974,12 @@
         "title": "Estadísticas de visitas",
         "paragraphs": [
           "Para saber cuánta gente visita la web usamos GoatCounter, un contador sin cookies ni identificadores. Por cada página vista recibe la página visitada, la web de procedencia, el tamaño de pantalla, el navegador y el país aproximado; no guarda tu dirección IP completa ni te sigue entre webs, y no cuenta el panel privado. Si tu navegador envía «No rastrear», no se cuenta nada."
+        ]
+      },
+      {
+        "title": "Tiempo en cada sección",
+        "paragraphs": [
+          "Para saber qué partes de la web se usan, la web mide los segundos que cada visita pasa en cada sección (juegos, currículo, cripto…), solo mientras la pestaña está visible, y el juego abierto. Se guarda en Supabase con un identificador al azar que solo vive en la memoria de la pestaña (sin cookies ni almacenamiento); no se guarda tu IP. Si has iniciado sesión, esa actividad queda asociada a tu cuenta y solo la ve el administrador; se borra al borrar la cuenta. Si tu navegador envía «No rastrear», no se mide nada."
         ]
       },
       {

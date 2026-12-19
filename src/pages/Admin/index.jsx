@@ -12,11 +12,13 @@ import MessagesPanel from './components/MessagesPanel';
 import UsersPanel from './components/UsersPanel';
 import GameSettingsPanel from './components/GameSettingsPanel';
 import PredictorPanel from './components/PredictorPanel';
+import VisitsPanel from './components/VisitsPanel';
 import { useAllGameSettings } from '../../hooks/useGameSettings';
 import { useAdminPermissions } from './hooks/useAdminPermissions';
 import { useMessages } from './hooks/useMessages';
 import { useUsers } from './hooks/useUsers';
 import { usePredictor } from './hooks/usePredictor';
+import { useVisits } from './hooks/useVisits';
 import './Admin.css';
 
 // Its own component so the predictor API is only called while this section is open.
@@ -24,6 +26,9 @@ const PredictorSection = ({ onNotice }) => {
   const data = usePredictor(true);
   return <PredictorPanel data={data} onNotice={onNotice} />;
 };
+
+// Igual: el informe de visitas solo se pide mientras esta sección está abierta.
+const VisitsSection = () => <VisitsPanel data={useVisits(true)} />;
 
 /**
  * Admin page. Renders its own login / limited-access states (ProtectedRoute does not redirect).
@@ -92,12 +97,15 @@ const Admin = () => {
     can(PERMISSIONS.EDIT_CONTENT) && { id: 'games', icon: '🎮' },
     // Solo admin: la API del predictor vuelve a comprobarlo con la sesión.
     can(PERMISSIONS.SYSTEM_SETTINGS) && { id: 'predictor', icon: '🔮' },
+    // Solo admin: la función time_report() de Supabase vuelve a comprobarlo.
+    can(PERMISSIONS.SYSTEM_SETTINGS) && { id: 'visits', icon: '📊' },
   ].filter(Boolean);
   const requested = params.get('s');
   const active = sections.some((x) => x.id === requested) ? requested : sections[0]?.id;
 
   const selectSection = (id) => setParams({ s: id });
   const showPredictor = Boolean(user) && hasAccess && active === 'predictor' && realCan(PERMISSIONS.SYSTEM_SETTINGS);
+  const showVisits = Boolean(user) && hasAccess && active === 'visits' && realCan(PERMISSIONS.SYSTEM_SETTINGS);
   const selectGame = (g) => setParams({ s: 'games', g }, { replace: true });
 
   return (
@@ -151,6 +159,7 @@ const Admin = () => {
               />
             )}
             {showPredictor && <PredictorSection onNotice={setNotice} />}
+            {showVisits && <VisitsSection />}
             {!active && <p className="admin-muted">{t('admin.noModules')}</p>}
           </main>
         </div>

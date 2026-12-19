@@ -2355,7 +2355,8 @@
       "messages": "Messages",
       "users": "Users",
       "games": "Games",
-      "predictor": "Predictor"
+      "predictor": "Predictor",
+      "visits": "Visits"
     },
     "predictor": {
       "title": "Predictor",
@@ -2456,6 +2457,47 @@
         "duration": "Duration",
         "ok": "OK",
         "failed": "Failed"
+      }
+    },
+    "visits": {
+      "title": "Visits and time per section",
+      "subtitle": "How long each visit spends in each part of the site (only while the tab is visible), signed in or not.",
+      "period": "Period",
+      "days": "{{count}} days",
+      "reload": "Refresh",
+      "empty": "No data in this period yet.",
+      "loadError": "The report could not be loaded.",
+      "notInstalled": "supabase/page_time.sql still needs to be run in Supabase (SQL Editor).",
+      "visits": "Visits",
+      "signedVisits": "Signed in",
+      "totalTime": "Total time",
+      "avgTime": "Average time per visit",
+      "whereTitle": "Where the time goes",
+      "whereHint": "Share of the total time by section.",
+      "gamesTitle": "Games",
+      "game": "Game",
+      "time": "Time",
+      "entriesTitle": "Where they enter and where they leave",
+      "entriesHint": "\"Bounce\": visits that entered through that section, saw nothing else and left in under 15 seconds.",
+      "section": "Section",
+      "entries": "Entries",
+      "bounced": "Bounce",
+      "exits": "Exits",
+      "usersTitle": "Signed-in users",
+      "usersHint": "Activity of accounts that signed in (a grown-up may use one account for several children).",
+      "noUsers": "No account with activity in this period.",
+      "last": "Last seen",
+      "sections": {
+        "about": "About me",
+        "portfolio": "Portfolio",
+        "cv": "Resume",
+        "certifications": "Certifications",
+        "contact": "Contact",
+        "games": "Games",
+        "crypto": "Crypto",
+        "genealogy": "Genealogy",
+        "privacy": "Privacy",
+        "other": "Other pages"
       }
     }
   },
@@ -2863,7 +2905,7 @@
   "privacy": {
     "title": "Privacy policy",
     "updated": "Last updated: 19 December 2026",
-    "intro": "This page explains what personal data luis-figueira.net collects, why, and what you can do about it. The site is a personal portfolio with free games for children. It has no ads and no tracking, only a visit counter that uses no cookies, and never sells data.",
+    "intro": "This page explains what personal data luis-figueira.net collects, why, and what you can do about it. The site is a personal portfolio with free games for children. It has no ads and no tracking, only a visit counter and a measure of time per section, both without cookies, and never sells data.",
     "contactText": "Questions, or want to see, fix or delete your data? Write through the",
     "contactLink": "contact form",
     "sections": [
@@ -2911,6 +2953,12 @@
         "title": "Visit statistics",
         "paragraphs": [
           "To know how many people visit the site we use GoatCounter, a counter with no cookies or identifiers. For each page view it receives the page visited, the referring site, the screen size, the browser and the approximate country; it does not store your full IP address or follow you across sites, and it does not count the private panel. If your browser sends \"Do Not Track\", nothing is counted."
+        ]
+      },
+      {
+        "title": "Time in each section",
+        "paragraphs": [
+          "To know which parts of the site are used, the site measures the seconds each visit spends in each section (games, resume, crypto…), only while the tab is visible, plus which game is open. It is stored in Supabase with a random identifier that only lives in the tab's memory (no cookies or storage); your IP is not stored. If you are signed in, that activity is tied to your account and only the administrator can see it; it is deleted with the account. If your browser sends \"Do Not Track\", nothing is measured."
         ]
       },
       {

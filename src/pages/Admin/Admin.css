@@ -315,3 +315,14 @@
 .game-settings-card label { display: flex; flex-direction: column; font-weight: 600; }
 .game-settings-card small { font-weight: 400; }
 .game-settings-toggle input { width: 1.1rem; height: 1.1rem; vertical-align: middle; cursor: pointer; }
+
+/* Visitas: reparto del tiempo por sección */
+.visits-bars { list-style: none; margin: 0.5rem 0 1.5rem; padding: 0; display: grid; gap: 0.5rem; }
+.visits-bars li { display: grid; grid-template-columns: minmax(7rem, 11rem) 1fr minmax(8rem, auto); align-items: center; gap: 0.75rem; }
+.visits-bar-track { height: 0.75rem; border-radius: 999px; background: var(--border-color, rgba(128, 128, 128, 0.25)); overflow: hidden; }
+.visits-bar-fill { display: block; height: 100%; border-radius: 999px; background: var(--primary-color, #4f7cff); }
+.visits-bar-value { font-variant-numeric: tabular-nums; text-align: right; }
+@media (max-width: 600px) {
+  .visits-bars li { grid-template-columns: 1fr auto; }
+  .visits-bar-track { grid-column: 1 / -1; order: 3; }
+}
