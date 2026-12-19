@@ -35,13 +35,14 @@ Las frases con muchas combinaciones se graban por trozos y la web las encadena:
 | spotTheDifference | 12 | 12 | 12 | 12 |
 | alphabet | 82 | 105 | 79 | 105 |
 | lettersNumbers | 388 | 383 | 383 | 383 |
+| timesTables | 216 | 216 | 216 | 216 |
 | tapTheFly | 229 | 228 | 246 | 236 |
 | clock | 151 | 151 | 151 | 151 |
 | trafficJam | 2 | 2 | 2 | 2 |
 | screwJam | 2 | 2 | 2 | 2 |
 | sudoku | 2 | 2 | 2 | 2 |
 | maze | 19 | 19 | 19 | 19 |
-| **Total sin repetir** | **1819** | **1838** | **1831** | **1844** |
+| **Total sin repetir** | **2033** | **2052** | **2045** | **2058** |
 
 Cada idioma se graba con dos voces (femenina y masculina).
 
@@ -1709,6 +1710,227 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - veintiuno
 - ye
 - zeta
+
+</details>
+
+<details><summary>timesTables (216)</summary>
+
+- ¡Casi! Prueba otra vez.
+- ¡Eso es!
+- ¡Genial!
+- ¡Lo has hecho genial!
+- ¡Medalla para la tabla del cinco!
+- ¡Medalla para la tabla del cuatro!
+- ¡Medalla para la tabla del diez!
+- ¡Medalla para la tabla del dos!
+- ¡Medalla para la tabla del nueve!
+- ¡Medalla para la tabla del ocho!
+- ¡Medalla para la tabla del seis!
+- ¡Medalla para la tabla del siete!
+- ¡Medalla para la tabla del tres!
+- ¡Medalla para la tabla del uno!
+- ¡Muy bien!
+- ¡Sigue practicando, cada vez te sale mejor!
+- ¿Cuánto es cinco por cinco?
+- ¿Cuánto es cinco por cuatro?
+- ¿Cuánto es cinco por diez?
+- ¿Cuánto es cinco por dos?
+- ¿Cuánto es cinco por nueve?
+- ¿Cuánto es cinco por ocho?
+- ¿Cuánto es cinco por seis?
+- ¿Cuánto es cinco por siete?
+- ¿Cuánto es cinco por tres?
+- ¿Cuánto es cinco por uno?
+- ¿Cuánto es cuatro por cinco?
+- ¿Cuánto es cuatro por cuatro?
+- ¿Cuánto es cuatro por diez?
+- ¿Cuánto es cuatro por dos?
+- ¿Cuánto es cuatro por nueve?
+- ¿Cuánto es cuatro por ocho?
+- ¿Cuánto es cuatro por seis?
+- ¿Cuánto es cuatro por siete?
+- ¿Cuánto es cuatro por tres?
+- ¿Cuánto es cuatro por uno?
+- ¿Cuánto es diez por cinco?
+- ¿Cuánto es diez por cuatro?
+- ¿Cuánto es diez por diez?
+- ¿Cuánto es diez por dos?
+- ¿Cuánto es diez por nueve?
+- ¿Cuánto es diez por ocho?
+- ¿Cuánto es diez por seis?
+- ¿Cuánto es diez por siete?
+- ¿Cuánto es diez por tres?
+- ¿Cuánto es diez por uno?
+- ¿Cuánto es dos por cinco?
+- ¿Cuánto es dos por cuatro?
+- ¿Cuánto es dos por diez?
+- ¿Cuánto es dos por dos?
+- ¿Cuánto es dos por nueve?
+- ¿Cuánto es dos por ocho?
+- ¿Cuánto es dos por seis?
+- ¿Cuánto es dos por siete?
+- ¿Cuánto es dos por tres?
+- ¿Cuánto es dos por uno?
+- ¿Cuánto es nueve por cinco?
+- ¿Cuánto es nueve por cuatro?
+- ¿Cuánto es nueve por diez?
+- ¿Cuánto es nueve por dos?
+- ¿Cuánto es nueve por nueve?
+- ¿Cuánto es nueve por ocho?
+- ¿Cuánto es nueve por seis?
+- ¿Cuánto es nueve por siete?
+- ¿Cuánto es nueve por tres?
+- ¿Cuánto es nueve por uno?
+- ¿Cuánto es ocho por cinco?
+- ¿Cuánto es ocho por cuatro?
+- ¿Cuánto es ocho por diez?
+- ¿Cuánto es ocho por dos?
+- ¿Cuánto es ocho por nueve?
+- ¿Cuánto es ocho por ocho?
+- ¿Cuánto es ocho por seis?
+- ¿Cuánto es ocho por siete?
+- ¿Cuánto es ocho por tres?
+- ¿Cuánto es ocho por uno?
+- ¿Cuánto es seis por cinco?
+- ¿Cuánto es seis por cuatro?
+- ¿Cuánto es seis por diez?
+- ¿Cuánto es seis por dos?
+- ¿Cuánto es seis por nueve?
+- ¿Cuánto es seis por ocho?
+- ¿Cuánto es seis por seis?
+- ¿Cuánto es seis por siete?
+- ¿Cuánto es seis por tres?
+- ¿Cuánto es seis por uno?
+- ¿Cuánto es siete por cinco?
+- ¿Cuánto es siete por cuatro?
+- ¿Cuánto es siete por diez?
+- ¿Cuánto es siete por dos?
+- ¿Cuánto es siete por nueve?
+- ¿Cuánto es siete por ocho?
+- ¿Cuánto es siete por seis?
+- ¿Cuánto es siete por siete?
+- ¿Cuánto es siete por tres?
+- ¿Cuánto es siete por uno?
+- ¿Cuánto es tres por cinco?
+- ¿Cuánto es tres por cuatro?
+- ¿Cuánto es tres por diez?
+- ¿Cuánto es tres por dos?
+- ¿Cuánto es tres por nueve?
+- ¿Cuánto es tres por ocho?
+- ¿Cuánto es tres por seis?
+- ¿Cuánto es tres por siete?
+- ¿Cuánto es tres por tres?
+- ¿Cuánto es tres por uno?
+- ¿Cuánto es uno por cinco?
+- ¿Cuánto es uno por cuatro?
+- ¿Cuánto es uno por diez?
+- ¿Cuánto es uno por dos?
+- ¿Cuánto es uno por nueve?
+- ¿Cuánto es uno por ocho?
+- ¿Cuánto es uno por seis?
+- ¿Cuánto es uno por siete?
+- ¿Cuánto es uno por tres?
+- ¿Cuánto es uno por uno?
+- Cinco por cinco, veinticinco.
+- Cinco por cuatro, veinte.
+- Cinco por diez, cincuenta.
+- Cinco por dos, diez.
+- Cinco por nueve, cuarenta y cinco.
+- Cinco por ocho, cuarenta.
+- Cinco por seis, treinta.
+- Cinco por siete, treinta y cinco.
+- Cinco por tres, quince.
+- Cinco por uno, cinco.
+- Cuatro por cinco, veinte.
+- Cuatro por cuatro, dieciséis.
+- Cuatro por diez, cuarenta.
+- Cuatro por dos, ocho.
+- Cuatro por nueve, treinta y seis.
+- Cuatro por ocho, treinta y dos.
+- Cuatro por seis, veinticuatro.
+- Cuatro por siete, veintiocho.
+- Cuatro por tres, doce.
+- Cuatro por uno, cuatro.
+- Diez por cinco, cincuenta.
+- Diez por cuatro, cuarenta.
+- Diez por diez, cien.
+- Diez por dos, veinte.
+- Diez por nueve, noventa.
+- Diez por ocho, ochenta.
+- Diez por seis, sesenta.
+- Diez por siete, setenta.
+- Diez por tres, treinta.
+- Diez por uno, diez.
+- Dos por cinco, diez.
+- Dos por cuatro, ocho.
+- Dos por diez, veinte.
+- Dos por dos, cuatro.
+- Dos por nueve, dieciocho.
+- Dos por ocho, dieciséis.
+- Dos por seis, doce.
+- Dos por siete, catorce.
+- Dos por tres, seis.
+- Dos por uno, dos.
+- Nueve por cinco, cuarenta y cinco.
+- Nueve por cuatro, treinta y seis.
+- Nueve por diez, noventa.
+- Nueve por dos, dieciocho.
+- Nueve por nueve, ochenta y uno.
+- Nueve por ocho, setenta y dos.
+- Nueve por seis, cincuenta y cuatro.
+- Nueve por siete, sesenta y tres.
+- Nueve por tres, veintisiete.
+- Nueve por uno, nueve.
+- Ocho por cinco, cuarenta.
+- Ocho por cuatro, treinta y dos.
+- Ocho por diez, ochenta.
+- Ocho por dos, dieciséis.
+- Ocho por nueve, setenta y dos.
+- Ocho por ocho, sesenta y cuatro.
+- Ocho por seis, cuarenta y ocho.
+- Ocho por siete, cincuenta y seis.
+- Ocho por tres, veinticuatro.
+- Ocho por uno, ocho.
+- Seis por cinco, treinta.
+- Seis por cuatro, veinticuatro.
+- Seis por diez, sesenta.
+- Seis por dos, doce.
+- Seis por nueve, cincuenta y cuatro.
+- Seis por ocho, cuarenta y ocho.
+- Seis por seis, treinta y seis.
+- Seis por siete, cuarenta y dos.
+- Seis por tres, dieciocho.
+- Seis por uno, seis.
+- Siete por cinco, treinta y cinco.
+- Siete por cuatro, veintiocho.
+- Siete por diez, setenta.
+- Siete por dos, catorce.
+- Siete por nueve, sesenta y tres.
+- Siete por ocho, cincuenta y seis.
+- Siete por seis, cuarenta y dos.
+- Siete por siete, cuarenta y nueve.
+- Siete por tres, veintiuno.
+- Siete por uno, siete.
+- Tres por cinco, quince.
+- Tres por cuatro, doce.
+- Tres por diez, treinta.
+- Tres por dos, seis.
+- Tres por nueve, veintisiete.
+- Tres por ocho, veinticuatro.
+- Tres por seis, dieciocho.
+- Tres por siete, veintiuno.
+- Tres por tres, nueve.
+- Tres por uno, tres.
+- Uno por cinco, cinco.
+- Uno por cuatro, cuatro.
+- Uno por diez, diez.
+- Uno por dos, dos.
+- Uno por nueve, nueve.
+- Uno por ocho, ocho.
+- Uno por seis, seis.
+- Uno por siete, siete.
+- Uno por tres, tres.
+- Uno por uno, uno.
 
 </details>
 
@@ -3832,6 +4054,227 @@ Cada idioma se graba con dos voces (femenina y masculina).
 
 </details>
 
+<details><summary>timesTables (216)</summary>
+
+- A medal for the eight times table!
+- A medal for the five times table!
+- A medal for the four times table!
+- A medal for the nine times table!
+- A medal for the one times table!
+- A medal for the seven times table!
+- A medal for the six times table!
+- A medal for the ten times table!
+- A medal for the three times table!
+- A medal for the two times table!
+- Almost! Try again.
+- Eight times eight is sixty-four.
+- Eight times five is forty.
+- Eight times four is thirty-two.
+- Eight times nine is seventy-two.
+- Eight times one is eight.
+- Eight times seven is fifty-six.
+- Eight times six is forty-eight.
+- Eight times ten is eighty.
+- Eight times three is twenty-four.
+- Eight times two is sixteen.
+- Five times eight is forty.
+- Five times five is twenty-five.
+- Five times four is twenty.
+- Five times nine is forty-five.
+- Five times one is five.
+- Five times seven is thirty-five.
+- Five times six is thirty.
+- Five times ten is fifty.
+- Five times three is fifteen.
+- Five times two is ten.
+- Four times eight is thirty-two.
+- Four times five is twenty.
+- Four times four is sixteen.
+- Four times nine is thirty-six.
+- Four times one is four.
+- Four times seven is twenty-eight.
+- Four times six is twenty-four.
+- Four times ten is forty.
+- Four times three is twelve.
+- Four times two is eight.
+- Great!
+- Keep practising, you're getting better every time!
+- Nine times eight is seventy-two.
+- Nine times five is forty-five.
+- Nine times four is thirty-six.
+- Nine times nine is eighty-one.
+- Nine times one is nine.
+- Nine times seven is sixty-three.
+- Nine times six is fifty-four.
+- Nine times ten is ninety.
+- Nine times three is twenty-seven.
+- Nine times two is eighteen.
+- One times eight is eight.
+- One times five is five.
+- One times four is four.
+- One times nine is nine.
+- One times one is one.
+- One times seven is seven.
+- One times six is six.
+- One times ten is ten.
+- One times three is three.
+- One times two is two.
+- Seven times eight is fifty-six.
+- Seven times five is thirty-five.
+- Seven times four is twenty-eight.
+- Seven times nine is sixty-three.
+- Seven times one is seven.
+- Seven times seven is forty-nine.
+- Seven times six is forty-two.
+- Seven times ten is seventy.
+- Seven times three is twenty-one.
+- Seven times two is fourteen.
+- Six times eight is forty-eight.
+- Six times five is thirty.
+- Six times four is twenty-four.
+- Six times nine is fifty-four.
+- Six times one is six.
+- Six times seven is forty-two.
+- Six times six is thirty-six.
+- Six times ten is sixty.
+- Six times three is eighteen.
+- Six times two is twelve.
+- Ten times eight is eighty.
+- Ten times five is fifty.
+- Ten times four is forty.
+- Ten times nine is ninety.
+- Ten times one is ten.
+- Ten times seven is seventy.
+- Ten times six is sixty.
+- Ten times ten is one hundred.
+- Ten times three is thirty.
+- Ten times two is twenty.
+- That's right!
+- Three times eight is twenty-four.
+- Three times five is fifteen.
+- Three times four is twelve.
+- Three times nine is twenty-seven.
+- Three times one is three.
+- Three times seven is twenty-one.
+- Three times six is eighteen.
+- Three times ten is thirty.
+- Three times three is nine.
+- Three times two is six.
+- Two times eight is sixteen.
+- Two times five is ten.
+- Two times four is eight.
+- Two times nine is eighteen.
+- Two times one is two.
+- Two times seven is fourteen.
+- Two times six is twelve.
+- Two times ten is twenty.
+- Two times three is six.
+- Two times two is four.
+- Well done!
+- What is eight times eight?
+- What is eight times five?
+- What is eight times four?
+- What is eight times nine?
+- What is eight times one?
+- What is eight times seven?
+- What is eight times six?
+- What is eight times ten?
+- What is eight times three?
+- What is eight times two?
+- What is five times eight?
+- What is five times five?
+- What is five times four?
+- What is five times nine?
+- What is five times one?
+- What is five times seven?
+- What is five times six?
+- What is five times ten?
+- What is five times three?
+- What is five times two?
+- What is four times eight?
+- What is four times five?
+- What is four times four?
+- What is four times nine?
+- What is four times one?
+- What is four times seven?
+- What is four times six?
+- What is four times ten?
+- What is four times three?
+- What is four times two?
+- What is nine times eight?
+- What is nine times five?
+- What is nine times four?
+- What is nine times nine?
+- What is nine times one?
+- What is nine times seven?
+- What is nine times six?
+- What is nine times ten?
+- What is nine times three?
+- What is nine times two?
+- What is one times eight?
+- What is one times five?
+- What is one times four?
+- What is one times nine?
+- What is one times one?
+- What is one times seven?
+- What is one times six?
+- What is one times ten?
+- What is one times three?
+- What is one times two?
+- What is seven times eight?
+- What is seven times five?
+- What is seven times four?
+- What is seven times nine?
+- What is seven times one?
+- What is seven times seven?
+- What is seven times six?
+- What is seven times ten?
+- What is seven times three?
+- What is seven times two?
+- What is six times eight?
+- What is six times five?
+- What is six times four?
+- What is six times nine?
+- What is six times one?
+- What is six times seven?
+- What is six times six?
+- What is six times ten?
+- What is six times three?
+- What is six times two?
+- What is ten times eight?
+- What is ten times five?
+- What is ten times four?
+- What is ten times nine?
+- What is ten times one?
+- What is ten times seven?
+- What is ten times six?
+- What is ten times ten?
+- What is ten times three?
+- What is ten times two?
+- What is three times eight?
+- What is three times five?
+- What is three times four?
+- What is three times nine?
+- What is three times one?
+- What is three times seven?
+- What is three times six?
+- What is three times ten?
+- What is three times three?
+- What is three times two?
+- What is two times eight?
+- What is two times five?
+- What is two times four?
+- What is two times nine?
+- What is two times one?
+- What is two times seven?
+- What is two times six?
+- What is two times ten?
+- What is two times three?
+- What is two times two?
+- You did brilliantly!
+
+</details>
+
 <details><summary>tapTheFly (228)</summary>
 
 - Combo times 2!
@@ -5922,6 +6365,227 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - vinte e um
 - xis
 - zê
+
+</details>
+
+<details><summary>timesTables (216)</summary>
+
+- Boa!
+- Cinco vezes cinco, vinte e cinco.
+- Cinco vezes dez, cinquenta.
+- Cinco vezes dois, dez.
+- Cinco vezes nove, quarenta e cinco.
+- Cinco vezes oito, quarenta.
+- Cinco vezes quatro, vinte.
+- Cinco vezes seis, trinta.
+- Cinco vezes sete, trinta e cinco.
+- Cinco vezes três, quinze.
+- Cinco vezes um, cinco.
+- Continua a praticar, cada vez corre melhor!
+- Dez vezes cinco, cinquenta.
+- Dez vezes dez, cem.
+- Dez vezes dois, vinte.
+- Dez vezes nove, noventa.
+- Dez vezes oito, oitenta.
+- Dez vezes quatro, quarenta.
+- Dez vezes seis, sessenta.
+- Dez vezes sete, setenta.
+- Dez vezes três, trinta.
+- Dez vezes um, dez.
+- Dois vezes cinco, dez.
+- Dois vezes dez, vinte.
+- Dois vezes dois, quatro.
+- Dois vezes nove, dezoito.
+- Dois vezes oito, dezasseis.
+- Dois vezes quatro, oito.
+- Dois vezes seis, doze.
+- Dois vezes sete, catorze.
+- Dois vezes três, seis.
+- Dois vezes um, dois.
+- Fizeste um ótimo trabalho!
+- Isso mesmo!
+- Medalha para a tabuada do cinco!
+- Medalha para a tabuada do dez!
+- Medalha para a tabuada do dois!
+- Medalha para a tabuada do nove!
+- Medalha para a tabuada do oito!
+- Medalha para a tabuada do quatro!
+- Medalha para a tabuada do seis!
+- Medalha para a tabuada do sete!
+- Medalha para a tabuada do três!
+- Medalha para a tabuada do um!
+- Muito bem!
+- Nove vezes cinco, quarenta e cinco.
+- Nove vezes dez, noventa.
+- Nove vezes dois, dezoito.
+- Nove vezes nove, oitenta e um.
+- Nove vezes oito, setenta e dois.
+- Nove vezes quatro, trinta e seis.
+- Nove vezes seis, cinquenta e quatro.
+- Nove vezes sete, sessenta e três.
+- Nove vezes três, vinte e sete.
+- Nove vezes um, nove.
+- Oito vezes cinco, quarenta.
+- Oito vezes dez, oitenta.
+- Oito vezes dois, dezasseis.
+- Oito vezes nove, setenta e dois.
+- Oito vezes oito, sessenta e quatro.
+- Oito vezes quatro, trinta e dois.
+- Oito vezes seis, quarenta e oito.
+- Oito vezes sete, cinquenta e seis.
+- Oito vezes três, vinte e quatro.
+- Oito vezes um, oito.
+- Quanto é cinco vezes cinco?
+- Quanto é cinco vezes dez?
+- Quanto é cinco vezes dois?
+- Quanto é cinco vezes nove?
+- Quanto é cinco vezes oito?
+- Quanto é cinco vezes quatro?
+- Quanto é cinco vezes seis?
+- Quanto é cinco vezes sete?
+- Quanto é cinco vezes três?
+- Quanto é cinco vezes um?
+- Quanto é dez vezes cinco?
+- Quanto é dez vezes dez?
+- Quanto é dez vezes dois?
+- Quanto é dez vezes nove?
+- Quanto é dez vezes oito?
+- Quanto é dez vezes quatro?
+- Quanto é dez vezes seis?
+- Quanto é dez vezes sete?
+- Quanto é dez vezes três?
+- Quanto é dez vezes um?
+- Quanto é dois vezes cinco?
+- Quanto é dois vezes dez?
+- Quanto é dois vezes dois?
+- Quanto é dois vezes nove?
+- Quanto é dois vezes oito?
+- Quanto é dois vezes quatro?
+- Quanto é dois vezes seis?
+- Quanto é dois vezes sete?
+- Quanto é dois vezes três?
+- Quanto é dois vezes um?
+- Quanto é nove vezes cinco?
+- Quanto é nove vezes dez?
+- Quanto é nove vezes dois?
+- Quanto é nove vezes nove?
+- Quanto é nove vezes oito?
+- Quanto é nove vezes quatro?
+- Quanto é nove vezes seis?
+- Quanto é nove vezes sete?
+- Quanto é nove vezes três?
+- Quanto é nove vezes um?
+- Quanto é oito vezes cinco?
+- Quanto é oito vezes dez?
+- Quanto é oito vezes dois?
+- Quanto é oito vezes nove?
+- Quanto é oito vezes oito?
+- Quanto é oito vezes quatro?
+- Quanto é oito vezes seis?
+- Quanto é oito vezes sete?
+- Quanto é oito vezes três?
+- Quanto é oito vezes um?
+- Quanto é quatro vezes cinco?
+- Quanto é quatro vezes dez?
+- Quanto é quatro vezes dois?
+- Quanto é quatro vezes nove?
+- Quanto é quatro vezes oito?
+- Quanto é quatro vezes quatro?
+- Quanto é quatro vezes seis?
+- Quanto é quatro vezes sete?
+- Quanto é quatro vezes três?
+- Quanto é quatro vezes um?
+- Quanto é seis vezes cinco?
+- Quanto é seis vezes dez?
+- Quanto é seis vezes dois?
+- Quanto é seis vezes nove?
+- Quanto é seis vezes oito?
+- Quanto é seis vezes quatro?
+- Quanto é seis vezes seis?
+- Quanto é seis vezes sete?
+- Quanto é seis vezes três?
+- Quanto é seis vezes um?
+- Quanto é sete vezes cinco?
+- Quanto é sete vezes dez?
+- Quanto é sete vezes dois?
+- Quanto é sete vezes nove?
+- Quanto é sete vezes oito?
+- Quanto é sete vezes quatro?
+- Quanto é sete vezes seis?
+- Quanto é sete vezes sete?
+- Quanto é sete vezes três?
+- Quanto é sete vezes um?
+- Quanto é três vezes cinco?
+- Quanto é três vezes dez?
+- Quanto é três vezes dois?
+- Quanto é três vezes nove?
+- Quanto é três vezes oito?
+- Quanto é três vezes quatro?
+- Quanto é três vezes seis?
+- Quanto é três vezes sete?
+- Quanto é três vezes três?
+- Quanto é três vezes um?
+- Quanto é um vezes cinco?
+- Quanto é um vezes dez?
+- Quanto é um vezes dois?
+- Quanto é um vezes nove?
+- Quanto é um vezes oito?
+- Quanto é um vezes quatro?
+- Quanto é um vezes seis?
+- Quanto é um vezes sete?
+- Quanto é um vezes três?
+- Quanto é um vezes um?
+- Quase! Tenta outra vez.
+- Quatro vezes cinco, vinte.
+- Quatro vezes dez, quarenta.
+- Quatro vezes dois, oito.
+- Quatro vezes nove, trinta e seis.
+- Quatro vezes oito, trinta e dois.
+- Quatro vezes quatro, dezasseis.
+- Quatro vezes seis, vinte e quatro.
+- Quatro vezes sete, vinte e oito.
+- Quatro vezes três, doze.
+- Quatro vezes um, quatro.
+- Seis vezes cinco, trinta.
+- Seis vezes dez, sessenta.
+- Seis vezes dois, doze.
+- Seis vezes nove, cinquenta e quatro.
+- Seis vezes oito, quarenta e oito.
+- Seis vezes quatro, vinte e quatro.
+- Seis vezes seis, trinta e seis.
+- Seis vezes sete, quarenta e dois.
+- Seis vezes três, dezoito.
+- Seis vezes um, seis.
+- Sete vezes cinco, trinta e cinco.
+- Sete vezes dez, setenta.
+- Sete vezes dois, catorze.
+- Sete vezes nove, sessenta e três.
+- Sete vezes oito, cinquenta e seis.
+- Sete vezes quatro, vinte e oito.
+- Sete vezes seis, quarenta e dois.
+- Sete vezes sete, quarenta e nove.
+- Sete vezes três, vinte e um.
+- Sete vezes um, sete.
+- Três vezes cinco, quinze.
+- Três vezes dez, trinta.
+- Três vezes dois, seis.
+- Três vezes nove, vinte e sete.
+- Três vezes oito, vinte e quatro.
+- Três vezes quatro, doze.
+- Três vezes seis, dezoito.
+- Três vezes sete, vinte e um.
+- Três vezes três, nove.
+- Três vezes um, três.
+- Um vezes cinco, cinco.
+- Um vezes dez, dez.
+- Um vezes dois, dois.
+- Um vezes nove, nove.
+- Um vezes oito, oito.
+- Um vezes quatro, quatro.
+- Um vezes seis, seis.
+- Um vezes sete, sete.
+- Um vezes três, três.
+- Um vezes um, um.
 
 </details>
 
@@ -8057,6 +8721,227 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - vingt-six
 - vingt-trois
 - zède
+
+</details>
+
+<details><summary>timesTables (216)</summary>
+
+- Bravo !
+- C'est ça !
+- Cinq fois cinq, vingt-cinq.
+- Cinq fois deux, dix.
+- Cinq fois dix, cinquante.
+- Cinq fois huit, quarante.
+- Cinq fois neuf, quarante-cinq.
+- Cinq fois quatre, vingt.
+- Cinq fois sept, trente-cinq.
+- Cinq fois six, trente.
+- Cinq fois trois, quinze.
+- Cinq fois un, cinq.
+- Combien font cinq fois cinq ?
+- Combien font cinq fois deux ?
+- Combien font cinq fois dix ?
+- Combien font cinq fois huit ?
+- Combien font cinq fois neuf ?
+- Combien font cinq fois quatre ?
+- Combien font cinq fois sept ?
+- Combien font cinq fois six ?
+- Combien font cinq fois trois ?
+- Combien font cinq fois un ?
+- Combien font deux fois cinq ?
+- Combien font deux fois deux ?
+- Combien font deux fois dix ?
+- Combien font deux fois huit ?
+- Combien font deux fois neuf ?
+- Combien font deux fois quatre ?
+- Combien font deux fois sept ?
+- Combien font deux fois six ?
+- Combien font deux fois trois ?
+- Combien font deux fois un ?
+- Combien font dix fois cinq ?
+- Combien font dix fois deux ?
+- Combien font dix fois dix ?
+- Combien font dix fois huit ?
+- Combien font dix fois neuf ?
+- Combien font dix fois quatre ?
+- Combien font dix fois sept ?
+- Combien font dix fois six ?
+- Combien font dix fois trois ?
+- Combien font dix fois un ?
+- Combien font huit fois cinq ?
+- Combien font huit fois deux ?
+- Combien font huit fois dix ?
+- Combien font huit fois huit ?
+- Combien font huit fois neuf ?
+- Combien font huit fois quatre ?
+- Combien font huit fois sept ?
+- Combien font huit fois six ?
+- Combien font huit fois trois ?
+- Combien font huit fois un ?
+- Combien font neuf fois cinq ?
+- Combien font neuf fois deux ?
+- Combien font neuf fois dix ?
+- Combien font neuf fois huit ?
+- Combien font neuf fois neuf ?
+- Combien font neuf fois quatre ?
+- Combien font neuf fois sept ?
+- Combien font neuf fois six ?
+- Combien font neuf fois trois ?
+- Combien font neuf fois un ?
+- Combien font quatre fois cinq ?
+- Combien font quatre fois deux ?
+- Combien font quatre fois dix ?
+- Combien font quatre fois huit ?
+- Combien font quatre fois neuf ?
+- Combien font quatre fois quatre ?
+- Combien font quatre fois sept ?
+- Combien font quatre fois six ?
+- Combien font quatre fois trois ?
+- Combien font quatre fois un ?
+- Combien font sept fois cinq ?
+- Combien font sept fois deux ?
+- Combien font sept fois dix ?
+- Combien font sept fois huit ?
+- Combien font sept fois neuf ?
+- Combien font sept fois quatre ?
+- Combien font sept fois sept ?
+- Combien font sept fois six ?
+- Combien font sept fois trois ?
+- Combien font sept fois un ?
+- Combien font six fois cinq ?
+- Combien font six fois deux ?
+- Combien font six fois dix ?
+- Combien font six fois huit ?
+- Combien font six fois neuf ?
+- Combien font six fois quatre ?
+- Combien font six fois sept ?
+- Combien font six fois six ?
+- Combien font six fois trois ?
+- Combien font six fois un ?
+- Combien font trois fois cinq ?
+- Combien font trois fois deux ?
+- Combien font trois fois dix ?
+- Combien font trois fois huit ?
+- Combien font trois fois neuf ?
+- Combien font trois fois quatre ?
+- Combien font trois fois sept ?
+- Combien font trois fois six ?
+- Combien font trois fois trois ?
+- Combien font trois fois un ?
+- Combien font un fois cinq ?
+- Combien font un fois deux ?
+- Combien font un fois dix ?
+- Combien font un fois huit ?
+- Combien font un fois neuf ?
+- Combien font un fois quatre ?
+- Combien font un fois sept ?
+- Combien font un fois six ?
+- Combien font un fois trois ?
+- Combien font un fois un ?
+- Continue à t'entraîner, c'est de mieux en mieux !
+- Deux fois cinq, dix.
+- Deux fois deux, quatre.
+- Deux fois dix, vingt.
+- Deux fois huit, seize.
+- Deux fois neuf, dix-huit.
+- Deux fois quatre, huit.
+- Deux fois sept, quatorze.
+- Deux fois six, douze.
+- Deux fois trois, six.
+- Deux fois un, deux.
+- Dix fois cinq, cinquante.
+- Dix fois deux, vingt.
+- Dix fois dix, cent.
+- Dix fois huit, quatre-vingts.
+- Dix fois neuf, quatre-vingt-dix.
+- Dix fois quatre, quarante.
+- Dix fois sept, soixante-dix.
+- Dix fois six, soixante.
+- Dix fois trois, trente.
+- Dix fois un, dix.
+- Huit fois cinq, quarante.
+- Huit fois deux, seize.
+- Huit fois dix, quatre-vingts.
+- Huit fois huit, soixante-quatre.
+- Huit fois neuf, soixante-douze.
+- Huit fois quatre, trente-deux.
+- Huit fois sept, cinquante-six.
+- Huit fois six, quarante-huit.
+- Huit fois trois, vingt-quatre.
+- Huit fois un, huit.
+- Neuf fois cinq, quarante-cinq.
+- Neuf fois deux, dix-huit.
+- Neuf fois dix, quatre-vingt-dix.
+- Neuf fois huit, soixante-douze.
+- Neuf fois neuf, quatre-vingt-un.
+- Neuf fois quatre, trente-six.
+- Neuf fois sept, soixante-trois.
+- Neuf fois six, cinquante-quatre.
+- Neuf fois trois, vingt-sept.
+- Neuf fois un, neuf.
+- Presque ! Essaie encore.
+- Quatre fois cinq, vingt.
+- Quatre fois deux, huit.
+- Quatre fois dix, quarante.
+- Quatre fois huit, trente-deux.
+- Quatre fois neuf, trente-six.
+- Quatre fois quatre, seize.
+- Quatre fois sept, vingt-huit.
+- Quatre fois six, vingt-quatre.
+- Quatre fois trois, douze.
+- Quatre fois un, quatre.
+- Sept fois cinq, trente-cinq.
+- Sept fois deux, quatorze.
+- Sept fois dix, soixante-dix.
+- Sept fois huit, cinquante-six.
+- Sept fois neuf, soixante-trois.
+- Sept fois quatre, vingt-huit.
+- Sept fois sept, quarante-neuf.
+- Sept fois six, quarante-deux.
+- Sept fois trois, vingt et un.
+- Sept fois un, sept.
+- Six fois cinq, trente.
+- Six fois deux, douze.
+- Six fois dix, soixante.
+- Six fois huit, quarante-huit.
+- Six fois neuf, cinquante-quatre.
+- Six fois quatre, vingt-quatre.
+- Six fois sept, quarante-deux.
+- Six fois six, trente-six.
+- Six fois trois, dix-huit.
+- Six fois un, six.
+- Très bien !
+- Trois fois cinq, quinze.
+- Trois fois deux, six.
+- Trois fois dix, trente.
+- Trois fois huit, vingt-quatre.
+- Trois fois neuf, vingt-sept.
+- Trois fois quatre, douze.
+- Trois fois sept, vingt et un.
+- Trois fois six, dix-huit.
+- Trois fois trois, neuf.
+- Trois fois un, trois.
+- Tu as été génial !
+- Un fois cinq, cinq.
+- Un fois deux, deux.
+- Un fois dix, dix.
+- Un fois huit, huit.
+- Un fois neuf, neuf.
+- Un fois quatre, quatre.
+- Un fois sept, sept.
+- Un fois six, six.
+- Un fois trois, trois.
+- Un fois un, un.
+- Une médaille pour la table de cinq !
+- Une médaille pour la table de deux !
+- Une médaille pour la table de dix !
+- Une médaille pour la table de huit !
+- Une médaille pour la table de neuf !
+- Une médaille pour la table de quatre !
+- Une médaille pour la table de sept !
+- Une médaille pour la table de six !
+- Une médaille pour la table de trois !
+- Une médaille pour la table de un !
 
 </details>
 
