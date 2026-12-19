@@ -233,6 +233,14 @@ export const games = [
     component: lazy(() => import('../pages/Games/QuizRocket')),
   },
   {
+    id: 'senseCheck',
+    emoji: '🦅',
+    category: 'discover',
+    audience: ['kid', 'adult'],
+    cover: { colors: ['#bae6fd', '#f9a8d4'], main: '🦅', extras: ['🌈', '🐰', '👂'] },
+    component: lazy(() => import('../pages/Games/SenseCheck')),
+  },
+  {
     id: 'storyMaker',
     emoji: '📖',
     category: 'discover',

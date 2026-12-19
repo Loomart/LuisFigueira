@@ -486,6 +486,10 @@
       "storyMaker": {
         "title": "Inventa histórias",
         "description": "Lança os dados das histórias ou responde a um «E se…?» e deixa voar a imaginação. Podes gravar a tua história e ouvi-la."
+      },
+      "senseCheck": {
+        "title": "Superpoderes dos sentidos",
+        "description": "Olhos de águia, cores escondidas e orelhas de coelho: jogos que dão pistas sobre a vista, as cores e o ouvido."
       }
     },
     "ticTacToe": {
@@ -3055,6 +3059,113 @@
         "robotHelper": "E se tivesses um robô? O que lhe pedirias para fazer?",
         "cloudBed": "E se pudesses dormir numa nuvem? O que sonharias?",
         "newAnimal": "E se pudesses inventar um animal novo? Como seria e como se chamaria?"
+      }
+    },
+    "senseCheck": {
+      "notMedical": "Isto é um jogo, não é um exame médico. Só dá pistas. Se tiverem dúvidas sobre a vista ou o ouvido, falem com um médico.",
+      "privacy": "Nada fica guardado nem é enviado: os resultados desaparecem quando fechas o jogo.",
+      "grownUp": "Para os crescidos",
+      "back": "Voltar",
+      "start": "Começar",
+      "ready": "Já está",
+      "next": "Continuar",
+      "eyes": {
+        "left": "olho esquerdo",
+        "right": "olho direito"
+      },
+      "ears": {
+        "left": "ouvido esquerdo",
+        "right": "ouvido direito"
+      },
+      "shapes": {
+        "circle": "Círculo",
+        "square": "Quadrado",
+        "heart": "Coração",
+        "house": "Casa",
+        "star": "Estrela",
+        "triangle": "Triângulo"
+      },
+      "menu": {
+        "pick": "Que superpoder vamos experimentar?",
+        "vision": {
+          "title": "Olhos de águia",
+          "desc": "Figuras cada vez mais pequeninas"
+        },
+        "colors": {
+          "title": "Cores escondidas",
+          "desc": "Descobre a figura escondida nas bolinhas"
+        },
+        "hearing": {
+          "title": "Orelhas de coelho",
+          "desc": "Sons baixinhos à esquerda ou à direita"
+        },
+        "done": "Feito",
+        "results": "Ver os resultados"
+      },
+      "vision": {
+        "intro": "Vamos ver se tens olhos de águia! Diz que figura vês, mesmo quando ficar pequenina.",
+        "setupDistance": "Segura o ecrã a uns 40 centímetros da cara (mais ou menos um braço de criança esticado) e não te aproximes durante o jogo.",
+        "setupLight": "Com boa luz e o ecrã com o brilho alto.",
+        "setupGlasses": "Se usas óculos, deixa-os pôr.",
+        "calibrate": "Ajustar o tamanho com um cartão (crescidos)",
+        "calibrateHelp": "Encosta o lado curto de um cartão bancário ao ecrã e mexe a barra até a faixa ter a mesma largura que o cartão. Assim as figuras têm o tamanho certo.",
+        "coverRight": "Tapa o olho direito com a mão, sem carregar. Agora só olha o olho esquerdo!",
+        "coverLeft": "Agora tapa o olho esquerdo com a mão. Só olha o olho direito!",
+        "lookingWith": "A olhar com o {{eye}}",
+        "question": "Que figura é esta?",
+        "cantSee": "Não vejo",
+        "level": "Nível {{n}} de {{total}}"
+      },
+      "colors": {
+        "intro": "Há uma figura escondida nas bolinhas de cores. Consegues descobri-la?",
+        "setupLight": "Com boa luz natural, se puder ser.",
+        "setupScreen": "Desliga o modo noturno ou de luz azul do ecrã, porque muda as cores.",
+        "question": "Que figura está escondida?",
+        "nothing": "Não vejo nenhuma",
+        "plate": "Desenho {{n}} de {{total}}"
+      },
+      "hearing": {
+        "intro": "Vamos ver se tens orelhas de coelho! Vais ouvir um passarinho num ouvido. Toca no lado onde o ouviste.",
+        "setupHeadphones": "Põe uns auscultadores, com o lado esquerdo no ouvido esquerdo.",
+        "setupQuiet": "Procura um sítio calado, sem televisão nem conversas.",
+        "setupVolume": "Um crescido toca o som de prova e ajusta o volume do aparelho para se ouvir bem, sem incomodar. Depois não mexam mais no volume.",
+        "testSound": "Tocar o som de prova",
+        "practice": "Vamos treinar. Onde cantou o passarinho? Toca nesse lado.",
+        "swapped": "Hum, foi do outro lado. Os auscultadores estão bem postos? Vamos tentar outra vez.",
+        "listen": "Escuta…",
+        "where": "Onde ouviste o passarinho?",
+        "left": "Esquerda",
+        "right": "Direita",
+        "none": "Não ouvi nada",
+        "noAudio": "Este navegador não consegue tocar os sons deste jogo."
+      },
+      "result": {
+        "title": "Resultados",
+        "wellDone": "Muito bem! Terminaste.",
+        "vision": {
+          "good": "Os teus olhos de águia viram figuras muito pequeninas.",
+          "ok": "Viste bem as figuras médias. Nas crianças pequenas é normal; podem repetir daqui a uns meses.",
+          "check": "Algumas figuras pequenas custaram a ver.",
+          "checkEye": "Com o {{eye}} custou mais a ver as figuras pequenas.",
+          "notCalibrated": "O tamanho não foi ajustado com o cartão, por isso o resultado é menos preciso.",
+          "eyeDetail": "Com o {{eye}}: nível {{n}} de {{total}} (cerca de {{acuity}} de acuidade a 40 cm)."
+        },
+        "colors": {
+          "good": "Descobriste as figuras escondidas.",
+          "checkRedGreen": "Algumas figuras com vermelhos e verdes custaram a ver.",
+          "checkBlueYellow": "As figuras com azuis e amarelos custaram a ver.",
+          "retry": "O desenho de treino não saiu bem. Talvez o ecrã ou a luz não ajudem: tentem outra vez com calma."
+        },
+        "hearing": {
+          "good": "As tuas orelhas de coelho ouviram os sons baixinhos dos dois lados.",
+          "check": "Alguns sons baixinhos custaram a ouvir.",
+          "checkEar": "Com o {{ear}} custou mais a ouvir os sons baixinhos.",
+          "retry": "Houve respostas quando não tocava nenhum som. Tentem outra vez num sítio calado e com calma.",
+          "tableHelp": "Quantos níveis de volume ouviu em cada tom (3 = ouviu até o mais baixinho). O volume é relativo ao som de prova, não está calibrado."
+        },
+        "doctor": "Pode ser boa ideia falar com o pediatra ou o médico de família, que pode encaminhar para um especialista dos olhos ou dos ouvidos.",
+        "allGood": "Correu tudo bem nestes jogos!",
+        "always": "Isto não substitui uma consulta: se notarem algo estranho no dia a dia, falem com um médico mesmo que aqui tenha corrido bem."
       }
     }
   },

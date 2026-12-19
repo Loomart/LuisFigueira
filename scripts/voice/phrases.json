@@ -3,7 +3,7 @@
  "keyFormula": "voiceKey(texto) de src/lib/voice/key.js",
  "languages": {
   "es": {
-   "count": 2464,
+   "count": 2475,
    "phrases": [
     {
      "key": "0000cc4a60183b",
@@ -1242,6 +1242,13 @@
      ]
     },
     {
+     "key": "024f3bcf154527",
+     "text": "Mmm, ha sido en el otro lado. ¿Están bien puestos los auriculares? Probamos otra vez.",
+     "games": [
+      "senseCheck"
+     ]
+    },
+    {
      "key": "0255337cdf1e6e",
      "text": "¡Sí! El gato está arriba del árbol.",
      "games": [
@@ -1586,6 +1593,13 @@
      ]
     },
     {
+     "key": "02ec22f5620a4b",
+     "text": "¡Vamos a ver si tienes ojos de águila! Di qué figura ves, aunque se haga pequeñita.",
+     "games": [
+      "senseCheck"
+     ]
+    },
+    {
      "key": "02f3239466d898",
      "text": "cuarenta y tres",
      "games": [
@@ -1647,6 +1661,13 @@
      "text": "¿Quién hace muuu?",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "0313903af38764",
+     "text": "¡Vamos a ver si tienes orejas de conejo! Vas a oír un pajarito en un oído. Toca el lado donde lo has oído.",
+     "games": [
+      "senseCheck"
      ]
     },
     {
@@ -1997,6 +2018,13 @@
      "text": "El elefante africano",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "03966dfdc7acef",
+     "text": "¿Qué figura está escondida?",
+     "games": [
+      "senseCheck"
      ]
     },
     {
@@ -2384,6 +2412,13 @@
      "text": "¡Has conseguido 35 puntos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "047b2231cf727d",
+     "text": "Hay una figura escondida en los puntitos de colores. ¿Sabes encontrarla?",
+     "games": [
+      "senseCheck"
      ]
     },
     {
@@ -9951,6 +9986,13 @@
      ]
     },
     {
+     "key": "123ac207649661",
+     "text": "¿Qué superpoder probamos?",
+     "games": [
+      "senseCheck"
+     ]
+    },
+    {
      "key": "123b65b7d58958",
      "text": "¡Lleva la zanahoria a su sitio!",
      "games": [
@@ -11230,6 +11272,13 @@
      ]
     },
     {
+     "key": "148cc5baf9cfbd",
+     "text": "Tápate el ojo derecho con la mano, sin apretar. ¡Ahora solo mira el ojo izquierdo!",
+     "games": [
+      "senseCheck"
+     ]
+    },
+    {
      "key": "148cefc4de3071",
      "text": "Lleva a la abeja hasta la flor.",
      "games": [
@@ -11374,6 +11423,13 @@
      "text": "¡Lleva el balón a su sitio!",
      "games": [
       "connectPaths"
+     ]
+    },
+    {
+     "key": "14cdf8d8b06007",
+     "text": "¿Qué figura es?",
+     "games": [
+      "senseCheck"
      ]
     },
     {
@@ -11761,6 +11817,13 @@
      "text": "¡Lleva el biberón a su sitio!",
      "games": [
       "connectPaths"
+     ]
+    },
+    {
+     "key": "1574e7c61e03fc",
+     "text": "¡Muy bien! Has terminado.",
+     "games": [
+      "senseCheck"
      ]
     },
     {
@@ -12545,6 +12608,13 @@
      "text": "cincuenta y tres",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "16c54d5d0327c8",
+     "text": "Vamos a practicar. ¿Dónde ha cantado el pajarito? Toca ese lado.",
+     "games": [
+      "senseCheck"
      ]
     },
     {
@@ -15333,6 +15403,13 @@
      ]
     },
     {
+     "key": "1c2e51b2163040",
+     "text": "Ahora tápate el ojo izquierdo con la mano. ¡Solo mira el ojo derecho!",
+     "games": [
+      "senseCheck"
+     ]
+    },
+    {
      "key": "1c2eebdb4a9cac",
      "text": "¿Cuánto es dos por dos?",
      "games": [
@@ -17408,7 +17485,7 @@
    ]
   },
   "en": {
-   "count": 2483,
+   "count": 2494,
    "phrases": [
     {
      "key": "000056d6379bba",
@@ -19452,6 +19529,13 @@
      "text": "the box",
      "games": [
       "connectPaths"
+     ]
+    },
+    {
+     "key": "0400e9ee8d9d42",
+     "text": "Now cover your left eye with your hand. Only your right eye looks!",
+     "games": [
+      "senseCheck"
      ]
     },
     {
@@ -21609,6 +21693,13 @@
      ]
     },
     {
+     "key": "07e382029b1527",
+     "text": "Cover your right eye with your hand, without pressing. Now only your left eye looks!",
+     "games": [
+      "senseCheck"
+     ]
+    },
+    {
      "key": "07e6686cc1aa7e",
      "text": "What is a baby frog called?",
      "games": [
@@ -21876,6 +21967,13 @@
      ]
     },
     {
+     "key": "087ac4477c5ba5",
+     "text": "Which shape is it?",
+     "games": [
+      "senseCheck"
+     ]
+    },
+    {
      "key": "087b0038b7abd1",
      "text": "purple",
      "games": [
@@ -21960,6 +22058,13 @@
      ]
     },
     {
+     "key": "08b55154a6a250",
+     "text": "Let's practise. Where did the little bird sing? Tap that side.",
+     "games": [
+      "senseCheck"
+     ]
+    },
+    {
      "key": "08b949ff44a659",
      "text": "The answer was: The kangaroo",
      "games": [
@@ -22013,6 +22118,13 @@
      "text": "The blue whale",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "08cd533eb027ad",
+     "text": "Which shape is hidden?",
+     "games": [
+      "senseCheck"
      ]
     },
     {
@@ -23227,6 +23339,13 @@
      "text": "Find the ball behind the tree.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0afff29ca42ad4",
+     "text": "Which superpower shall we try?",
+     "games": [
+      "senseCheck"
      ]
     },
     {
@@ -27039,6 +27158,13 @@
      ]
     },
     {
+     "key": "11ef6f9e31df1d",
+     "text": "There is a shape hidden in the coloured dots. Can you find it?",
+     "games": [
+      "senseCheck"
+     ]
+    },
+    {
      "key": "11f27bbebe0eef",
      "text": "Yes! Sixteen!",
      "games": [
@@ -29043,6 +29169,13 @@
      ]
     },
     {
+     "key": "157e6a7daabf8f",
+     "text": "Well done! You finished.",
+     "games": [
+      "senseCheck"
+     ]
+    },
+    {
      "key": "157e7929e36805",
      "text": "seventy-six",
      "games": [
@@ -30178,6 +30311,20 @@
      ]
     },
     {
+     "key": "1770b40394a5df",
+     "text": "Let's see if you have bunny ears! You will hear a little bird in one ear. Tap the side where you heard it.",
+     "games": [
+      "senseCheck"
+     ]
+    },
+    {
+     "key": "1773d8436d79ee",
+     "text": "Hmm, it was on the other side. Are the headphones on the right way? Let's try again.",
+     "games": [
+      "senseCheck"
+     ]
+    },
+    {
      "key": "1786a150709422",
      "text": "Yes! The dog is under the bed.",
      "games": [
@@ -30458,6 +30605,13 @@
      "text": "Yes! The train is not a fruit.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "18225a33276259",
+     "text": "Let's see if you have eagle eyes! Say which shape you see, even when it gets tiny.",
+     "games": [
+      "senseCheck"
      ]
     },
     {
@@ -34942,7 +35096,7 @@
    ]
   },
   "pt": {
-   "count": 2476,
+   "count": 2487,
    "phrases": [
     {
      "key": "0002f540f27073",
@@ -35042,6 +35196,13 @@
      "text": "Leva a bola para o sítio certo!",
      "games": [
       "connectPaths"
+     ]
+    },
+    {
+     "key": "002e168235803a",
+     "text": "Que figura está escondida?",
+     "games": [
+      "senseCheck"
      ]
     },
     {
@@ -36188,6 +36349,13 @@
      ]
     },
     {
+     "key": "028b9b31462e7d",
+     "text": "Que superpoder vamos experimentar?",
+     "games": [
+      "senseCheck"
+     ]
+    },
+    {
      "key": "028d5e071b3106",
      "text": "Sim! O ursinho está em cima de uma caixa.",
      "games": [
@@ -36291,6 +36459,13 @@
      "text": "a água",
      "games": [
       "connectPaths"
+     ]
+    },
+    {
+     "key": "02cdcf9e2a251a",
+     "text": "Que figura é esta?",
+     "games": [
+      "senseCheck"
      ]
     },
     {
@@ -38944,6 +39119,13 @@
      ]
     },
     {
+     "key": "07c23d9c8f8cca",
+     "text": "Tapa o olho direito com a mão, sem carregar. Agora só olha o olho esquerdo!",
+     "games": [
+      "senseCheck"
+     ]
+    },
+    {
      "key": "07c9bff609bca7",
      "text": "O gato faz miau. Tenta de novo!",
      "games": [
@@ -39869,6 +40051,13 @@
      "text": "Sim! A vaca não é um brinquedo.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "09e3e2e30db8ef",
+     "text": "Agora tapa o olho esquerdo com a mão. Só olha o olho direito!",
+     "games": [
+      "senseCheck"
      ]
     },
     {
@@ -41067,6 +41256,13 @@
      "text": "Sim! O balão não é uma fruta.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "0bf2a58ed9f326",
+     "text": "Vamos ver se tens orelhas de coelho! Vais ouvir um passarinho num ouvido. Toca no lado onde o ouviste.",
+     "games": [
+      "senseCheck"
      ]
     },
     {
@@ -44156,6 +44352,13 @@
      ]
     },
     {
+     "key": "10d2d7f4979223",
+     "text": "Vamos treinar. Onde cantou o passarinho? Toca nesse lado.",
+     "games": [
+      "senseCheck"
+     ]
+    },
+    {
      "key": "10d3a912afb7cd",
      "text": "De repente, alguém espirrou muito alto!",
      "games": [
@@ -46656,6 +46859,13 @@
      "text": "Encontra o ursinho à frente da caixa.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1567ae7b09fe5c",
+     "text": "Hum, foi do outro lado. Os auscultadores estão bem postos? Vamos tentar outra vez.",
+     "games": [
+      "senseCheck"
      ]
     },
     {
@@ -49899,6 +50109,13 @@
      ]
     },
     {
+     "key": "1af5f23dc246d6",
+     "text": "Vamos ver se tens olhos de águia! Diz que figura vês, mesmo quando ficar pequenina.",
+     "games": [
+      "senseCheck"
+     ]
+    },
+    {
      "key": "1afa6a54f8eea5",
      "text": "O tambor",
      "games": [
@@ -50806,6 +51023,13 @@
      "text": "Onde está o número trinta e seis?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1ca1a7251c6b3c",
+     "text": "Há uma figura escondida nas bolinhas de cores. Consegues descobri-la?",
+     "games": [
+      "senseCheck"
      ]
     },
     {
@@ -52115,6 +52339,13 @@
      ]
     },
     {
+     "key": "1f4c177f795150",
+     "text": "Muito bem! Terminaste.",
+     "games": [
+      "senseCheck"
+     ]
+    },
+    {
      "key": "1f4c45148a021e",
      "text": "eme",
      "games": [
@@ -52428,7 +52659,7 @@
    ]
   },
   "fr": {
-   "count": 2494,
+   "count": 2505,
    "phrases": [
     {
      "key": "00051b1d7aef33",
@@ -52709,6 +52940,13 @@
      "text": "soixante et un",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0080b2ce1d43fc",
+     "text": "Quelle forme est cachée ?",
+     "games": [
+      "senseCheck"
      ]
     },
     {
@@ -53267,6 +53505,13 @@
      "text": "Oui ! Quarante-quatre !",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0196ba6c5b62a8",
+     "text": "Hum, c'était de l'autre côté. Le casque est-il bien mis ? On réessaie.",
+     "games": [
+      "senseCheck"
      ]
     },
     {
@@ -54468,6 +54713,13 @@
      "text": "Oups, pas la fleur ! Essaie un autre chemin.",
      "games": [
       "connectPaths"
+     ]
+    },
+    {
+     "key": "0421ccf5c8a5f5",
+     "text": "Cache ton œil droit avec la main, sans appuyer. Maintenant, seul l'œil gauche regarde !",
+     "games": [
+      "senseCheck"
      ]
     },
     {
@@ -56226,6 +56478,13 @@
      ]
     },
     {
+     "key": "072e350d059ddc",
+     "text": "Quel superpouvoir on essaie ?",
+     "games": [
+      "senseCheck"
+     ]
+    },
+    {
      "key": "0732c18b90b9a8",
      "text": "Ici, l'ourson est devant le panier. Essaie encore !",
      "games": [
@@ -56779,6 +57038,13 @@
      "text": "Ici, le chat est à côté de la boîte. Essaie encore !",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "082d453dc518ff",
+     "text": "Voyons si tu as des oreilles de lapin ! Tu vas entendre un petit oiseau dans une oreille. Touche le côté où tu l'as entendu.",
+     "games": [
+      "senseCheck"
      ]
     },
     {
@@ -59166,6 +59432,13 @@
      "text": "Tu as gagné 87 points !",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0c95abc5da28b4",
+     "text": "Voyons si tu as des yeux d'aigle ! Dis quelle forme tu vois, même quand elle devient toute petite.",
+     "games": [
+      "senseCheck"
      ]
     },
     {
@@ -63272,6 +63545,13 @@
      ]
     },
     {
+     "key": "13d8cd1eaba918",
+     "text": "Bravo ! Tu as terminé.",
+     "games": [
+      "senseCheck"
+     ]
+    },
+    {
      "key": "13db2535eb2ad7",
      "text": "Ici, l'ourson est dans le panier. Essaie encore !",
      "games": [
@@ -63845,6 +64125,13 @@
      ]
     },
     {
+     "key": "14f8175c3a68e1",
+     "text": "On s'entraîne. Où le petit oiseau a-t-il chanté ? Touche ce côté.",
+     "games": [
+      "senseCheck"
+     ]
+    },
+    {
      "key": "1501d7385308a9",
      "text": "Tu as gagné 30 étoiles !",
      "games": [
@@ -64249,6 +64536,13 @@
      "text": "La réponse était : 8",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "15d84b93caaa3f",
+     "text": "Quelle forme est-ce ?",
+     "games": [
+      "senseCheck"
      ]
     },
     {
@@ -66868,6 +67162,13 @@
      ]
     },
     {
+     "key": "1a4a204bac66f3",
+     "text": "Une forme est cachée dans les points de couleur. Tu arrives à la trouver ?",
+     "games": [
+      "senseCheck"
+     ]
+    },
+    {
      "key": "1a4cdf7748389b",
      "text": "pé",
      "games": [
@@ -69287,6 +69588,13 @@
      "text": "La réponse était : L’escargot",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "1eb20c94d5b430",
+     "text": "Maintenant, cache ton œil gauche avec la main. Seul l'œil droit regarde !",
+     "games": [
+      "senseCheck"
      ]
     },
     {

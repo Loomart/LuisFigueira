@@ -31,6 +31,7 @@ Las frases con muchas combinaciones se graban por trozos y la web las encadena:
 | oddOneOut | 152 | 152 | 152 | 152 |
 | farm | 2 | 2 | 2 | 2 |
 | twinAnimals | 42 | 42 | 42 | 42 |
+| senseCheck | 11 | 11 | 11 | 11 |
 | quizRocket | 369 | 367 | 369 | 371 |
 | storyMaker | 69 | 69 | 69 | 69 |
 | positions | 313 | 313 | 313 | 313 |
@@ -45,7 +46,7 @@ Las frases con muchas combinaciones se graban por trozos y la web las encadena:
 | screwJam | 2 | 2 | 2 | 2 |
 | sudoku | 2 | 2 | 2 | 2 |
 | maze | 19 | 19 | 19 | 19 |
-| **Total sin repetir** | **2464** | **2483** | **2476** | **2494** |
+| **Total sin repetir** | **2475** | **2494** | **2487** | **2505** |
 
 Cada idioma se graba con dos voces (femenina y masculina).
 
@@ -799,6 +800,22 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - Tortuga
 - Vaca
 - Zorro
+
+</details>
+
+<details><summary>senseCheck (11)</summary>
+
+- ¡Muy bien! Has terminado.
+- ¡Vamos a ver si tienes ojos de águila! Di qué figura ves, aunque se haga pequeñita.
+- ¡Vamos a ver si tienes orejas de conejo! Vas a oír un pajarito en un oído. Toca el lado donde lo has oído.
+- ¿Qué figura es?
+- ¿Qué figura está escondida?
+- ¿Qué superpoder probamos?
+- Ahora tápate el ojo izquierdo con la mano. ¡Solo mira el ojo derecho!
+- Hay una figura escondida en los puntitos de colores. ¿Sabes encontrarla?
+- Mmm, ha sido en el otro lado. ¿Están bien puestos los auriculares? Probamos otra vez.
+- Tápate el ojo derecho con la mano, sin apretar. ¡Ahora solo mira el ojo izquierdo!
+- Vamos a practicar. ¿Dónde ha cantado el pajarito? Toca ese lado.
 
 </details>
 
@@ -3577,6 +3594,22 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - Whale
 - Yellow wins!
 - Zebra
+
+</details>
+
+<details><summary>senseCheck (11)</summary>
+
+- Cover your right eye with your hand, without pressing. Now only your left eye looks!
+- Hmm, it was on the other side. Are the headphones on the right way? Let's try again.
+- Let's practise. Where did the little bird sing? Tap that side.
+- Let's see if you have bunny ears! You will hear a little bird in one ear. Tap the side where you heard it.
+- Let's see if you have eagle eyes! Say which shape you see, even when it gets tiny.
+- Now cover your left eye with your hand. Only your right eye looks!
+- There is a shape hidden in the coloured dots. Can you find it?
+- Well done! You finished.
+- Which shape is hidden?
+- Which shape is it?
+- Which superpower shall we try?
 
 </details>
 
@@ -6373,6 +6406,22 @@ Cada idioma se graba con dos voces (femenina y masculina).
 
 </details>
 
+<details><summary>senseCheck (11)</summary>
+
+- Agora tapa o olho esquerdo com a mão. Só olha o olho direito!
+- Há uma figura escondida nas bolinhas de cores. Consegues descobri-la?
+- Hum, foi do outro lado. Os auscultadores estão bem postos? Vamos tentar outra vez.
+- Muito bem! Terminaste.
+- Que figura é esta?
+- Que figura está escondida?
+- Que superpoder vamos experimentar?
+- Tapa o olho direito com a mão, sem carregar. Agora só olha o olho esquerdo!
+- Vamos treinar. Onde cantou o passarinho? Toca nesse lado.
+- Vamos ver se tens olhos de águia! Diz que figura vês, mesmo quando ficar pequenina.
+- Vamos ver se tens orelhas de coelho! Vais ouvir um passarinho num ouvido. Toca no lado onde o ouviste.
+
+</details>
+
 <details><summary>quizRocket (369)</summary>
 
 - 0 °C
@@ -9155,6 +9204,22 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - Toutes les cartes sont distribuées. Cherche l'animal qui est sur ta carte et sur celle du milieu. Touche-le et ta carte va au milieu ! Le premier qui n'a plus de cartes gagne.
 - Vache
 - Zèbre
+
+</details>
+
+<details><summary>senseCheck (11)</summary>
+
+- Bravo ! Tu as terminé.
+- Cache ton œil droit avec la main, sans appuyer. Maintenant, seul l'œil gauche regarde !
+- Hum, c'était de l'autre côté. Le casque est-il bien mis ? On réessaie.
+- Maintenant, cache ton œil gauche avec la main. Seul l'œil droit regarde !
+- On s'entraîne. Où le petit oiseau a-t-il chanté ? Touche ce côté.
+- Quel superpouvoir on essaie ?
+- Quelle forme est cachée ?
+- Quelle forme est-ce ?
+- Une forme est cachée dans les points de couleur. Tu arrives à la trouver ?
+- Voyons si tu as des oreilles de lapin ! Tu vas entendre un petit oiseau dans une oreille. Touche le côté où tu l'as entendu.
+- Voyons si tu as des yeux d'aigle ! Dis quelle forme tu vois, même quand elle devient toute petite.
 
 </details>
 

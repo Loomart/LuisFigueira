@@ -197,6 +197,12 @@ const GAMES = {
     });
     TWIN_MODES.forEach(({ id }) => say(t(`games.twinAnimals.modes.${id}.rule`)));
   },
+  // Super sentidos: solo las explicaciones (durante la prueba de oído no habla para no tapar los pitidos).
+  senseCheck: (t, say) => {
+    ['menu.pick', 'vision.intro', 'vision.coverRight', 'vision.coverLeft', 'vision.question', 'colors.intro',
+      'colors.question', 'hearing.intro', 'hearing.practice', 'hearing.swapped', 'result.wellDone',
+    ].forEach((k) => say(t(`games.senseCheck.${k}`)));
+  },
   quizRocket: (t, say) => {
     // Como en QuizRocket.jsx: reglas, turno de cada cohete, cada pregunta y sus respuestas
     // (el 🔊 las lee una a una), acierto/fallo, aterrizar, llegar arriba y el final.

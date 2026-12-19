@@ -486,6 +486,10 @@
       "storyMaker": {
         "title": "Invente des histoires",
         "description": "Lance les dés à histoires ou réponds à un « Et si… ? » et laisse parler ton imagination. Tu peux enregistrer ton histoire et l’écouter."
+      },
+      "senseCheck": {
+        "title": "Super sens",
+        "description": "Yeux d'aigle, couleurs cachées et oreilles de lapin : des jeux qui donnent des indices sur la vue, les couleurs et l'ouïe."
       }
     },
     "ticTacToe": {
@@ -3053,6 +3057,113 @@
         "robotHelper": "Et si tu avais un robot ? Que lui demanderais-tu de faire ?",
         "cloudBed": "Et si tu pouvais dormir sur un nuage ? De quoi rêverais-tu ?",
         "newAnimal": "Et si tu pouvais inventer un nouvel animal ? À quoi ressemblerait-il et comment s’appellerait-il ?"
+      }
+    },
+    "senseCheck": {
+      "notMedical": "Ceci est un jeu, pas un examen médical. Il donne seulement des indices. En cas de doute sur la vue ou l'ouïe, parlez-en à un médecin.",
+      "privacy": "Rien n'est enregistré ni envoyé : les résultats disparaissent quand tu fermes le jeu.",
+      "grownUp": "Pour les grands",
+      "back": "Retour",
+      "start": "Commencer",
+      "ready": "C'est prêt",
+      "next": "Continuer",
+      "eyes": {
+        "left": "œil gauche",
+        "right": "œil droit"
+      },
+      "ears": {
+        "left": "oreille gauche",
+        "right": "oreille droite"
+      },
+      "shapes": {
+        "circle": "Cercle",
+        "square": "Carré",
+        "heart": "Cœur",
+        "house": "Maison",
+        "star": "Étoile",
+        "triangle": "Triangle"
+      },
+      "menu": {
+        "pick": "Quel superpouvoir on essaie ?",
+        "vision": {
+          "title": "Yeux d'aigle",
+          "desc": "Des formes de plus en plus petites"
+        },
+        "colors": {
+          "title": "Couleurs cachées",
+          "desc": "Trouve la forme cachée dans les points"
+        },
+        "hearing": {
+          "title": "Oreilles de lapin",
+          "desc": "Des sons tout doux à gauche ou à droite"
+        },
+        "done": "Fait",
+        "results": "Voir les résultats"
+      },
+      "vision": {
+        "intro": "Voyons si tu as des yeux d'aigle ! Dis quelle forme tu vois, même quand elle devient toute petite.",
+        "setupDistance": "Tiens l'écran à environ 40 centimètres du visage (à peu près un bras d'enfant tendu) et ne t'approche pas pendant le jeu.",
+        "setupLight": "Avec une bonne lumière et la luminosité de l'écran au maximum.",
+        "setupGlasses": "Si tu portes des lunettes, garde-les.",
+        "calibrate": "Régler la taille avec une carte (grands)",
+        "calibrateHelp": "Pose le petit côté d'une carte bancaire contre l'écran et bouge le curseur jusqu'à ce que la bande soit aussi large que la carte. Ainsi les formes ont la bonne taille.",
+        "coverRight": "Cache ton œil droit avec la main, sans appuyer. Maintenant, seul l'œil gauche regarde !",
+        "coverLeft": "Maintenant, cache ton œil gauche avec la main. Seul l'œil droit regarde !",
+        "lookingWith": "Je regarde avec l'{{eye}}",
+        "question": "Quelle forme est-ce ?",
+        "cantSee": "Je ne la vois pas",
+        "level": "Niveau {{n}} sur {{total}}"
+      },
+      "colors": {
+        "intro": "Une forme est cachée dans les points de couleur. Tu arrives à la trouver ?",
+        "setupLight": "Avec une bonne lumière du jour, si possible.",
+        "setupScreen": "Désactive le mode nuit ou lumière bleue de l'écran, car il change les couleurs.",
+        "question": "Quelle forme est cachée ?",
+        "nothing": "Je n'en vois pas",
+        "plate": "Dessin {{n}} sur {{total}}"
+      },
+      "hearing": {
+        "intro": "Voyons si tu as des oreilles de lapin ! Tu vas entendre un petit oiseau dans une oreille. Touche le côté où tu l'as entendu.",
+        "setupHeadphones": "Mets un casque ou des écouteurs, le côté gauche sur l'oreille gauche.",
+        "setupQuiet": "Trouve un endroit calme, sans télé ni conversations.",
+        "setupVolume": "Un grand joue le son d'essai et règle le volume de l'appareil pour qu'on l'entende bien, sans gêner. Ensuite, ne touchez plus au volume.",
+        "testSound": "Jouer le son d'essai",
+        "practice": "On s'entraîne. Où le petit oiseau a-t-il chanté ? Touche ce côté.",
+        "swapped": "Hum, c'était de l'autre côté. Le casque est-il bien mis ? On réessaie.",
+        "listen": "Écoute…",
+        "where": "Où as-tu entendu le petit oiseau ?",
+        "left": "Gauche",
+        "right": "Droite",
+        "none": "Je n'ai rien entendu",
+        "noAudio": "Ce navigateur ne peut pas jouer les sons de ce jeu."
+      },
+      "result": {
+        "title": "Résultats",
+        "wellDone": "Bravo ! Tu as terminé.",
+        "vision": {
+          "good": "Tes yeux d'aigle ont vu des formes toutes petites.",
+          "ok": "Tu as bien vu les formes moyennes. C'est normal chez les jeunes enfants ; vous pouvez recommencer dans quelques mois.",
+          "check": "Certaines petites formes ont été difficiles à voir.",
+          "checkEye": "Avec l'{{eye}}, les petites formes ont été plus difficiles à voir.",
+          "notCalibrated": "La taille n'a pas été réglée avec une carte, donc le résultat est moins précis.",
+          "eyeDetail": "Avec l'{{eye}} : niveau {{n}} sur {{total}} (environ {{acuity}} d'acuité à 40 cm)."
+        },
+        "colors": {
+          "good": "Tu as trouvé les formes cachées.",
+          "checkRedGreen": "Certaines formes avec des rouges et des verts ont été difficiles à voir.",
+          "checkBlueYellow": "Les formes avec des bleus et des jaunes ont été difficiles à voir.",
+          "retry": "Le dessin d'entraînement n'a pas marché. L'écran ou la lumière n'aident peut-être pas : réessayez calmement."
+        },
+        "hearing": {
+          "good": "Tes oreilles de lapin ont entendu les sons tout doux des deux côtés.",
+          "check": "Certains sons tout doux ont été difficiles à entendre.",
+          "checkEar": "Avec l'{{ear}}, les sons tout doux ont été plus difficiles à entendre.",
+          "retry": "Il y a eu des réponses alors qu'aucun son ne jouait. Réessayez calmement dans un endroit calme.",
+          "tableHelp": "Nombre de niveaux de volume entendus pour chaque son (3 = jusqu'au plus doux). Le volume est relatif au son d'essai, il n'est pas calibré."
+        },
+        "doctor": "Ce serait une bonne idée d'en parler au pédiatre ou au médecin traitant, qui peut orienter vers un spécialiste des yeux ou des oreilles.",
+        "allGood": "Tout s'est bien passé dans ces jeux !",
+        "always": "Cela ne remplace pas une consultation : si vous remarquez quelque chose d'inhabituel au quotidien, parlez-en à un médecin même si tout s'est bien passé ici."
       }
     }
   },
