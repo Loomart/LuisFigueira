@@ -2242,7 +2242,8 @@
       "messages": "Messages",
       "users": "Utilisateurs",
       "games": "Jeux",
-      "predictor": "Prédicteur"
+      "predictor": "Prédicteur",
+      "montimel": "Montimel"
     },
     "predictor": {
       "title": "Prédicteur",
@@ -2344,6 +2345,20 @@
         "ok": "Réussi",
         "failed": "Échoué"
       }
+    },
+    "montimel": {
+      "title": "Montimel",
+      "badge": "Aperçu",
+      "subtitle": "Voici le site de la coopérative Montimel. C’est une copie statique de la dernière version, juste pour la relire.",
+      "device": {
+        "desktop": "Ordinateur",
+        "phone": "Mobile"
+      },
+      "reload": "Recharger",
+      "open": "Ouvrir dans un nouvel onglet",
+      "pages": "Pages du site",
+      "frameTitle": "Aperçu du site Montimel",
+      "note": "Les textes, contacts et photos sont provisoires. La liste des miels montre des exemples car l’aperçu n’est pas relié à la base de données."
     }
   },
   "music": {

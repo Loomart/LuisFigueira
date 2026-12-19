@@ -2248,7 +2248,8 @@
       "messages": "Mensajes",
       "users": "Usuarios",
       "games": "Juegos",
-      "predictor": "Predictor"
+      "predictor": "Predictor",
+      "montimel": "Montimel"
     },
     "predictor": {
       "title": "Predictor",
@@ -2350,6 +2351,20 @@
         "ok": "Correcta",
         "failed": "Fallida"
       }
+    },
+    "montimel": {
+      "title": "Montimel",
+      "badge": "Vista previa",
+      "subtitle": "Así se ve el sitio de la cooperativa Montimel. Es una copia estática de la última versión, solo para revisarla.",
+      "device": {
+        "desktop": "Ordenador",
+        "phone": "Móvil"
+      },
+      "reload": "Recargar",
+      "open": "Abrir en otra pestaña",
+      "pages": "Páginas del sitio",
+      "frameTitle": "Vista previa del sitio Montimel",
+      "note": "Los textos, contactos y fotos son provisionales. La lista de mieles muestra ejemplos porque la vista previa no se conecta a la base de datos."
     }
   },
   "music": {

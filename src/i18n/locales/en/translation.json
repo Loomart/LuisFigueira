@@ -2227,7 +2227,8 @@
       "messages": "Messages",
       "users": "Users",
       "games": "Games",
-      "predictor": "Predictor"
+      "predictor": "Predictor",
+      "montimel": "Montimel"
     },
     "predictor": {
       "title": "Predictor",
@@ -2329,6 +2330,20 @@
         "ok": "OK",
         "failed": "Failed"
       }
+    },
+    "montimel": {
+      "title": "Montimel",
+      "badge": "Preview",
+      "subtitle": "This is how the Montimel cooperative site looks. It is a static copy of the latest version, just for review.",
+      "device": {
+        "desktop": "Desktop",
+        "phone": "Phone"
+      },
+      "reload": "Reload",
+      "open": "Open in a new tab",
+      "pages": "Site pages",
+      "frameTitle": "Montimel site preview",
+      "note": "Texts, contacts and photos are placeholders. The honey list shows samples because the preview is not connected to the database."
     }
   },
   "music": {

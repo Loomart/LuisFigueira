@@ -2244,7 +2244,8 @@
       "messages": "Mensagens",
       "users": "Utilizadores",
       "games": "Jogos",
-      "predictor": "Preditor"
+      "predictor": "Preditor",
+      "montimel": "Montimel"
     },
     "predictor": {
       "title": "Preditor",
@@ -2346,6 +2347,20 @@
         "ok": "Correta",
         "failed": "Falhada"
       }
+    },
+    "montimel": {
+      "title": "Montimel",
+      "badge": "Pré-visualização",
+      "subtitle": "É assim que fica o site da cooperativa Montimel. É uma cópia estática da última versão, só para rever.",
+      "device": {
+        "desktop": "Computador",
+        "phone": "Telemóvel"
+      },
+      "reload": "Recarregar",
+      "open": "Abrir noutro separador",
+      "pages": "Páginas do site",
+      "frameTitle": "Pré-visualização do site Montimel",
+      "note": "Os textos, contactos e fotos são provisórios. A lista de méis mostra exemplos porque a pré-visualização não está ligada à base de dados."
     }
   },
   "music": {

@@ -12,6 +12,7 @@ import MessagesPanel from './components/MessagesPanel';
 import UsersPanel from './components/UsersPanel';
 import GameSettingsPanel from './components/GameSettingsPanel';
 import PredictorPanel from './components/PredictorPanel';
+import MontimelPanel from './components/MontimelPanel';
 import { useAllGameSettings } from '../../hooks/useGameSettings';
 import { useAdminPermissions } from './hooks/useAdminPermissions';
 import { useMessages } from './hooks/useMessages';
@@ -92,6 +93,8 @@ const Admin = () => {
     can(PERMISSIONS.EDIT_CONTENT) && { id: 'games', icon: '🎮' },
     // Solo admin: la API del predictor vuelve a comprobarlo con la sesión.
     can(PERMISSIONS.SYSTEM_SETTINGS) && { id: 'predictor', icon: '🔮' },
+    // Vista previa del sitio de la cooperativa Montimel (ficheros estáticos).
+    can(PERMISSIONS.SYSTEM_SETTINGS) && { id: 'montimel', icon: '🍯' },
   ].filter(Boolean);
   const requested = params.get('s');
   const active = sections.some((x) => x.id === requested) ? requested : sections[0]?.id;
@@ -151,6 +154,7 @@ const Admin = () => {
               />
             )}
             {showPredictor && <PredictorSection onNotice={setNotice} />}
+            {active === 'montimel' && <MontimelPanel />}
             {!active && <p className="admin-muted">{t('admin.noModules')}</p>}
           </main>
         </div>
