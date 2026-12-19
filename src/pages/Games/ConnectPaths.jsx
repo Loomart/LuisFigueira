@@ -160,7 +160,7 @@ const ConnectPaths = ({ settings }) => {
       const spoke = speak(t('games.connectPaths.correct', { why: t(`games.connectPaths.why.${q.pair.id}`) }), {
         onEnd: () => { timer.current = setTimeout(go, 700); },
       });
-      timer.current = setTimeout(go, spoke ? 10000 : 2600);
+      timer.current = setTimeout(go, spoke ? 6000 : 2600);
     } else {
       // Dice a dónde ha llegado, para que aprenda también de los fallos, y cierra ese camino.
       setTried((list) => (list.includes(pathIdx) ? list : [...list, pathIdx]));
