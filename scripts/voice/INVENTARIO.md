@@ -33,6 +33,7 @@ Las frases con muchas combinaciones se graban por trozos y la web las encadena:
 | twinAnimals | 42 | 42 | 42 | 42 |
 | senseCheck | 11 | 11 | 11 | 11 |
 | quizRocket | 369 | 367 | 369 | 371 |
+| storyMaker | 69 | 69 | 69 | 69 |
 | positions | 313 | 313 | 313 | 313 |
 | sameDifferent | 101 | 101 | 101 | 101 |
 | spotTheDifference | 12 | 12 | 12 | 12 |
@@ -45,7 +46,7 @@ Las frases con muchas combinaciones se graban por trozos y la web las encadena:
 | screwJam | 2 | 2 | 2 | 2 |
 | sudoku | 2 | 2 | 2 | 2 |
 | maze | 19 | 19 | 19 | 19 |
-| **Total sin repetir** | **2406** | **2425** | **2418** | **2436** |
+| **Total sin repetir** | **2475** | **2494** | **2487** | **2505** |
 
 Cada idioma se graba con dos voces (femenina y masculina).
 
@@ -1189,6 +1190,80 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - Verde
 - Zapatos
 - Zumo
+
+</details>
+
+<details><summary>storyMaker (69)</summary>
+
+- ¡Inventa tú el final!
+- ¡Vamos a inventar historias! Elige un juego.
+- ¿Y qué pasó después?
+- ¿Y si el cielo fuera verde? ¿De qué color sería la hierba?
+- ¿Y si encontraras una puerta mágica en tu cuarto? ¿Adónde llevaría?
+- ¿Y si fueras del tamaño de una hormiga? ¿Qué verías?
+- ¿Y si llovieran caramelos? ¿Cómo los recogerías?
+- ¿Y si los animales hablaran? ¿Qué te diría un perro?
+- ¿Y si nunca se hiciera de noche? ¿Cuándo dormirías?
+- ¿Y si pudieras dormir en una nube? ¿Qué soñarías?
+- ¿Y si pudieras hacerte invisible durante un día? ¿Qué harías?
+- ¿Y si pudieras inventar un animal nuevo? ¿Cómo sería y cómo se llamaría?
+- ¿Y si pudieras respirar bajo el agua? ¿Qué encontrarías?
+- ¿Y si pudieras volar? ¿Adónde irías primero?
+- ¿Y si tu casa fuera de chocolate? ¿Qué parte te comerías?
+- ¿Y si tus juguetes despertaran por la noche? ¿A qué jugarían?
+- ¿Y si tuvieras un dinosaurio de mascota? ¿Cómo lo cuidarías?
+- ¿Y si tuvieras un robot? ¿Qué le pedirías que hiciera?
+- ¿Y si un dragón llamara a tu puerta? ¿Qué le dirías?
+- ¿Y si vivieras en la Luna? ¿Cómo sería un día allí?
+- ¿Y si vivieras en lo alto de un árbol? ¿Cómo subirías?
+- De repente, ¡alguien estornudó muy fuerte!
+- De repente, ¡empezó a nevar!
+- De repente, ¡llegó una tormenta!
+- De repente, ¡llovieron caramelos!
+- De repente, ¡los animales empezaron a hablar!
+- De repente, ¡salió un arcoíris!
+- De repente, ¡se abrió una puerta secreta!
+- De repente, ¡se apagaron todas las luces!
+- De repente, ¡sonó una música mágica!
+- De repente, ¡todo empezó a flotar!
+- De repente, ¡todo se hizo diminuto!
+- De repente, ¡todo se puso del revés!
+- Había una vez un astronauta.
+- Había una vez un dinosaurio.
+- Había una vez un dragón.
+- Había una vez un extraterrestre.
+- Había una vez un fantasma.
+- Había una vez un gato.
+- Había una vez un hada.
+- Había una vez un mago.
+- Había una vez un robot.
+- Había una vez un superhéroe.
+- Había una vez un unicornio.
+- Había una vez una princesa.
+- Todo pasó en el fondo del mar.
+- Todo pasó en la Luna.
+- Todo pasó en un bosque.
+- Todo pasó en un castillo.
+- Todo pasó en un circo.
+- Todo pasó en un desierto.
+- Todo pasó en una escuela.
+- Todo pasó en una gran ciudad.
+- Todo pasó en una isla.
+- Todo pasó en una montaña nevada.
+- Todo pasó encima de una nube.
+- Todo pasó junto a un volcán.
+- Un día apareció un globo rojo.
+- Un día apareció un huevo enorme.
+- Un día apareció un libro que hablaba.
+- Un día apareció un mapa del tesoro.
+- Un día apareció un paraguas.
+- Un día apareció un regalo misterioso.
+- Un día apareció un telescopio.
+- Un día apareció una corona.
+- Un día apareció una llave.
+- Un día apareció una piedra brillante.
+- Un día apareció una tarta gigante.
+- Un día apareció una varita mágica.
 
 </details>
 
@@ -3907,6 +3982,80 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - Your turn, green rocket!
 - Your turn, red rocket!
 - Your turn, yellow rocket!
+
+</details>
+
+<details><summary>storyMaker (69)</summary>
+
+- And what happened next?
+- It all happened at a school.
+- It all happened at the bottom of the sea.
+- It all happened in a big city.
+- It all happened in a castle.
+- It all happened in a circus.
+- It all happened in a desert.
+- It all happened in a forest.
+- It all happened next to a volcano.
+- It all happened on a snowy mountain.
+- It all happened on an island.
+- It all happened on the Moon.
+- It all happened on top of a cloud.
+- Let's make up stories! Pick a game.
+- Once upon a time there was a cat.
+- Once upon a time there was a dinosaur.
+- Once upon a time there was a dragon.
+- Once upon a time there was a fairy.
+- Once upon a time there was a ghost.
+- Once upon a time there was a princess.
+- Once upon a time there was a robot.
+- Once upon a time there was a superhero.
+- Once upon a time there was a unicorn.
+- Once upon a time there was a wizard.
+- Once upon a time there was an alien.
+- Once upon a time there was an astronaut.
+- One day, a crown appeared.
+- One day, a giant cake appeared.
+- One day, a huge egg appeared.
+- One day, a key appeared.
+- One day, a magic wand appeared.
+- One day, a mystery gift appeared.
+- One day, a red balloon appeared.
+- One day, a shiny stone appeared.
+- One day, a talking book appeared.
+- One day, a telescope appeared.
+- One day, a treasure map appeared.
+- One day, an umbrella appeared.
+- Suddenly, a rainbow came out!
+- Suddenly, a secret door opened!
+- Suddenly, a storm came!
+- Suddenly, all the lights went out!
+- Suddenly, everything became tiny!
+- Suddenly, everything began to float!
+- Suddenly, everything turned upside down!
+- Suddenly, it rained sweets!
+- Suddenly, it started to snow!
+- Suddenly, magic music started to play!
+- Suddenly, someone sneezed very loudly!
+- Suddenly, the animals started to talk!
+- What if a dragon knocked on your door? What would you say?
+- What if animals could talk? What would a dog tell you?
+- What if it rained sweets? How would you catch them?
+- What if night never came? When would you sleep?
+- What if the sky were green? What colour would the grass be?
+- What if you could be invisible for a day? What would you do?
+- What if you could breathe underwater? What would you find?
+- What if you could fly? Where would you go first?
+- What if you could invent a new animal? What would it look like and what would it be called?
+- What if you could sleep on a cloud? What would you dream about?
+- What if you found a magic door in your room? Where would it lead?
+- What if you had a pet dinosaur? How would you look after it?
+- What if you had a robot? What would you ask it to do?
+- What if you lived at the top of a tree? How would you climb up?
+- What if you lived on the Moon? What would a day there be like?
+- What if you were as small as an ant? What would you see?
+- What if your house were made of chocolate? Which part would you eat?
+- What if your toys woke up at night? What would they play?
+- You make up the ending!
 
 </details>
 
@@ -6647,6 +6796,80 @@ Cada idioma se graba con dos voces (femenina y masculina).
 
 </details>
 
+<details><summary>storyMaker (69)</summary>
+
+- De repente, abriu-se uma porta secreta!
+- De repente, alguém espirrou muito alto!
+- De repente, apagaram-se todas as luzes!
+- De repente, apareceu um arco-íris!
+- De repente, chegou uma tempestade!
+- De repente, choveram rebuçados!
+- De repente, começou a nevar!
+- De repente, ficou tudo de pernas para o ar!
+- De repente, os animais começaram a falar!
+- De repente, tocou uma música mágica!
+- De repente, tudo começou a flutuar!
+- De repente, tudo ficou minúsculo!
+- E o que aconteceu a seguir?
+- E se a tua casa fosse de chocolate? Que parte comerias?
+- E se chovessem rebuçados? Como os apanharias?
+- E se encontrasses uma porta mágica no teu quarto? Onde iria dar?
+- E se nunca fosse de noite? Quando dormirias?
+- E se o céu fosse verde? De que cor seria a relva?
+- E se os animais falassem? O que te diria um cão?
+- E se os teus brinquedos acordassem à noite? A que brincariam?
+- E se pudesses dormir numa nuvem? O que sonharias?
+- E se pudesses ficar invisível durante um dia? O que farias?
+- E se pudesses inventar um animal novo? Como seria e como se chamaria?
+- E se pudesses respirar debaixo de água? O que encontrarias?
+- E se pudesses voar? Para onde irias primeiro?
+- E se tivesses o tamanho de uma formiga? O que verias?
+- E se tivesses um dinossauro de estimação? Como tratarias dele?
+- E se tivesses um robô? O que lhe pedirias para fazer?
+- E se um dragão batesse à tua porta? O que lhe dirias?
+- E se vivesses na Lua? Como seria um dia lá?
+- E se vivesses no alto de uma árvore? Como subirias?
+- Era uma vez um astronauta.
+- Era uma vez um dinossauro.
+- Era uma vez um dragão.
+- Era uma vez um extraterrestre.
+- Era uma vez um fantasma.
+- Era uma vez um feiticeiro.
+- Era uma vez um gato.
+- Era uma vez um robô.
+- Era uma vez um super-herói.
+- Era uma vez um unicórnio.
+- Era uma vez uma fada.
+- Era uma vez uma princesa.
+- Inventa tu o final!
+- Tudo aconteceu ao pé de um vulcão.
+- Tudo aconteceu em cima de uma nuvem.
+- Tudo aconteceu na Lua.
+- Tudo aconteceu no fundo do mar.
+- Tudo aconteceu num castelo.
+- Tudo aconteceu num circo.
+- Tudo aconteceu num deserto.
+- Tudo aconteceu numa escola.
+- Tudo aconteceu numa floresta.
+- Tudo aconteceu numa grande cidade.
+- Tudo aconteceu numa ilha.
+- Tudo aconteceu numa montanha cheia de neve.
+- Um dia, apareceu um balão vermelho.
+- Um dia, apareceu um bolo gigante.
+- Um dia, apareceu um guarda-chuva.
+- Um dia, apareceu um livro que falava.
+- Um dia, apareceu um mapa do tesouro.
+- Um dia, apareceu um ovo enorme.
+- Um dia, apareceu um presente misterioso.
+- Um dia, apareceu um telescópio.
+- Um dia, apareceu uma chave.
+- Um dia, apareceu uma coroa.
+- Um dia, apareceu uma pedra brilhante.
+- Um dia, apareceu uma varinha mágica.
+- Vamos inventar histórias! Escolhe um jogo.
+
+</details>
+
 <details><summary>positions (313)</summary>
 
 - Aqui, a bola está à direita da cadeira. Tenta outra vez!
@@ -9373,6 +9596,80 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - Verte
 - Violet
 - Violette
+
+</details>
+
+<details><summary>storyMaker (69)</summary>
+
+- C'est toi qui inventes la fin !
+- Et que s'est-il passé ensuite ?
+- Et s’il pleuvait des bonbons ? Comment les attraperais-tu ?
+- Et si la nuit ne tombait jamais ? Quand dormirais-tu ?
+- Et si le ciel était vert ? De quelle couleur serait l’herbe ?
+- Et si les animaux parlaient ? Que te dirait un chien ?
+- Et si ta maison était en chocolat ? Quel morceau mangerais-tu ?
+- Et si tes jouets se réveillaient la nuit ? À quoi joueraient-ils ?
+- Et si tu avais la taille d’une fourmi ? Que verrais-tu ?
+- Et si tu avais un dinosaure de compagnie ? Comment t’en occuperais-tu ?
+- Et si tu avais un robot ? Que lui demanderais-tu de faire ?
+- Et si tu pouvais devenir invisible pendant une journée ? Que ferais-tu ?
+- Et si tu pouvais dormir sur un nuage ? De quoi rêverais-tu ?
+- Et si tu pouvais inventer un nouvel animal ? À quoi ressemblerait-il et comment s’appellerait-il ?
+- Et si tu pouvais respirer sous l’eau ? Que trouverais-tu ?
+- Et si tu pouvais voler ? Où irais-tu en premier ?
+- Et si tu trouvais une porte magique dans ta chambre ? Où mènerait-elle ?
+- Et si tu vivais en haut d’un arbre ? Comment monterais-tu ?
+- Et si tu vivais sur la Lune ? Comment serait une journée là-bas ?
+- Et si un dragon frappait à ta porte ? Que lui dirais-tu ?
+- Il était une fois un astronaute.
+- Il était une fois un chat.
+- Il était une fois un dinosaure.
+- Il était une fois un dragon.
+- Il était une fois un extraterrestre.
+- Il était une fois un fantôme.
+- Il était une fois un magicien.
+- Il était une fois un robot.
+- Il était une fois un super-héros.
+- Il était une fois une fée.
+- Il était une fois une licorne.
+- Il était une fois une princesse.
+- Inventons des histoires ! Choisis un jeu.
+- Soudain, il a plu des bonbons !
+- Soudain, il s’est mis à neiger !
+- Soudain, les animaux se sont mis à parler !
+- Soudain, quelqu’un a éternué très fort !
+- Soudain, tout est devenu minuscule !
+- Soudain, tout s’est mis à flotter !
+- Soudain, tout s’est retrouvé à l’envers !
+- Soudain, toutes les lumières se sont éteintes !
+- Soudain, un arc-en-ciel est apparu !
+- Soudain, un orage est arrivé !
+- Soudain, une musique magique a retenti !
+- Soudain, une porte secrète s’est ouverte !
+- Tout s'est passé au fond de la mer.
+- Tout s'est passé dans un château.
+- Tout s'est passé dans un cirque.
+- Tout s'est passé dans un désert.
+- Tout s'est passé dans une école.
+- Tout s'est passé dans une forêt.
+- Tout s'est passé dans une grande ville.
+- Tout s'est passé près d’un volcan.
+- Tout s'est passé sur la Lune.
+- Tout s'est passé sur un nuage.
+- Tout s'est passé sur une île.
+- Tout s'est passé sur une montagne enneigée.
+- Un jour, on trouva un ballon rouge.
+- Un jour, on trouva un cadeau mystérieux.
+- Un jour, on trouva un gâteau géant.
+- Un jour, on trouva un livre qui parlait.
+- Un jour, on trouva un œuf énorme.
+- Un jour, on trouva un parapluie.
+- Un jour, on trouva un télescope.
+- Un jour, on trouva une baguette magique.
+- Un jour, on trouva une carte au trésor.
+- Un jour, on trouva une clé.
+- Un jour, on trouva une couronne.
+- Un jour, on trouva une pierre brillante.
 
 </details>
 

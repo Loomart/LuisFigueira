@@ -245,6 +245,7 @@
         "Web Audio API",
         "Canvas y SVG",
         "IndexedDB",
+        "MediaRecorder API (grabar audio en el navegador)",
         "Kokoro TTS",
         "GitHub Actions",
         "GoatCounter (estadísticas sin cookies)",
@@ -481,6 +482,10 @@
       "farm": {
         "title": "Mi granja",
         "description": "Planta semillas, riégalas, cosecha y gana monedas para comprar animales y adornos."
+      },
+      "storyMaker": {
+        "title": "Inventa historias",
+        "description": "Tira los dados de cuentos o contesta un «¿Y si…?» y deja volar la imaginación. Puedes grabar tu historia y escucharla."
       },
       "senseCheck": {
         "title": "Superpoderes de los sentidos",
@@ -2950,6 +2955,116 @@
         "fountain": "Fuente"
       }
     },
+    "storyMaker": {
+      "intro": "¡Vamos a inventar historias! Elige un juego.",
+      "modes": {
+        "dice": {
+          "title": "Dados de cuentos",
+          "text": "Tira los dados y cuenta cómo sigue la historia."
+        },
+        "whatIf": {
+          "title": "¿Y si…?",
+          "text": "Preguntas locas para imaginar."
+        }
+      },
+      "diceNames": {
+        "hero": "¿Quién?",
+        "place": "¿Dónde?",
+        "thing": "¿Qué aparece?",
+        "surprise": "¡Sorpresa!"
+      },
+      "yourTurn": "¿Y qué pasó después? ¡Inventa tú el final!",
+      "rollAll": "Tirar los dados",
+      "tapToChange": "Toca un dado para cambiarlo.",
+      "listen": "Escuchar",
+      "menu": "Menú",
+      "another": "Otra pregunta",
+      "record": "Grabar mi historia",
+      "recordAgain": "Grabar otra vez",
+      "stop": "Parar",
+      "listenMine": "Escuchar mi historia",
+      "deleteRecording": "Borrar la grabación",
+      "micDenied": "No se puede usar el micrófono. Un adulto puede darle permiso en el navegador.",
+      "micNote": "La grabación solo se queda en esta pantalla: no se guarda ni se envía.",
+      "dice": {
+        "hero": {
+          "dragon": "Había una vez un dragón.",
+          "princess": "Había una vez una princesa.",
+          "robot": "Había una vez un robot.",
+          "astronaut": "Había una vez un astronauta.",
+          "wizard": "Había una vez un mago.",
+          "dinosaur": "Había una vez un dinosaurio.",
+          "unicorn": "Había una vez un unicornio.",
+          "cat": "Había una vez un gato.",
+          "ghost": "Había una vez un fantasma.",
+          "fairy": "Había una vez un hada.",
+          "alien": "Había una vez un extraterrestre.",
+          "superhero": "Había una vez un superhéroe."
+        },
+        "place": {
+          "castle": "Todo pasó en un castillo.",
+          "forest": "Todo pasó en un bosque.",
+          "moon": "Todo pasó en la Luna.",
+          "sea": "Todo pasó en el fondo del mar.",
+          "desert": "Todo pasó en un desierto.",
+          "volcano": "Todo pasó junto a un volcán.",
+          "island": "Todo pasó en una isla.",
+          "city": "Todo pasó en una gran ciudad.",
+          "mountain": "Todo pasó en una montaña nevada.",
+          "circus": "Todo pasó en un circo.",
+          "school": "Todo pasó en una escuela.",
+          "cloud": "Todo pasó encima de una nube."
+        },
+        "thing": {
+          "umbrella": "Un día apareció un paraguas.",
+          "key": "Un día apareció una llave.",
+          "map": "Un día apareció un mapa del tesoro.",
+          "gem": "Un día apareció una piedra brillante.",
+          "balloon": "Un día apareció un globo rojo.",
+          "wand": "Un día apareció una varita mágica.",
+          "egg": "Un día apareció un huevo enorme.",
+          "book": "Un día apareció un libro que hablaba.",
+          "crown": "Un día apareció una corona.",
+          "telescope": "Un día apareció un telescopio.",
+          "cake": "Un día apareció una tarta gigante.",
+          "gift": "Un día apareció un regalo misterioso."
+        },
+        "surprise": {
+          "snow": "De repente, ¡empezó a nevar!",
+          "candy": "De repente, ¡llovieron caramelos!",
+          "storm": "De repente, ¡llegó una tormenta!",
+          "upsideDown": "De repente, ¡todo se puso del revés!",
+          "rainbow": "De repente, ¡salió un arcoíris!",
+          "door": "De repente, ¡se abrió una puerta secreta!",
+          "dark": "De repente, ¡se apagaron todas las luces!",
+          "talking": "De repente, ¡los animales empezaron a hablar!",
+          "float": "De repente, ¡todo empezó a flotar!",
+          "sneeze": "De repente, ¡alguien estornudó muy fuerte!",
+          "music": "De repente, ¡sonó una música mágica!",
+          "tiny": "De repente, ¡todo se hizo diminuto!"
+        }
+      },
+      "whatIf": {
+        "animalsTalk": "¿Y si los animales hablaran? ¿Qué te diría un perro?",
+        "fly": "¿Y si pudieras volar? ¿Adónde irías primero?",
+        "ant": "¿Y si fueras del tamaño de una hormiga? ¿Qué verías?",
+        "chocolateHouse": "¿Y si tu casa fuera de chocolate? ¿Qué parte te comerías?",
+        "invisible": "¿Y si pudieras hacerte invisible durante un día? ¿Qué harías?",
+        "candyRain": "¿Y si llovieran caramelos? ¿Cómo los recogerías?",
+        "dinoPet": "¿Y si tuvieras un dinosaurio de mascota? ¿Cómo lo cuidarías?",
+        "moonHome": "¿Y si vivieras en la Luna? ¿Cómo sería un día allí?",
+        "underwater": "¿Y si pudieras respirar bajo el agua? ¿Qué encontrarías?",
+        "toysAlive": "¿Y si tus juguetes despertaran por la noche? ¿A qué jugarían?",
+        "greenSky": "¿Y si el cielo fuera verde? ¿De qué color sería la hierba?",
+        "magicDoor": "¿Y si encontraras una puerta mágica en tu cuarto? ¿Adónde llevaría?",
+        "dragonVisit": "¿Y si un dragón llamara a tu puerta? ¿Qué le dirías?",
+        "noNight": "¿Y si nunca se hiciera de noche? ¿Cuándo dormirías?",
+        "treeHouse": "¿Y si vivieras en lo alto de un árbol? ¿Cómo subirías?",
+        "robotHelper": "¿Y si tuvieras un robot? ¿Qué le pedirías que hiciera?",
+        "cloudBed": "¿Y si pudieras dormir en una nube? ¿Qué soñarías?",
+        "newAnimal": "¿Y si pudieras inventar un animal nuevo? ¿Cómo sería y cómo se llamaría?"
+      }
+    },
     "senseCheck": {
       "notMedical": "Esto es un juego, no una prueba médica. Solo da pistas. Si tenéis dudas sobre la vista o el oído, hablad con un médico.",
       "privacy": "No se guarda ni se envía nada: los resultados desaparecen al cerrar el juego.",
@@ -3911,7 +4026,8 @@
         "title": "Lo que se guarda en tu dispositivo",
         "paragraphs": [
           "Si aceptas las cookies de preferencias, la web guarda ajustes en tu dispositivo, como el tema, el idioma, la música, la voz, la nieve de Navidad, si ya has visto el aviso de «añadir a la pantalla de inicio», el progreso de los juegos, el modo de juego (Peques o Mayores) y el límite de tiempo de juego. Sin consentimiento solo se mantienen mientras la página está abierta. Si inicias sesión, la sesión también se guarda en el dispositivo para que no tengas que volver a entrar. Nada de esto se usa para seguirte.",
-          "Las fotos que subes al juego de puzzles nunca salen de tu dispositivo: se recortan y se cortan en piezas en tu navegador. Si aceptas las cookies de preferencias, las partidas a medias (con su foto) se guardan en el almacenamiento de tu navegador para poder seguirlas otro día, y se borran al terminar el puzzle o al borrar la partida. Sin consentimiento solo se mantienen mientras la página está abierta."
+          "Las fotos que subes al juego de puzzles nunca salen de tu dispositivo: se recortan y se cortan en piezas en tu navegador. Si aceptas las cookies de preferencias, las partidas a medias (con su foto) se guardan en el almacenamiento de tu navegador para poder seguirlas otro día, y se borran al terminar el puzzle o al borrar la partida. Sin consentimiento solo se mantienen mientras la página está abierta.",
+          "El juego «Inventa historias» puede grabar con el micrófono la historia que cuenta el niño, solo si se pulsa «Grabar» y el navegador da permiso. La grabación se queda en la memoria de la página para escucharla: nunca se envía ni se guarda, y se borra al cambiar de historia o al cerrar el juego."
         ]
       },
       {

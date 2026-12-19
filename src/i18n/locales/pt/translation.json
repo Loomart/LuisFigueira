@@ -245,6 +245,7 @@
         "Web Audio API",
         "Canvas & SVG",
         "IndexedDB",
+        "MediaRecorder API (gravar áudio no navegador)",
         "Kokoro TTS",
         "GitHub Actions",
         "GoatCounter (estatísticas sem cookies)",
@@ -481,6 +482,10 @@
       "farm": {
         "title": "A minha quinta",
         "description": "Planta sementes, rega, colhe e ganha moedas para comprar animais e enfeites."
+      },
+      "storyMaker": {
+        "title": "Inventa histórias",
+        "description": "Lança os dados das histórias ou responde a um «E se…?» e deixa voar a imaginação. Podes gravar a tua história e ouvi-la."
       },
       "senseCheck": {
         "title": "Superpoderes dos sentidos",
@@ -2946,6 +2951,116 @@
         "fountain": "Fonte"
       }
     },
+    "storyMaker": {
+      "intro": "Vamos inventar histórias! Escolhe um jogo.",
+      "modes": {
+        "dice": {
+          "title": "Dados das histórias",
+          "text": "Lança os dados e conta como continua a história."
+        },
+        "whatIf": {
+          "title": "E se…?",
+          "text": "Perguntas malucas para imaginar."
+        }
+      },
+      "diceNames": {
+        "hero": "Quem?",
+        "place": "Onde?",
+        "thing": "O que aparece?",
+        "surprise": "Surpresa!"
+      },
+      "yourTurn": "E o que aconteceu a seguir? Inventa tu o final!",
+      "rollAll": "Lançar os dados",
+      "tapToChange": "Toca num dado para o mudar.",
+      "listen": "Ouvir",
+      "menu": "Menu",
+      "another": "Outra pergunta",
+      "record": "Gravar a minha história",
+      "recordAgain": "Gravar outra vez",
+      "stop": "Parar",
+      "listenMine": "Ouvir a minha história",
+      "deleteRecording": "Apagar a gravação",
+      "micDenied": "Não é possível usar o microfone. Um adulto pode dar autorização no navegador.",
+      "micNote": "A gravação fica só neste ecrã: não é guardada nem enviada.",
+      "dice": {
+        "hero": {
+          "dragon": "Era uma vez um dragão.",
+          "princess": "Era uma vez uma princesa.",
+          "robot": "Era uma vez um robô.",
+          "astronaut": "Era uma vez um astronauta.",
+          "wizard": "Era uma vez um feiticeiro.",
+          "dinosaur": "Era uma vez um dinossauro.",
+          "unicorn": "Era uma vez um unicórnio.",
+          "cat": "Era uma vez um gato.",
+          "ghost": "Era uma vez um fantasma.",
+          "fairy": "Era uma vez uma fada.",
+          "alien": "Era uma vez um extraterrestre.",
+          "superhero": "Era uma vez um super-herói."
+        },
+        "place": {
+          "castle": "Tudo aconteceu num castelo.",
+          "forest": "Tudo aconteceu numa floresta.",
+          "moon": "Tudo aconteceu na Lua.",
+          "sea": "Tudo aconteceu no fundo do mar.",
+          "desert": "Tudo aconteceu num deserto.",
+          "volcano": "Tudo aconteceu ao pé de um vulcão.",
+          "island": "Tudo aconteceu numa ilha.",
+          "city": "Tudo aconteceu numa grande cidade.",
+          "mountain": "Tudo aconteceu numa montanha cheia de neve.",
+          "circus": "Tudo aconteceu num circo.",
+          "school": "Tudo aconteceu numa escola.",
+          "cloud": "Tudo aconteceu em cima de uma nuvem."
+        },
+        "thing": {
+          "umbrella": "Um dia, apareceu um guarda-chuva.",
+          "key": "Um dia, apareceu uma chave.",
+          "map": "Um dia, apareceu um mapa do tesouro.",
+          "gem": "Um dia, apareceu uma pedra brilhante.",
+          "balloon": "Um dia, apareceu um balão vermelho.",
+          "wand": "Um dia, apareceu uma varinha mágica.",
+          "egg": "Um dia, apareceu um ovo enorme.",
+          "book": "Um dia, apareceu um livro que falava.",
+          "crown": "Um dia, apareceu uma coroa.",
+          "telescope": "Um dia, apareceu um telescópio.",
+          "cake": "Um dia, apareceu um bolo gigante.",
+          "gift": "Um dia, apareceu um presente misterioso."
+        },
+        "surprise": {
+          "snow": "De repente, começou a nevar!",
+          "candy": "De repente, choveram rebuçados!",
+          "storm": "De repente, chegou uma tempestade!",
+          "upsideDown": "De repente, ficou tudo de pernas para o ar!",
+          "rainbow": "De repente, apareceu um arco-íris!",
+          "door": "De repente, abriu-se uma porta secreta!",
+          "dark": "De repente, apagaram-se todas as luzes!",
+          "talking": "De repente, os animais começaram a falar!",
+          "float": "De repente, tudo começou a flutuar!",
+          "sneeze": "De repente, alguém espirrou muito alto!",
+          "music": "De repente, tocou uma música mágica!",
+          "tiny": "De repente, tudo ficou minúsculo!"
+        }
+      },
+      "whatIf": {
+        "animalsTalk": "E se os animais falassem? O que te diria um cão?",
+        "fly": "E se pudesses voar? Para onde irias primeiro?",
+        "ant": "E se tivesses o tamanho de uma formiga? O que verias?",
+        "chocolateHouse": "E se a tua casa fosse de chocolate? Que parte comerias?",
+        "invisible": "E se pudesses ficar invisível durante um dia? O que farias?",
+        "candyRain": "E se chovessem rebuçados? Como os apanharias?",
+        "dinoPet": "E se tivesses um dinossauro de estimação? Como tratarias dele?",
+        "moonHome": "E se vivesses na Lua? Como seria um dia lá?",
+        "underwater": "E se pudesses respirar debaixo de água? O que encontrarias?",
+        "toysAlive": "E se os teus brinquedos acordassem à noite? A que brincariam?",
+        "greenSky": "E se o céu fosse verde? De que cor seria a relva?",
+        "magicDoor": "E se encontrasses uma porta mágica no teu quarto? Onde iria dar?",
+        "dragonVisit": "E se um dragão batesse à tua porta? O que lhe dirias?",
+        "noNight": "E se nunca fosse de noite? Quando dormirias?",
+        "treeHouse": "E se vivesses no alto de uma árvore? Como subirias?",
+        "robotHelper": "E se tivesses um robô? O que lhe pedirias para fazer?",
+        "cloudBed": "E se pudesses dormir numa nuvem? O que sonharias?",
+        "newAnimal": "E se pudesses inventar um animal novo? Como seria e como se chamaria?"
+      }
+    },
     "senseCheck": {
       "notMedical": "Isto é um jogo, não é um exame médico. Só dá pistas. Se tiverem dúvidas sobre a vista ou o ouvido, falem com um médico.",
       "privacy": "Nada fica guardado nem é enviado: os resultados desaparecem quando fechas o jogo.",
@@ -3907,7 +4022,8 @@
         "title": "O que fica guardado no teu dispositivo",
         "paragraphs": [
           "Se aceitares os cookies de preferências, o site guarda definições no teu dispositivo, como o tema, o idioma, a música, a voz, a neve de Natal, se já viste o aviso de «adicionar ao ecrã inicial», o progresso nos jogos, o modo de jogo (Pequenos ou Crescidos) e o limite de tempo de jogo. Sem consentimento, só se mantêm enquanto a página está aberta. Se iniciares sessão, a sessão também fica guardada no dispositivo para não teres de voltar a entrar. Nada disto é usado para te seguir.",
-          "As fotos que carregas no jogo de puzzles nunca saem do teu dispositivo: são recortadas e cortadas em peças no teu navegador. Se aceitares os cookies de preferências, os puzzles a meio (com a sua foto) guardam-se no armazenamento do teu navegador para os continuares noutro dia, e apagam-se ao terminar o puzzle ou ao apagá-lo. Sem consentimento só se mantêm enquanto a página está aberta."
+          "As fotos que carregas no jogo de puzzles nunca saem do teu dispositivo: são recortadas e cortadas em peças no teu navegador. Se aceitares os cookies de preferências, os puzzles a meio (com a sua foto) guardam-se no armazenamento do teu navegador para os continuares noutro dia, e apagam-se ao terminar o puzzle ou ao apagá-lo. Sem consentimento só se mantêm enquanto a página está aberta.",
+          "O jogo «Inventa histórias» pode gravar com o microfone a história que a criança conta, só se carregares em «Gravar» e o navegador der autorização. A gravação fica na memória da página para a ouvires: nunca é enviada nem guardada, e apaga-se ao mudar de história ou ao fechar o jogo."
         ]
       },
       {

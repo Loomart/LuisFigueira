@@ -30,6 +30,7 @@ import { ANIMALS as TWIN_ANIMALS } from '../../src/games/twinAnimals/deck.js';
 import { COLORS as TWIN_COLORS, MODES as TWIN_MODES } from '../../src/games/twinAnimals/engine.js';
 import { QUESTIONS as QUIZ_QUESTIONS } from '../../src/games/quizRocket/questions.js';
 import { COLORS as QUIZ_COLORS, LADDER as QUIZ_LADDER } from '../../src/games/quizRocket/engine.js';
+import { DICE as STORY_DICE, WHAT_IFS as STORY_WHAT_IFS } from '../../src/games/storyMaker/data.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const OUT_JSON = path.join(ROOT, 'scripts/voice/phrases.json');
@@ -222,6 +223,14 @@ const GAMES = {
     say(t('games.quizRocket.tie'));
     QUIZ_LADDER.forEach((count) => say(t('games.quizRocket.landed', { count })));
     [0, ...QUIZ_LADDER].forEach((count) => say(t('games.quizRocket.solo', { count })));
+  },
+  storyMaker: (t, say) => {
+    // Como en StoryMaker.jsx: la historia se lee entera y suena por oraciones (cada cara de
+    // cada dado es una oración, y al tocar un dado se dice solo la suya), más el «¿Y si…?».
+    say(t('games.storyMaker.intro'));
+    say.sentences(t('games.storyMaker.yourTurn'));
+    STORY_DICE.forEach((die) => die.faces.forEach(({ id }) => say(t(`games.storyMaker.dice.${die.id}.${id}`))));
+    STORY_WHAT_IFS.forEach(({ id }) => say(t(`games.storyMaker.whatIf.${id}`)));
   },
   positions: (t, say) => {
     say(t('games.positions.wellDone'));
