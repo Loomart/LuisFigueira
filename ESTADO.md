@@ -162,3 +162,4 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 - 2026-12-19: Laberintos: ninguna estrella detrás de la meta (niveles regenerados, mismos ids).
 - 2026-12-19: opción para desactivar la voz de ayuda, dentro y fuera de los juegos.
 - 2026-12-19: voz: una frase del navegador que no llegaba a empezar (iOS espera un toque) se quedaba en cola y hablaba con el siguiente toque aunque el juego estuviera cerrado; ahora se descarta al saltar el tope y al cerrar el juego (`src/lib/voice/player.js`).
+- 2026-12-19: GoatCounter: `VITE_GOATCOUNTER_CODE` también acepta la dirección completa (`https://<código>.goatcounter.com/count`), porque así se puso en el repo y no contaba nada.
