@@ -283,6 +283,7 @@ Las cadenas nuevas se pasan a Phaser añadiéndolas al objeto `tx` del wrapper (
 - Sin habilidades extra de los iconos de "Skills" de la hoja.
 
 ## Registro de cambios
+- 2026-12-19 — Mando de consola: `src/lib/gamepad.js` convierte el mando en teclas (stick/cruceta → flechas, A → Espacio = saltar/aceptar). Menú, ajustes y final aceptan Espacio además de Enter (`scenes/Menu.js`, `scenes/Settings.js`, `scenes/End.js`).
 
 Añade una línea nueva arriba por cada cambio: `AAAA-MM-DD — qué cambió y por qué (archivos clave)`.
 

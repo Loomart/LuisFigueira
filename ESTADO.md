@@ -2,7 +2,7 @@
 
 Foto del estado actual de la web (rama `main`) para que los agentes no tengan que comprobarlo todo al empezar cada tarea. **Léelo antes de verificar nada**: si lo que necesitas está aquí, fíate de ello y no vuelvas a lanzar las comprobaciones.
 
-**Última actualización:** 2026-12-19, tras la auditoría de datos sensibles (`docs/SEGURIDAD_DATOS_SENSIBLES.md`) y tras los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad), #52/#56 (voces de Azure), el de los niveles nuevos de Atasco, el del juego de Laberintos y el del juego «Cada cosa a su sitio» y el de las pistas desactivables, el de la pestaña Predictor del panel y el del análisis de compra/venta de Crypto.
+**Última actualización:** 2026-12-19, tras el soporte de mando de consola en los juegos, la auditoría de datos sensibles (`docs/SEGURIDAD_DATOS_SENSIBLES.md`) y tras los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad), #52/#56 (voces de Azure), el de los niveles nuevos de Atasco, el del juego de Laberintos y el del juego «Cada cosa a su sitio» y el de las pistas desactivables, el de la pestaña Predictor del panel y el del análisis de compra/venta de Crypto.
 
 ## Cómo mantenerlo
 
@@ -78,6 +78,10 @@ Perfil: **P** = Peques (`kid`), **M** = Mayores (`adult`).
 | | `ticTacToe` | P+M | |
 | | `tapTheFly` | P+M | |
 
+## Mando de consola
+
+`src/lib/gamepad.js`: con un juego abierto en `/games`, los mandos (Xbox, PlayStation…, Gamepad API) se leen y se convierten en teclas (cruceta/stick → flechas, A → Espacio, B/View → Escape, X/Y → X, Menu → Enter, LB/RB → Mayús). Sirve en cualquier juego que se maneje con teclado: Scout Boy (completo, con pausa y cerraduras), Polar Gangsters (aventura y partida rápida), Atasco y Tornillos. Los menús de Scout Boy y Polar Gangsters aceptan Espacio además de Enter. En iPad/iPhone el mando aparece para la web tras pulsar un botón con la página delante.
+
 ## Crypto
 
 `/crypto` (`src/pages/Crypto/`): top 20 en directo, gráfico, noticias, tabla y, desde el 2026-12-19, un **análisis de compra/venta** de la moneda elegida (`src/lib/crypto/analysis.js`, `Analysis.jsx`), calculado en el navegador con un año de precios diarios de CoinGecko: puntuación de −100 a +100 con veredicto (venta fuerte → compra fuerte) a partir de 11 señales en 4 grupos (tendencia, impulso, valoración, sentimiento), niveles de soporte/resistencia, escenarios a 7 y 30 días, riesgo (volatilidad, peor caída, Sharpe/Sortino), calculadora «Si inviertes…», simulador «¿Todo de golpe o poco a poco?» (todo el primer día, aportación fija semanal o mensual, y aportación guiada por la señal), histórico de aciertos de la señal (backtest sin comisiones) y ánimo del mercado (índice de miedo y codicia de alternative.me, dominancia BTC/ETH de CoinGecko `/global`). Un **radar** (`useRadar.js`, `Radar.jsx`) puntúa las monedas del top 20 que no son estables con la misma señal y las ordena; también sale como columna «Señal» en la tabla. Carga un año de histórico por moneda, una cada 20 s (límite gratuito de CoinGecko), espera un minuto tras un 429 y se para con la pestaña oculta; todo queda en memoria. El gráfico de 1 m/3 m/1 a/Máx muestra medias de 50 y 200 días y bandas de Bollinger (botón «Indicadores»). Orígenes externos: `api.coingecko.com`, `cryptocurrency.cv` y `api.alternative.me` (los tres en la CSP de `vercel.json`). Comprobado con datos simulados en el navegador; con los datos reales solo se verá en producción.
@@ -123,3 +127,4 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 - 2026-12-19: Crypto con análisis de compra/venta (puntuación, señales, escenarios, riesgo, backtest, miedo y codicia) e indicadores en el gráfico; `api.alternative.me` añadido a la CSP.
 - 2026-12-19: Crypto: radar de compra/venta del top 20 (columna «Señal» en la tabla) y simulador de compra de golpe o poco a poco.
 - 2026-12-19: auditoría de datos sensibles (sin secretos ni credenciales en el repo ni en su historial); `.vercel/` deja de versionarse. Informe en `docs/SEGURIDAD_DATOS_SENSIBLES.md`.
+- 2026-12-19: mando de consola (Xbox, PlayStation…) en los juegos que se manejan con teclado (`src/lib/gamepad.js`); menús de Scout Boy y Polar Gangsters aceptan Espacio.

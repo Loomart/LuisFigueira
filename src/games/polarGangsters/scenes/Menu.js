@@ -157,6 +157,7 @@ export default class Menu extends Phaser.Scene {
     };
     btn.on('pointerup', go);
     this.input.keyboard.once('keydown-ENTER', go);
+    this.input.keyboard?.once('keydown-SPACE', go); // botón A del mando (src/lib/gamepad.js)
   }
 
   /** Modo desarrollo: elegir el nivel de salida (y ser inmortal) para no tener que pasarlos todos. Solo en inglés a propósito.

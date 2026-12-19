@@ -45,6 +45,7 @@ export default class Settings extends Phaser.Scene {
     this.add.text(W / 2, 346, tx.done, { ...FONT, fontSize: '20px', color: '#fff' }).setOrigin(0.5);
     done.on('pointerup', () => this.close());
     this.input.keyboard.once('keydown-ENTER', () => this.close());
+    this.input.keyboard?.once('keydown-SPACE', () => this.close()); // botón A del mando (src/lib/gamepad.js)
   }
 
   close() {
