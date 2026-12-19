@@ -1,8 +1,9 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
 import GameSettingsGate from '../../components/GameSettingsGate';
 import './TicTacToe.css';
+import { useResumeState } from '../../lib/gameResume';
 
 // Para niños de 3-5 años: piezas con animales en vez de X/O, rival
 // automático (modo fácil), y resultados con iconos + voz.
@@ -46,9 +47,9 @@ const computerMove = (board, blockChance) => {
 const TicTacToe = ({ settings }) => {
   const { t } = useTranslation();
   const speak = useSpeech();
-  const [board, setBoard] = useState(Array(9).fill(null));
-  const [turn, setTurn] = useState('A');
-  const [vsComputer, setVsComputer] = useState(true);
+  const [board, setBoard] = useResumeState('ticTacToe', 'board', () => Array(9).fill(null));
+  const [turn, setTurn] = useResumeState('ticTacToe', 'turn', 'A');
+  const [vsComputer, setVsComputer] = useResumeState('ticTacToe', 'vsComputer', true);
 
   const result = getWinner(board);
   const isDraw = !result && board.every(Boolean);
@@ -71,7 +72,7 @@ const TicTacToe = ({ settings }) => {
       return next;
     });
     setTurn((p) => (p === 'A' ? 'B' : 'A'));
-  }, [turn]);
+  }, [turn, setBoard, setTurn]);
 
   // Turno del ordenador, con una pequeña pausa para que se vea.
   useEffect(() => {

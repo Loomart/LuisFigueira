@@ -7,6 +7,7 @@ import { useRankedScore } from '../../hooks/usePlayer';
 import { geometry, parseLevel, conflicts } from '../../games/sudoku/model';
 import { LEVELS, TIERS, LEVELS_PER_TIER, LEGACY_IDS } from '../../games/sudoku/levels';
 import './Sudoku.css';
+import { useResumeState } from '../../lib/gameResume';
 
 // Símbolos de los tableros pequeños (dibujos en vez de números). Nombres en games.sudoku.symbols.<id>.
 // Cada dificultad con dibujos tiene varios juegos (tiers.js) y los niveles los usan por turnos.
@@ -97,11 +98,12 @@ const Play = ({ index, onSolved, onPick, onLevels }) => {
   const { size, puzzle, solution } = useMemo(() => parseLevel(LEVELS[index]), [index]);
   const geo = geometry(size);
   const start = useMemo(() => ({ values: puzzle.slice(), notes: puzzle.map(() => 0) }), [puzzle]);
-  const [game, setGame] = useState(start);
-  const [history, setHistory] = useState([]);
-  const [sel, setSel] = useState(() => Math.max(0, puzzle.findIndex((v) => !v)));
-  const [notesMode, setNotesMode] = useState(false);
-  const [won, setWon] = useState(false);
+  // El tablero a medias se recuerda (por nivel) para seguir donde se dejó al volver al juego.
+  const [game, setGame] = useResumeState('sudoku', 'game', () => start, index);
+  const [history, setHistory] = useResumeState('sudoku', 'history', [], index);
+  const [sel, setSel] = useResumeState('sudoku', 'sel', () => Math.max(0, puzzle.findIndex((v) => !v)), index);
+  const [notesMode, setNotesMode] = useResumeState('sudoku', 'notesMode', false, index);
+  const [won, setWon] = useResumeState('sudoku', 'won', false, index);
   const cellRefs = useRef([]);
   const focusBoard = useRef(false);
 
@@ -397,7 +399,7 @@ const Sudoku = () => {
   const { consent } = useConsent() || { consent: { preferences: false } };
   const canPersist = !!consent?.preferences;
   const [progress, setProgress] = useState(() => loadProgress(canPersist));
-  const [index, setIndex] = useState(null);
+  const [index, setIndex] = useResumeState('sudoku', 'level', null);
   // Pestaña del menú: al entrar, la de la primera dificultad con niveles sin resolver; después, la que
   // elija el jugador o la del último nivel jugado.
   const firstOpenTier = (p) => {

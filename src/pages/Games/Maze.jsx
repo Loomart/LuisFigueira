@@ -10,6 +10,7 @@ import { SHAPE_SPECS, LEVELS_PER_SHAPE } from '../../games/maze/shapes';
 import { LEVELS } from '../../games/maze/levels';
 import { THEMES, STAR, themeById } from '../../games/maze/themes';
 import './Maze.css';
+import { useResumeState } from '../../lib/gameResume';
 
 const U = 40; // unidades del SVG por casilla (el modelo mide en casillas)
 const MAX_JUMP = 4; // casillas que puede avanzar el dedo de golpe (si va rápido); más lejos no salta
@@ -48,7 +49,7 @@ const Play = ({ index, theme, hints, onSolved, onPick, onLevels }) => {
   const maze = useMemo(() => buildMaze(level), [level]);
   const total = maze.items.length;
   const fresh = useMemo(() => ({ cur: maze.start, got: [], won: false, bump: 0 }), [maze]);
-  const [state, setState] = useState(fresh);
+  const [state, setState] = useResumeState('maze', 'state', () => fresh, index);
   const [hint, setHint] = useState(null);
   const svgRef = useRef(null);
   const dragging = useRef(false);
@@ -89,7 +90,7 @@ const Play = ({ index, theme, hints, onSolved, onPick, onLevels }) => {
       return { ...s, cur: target, got, won };
     });
     setHint(null);
-  }, [maze]);
+  }, [maze, setState]);
 
   const pointCell = (e) => {
     const svg = svgRef.current;
@@ -327,7 +328,7 @@ const Maze = () => {
   const canPersist = !!consent?.preferences;
   const { settings } = useGameSettings('maze');
   const [progress, setProgress] = useState(() => loadProgress(canPersist));
-  const [index, setIndex] = useState(null);
+  const [index, setIndex] = useResumeState('maze', 'level', null);
   // Pestaña: al entrar, la primera forma con niveles sin superar; después, la elegida o la del último nivel.
   const firstOpen = (p) => {
     const i = LEVELS.findIndex((lv) => !p.levels[lv.id]);

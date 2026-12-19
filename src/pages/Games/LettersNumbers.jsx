@@ -7,6 +7,7 @@ import { STORAGE_KEYS } from '../../config/constants';
 import { numberWord } from '../../lib/voice/text';
 import { GROUPS, LEVELS, makeQuestion, answerOf } from '../../games/lettersNumbers/levels';
 import './LettersNumbers.css';
+import { useResumeState } from '../../lib/gameResume';
 
 // "Letras y números": el paso siguiente al abecedario de 4 años, para 5-6 años.
 // Ocho niveles en dos grupos: letras (buscar, la que falta, antes/después, ordenar) y
@@ -49,8 +50,8 @@ const Play = ({ index, settings, letters, onSolved, onNext, onLevels }) => {
   const ROUNDS = isOrder ? Math.max(2, Math.ceil(settings.rounds / 2)) : settings.rounds;
   const config = { ...settings, letterCount: letters.length };
 
-  const [q, setQ] = useState(() => makeQuestion(level, config));
-  const [round, setRound] = useState(1);
+  const [q, setQ] = useResumeState('lettersNumbers', 'q', () => makeQuestion(level, config), level.id);
+  const [round, setRound] = useResumeState('lettersNumbers', 'round', 1, level.id);
   const [solved, setSolved] = useState(false);
   const [wrongs, setWrongs] = useState([]);
   const [placed, setPlaced] = useState([]); // ordenar: los ya colocados, en orden
@@ -379,7 +380,7 @@ const LettersNumbers = ({ settings }) => {
   const { consent } = useConsent() || { consent: { preferences: false } };
   const canPersist = !!consent?.preferences;
   const [progress, setProgress] = useState(() => loadProgress(canPersist));
-  const [index, setIndex] = useState(null);
+  const [index, setIndex] = useResumeState('lettersNumbers', 'level', null);
   const raw = t('games.alphabet.letters', { returnObjects: true });
   const letters = Array.isArray(raw) ? raw : [];
 

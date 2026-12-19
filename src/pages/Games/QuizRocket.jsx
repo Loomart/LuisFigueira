@@ -7,6 +7,7 @@ import {
   nextTurn, ranking, starsAt,
 } from '../../games/quizRocket/engine';
 import './QuizRocket.css';
+import { useResumeState } from '../../lib/gameResume';
 
 // "Cohete sabio": concurso de preguntas por turnos para 1-4 jugadores en el mismo aparato.
 // Cada cohete sube su escalera de 12 peldaños; las estaciones guardan las estrellas.
@@ -52,9 +53,10 @@ const Ladder = ({ game, t }) => (
 const QuizRocket = () => {
   const { t } = useTranslation();
   const speak = useSpeech();
-  const [players, setPlayers] = useState(2);
-  const [stage, setStage] = useState('setup'); // setup | handoff | play | over
-  const [game, setGame] = useState(null);
+  // La partida (jugadores, fase y pregunta) se recuerda para seguir donde se dejó al volver.
+  const [players, setPlayers] = useResumeState('quizRocket', 'players', 2);
+  const [stage, setStage] = useResumeState('quizRocket', 'stage', 'setup'); // setup | handoff | play | over
+  const [game, setGame] = useResumeState('quizRocket', 'game', null);
   const [picked, setPicked] = useState(null); // casilla elegida mientras dura el suspense
   const timer = useRef(null);
   useEffect(() => () => clearTimeout(timer.current), []);
@@ -81,7 +83,7 @@ const QuizRocket = () => {
       setStage('play');
       readQuestion(g, false);
     }
-  }, [speak, t, name, readQuestion]);
+  }, [speak, t, name, readQuestion, setGame, setStage]);
 
   const start = () => showTurn(newGame({ players }));
 
