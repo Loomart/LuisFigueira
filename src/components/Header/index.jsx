@@ -85,7 +85,7 @@ const Header = () => {
                   aria-haspopup="true"
                   onClick={() => setMoreOpen(prev => !prev)}
                 >
-                  {t('nav.more')} ▾
+                  {t('nav.more')}<span className="nav-more-caret" aria-hidden="true" />
                 </button>
                 <ul className="nav-more-list">
                   <li><NavLink to="/games" onClick={handleClose}>{t('games.title')}{lock}</NavLink></li>

@@ -90,7 +90,7 @@
 /* Tablet and up: 7 menu items, their locks and the account button must fit on one line */
 @media (min-width: 901px) {
   .nav ul { gap: 0; align-items: center; }
-  .nav a { padding: 0.4rem 0.5rem; font-size: 0.88rem; }
+  .nav a { display: flex; align-items: center; height: 2.1rem; box-sizing: border-box; line-height: 1.2; padding: 0.4rem 0.5rem; font-size: 0.88rem; }
 }
 
 @media (max-width: 900px) {
@@ -150,11 +150,13 @@
 /* "More" dropdown (desktop): keeps the header on one line so the account button never wraps below */
 .nav-more { position: relative; }
 .nav-more-btn {
-  display: block; line-height: inherit;
+  display: flex; align-items: center; gap: 0.3rem; height: 2.1rem; box-sizing: border-box; margin: 0;
+  -webkit-appearance: none; appearance: none; line-height: 1.2;
   background: none; border: none; cursor: pointer; font: inherit;
   padding: 0.4rem 0.5rem; border-radius: 999px; color: var(--text-muted);
   font-weight: 500; font-size: 0.88rem; white-space: nowrap;
 }
+.nav-more-caret { width: 0; height: 0; border-left: 4px solid transparent; border-right: 4px solid transparent; border-top: 5px solid currentColor; }
 .nav-more-btn:hover { color: var(--text-color); background: var(--bg-alt); }
 .nav-more-btn.active { color: var(--primary-color); background: var(--badge-bg); }
 .nav .nav-more-list { display: none; }
