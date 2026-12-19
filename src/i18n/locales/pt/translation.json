@@ -465,6 +465,10 @@
       "clock": {
         "title": "Que horas são?",
         "description": "Relógios de ponteiros e digitais: lê as horas, mexe os ponteiros e junta relógios."
+      },
+      "twinAnimals": {
+        "title": "Animais gémeos",
+        "description": "De 2 a 4 no mesmo tablet: cada duas cartas partilham um animal. Encontra-o primeiro!"
       }
     },
     "ticTacToe": {
@@ -2039,6 +2043,86 @@
       "hourPlus": "Ponteiro pequeno para a frente",
       "minuteMinus": "Ponteiro grande para trás",
       "minutePlus": "Ponteiro grande para a frente"
+    },
+    "twinAnimals": {
+      "chooseGame": "Escolhe um jogo",
+      "kids": "Quantos vão jogar?",
+      "players_one": "{{count}} jogador",
+      "players_other": "{{count}} jogadores",
+      "play": "A jogar!",
+      "playAgain": "Jogar outra vez",
+      "changeGame": "Mudar de jogo",
+      "go": "Já!",
+      "tie": "Empate! Duelo!",
+      "duel": "Duelo",
+      "watchDuel": "Vê o duelo!",
+      "wins": "Ganha o {{player}}!",
+      "yourCard": "A tua carta",
+      "centerCard": "Carta do meio",
+      "flipped": "Carta virada para baixo",
+      "cardOf": "Carta do {{player}}",
+      "zoneOf": "Zona do {{player}}",
+      "colors": {
+        "red": "vermelho",
+        "blue": "azul",
+        "green": "verde",
+        "yellow": "amarelo"
+      },
+      "modes": {
+        "flip": {
+          "title": "Vira-as todas",
+          "rule": "Procura o animal que está numa das tuas cartas e na do meio. Toca nele e essa carta vira-se! Ganha quem virar todas primeiro."
+        },
+        "handOut": {
+          "title": "Larga as cartas",
+          "rule": "Procura o animal que está numa das tuas cartas e na do meio. Toca nele e essa carta vai para o meio! Ganha quem ficar sem cartas primeiro."
+        },
+        "collect": {
+          "title": "Apanha cartas",
+          "rule": "Procura o animal que está na tua carta e na do meio. Toca nele e levas a carta do meio! Ganha quem tiver mais cartas no fim."
+        },
+        "race": {
+          "title": "Corrida ao meio",
+          "rule": "Todas as cartas estão distribuídas. Procura o animal que está na tua carta e na do meio. Toca nele e a tua carta vai para o meio! Ganha quem ficar sem cartas primeiro."
+        },
+        "gift": {
+          "title": "É para ti!",
+          "rule": "Procura o animal que está na carta do meio e na de outro jogador. Toca nele e ofereces-lha! Ganha quem tiver menos cartas no fim."
+        }
+      },
+      "animals": {
+        "dog": "cão",
+        "cat": "gato",
+        "rabbit": "coelho",
+        "fox": "raposa",
+        "bear": "urso",
+        "panda": "panda",
+        "koala": "coala",
+        "tiger": "tigre",
+        "lion": "leão",
+        "cow": "vaca",
+        "pig": "porco",
+        "frog": "rã",
+        "monkey": "macaco",
+        "hen": "galinha",
+        "penguin": "pinguim",
+        "duck": "pato",
+        "owl": "mocho",
+        "horse": "cavalo",
+        "bee": "abelha",
+        "ladybug": "joaninha",
+        "butterfly": "borboleta",
+        "turtle": "tartaruga",
+        "snake": "cobra",
+        "octopus": "polvo",
+        "crab": "caranguejo",
+        "fish": "peixe",
+        "dolphin": "golfinho",
+        "whale": "baleia",
+        "elephant": "elefante",
+        "giraffe": "girafa",
+        "zebra": "zebra"
+      }
     }
   },
   "projects": {
@@ -2273,6 +2357,10 @@
         },
         "maze": {
           "hints": "Pistas: botão 💡 que mostra alguns passos do caminho"
+        },
+        "twinAnimals": {
+          "handSize": "Cartas de cada jogador em «Vira-as todas» e «Larga as cartas»",
+          "penaltyMs": "Pausa depois de tocar no animal errado"
         }
       },
       "pick": "Escolhe um jogo",

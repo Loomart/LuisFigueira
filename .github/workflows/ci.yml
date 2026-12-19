@@ -48,5 +48,8 @@ jobs:
       - name: Maze levels
         run: npm run verify:maze
 
+      - name: Twin Animals deck and modes
+        run: npm run verify:twin-animals
+
       - name: Voice phrase list is up to date
         run: npm run voice:check

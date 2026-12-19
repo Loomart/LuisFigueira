@@ -2,7 +2,7 @@
 
 Foto del estado actual de la web (rama `main`) para que los agentes no tengan que comprobarlo todo al empezar cada tarea. **Léelo antes de verificar nada**: si lo que necesitas está aquí, fíate de ello y no vuelvas a lanzar las comprobaciones.
 
-**Última actualización:** 2026-12-19, tras las estadísticas de visitas (GoatCounter, pendiente de activar con `VITE_GOATCOUNTER_CODE`), tras el aviso «añadir a la pantalla de inicio» (manifiesto web y guía por navegador), tras el botón de pantalla completa en todos los juegos, tras la exportación del CV (PDF, CSV, XML, Europass), el soporte de mando de consola en los juegos, la auditoría de datos sensibles (`docs/SEGURIDAD_DATOS_SENSIBLES.md`) y tras los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad), #52/#56 (voces de Azure), el de los niveles nuevos de Atasco, el del juego de Laberintos y el del juego «Cada cosa a su sitio» y el de las pistas desactivables, el de la pestaña Predictor del panel (#64, comprobada en producción contra Render) y el del análisis de compra/venta de Crypto, la página Genealogía y el botón de Montimel (bote de miel con abejas); y el arreglo de la voz en iOS (iPad) de «Cada cosa a su sitio».
+**Última actualización:** 2026-12-19, tras el juego nuevo «Animales gemelos» (`twinAnimals`, 2-4 niños en la misma pantalla), tras las estadísticas de visitas (GoatCounter, pendiente de activar con `VITE_GOATCOUNTER_CODE`), tras el aviso «añadir a la pantalla de inicio» (manifiesto web y guía por navegador), tras el botón de pantalla completa en todos los juegos, tras la exportación del CV (PDF, CSV, XML, Europass), el soporte de mando de consola en los juegos, la auditoría de datos sensibles (`docs/SEGURIDAD_DATOS_SENSIBLES.md`) y tras los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad), #52/#56 (voces de Azure), el de los niveles nuevos de Atasco, el del juego de Laberintos y el del juego «Cada cosa a su sitio» y el de las pistas desactivables, el de la pestaña Predictor del panel (#64, comprobada en producción contra Render) y el del análisis de compra/venta de Crypto, la página Genealogía y el botón de Montimel (bote de miel con abejas); y el arreglo de la voz en iOS (iPad) de «Cada cosa a su sitio».
 
 ## Cómo mantenerlo
 
@@ -24,6 +24,7 @@ Foto del estado actual de la web (rama `main`) para que los agentes no tengan qu
 | `npm run verify:screw-jam` | ✅ 124 niveles |
 | `npm run verify:sudoku` | ✅ 124 niveles (31 por pestaña) |
 | `npm run verify:maze` | ✅ 108 niveles (36 por tipo), dificultad siempre subiendo |
+| `npm run verify:twin-animals` | ✅ 31 cartas, cada pareja comparte un animal; 1800 partidas simuladas en 5 modos (nuevo, aún no ejecutado en `main`) |
 | `npm run voice:check` | ✅ inventario de voces al día |
 
 No hay tests unitarios. Mientras trabajas, lanza solo las comprobaciones que tocan lo que cambias; CI lanza el resto en el PR.
@@ -86,6 +87,7 @@ Perfil: **P** = Peques (`kid`), **M** = Mayores (`adult`).
 | | `positions` | P | |
 | | `oddOneOut` | P | |
 | | `sameDifferent` | P | |
+| | `twinAnimals` | P | Animales gemelos: 2-4 niños en la misma tableta, 31 cartas (cada dos comparten un animal), 5 modos; ver su `GAME.md` |
 | | `spotTheDifference` | P+M | |
 | | `whatIsIt` | P | |
 | Aventura | `polarGangstersAdventure` | M | Phaser, ver su `GAME.md` |
@@ -129,6 +131,8 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 - Laberintos en el ranking: hay que volver a ejecutar `supabase/players.sql` en Supabase para que `score_limit()` acepte `maze`; hasta entonces sus puntuaciones se rechazan (el juego funciona igual).
 - Laberintos: sus 19 frases nuevas por idioma suenan con `speechSynthesis` hasta que se graben con `npm run voice:missing`.
 
+- Animales gemelos: sus frases (31 animales, reglas de los 5 modos, quién gana) suenan con `speechSynthesis` hasta que se graben con `npm run voice:missing`. Jugadores del ordenador: el motor ya los sabe mover (`botAction`), falta la interfaz; Luis lo quiere más adelante.
+
 - Sorteo de Navidad: `supabase/raffle.sql` ya ejecutado en Supabase (2026-12-19). El 6 de enero hay que poner el primer premio con `update public.raffle_settings set winning_number = '12345' where id;` (ver el final del SQL).
 
 ## Problemas conocidos
@@ -167,3 +171,4 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 - 2026-12-19: opción para desactivar la voz de ayuda, dentro y fuera de los juegos.
 - 2026-12-19: voz: una frase del navegador que no llegaba a empezar (iOS espera un toque) se quedaba en cola y hablaba con el siguiente toque aunque el juego estuviera cerrado; ahora se descarta al saltar el tope y al cerrar el juego (`src/lib/voice/player.js`).
 - 2026-12-19: GoatCounter: `VITE_GOATCOUNTER_CODE` también acepta la dirección completa (`https://<código>.goatcounter.com/count`), porque así se puso en el repo y no contaba nada.
+- 2026-12-19: juego nuevo «Animales gemelos» (`twinAnimals`, Peques, Descubrir): 2-4 niños en la misma pantalla, baraja de plano proyectivo de orden 5, 5 modos y duelo de desempate; `verify:twin-animals` en CI; frases en el inventario, audios pendientes.

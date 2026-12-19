@@ -3,7 +3,7 @@
  "keyFormula": "voiceKey(texto) de src/lib/voice/key.js",
  "languages": {
   "es": {
-   "count": 1777,
+   "count": 1819,
    "phrases": [
     {
      "key": "0000cc4a60183b",
@@ -200,6 +200,13 @@
      "text": "¿Qué número va después del veintitrés?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "008e2dcd97ab26",
+     "text": "Mariposa",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -416,6 +423,13 @@
      ]
     },
     {
+     "key": "011b76c9be4dd5",
+     "text": "Cebra",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "011f17703cc726",
      "text": "¡Lavar los platos! ¡Muy bien!",
      "games": [
@@ -603,6 +617,13 @@
      "text": "Recoge las estrellas y lleva al pingüino hasta el pez.",
      "games": [
       "maze"
+     ]
+    },
+    {
+     "key": "01735f334cd657",
+     "text": "Pato",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -828,6 +849,13 @@
      ]
     },
     {
+     "key": "020f38b6b55ead",
+     "text": "¡Empate! ¡Duelo!",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "021020ead72e9d",
      "text": "¡Sí! Siete.",
      "games": [
@@ -976,6 +1004,13 @@
      ]
     },
     {
+     "key": "02603f15b2e5f0",
+     "text": "Gallina",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "02624ce3f5b755",
      "text": "la caja",
      "games": [
@@ -1001,6 +1036,13 @@
      "text": "¡Sí! El perro está a la izquierda de la silla.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0287b8a1dff955",
+     "text": "Koala",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -1170,6 +1212,13 @@
      "text": "y un sol.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "02e60fe296c339",
+     "text": "Vaca",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -1363,6 +1412,13 @@
      ]
     },
     {
+     "key": "0364985f71251a",
+     "text": "Busca el animal que está en una de tus cartas y en la del centro. ¡Tócalo y esa carta va al centro! Gana quien se quede sin cartas primero.",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "03686dd4605798",
      "text": "¡Busca la campana!",
      "games": [
@@ -1515,6 +1571,13 @@
      "text": "¡Lleva el huevo a su sitio!",
      "games": [
       "connectPaths"
+     ]
+    },
+    {
+     "key": "03e4534b466f59",
+     "text": "Serpiente",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -1680,6 +1743,13 @@
      ]
     },
     {
+     "key": "044ec199382c49",
+     "text": "Pulpo",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "0470311f421441",
      "text": "¡Hacer la cama! ¡Muy bien!",
      "games": [
@@ -1705,6 +1775,13 @@
      "text": "Un panda",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "047f82a92ccfd3",
+     "text": "Rana",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -2475,6 +2552,13 @@
      ]
     },
     {
+     "key": "061f07a370957d",
+     "text": "Mono",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "061f1050f072b5",
      "text": "Busca el osito a la derecha de la silla.",
      "games": [
@@ -3101,6 +3185,13 @@
      ]
     },
     {
+     "key": "07ae6c5f93bf95",
+     "text": "Panda",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "07b4701cf336f4",
      "text": "siete",
      "games": [
@@ -3135,6 +3226,13 @@
      "text": "Aquí el gato está debajo de la silla. ¡Inténtalo otra vez!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "07cfd5c026e2fb",
+     "text": "Pez",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -3636,6 +3734,13 @@
      ]
     },
     {
+     "key": "09303194c01e6c",
+     "text": "Perro",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "09309416b222a9",
      "text": "Aquí el balón está al lado de la cama. ¡Inténtalo otra vez!",
      "games": [
@@ -3774,6 +3879,13 @@
      "text": "Aquí el gato está delante de la cesta. ¡Inténtalo otra vez!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0990bd904a80d7",
+     "text": "Cangrejo",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -4056,6 +4168,13 @@
      ]
     },
     {
+     "key": "0a4ea5f3f48338",
+     "text": "Pingüino",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "0a4ec5b4ced03f",
      "text": "¿Quién hace pío pío?",
      "games": [
@@ -4067,6 +4186,13 @@
      "text": "Aquí el osito está detrás de la caja. ¡Inténtalo otra vez!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0a64d8bf8810aa",
+     "text": "Gato",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -4422,6 +4548,13 @@
      ]
     },
     {
+     "key": "0b2b532032d5f9",
+     "text": "Zorro",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "0b35f819139277",
      "text": "y un balón de fútbol: son diferentes.",
      "games": [
@@ -4620,6 +4753,13 @@
      "text": "¡Sí! La pelota no es un vehículo.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "0bb074a9365e59",
+     "text": "Ballena",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -5073,6 +5213,13 @@
      ]
     },
     {
+     "key": "0d1652e6ac601c",
+     "text": "Tortuga",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "0d1d0011a8a0c8",
      "text": "Aquí el gato está delante de la caja. ¡Inténtalo otra vez!",
      "games": [
@@ -5161,6 +5308,13 @@
      "text": "¡Sí! Cuarenta y dos.",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0d50bfc274577d",
+     "text": "Busca el animal que está en la carta del centro y en la de otro jugador. ¡Tócalo y se la regalas! Gana quien tenga menos cartas al final.",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -5834,6 +5988,13 @@
      "text": "¿Qué letra va después de la equis?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0f16f71699ddf3",
+     "text": "¡Gana el amarillo!",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -6549,10 +6710,24 @@
      ]
     },
     {
+     "key": "10c040946d24d7",
+     "text": "Elefante",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "10c1139273aa07",
      "text": "¡Sí! El osito está debajo de la silla.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "10c6904681915b",
+     "text": "Abeja",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -6602,6 +6777,13 @@
      "text": "ochenta y nueve",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "10e1730ba829d9",
+     "text": "¡Ya!",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -6728,6 +6910,13 @@
      "text": "hospital",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "11146599277a8e",
+     "text": "Tigre",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -7267,6 +7456,13 @@
      "text": "Un ratón",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "124420d91eaf74",
+     "text": "Jirafa",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -8013,10 +8209,24 @@
      ]
     },
     {
+     "key": "141e5496f092a8",
+     "text": "Todas las cartas están repartidas. Busca el animal que está en tu carta y en la del centro. ¡Tócalo y tu carta va al centro! Gana quien se quede sin cartas primero.",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "1425dc4e9b265f",
      "text": "noventa",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1428706a8937d1",
+     "text": "Busca el animal que está en tu carta y en la del centro. ¡Tócalo y te llevas la carta del centro! Gana quien tenga más cartas al final.",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -8117,6 +8327,13 @@
      "text": "E de estrella",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "145f976746fca0",
+     "text": "Caballo",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -8259,6 +8476,13 @@
      "text": "¿Dónde está el número treinta y siete?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "14b5d4dee1b43c",
+     "text": "Delfín",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -9337,6 +9561,13 @@
      ]
     },
     {
+     "key": "173b60073f4df8",
+     "text": "Oso",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "173cc5a5d80c4d",
      "text": "¡Sí! El perro está dentro de la cesta.",
      "games": [
@@ -9446,6 +9677,13 @@
      "text": "Son las diez menos cuarto.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "177a8e17a68f85",
+     "text": "Busca el animal que está en una de tus cartas y en la del centro. ¡Tócalo y esa carta se da la vuelta! Gana quien dé la vuelta a todas primero.",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -9873,6 +10111,13 @@
      ]
     },
     {
+     "key": "18c3025cfc3c2c",
+     "text": "Mariquita",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "18d9afe0b76694",
      "text": "¡Sí! El balón está encima de una caja.",
      "games": [
@@ -9978,6 +10223,13 @@
      ]
     },
     {
+     "key": "19122deca5aa45",
+     "text": "Cerdo",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "191430d0f12f86",
      "text": "¿Cuál es: Lavar los platos?",
      "games": [
@@ -9992,10 +10244,24 @@
      ]
     },
     {
+     "key": "19193147cf9f5f",
+     "text": "León",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "19208bdd0247e1",
      "text": "¡Has conseguido 12 puntos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1922e48eadddb6",
+     "text": "¡Gana el azul!",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -10242,6 +10508,13 @@
      "text": "¡Has conseguido 56 puntos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "19b19b75e86000",
+     "text": "Conejo",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -11657,6 +11930,13 @@
      ]
     },
     {
+     "key": "1d5b42012464e6",
+     "text": "¡Gana el verde!",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "1d5c9334fdb216",
      "text": "¡Sí! Cincuenta.",
      "games": [
@@ -12248,6 +12528,13 @@
      ]
     },
     {
+     "key": "1ef06c9d6ef9e9",
+     "text": "¡Gana el rojo!",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "1ef16384cd1e99",
      "text": "¿Qué letra va antes de la e?",
      "games": [
@@ -12452,6 +12739,13 @@
      ]
     },
     {
+     "key": "1fa7e458b02dd4",
+     "text": "Búho",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "1facd5c067afd0",
      "text": "A! ¡Muy bien!",
      "games": [
@@ -12588,7 +12882,7 @@
    ]
   },
   "en": {
-   "count": 1796,
+   "count": 1838,
    "phrases": [
     {
      "key": "0004df75dacdf5",
@@ -13100,6 +13394,13 @@
      ]
     },
     {
+     "key": "018d6444742d7f",
+     "text": "Yellow wins!",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "018f96a705d7ed",
      "text": "That's the book. Try again!",
      "games": [
@@ -13352,6 +13653,13 @@
      ]
     },
     {
+     "key": "024e3fbc1efcaa",
+     "text": "Pig",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "024eebbe4cbdfb",
      "text": "It's seven o'clock.",
      "games": [
@@ -13462,6 +13770,13 @@
      "text": "It's quarter to one.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "0287b8a1dff955",
+     "text": "Koala",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -13710,6 +14025,13 @@
      "text": "Yes! The strawberry is not a toy.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "032c7150d3b898",
+     "text": "Giraffe",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -13986,6 +14308,13 @@
      "text": "A tiger",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "03caa1a99c1d8b",
+     "text": "Fox",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -14279,6 +14608,13 @@
      ]
     },
     {
+     "key": "047a020aabc530",
+     "text": "It's a tie! Duel!",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "047eb36f0ec68f",
      "text": "It's ten past seven.",
      "games": [
@@ -14546,6 +14882,13 @@
      ]
     },
     {
+     "key": "0514a373f45c9f",
+     "text": "Find the animal that is on one of your cards and on the middle card. Tap it and that card goes to the middle! The first to run out of cards wins.",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "0519e38e6ea387",
      "text": "It's five past seven.",
      "games": [
@@ -14794,6 +15137,13 @@
       "spotTheDifference",
       "ticTacToe",
       "vowels"
+     ]
+    },
+    {
+     "key": "05aa65b25a2416",
+     "text": "Duck",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -15223,6 +15573,13 @@
      "text": "Here the teddy bear is on the bed. Try again!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "06dbfabe27fb35",
+     "text": "Find the animal that is on one of your cards and on the middle card. Tap it and that card turns over! The first to turn over all their cards wins.",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -15692,6 +16049,13 @@
      ]
     },
     {
+     "key": "07ae6c5f93bf95",
+     "text": "Panda",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "07b76fecf0cb4b",
      "text": "Yes, it's green, like the clover!",
      "games": [
@@ -15980,6 +16344,13 @@
      ]
     },
     {
+     "key": "087bab0ade9a4d",
+     "text": "Penguin",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "088030df272fa0",
      "text": "Find the ball next to the box.",
      "games": [
@@ -16177,6 +16548,13 @@
      ]
     },
     {
+     "key": "0917de324471b1",
+     "text": "Go!",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "091c1906238dee",
      "text": "Yes! The coat is not a toy.",
      "games": [
@@ -16286,6 +16664,13 @@
      "text": "Yes! The train is not something to wear.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "09696b3849a899",
+     "text": "Red wins!",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -16630,6 +17015,13 @@
      ]
     },
     {
+     "key": "0a33e08853c25b",
+     "text": "Zebra",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "0a340804ce6c1b",
      "text": "That's the pencil. Try again!",
      "games": [
@@ -16803,6 +17195,13 @@
      "text": "You got 21 points!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0aaaf29c923e71",
+     "text": "Crab",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -17120,6 +17519,13 @@
      ]
     },
     {
+     "key": "0b84d7d3303ee3",
+     "text": "Frog",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "0b8559c3be5cd9",
      "text": "and a panda: they're the same.",
      "games": [
@@ -17409,6 +17815,13 @@
      "text": "U is for uniform",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "0c2492ae78b062",
+     "text": "Find the animal that is on your card and on the middle card. Tap it and you take the middle card! Whoever has the most cards at the end wins.",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -17964,6 +18377,20 @@
      ]
     },
     {
+     "key": "0d5b7451fb50cf",
+     "text": "Bear",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
+     "key": "0d5f0b8781caab",
+     "text": "Rabbit",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "0d6161cabd338e",
      "text": "That's eye.",
      "games": [
@@ -18478,6 +18905,13 @@
      "text": "Which number comes after forty-seven?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0eb2e391c9f061",
+     "text": "Green wins!",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -19333,6 +19767,13 @@
      ]
     },
     {
+     "key": "110745a6c9aaba",
+     "text": "Cat",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "1108d07760bc00",
      "text": "Which number comes before fifty?",
      "games": [
@@ -19725,6 +20166,13 @@
      "text": "Here the cat is in front of the basket. Try again!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "120d54973baa58",
+     "text": "Dog",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -20679,6 +21127,13 @@
      ]
     },
     {
+     "key": "14593487240823",
+     "text": "Monkey",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "145aa8af0db66c",
      "text": "The cow says moo. Try again!",
      "games": [
@@ -21064,10 +21519,24 @@
      ]
     },
     {
+     "key": "156f94b865019f",
+     "text": "Bee",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "157230f054c449",
      "text": "Find the abacus!",
      "games": [
       "schoolThings"
+     ]
+    },
+    {
+     "key": "15738ddf467b4a",
+     "text": "Cow",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -21378,6 +21847,13 @@
      ]
     },
     {
+     "key": "16064a699b21ce",
+     "text": "Blue wins!",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "1606b934f9dea6",
      "text": "helicopter",
      "games": [
@@ -21438,6 +21914,13 @@
      "text": "It's ten o'clock.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "1628fbe1f2e0a9",
+     "text": "All the cards are dealt. Find the animal that is on your card and on the middle card. Tap it and your card goes to the middle! The first to run out of cards wins.",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -21518,6 +22001,13 @@
      ]
     },
     {
+     "key": "16558a58f5c222",
+     "text": "Octopus",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "1659ae72929e18",
      "text": "Yes! The orange is not an animal.",
      "games": [
@@ -21529,6 +22019,13 @@
      "text": "Which letter comes before why?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1663ffd674f0bf",
+     "text": "Horse",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -21836,6 +22333,13 @@
      ]
     },
     {
+     "key": "1748e7dc561efd",
+     "text": "Tiger",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "174ba502078984",
      "text": "Catch the coins and dodge the saws!",
      "games": [
@@ -21924,6 +22428,13 @@
      "text": "Yes! The banana is not something to wear.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "17a01239b9d810",
+     "text": "Turtle",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -22359,6 +22870,13 @@
      ]
     },
     {
+     "key": "18bb3a35976811",
+     "text": "Fish",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "18bd571e2d7cd9",
      "text": "That's en.",
      "games": [
@@ -22517,6 +23035,13 @@
      ]
     },
     {
+     "key": "1921d93487f845",
+     "text": "Hen",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "1925b7d0683767",
      "text": "What letter does eagle start with?",
      "games": [
@@ -22649,6 +23174,13 @@
      "text": "Yes! It's the globe. It shows the whole world.",
      "games": [
       "schoolThings"
+     ]
+    },
+    {
+     "key": "1981beda2a1e54",
+     "text": "Lion",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -23699,10 +24231,24 @@
      ]
     },
     {
+     "key": "1c2f320eefb2e2",
+     "text": "Whale",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "1c31203164b06f",
      "text": "What letter does ice cream start with?",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "1c33d0849db35a",
+     "text": "Elephant",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -23889,6 +24435,13 @@
      "text": "Square! Well done!",
      "games": [
       "shapeSorter"
+     ]
+    },
+    {
+     "key": "1c83f09f7b8fa9",
+     "text": "Owl",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -24604,6 +25157,13 @@
      ]
     },
     {
+     "key": "1e4a78a8c8d833",
+     "text": "Snake",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "1e4ccb897a6847",
      "text": "Yes! The ball is next to the table.",
      "games": [
@@ -24615,6 +25175,13 @@
      "text": "ninety-three",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1e524420d6e5fa",
+     "text": "Dolphin",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -24765,6 +25332,13 @@
      ]
     },
     {
+     "key": "1eb4f6a7c6009a",
+     "text": "Find the animal that is on the middle card and on another player's card. Tap it and you give it to them! Whoever has the fewest cards at the end wins.",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "1eb6c2461cc56c",
      "text": "Yes! The ball is in the basket.",
      "games": [
@@ -24865,10 +25439,24 @@
      ]
     },
     {
+     "key": "1efa4c2c177a13",
+     "text": "Butterfly",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "1eff7c05080b07",
      "text": "It's quarter past one.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "1f01f02601f209",
+     "text": "Ladybird",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -25304,7 +25892,7 @@
    ]
   },
   "pt": {
-   "count": 1789,
+   "count": 1831,
    "phrases": [
     {
      "key": "0002f540f27073",
@@ -25805,6 +26393,13 @@
      ]
     },
     {
+     "key": "01735f334cd657",
+     "text": "Pato",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "0182f4c10aacae",
      "text": "Aqui, a bola está em cima da cadeira. Tenta outra vez!",
      "games": [
@@ -26243,6 +26838,13 @@
      ]
     },
     {
+     "key": "029d971b54a87d",
+     "text": "Ganha o amarelo!",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "02a470a6556149",
      "text": "Combo vezes 3!",
      "games": [
@@ -26275,6 +26877,13 @@
      "text": "O puzzle é um brinquedo. Tenta outra vez!",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "02ba4079a1d5ab",
+     "text": "Cobra",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -26348,6 +26957,13 @@
      "text": "Encontra o cão debaixo da cadeira.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "02e60fe296c339",
+     "text": "Vaca",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -26606,6 +27222,13 @@
      ]
     },
     {
+     "key": "039cc6a931569c",
+     "text": "Já!",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "039f8c05b6d4c0",
      "text": "São duas menos vinte.",
      "games": [
@@ -26681,6 +27304,13 @@
      "text": "oito mil",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "03c1a78f732c46",
+     "text": "Baleia",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -26948,6 +27578,13 @@
      "text": "Qual é: Pôr a mesa?",
      "games": [
       "chores"
+     ]
+    },
+    {
+     "key": "04a3f7a67b9122",
+     "text": "Cavalo",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -28067,6 +28704,13 @@
      ]
     },
     {
+     "key": "075de514538082",
+     "text": "Tartaruga",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "07620fede230a5",
      "text": "Que número vem antes do trinta e oito?",
      "games": [
@@ -28186,6 +28830,13 @@
      "text": "O de orelha",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "07ae6c5f93bf95",
+     "text": "Panda",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -28568,6 +29219,13 @@
      ]
     },
     {
+     "key": "08f219ba78f680",
+     "text": "Leão",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "08f2ce7b805bfe",
      "text": "Sim! Ípsilon de yoga.",
      "games": [
@@ -28914,6 +29572,13 @@
      ]
     },
     {
+     "key": "09f8e1522244cc",
+     "text": "Ganha o verde!",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "09ff681d5cb01d",
      "text": "Aqui, a bola está em cima da cama. Tenta outra vez!",
      "games": [
@@ -28984,6 +29649,13 @@
      ]
     },
     {
+     "key": "0a33e08853c25b",
+     "text": "Zebra",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "0a4500a4045c96",
      "text": "São duas e vinte.",
      "games": [
@@ -29015,6 +29687,13 @@
      ]
     },
     {
+     "key": "0a58dd3cf705c1",
+     "text": "Golfinho",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "0a592a2aa7f358",
      "text": "Encontra o gato longe da árvore.",
      "games": [
@@ -29033,6 +29712,13 @@
      "text": "Encontra o ursinho atrás das caixas.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0a64d8bf8810aa",
+     "text": "Gato",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -29218,6 +29904,13 @@
      "text": "macaco",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "0ab3b08182ec16",
+     "text": "Rã",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -29705,6 +30398,13 @@
      ]
     },
     {
+     "key": "0be16671a4d336",
+     "text": "Borboleta",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "0be1b39f28d3e9",
      "text": "morango",
      "games": [
@@ -30119,6 +30819,13 @@
      "text": "Fazer o jantar! Muito bem!",
      "games": [
       "chores"
+     ]
+    },
+    {
+     "key": "0cd3dd359b2baf",
+     "text": "Procura o animal que está na tua carta e na do meio. Toca nele e levas a carta do meio! Ganha quem tiver mais cartas no fim.",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -30707,6 +31414,20 @@
      "text": "Sim! Trinta e um.",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0de4ef3956a281",
+     "text": "Peixe",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
+     "key": "0de5ddc2315b94",
+     "text": "Abelha",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -31660,6 +32381,13 @@
      ]
     },
     {
+     "key": "0ff1bd0dc8fc23",
+     "text": "Procura o animal que está na carta do meio e na de outro jogador. Toca nele e ofereces-lha! Ganha quem tiver menos cartas no fim.",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "0ff6423a5f5689",
      "text": "e um panda: são diferentes.",
      "games": [
@@ -31728,6 +32456,13 @@
      "text": "e um gato: são diferentes.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "102ab638fc2383",
+     "text": "Joaninha",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -31885,6 +32620,13 @@
      ]
     },
     {
+     "key": "1086f65cb6cc2b",
+     "text": "Pinguim",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "108c0508f913a3",
      "text": "Que número vem depois do trinta e nove?",
      "games": [
@@ -31991,6 +32733,13 @@
      ]
     },
     {
+     "key": "10c040946d24d7",
+     "text": "Elefante",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "10c50adeb41bd6",
      "text": "Sim! A bola está entre as caixas.",
      "games": [
@@ -32094,6 +32843,13 @@
      "text": "hospital",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "11146599277a8e",
+     "text": "Tigre",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -32728,6 +33484,13 @@
      ]
     },
     {
+     "key": "1279ade7b1bcf6",
+     "text": "Mocho",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "127b1449295799",
      "text": "Aqui, o gato está debaixo da cama. Tenta outra vez!",
      "games": [
@@ -33187,6 +33950,20 @@
      ]
     },
     {
+     "key": "13e22bb2c0eb0f",
+     "text": "Macaco",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
+     "key": "13e25286eb312d",
+     "text": "Porco",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "13ed0792a2073a",
      "text": "Aqui, o gato está atrás das caixas. Tenta outra vez!",
      "games": [
@@ -33438,6 +34215,13 @@
      "text": "Sim! O boné não é um brinquedo.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "14b0cb298bab79",
+     "text": "Empate! Duelo!",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -33836,6 +34620,13 @@
      ]
     },
     {
+     "key": "15879de13c3677",
+     "text": "Galinha",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "1587b13897dc31",
      "text": "Aqui, a bola está ao lado da caixa. Tenta outra vez!",
      "games": [
@@ -34082,6 +34873,13 @@
      ]
     },
     {
+     "key": "161f3f6ee31fe3",
+     "text": "Girafa",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "16205bf8e727a9",
      "text": "Aqui, o cão está em cima da mesa. Tenta outra vez!",
      "games": [
@@ -34170,6 +34968,13 @@
      "text": "Trapézio! Muito bem!",
      "games": [
       "shapeSorter"
+     ]
+    },
+    {
+     "key": "16582055fbac46",
+     "text": "Coala",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -34614,6 +35419,13 @@
      ]
     },
     {
+     "key": "175b3fcd7262ff",
+     "text": "Caranguejo",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "175c8ac5ec7fd2",
      "text": "Ups, a água não! Experimenta outro caminho.",
      "games": [
@@ -34793,6 +35605,13 @@
      "text": "São sete e cinco.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "17907e8cb04f59",
+     "text": "Urso",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -35354,6 +36173,13 @@
      ]
     },
     {
+     "key": "18f12d370c2f02",
+     "text": "Procura o animal que está numa das tuas cartas e na do meio. Toca nele e essa carta vai para o meio! Ganha quem ficar sem cartas primeiro.",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "18f73ffb2e9f16",
      "text": "Onde está o é?",
      "games": [
@@ -35559,6 +36385,13 @@
      ]
     },
     {
+     "key": "198b7abc6910c6",
+     "text": "Raposa",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "198bacc4d2c258",
      "text": "Sim! O gato está em cima de uma caixa.",
      "games": [
@@ -35718,6 +36551,13 @@
      "text": "Sim! A maçã não é roupa.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "19d073d9b97b25",
+     "text": "Coelho",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -36032,6 +36872,13 @@
      ]
     },
     {
+     "key": "1a9c4f8932bf32",
+     "text": "Todas as cartas estão distribuídas. Procura o animal que está na tua carta e na do meio. Toca nele e a tua carta vai para o meio! Ganha quem ficar sem cartas primeiro.",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "1aa413d70f1c1f",
      "text": "Muito bem! Os dentes estão na boca.",
      "games": [
@@ -36177,6 +37024,13 @@
      "text": "Ups! Fica no caminho. Vamos outra vez!",
      "games": [
       "drawNumbers"
+     ]
+    },
+    {
+     "key": "1b16f03f154a55",
+     "text": "Procura o animal que está numa das tuas cartas e na do meio. Toca nele e essa carta vira-se! Ganha quem virar todas primeiro.",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -36647,6 +37501,13 @@
      ]
     },
     {
+     "key": "1c3001c30fa69c",
+     "text": "Ganha o azul!",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "1c32a2f1bcf1c5",
      "text": "Esse é o tê.",
      "games": [
@@ -36864,6 +37725,13 @@
      "games": [
       "lettersNumbers",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1cc634ef4e2388",
+     "text": "Polvo",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -37205,6 +38073,13 @@
      ]
     },
     {
+     "key": "1dd0adc7204ac1",
+     "text": "Ganha o vermelho!",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "1dd5f4c64abd3c",
      "text": "galinha",
      "games": [
@@ -37337,6 +38212,13 @@
      "text": "Onde está o número vinte e seis?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1e54b4f841ec5c",
+     "text": "Cão",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -37970,7 +38852,7 @@
    ]
   },
   "fr": {
-   "count": 1802,
+   "count": 1844,
    "phrases": [
     {
      "key": "00051b1d7aef33",
@@ -38227,6 +39109,13 @@
      ]
     },
     {
+     "key": "00a8b4bd8c7a34",
+     "text": "Éléphant",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "00a96ba21b3a6b",
      "text": "Ça, c'est té.",
      "games": [
@@ -38348,6 +39237,13 @@
      ]
     },
     {
+     "key": "01014355b1bb6e",
+     "text": "Cherche l'animal qui est sur ta carte et sur celle du milieu. Touche-le et tu prends la carte du milieu ! Celui qui a le plus de cartes à la fin gagne.",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "0101a414c0adae",
      "text": "et un soleil.",
      "games": [
@@ -38440,6 +39336,13 @@
      ]
     },
     {
+     "key": "014cf94c6537ae",
+     "text": "Serpent",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "014e2748234570",
      "text": "Il est huit heures et quart.",
      "games": [
@@ -38508,6 +39411,13 @@
      "text": "orange",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "017b99bde70f34",
+     "text": "Vache",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -38609,6 +39519,13 @@
      ]
     },
     {
+     "key": "01c7400620ae93",
+     "text": "Poisson",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "01c9f2cc5bb4b8",
      "text": "Oui ! L'ours en peluche, ce n'est pas un fruit.",
      "games": [
@@ -38669,6 +39586,13 @@
      "text": "Bravo ! Le chien adore les os.",
      "games": [
       "connectPaths"
+     ]
+    },
+    {
+     "key": "01ee1eb0c736cd",
+     "text": "Girafe",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -38851,6 +39775,13 @@
      "text": "Ici, le chien est devant le panier. Essaie encore !",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0287b8a1dff955",
+     "text": "Koala",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -39054,6 +39985,13 @@
      "text": "Ici, le ballon est à gauche de la chaise. Essaie encore !",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "032f562a401624",
+     "text": "Ours",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -39370,6 +40308,13 @@
      "text": "Oui ! Sept !",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "03f89e2debd658",
+     "text": "Partez !",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -39778,6 +40723,13 @@
      ]
     },
     {
+     "key": "04bb4d97252a7e",
+     "text": "Coccinelle",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "04bbad660fe9f7",
      "text": "Égalité !",
      "games": [
@@ -39817,6 +40769,13 @@
      "text": "Losange ! Bravo !",
      "games": [
       "shapeSorter"
+     ]
+    },
+    {
+     "key": "04ccd9ace72e69",
+     "text": "Renard",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -40027,6 +40986,13 @@
      "text": "1",
      "games": [
       "spotTheDifference"
+     ]
+    },
+    {
+     "key": "05485cd7915ec3",
+     "text": "Cherche l'animal qui est sur la carte du milieu et sur celle d'un autre joueur. Touche-le et tu la lui donnes ! Celui qui a le moins de cartes à la fin gagne.",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -40657,6 +41623,13 @@
      ]
     },
     {
+     "key": "06eb5b4bee2713",
+     "text": "Crabe",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "06f1047e8bef3f",
      "text": "dix-sept",
      "games": [
@@ -41005,6 +41978,13 @@
      ]
     },
     {
+     "key": "07ae6c5f93bf95",
+     "text": "Panda",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "07b80fac4b8690",
      "text": "Ça, c'est erre.",
      "games": [
@@ -41023,6 +42003,13 @@
      "text": "Quel nombre vient avant trente-cinq ?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "07bd51851c0834",
+     "text": "Lapin",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -41359,6 +42346,13 @@
      ]
     },
     {
+     "key": "08948842bba593",
+     "text": "Abeille",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "089df9e781cb64",
      "text": "Ici, le chien est sur la table. Essaie encore !",
      "games": [
@@ -41472,6 +42466,13 @@
      "text": "Tu as gagné 95 points !",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "08e536c8e46671",
+     "text": "Égalité ! Duel !",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -41706,6 +42707,13 @@
      ]
     },
     {
+     "key": "097891c3deef7a",
+     "text": "Cherche l'animal qui est sur une de tes cartes et sur celle du milieu. Touche-le et cette carte se retourne ! Le premier à toutes les retourner gagne.",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "09896261c391d2",
      "text": "Oui ! E comme éléphant !",
      "games": [
@@ -41748,6 +42756,13 @@
      "text": "Il est neuf heures vingt.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "09b45ba48a0450",
+     "text": "Pieuvre",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -42167,6 +43182,13 @@
      "text": "Ici, le chien est sous le lit. Essaie encore !",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0afa8ca7facffa",
+     "text": "Zèbre",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -42618,6 +43640,13 @@
      "text": "L'avion, c'est un véhicule. Essaie encore !",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "0bd75f568a681b",
+     "text": "Le bleu gagne !",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -43317,6 +44346,13 @@
      "text": "Ici, le ballon est sur la table. Essaie encore !",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0dd72ffd83b124",
+     "text": "Cherche l'animal qui est sur une de tes cartes et sur celle du milieu. Touche-le et cette carte va au milieu ! Le premier qui n'a plus de cartes gagne.",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -44206,6 +45242,20 @@
      ]
     },
     {
+     "key": "101650253bf522",
+     "text": "Le jaune gagne !",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
+     "key": "10178bf5c2ac57",
+     "text": "Chien",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "101863fbbe6d10",
      "text": "Il est cinq heures dix.",
      "games": [
@@ -44616,6 +45666,13 @@
      ]
     },
     {
+     "key": "11146599277a8e",
+     "text": "Tigre",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "11188b09a0cf4f",
      "text": "Oui ! Le ballon de baudruche, ce n'est pas un fruit.",
      "games": [
@@ -44777,6 +45834,13 @@
      "games": [
       "alphabet",
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1160616816156d",
+     "text": "Grenouille",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -45087,6 +46151,13 @@
      "text": "Presque ! Essaie encore.",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1215dee832c6a4",
+     "text": "Baleine",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -45516,6 +46587,13 @@
      ]
     },
     {
+     "key": "12ee4ee4605aa4",
+     "text": "Le vert gagne !",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "12fb7a79a667ff",
      "text": "Quel nombre vient avant quarante-trois ?",
      "games": [
@@ -45621,6 +46699,13 @@
      ]
     },
     {
+     "key": "13280690f44c25",
+     "text": "Cochon",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "1331adeb657eeb",
      "text": "Montre-moi : Mettre la table",
      "games": [
@@ -45713,6 +46798,13 @@
      ]
     },
     {
+     "key": "135ba0df933ead",
+     "text": "Dauphin",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "135dfb606e1d45",
      "text": "Le manteau, c'est un vêtement. Essaie encore !",
      "games": [
@@ -45794,6 +46886,13 @@
      "text": "cé",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "13866dafd09ea4",
+     "text": "Poule",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -46480,6 +47579,13 @@
      "text": "Quel nombre vient avant vingt-huit ?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "15738c50d7150c",
+     "text": "Le rouge gagne !",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -47779,6 +48885,20 @@
      ]
     },
     {
+     "key": "188ad76829762e",
+     "text": "Hibou",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
+     "key": "188bebe9e93d1a",
+     "text": "Singe",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "1899165644e6ec",
      "text": "Oui ! Quarante et un !",
      "games": [
@@ -48143,6 +49263,13 @@
      "text": "Qui fait ouaf ouaf ?",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "1981beda2a1e54",
+     "text": "Lion",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -49324,6 +50451,13 @@
      ]
     },
     {
+     "key": "1c7a30073cb202",
+     "text": "Tortue",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "1c7fe26b740a30",
      "text": "Où est le nombre quarante ?",
      "games": [
@@ -49529,6 +50663,13 @@
      ]
     },
     {
+     "key": "1ce9b1b241cf17",
+     "text": "Canard",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "1cee03cbb68f97",
      "text": "Quelle lettre vient avant effe ?",
      "games": [
@@ -49582,6 +50723,13 @@
      "text": "Oups, pas l'école ! Essaie un autre chemin.",
      "games": [
       "connectPaths"
+     ]
+    },
+    {
+     "key": "1cfd0065a0df45",
+     "text": "Toutes les cartes sont distribuées. Cherche l'animal qui est sur ta carte et sur celle du milieu. Touche-le et ta carte va au milieu ! Le premier qui n'a plus de cartes gagne.",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -49659,6 +50807,13 @@
      "text": "Trouve le chat sur la table.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1d4d2e9b4f1b9a",
+     "text": "Cheval",
+     "games": [
+      "twinAnimals"
      ]
     },
     {
@@ -50050,6 +51205,13 @@
      ]
     },
     {
+     "key": "1e3cba2a7d2f06",
+     "text": "Papillon",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "1e4671c15f5d3d",
      "text": "soixante-treize",
      "games": [
@@ -50176,6 +51338,13 @@
      ]
     },
     {
+     "key": "1e8dee8ca6c5bd",
+     "text": "Chat",
+     "games": [
+      "twinAnimals"
+     ]
+    },
+    {
      "key": "1ea61f146a8732",
      "text": "A! Bravo !",
      "games": [
@@ -50215,6 +51384,13 @@
      "text": "Oui ! Le bus, ce n'est pas un vêtement.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "1ecc69933c94d5",
+     "text": "Pingouin",
+     "games": [
+      "twinAnimals"
      ]
     },
     {

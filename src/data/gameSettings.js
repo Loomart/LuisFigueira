@@ -76,6 +76,10 @@ export const GAME_SETTINGS = {
     curves: { default: 3, min: 0, max: 5, step: 1 }, // curvas del camino en la última ronda (la primera es recta)
     pathWidth: { default: 28, min: 16, max: 44, step: 2 }, // cuánto se puede separar el dedo del centro del camino
   },
+  twinAnimals: {
+    handSize: { default: 4, min: 2, max: 6, step: 1 }, // cartas de cada niño en "Dales la vuelta" y "Suelta tus cartas"
+    penaltyMs: { default: 1500, min: 0, max: 5000, step: 250, unit: 'ms' }, // pausa tras tocar un animal que no es
+  },
   oddOneOut: {
     rounds: { default: 6, min: 1, max: 20, step: 1 },
     options: { default: 4, min: 3, max: 5, step: 1 },
