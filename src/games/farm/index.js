@@ -1,0 +1,46 @@
+import Phaser from 'phaser';
+import Field, { WIDTH, HEIGHT } from './Field';
+
+/**
+ * Crea el dibujo de «Mi granja» dentro de `parent`.
+ * `onTap({ type, index })` avisa a React de cada toque en un huerto o en el corral.
+ * Devuelve { setFarm(state, speed), effect(type, index, fx), shake(type, index), destroy() };
+ * las órdenes que llegan antes de que la escena esté lista se guardan y se ejecutan al arrancar.
+ */
+export function createFarm({ parent, onTap }) {
+  let scene = null;
+  const queue = [];
+  // Un div propio por partida (StrictMode monta y desmonta enseguida).
+  const host = document.createElement('div');
+  host.style.width = '100%';
+  host.style.height = '100%';
+  parent.appendChild(host);
+  const run = (fn) => (scene ? fn(scene) : queue.push(fn));
+  const game = new Phaser.Game({
+    type: Phaser.AUTO,
+    parent: host,
+    width: WIDTH,
+    height: HEIGHT,
+    backgroundColor: '#74b95a',
+    banner: false,
+    audio: { noAudio: true },
+    scale: { mode: Phaser.Scale.FIT, autoCenter: Phaser.Scale.CENTER_BOTH },
+    scene: [Field],
+    callbacks: {
+      preBoot: (g) => {
+        g.registry.set('bridge', {
+          ready: (s) => { scene = s; queue.splice(0).forEach((fn) => fn(s)); },
+          onTap: (tap) => onTap?.(tap),
+        });
+      },
+    },
+  });
+  return {
+    setFarm: (state, speed) => run((s) => s.setFarm(state, speed)),
+    effect: (type, index, fx) => run((s) => s.effect(type, index, fx)),
+    shake: (type, index) => run((s) => s.shake(type, index)),
+    destroy: () => { scene = null; game.destroy(true); host.remove(); },
+  };
+}
+
+export { WIDTH, HEIGHT };

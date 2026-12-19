@@ -477,6 +477,10 @@
       "quizRocket": {
         "title": "Fusée futée",
         "description": "Un quiz pour 1 à 4 joueurs chacun son tour : réponds juste pour faire monter ta fusée jusqu’aux étoiles."
+      },
+      "farm": {
+        "title": "Ma ferme",
+        "description": "Plante des graines, arrose-les, récolte et gagne des pièces pour acheter des animaux et des décorations."
       }
     },
     "ticTacToe": {
@@ -2872,6 +2876,69 @@
           ]
         }
       }
+    },
+    "farm": {
+      "goal": "Plante, arrose et récolte pour faire grandir ta ferme !",
+      "help": "Choisis une graine en bas et touche la terre pour planter. Touche la goutte 💧 pour arroser (ça pousse deux fois plus vite). Quand ça brille ✨, touche pour récolter. Touche les animaux pour les nourrir 🌾, puis ils te donnent un cadeau.",
+      "boardLabel": "Ferme : potagers à gauche et enclos des animaux à droite",
+      "coinsLabel_one": "{{count}} pièce",
+      "coinsLabel_other": "{{count}} pièces",
+      "xpLabel": "Étoiles pour le niveau suivant",
+      "level": "Niveau {{n}}",
+      "shop": "Boutique",
+      "close": "Fermer",
+      "seeds": "Graines",
+      "tabs": {
+        "animals": "Animaux",
+        "decor": "Décorations",
+        "land": "Terrain"
+      },
+      "buyPlot": "Acheter un potager",
+      "askPlot": "Acheter ce potager pour {{price}} pièces ?",
+      "landText": "Tu as {{done}} potagers sur {{total}}.",
+      "yes": "Oui",
+      "no": "Non",
+      "continue": "Continuer",
+      "restart": "Commencer une nouvelle ferme",
+      "restartConfirm": "Tu es sûr ? Toute la ferme sera effacée.",
+      "levelUp": "Tu passes au niveau supérieur !",
+      "bonus_one": "+{{count}} pièce en cadeau",
+      "bonus_other": "+{{count}} pièces en cadeau",
+      "newThings": "Nouveau :",
+      "noSave": "Les cookies de préférences sont désactivés : la ferme est oubliée à la fermeture de la page.",
+      "msg": {
+        "pickSeed": "Choisis une graine en bas.",
+        "noCoins": "Tu n'as pas assez de pièces.",
+        "seedLocked": "Pas encore : monte de niveau pour l'avoir.",
+        "lockedFar": "Achète d'abord le potager au cadenas qui montre un prix.",
+        "growing": "Ça pousse. Encore {{seconds}} s.",
+        "busy": "Il prépare son cadeau.",
+        "full": "Plus de place",
+        "landFull": "Tu as déjà tous les potagers !"
+      },
+      "crops": {
+        "carrot": "Carotte",
+        "tomato": "Tomate",
+        "corn": "Maïs",
+        "strawberry": "Fraise",
+        "sunflower": "Tournesol",
+        "pumpkin": "Citrouille",
+        "watermelon": "Pastèque"
+      },
+      "animals": {
+        "chicken": "Poule",
+        "cow": "Vache",
+        "sheep": "Mouton",
+        "bee": "Abeilles"
+      },
+      "decor": {
+        "tulips": "Tulipes",
+        "mushroom": "Champignon",
+        "tree": "Arbre",
+        "dog": "Chien",
+        "cat": "Chat",
+        "fountain": "Fontaine"
+      }
     }
   },
   "projects": {
@@ -3122,6 +3189,9 @@
           "rounds": "Questions par partie",
           "options": "Réponses au choix",
           "maxFactor": "Chaque table va jusqu'à ×"
+        },
+        "farm": {
+          "speed": "Vitesse : les plantes et les animaux vont autant de fois plus vite"
         }
       },
       "pick": "Choisissez un jeu",

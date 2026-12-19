@@ -217,6 +217,14 @@ export const games = [
     component: lazy(() => import('../pages/Games/TwinAnimals')),
   },
   {
+    id: 'farm',
+    emoji: '🌾',
+    category: 'discover',
+    audience: ['kid'],
+    cover: { colors: ['#bbf7d0', '#facc15'], main: '🐔', extras: ['🥕', '🌻', '🐄'] },
+    component: lazy(() => import('../pages/Games/Farm')),
+  },
+  {
     id: 'quizRocket',
     emoji: '🚀',
     category: 'discover',

@@ -183,6 +183,8 @@ const GAMES = {
       });
     }));
   },
+  // Como en Farm.jsx: el objetivo al abrir y el aviso de subir de nivel.
+  farm: (t, say) => { say(t('games.farm.goal')); say(t('games.farm.levelUp')); },
   twinAnimals: (t, say) => {
     // Como en TwinAnimals.jsx: el nombre del animal encontrado, ¡Ya!, empate, quién gana y las reglas.
     TWIN_ANIMALS.forEach(({ id }) => say(capitalize(t(`games.twinAnimals.animals.${id}`))));

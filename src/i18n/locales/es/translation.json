@@ -477,6 +477,10 @@
       "quizRocket": {
         "title": "Cohete sabio",
         "description": "Concurso de preguntas para 1 a 4 jugadores por turnos: acierta para subir tu cohete hasta las estrellas."
+      },
+      "farm": {
+        "title": "Mi granja",
+        "description": "Planta semillas, riégalas, cosecha y gana monedas para comprar animales y adornos."
       }
     },
     "ticTacToe": {
@@ -2878,6 +2882,69 @@
           ]
         }
       }
+    },
+    "farm": {
+      "goal": "¡Planta, riega y cosecha para hacer crecer tu granja!",
+      "help": "Elige una semilla abajo y toca la tierra para plantar. Toca la gota 💧 para regar (crece el doble de rápido). Cuando brille ✨, tócala para cosechar. Los animales comen al tocarlos 🌾 y luego te dan su regalo.",
+      "boardLabel": "Granja: huertos a la izquierda y corral de animales a la derecha",
+      "coinsLabel_one": "{{count}} moneda",
+      "coinsLabel_other": "{{count}} monedas",
+      "xpLabel": "Estrellas para el siguiente nivel",
+      "level": "Nivel {{n}}",
+      "shop": "Tienda",
+      "close": "Cerrar",
+      "seeds": "Semillas",
+      "tabs": {
+        "animals": "Animales",
+        "decor": "Adornos",
+        "land": "Tierra"
+      },
+      "buyPlot": "Comprar huerto",
+      "askPlot": "¿Comprar este huerto por {{price}} monedas?",
+      "landText": "Tienes {{done}} de {{total}} huertos.",
+      "yes": "Sí",
+      "no": "No",
+      "continue": "Seguir",
+      "restart": "Empezar una granja nueva",
+      "restartConfirm": "¿Seguro? Se borra toda la granja.",
+      "levelUp": "¡Has subido de nivel!",
+      "bonus_one": "+{{count}} moneda de regalo",
+      "bonus_other": "+{{count}} monedas de regalo",
+      "newThings": "Nuevo:",
+      "noSave": "Las cookies de preferencias están apagadas: la granja se olvida al cerrar la página.",
+      "msg": {
+        "pickSeed": "Elige una semilla abajo.",
+        "noCoins": "No tienes monedas suficientes.",
+        "seedLocked": "Aún no: sube de nivel para tenerlo.",
+        "lockedFar": "Compra antes el huerto del candado con precio.",
+        "growing": "Está creciendo. Faltan {{seconds}} s.",
+        "busy": "Está preparando su regalo.",
+        "full": "No queda sitio",
+        "landFull": "¡Ya tienes todos los huertos!"
+      },
+      "crops": {
+        "carrot": "Zanahoria",
+        "tomato": "Tomate",
+        "corn": "Maíz",
+        "strawberry": "Fresa",
+        "sunflower": "Girasol",
+        "pumpkin": "Calabaza",
+        "watermelon": "Sandía"
+      },
+      "animals": {
+        "chicken": "Gallina",
+        "cow": "Vaca",
+        "sheep": "Oveja",
+        "bee": "Abejas"
+      },
+      "decor": {
+        "tulips": "Tulipanes",
+        "mushroom": "Seta",
+        "tree": "Árbol",
+        "dog": "Perro",
+        "cat": "Gato",
+        "fountain": "Fuente"
+      }
     }
   },
   "projects": {
@@ -3128,6 +3195,9 @@
           "rounds": "Preguntas por partida",
           "options": "Respuestas para elegir",
           "maxFactor": "Cada tabla llega hasta ×"
+        },
+        "farm": {
+          "speed": "Velocidad: las plantas y los animales van tantas veces más rápido"
         }
       },
       "pick": "Elige un juego",
