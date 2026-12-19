@@ -2149,7 +2149,109 @@
       "label": "Menu d'administration",
       "messages": "Messages",
       "users": "Utilisateurs",
-      "games": "Jeux"
+      "games": "Jeux",
+      "predictor": "Prédicteur"
+    },
+    "predictor": {
+      "title": "Prédicteur",
+      "paper": "Argent fictif",
+      "subtitle": "Surveille des marchés Polymarket, repère les tendances et opère dans un simulateur.",
+      "refresh": "Actualiser",
+      "waking": "Le serveur dormait et se réveille. Cela peut prendre jusqu’à une minute…",
+      "actionError": "L’action n’a pas pu être effectuée.",
+      "errors": {
+        "notConfigured": "L’adresse de l’API du prédicteur est manquante (VITE_PREDICTOR_API_URL).",
+        "noSession": "Votre session a expiré. Reconnectez-vous.",
+        "forbidden": "L’API ne reconnaît pas ce compte comme administrateur.",
+        "unreachable": "Impossible de joindre l’API du prédicteur. Réessayez dans un instant.",
+        "server": "L’API du prédicteur a renvoyé une erreur."
+      },
+      "trading": {
+        "label": "Opérations",
+        "on": "Activées",
+        "off": "Désactivées",
+        "turnOn": "Activer",
+        "turnOff": "Désactiver",
+        "enabled": "Opérations activées.",
+        "disabled": "Opérations désactivées. Le prédicteur continue de surveiller les marchés, mais n’ouvre aucun ordre."
+      },
+      "run": {
+        "button": "Lancer un passage",
+        "running": "Lancement…",
+        "done": "Passage terminé."
+      },
+      "status": {
+        "lastData": "Dernières données",
+        "never": "Jamais",
+        "minutesAgo": "il y a {{count}} min",
+        "hoursAgo": "il y a {{count}} h",
+        "markets": "Marchés",
+        "signals": "Signaux",
+        "orders": "Ordres",
+        "openOrders": "Ouverts : {{count}}",
+        "realized": "Gain réalisé"
+      },
+      "performance": {
+        "title": "Le prédicteur voit-il juste ?",
+        "subtitle": "Pour chaque signal avec une direction, on regarde le prix un peu plus tard et de combien il a bougé dans le sens annoncé.",
+        "period": "Période",
+        "horizon": "Regarder le prix après",
+        "hours": "{{count}} h",
+        "days_one": "{{count}} jour",
+        "days_other": "{{count}} jours",
+        "signals": "Signaux",
+        "evaluated": "Évalués",
+        "pending": "En attente : {{count}}",
+        "hitRate": "Bonne direction",
+        "hitRateHint": "Le prix est allé dans le sens annoncé",
+        "profitableRate": "Rentables",
+        "profitableHint": "Le mouvement a dépassé le spread",
+        "avgNet": "Résultat moyen",
+        "avgNetHint": "Par part, spread déduit",
+        "byType": "Par type de signal",
+        "byStatus": "Par état",
+        "verdictFew": "Pas encore assez de données pour conclure : {{count}} signaux évalués sur les {{min}} nécessaires.",
+        "verdictGood": "Pour l’instant, les signaux rapportent plus que le coût du spread.",
+        "verdictBad": "Pour l’instant, les signaux ne couvrent pas le spread : opérer ainsi ferait perdre de l’argent."
+      },
+      "columns": {
+        "market": "Marché",
+        "when": "Quand"
+      },
+      "positions": {
+        "title": "Positions",
+        "empty": "Aucune position ouverte.",
+        "quantity": "Quantité",
+        "avgPrice": "Prix moyen",
+        "markPrice": "Prix actuel",
+        "unrealized": "Latent",
+        "realized": "Réalisé"
+      },
+      "signals": {
+        "title": "Derniers signaux",
+        "empty": "Pas encore de signaux.",
+        "type": "Type",
+        "status": "État",
+        "direction": "Direction",
+        "price": "Prix"
+      },
+      "orders": {
+        "title": "Ordres simulés",
+        "empty": "Pas encore d’ordres.",
+        "side": "Opération",
+        "buy": "Achat",
+        "sell": "Vente"
+      },
+      "runs": {
+        "title": "Passages",
+        "subtitle": "Toutes les 15 minutes, les marchés sont téléchargés et analysés.",
+        "empty": "Pas encore de passages.",
+        "job": "Tâche",
+        "result": "Résultat",
+        "duration": "Durée",
+        "ok": "Réussi",
+        "failed": "Échoué"
+      }
     }
   },
   "music": {

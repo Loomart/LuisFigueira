@@ -80,6 +80,8 @@ VITE_SUPABASE_URL=https://<tu-proyecto>.supabase.co
 VITE_SUPABASE_ANON_KEY=<tu-anon-key>
 # Opcional: permite registrarse desde el panel de administración
 VITE_ALLOW_SIGNUP=false
+# opcional: API del predictor para la pestaña Predictor del panel
+VITE_PREDICTOR_API_URL=https://predictator-api.onrender.com
 ```
 Para preparar la base de datos, ejecuta `supabase/schema.sql` en el SQL Editor de Supabase **solo en un proyecto nuevo** (borra y recrea las tablas) y después `supabase/security_fix.sql`, que es idempotente. En un proyecto existente ejecuta únicamente `supabase/security_fix.sql`.
 
