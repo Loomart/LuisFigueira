@@ -202,3 +202,7 @@
 @media (max-width: 768px) {
   .music-control--game { position: relative; }
 }
+
+.voice-picker__switch {
+  width: 100%;
+}

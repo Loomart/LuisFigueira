@@ -116,6 +116,8 @@ Las pistas que salen tras fallar están **desactivadas por defecto** y se encien
 
 ## Voces
 
+La voz de ayuda se puede silenciar en cualquier momento: interruptor en el panel de música y voz de la cabecera y botón 🔊/🔇 en la cabecera de la ventana de cada juego (`voicePreference.setEnabled`; guardado en `site.voiceOff` solo con cookies de preferencias).
+
 Audios grabados en `public/voice/<idioma>/<female|male>/` (2026-12-18): en 1701, es 1682, fr 1707, pt 1694 por voz. Lo que no tiene audio se dice con `speechSynthesis`. Las frases de «Cada cosa a su sitio» (`connectPaths`) están en el inventario pero aún sin grabar en ningún idioma: falta `npm run voice:missing`. es y pt se graban con Azure Speech (`es-ES-IreneNeural`/`ArnauNeural`, `pt-PT-FernandaNeural`/`DuarteNeural`; hace falta `AZURE_SPEECH_KEY` y `AZURE_SPEECH_REGION`); en y fr, con Kokoro/Piper. Mientras no se regeneren, los audios de es y pt siguen siendo los de Kokoro y el próximo `voice:missing` los rehará enteros.
 
 ## Trabajo en curso
@@ -158,3 +160,4 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 - 2026-12-19: aviso de una sola vez y guía «añadir a la pantalla de inicio» (manifiesto web, iconos, entrada en «Más»); política de privacidad y CV («Web App Manifest») actualizados.
 - 2026-12-19: estadísticas de visitas con GoatCounter (`VITE_GOATCOUNTER_CODE`, en `deploy.yml`); sección nueva en la política de privacidad y «GoatCounter» en el CV.
 - 2026-12-19: Laberintos: ninguna estrella detrás de la meta (niveles regenerados, mismos ids).
+- 2026-12-19: opción para desactivar la voz de ayuda, dentro y fuera de los juegos.

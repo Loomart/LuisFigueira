@@ -2386,7 +2386,11 @@
     "female": "Female",
     "male": "Male",
     "listen": "Listen",
-    "sample": "Hello! This is how the voice will sound in the games."
+    "sample": "Hello! This is how the voice will sound in the games.",
+    "on": "Help voice on",
+    "off": "Help voice off",
+    "turnOff": "Mute the help voice",
+    "turnOn": "Turn on the help voice"
   },
   "crypto": {
     "title": "Crypto",

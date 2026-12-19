@@ -25,8 +25,10 @@ const BASE = `${import.meta.env?.BASE_URL || '/'}voice/`;
 /* ------------------------------------------------------------------ preferencia (femenina / masculina) */
 
 let gender = DEFAULT_GENDER;
+let enabled = true; // false: la voz de ayuda está silenciada (ni audios ni voz del navegador)
 const listeners = new Set();
-let snapshot = { gender };
+let snapshot = { gender, enabled };
+const emit = () => listeners.forEach((fn) => { try { fn(); } catch { /* noop */ } });
 
 export const voicePreference = {
   subscribe: (fn) => { listeners.add(fn); return () => listeners.delete(fn); },
@@ -35,8 +37,18 @@ export const voicePreference = {
   set: (g) => {
     if (!VOICE_GENDERS.includes(g) || g === gender) return;
     gender = g;
-    snapshot = { gender };
-    listeners.forEach((fn) => { try { fn(); } catch { /* noop */ } });
+    snapshot = { gender, enabled };
+    emit();
+  },
+  isEnabled: () => enabled,
+  // Activa o desactiva la voz de ayuda; al desactivarla corta lo que esté sonando.
+  setEnabled: (on) => {
+    const next = !!on;
+    if (next === enabled) return;
+    enabled = next;
+    snapshot = { gender, enabled };
+    if (!enabled) cancelVoice();
+    emit();
   },
 };
 
@@ -257,7 +269,7 @@ const busyFull = () => current && current.full && !current.done;
 export const speakLine = (line, { lang = 'en', onEnd, full = !!onEnd, owner } = {}) => {
   const norm = typeof line === 'string' ? { text: line } : { ...line };
   norm.text = normalizeText(norm.text);
-  if (!norm.text) return false;
+  if (!norm.text || !enabled) return false;
   if (busyFull() && !full) return false;
   const canAudio = !!getAudio() && typeof fetch === 'function';
   if (!canAudio && !hasSystemVoice()) return false;

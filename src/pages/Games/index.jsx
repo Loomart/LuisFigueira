@@ -1,6 +1,7 @@
 import { Suspense, useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import { useTranslation } from 'react-i18next';
 import Modal from '../../components/Modal';
+import VoiceToggle from '../../components/MusicControl/VoiceToggle';
 import PlayerPanel from '../../components/Player/PlayerPanel';
 import Rankings from '../../components/Player/Rankings';
 import PlayTimeParents from '../../components/PlayTime/PlayTimeParents';
@@ -298,7 +299,7 @@ const Games = () => {
       )}
 
       {selected && !timeUp && (
-        <Modal title={t(`games.items.${selected.id}.title`)} onClose={closeModal} fullscreenButton>
+        <Modal title={t(`games.items.${selected.id}.title`)} onClose={closeModal} fullscreenButton actions={<VoiceToggle />}>
           {GameComponent ? (
             <Suspense fallback={<p>{t('games.loading')}</p>}>
               <GameComponent onClose={closeModal} />
