@@ -2,7 +2,7 @@
 
 Foto del estado actual de la web (rama `main`) para que los agentes no tengan que comprobarlo todo al empezar cada tarea. **Léelo antes de verificar nada**: si lo que necesitas está aquí, fíate de ello y no vuelvas a lanzar las comprobaciones.
 
-**Última actualización:** 2026-12-19, tras los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad), #52/#56 (voces de Azure), el de los niveles nuevos de Atasco, el del juego de Laberintos y el del juego «Cada cosa a su sitio» y el de las pistas desactivables, el de la pestaña Predictor del panel y el del análisis de compra/venta de Crypto.
+**Última actualización:** 2026-12-19, tras la auditoría de datos sensibles (`docs/SEGURIDAD_DATOS_SENSIBLES.md`) y tras los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad), #52/#56 (voces de Azure), el de los niveles nuevos de Atasco, el del juego de Laberintos y el del juego «Cada cosa a su sitio» y el de las pistas desactivables, el de la pestaña Predictor del panel y el del análisis de compra/venta de Crypto.
 
 ## Cómo mantenerlo
 
@@ -122,3 +122,4 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 - 2026-12-19: pestaña Predictor en el panel de admin (estado, aciertos de las señales, posiciones, órdenes simuladas y controles) contra la API de `predictator-back`; origen nuevo en la CSP y variable `VITE_PREDICTOR_API_URL`.
 - 2026-12-19: Crypto con análisis de compra/venta (puntuación, señales, escenarios, riesgo, backtest, miedo y codicia) e indicadores en el gráfico; `api.alternative.me` añadido a la CSP.
 - 2026-12-19: Crypto: radar de compra/venta del top 20 (columna «Señal» en la tabla) y simulador de compra de golpe o poco a poco.
+- 2026-12-19: auditoría de datos sensibles (sin secretos ni credenciales en el repo ni en su historial); `.vercel/` deja de versionarse. Informe en `docs/SEGURIDAD_DATOS_SENSIBLES.md`.
