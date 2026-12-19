@@ -200,6 +200,15 @@
   color: #ffe08a;
 }
 
+.xmas-raffle-ticket {
+  font-style: normal;
+  font-weight: 800;
+  font-size: 2rem;
+  letter-spacing: 0.25em;
+  color: #fff;
+  font-variant-numeric: tabular-nums;
+}
+
 .xmas-raffle-actions {
   display: flex;
   flex-direction: column;

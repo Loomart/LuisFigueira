@@ -2812,7 +2812,8 @@
         "paragraphs": [
           "Para usar los juegos y las páginas Crypto y Genealogía hace falta que un adulto inicie sesión. Dentro de los juegos, crear un jugador es opcional: solo sirve para guardar las puntuaciones de un niño y mostrarlas en las clasificaciones, y debe hacerlo su padre, madre o tutor.",
           "Cuando un adulto inicia sesión, guardamos su correo o el identificador de la cuenta del servicio que elija (Google, Apple, Microsoft y otros). Ese servicio puede compartir también el nombre y la foto de perfil de la cuenta del adulto; nunca los mostramos ni los usamos.",
-          "Del niño solo guardamos un apodo formado con palabras fijas (un animal, una palabra y un número, sin nada escrito a mano), su mejor puntuación en cada juego con clasificación y la fecha en que el adulto dio su consentimiento. No recogemos su nombre real, edad, foto, ubicación ni datos de contacto."
+          "Del niño solo guardamos un apodo formado con palabras fijas (un animal, una palabra y un número, sin nada escrito a mano), su mejor puntuación en cada juego con clasificación y la fecha en que el adulto dio su consentimiento. No recogemos su nombre real, edad, foto, ubicación ni datos de contacto.",
+          "Sorteo de Navidad (del 1 de diciembre al 6 de enero): a cada jugador se le asigna un único boleto de 5 cifras, que se guarda junto a su jugador y se borra con él. Es gratis, sin compra, y solo se ve desde la cuenta del propio jugador. Si ganas, nos escribes tú por el formulario de contacto y solo entonces tratamos los datos que nos envíes para entregar el regalo."
         ]
       },
       {
@@ -2882,23 +2883,24 @@
     },
     "raffle": {
       "caught": "¡Lo has pillado! 🎉",
-      "title": "El Gran Sorteo de Navidad está a punto de empezar",
-      "text": "Pocos lo ven pasar y aún menos consiguen atraparlo. Tú lo has hecho, así que ya estás un paso por delante. No te quedes fuera del sorteo.",
-      "clueTitle": "🔑 Pista de hoy",
-      "clues": [
-        "Los detalles se desvelan muy pronto. Quien vuelve, se entera antes.",
-        "El regalo nunca pasa por el mismo sitio. Si lo vuelves a pillar, habrá otra pista.",
-        "Este sorteo no es para todo el mundo: es para quien está atento.",
-        "Cada día el regalo trae una pista nueva. Mañana, otra.",
-        "El premio cabe en una caja como esta… y brilla igual.",
-        "Apúntate y serás de los primeros en saber cómo participar.",
-        "Queda poco para la gran revelación. ¿Estarás aquí?"
-      ],
-      "cta": "¡Quiero participar!",
-      "later": "Volveré mañana a por otra pista",
+      "title": "Sorteo de Navidad con el Sorteo del Niño",
+      "text": "Es gratis. Cada jugador registrado tiene un boleto de 5 cifras. Si las 3 últimas coinciden con las del primer premio del Sorteo del Niño (6 de enero), ganas un regalo.",
+      "ticketTitle": "🎟️ Tu boleto",
+      "loading": "Preparando tu boleto…",
+      "signIn": "Para tener boleto, un adulto debe iniciar sesión y crear un jugador. Es gratis y solo lleva un momento.",
+      "unavailable": "Ahora mismo no puedo darte el boleto. Inténtalo más tarde.",
+      "closed": "El sorteo ya se ha jugado y no quedan boletos nuevos. ¡Gracias por pasarte!",
+      "waiting": "Guarda este número: se juega el 6 de enero. Vuelve ese día a ver si ha ganado.",
+      "drawToday": "¡Hoy se juega! El resultado aparecerá aquí en cuanto se sepa.",
+      "won": "¡Tu boleto ha ganado! Escríbenos por el formulario de contacto con tu número y tus datos y te enviamos el regalo.",
+      "lost": "El primer premio ha sido el {{number}} y esta vez no ha coincidido. ¡Gracias por jugar!",
+      "ctaTicket": "Conseguir mi boleto",
+      "ctaClaim": "¡Reclamar mi regalo!",
+      "later": "Vale, gracias",
       "close": "Cerrar",
-      "footnote": "✨ Vuelve cada día: el regalo mágico trae una pista nueva.",
-      "contactPrefill": "¡Hola! He pillado el regalo mágico y quiero participar en el Sorteo de Navidad. Avísame cuando empiece, por favor."
+      "footnote": "Sin compra y sin coste. Los menores participan con un adulto. Un único boleto por jugador.",
+      "contactPrefill": "¡Hola! Tengo una pregunta sobre el sorteo de Navidad.",
+      "contactPrefillWinner": "¡Hola! Mi boleto del sorteo de Navidad es el {{ticket}} y sus 3 últimas cifras coinciden con las del primer premio del Sorteo del Niño. Quiero reclamar mi regalo."
     }
   },
   "montimel": {

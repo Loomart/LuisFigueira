@@ -23,7 +23,10 @@ const useContactForm = () => {
         let message = '';
         try {
             if (new URLSearchParams(window.location.search).get('tema') === 'sorteo') {
-                message = t('christmas.raffle.contactPrefill');
+                const ticket = (new URLSearchParams(window.location.search).get('boleto') || '').replace(/\D/g, '').slice(0, 5);
+                message = ticket
+                    ? t('christmas.raffle.contactPrefillWinner', { ticket })
+                    : t('christmas.raffle.contactPrefill');
             }
         } catch (_e) { void _e; }
         return { name: '', email: '', message, hp: '' };

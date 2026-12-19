@@ -13,8 +13,9 @@ export const CHRISTMAS = {
   giftGapMs: [30000, 55000],
   giftGapAfterCatchMs: [120000, 180000],
   giftCrossMs: 15000,
-  // Número de pistas del sorteo en las traducciones (christmas.raffle.clues).
-  clueCount: 7,
+  // Sorteo del Niño: la temporada acaba ese día. Mes 0-11. Las 3 últimas cifras del boleto
+  // deben coincidir con las del primer premio (supabase/raffle.sql lo decide en el servidor).
+  drawDay: { month: 0, day: 6 },
   // Enlace del botón principal del cartel.
   ctaPath: '/contacto?tema=sorteo',
 };
@@ -28,8 +29,7 @@ export function isChristmasSeason(date = new Date()) {
   return false;
 }
 
-/** Pista del día: cambia cada día para que merezca la pena volver. */
-export function clueOfTheDay(date = new Date()) {
-  const dayNumber = Math.floor(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) / 86400000);
-  return dayNumber % CHRISTMAS.clueCount;
+/** ¿Es el día del Sorteo del Niño (6 de enero)? */
+export function isDrawDay(date = new Date()) {
+  return date.getMonth() === CHRISTMAS.drawDay.month && date.getDate() === CHRISTMAS.drawDay.day;
 }

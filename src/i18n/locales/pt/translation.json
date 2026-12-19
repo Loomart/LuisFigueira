@@ -2808,7 +2808,8 @@
         "paragraphs": [
           "Para usar os jogos e as páginas Crypto e Genealogia é preciso que um adulto inicie sessão. Dentro dos jogos, criar um jogador é opcional: serve apenas para guardar as pontuações de uma criança e mostrá-las nas classificações, e tem de ser feito pelo pai, mãe ou tutor.",
           "Quando um adulto inicia sessão, guardamos o seu email ou o identificador da conta do serviço que escolher (Google, Apple, Microsoft e outros). Esse serviço pode partilhar também o nome e a foto de perfil da conta do adulto; nunca os mostramos nem usamos.",
-          "Da criança guardamos apenas uma alcunha formada por palavras fixas (um animal, uma palavra e um número, sem nada escrito à mão), a melhor pontuação em cada jogo com classificação e a data em que o adulto deu o consentimento. Não recolhemos o nome real, a idade, a foto, a localização nem dados de contacto da criança."
+          "Da criança guardamos apenas uma alcunha formada por palavras fixas (um animal, uma palavra e um número, sem nada escrito à mão), a melhor pontuação em cada jogo com classificação e a data em que o adulto deu o consentimento. Não recolhemos o nome real, a idade, a foto, a localização nem dados de contacto da criança.",
+          "Sorteio de Natal (de 1 de dezembro a 6 de janeiro): cada jogador recebe um único bilhete de 5 algarismos, guardado junto do seu jogador e apagado com ele. É grátis, sem compra, e só se vê na conta do próprio jogador. Se ganhares, és tu que nos escreves pelo formulário de contacto e só então tratamos os dados que nos enviares para entregar o presente."
         ]
       },
       {
@@ -2878,23 +2879,24 @@
     },
     "raffle": {
       "caught": "Apanhaste-o! 🎉",
-      "title": "O Grande Sorteio de Natal está prestes a começar",
-      "text": "Poucos o veem passar e ainda menos conseguem apanhá-lo. Tu conseguiste, por isso já estás um passo à frente. Não fiques de fora do sorteio.",
-      "clueTitle": "🔑 Pista de hoje",
-      "clues": [
-        "Os detalhes são revelados muito em breve. Quem volta, sabe primeiro.",
-        "O presente nunca passa pelo mesmo sítio. Se o apanhares outra vez, há outra pista.",
-        "Este sorteio não é para toda a gente: é para quem está atento.",
-        "Todos os dias o presente traz uma pista nova. Amanhã, outra.",
-        "O prémio cabe numa caixa como esta… e brilha da mesma forma.",
-        "Inscreve-te e serás dos primeiros a saber como participar.",
-        "Falta pouco para a grande revelação. Vais estar cá?"
-      ],
-      "cta": "Quero participar!",
-      "later": "Volto amanhã por outra pista",
+      "title": "Sorteio de Natal, ligado ao Sorteo del Niño espanhol",
+      "text": "É grátis. Cada jogador registado tem um bilhete de 5 algarismos. Se os 3 últimos coincidirem com os do primeiro prémio do Sorteo del Niño (6 de janeiro), ganhas um presente.",
+      "ticketTitle": "🎟️ O teu bilhete",
+      "loading": "A preparar o teu bilhete…",
+      "signIn": "Para ter bilhete, um adulto tem de iniciar sessão e criar um jogador. É grátis e demora só um momento.",
+      "unavailable": "Neste momento não consigo dar-te o bilhete. Tenta mais tarde.",
+      "closed": "O sorteio já foi realizado e não há bilhetes novos. Obrigado pela visita!",
+      "waiting": "Guarda este número: o sorteio é a 6 de janeiro. Volta nesse dia para ver se ganhou.",
+      "drawToday": "O sorteio é hoje! O resultado aparecerá aqui assim que se souber.",
+      "won": "O teu bilhete ganhou! Escreve-nos pelo formulário de contacto com o teu número e os teus dados e enviamos-te o presente.",
+      "lost": "O primeiro prémio foi o {{number}} e desta vez não coincidiu. Obrigado por jogares!",
+      "ctaTicket": "Obter o meu bilhete",
+      "ctaClaim": "Reclamar o meu presente!",
+      "later": "Ok, obrigado",
       "close": "Fechar",
-      "footnote": "✨ Volta todos os dias: o presente mágico traz uma pista nova.",
-      "contactPrefill": "Olá! Apanhei o presente mágico e quero participar no Sorteio de Natal. Avisa-me quando começar, por favor."
+      "footnote": "Sem compra e sem custo. As crianças participam com um adulto. Um bilhete por jogador.",
+      "contactPrefill": "Olá! Tenho uma pergunta sobre o sorteio de Natal.",
+      "contactPrefillWinner": "Olá! O meu bilhete do sorteio de Natal é o {{ticket}} e os 3 últimos algarismos coincidem com os do primeiro prémio do Sorteo del Niño. Quero reclamar o meu presente."
     }
   },
   "montimel": {
