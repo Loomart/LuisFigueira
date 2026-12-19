@@ -419,6 +419,10 @@
         "title": "Mazes",
         "description": "Take the mouse to the cheese, the rabbit to the carrot… 108 square, honeycomb and round mazes, each one a little harder."
       },
+      "jigsaw": {
+        "title": "Jigsaw puzzles",
+        "description": "Pick a picture or upload a photo and cut it into pieces: from 9 to 1000, with classic, wavy, dovetail or square pieces. Every game is cut differently!"
+      },
       "clock": {
         "title": "What time is it?",
         "description": "Analog and digital clocks: read the time, move the hands and match clocks."
@@ -1721,6 +1725,94 @@
         }
       }
     },
+    "jigsaw": {
+      "intro": "Pick a picture or upload a photo, then the number of pieces and their shape. It is cut differently every time!",
+      "saved": "Unfinished puzzles",
+      "continue": "Continue",
+      "delete": "Delete this puzzle",
+      "progress": "{{pct}}% joined",
+      "pieces_one": "{{count}} piece",
+      "pieces_other": "{{count}} pieces",
+      "pick": "Pick a picture",
+      "upload": "Upload a photo",
+      "uploadHint": "Photos never leave this device: the puzzle is made in your browser.",
+      "noSave": "Preference cookies are off: unfinished puzzles are forgotten when you close the page.",
+      "badImage": "We couldn't open that image. Try another photo (JPG or PNG).",
+      "loading": "Cutting the pieces…",
+      "back": "Back",
+      "starters": {
+        "farm": "The farm",
+        "ocean": "Under the sea",
+        "space": "Outer space",
+        "dino": "Dinosaurs",
+        "jungle": "The jungle",
+        "castle": "The castle",
+        "sweets": "Sweets",
+        "garden": "The garden",
+        "winter": "Winter",
+        "balloons": "Balloons"
+      },
+      "crop": {
+        "title": "Frame your photo",
+        "hint": "Drag the frame to choose which part of the photo becomes the puzzle.",
+        "rotateLeft": "Rotate",
+        "rotateRight": "Rotate",
+        "frame": "Puzzle shape",
+        "zoom": "Zoom",
+        "ok": "Use this photo",
+        "aspects": {
+          "original": "Like the photo",
+          "landscape": "Landscape",
+          "portrait": "Portrait",
+          "square": "Square",
+          "wide": "Wide"
+        }
+      },
+      "options": {
+        "size": "Number of pieces",
+        "style": "Piece shape",
+        "difficulty": "Difficulty",
+        "rotateOff": "Pieces upright",
+        "rotateOn": "Rotated pieces",
+        "theme": "Table",
+        "start": "Let's play!"
+      },
+      "styles": {
+        "classic": "Classic",
+        "wavy": "Wavy",
+        "dovetail": "Dovetail",
+        "square": "Square"
+      },
+      "themes": {
+        "wood": "Wood",
+        "felt": "Felt",
+        "night": "Night",
+        "candy": "Candy",
+        "paper": "Paper"
+      },
+      "play": {
+        "tools": "Puzzle tools",
+        "menu": "Menu",
+        "preview": "Show the picture",
+        "ghost": "Faint picture in the frame",
+        "edges": "Edge pieces only",
+        "zoomIn": "Zoom in",
+        "zoomOut": "Zoom out",
+        "fit": "Show the whole table",
+        "full": "Full screen",
+        "exitFull": "Exit full screen",
+        "joined": "{{pct}}% joined",
+        "boardLabel": "Puzzle table with {{n}} pieces.",
+        "help": "Drag the pieces until they fit. To zoom or move the table, use two fingers, the mouse wheel or drag outside the pieces. Your game saves itself.",
+        "rotateHelp": "Tap a piece to rotate it."
+      },
+      "done": {
+        "title": "Puzzle finished!",
+        "stats": "{{n}} pieces in {{time}}",
+        "again": "Again (new cut)",
+        "other": "Another puzzle"
+      }
+    },
     "player": {
       "button": "Player",
       "title": "Player",
@@ -2586,7 +2678,7 @@
   },
   "privacy": {
     "title": "Privacy policy",
-    "updated": "Last updated: 18 December 2026",
+    "updated": "Last updated: 19 December 2026",
     "intro": "This page explains what personal data luis-figueira.net collects, why, and what you can do about it. The site is a personal portfolio with free games for children. It has no ads, no analytics or tracking, and never sells data.",
     "contactText": "Questions, or want to see, fix or delete your data? Write through the",
     "contactLink": "contact form",
@@ -2626,7 +2718,8 @@
       {
         "title": "Saved on your device",
         "paragraphs": [
-          "With your consent to preference cookies, the site saves settings on your device, such as theme, language, music, voice, Christmas snow, game progress, the game mode (Little ones or Older) and play-time limits. Without consent they are kept only while the page is open. If you sign in, the sign-in session is also saved on the device so you stay signed in. None of this is used to track you."
+          "With your consent to preference cookies, the site saves settings on your device, such as theme, language, music, voice, Christmas snow, game progress, the game mode (Little ones or Older) and play-time limits. Without consent they are kept only while the page is open. If you sign in, the sign-in session is also saved on the device so you stay signed in. None of this is used to track you.",
+          "Photos you upload to the jigsaw game never leave your device: they are cropped and cut into pieces in your browser. If you accept preference cookies, unfinished puzzles (with their photo) are kept in your browser storage so you can continue another day, and they are deleted when you finish the puzzle or delete it. Without consent they only last while the page is open."
         ]
       },
       {

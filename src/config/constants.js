@@ -16,6 +16,7 @@ export const STORAGE_KEYS = {
   SCREW_JAM: 'game.screwJam.progress', // niveles resueltos de Tornillos (solo con consentimiento de preferencias)
   SUDOKU: 'game.sudoku.progress', // niveles resueltos de Sudoku (solo con consentimiento de preferencias)
   MAZE: 'game.maze.progress', // laberintos superados y temática elegida (solo con consentimiento de preferencias)
+  JIGSAW: 'game.jigsaw.prefs', // puzzles: último tamaño, estilo de pieza, giro y mesa elegidos (solo con consentimiento de preferencias; las partidas a medias van en IndexedDB)
   LETTERS_NUMBERS: 'game.lettersNumbers.progress', // niveles superados de "Letras y números" (solo con consentimiento de preferencias)
   MUSIC: 'site.music', // música de fondo: sonando o en pausa y volumen (solo con consentimiento de preferencias)
   VOICE: 'site.voice', // voz de los juegos: 'female' o 'male' (solo con consentimiento de preferencias)

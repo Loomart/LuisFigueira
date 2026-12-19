@@ -419,6 +419,10 @@
         "title": "Labyrinthes",
         "description": "Emmène la souris au fromage, le lapin à la carotte… 108 labyrinthes carrés, en nid d'abeille et ronds, chacun un peu plus difficile."
       },
+      "jigsaw": {
+        "title": "Puzzles",
+        "description": "Choisis un dessin ou ajoute une photo et découpe-la en pièces : de 9 à 1000, avec des pièces classiques, ondulées, en queue d’aronde ou carrées. Chaque partie est découpée autrement !"
+      },
       "clock": {
         "title": "Quelle heure est-il ?",
         "description": "Horloges à aiguilles et numériques : lis l'heure, bouge les aiguilles et associe les horloges."
@@ -1717,6 +1721,94 @@
         }
       }
     },
+    "jigsaw": {
+      "intro": "Choisis un dessin ou ajoute une photo, puis le nombre de pièces et leur forme. Le découpage change à chaque fois !",
+      "saved": "Puzzles en cours",
+      "continue": "Continuer",
+      "delete": "Supprimer ce puzzle",
+      "progress": "{{pct}} % assemblé",
+      "pieces_one": "{{count}} pièce",
+      "pieces_other": "{{count}} pièces",
+      "pick": "Choisis une image",
+      "upload": "Ajouter une photo",
+      "uploadHint": "Les photos ne quittent pas cet appareil : le puzzle est créé dans ton navigateur.",
+      "noSave": "Les cookies de préférences sont désactivés : les puzzles en cours sont oubliés à la fermeture de la page.",
+      "badImage": "Impossible d’ouvrir cette image. Essaie une autre photo (JPG ou PNG).",
+      "loading": "Découpage des pièces…",
+      "back": "Retour",
+      "starters": {
+        "farm": "La ferme",
+        "ocean": "Le fond de la mer",
+        "space": "L’espace",
+        "dino": "Les dinosaures",
+        "jungle": "La jungle",
+        "castle": "Le château",
+        "sweets": "Les friandises",
+        "garden": "Le jardin",
+        "winter": "L’hiver",
+        "balloons": "Les montgolfières"
+      },
+      "crop": {
+        "title": "Cadre ta photo",
+        "hint": "Fais glisser le cadre pour choisir la partie de la photo qui deviendra le puzzle.",
+        "rotateLeft": "Tourner",
+        "rotateRight": "Tourner",
+        "frame": "Forme du puzzle",
+        "zoom": "Zoom",
+        "ok": "Utiliser cette photo",
+        "aspects": {
+          "original": "Comme la photo",
+          "landscape": "Paysage",
+          "portrait": "Portrait",
+          "square": "Carrée",
+          "wide": "Panoramique"
+        }
+      },
+      "options": {
+        "size": "Nombre de pièces",
+        "style": "Forme des pièces",
+        "difficulty": "Difficulté",
+        "rotateOff": "Pièces droites",
+        "rotateOn": "Pièces tournées",
+        "theme": "Table",
+        "start": "On joue !"
+      },
+      "styles": {
+        "classic": "Classiques",
+        "wavy": "Ondulées",
+        "dovetail": "Queue d’aronde",
+        "square": "Carrées"
+      },
+      "themes": {
+        "wood": "Bois",
+        "felt": "Tapis",
+        "night": "Nuit",
+        "candy": "Bonbon",
+        "paper": "Papier"
+      },
+      "play": {
+        "tools": "Outils du puzzle",
+        "menu": "Menu",
+        "preview": "Voir l’image",
+        "ghost": "Image en fond dans le cadre",
+        "edges": "Pièces du bord seulement",
+        "zoomIn": "Zoomer",
+        "zoomOut": "Dézoomer",
+        "fit": "Voir toute la table",
+        "full": "Plein écran",
+        "exitFull": "Quitter le plein écran",
+        "joined": "{{pct}} % assemblé",
+        "boardLabel": "Table du puzzle avec {{n}} pièces.",
+        "help": "Fais glisser les pièces jusqu’à ce qu’elles s’emboîtent. Pour zoomer ou déplacer la table, utilise deux doigts, la molette de la souris ou fais glisser hors des pièces. La partie s’enregistre toute seule.",
+        "rotateHelp": "Touche une pièce pour la tourner."
+      },
+      "done": {
+        "title": "Puzzle terminé !",
+        "stats": "{{n}} pièces en {{time}}",
+        "again": "Encore (nouveau découpage)",
+        "other": "Un autre puzzle"
+      }
+    },
     "player": {
       "button": "Joueur",
       "title": "Joueur",
@@ -2601,7 +2693,7 @@
   },
   "privacy": {
     "title": "Politique de confidentialité",
-    "updated": "Dernière mise à jour : 18 décembre 2026",
+    "updated": "Dernière mise à jour : 19 décembre 2026",
     "intro": "Cette page explique quelles données personnelles luis-figueira.net collecte, pourquoi, et ce que tu peux faire. Le site est un portfolio personnel avec des jeux gratuits pour les enfants. Il n'a ni publicité, ni mesure d'audience, ni pistage, et ne vend jamais de données.",
     "contactText": "Des questions, ou envie de voir, corriger ou supprimer tes données ? Écris via le",
     "contactLink": "formulaire de contact",
@@ -2641,7 +2733,8 @@
       {
         "title": "Ce qui est enregistré sur ton appareil",
         "paragraphs": [
-          "Si tu acceptes les cookies de préférences, le site enregistre des réglages sur ton appareil, comme le thème, la langue, la musique, la voix, la neige de Noël, la progression dans les jeux, le mode de jeu (Petits ou Grands) et la limite de temps de jeu. Sans consentement, ils ne sont gardés que tant que la page est ouverte. Si tu te connectes, la session est aussi enregistrée sur l'appareil pour que tu restes connecté. Rien de tout cela ne sert à te suivre."
+          "Si tu acceptes les cookies de préférences, le site enregistre des réglages sur ton appareil, comme le thème, la langue, la musique, la voix, la neige de Noël, la progression dans les jeux, le mode de jeu (Petits ou Grands) et la limite de temps de jeu. Sans consentement, ils ne sont gardés que tant que la page est ouverte. Si tu te connectes, la session est aussi enregistrée sur l'appareil pour que tu restes connecté. Rien de tout cela ne sert à te suivre.",
+          "Les photos que tu ajoutes au jeu de puzzles ne quittent jamais ton appareil : elles sont recadrées et découpées en pièces dans ton navigateur. Si tu acceptes les cookies de préférences, les puzzles en cours (avec leur photo) sont gardés dans le stockage de ton navigateur pour que tu puisses les reprendre un autre jour, et ils sont supprimés quand tu termines le puzzle ou le supprimes. Sans consentement, ils ne durent que tant que la page est ouverte."
         ]
       },
       {

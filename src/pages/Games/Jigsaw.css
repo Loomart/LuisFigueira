@@ -1,0 +1,127 @@
+/* Puzzles: inicio (partidas, dibujos, subir foto), recorte, opciones y mesa con lienzo. */
+.jg-home, .jg-crop, .jg-options, .jg-play { display: flex; flex-direction: column; align-items: center; gap: 0.7rem; text-align: center; }
+.jg-intro { margin: 0; font-size: 1.1rem; font-weight: 700; max-width: 600px; }
+.jg-note { margin: 0; font-size: 0.85rem; opacity: 0.75; max-width: 560px; }
+.jg-error { margin: 0; color: #dc2626; font-weight: 700; }
+.jg-subtitle { margin: 0.4rem 0 0; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.06em; opacity: 0.85; }
+.jg-row { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; }
+.jg-loading-page { text-align: center; font-weight: 700; padding: 2rem 0; }
+
+.jg-btn {
+  font: inherit; font-weight: 800; padding: 0.6rem 1.1rem; border-radius: 12px; cursor: pointer;
+  color: var(--text-color); background: var(--card-bg); border: 2px solid var(--border-color);
+}
+.jg-btn:hover, .jg-btn:focus-visible { border-color: #7c3aed; }
+.jg-btn-main { color: #fff; background: #7c3aed; border-color: #7c3aed; }
+.jg-btn-main:hover, .jg-btn-main:focus-visible { background: #6d28d9; }
+
+/* Inicio */
+.jg-starters, .jg-saves { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; width: min(680px, 100%); }
+.jg-starters { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
+.jg-starter, .jg-upload {
+  display: flex; flex-direction: column; align-items: center; gap: 0.3rem; width: 100%; height: 100%; padding: 0.35rem;
+  font: inherit; font-weight: 700; font-size: 0.9rem; cursor: pointer;
+  color: var(--text-color); background: var(--card-bg); border: 2px solid var(--border-color); border-radius: 14px;
+  transition: transform 0.12s, border-color 0.12s;
+}
+.jg-starter img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; }
+.jg-starter:hover, .jg-starter:focus-visible, .jg-upload:hover, .jg-upload:focus-within { transform: scale(1.04); border-color: #7c3aed; }
+.jg-upload { justify-content: center; border-style: dashed; min-height: 130px; }
+.jg-upload input { position: absolute; width: 1px; height: 1px; opacity: 0; overflow: hidden; }
+.jg-upload-icon { font-size: 2.6rem; line-height: 1; }
+
+.jg-saves { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+.jg-save { position: relative; }
+.jg-save-open {
+  display: flex; align-items: center; gap: 0.6rem; width: 100%; padding: 0.4rem; text-align: left;
+  font: inherit; cursor: pointer; color: var(--text-color); background: var(--card-bg);
+  border: 2px solid #7c3aed; border-radius: 14px;
+}
+.jg-save-open img { width: 84px; height: 64px; object-fit: cover; border-radius: 8px; flex: none; }
+.jg-save-info { display: flex; flex-direction: column; gap: 0.1rem; font-size: 0.85rem; }
+.jg-save-go { font-weight: 800; color: #7c3aed; }
+.jg-save-del {
+  position: absolute; top: -8px; right: -8px; width: 32px; height: 32px; border-radius: 50%; cursor: pointer;
+  background: var(--card-bg); border: 2px solid var(--border-color); font-size: 0.95rem; line-height: 1;
+}
+
+/* Recorte */
+.jg-crop-canvas { max-width: 100%; height: auto; border-radius: 10px; touch-action: none; cursor: move; background: #111; }
+.jg-zoom { display: flex; align-items: center; gap: 0.6rem; font-weight: 700; width: min(360px, 100%); }
+.jg-zoom input { flex: 1; }
+
+/* Opciones */
+.jg-options-img { width: min(260px, 70%); height: auto; object-fit: cover; border-radius: 12px; box-shadow: 0 6px 18px var(--shadow-color); }
+.jg-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; justify-content: center; }
+.jg-chip, .jg-size, .jg-style, .jg-theme {
+  font: inherit; font-weight: 700; cursor: pointer; color: var(--text-color); background: var(--card-bg);
+  border: 2px solid var(--border-color); border-radius: 12px; padding: 0.45rem 0.8rem;
+}
+.jg-chip.is-on, .jg-size.is-on, .jg-style.is-on { color: #fff; background: #7c3aed; border-color: #7c3aed; }
+.jg-sizes { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.4rem; width: min(560px, 100%); }
+.jg-size { display: flex; flex-direction: column; align-items: center; padding: 0.4rem 0.2rem; }
+.jg-size-n { font-size: 1.15rem; font-weight: 800; }
+.jg-size-grid { font-size: 0.72rem; opacity: 0.8; }
+.jg-styles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.4rem; width: min(560px, 100%); }
+.jg-style { display: flex; flex-direction: column; align-items: center; gap: 0.2rem; font-size: 0.8rem; padding: 0.45rem 0.2rem; }
+.jg-style-icon { width: 2.2rem; height: 2.2rem; fill: #f59e0b; stroke: #92400e; stroke-width: 1.2; stroke-linejoin: round; }
+.jg-style.is-on .jg-style-icon { fill: #fde68a; stroke: #fff; }
+.jg-themes { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.4rem; width: min(560px, 100%); }
+.jg-theme { min-height: 3.2rem; display: flex; align-items: flex-end; justify-content: center; padding: 0.3rem; font-size: 0.78rem; color: #fff; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.7); }
+.jg-theme.is-on { outline: 3px solid #7c3aed; outline-offset: 2px; }
+
+/* Mesas (también para la mesa de juego) */
+.jg-theme-wood { background: repeating-linear-gradient(90deg, #b07a45 0 22px, #a56f3c 22px 30px, #b98451 30px 58px), #b07a45; }
+.jg-theme-felt { background: radial-gradient(circle at 50% 40%, #2f8a57, #1d5e3a); }
+.jg-theme-night { background: radial-gradient(circle at 30% 20%, #334155, #0f172a); }
+.jg-theme-candy { background: repeating-linear-gradient(45deg, #fbcfe8 0 18px, #fce7f3 18px 36px); }
+.jg-theme-paper { background: #f8fafc radial-gradient(#cbd5e1 1px, transparent 1.5px) 0 0 / 16px 16px; }
+.jg-theme-candy span, .jg-theme-paper span { color: #1f2937; text-shadow: none; }
+
+/* Mesa */
+.jg-play { width: 100%; gap: 0.45rem; }
+.jg-toolbar { display: flex; flex-wrap: wrap; gap: 0.3rem; justify-content: center; width: 100%; }
+.jg-tool {
+  min-width: 2.5rem; height: 2.5rem; font: inherit; font-size: 1.15rem; font-weight: 800; line-height: 1; cursor: pointer;
+  color: var(--text-color); background: var(--card-bg); border: 2px solid var(--border-color); border-radius: 10px;
+}
+.jg-tool.is-on { background: #7c3aed; border-color: #7c3aed; color: #fff; }
+.jg-tool-gap { width: 0.6rem; }
+.jg-status { display: flex; gap: 1rem; justify-content: center; font-weight: 700; font-size: 0.9rem; font-variant-numeric: tabular-nums; }
+.jg-board {
+  position: relative; width: 100%; height: min(62vh, 640px); height: min(62dvh, 640px);
+  border-radius: 14px; overflow: hidden; box-shadow: inset 0 0 0 2px rgba(0, 0, 0, 0.15);
+}
+.jg-canvas { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+.jg-canvas:active { cursor: grabbing; }
+.jg-loading { position: absolute; inset: 0; margin: 0; display: flex; align-items: center; justify-content: center; font-weight: 800; color: #fff; text-shadow: 0 1px 3px #000; pointer-events: none; }
+.jg-preview {
+  position: absolute; top: 0.5rem; right: 0.5rem; padding: 0; border: 3px solid #fff; border-radius: 10px; overflow: hidden;
+  width: min(42%, 300px); cursor: pointer; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4); background: #fff;
+}
+.jg-preview img { display: block; width: 100%; height: auto; }
+.jg-done {
+  position: absolute; left: 50%; bottom: 1rem; transform: translateX(-50%); width: min(92%, 420px);
+  padding: 0.9rem 1rem; border-radius: 16px; background: var(--card-bg); color: var(--text-color);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35); animation: jgPop 0.35s ease-out;
+}
+.jg-done p { margin: 0 0 0.4rem; }
+.jg-done-title { font-size: 1.3rem; font-weight: 800; }
+.jg-done-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; }
+.jg-help { margin: 0; font-size: 0.82rem; opacity: 0.75; max-width: 620px; }
+
+/* Pantalla completa (sobre todo para puzzles grandes en el móvil) */
+.jg-play.is-full {
+  position: fixed; inset: 0; z-index: 3000; padding: 0.5rem; gap: 0.35rem;
+  background: var(--card-bg);
+}
+.jg-play.is-full .jg-board { flex: 1; height: auto; min-height: 0; }
+.jg-play.is-full .jg-help { display: none; }
+
+@keyframes jgPop { from { transform: translate(-50%, 20px); opacity: 0; } to { transform: translate(-50%, 0); opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .jg-done { animation: none; } .jg-starter, .jg-upload { transition: none; } }
+@media (max-width: 520px) {
+  .jg-sizes { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .jg-styles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .jg-starters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

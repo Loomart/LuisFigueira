@@ -63,6 +63,7 @@ Perfil: **P** = Peques (`kid`), **M** = Mayores (`adult`).
 | | `screwJam` | P+M | 124 niveles, Phaser 2.5D |
 | | `sudoku` | P+M | 124 niveles en 4 pestañas |
 | | `maze` | P+M | Laberintos: 108 niveles (cuadrados, panal y redondos, 36 cada uno), 6 temáticas, ver su `GAME.md` |
+| | `jigsaw` | P+M | Puzzles: 10 dibujos de inicio o foto propia (recorte y giro, no sale del navegador), 9 a ~1000 piezas, 4 formas de pieza, 5 mesas, giro como dificultad, corte nuevo en cada partida, partidas guardadas en IndexedDB (con consentimiento); ver su `GAME.md` |
 | Descubrir | `animalSounds` | P | |
 | | `schoolThings` | P | |
 | | `connectPaths` | P | Cada cosa a su sitio: arrastrar por el camino (19 parejas); si se sale, vuelve a empezar |
@@ -128,3 +129,4 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 - 2026-12-19: auditoría de datos sensibles (sin secretos ni credenciales en el repo ni en su historial); `.vercel/` deja de versionarse. Informe en `docs/SEGURIDAD_DATOS_SENSIBLES.md`.
 - 2026-12-19: mando de consola (Xbox, PlayStation…) en los juegos que se manejan con teclado (`src/lib/gamepad.js`); menús de Scout Boy y Polar Gangsters aceptan Espacio.
 - 2026-12-19: pestaña Predictor comprobada en producción contra la API de Render (tras fusionar `predictator-back` #5 y ajustar `SUPABASE_URL`/`SUPABASE_ANON_KEY` en Render).
+- 2026-12-19: juego nuevo Puzzles (`jigsaw`, Peques y Mayores, Aprender): dibujos de inicio o foto propia, de 9 a ~1000 piezas, partidas a medias guardadas en el navegador; la política de privacidad lo explica.
