@@ -4,7 +4,10 @@
 // script externo ni tocar la CSP (`img-src` ya permite https:).
 // Solo funciona si se define VITE_GOATCOUNTER_CODE (el subdominio de goatcounter.com).
 
-const CODE = (import.meta.env.VITE_GOATCOUNTER_CODE || '').trim().toLowerCase();
+// Acepta el código solo («miweb») o la dirección que enseña GoatCounter
+// («https://miweb.goatcounter.com/count»): en los dos casos sale «miweb».
+const RAW = (import.meta.env.VITE_GOATCOUNTER_CODE || '').trim().toLowerCase();
+const CODE = (RAW.match(/^(?:https?:\/\/)?([a-z0-9-]+)\.goatcounter\.com/) || [])[1] || RAW;
 const VALID_CODE = /^[a-z0-9][a-z0-9-]{0,62}$/.test(CODE);
 
 // Páginas que no se cuentan: el panel privado y la copia de Montimel.
