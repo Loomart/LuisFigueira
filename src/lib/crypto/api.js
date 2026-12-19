@@ -95,8 +95,18 @@ function chartTtl(days) {
  * `days` = '1' | '7' | '30' | '90' | '365' | 'max'. If the keyless API refuses
  * the full history it falls back to one year and sets `limited`.
  */
+function chartUrl(id, currency, days) {
+  return `${COINGECKO}/coins/${encodeURIComponent(id)}/market_chart?vs_currency=${currency}&days=${days}`;
+}
+
+/** True when fetchChart() would answer from the cache without a network call. */
+export function chartIsCached(id, currency, days) {
+  const hit = cache.get(chartUrl(id, currency, days));
+  return !!hit && Date.now() - hit.at < chartTtl(days);
+}
+
 export async function fetchChart(id, currency, days, { signal } = {}) {
-  const url = `${COINGECKO}/coins/${encodeURIComponent(id)}/market_chart?vs_currency=${currency}&days=${days}`;
+  const url = chartUrl(id, currency, days);
   try {
     const d = await getJson(url, { ttl: chartTtl(days), signal });
     return { prices: d.prices || [], caps: d.market_caps || [], volumes: d.total_volumes || [], limited: false };

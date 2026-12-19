@@ -424,6 +424,52 @@ export function levels(d, volDaily) {
   return { support, resistance, rewardRisk: reward != null && risk > 0 ? reward / risk : null };
 }
 
+/* ---------- Buying plans ---------- */
+
+/**
+ * Three ways of putting money in over the backtest window, with 1 unit per
+ * period (the page scales it):
+ * - lump: everything on the first day;
+ * - dca: the same amount every `every` days;
+ * - smart: like dca, but 1.5× when the score says buy and 0.5× when it says sell.
+ * Returns { invested, value, ret } for each.
+ */
+export function buyingPlans(d, scores, every) {
+  if (!scores?.length) return null;
+  const start = d.t.indexOf(scores[0].t);
+  if (start < 0) return null;
+  const n = d.close.length;
+  const last = d.close[n - 1];
+  let periods = 0;
+  const dca = { invested: 0, units: 0 };
+  const smart = { invested: 0, units: 0 };
+  for (let i = start, k = 0; i < n; i += every, k += every) {
+    periods++;
+    const p = d.close[i];
+    dca.invested += 1;
+    dca.units += 1 / p;
+    const s = scores[k]?.score ?? 0;
+    const amt = s >= ENTER ? 1.5 : s <= EXIT ? 0.5 : 1;
+    smart.invested += amt;
+    smart.units += amt / p;
+  }
+  const lump = { invested: periods, units: periods / d.close[start] };
+  const out = (x) => ({ invested: x.invested, value: x.units * last, ret: (x.units * last / x.invested - 1) * 100 });
+  return { every, periods, from: d.t[start], lump: out(lump), dca: out(dca), smart: out(smart) };
+}
+
+/** Light version for the radar: the score only, no backtest. */
+export function quickScore({ history, livePrice, relStrength = null, fearGreed = null }) {
+  const d = toDaily(history?.prices, history?.volumes);
+  if (d.close.length < 60) return null;
+  if (livePrice) d.close[d.close.length - 1] = livePrice;
+  const ind = indicators(d.close);
+  const i = d.close.length - 1;
+  const factors = factorsAt(d, ind, i, { relStrength, fearGreed });
+  const { score, agreement } = composite(factors);
+  return { score, verdict: verdictOf(score), agreement, groups: groupScores(factors), rsi: ind.rsi14[i] };
+}
+
 /* ---------- Everything together ---------- */
 
 /**
@@ -439,6 +485,7 @@ export function analyze({ history, livePrice, relStrength = null, fearGreed = nu
   const factors = factorsAt(d, ind, i, { relStrength, fearGreed });
   const { score, agreement } = composite(factors);
   const risk = riskStats(d);
+  const bt = backtest(d, ind);
   return {
     days: d.close.length,
     price: d.close[i],
@@ -459,6 +506,7 @@ export function analyze({ history, livePrice, relStrength = null, fearGreed = nu
     risk,
     levels: levels(d, risk.volDaily),
     scenarios: [scenarios(d.close[i], risk.volDaily, 7), scenarios(d.close[i], risk.volDaily, 30)],
-    backtest: backtest(d, ind),
+    backtest: bt,
+    plans: bt ? { weekly: buyingPlans(d, bt.scores, 7), monthly: buyingPlans(d, bt.scores, 30) } : null,
   };
 }

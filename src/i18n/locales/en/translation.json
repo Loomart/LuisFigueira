@@ -2342,7 +2342,8 @@
       "ath": "From ATH",
       "spark": "7 days",
       "trend": "Trend",
-      "prob": "24h odds"
+      "prob": "24h odds",
+      "signal": "Signal"
     },
     "trend": {
       "up": "Rising",
@@ -2548,7 +2549,39 @@
       "indicators": "Indicators",
       "sma50Short": "50-day avg",
       "sma200Short": "200-day avg",
-      "bands": "Bollinger Bands"
+      "bands": "Bollinger Bands",
+      "planTitle": "All at once or bit by bit?",
+      "planIntro": "What would have happened since {{from}} with three ways of investing the same amount per period.",
+      "planEvery": "How often",
+      "plan": {
+        "weekly": "Weekly",
+        "monthly": "Monthly",
+        "weeklyShort": "week",
+        "monthlyShort": "month",
+        "lump": "All on day one",
+        "dca": "Bit by bit",
+        "smart": "Bit by bit with the signal",
+        "lumpDesc": "All {{n}} payments together at the start",
+        "dcaDesc": "The same amount {{n}} times",
+        "smartDesc": "×1.5 on \"Buy\", ×0.5 on \"Sell\""
+      },
+      "planPer": "{{cur}} per {{every}}",
+      "planHow": "How",
+      "planInvested": "Invested",
+      "planValue": "Worth today",
+      "planReturn": "Return",
+      "planBest": "best",
+      "planNote": "With last year's prices, no fees. Investing bit by bit does not always win, but it lowers the risk of buying at the worst moment."
+    },
+    "radar": {
+      "title": "Buy/sell radar for the top 20",
+      "progress": "{{done}} of {{total}} analysed…",
+      "waiting": "{{done}} of {{total}} analysed; the data source asked for a pause, carrying on in a minute",
+      "complete": "{{total}} coins analysed",
+      "hint": "The same buy/sell score as the analysis, for every coin, from most to least attractive. Stablecoins are not scored. They load slowly (about 20 seconds each) so the free data source is not overloaded. Tap one to see its analysis.",
+      "note": "Ranking by signal is not a recommendation: check each coin's analysis and its track record before deciding.",
+      "stable": "Stablecoin: not scored",
+      "pending": "Waiting to be analysed"
     }
   },
   "privacy": {

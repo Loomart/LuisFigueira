@@ -2357,7 +2357,8 @@
       "ath": "Depuis record",
       "spark": "7 jours",
       "trend": "Tendance",
-      "prob": "Proba. 24 h"
+      "prob": "Proba. 24 h",
+      "signal": "Signal"
     },
     "trend": {
       "up": "En hausse",
@@ -2563,7 +2564,39 @@
       "indicators": "Indicateurs",
       "sma50Short": "Moy. 50 j",
       "sma200Short": "Moy. 200 j",
-      "bands": "Bandes de Bollinger"
+      "bands": "Bandes de Bollinger",
+      "planTitle": "Tout d’un coup ou petit à petit ?",
+      "planIntro": "Ce qui se serait passé depuis le {{from}} avec trois façons d’investir le même montant par période.",
+      "planEvery": "À quelle fréquence",
+      "plan": {
+        "weekly": "Chaque semaine",
+        "monthly": "Chaque mois",
+        "weeklyShort": "semaine",
+        "monthlyShort": "mois",
+        "lump": "Tout le premier jour",
+        "dca": "Petit à petit",
+        "smart": "Petit à petit avec le signal",
+        "lumpDesc": "Les {{n}} versements ensemble au début",
+        "dcaDesc": "Le même montant {{n}} fois",
+        "smartDesc": "×1,5 sur « Acheter », ×0,5 sur « Vendre »"
+      },
+      "planPer": "{{cur}} par {{every}}",
+      "planHow": "Comment",
+      "planInvested": "Investi",
+      "planValue": "Vaut aujourd’hui",
+      "planReturn": "Rendement",
+      "planBest": "meilleur",
+      "planNote": "Avec les prix de l’année écoulée, sans frais. Investir petit à petit ne gagne pas toujours, mais réduit le risque d’entrer au pire moment."
+    },
+    "radar": {
+      "title": "Radar achat/vente du top 20",
+      "progress": "{{done}} sur {{total}} analysées…",
+      "waiting": "{{done}} sur {{total}} analysées ; la source de données demande une pause, reprise dans une minute",
+      "complete": "{{total}} monnaies analysées",
+      "hint": "Le même score achat/vente que l’analyse, pour chaque monnaie, de la plus à la moins attractive. Les stablecoins ne sont pas notés. Elles se chargent doucement (environ 20 secondes chacune) pour ne pas saturer la source gratuite. Touchez-en une pour voir son analyse.",
+      "note": "Classer par signal n’est pas une recommandation : regardez l’analyse de chaque monnaie et son historique de réussite avant de décider.",
+      "stable": "Stablecoin : non noté",
+      "pending": "En attente d’analyse"
     }
   },
   "privacy": {

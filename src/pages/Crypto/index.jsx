@@ -4,6 +4,8 @@ import { useSearchParams } from 'react-router-dom';
 import { fetchChart, fetchFearGreed, fetchGlobal, fetchMarkets, RateLimitError } from '../../lib/crypto/api';
 import { analyze } from '../../lib/crypto/analysis';
 import Analysis from './Analysis';
+import Radar from './Radar';
+import useRadar from './useRadar';
 import PriceChart from './PriceChart';
 import NewsPanel from './NewsPanel';
 import CoinTable from './CoinTable';
@@ -139,6 +141,8 @@ export default function Crypto() {
     fetchFearGreed({ signal: ctrl.signal }).then((list) => setFearGreed(list.length ? list : null)).catch(() => {});
     return () => ctrl.abort();
   }, []);
+
+  const radar = useRadar(coins, currency, { firstId: selectedId, fearGreed: fearGreed?.[0]?.value ?? null });
 
   const analysis = useMemo(() => {
     if (!history.data || history.id !== coinId) return null;
@@ -387,8 +391,10 @@ export default function Crypto() {
         locale={locale}
       />
 
+      {coins.length > 0 && <Radar coins={coins} radar={radar} selectedId={coin?.id} onSelect={selectCoin} />}
+
       {coins.length > 0 ? (
-        <CoinTable coins={coins} currency={cur} locale={locale} selectedId={coin?.id} onSelect={selectCoin} />
+        <CoinTable coins={coins} currency={cur} locale={locale} selectedId={coin?.id} onSelect={selectCoin} radar={radar.scores} />
       ) : marketsState.status === 'loading' ? (
         <div className="cx-card cx-skeleton cx-table-skel" aria-busy="true" />
       ) : null}

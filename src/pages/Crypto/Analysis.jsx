@@ -117,6 +117,9 @@ export default function Analysis({ coin, analysis, status, onRetry, market, fear
   const { t } = useTranslation();
   const [amount, setAmount] = useState(1000);
   const [open, setOpen] = useState(null);
+  const [planEvery, setPlanEvery] = useState('weekly');
+  const [planAmount, setPlanAmount] = useState(100);
+  const planId = useId();
   const amountId = useId();
   const cur = currency;
 
@@ -357,6 +360,58 @@ export default function Analysis({ coin, analysis, status, onRetry, market, fear
             <p className="cx-small cx-muted">{t('crypto.analysis.btNote')}</p>
           </article>
         )}
+
+        {/* Buying plans */}
+        {a.plans?.[planEvery] && (() => {
+          const pl = a.plans[planEvery];
+          const unit = Number.isFinite(planAmount) && planAmount > 0 ? planAmount : 0;
+          const rows = ['lump', 'dca', 'smart'];
+          const best = rows.reduce((b, k) => (pl[k].ret > pl[b].ret ? k : b), rows[0]);
+          return (
+            <article className="cx-card cx-plans">
+              <h3>{t('crypto.analysis.planTitle')}</h3>
+              <p className="cx-small cx-muted">{t('crypto.analysis.planIntro', { from: dateFmt(pl.from) })}</p>
+              <div className="cx-controls">
+                <div className="cx-seg cx-seg-small" role="group" aria-label={t('crypto.analysis.planEvery')}>
+                  {['weekly', 'monthly'].map((k) => (
+                    <button key={k} type="button" aria-pressed={planEvery === k} onClick={() => setPlanEvery(k)}>{t(`crypto.analysis.plan.${k}`)}</button>
+                  ))}
+                </div>
+                <label className="cx-invest" htmlFor={planId}>
+                  <input id={planId} type="number" min="0" step="10" inputMode="decimal" className="cx-search cx-invest-input" value={Number.isFinite(planAmount) ? planAmount : ''} onChange={(e) => setPlanAmount(e.target.valueAsNumber)} />
+                  <span className="cx-muted">{t('crypto.analysis.planPer', { cur, every: t(`crypto.analysis.plan.${planEvery}Short`) })}</span>
+                </label>
+              </div>
+              <div className="cx-table-scroll cx-scen-scroll">
+                <table className="cx-table cx-scen">
+                  <thead>
+                    <tr>
+                      <th scope="col">{t('crypto.analysis.planHow')}</th>
+                      <th scope="col" className="cx-num">{t('crypto.analysis.planInvested')}</th>
+                      <th scope="col" className="cx-num">{t('crypto.analysis.planValue')}</th>
+                      <th scope="col" className="cx-num">{t('crypto.analysis.planReturn')}</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {rows.map((k) => (
+                      <tr key={k}>
+                        <th scope="row">
+                          {t(`crypto.analysis.plan.${k}`)}
+                          {k === best && <span className="cx-best"> ★ {t('crypto.analysis.planBest')}</span>}
+                          <small className="cx-plan-desc">{t(`crypto.analysis.plan.${k}Desc`, { n: pl.periods })}</small>
+                        </th>
+                        <td className="cx-num">{fmtPrice(pl[k].invested * unit, locale, cur)}</td>
+                        <td className="cx-num">{fmtPrice(pl[k].value * unit, locale, cur)}</td>
+                        <td className="cx-num"><span className={`cx-pct ${pl[k].ret >= 0 ? 'cx-up' : 'cx-down'}`}>{fmtPct(pl[k].ret, locale)}</span></td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p className="cx-small cx-muted">{t('crypto.analysis.planNote')}</p>
+            </article>
+          );
+        })()}
 
         {/* Market mood */}
         <article className="cx-card cx-mood">

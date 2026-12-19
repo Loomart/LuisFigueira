@@ -2359,7 +2359,8 @@
       "ath": "Desde máx.",
       "spark": "7 dias",
       "trend": "Tendência",
-      "prob": "Prob. 24 h"
+      "prob": "Prob. 24 h",
+      "signal": "Sinal"
     },
     "trend": {
       "up": "A subir",
@@ -2565,7 +2566,39 @@
       "indicators": "Indicadores",
       "sma50Short": "Média 50 d",
       "sma200Short": "Média 200 d",
-      "bands": "Bandas de Bollinger"
+      "bands": "Bandas de Bollinger",
+      "planTitle": "Tudo de uma vez ou aos poucos?",
+      "planIntro": "O que teria acontecido desde {{from}} com três formas de investir a mesma quantia por período.",
+      "planEvery": "Com que frequência",
+      "plan": {
+        "weekly": "Semanal",
+        "monthly": "Mensal",
+        "weeklyShort": "semana",
+        "monthlyShort": "mês",
+        "lump": "Tudo no primeiro dia",
+        "dca": "Aos poucos",
+        "smart": "Aos poucos com o sinal",
+        "lumpDesc": "As {{n}} entradas juntas no início",
+        "dcaDesc": "A mesma quantia {{n}} vezes",
+        "smartDesc": "×1,5 com «Comprar», ×0,5 com «Vender»"
+      },
+      "planPer": "{{cur}} por {{every}}",
+      "planHow": "Como",
+      "planInvested": "Investido",
+      "planValue": "Vale hoje",
+      "planReturn": "Rentabilidade",
+      "planBest": "melhor",
+      "planNote": "Com os preços do último ano, sem comissões. Investir aos poucos nem sempre ganha, mas reduz o risco de entrar no pior momento."
+    },
+    "radar": {
+      "title": "Radar de compra e venda do top 20",
+      "progress": "Analisadas {{done}} de {{total}}…",
+      "waiting": "{{done}} de {{total}} analisadas; a fonte de dados pediu uma pausa, continua dentro de um minuto",
+      "complete": "{{total}} moedas analisadas",
+      "hint": "A mesma pontuação de compra/venda da análise, para cada moeda, da mais à menos atrativa. As moedas estáveis não são pontuadas. Carregam aos poucos (cerca de 20 segundos cada) para não saturar a fonte gratuita. Toque numa para ver a análise.",
+      "note": "Ordenar pelo sinal não é uma recomendação: veja a análise de cada moeda e o seu histórico de acertos antes de decidir.",
+      "stable": "Moeda estável: não é pontuada",
+      "pending": "À espera de análise"
     }
   },
   "privacy": {

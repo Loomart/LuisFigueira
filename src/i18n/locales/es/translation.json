@@ -2363,7 +2363,8 @@
       "ath": "Desde máx.",
       "spark": "7 días",
       "trend": "Tendencia",
-      "prob": "Prob. 24 h"
+      "prob": "Prob. 24 h",
+      "signal": "Señal"
     },
     "trend": {
       "up": "Subiendo",
@@ -2569,7 +2570,39 @@
       "indicators": "Indicadores",
       "sma50Short": "Media 50 d",
       "sma200Short": "Media 200 d",
-      "bands": "Bandas de Bollinger"
+      "bands": "Bandas de Bollinger",
+      "planTitle": "¿Todo de golpe o poco a poco?",
+      "planIntro": "Qué habría pasado desde el {{from}} con tres formas de invertir la misma cantidad por periodo.",
+      "planEvery": "Cada cuánto",
+      "plan": {
+        "weekly": "Semanal",
+        "monthly": "Mensual",
+        "weeklyShort": "semana",
+        "monthlyShort": "mes",
+        "lump": "Todo el primer día",
+        "dca": "Poco a poco",
+        "smart": "Poco a poco con la señal",
+        "lumpDesc": "Las {{n}} aportaciones juntas al principio",
+        "dcaDesc": "La misma cantidad {{n}} veces",
+        "smartDesc": "×1,5 con «Comprar», ×0,5 con «Vender»"
+      },
+      "planPer": "{{cur}} por {{every}}",
+      "planHow": "Cómo",
+      "planInvested": "Invertido",
+      "planValue": "Vale hoy",
+      "planReturn": "Rentabilidad",
+      "planBest": "mejor",
+      "planNote": "Con los precios del último año, sin comisiones. Invertir poco a poco no siempre gana, pero reduce el riesgo de entrar en el peor momento."
+    },
+    "radar": {
+      "title": "Radar de compra y venta del top 20",
+      "progress": "Analizadas {{done}} de {{total}}…",
+      "waiting": "Analizadas {{done}} de {{total}}; la fuente de datos pide una pausa, se sigue en un minuto",
+      "complete": "{{total}} monedas analizadas",
+      "hint": "La misma puntuación de compra/venta del análisis, para cada moneda, de más a menos atractiva. Las monedas estables no se puntúan. Se cargan poco a poco (unos 20 segundos cada una) para no saturar la fuente gratuita. Toca una para ver su análisis.",
+      "note": "Ordenar por señal no es una recomendación: mira el análisis de cada moneda y su histórico de aciertos antes de decidir.",
+      "stable": "Moneda estable: no se puntúa",
+      "pending": "Pendiente de analizar"
     }
   },
   "privacy": {
