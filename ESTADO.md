@@ -157,3 +157,4 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 - 2026-12-19: botón de pantalla completa en la cabecera del modal de **todos** los juegos (`fullscreenButton` en `src/components/Modal`, texto `games.fullscreen`/`games.exitFullscreen`); antes solo las dos aventuras lo hacían, al primer toque en móvil. No sale donde el navegador no lo permite (iPhone).
 - 2026-12-19: aviso de una sola vez y guía «añadir a la pantalla de inicio» (manifiesto web, iconos, entrada en «Más»); política de privacidad y CV («Web App Manifest») actualizados.
 - 2026-12-19: estadísticas de visitas con GoatCounter (`VITE_GOATCOUNTER_CODE`, en `deploy.yml`); sección nueva en la política de privacidad y «GoatCounter» en el CV.
+- 2026-12-19: Laberintos: ninguna estrella detrás de la meta (niveles regenerados, mismos ids).

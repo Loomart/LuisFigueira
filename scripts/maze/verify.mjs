@@ -2,11 +2,11 @@
  * Comprueba los niveles de "Laberintos": 36 por forma, ids únicos con la letra de su forma (el progreso se
  * guarda por id), se construyen igual que al generarlos (mismo `score`), cada laberinto es perfecto (todas
  * las casillas conectadas y un solo camino entre dos casillas), los pasos solo unen vecinas, las estrellas
- * son las pedidas y están fuera de la salida y la meta, el tamaño nunca encoge y la dificultad **siempre
+ * son las pedidas, están fuera de la salida y la meta y no hay que cruzar la meta para llegar a ellas, el tamaño nunca encoge y la dificultad **siempre
  * sube** de un nivel al siguiente sin dar saltos de más del doble.
  * Uso: npm run verify:maze
  */
-import { buildMaze, distances } from '../../src/games/maze/model.js';
+import { buildMaze, distances, pathBetween } from '../../src/games/maze/model.js';
 import { LEVELS } from '../../src/games/maze/levels.js';
 import { SHAPE_SPECS, LEVELS_PER_SHAPE, itemsAt } from '../../src/games/maze/shapes.js';
 
@@ -39,6 +39,9 @@ SHAPE_SPECS.forEach((spec, si) => {
     if (maze.items.length !== lv.items || new Set(maze.items).size !== lv.items) fail(`${name}: wrong stars`);
     if (maze.items.some((i) => i === maze.start || i === maze.goal)) fail(`${name}: a star is on the start or the goal`);
     if (maze.start === maze.goal) fail(`${name}: start = goal`);
+    maze.items.forEach((s) => {
+      if (pathBetween(maze.links, maze.start, s).includes(maze.goal)) fail(`${name}: a star can only be reached through the goal`);
+    });
     if (maze.score !== lv.score) fail(`${name}: stored score ${lv.score}, real ${maze.score}`);
     if (prev) {
       if (area(lv) < area(prev)) fail(`${name}: smaller than the level before`);
