@@ -2,7 +2,7 @@
 
 Foto del estado actual de la web (rama `main`) para que los agentes no tengan que comprobarlo todo al empezar cada tarea. **Léelo antes de verificar nada**: si lo que necesitas está aquí, fíate de ello y no vuelvas a lanzar las comprobaciones.
 
-**Última actualización:** 2026-12-19, tras las estadísticas de visitas (GoatCounter, pendiente de activar con `VITE_GOATCOUNTER_CODE`), tras el aviso «añadir a la pantalla de inicio» (manifiesto web y guía por navegador), tras el botón de pantalla completa en todos los juegos, tras la exportación del CV (PDF, CSV, XML, Europass), el soporte de mando de consola en los juegos, la auditoría de datos sensibles (`docs/SEGURIDAD_DATOS_SENSIBLES.md`) y tras los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad), #52/#56 (voces de Azure), el de los niveles nuevos de Atasco, el del juego de Laberintos y el del juego «Cada cosa a su sitio» y el de las pistas desactivables, el de la pestaña Predictor del panel (#64, comprobada en producción contra Render) y el del análisis de compra/venta de Crypto, la página Genealogía y el botón de Montimel (bote de miel con abejas); y el arreglo de la voz en iOS (iPad) de «Cada cosa a su sitio».
+**Última actualización:** 2026-12-19, tras el tiempo por sección y por usuario (panel Visitas, requiere `supabase/page_time.sql`), tras las estadísticas de visitas (GoatCounter, pendiente de activar con `VITE_GOATCOUNTER_CODE`), tras el aviso «añadir a la pantalla de inicio» (manifiesto web y guía por navegador), tras el botón de pantalla completa en todos los juegos, tras la exportación del CV (PDF, CSV, XML, Europass), el soporte de mando de consola en los juegos, la auditoría de datos sensibles (`docs/SEGURIDAD_DATOS_SENSIBLES.md`) y tras los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad), #52/#56 (voces de Azure), el de los niveles nuevos de Atasco, el del juego de Laberintos y el del juego «Cada cosa a su sitio» y el de las pistas desactivables, el de la pestaña Predictor del panel (#64, comprobada en producción contra Render) y el del análisis de compra/venta de Crypto, la página Genealogía y el botón de Montimel (bote de miel con abejas); y el arreglo de la voz en iOS (iPad) de «Cada cosa a su sitio».
 
 ## Cómo mantenerlo
 
@@ -55,6 +55,10 @@ Botón flotante abajo a la izquierda en todas las páginas (`src/components/Mont
 ## Estadísticas de visitas
 
 `src/lib/analytics.js` + `src/components/AnalyticsTracker.jsx`: cuenta cada cambio de ruta con GoatCounter (sin cookies, sin script externo: envía una imagen de 1 píxel a `https://<código>.goatcounter.com/count`, sin cambios en la CSP). Se activa solo si el repo tiene la variable `VITE_GOATCOUNTER_CODE` (Settings → Variables → Actions) con el subdominio de la cuenta en goatcounter.com; sin ella no hace nada. No cuenta localhost, el panel privado, `/montimel-preview/` ni a quien envía «No rastrear». Política de privacidad y CV actualizados. **Estado: código listo; falta crear la cuenta y poner la variable.** Los datos se ven en `https://<código>.goatcounter.com`.
+
+## Tiempo por sección (panel → Visitas)
+
+`src/lib/activity.js` + `src/components/ActivityTracker.jsx`: mide los segundos que cada visita pasa en cada sección (about, portfolio, cv, certifications, contact, games, crypto, genealogy, privacy, other) con la pestaña visible, y el juego abierto en `/games` (`trackDetail`). Se envía cada 30 s, al cambiar de sección y al irse a la función `track_time()` de Supabase. Identificador de visita al azar solo en memoria (sin cookies); con sesión iniciada Supabase añade el id de la cuenta. No cuenta localhost, panel privado ni «No rastrear». La pestaña **Visitas** del panel (`?s=visits`, solo `system_settings`, `VisitsPanel.jsx`) lee `time_report()` (solo admin): visitas, tiempo total/medio, reparto por sección, juegos, entradas/rebote/salidas y tiempo por usuario con cuenta. **Requiere ejecutar `supabase/page_time.sql` una vez en Supabase** (si falta, la pestaña lo dice). Política de privacidad actualizada. Sin probar contra un Supabase real.
 
 ## Instalar como app
 
@@ -167,3 +171,4 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 - 2026-12-19: opción para desactivar la voz de ayuda, dentro y fuera de los juegos.
 - 2026-12-19: voz: una frase del navegador que no llegaba a empezar (iOS espera un toque) se quedaba en cola y hablaba con el siguiente toque aunque el juego estuviera cerrado; ahora se descarta al saltar el tope y al cerrar el juego (`src/lib/voice/player.js`).
 - 2026-12-19: GoatCounter: `VITE_GOATCOUNTER_CODE` también acepta la dirección completa (`https://<código>.goatcounter.com/count`), porque así se puso en el repo y no contaba nada.
+- 2026-12-19: tiempo por sección y por usuario con cuenta (`activity.js`, `supabase/page_time.sql`, pestaña Visitas del panel); privacidad actualizada en 4 idiomas.

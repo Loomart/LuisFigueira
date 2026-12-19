@@ -21,6 +21,7 @@ import Montimel from './components/Montimel';
 import InstallApp from './components/InstallApp';
 import RequireAccount from './components/Account/RequireAccount';
 import AnalyticsTracker from './components/AnalyticsTracker';
+import ActivityTracker from './components/ActivityTracker';
 
 function App() {
   const ProtectedRoute = ({ children }) => {
@@ -44,6 +45,7 @@ function App() {
   return (
     <Router>
       <AnalyticsTracker />
+      <ActivityTracker />
       <Header />
 
       <main style={{ paddingTop: '100px' }}>

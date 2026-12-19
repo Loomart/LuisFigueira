@@ -2282,7 +2282,8 @@
       "messages": "Messages",
       "users": "Utilisateurs",
       "games": "Jeux",
-      "predictor": "Prédicteur"
+      "predictor": "Prédicteur",
+      "visits": "Visites"
     },
     "predictor": {
       "title": "Prédicteur",
@@ -2383,6 +2384,47 @@
         "duration": "Durée",
         "ok": "Réussi",
         "failed": "Échoué"
+      }
+    },
+    "visits": {
+      "title": "Visites et temps par section",
+      "subtitle": "Combien de temps chaque visite passe dans chaque partie du site (onglet visible uniquement), avec ou sans compte.",
+      "period": "Période",
+      "days": "{{count}} jours",
+      "reload": "Actualiser",
+      "empty": "Pas encore de données sur cette période.",
+      "loadError": "Impossible de charger le rapport.",
+      "notInstalled": "Il faut encore exécuter supabase/page_time.sql dans Supabase (SQL Editor).",
+      "visits": "Visites",
+      "signedVisits": "Avec compte",
+      "totalTime": "Temps total",
+      "avgTime": "Temps moyen par visite",
+      "whereTitle": "Où passe le temps",
+      "whereHint": "Répartition du temps total par section.",
+      "gamesTitle": "Jeux",
+      "game": "Jeu",
+      "time": "Temps",
+      "entriesTitle": "Par où ils entrent et où ils partent",
+      "entriesHint": "« Rebond » : visites entrées par cette section, sans en voir d'autre, parties en moins de 15 secondes.",
+      "section": "Section",
+      "entries": "Entrées",
+      "bounced": "Rebond",
+      "exits": "Sorties",
+      "usersTitle": "Utilisateurs avec compte",
+      "usersHint": "Activité des comptes connectés (un adulte peut utiliser un compte pour plusieurs enfants).",
+      "noUsers": "Aucun compte actif sur cette période.",
+      "last": "Dernière fois",
+      "sections": {
+        "about": "À propos",
+        "portfolio": "Portfolio",
+        "cv": "CV",
+        "certifications": "Certifications",
+        "contact": "Contact",
+        "games": "Jeux",
+        "crypto": "Crypto",
+        "genealogy": "Généalogie",
+        "privacy": "Confidentialité",
+        "other": "Autres pages"
       }
     }
   },
@@ -2790,7 +2832,7 @@
   "privacy": {
     "title": "Politique de confidentialité",
     "updated": "Dernière mise à jour : 19 décembre 2026",
-    "intro": "Cette page explique quelles données personnelles luis-figueira.net collecte, pourquoi, et ce que tu peux faire. Le site est un portfolio personnel avec des jeux gratuits pour les enfants. Il n'a ni publicité ni pistage, seulement un compteur de visites sans cookies, et ne vend jamais de données.",
+    "intro": "Cette page explique quelles données personnelles luis-figueira.net collecte, pourquoi, et ce que tu peux faire. Le site est un portfolio personnel avec des jeux gratuits pour les enfants. Il n'a ni publicité ni pistage, seulement un compteur de visites et une mesure du temps par section, sans cookies, et ne vend jamais de données.",
     "contactText": "Des questions, ou envie de voir, corriger ou supprimer tes données ? Écris via le",
     "contactLink": "formulaire de contact",
     "sections": [
@@ -2838,6 +2880,12 @@
         "title": "Statistiques de visites",
         "paragraphs": [
           "Pour savoir combien de personnes visitent le site, nous utilisons GoatCounter, un compteur sans cookies ni identifiants. Pour chaque page vue, il reçoit la page visitée, le site d'origine, la taille d'écran, le navigateur et le pays approximatif ; il ne garde pas ton adresse IP complète, ne te suit pas d'un site à l'autre et ne compte pas le panneau privé. Si ton navigateur envoie « Ne pas suivre », rien n'est compté."
+        ]
+      },
+      {
+        "title": "Temps dans chaque section",
+        "paragraphs": [
+          "Pour savoir quelles parties du site sont utilisées, le site mesure les secondes que chaque visite passe dans chaque section (jeux, CV, crypto…), seulement quand l'onglet est visible, ainsi que le jeu ouvert. C'est stocké dans Supabase avec un identifiant aléatoire qui ne vit que dans la mémoire de l'onglet (ni cookies ni stockage) ; ton IP n'est pas stockée. Si tu es connecté, cette activité est liée à ton compte et seul l'administrateur la voit ; elle est supprimée avec le compte. Si ton navigateur envoie « Ne pas suivre », rien n'est mesuré."
         ]
       },
       {

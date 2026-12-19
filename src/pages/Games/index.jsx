@@ -1,4 +1,5 @@
 import { Suspense, useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
+import { trackDetail } from '../../lib/activity';
 import { useTranslation } from 'react-i18next';
 import Modal from '../../components/Modal';
 import VoiceToggle from '../../components/MusicControl/VoiceToggle';
@@ -126,6 +127,11 @@ const Games = () => {
   // Mando de consola (Xbox, PlayStation…): mientras hay un juego abierto, sus botones se convierten en teclas.
   const gameOpen = selectedId !== null && !timeUp;
   useEffect(() => (gameOpen ? startGamepadKeys() : undefined), [gameOpen]);
+  // Estadísticas de tiempo: qué juego está abierto (solo el id, ver src/lib/activity.js).
+  useEffect(() => {
+    trackDetail(gameOpen ? selectedId : '');
+    return () => trackDetail('');
+  }, [gameOpen, selectedId]);
   const openParentsFromTimeUp = useCallback(() => {
     setSelectedId(null);
     setParentsOpen(true);
