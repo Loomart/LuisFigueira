@@ -2796,7 +2796,8 @@
         "paragraphs": [
           "A grown-up must sign in to use the games and the Crypto and Genealogy pages. Inside the games, creating a player is optional: it only lets a child's scores be saved and shown in the rankings, and it must be done by a parent or guardian.",
           "When a grown-up signs in, we store their email address or the account ID of the service they choose (Google, Apple, Microsoft and others). That service may also share the name and profile picture of the grown-up's account; we never show or use them.",
-          "For the child we store only a nickname made from fixed words (an animal, a word and a number, with nothing typed by hand), the best score in each ranked game, and the date the grown-up gave consent. We do not collect the child's real name, age, photo, location or contact details."
+          "For the child we store only a nickname made from fixed words (an animal, a word and a number, with nothing typed by hand), the best score in each ranked game, and the date the grown-up gave consent. We do not collect the child's real name, age, photo, location or contact details.",
+          "Christmas raffle (1 December to 6 January): each player is given a single 5-digit ticket, stored with their player and deleted with it. It is free, requires no purchase, and is only visible from the player's own account. If you win, you write to us through the contact form and only then do we handle the details you send to deliver the gift."
         ]
       },
       {
@@ -2872,23 +2873,47 @@
     },
     "raffle": {
       "caught": "You caught it! 🎉",
-      "title": "The Big Christmas Giveaway is about to begin",
-      "text": "Few people spot it and even fewer manage to catch it. You did, so you're already one step ahead. Don't miss out on the giveaway.",
-      "clueTitle": "🔑 Today's clue",
-      "clues": [
-        "The details are revealed very soon. Those who come back find out first.",
-        "The gift never takes the same path. Catch it again for another clue.",
-        "This giveaway isn't for everyone: it's for those who pay attention.",
-        "Every day the gift brings a new clue. Tomorrow, another one.",
-        "The prize fits in a box like this one… and shines just as bright.",
-        "Sign up and you'll be among the first to know how to take part.",
-        "The big reveal is close. Will you be here?"
-      ],
-      "cta": "I want to take part!",
-      "later": "I'll be back tomorrow for another clue",
+      "title": "Christmas raffle, tied to the Spanish Sorteo del Niño",
+      "text": "It's free. Every registered player gets a 5-digit ticket. To win, its last 3 digits must match the first prize of the Sorteo del Niño (6 January) and you must also solve the riddle: there's a new clue every day, and they get clearer.",
+      "ticketTitle": "🎟️ Your ticket",
+      "loading": "Getting your ticket ready…",
+      "signIn": "To get a ticket, a grown-up needs to sign in and create a player. It's free and only takes a moment.",
+      "unavailable": "I can't give you a ticket right now. Please try again later.",
+      "closed": "The draw has already been played and there are no new tickets. Thanks for stopping by!",
+      "waiting": "Keep this number: the draw is on 6 January. Come back that day to see if it won.",
+      "drawToday": "The draw is today! The result will show up here as soon as it's known.",
+      "won": "The last 3 digits of your ticket match! To get the gift, write to us through the contact form with your number, your answer to the riddle and your details.",
+      "lost": "The first prize was {{number}} and it didn't match this time. Thanks for playing!",
+      "ctaTicket": "Get my ticket",
+      "ctaClaim": "Write my answer",
+      "later": "OK, thanks",
       "close": "Close",
-      "footnote": "✨ Come back every day: the magic gift brings a new clue.",
-      "contactPrefill": "Hi! I caught the magic gift and I'd like to take part in the Christmas Giveaway. Please let me know when it starts."
+      "footnote": "No purchase and no cost. Children take part with a grown-up. One ticket per player.",
+      "contactPrefill": "Hi! I have a question about the Christmas raffle.",
+      "contactPrefillWinner": "Hi! My Christmas raffle ticket is {{ticket}} and its last 3 digits match the first prize of the Sorteo del Niño. My answer to the riddle is: ",
+      "clueTitle": "🔑 Today's clue",
+      "earlierClues": "Clues from earlier days",
+      "clues": [
+        "You can feel it, but you can't touch it or wrap it in gift paper.",
+        "It isn't one thing: it's three things that go together.",
+        "The more you share them, the more you have left.",
+        "There's a lottery today, but these three things can't be bought with money.",
+        "You can give them away without spending a single euro.",
+        "On Christmas Eve people wish for them more than ever.",
+        "One of them is what you feel when you hug someone you love.",
+        "Another arrives when a fight is over and everyone forgives each other.",
+        "The third one can be heard: it's a laugh that spreads.",
+        "The first is what you feel for your family and friends.",
+        "The second is the opposite of war.",
+        "The third is what you feel when you're very happy.",
+        "Tonight people toast to them with the twelve grapes, along with health.",
+        "A new year begins: ask for them for yourself and for everyone.",
+        "They fit in a sentence of three words joined by an \"and\".",
+        "The first starts with L and has four letters.",
+        "The second starts with P and has five letters.",
+        "The third starts with J and has three letters.",
+        "Today is Three Kings' Day: the best gifts are these three things. Do you know what they are?"
+      ]
     }
   },
   "montimel": {

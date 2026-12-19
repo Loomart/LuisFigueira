@@ -112,7 +112,7 @@ Las pistas que salen tras fallar están **desactivadas por defecto** y se encien
 
 ## Temporada
 
-- **Navidad** (del 1 de diciembre al 6 de enero, `src/config/christmas.js`): pino de Navidad decorativo abajo a la derecha (estrella, adornos, luces, regalos y confeti; pequeño y semitransparente en móvil; no en el panel), nieve ligera con el botón ❄️ para apagarla (no apaga el pino) y un regalo mágico que cruza la pantalla (no en `/games` ni en el panel) y abre el cartel del sorteo, que lleva a `/contacto?tema=sorteo`. Fuera de esas fechas no se monta nada.
+- **Navidad** (del 1 de diciembre al 6 de enero, `src/config/christmas.js`): pino de Navidad decorativo abajo a la derecha (estrella, adornos, luces, regalos y confeti; pequeño y semitransparente en móvil; no en el panel), nieve ligera con el botón ❄️ para apagarla (no apaga el pino) y un regalo mágico que cruza la pantalla (no en `/games` ni en el panel) y abre el cartel del sorteo. **Sorteo del Niño**: cada jugador registrado recibe un boleto gratis de 5 cifras (`my_raffle()` en `supabase/raffle.sql`); gana si sus 3 últimas cifras coinciden con las del primer premio del Sorteo del Niño (6 de enero). Además hay que acertar una adivinanza (19 pistas, una al día del 19 dic al 6 ene, cada vez más claras; la respuesta no está en el código, Luis la comprueba a mano). El ganador escribe por el formulario de contacto con su número y su respuesta (`/contacto?tema=sorteo&boleto=…`) y Luis le envía el regalo. Fuera de esas fechas no se monta nada.
 
 ## Voces
 
@@ -129,6 +129,8 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 - Laberintos en el ranking: hay que volver a ejecutar `supabase/players.sql` en Supabase para que `score_limit()` acepte `maze`; hasta entonces sus puntuaciones se rechazan (el juego funciona igual).
 - Laberintos: sus 19 frases nuevas por idioma suenan con `speechSynthesis` hasta que se graben con `npm run voice:missing`.
 
+- Sorteo de Navidad: `supabase/raffle.sql` ya ejecutado en Supabase (2026-12-19). El 6 de enero hay que poner el primer premio con `update public.raffle_settings set winning_number = '12345' where id;` (ver el final del SQL).
+
 ## Problemas conocidos
 
 - `.github/copilot-instructions.md` y `.github/copilot-ingredients.md` están desfasados (hablan de `server.js` y `api/`, que ya no existen). La referencia buena es `CLAUDE.md`.
@@ -137,6 +139,8 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 
 - 2026-12-18: se crea este fichero (estado tras el PR #53).
 - 2026-12-18: PR #51 fusionado (inicio de sesión: explica el límite de correos y deja usar un código ya recibido).
+- 2026-12-19: sorteo de Navidad real (boleto por jugador, Sorteo del Niño, 3 últimas cifras; sustituye a las pistas diarias).
+- 2026-12-19: el sorteo vuelve a tener pistas diarias progresivas (adivinanza) además del boleto.
 - 2026-12-18: PR #55 fusionado (Navidad: nieve y regalo del sorteo).
 - 2026-12-18: PR #58 (pino de Navidad de fondo con adornos, luces y regalos).
 - 2026-12-18: PR #52 fusionado (motor Azure Speech) y voces de es y pt fijadas en Azure (Irene, Arnau, Fernanda, Duarte).
