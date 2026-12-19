@@ -113,6 +113,7 @@ const hasSystemVoice = () => typeof window !== 'undefined' && 'speechSynthesis' 
 let audio = null; // un solo <audio>, reutilizado (iOS solo deja sonar al que se "desbloqueó" con un toque)
 let current = null; // frase en curso
 let seq = 0;
+let systemOwner; // dueño de la última frase dicha por la voz del navegador (puede seguir en cola)
 
 const getAudio = () => {
   if (!audio && typeof Audio !== 'undefined') {
@@ -169,6 +170,7 @@ const stopAudio = () => {
 const finish = (job) => {
   if (job.done) return;
   job.done = true;
+  clearTimeout(job.watchdog);
   if (current === job) {
     current = null;
     releaseGameAudio(HOLD_KEY);
@@ -195,13 +197,21 @@ const speakSystem = (job) => {
     if (voice) { u.voice = voice; u.lang = voice.lang; }
     u.rate = 0.85;
     const done = () => { clearTimeout(job.watchdog); finish(job); };
+    // Si el tope salta antes de que el navegador hable (iOS espera un toque), la frase no puede quedarse
+    // en cola: hablaría más tarde, con el siguiente toque y aunque el juego ya esté cerrado.
+    const giveUp = () => {
+      if (job.done) return;
+      try { synth.cancel(); } catch { /* noop */ }
+      done();
+    };
     u.onend = done;
     u.onerror = done;
     u.onstart = () => {
       clearTimeout(job.watchdog);
-      job.watchdog = setTimeout(done, systemMaxMs(job.line.text));
+      job.watchdog = setTimeout(giveUp, systemMaxMs(job.line.text));
     };
-    job.watchdog = setTimeout(done, SYSTEM_START_MS);
+    job.watchdog = setTimeout(giveUp, SYSTEM_START_MS);
+    systemOwner = job.owner;
     synth.speak(u);
   } catch {
     finish(job);
@@ -239,6 +249,12 @@ const playClips = (job, idx, keys) => {
 
 /** Corta lo que esté sonando (sin llamar a su onEnd). Con `owner`, solo si es suyo. */
 export const cancelVoice = (owner) => {
+  if (!current && owner !== undefined && owner === systemOwner) {
+    // Nada "en curso", pero una frase del navegador podría seguir en cola: se descarta.
+    try { window.speechSynthesis?.cancel(); } catch { /* noop */ }
+    systemOwner = undefined;
+    return;
+  }
   if (!current || (owner !== undefined && current.owner !== owner)) return;
   const job = current;
   job.replaced = true;
