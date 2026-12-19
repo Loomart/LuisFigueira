@@ -2,7 +2,7 @@
 
 Foto del estado actual de la web (rama `main`) para que los agentes no tengan que comprobarlo todo al empezar cada tarea. **Léelo antes de verificar nada**: si lo que necesitas está aquí, fíate de ello y no vuelvas a lanzar las comprobaciones.
 
-**Última actualización:** 2026-12-19, tras los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad), #52/#56 (voces de Azure), el de los niveles nuevos de Atasco, el del juego de Laberintos y el del juego «Cada cosa a su sitio» y el de las pistas desactivables, y el de la pestaña Predictor del panel.
+**Última actualización:** 2026-12-19, tras los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad), #52/#56 (voces de Azure), el de los niveles nuevos de Atasco, el del juego de Laberintos y el del juego «Cada cosa a su sitio» y el de las pistas desactivables, y el de la pestaña Predictor del panel (#64, comprobada en producción contra Render).
 
 ## Cómo mantenerlo
 
@@ -101,7 +101,6 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 
 ## Problemas conocidos
 
-- Pestaña Predictor: probada contra un back local; falta confirmarla en producción contra la API de Render (necesita el PR #5 de `predictator-back` fusionado, que añade `/admin/overview` y `/admin/performance`).
 - `.github/copilot-instructions.md` y `.github/copilot-ingredients.md` están desfasados (hablan de `server.js` y `api/`, que ya no existen). La referencia buena es `CLAUDE.md`.
 
 ## Registro de cambios
@@ -116,3 +115,4 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 - 2026-12-18: juego nuevo «Cada cosa a su sitio» (`connectPaths`, Peques, Descubrir): 19 parejas, caminos que se curvan más en cada ronda; frases en el inventario, audios pendientes.
 - 2026-12-18: pistas tras fallar apagadas por defecto y activables por juego en el panel (`positions`, `clock`, `maze`); casillas sí/no en el panel.
 - 2026-12-19: pestaña Predictor en el panel de admin (estado, aciertos de las señales, posiciones, órdenes simuladas y controles) contra la API de `predictator-back`; origen nuevo en la CSP y variable `VITE_PREDICTOR_API_URL`.
+- 2026-12-19: pestaña Predictor comprobada en producción contra la API de Render (tras fusionar `predictator-back` #5 y ajustar `SUPABASE_URL`/`SUPABASE_ANON_KEY` en Render).
