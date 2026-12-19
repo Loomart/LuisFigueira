@@ -2,7 +2,7 @@
 
 Foto del estado actual de la web (rama `main`) para que los agentes no tengan que comprobarlo todo al empezar cada tarea. **Léelo antes de verificar nada**: si lo que necesitas está aquí, fíate de ello y no vuelvas a lanzar las comprobaciones.
 
-**Última actualización:** 2026-12-19, tras el soporte de mando de consola en los juegos, la auditoría de datos sensibles (`docs/SEGURIDAD_DATOS_SENSIBLES.md`) y tras los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad), #52/#56 (voces de Azure), el de los niveles nuevos de Atasco, el del juego de Laberintos y el del juego «Cada cosa a su sitio» y el de las pistas desactivables, el de la pestaña Predictor del panel (#64, comprobada en producción contra Render) y el del análisis de compra/venta de Crypto, la página Genealogía y el botón de Montimel (bote de miel con abejas).
+**Última actualización:** 2026-12-19, tras el soporte de mando de consola en los juegos, la auditoría de datos sensibles (`docs/SEGURIDAD_DATOS_SENSIBLES.md`) y tras los PRs #51 (inicio de sesión), #55 (Navidad), #58 (pino de Navidad), #52/#56 (voces de Azure), el de los niveles nuevos de Atasco, el del juego de Laberintos y el del juego «Cada cosa a su sitio» y el de las pistas desactivables, el de la pestaña Predictor del panel (#64, comprobada en producción contra Render) y el del análisis de compra/venta de Crypto, la página Genealogía y el botón de Montimel (bote de miel con abejas); y el arreglo de la voz en iOS (iPad) de «Cada cosa a su sitio».
 
 ## Cómo mantenerlo
 
@@ -143,3 +143,4 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 - 2026-12-19: página nueva Genealogía (`/genealogia`, requiere cuenta): buscador de personas y antepasados en WikiTree a través del servicio `genealogia-api`; origen nuevo en la CSP y variable `VITE_GENEALOGY_API_URL`; política de privacidad actualizada.
 - 2026-12-19: Genealogía comprobada en producción contra el servicio de Render (variables de CORS y Supabase puestas en Render).
 - 2026-12-19: botón de Montimel (bote de miel con abejas) en todas las páginas: abre el sitio de la cooperativa (`https://montimel.vercel.app/`) en un modal, con botón para abrirlo en página nueva; `VITE_MONTIMEL_URL` o copia estática en `public/montimel-preview/` (script `scripts/montimel/build-preview.mjs`), `noindex` y fuera de `robots.txt`; `frame-src` y cabeceras propias en `vercel.json`.
+- 2026-12-19: voz del navegador en iOS: se desbloquea con el primer toque real (touchend/click) y cada frase tiene un tope, para que una frase que Safari no dice ni termina no deje mudo el juego ni bloquee «Cada cosa a su sitio».

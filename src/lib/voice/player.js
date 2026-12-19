@@ -122,22 +122,40 @@ const getAudio = () => {
   return audio;
 };
 
-// iOS/Safari: el primer toque en la página desbloquea el <audio> para poder hablar después sin toque.
+// iOS/Safari: el primer toque en la página desbloquea el <audio> y la voz del navegador para poder
+// hablar después sin toque (al arrastrar, al empezar una ronda...). En pantallas táctiles solo
+// cuentan como toque touchend / pointerup / click, no pointerdown, así que se escuchan todos.
 const SILENCE = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
+const UNLOCK_EVENTS = ['pointerdown', 'pointerup', 'touchend', 'click', 'keydown'];
 if (typeof document !== 'undefined') {
-  const unlock = () => {
-    document.removeEventListener('pointerdown', unlock, true);
-    document.removeEventListener('keydown', unlock, true);
-    const el = getAudio();
-    if (!el || current) return;
-    try {
-      el.src = SILENCE;
-      const p = el.play();
-      p?.then(() => { if (!current) el.pause(); }).catch(() => {});
-    } catch { /* noop */ }
+  let audioUnlocked = false;
+  let speechUnlocked = false;
+  const unlock = (e) => {
+    const gesture = e.type !== 'pointerdown' || e.pointerType === 'mouse';
+    if (!audioUnlocked) {
+      const el = getAudio();
+      if (el && !current) {
+        try {
+          el.src = SILENCE;
+          const p = el.play();
+          p?.then(() => { audioUnlocked = true; if (!current) el.pause(); }).catch(() => {});
+        } catch { /* noop */ }
+      }
+    }
+    // Una frase vacía y muda dentro de un toque de verdad desbloquea speechSynthesis en iOS.
+    if (!speechUnlocked && gesture && hasSystemVoice() && !current) {
+      try {
+        const u = new SpeechSynthesisUtterance(' ');
+        u.volume = 0;
+        window.speechSynthesis.speak(u);
+        speechUnlocked = true;
+      } catch { /* noop */ }
+    }
+    if ((audioUnlocked || !getAudio()) && (speechUnlocked || !hasSystemVoice())) {
+      UNLOCK_EVENTS.forEach((type) => document.removeEventListener(type, unlock, true));
+    }
   };
-  document.addEventListener('pointerdown', unlock, true);
-  document.addEventListener('keydown', unlock, true);
+  UNLOCK_EVENTS.forEach((type) => document.addEventListener(type, unlock, true));
 }
 
 const stopAudio = () => {
@@ -158,11 +176,17 @@ const finish = (job) => {
   if (!job.replaced) job.onEnd?.();
 };
 
+// iOS (Safari) a veces no empieza una frase pedida sin toque, o no avisa al terminar: sin un tope,
+// la frase se quedaría "sonando" para siempre y bloquearía las siguientes y el juego que espera su final.
+const SYSTEM_START_MS = 2500;
+const systemMaxMs = (text) => 3000 + text.length * 110;
+
 const speakSystem = (job) => {
   if (!hasSystemVoice()) { finish(job); return; }
   try {
     const synth = window.speechSynthesis;
-    synth.cancel();
+    // Safari puede tragarse un speak() justo después de cancel(): solo se cancela si hay algo.
+    if (synth.speaking || synth.pending) synth.cancel();
     const lang = SPEECH_LANG[job.lang] || 'en-US';
     const u = new SpeechSynthesisUtterance(job.line.text);
     job.utterance = u; // referencia fuerte: Chrome puede recoger el objeto y perder onend
@@ -170,8 +194,14 @@ const speakSystem = (job) => {
     const voice = pickVoice(systemVoices.length ? systemVoices : synth.getVoices(), lang);
     if (voice) { u.voice = voice; u.lang = voice.lang; }
     u.rate = 0.85;
-    u.onend = () => finish(job);
-    u.onerror = () => finish(job);
+    const done = () => { clearTimeout(job.watchdog); finish(job); };
+    u.onend = done;
+    u.onerror = done;
+    u.onstart = () => {
+      clearTimeout(job.watchdog);
+      job.watchdog = setTimeout(done, systemMaxMs(job.line.text));
+    };
+    job.watchdog = setTimeout(done, SYSTEM_START_MS);
     synth.speak(u);
   } catch {
     finish(job);
