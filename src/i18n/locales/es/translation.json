@@ -2227,6 +2227,13 @@
     "menu": "Menú",
     "more": "Más"
   },
+  "share": {
+    "button": "Compartir esta web",
+    "title": "Luis Figueira",
+    "text": "Echa un vistazo a esta web",
+    "copied": "Enlace copiado",
+    "failed": "No se pudo copiar el enlace"
+  },
   "notFound": {
     "title": "Página no encontrada",
     "text": "La página que buscas no existe o ha sido movida.",

@@ -2223,6 +2223,13 @@
     "menu": "Menu",
     "more": "Mais"
   },
+  "share": {
+    "button": "Partilhar este site",
+    "title": "Luis Figueira",
+    "text": "Vê este site",
+    "copied": "Ligação copiada",
+    "failed": "Não foi possível copiar a ligação"
+  },
   "notFound": {
     "title": "Página não encontrada",
     "text": "A página que procura não existe ou foi movida.",

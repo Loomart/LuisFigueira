@@ -182,3 +182,4 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 - 2026-12-19: juego nuevo «Animales gemelos» (`twinAnimals`, Peques, Descubrir): 2-4 niños en la misma pantalla, baraja de plano proyectivo de orden 5, 5 modos y duelo de desempate; `verify:twin-animals` en CI; frases en el inventario, audios pendientes.
 - 2026-12-19: «Animales gemelos»: la carta boca abajo salía con una pata gigante que tapaba las demás cartas; sin pausa ⏳ tras fallar (por defecto 0, ajustable); un toque repetido al acertar no cuenta como fallo; arrastrar el dedo ya no mueve la página.
 - 2026-12-19: juego nuevo «Tablas de multiplicar» (`timesTables`, Peques): elegir tablas (1-5, 1-10 o sueltas), bolitas, ver/elegir/escribir y medallas por tabla.
+- 2026-12-19: botón 🔗 «Compartir esta web» en la cabecera (entrada del menú en móviles): abre la hoja de compartir del sistema o copia el enlace (`src/components/ShareButton/`, textos `share.*`).

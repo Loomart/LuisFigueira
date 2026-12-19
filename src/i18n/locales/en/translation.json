@@ -2206,6 +2206,13 @@
     "menu": "Menu",
     "more": "More"
   },
+  "share": {
+    "button": "Share this site",
+    "title": "Luis Figueira",
+    "text": "Have a look at this website",
+    "copied": "Link copied",
+    "failed": "Could not copy the link"
+  },
   "notFound": {
     "title": "Page not found",
     "text": "The page you're looking for doesn't exist or has been moved.",
