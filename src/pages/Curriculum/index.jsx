@@ -3,11 +3,12 @@ import { useTranslation } from 'react-i18next';
 import './Curriculum.css';
 import useReveal from '../../hooks/useReveal';
 import useDocumentTitle from '../../hooks/useDocumentTitle';
+import { readCv, buildCsv, buildXml, buildEuropassXml, downloadFile } from '../../lib/cvExport';
 
 const asArray = (v) => (Array.isArray(v) ? v : []);
 
 const Curriculum = () => {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   useDocumentTitle(t('cv.title'));
   const rootRef = useReveal();
 
@@ -16,11 +17,27 @@ const Curriculum = () => {
   const languages = asArray(t('cv.languages', { returnObjects: true }));
   const skills = t('cv.skills', { returnObjects: true });
 
+  const lang = (i18n.resolvedLanguage || i18n.language || 'en').slice(0, 2);
+  const exportCsv = () => downloadFile(`cv-${lang}.csv`, buildCsv(readCv(t)), 'text/csv');
+  const exportXml = () => downloadFile(`cv-${lang}.xml`, buildXml(readCv(t), lang), 'application/xml');
+  const exportEuropass = () => downloadFile(
+    `cv-europass-${lang}.xml`,
+    buildEuropassXml(readCv(t), lang),
+    'application/xml',
+  );
+
   return (
     <div className="cv" ref={rootRef}>
       <div className="cv-hero">
         <h1>{t('cv.title')}</h1>
         <p className="cv-profile">{t('cv.profile')}</p>
+        <div className="cv-actions" role="group" aria-label={t('cv.export.title')}>
+          <button type="button" className="cv-export" onClick={() => window.print()}>{t('cv.export.pdf')}</button>
+          <button type="button" className="cv-export" onClick={exportCsv}>{t('cv.export.csv')}</button>
+          <button type="button" className="cv-export" onClick={exportXml}>{t('cv.export.xml')}</button>
+          <button type="button" className="cv-export" onClick={exportEuropass}>{t('cv.export.europass')}</button>
+        </div>
+        <p className="cv-export-hint">{t('cv.export.hint')}</p>
       </div>
 
       <div className="cv-layout">

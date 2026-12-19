@@ -156,19 +156,24 @@
     "languages": [
       {
         "language": "Português",
-        "level": "Nativo"
+        "level": "Nativo",
+        "code": "pt",
+        "native": true
       },
       {
         "language": "Espanhol",
-        "level": "C1"
+        "level": "C1",
+        "code": "es"
       },
       {
         "language": "Inglês",
-        "level": "C1"
+        "level": "C1",
+        "code": "en"
       },
       {
         "language": "Francês",
-        "level": "B1"
+        "level": "B1",
+        "code": "fr"
       }
     ],
     "skillsTitle": "Competências Técnicas",
@@ -177,12 +182,14 @@
       "frameworks": "Frameworks",
       "tools": "Ferramentas",
       "os": "Sistemas Operativos",
-      "other": "Outros"
+      "other": "Outros",
+      "thisSite": "Este site (luisfigueira.pt)"
     },
     "skills": {
       "languages": [
         "Java",
         "PHP",
+        "Python",
         "SQL",
         "MySQL",
         "VB.NET (básico)",
@@ -226,7 +233,35 @@
         "Microserviços",
         "Testes unitários",
         "Integração contínua"
+      ],
+      "thisSite": [
+        "React 19",
+        "Vite",
+        "React Router",
+        "i18next",
+        "Phaser",
+        "Supabase (Auth, PostgreSQL, RLS)",
+        "OAuth / PKCE",
+        "Web Audio API",
+        "Canvas & SVG",
+        "IndexedDB",
+        "Kokoro TTS",
+        "GitHub Actions",
+        "GitHub Pages",
+        "Vercel",
+        "Next.js",
+        "Spring Boot + Render (genealogia-api)",
+        "ESLint",
+        "Claude Code (assistente de IA)"
       ]
+    },
+    "export": {
+      "title": "Exportar CV",
+      "pdf": "Descarregar PDF",
+      "csv": "Descarregar CSV",
+      "europass": "Europass (XML)",
+      "hint": "O PDF usa a caixa de impressão do navegador: escolhe «Guardar como PDF». O XML segue o esquema de importação do Europass (v3.3); no Europass, ao criar o perfil ou um CV, escolhe «Importar» e carrega este ficheiro.",
+      "xml": "Descarregar XML"
     }
   },
   "certifications": {

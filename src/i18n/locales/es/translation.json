@@ -156,19 +156,24 @@
     "languages": [
       {
         "language": "Portugués",
-        "level": "Nativo"
+        "level": "Nativo",
+        "code": "pt",
+        "native": true
       },
       {
         "language": "Español",
-        "level": "C1"
+        "level": "C1",
+        "code": "es"
       },
       {
         "language": "Inglés",
-        "level": "C1"
+        "level": "C1",
+        "code": "en"
       },
       {
         "language": "Francés",
-        "level": "B1"
+        "level": "B1",
+        "code": "fr"
       }
     ],
     "skillsTitle": "Habilidades Técnicas",
@@ -177,12 +182,14 @@
       "frameworks": "Frameworks",
       "tools": "Herramientas",
       "os": "Sistemas Operativos",
-      "other": "Otros"
+      "other": "Otros",
+      "thisSite": "Este sitio web (luisfigueira.pt)"
     },
     "skills": {
       "languages": [
         "Java",
         "PHP",
+        "Python",
         "SQL",
         "MySQL",
         "VB.NET (básico)",
@@ -226,7 +233,35 @@
         "Microservicios",
         "Tests unitarios",
         "Integración continua"
+      ],
+      "thisSite": [
+        "React 19",
+        "Vite",
+        "React Router",
+        "i18next",
+        "Phaser",
+        "Supabase (Auth, PostgreSQL, RLS)",
+        "OAuth / PKCE",
+        "Web Audio API",
+        "Canvas y SVG",
+        "IndexedDB",
+        "Kokoro TTS",
+        "GitHub Actions",
+        "GitHub Pages",
+        "Vercel",
+        "Next.js",
+        "Spring Boot + Render (genealogia-api)",
+        "ESLint",
+        "Claude Code (asistente de IA)"
       ]
+    },
+    "export": {
+      "title": "Exportar CV",
+      "pdf": "Descargar PDF",
+      "csv": "Descargar CSV",
+      "europass": "Europass (XML)",
+      "hint": "El PDF usa el cuadro de impresión del navegador: elige «Guardar como PDF». El XML sigue el esquema de importación de Europass (v3.3); en Europass, al crear tu perfil o un CV, elige «Importar» y sube este fichero.",
+      "xml": "Descargar XML"
     }
   },
   "certifications": {
