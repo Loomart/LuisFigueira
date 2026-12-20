@@ -9,6 +9,7 @@
 import * as THREE from 'three';
 import { SUIT_SYMBOL, isRed, rankLabel } from '../cards.js';
 import { CHIP_VALUES, CHIP_COLORS } from '../../../pages/Games/casino/chips.js';
+import { createCroupier } from './croupierModel.js';
 
 // ---------- Medidas (metros, más o menos; las cartas son un 40 % más grandes que las de verdad)
 const CARD_W = 0.1;
@@ -19,11 +20,8 @@ const SHOE = new THREE.Vector3(0.34, 0.055, -0.27);
 const DISCARD = new THREE.Vector3(-0.34, 0.03, -0.28);
 const RACK_Z = -0.37;
 const DEALER_Z = -0.17;
-const PLAYER_Z = 0.1;
-const BET_Z = 0.23;
-const UPPER = 0.34;
-const FORE = 0.32;
-const REACH = (UPPER + FORE) * 0.97;
+const PLAYER_Z = 0.08;
+const BET_Z = 0.18;
 
 const ease = (t) => (t < 0.5 ? 2 * t * t : 1 - (-2 * t + 2) ** 2 / 2);
 const lerp = (a, b, t) => a + (b - a) * t;
@@ -206,120 +204,6 @@ export const chipBreakdown = (amount) => {
   return out;
 };
 
-// ---------- El croupier
-const buildCroupier = (mat) => {
-  const root = new THREE.Group(); // cintura: se inclina hacia la mesa
-  root.position.set(0, -0.12, -0.62);
-  const torso = new THREE.Group();
-  root.add(torso);
-
-  const add = (parent, geo, material, x, y, z, opts = {}) => {
-    const m = new THREE.Mesh(geo, material);
-    m.position.set(x, y, z);
-    if (opts.rot) m.rotation.set(...opts.rot);
-    if (opts.scale) m.scale.set(...opts.scale);
-    m.castShadow = opts.shadow !== false;
-    parent.add(m);
-    return m;
-  };
-
-  // Camisa blanca y chaleco negro con solapas que dejan ver la pechera.
-  add(torso, new THREE.CapsuleGeometry(0.17, 0.3, 6, 16), mat.vest, 0, 0.27, 0, { scale: [1.18, 1, 0.72] });
-  add(torso, new THREE.BoxGeometry(0.11, 0.3, 0.02), mat.shirt, 0, 0.33, 0.118, { rot: [-0.12, 0, 0] });
-  for (const s of [-1, 1]) {
-    add(torso, new THREE.BoxGeometry(0.012, 0.012, 0.012), mat.gold, 0, 0.26 + s * 0.05, 0.13, { shadow: false });
-    add(torso, new THREE.SphereGeometry(0.058, 12, 10), mat.shirt, s * 0.2, 0.43, 0, { scale: [1, 0.85, 1] });
-  }
-  add(torso, new THREE.BoxGeometry(0.035, 0.012, 0.012), mat.gold, -0.12, 0.38, 0.115, { shadow: false }); // placa con el nombre
-  // Cuello, pajarita y cabeza.
-  add(torso, new THREE.CylinderGeometry(0.05, 0.055, 0.08, 12), mat.skin, 0, 0.5, 0);
-  add(torso, new THREE.CylinderGeometry(0.062, 0.062, 0.03, 14), mat.shirt, 0, 0.47, 0);
-  const tie = new THREE.Group();
-  tie.position.set(0, 0.46, 0.064);
-  torso.add(tie);
-  for (const s of [-1, 1]) add(tie, new THREE.ConeGeometry(0.022, 0.045, 4), mat.tie, s * 0.022, 0, 0, { rot: [0, 0, s * Math.PI / 2] });
-  add(tie, new THREE.SphereGeometry(0.011, 8, 6), mat.tie, 0, 0, 0.004);
-
-  const head = new THREE.Group();
-  head.position.set(0, 0.62, 0.005);
-  torso.add(head);
-  add(head, new THREE.SphereGeometry(0.105, 24, 18), mat.skin, 0, 0, 0, { scale: [0.95, 1.08, 1] });
-  // Pelo: casquete y patillas.
-  add(head, new THREE.SphereGeometry(0.11, 24, 12, 0, Math.PI * 2, 0, Math.PI * 0.42), mat.hair, 0, 0.012, -0.004, { scale: [0.98, 1.1, 1.04] });
-  add(head, new THREE.SphereGeometry(0.105, 20, 12, Math.PI * 0.55, Math.PI * 0.9, 0, Math.PI * 0.75), mat.hair, 0, 0.006, -0.012, { scale: [1, 1.08, 1.02] });
-  for (const s of [-1, 1]) {
-    add(head, new THREE.SphereGeometry(0.022, 10, 8), mat.skin, s * 0.1, -0.005, -0.005, { scale: [0.5, 1, 0.8] }); // orejas
-    add(head, new THREE.BoxGeometry(0.032, 0.007, 0.01), mat.hair, s * 0.036, 0.042, 0.094, { rot: [0, 0, s * -0.12] }); // cejas
-  }
-  const eyes = [];
-  for (const s of [-1, 1]) {
-    add(head, new THREE.SphereGeometry(0.016, 12, 10), mat.eyeWhite, s * 0.036, 0.016, 0.088, { shadow: false, scale: [1, 1, 0.6] });
-    eyes.push(add(head, new THREE.SphereGeometry(0.0085, 10, 8), mat.eye, s * 0.036, 0.016, 0.098, { shadow: false }));
-  }
-  add(head, new THREE.SphereGeometry(0.016, 10, 8), mat.skin, 0, -0.008, 0.103, { scale: [0.8, 1, 0.9] }); // nariz
-  add(head, new THREE.TorusGeometry(0.026, 0.0045, 6, 16, Math.PI * 0.8), mat.lips, 0, -0.035, 0.093, { rot: [0.1, 0, Math.PI * 1.1], shadow: false });
-
-  // Brazos: se colocan cada fotograma con la cinemática inversa (no cuelgan del torso).
-  const arm = (side) => {
-    const upper = new THREE.Mesh(new THREE.CapsuleGeometry(0.032, UPPER - 0.06, 4, 12), mat.shirt);
-    const fore = new THREE.Mesh(new THREE.CapsuleGeometry(0.028, FORE - 0.05, 4, 12), mat.shirt);
-    const cuff = new THREE.Mesh(new THREE.CylinderGeometry(0.031, 0.031, 0.025, 12), mat.shirt);
-    const hand = new THREE.Group();
-    const palm = new THREE.Mesh(new THREE.SphereGeometry(0.035, 14, 10), mat.skin);
-    palm.scale.set(1, 0.42, 1.25);
-    const thumb = new THREE.Mesh(new THREE.CapsuleGeometry(0.009, 0.025, 3, 8), mat.skin);
-    thumb.position.set(-side * 0.032, 0.004, 0.006);
-    thumb.rotation.set(Math.PI / 2, 0, -side * 0.7);
-    hand.add(palm, thumb);
-    for (const m of [upper, fore, cuff, palm, thumb]) m.castShadow = true;
-    const shoulder = new THREE.Object3D();
-    shoulder.position.set(side * 0.215, 0.43, 0);
-    torso.add(shoulder);
-    return {
-      side, upper, fore, cuff, hand, shoulder,
-      target: new THREE.Vector3(side * 0.2, 0.045, -0.38),
-      pos: new THREE.Vector3(side * 0.2, 0.045, -0.38),
-      speed: 11,
-      carry: null,
-    };
-  };
-  const arms = { R: arm(1), L: arm(-1) };
-  return { root, torso, head, eyes, arms };
-};
-
-const Y = new THREE.Vector3(0, 1, 0);
-const tmp = { s: new THREE.Vector3(), d: new THREE.Vector3(), e: new THREE.Vector3(), p: new THREE.Vector3(), q: new THREE.Quaternion() };
-
-/** Cinemática inversa de dos huesos: hombro → codo → muñeca, con el codo hacia fuera y abajo. */
-const solveArm = (a) => {
-  const S = a.shoulder.getWorldPosition(tmp.s);
-  const T = a.pos;
-  const dir = tmp.d.subVectors(T, S);
-  const dist = THREE.MathUtils.clamp(dir.length(), 0.08, UPPER + FORE - 0.002);
-  dir.normalize();
-  const cosA = (UPPER * UPPER + dist * dist - FORE * FORE) / (2 * UPPER * dist);
-  const sinA = Math.sqrt(Math.max(0, 1 - cosA * cosA));
-  const pole = tmp.p.set(a.side * 0.55, -1, -0.45);
-  pole.addScaledVector(dir, -pole.dot(dir)).normalize();
-  const E = tmp.e.copy(S).addScaledVector(dir, UPPER * cosA).addScaledVector(pole, UPPER * sinA);
-  const W = new THREE.Vector3().copy(S).addScaledVector(dir, dist);
-  const place = (mesh, from, to) => {
-    mesh.position.addVectors(from, to).multiplyScalar(0.5);
-    const v = new THREE.Vector3().subVectors(to, from).normalize();
-    mesh.quaternion.setFromUnitVectors(Y, v);
-  };
-  place(a.upper, S, E);
-  place(a.fore, E, W);
-  a.cuff.position.copy(W).lerp(E, 0.08);
-  a.cuff.quaternion.copy(a.fore.quaternion);
-  // Mano: plana sobre la mesa y mirando hacia donde apunta el antebrazo.
-  a.hand.position.copy(W);
-  const fwd = new THREE.Vector3().subVectors(W, E);
-  fwd.y = 0;
-  const yaw = Math.atan2(fwd.x, fwd.z);
-  a.hand.rotation.set(0, yaw, 0);
-};
-
 // ---------- La escena
 export const createBlackjackScene = (container, { rule = '', reducedMotion = false, onBusy, onSound } = {}) => {
   const sound = (kind) => { if (!reducedMotion || kind !== 'card') onSound?.(kind); };
@@ -426,9 +310,7 @@ export const createBlackjackScene = (container, { rule = '', reducedMotion = fal
   discard.castShadow = true;
   scene.add(discard);
 
-  const croupier = buildCroupier(mat);
-  scene.add(croupier.root);
-  for (const a of Object.values(croupier.arms)) scene.add(a.upper, a.fore, a.cuff, a.hand);
+  const croupier = createCroupier(scene, { onReady: () => requestRender() });
 
   // ---------- Cartas y fichas
   const cardGeo = keep(new THREE.PlaneGeometry(CARD_W, CARD_H));
@@ -532,16 +414,21 @@ export const createBlackjackScene = (container, { rule = '', reducedMotion = fal
   const rest = (a) => a.target.set(a.side * 0.17, 0.04, -0.3);
   /** Punto más cercano a `p` que alcanza la mano (el croupier se inclina un poco). */
   const reach = (a, p, lift = 0.03) => {
-    const S = a.shoulder.getWorldPosition(new THREE.Vector3());
+    const S = croupier.shoulder(a);
     const out = p.clone();
     out.y += lift;
     const d = out.clone().sub(S);
-    if (d.length() > REACH) out.copy(S).addScaledVector(d.normalize(), REACH);
+    const max = croupier.reachLen(a);
+    if (d.length() > max) {
+      // No llega: se queda a la altura de la mesa lo más cerca posible (y desde ahí lanza o empuja).
+      d.y = 0;
+      const flat = Math.sqrt(Math.max(0, max * max - (S.y - out.y) ** 2));
+      out.set(S.x, out.y, S.z).addScaledVector(d.normalize(), Math.min(flat, Math.hypot(p.x - S.x, p.z - S.z)));
+    }
     return out;
   };
   let lean = 0;
   let leanTarget = 0;
-  let look = new THREE.Vector3(0, 0.3, 0.8);
   const lookTarget = new THREE.Vector3(0, 0.3, 0.8);
 
   function* dealCard(slot, card, view, faceUp) {
@@ -763,6 +650,7 @@ export const createBlackjackScene = (container, { rule = '', reducedMotion = fal
       else if (h.result === 'win' || h.result === 'blackjack') {
         s.pay = h.result === 'blackjack' ? Math.floor(h.bet * 1.5) : h.bet;
         yield* payStack(s, i, n);
+        if (h.result === 'blackjack') { croupier.wave(); yield 0.6; }
       }
     }
     lookTarget.set(0, 0.35, 0.8);
@@ -827,6 +715,7 @@ export const createBlackjackScene = (container, { rule = '', reducedMotion = fal
         runner = null;
       }
       for (const a of Object.values(arms)) { a.pos.copy(a.target); if (a.carry) a.carry.position.copy(a.pos); }
+      animateBody(1);
       setBusy(false);
       return;
     }
@@ -847,7 +736,6 @@ export const createBlackjackScene = (container, { rule = '', reducedMotion = fal
   let raf = 0;
   let last = 0;
   let time = 0;
-  let blinkAt = 2;
   let disposed = false;
   let renderPending = false;
   const requestRender = () => {
@@ -856,35 +744,11 @@ export const createBlackjackScene = (container, { rule = '', reducedMotion = fal
     renderPending = true;
   };
 
+  const look = new THREE.Vector3();
   const animateBody = (dt) => {
-    const k = 1 - Math.exp(-dt * 6);
-    lean = lerp(lean, leanTarget, k);
-    croupier.root.rotation.x = lean;
-    croupier.torso.scale.y = 1 + Math.sin(time * 1.6) * 0.006;
-    croupier.torso.rotation.y = Math.sin(time * 0.35) * 0.03;
-    look.lerp(lookTarget, 1 - Math.exp(-dt * 4));
-    const headPos = croupier.head.getWorldPosition(new THREE.Vector3());
-    const dir = look.clone().sub(headPos);
-    const yaw = Math.atan2(dir.x, dir.z);
-    const pitch = -Math.atan2(dir.y, Math.hypot(dir.x, dir.z));
-    croupier.head.rotation.set(THREE.MathUtils.clamp(pitch - lean, -0.35, 0.5), THREE.MathUtils.clamp(yaw, -0.7, 0.7), Math.sin(time * 0.5) * 0.025);
-    // Parpadeo.
-    blinkAt -= dt;
-    const closed = blinkAt < 0 && blinkAt > -0.12;
-    for (const e of croupier.eyes) e.scale.y = closed ? 0.15 : 1;
-    if (blinkAt <= -0.12) blinkAt = 2.5 + Math.random() * 3;
-    // Brazos: la mano sigue a su objetivo con suavidad; quieto, tamborilea un poco.
-    for (const a of Object.values(arms)) {
-      const idle = !busy ? Math.max(0, Math.sin(time * 2.3 + a.side)) * 0.006 : 0;
-      const tgt = a.target.clone();
-      tgt.y += idle;
-      a.pos.lerp(tgt, 1 - Math.exp(-dt * a.speed));
-      if (a.carry) {
-        a.carry.position.copy(a.pos).add(new THREE.Vector3(0, -0.012, 0.01));
-        a.carry.rotation.y = a.hand.rotation.y;
-      }
-      solveArm(a);
-    }
+    lean = lerp(lean, leanTarget, 1 - Math.exp(-dt * 6));
+    look.copy(lookTarget);
+    croupier.update(dt, { lean, look, busy, time });
   };
 
   const frame = (now) => {
@@ -902,7 +766,6 @@ export const createBlackjackScene = (container, { rule = '', reducedMotion = fal
       if (p >= 1) { tweens.splice(i, 1); tw.done?.(); }
     }
     if (!reducedMotion || renderPending) animateBody(reducedMotion ? 1 : dt);
-    croupier.root.updateMatrixWorld(true);
     renderer.render(scene, camera);
     renderPending = false;
     // Con movimiento reducido solo se dibuja cuando algo cambia.
@@ -916,9 +779,9 @@ export const createBlackjackScene = (container, { rule = '', reducedMotion = fal
     camera.aspect = w / h;
     // En pantallas estrechas la cámara se aleja para que quepa la mesa entera.
     const narrow = THREE.MathUtils.clamp(1.6 - camera.aspect, 0, 0.8);
-    camera.fov = 44 + narrow * 8;
-    camera.position.set(0, 0.56 + narrow * 0.06, 0.9 + narrow * 0.24);
-    camera.lookAt(0, 0.15 - narrow * 0.12, -0.17);
+    camera.fov = 46 + narrow * 12;
+    camera.position.set(0, 0.6 + narrow * 0.08, 0.92 + narrow * 0.3);
+    camera.lookAt(0, 0.25 - narrow * 0.05, -0.22);
     camera.updateProjectionMatrix();
     requestRender();
   };
@@ -927,7 +790,7 @@ export const createBlackjackScene = (container, { rule = '', reducedMotion = fal
   resize();
   rest(arms.R);
   rest(arms.L);
-  for (const a of Object.values(arms)) { a.pos.copy(a.target); solveArm(a); }
+  for (const a of Object.values(arms)) a.pos.copy(a.target);
   requestRender();
 
   return {
@@ -937,6 +800,7 @@ export const createBlackjackScene = (container, { rule = '', reducedMotion = fal
       disposed = true;
       cancelAnimationFrame(raf);
       ro?.disconnect();
+      croupier.dispose();
       scene.traverse((o) => { if (o.isMesh) o.geometry.dispose(); });
       for (const d of disposables) d.dispose?.();
       renderer.dispose();

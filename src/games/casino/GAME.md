@@ -37,7 +37,10 @@ Con `useResumeState`: apuestas puestas, últimos números y ficha de la ruleta; 
 
 ## Croupier 3D (blackjack)
 
-`src/games/casino/croupier3d/scene.js` (Three.js) + `src/pages/Games/casino/Croupier3D.jsx` (cargado con `React.lazy`, así Three.js solo se descarga al abrir el blackjack). Sin modelos descargados: el croupier son cápsulas y esferas, y los brazos se colocan con cinemática inversa de dos huesos (hombro, codo, muñeca). Cartas, tapete, fichas y fondo se dibujan en `canvas` como texturas.
+`src/games/casino/croupier3d/scene.js` (mesa, cartas, fichas y animaciones, Three.js) + `croupierModel.js` (el croupier) + `src/pages/Games/casino/Croupier3D.jsx` (cargado con `React.lazy`, así Three.js y el modelo solo se descargan al abrir el blackjack). Cartas, tapete, fichas y fondo se dibujan en `canvas` como texturas.
+
+- **El croupier** es el personaje «Suit» del *Ultimate Modular Characters Pack* de Quaternius (CC0, dominio público; `croupier3d/croupier-LICENSE.txt`), vestido de croupier en Blender con `scripts/croupier/build.py` (chaleco negro, camisa blanca, corbata granate; sin la pistola ni las animaciones que no se usan) y comprimido con meshopt (`croupier.glb`, 322 KB). Se carga con `GLTFLoader` + `MeshoptDecoder`; mientras carga, la mesa funciona igual (las cartas se mueven solas).
+- Tiene su animación de reposo (`Idle_Neutral`); encima, los brazos se colocan cada fotograma con cinemática inversa de dos huesos (hombro, codo, muñeca) para que la mano llegue a cada carta o ficha, con la palma hacia abajo. Se inclina (hueso `Abdomen`) y gira la cabeza hacia donde trabaja. Los huesos tocados vuelven a su pose antes de la animación en cada fotograma. Cuando haces blackjack saluda con la mano (`Wave`).
 
 - `Blackjack.jsx` pasa una vista (`round`, cartas de la banca y de cada mano, apuestas, resultados). La escena la compara con lo que hay en la mesa y pone en cola lo que falta: recoger la mano anterior, poner las fichas, mover cartas al separar, repartir (primer reparto jugador-banca-jugador-banca), destapar la oculta antes de que la banca saque, cobrar lo perdido y pagar lo ganado. `round` sube en cada reparto (se guarda en la mesa).
 - Las reglas no cambian: el estado se calcula al momento y la escena solo lo anima. Mientras reparte (`onBusy`) no se enseñan totales, resultados ni el sonido de ganar/perder; las monedas se cobran al momento.
@@ -57,3 +60,11 @@ Efectos cortos con Web Audio (`sfx.js`), que avisan con `pingGameSound`. Sin voz
 - **Tu bebida**: queda junto a la campanilla; cada toque es un sorbo (−20 %) y además baja sola un 4 % cada 30 s. Se recuerda con `useResumeState('casinoLounge', 'drink')`, compartida entre los seis juegos.
 - Sonidos `sfx.bell`, `sfx.pour`, `sfx.sip`. Con movimiento reducido no anda nadie (tres personas quietas) y el camarero aparece sin caminar.
 - Es solo ambiente: las bebidas no cambian nada del juego. Sin voz.
+
+## Historial
+
+- 2026-12-20 (#102): primera versión, seis juegos con monedero común.
+- 2026-12-20 (#105): préstamo de monedas, uno al día, en vez de recarga gratis.
+- 2026-12-20 (#108): salón de casino con camarero y bar.
+- 2026-12-20 (#111): blackjack en 3D con croupier de figuras que reparte las cartas.
+- 2026-12-20: el croupier pasa a ser un personaje humano animado (Quaternius, CC0) vestido en Blender, con cinemática inversa en los brazos y saludo al hacer blackjack.

@@ -256,7 +256,8 @@
         "ESLint",
         "Web App Manifest (PWA instalável)",
         "Claude Code (assistente de IA)",
-        "Three.js (WebGL, 3D no navegador)"
+        "Three.js (WebGL, 3D no navegador)",
+        "Blender (scripts de Python com bpy) e modelos 3D glTF comprimidos com meshopt"
       ]
     },
     "export": {
