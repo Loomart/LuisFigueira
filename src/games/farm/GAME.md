@@ -18,7 +18,7 @@ Juego de granja para Peques (sección Descubrir): plantar, esperar, cosechar, ga
 - Adornos (6 sitios): solo decoran y dan un poco de XP.
 - **Árboles frutales** (3 sitios, pestaña «Árboles» de la tienda): manzano, naranjo, cerezo y limonero (desde el nivel 2). Cada fase solo avanza regada (💧): arbolito → florece → fruta ✨. Al recoger la fruta caen las hojas 🍂 y hay que barrerlas (🧹, +2 XP); luego vuelve a tener sed. **Pinito de Navidad** 🎄: solo se vende en Navidad (`isChristmasSeason()`), da regalos 🎁 y suelta agujas; si ya está plantado se queda todo el año.
 - **Malas hierbas**: salen solas en los huertos vacíos (media `WEED_MEAN`, también con el juego cerrado, hasta una hora); no se puede plantar encima; tocarlas las arranca (+1 XP).
-- **Casa**: las dos ventanas y la puerta se ensucian solas (`DIRT_MEAN`); tocarlas las limpia (+1 XP). En Navidad nieva en el tejado y se acumula nieve en la puerta (`SNOW_MEAN`); tocarla la quita (+2 XP).
+- **Granero** (Luis prefirió el granero a una casa): las dos ventanas y el portón se ensucian solos (`DIRT_MEAN`); tocarlas las limpia (+1 XP). En Navidad nieva en el tejado y se acumula nieve en la puerta (`SNOW_MEAN`); tocarla la quita (+2 XP).
 - **Lago**: tocar el agua lanza la caña; entre 2,5 y 7 s después pica (❗) y hay `BITE_WINDOW` (3 s) para tocar y pescar: 🐟, 🐠, 🐡 o una bota 👢 (`CATCHES`). Tocar antes no espanta al pez; si se pasa el tiempo, se escapa y el siguiente toque vuelve a lanzar.
 - `passTime()` (malas hierbas, suciedad, nieve) lo llama React cada 3 s.
 - Niveles: XP necesaria `5·n·(n−1)` (nivel 2 con 10, 3 con 30, 4 con 60…). Cada nivel da `10·n` monedas de regalo y desbloquea semillas, animales o adornos (`level` en el catálogo).
@@ -40,4 +40,4 @@ Sonidos, más semillas y animales, pedidos (entregar cosechas a cambio de premio
 ## Registro de cambios
 
 - 2026-12-19: primera versión.
-- 2026-12-20: árboles frutales (regar, recoger, barrer hojas), pinito de Navidad, malas hierbas, casa nueva que se ensucia y con nieve en Navidad, corral más pequeño y lago para pescar; lienzo de 1000 × 700.
+- 2026-12-20: árboles frutales (regar, recoger, barrer hojas), pinito de Navidad, malas hierbas, granero más bonito que se ensucia y con nieve en Navidad, corral más pequeño y lago para pescar; lienzo de 1000 × 700.

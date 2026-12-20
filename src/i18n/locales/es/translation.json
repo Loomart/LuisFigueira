@@ -2932,8 +2932,8 @@
     },
     "farm": {
       "goal": "¡Planta, riega y cosecha para hacer crecer tu granja!",
-      "help": "Elige una semilla abajo y toca la tierra para plantar. Toca la gota 💧 para regar. Cuando brille ✨, tócala para cosechar. Arranca las malas hierbas ✋, riega los árboles y barre sus hojas 🧹, da de comer a los animales 🌾, limpia la casa 🧽 y pesca en el lago 🎣: toca el agua y, cuando salga ❗, ¡toca rápido!",
-      "boardLabel": "Granja: casa y huertos a la izquierda; corral, árboles frutales y lago a la derecha",
+      "help": "Elige una semilla abajo y toca la tierra para plantar. Toca la gota 💧 para regar. Cuando brille ✨, tócala para cosechar. Arranca las malas hierbas ✋, riega los árboles y barre sus hojas 🧹, da de comer a los animales 🌾, limpia el granero 🧽 y pesca en el lago 🎣: toca el agua y, cuando salga ❗, ¡toca rápido!",
+      "boardLabel": "Granja: granero y huertos a la izquierda; corral, árboles frutales y lago a la derecha",
       "coinsLabel_one": "{{count}} moneda",
       "coinsLabel_other": "{{count}} monedas",
       "xpLabel": "Estrellas para el siguiente nivel",

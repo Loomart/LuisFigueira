@@ -2926,8 +2926,8 @@
     },
     "farm": {
       "goal": "Plante, arrose et récolte pour faire grandir ta ferme !",
-      "help": "Choisis une graine en bas et touche la terre pour planter. Touche la goutte 💧 pour arroser. Quand ça brille ✨, touche pour récolter. Arrache les mauvaises herbes ✋, arrose les arbres et balaie leurs feuilles 🧹, nourris les animaux 🌾, nettoie la maison 🧽 et pêche dans l'étang 🎣 : touche l'eau et, quand ❗ apparaît, touche vite !",
-      "boardLabel": "Ferme : maison et potagers à gauche ; enclos, arbres fruitiers et étang à droite",
+      "help": "Choisis une graine en bas et touche la terre pour planter. Touche la goutte 💧 pour arroser. Quand ça brille ✨, touche pour récolter. Arrache les mauvaises herbes ✋, arrose les arbres et balaie leurs feuilles 🧹, nourris les animaux 🌾, nettoie la grange 🧽 et pêche dans l'étang 🎣 : touche l'eau et, quand ❗ apparaît, touche vite !",
+      "boardLabel": "Ferme : grange et potagers à gauche ; enclos, arbres fruitiers et étang à droite",
       "coinsLabel_one": "{{count}} pièce",
       "coinsLabel_other": "{{count}} pièces",
       "xpLabel": "Étoiles pour le niveau suivant",

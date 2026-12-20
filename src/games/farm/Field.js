@@ -26,13 +26,13 @@ const TREE_W = 128;
 const TREE_H = 178;
 const TREE_GAP = 6;
 const POND = { x: 768, y: 600, w: 390, h: 150 };
-// Casa (arriba a la izquierda).
+// Granero (arriba a la izquierda): sus ventanas y su portón se ensucian.
 const HX = 40;
 const HY = 6;
 const HOUSE_SPOTS = {
-  windowLeft: { x: HX + 52, y: HY + 100, w: 42, h: 36 },
-  windowRight: { x: HX + 148, y: HY + 100, w: 42, h: 36 },
-  door: { x: HX + 100, y: HY + 128, w: 40, h: 56 },
+  windowLeft: { x: HX + 46, y: HY + 100, w: 34, h: 32 },
+  windowRight: { x: HX + 154, y: HY + 100, w: 34, h: 32 },
+  door: { x: HX + 100, y: HY + 125, w: 56, h: 66 },
 };
 
 const EMOJI_FONT = '"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif';
@@ -127,49 +127,53 @@ export default class Field extends Phaser.Scene {
     }
   }
 
-  // ---------- Casa ----------
+  // ---------- Granero ----------
   makeHouse() {
     const g = this.add.graphics().setDepth(1);
-    // Caminito, paredes, tejado, chimenea.
-    g.fillStyle(0xd6b98c, 1).fillEllipse(HX + 100, HY + 162, 70, 14);
-    g.fillStyle(0xfff1d6, 1).fillRoundedRect(HX + 12, HY + 66, 176, 90, 6);
-    g.fillStyle(0xf3dcb2, 1).fillRect(HX + 12, HY + 146, 176, 10);
-    g.fillStyle(0x9a3412, 1).fillRect(HX + 140, HY + 8, 22, 40);
-    g.fillStyle(0xc2410c, 1).fillTriangle(HX - 8, HY + 72, HX + 100, HY + 4, HX + 208, HY + 72);
-    g.lineStyle(3, 0x9a3412, 1);
-    for (let k = 1; k < 4; k += 1) g.lineBetween(HX - 8 + k * 18, HY + 72 - k * 11, HX + 208 - k * 18, HY + 72 - k * 11);
-    g.fillStyle(0xfde68a, 1).fillCircle(HX + 100, HY + 44, 10);
-    g.lineStyle(3, 0x9a3412, 1).strokeCircle(HX + 100, HY + 44, 10);
-    // Ventanas con marco y jardinera.
+    // Granero: paredes rojas con tablas, tejado a dos aguas quebrado, ribetes blancos y pajar.
+    g.fillStyle(0xd6b98c, 1).fillEllipse(HX + 100, HY + 164, 90, 14);
+    g.fillStyle(0xb91c1c, 1).fillRect(HX + 14, HY + 66, 172, 92);
+    g.lineStyle(1, 0x991b1b, 1);
+    for (let x = HX + 26; x < HX + 186; x += 12) g.lineBetween(x, HY + 66, x, HY + 158);
+    // Tejado (gambrel) con borde blanco.
+    const roof = [
+      [HX + 4, HY + 70], [HX + 30, HY + 30], [HX + 100, HY + 6], [HX + 170, HY + 30], [HX + 196, HY + 70],
+    ];
+    g.fillStyle(0x7f1d1d, 1);
+    g.fillTriangle(roof[0][0], roof[0][1], roof[1][0], roof[1][1], roof[4][0], roof[4][1]);
+    g.fillTriangle(roof[1][0], roof[1][1], roof[3][0], roof[3][1], roof[4][0], roof[4][1]);
+    g.fillTriangle(roof[1][0], roof[1][1], roof[2][0], roof[2][1], roof[3][0], roof[3][1]);
+    g.lineStyle(5, 0xffffff, 1);
+    for (let k = 0; k < roof.length - 1; k += 1) g.lineBetween(roof[k][0], roof[k][1], roof[k + 1][0], roof[k + 1][1]);
+    g.lineStyle(4, 0xffffff, 1).strokeRect(HX + 14, HY + 66, 172, 92);
+    // Pajar: ventana redonda con paja.
+    g.fillStyle(0xffffff, 1).fillCircle(HX + 100, HY + 40, 15);
+    g.fillStyle(0x451a03, 1).fillCircle(HX + 100, HY + 40, 11);
+    g.fillStyle(0xfacc15, 1).fillTriangle(HX + 90, HY + 48, HX + 100, HY + 34, HX + 110, HY + 48);
+    // Ventanas con marco blanco.
     ['windowLeft', 'windowRight'].forEach((id) => {
-      const s = HOUSE_SPOTS[id];
-      g.fillStyle(0x7c2d12, 1).fillRoundedRect(s.x - s.w / 2 - 4, s.y - s.h / 2 - 4, s.w + 8, s.h + 8, 6);
-      g.fillStyle(0xbfe6ff, 1).fillRect(s.x - s.w / 2, s.y - s.h / 2, s.w, s.h);
-      g.fillStyle(0xffffff, 0.6).fillTriangle(s.x - s.w / 2, s.y - s.h / 2, s.x - 4, s.y - s.h / 2, s.x - s.w / 2, s.y + 4);
-      g.lineStyle(3, 0x7c2d12, 1).lineBetween(s.x, s.y - s.h / 2, s.x, s.y + s.h / 2).lineBetween(s.x - s.w / 2, s.y, s.x + s.w / 2, s.y);
-      g.fillStyle(0x92400e, 1).fillRect(s.x - s.w / 2 - 4, s.y + s.h / 2 + 4, s.w + 8, 8);
-      [[-14, 0xf472b6], [0, 0xfacc15], [14, 0xf472b6]].forEach(([dx, col]) => g.fillStyle(col, 1).fillCircle(s.x + dx, s.y + s.h / 2 + 3, 4));
+      const w = HOUSE_SPOTS[id];
+      g.fillStyle(0xffffff, 1).fillRect(w.x - w.w / 2 - 4, w.y - w.h / 2 - 4, w.w + 8, w.h + 8);
+      g.fillStyle(0xbfe6ff, 1).fillRect(w.x - w.w / 2, w.y - w.h / 2, w.w, w.h);
+      g.fillStyle(0xffffff, 0.6).fillTriangle(w.x - w.w / 2, w.y - w.h / 2, w.x - 2, w.y - w.h / 2, w.x - w.w / 2, w.y + 2);
+      g.lineStyle(3, 0xffffff, 1).lineBetween(w.x, w.y - w.h / 2, w.x, w.y + w.h / 2).lineBetween(w.x - w.w / 2, w.y, w.x + w.w / 2, w.y);
     });
-    // Puerta.
+    // Portón doble con la X blanca.
     const d = HOUSE_SPOTS.door;
-    g.fillStyle(0x15803d, 1).fillRoundedRect(d.x - d.w / 2, d.y - d.h / 2, d.w, d.h, { tl: 18, tr: 18, bl: 0, br: 0 });
-    g.lineStyle(2, 0x14532d, 1).strokeRoundedRect(d.x - d.w / 2 + 6, d.y - d.h / 2 + 12, d.w - 12, d.h - 18, 4);
-    g.fillStyle(0xfacc15, 1).fillCircle(d.x + 12, d.y + 6, 3);
+    const dl = d.x - d.w / 2; const dt = d.y - d.h / 2;
+    g.fillStyle(0x7f1d1d, 1).fillRect(dl, dt, d.w, d.h);
+    g.lineStyle(3, 0xffffff, 1).strokeRect(dl, dt, d.w, d.h).lineBetween(d.x, dt, d.x, dt + d.h);
+    g.lineBetween(dl, dt, d.x, dt + d.h).lineBetween(d.x, dt, dl, dt + d.h);
+    g.lineBetween(d.x, dt, dl + d.w, dt + d.h).lineBetween(dl + d.w, dt, d.x, dt + d.h);
+    // Fardos de paja al lado.
+    g.fillStyle(0xeab308, 1).fillRoundedRect(HX + 186, HY + 132, 26, 26, 4);
+    g.lineStyle(2, 0xa16207, 1).lineBetween(HX + 186, HY + 141, HX + 212, HY + 141).lineBetween(HX + 186, HY + 149, HX + 212, HY + 149);
 
-    // Humo de la chimenea.
-    for (let k = 0; k < 3; k += 1) {
-      const puff = this.add.graphics().setDepth(1.2);
-      puff.fillStyle(0xffffff, 0.8).fillCircle(0, 0, 8);
-      puff.setPosition(HX + 151, HY + 2);
-      this.tweens.add({
-        targets: puff, x: HX + 175, y: HY - 40, scale: 2, alpha: 0, duration: 2600, delay: k * 870, repeat: -1,
-      });
-    }
-
+    // Nieve en el tejado (solo en Navidad).
     this.roofSnow = this.add.graphics().setDepth(1.3);
-    this.roofSnow.fillStyle(0xffffff, 1);
-    this.roofSnow.fillTriangle(HX - 8, HY + 72, HX + 100, HY + 4, HX + 100, HY + 16).fillTriangle(HX + 100, HY + 4, HX + 208, HY + 72, HX + 100, HY + 16);
-    this.roofSnow.fillRoundedRect(HX + 138, HY + 4, 26, 8, 4);
+    this.roofSnow.lineStyle(9, 0xffffff, 1);
+    for (let k = 0; k < roof.length - 1; k += 1) this.roofSnow.lineBetween(roof[k][0], roof[k][1] - 3, roof[k + 1][0], roof[k + 1][1] - 3);
+    this.roofSnow.fillStyle(0xffffff, 1).fillEllipse(HX + 30, HY + 30, 14, 10).fillEllipse(HX + 170, HY + 30, 14, 10).fillEllipse(HX + 100, HY + 4, 16, 10);
     this.roofSnow.setVisible(false);
 
     this.house = HOUSE_PARTS.map((id, k) => {
