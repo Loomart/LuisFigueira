@@ -62,7 +62,7 @@ Botón flotante con una hucha de cerdito a la que caen monedas y suben corazones
 
 ## Tamagotchi
 
-Mascota de píxeles flotante (`src/components/Tamagotchi/`, reglas en `src/games/tamagotchi/`, ver su `GAME.md`): pasea, salta y se arrastra por la web; al tocarla se abre un aparato con forma de huevo (comer, jugar, limpiar, medicina, luz). Solo con sesión iniciada; no sale en `/games` ni en el panel. Su estado se guarda siempre en la cuenta (tabla `tamagotchi`). **Estado: código listo; falta que Luis ejecute `supabase/tamagotchi.sql` en Supabase** (hasta entonces no se muestra). No usa localStorage.
+Mascota de píxeles flotante (`src/components/Tamagotchi/`, reglas en `src/games/tamagotchi/`, ver su `GAME.md`): pasea, salta y se arrastra por la web; al tocarla se abre un aparato con forma de huevo (comer, jugar, limpiar, medicina, luz). Solo con sesión iniciada; no sale en `/games` ni en el panel. Su estado se guarda siempre en la cuenta (tabla `tamagotchi`). **Estado: en producción; Luis ejecutó `supabase/tamagotchi.sql` el 2026-12-20.** No usa localStorage.
 
 ## Avisar de un problema
 
@@ -270,3 +270,4 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 - 2026-12-20: Blackjack: el croupier tiene boca y un acabado suave (subdivisión y sombreado suave en Blender); modelo de 322 a 384 KB.
 - 2026-12-20: Puzzles: la partida a medias con foto ya no se pierde al cerrar. Guarda también con cuenta iniciada, la foto va como bytes (no Blob) en IndexedDB, se escribe antes de recortar la lista y al volver al juego se abre directamente el puzzle que estaba en la mesa; política de privacidad actualizada.
 - 2026-12-20: widget Tamagotchi (mascota que pasea y salta con sesión iniciada; huevo → adulto; estado en la cuenta, tabla `tamagotchi`, `supabase/tamagotchi.sql`); privacidad actualizada.
+- 2026-12-20: Tamagotchi: Luis ejecutó `supabase/tamagotchi.sql` en Supabase; el widget ya se muestra con sesión iniciada.
