@@ -3,6 +3,8 @@
 // pueden seguir tras cerrar la página. Sin él, en memoria mientras la página siga abierta.
 // Cada partida lleva la imagen (la foto recortada como JPEG, o el id del dibujo de inicio),
 // la semilla del corte y dónde está cada grupo de piezas. Se borra al terminar el puzzle.
+// La foto se guarda como bytes (`photo: { bytes, type }`) y no como Blob: algunos navegadores (Safari,
+// ventanas privadas) no guardan Blobs en IndexedDB y la partida se perdía entera.
 
 const DB = 'jigsaw';
 const STORE = 'saves';
@@ -50,17 +52,44 @@ export const listSaves = async (canPersist) => {
   }
 };
 
-export const putSave = async (save, canPersist) => {
-  memory.set(save.id, save);
-  // Solo las más recientes.
+// Los bytes de cada foto, para no volver a leer el Blob en cada guardado automático.
+const bytesOf = new WeakMap();
+const toStored = async (save) => {
+  const { blob, ...rest } = save;
+  if (!(typeof Blob !== 'undefined' && blob instanceof Blob)) return save;
+  let bytes = bytesOf.get(blob);
+  if (!bytes) {
+    bytes = await blob.arrayBuffer();
+    bytesOf.set(blob, bytes);
+  }
+  return { ...rest, photo: { bytes, type: blob.type || 'image/jpeg' } };
+};
+
+/** Blob de la foto de una partida guardada (nueva con bytes o antigua con Blob), o null. */
+export const photoOf = (save) => {
+  if (save?.photo?.bytes) return new Blob([save.photo.bytes], { type: save.photo.type || 'image/jpeg' });
+  return save?.blob || null;
+};
+
+const prune = async (canPersist) => {
   const all = await listSaves(canPersist);
   const extra = all.slice(MAX_SAVES).map((s) => s.id);
   extra.forEach((id) => memory.delete(id));
-  if (!canPersist) return;
-  try {
-    await run('readwrite', (s) => { const r = s.put(save); extra.forEach((id) => s.delete(id)); return r; });
-    memory.delete(save.id); // ya está en el navegador
-  } catch { /* se queda en memoria */ }
+  if (!canPersist || !extra.length) return;
+  try { await run('readwrite', (s) => { extra.forEach((id) => s.delete(id)); }); } catch { /* no-op */ }
+};
+
+export const putSave = async (save, canPersist) => {
+  memory.set(save.id, save);
+  if (canPersist) {
+    try {
+      // Primero se escribe (puede ser al cerrar la página, con poco tiempo) y luego se recorta la lista.
+      const stored = await toStored(save);
+      await run('readwrite', (s) => s.put(stored));
+      memory.delete(save.id); // ya está en el navegador
+    } catch { /* se queda en memoria */ }
+  }
+  await prune(canPersist);
 };
 
 export const deleteSave = async (id, canPersist) => {

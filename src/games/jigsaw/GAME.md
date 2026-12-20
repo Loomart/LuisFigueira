@@ -24,7 +24,8 @@ Rompecabezas de fotos (`jigsaw`, Peques y Mayores, sección Aprender). El jugado
 - **Giro** (dificultad): con "Piezas giradas" cada pieza empieza con un giro al azar y un toque (sin arrastrar) la gira 90°.
 - **Controles**: arrastrar pieza; arrastrar fuera de las piezas mueve la mesa; dos dedos o rueda para acercar; botones −, +, ver todo, pantalla completa (Escape sale de ella sin cerrar el juego), vista previa 🖼️, imagen de fondo 👻 y solo bordes 🔲.
 - **Fotos**: nunca salen del navegador. Se recortan a lado largo ≤ 2400 px y se guardan como JPEG solo dentro de la partida guardada.
-- **Guardado**: la partida se guarda sola (al soltar una pieza, cada 15 s, al ocultar la pestaña y al salir). Con consentimiento de preferencias, en IndexedDB (`jigsaw` → `saves`, las 6 más recientes); sin él, en memoria mientras la página está abierta. Se borra al terminar el puzzle o con 🗑. Las preferencias (tamaño, estilo, giro, mesa) van en `STORAGE_KEYS.JIGSAW` con el mismo criterio.
+- **Guardado**: la partida se guarda sola (al soltar una pieza, cada 15 s, al ocultar la pestaña y al salir). Con `useCanPersist()` (consentimiento de preferencias o jugador con sesión iniciada), en IndexedDB (`jigsaw` → `saves`, las 6 más recientes; no se sincroniza con la cuenta); sin él, en memoria mientras la página está abierta. La foto va como bytes (`photo: { bytes, type }`), no como Blob, porque algunos navegadores no guardan Blobs en IndexedDB; `photoOf()` lee también las partidas antiguas con `blob`. `putSave` escribe primero y luego recorta la lista, para que el guardado al cerrar la página llegue a tiempo.
+- **Seguir donde lo dejé**: el id de la partida que está en la mesa se recuerda con `useResumeState('jigsaw', 'open')`; al volver a abrir el juego (o tras recargar, con consentimiento) se abre esa partida directamente en vez del menú. Volver al menú o terminar el puzzle lo olvida. Se borra al terminar el puzzle o con 🗑. Las preferencias (tamaño, estilo, giro, mesa) van en `STORAGE_KEYS.JIGSAW` con el mismo criterio.
 - Sin voz (no hay frases en el inventario) ni ranking.
 
 ## Comprobar
@@ -35,3 +36,4 @@ No hay script `verify:*`: el corte y la mesa son deterministas con la semilla. S
 
 - 2026-12-19: juego nuevo.
 - 2026-12-20: su botón ⛶ de pantalla completa pasa a ser el modelo del botón «maximizar» de todos los juegos (`maximizable` en `src/components/Modal`). Puzzles lleva `ownMaximize: true` en `games.js` para no tener dos: sigue con el suyo en la barra de herramientas.
+- 2026-12-20: arreglo «subí una foto, cerré y desapareció»: guarda también con cuenta iniciada (`useCanPersist`), la foto como bytes en IndexedDB, escribe antes de recortar la lista y al volver al juego abre directamente el puzzle que estaba en la mesa.
