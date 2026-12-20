@@ -2,7 +2,6 @@
 // "boing" con la mariquita, campanita con los segundos extra y fanfarria final.
 // Si el navegador no tiene Web Audio, no suena nada y el juego sigue igual.
 
-import { pingGameSound } from '../../lib/gameAudio';
 
 export const createSfx = () => {
   let ctx = null;
@@ -21,7 +20,6 @@ export const createSfx = () => {
   const tone = (freq, { at = 0, dur = 0.12, type = 'sine', vol = 0.2, to = null } = {}) => {
     const ac = audio();
     if (!ac || muted) return;
-    pingGameSound(at + dur); // pausa la música de la web mientras suena
     const t0 = ac.currentTime + at;
     const osc = ac.createOscillator();
     const gain = ac.createGain();

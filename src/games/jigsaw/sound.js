@@ -1,5 +1,4 @@
-// Sonidos cortos del puzzle con Web Audio (sin archivos). Avisan a la música de fondo con pingGameSound.
-import { pingGameSound } from '../../lib/gameAudio';
+// Sonidos cortos del puzzle con Web Audio (sin archivos). Suenan por encima de la música de la web, sin pararla.
 
 let ctx = null;
 const audio = () => {
@@ -32,7 +31,6 @@ export const playSnap = () => {
   const t = ac.currentTime;
   tone(ac, 620, t, 0.07, 'triangle', 0.22);
   tone(ac, 930, t + 0.03, 0.08, 'sine', 0.12);
-  pingGameSound(0.15);
 };
 
 /** Melodía de puzzle terminado. */
@@ -42,5 +40,4 @@ export const playDone = () => {
   const t = ac.currentTime;
   [523, 659, 784, 1047].forEach((f, i) => tone(ac, f, t + i * 0.13, 0.35, 'triangle', 0.2));
   tone(ac, 1319, t + 0.55, 0.6, 'sine', 0.14);
-  pingGameSound(1.3);
 };

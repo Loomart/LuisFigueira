@@ -8,7 +8,7 @@
 //  - Una frase se busca entera, luego por oraciones y luego por trozos (src/lib/voice/text.js).
 //  - Una frase `full` (explicaciones, finales de ronda) no la corta otra frase normal: solo otra
 //    `full` o cerrar el juego. Ver useSpeech.
-//  - Mientras habla, la música de fondo se pausa (holdGameAudio, src/lib/gameAudio.js).
+//  - Mientras habla, la música de fondo baja de volumen sin pararse (holdGameAudio('voice'), src/lib/gameAudio.js).
 
 import { holdGameAudio, releaseGameAudio } from '../gameAudio';
 import { voiceKey, normalizeText } from './key';

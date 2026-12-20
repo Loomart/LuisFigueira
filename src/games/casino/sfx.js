@@ -1,6 +1,5 @@
 // Sonidos cortos de los juegos de casino, sintetizados con Web Audio (sin ficheros).
-// Cada efecto avisa con pingGameSound para que la música de la web se pause mientras suena.
-import { pingGameSound } from '../../lib/gameAudio';
+// Los efectos suenan por encima de la música de la web, sin pararla (lib/gameAudio.js).
 import { isMuted } from './wallet';
 
 let ctx = null;
@@ -36,7 +35,6 @@ const play = (seconds, fn) => {
   if (isMuted()) return;
   try {
     fn();
-    pingGameSound(seconds);
   } catch { /* sin audio */ }
 };
 

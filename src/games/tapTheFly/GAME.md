@@ -11,7 +11,7 @@ Arcade de tiempo para Peques con canvas: se tocan moscas antes de que acabe la c
 
 ## Reglas
 - Cuenta atrás de `seconds`; la mosca del reloj suma `bonusSeconds`; la mariquita resta `ladybugPenalty` puntos. Hasta `maxFlies` moscas a la vez, que llegan poco a poco y aceleran desde `startSpeed`.
-- La música propia sustituye a la del sitio mientras el juego está abierto (`backgroundMusic.setGameTrack()`); el botón 🎵 del juego es el `MusicControl` (`variant="game"`) y silenciar el juego la silencia. Todo sonido avisa con `pingGameSound`/`holdGameAudio`.
+- La música propia sustituye a la del sitio mientras el juego está abierto (`backgroundMusic.setGameTrack()`); el botón 🎵 del juego es el `MusicControl` (`variant="game"`) y silenciar el juego la silencia. Los efectos suenan sin pausar nada; mientras habla la voz, la música del juego baja al 30 %.
 
 ## Ajustes (panel admin, `GAME_SETTINGS.tapTheFly`)
 - `seconds` (45), `bonusSeconds` (5), `ladybugPenalty` (15), `maxFlies` (8), `startSpeed` (100 %).
@@ -26,3 +26,4 @@ Las puntuaciones se dicen con `numberParts` (`voiceLine`); frases en `scripts/vo
 ## Historial
 - 2026-12-19 (#64): la versión que ya existía al empezar este historial entra en `main`.
 - 2026-12-20 (#99): mejor puntuación ligada a la cuenta del jugador.
+- 2026-12-20: los efectos ya no llaman a `pingGameSound` (eliminado): los sonidos de los juegos no interfieren con la música.

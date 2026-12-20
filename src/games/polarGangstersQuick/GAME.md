@@ -32,7 +32,7 @@ Juego de carriles de la sección **Juego rápido** (`category: 'arcade'`, id `po
 ## Sonido y voz
 
 - Música propia mientras el juego está abierto (`setGameTrack`, se acelera hasta ×1,15 al acercarse a la meta); el botón 🔊 del juego calla efectos y música, y el 🎵 es el `MusicControl` de la web.
-- Efectos de `sfx.js` de la Aventura (`coin`, `orb`, `life`, `shield`, `hurt`, `tick` al lanzar, `select` al empezar, `win`, `lose`), que ya llaman a `pingGameSound`.
+- Efectos de `sfx.js` de la Aventura (`coin`, `orb`, `life`, `shield`, `hurt`, `tick` al lanzar, `select` al empezar, `win`, `lose`), que suenan sin pausar la música.
 - Voz: `startSpeech`, `win`, `lose`, `newRecord` (en `scripts/voice/inventory.mjs`). Las frases nuevas usan la voz del navegador hasta que se regeneren los audios de Kokoro.
 
 ## Textos
@@ -40,6 +40,8 @@ Juego de carriles de la sección **Juego rápido** (`category: 'arcade'`, id `po
 Todo bajo `games.polarGangsters.*` en los 4 idiomas (incluida `legend.<coin|shield|heart|magnet|saw>.{name,value}`).
 
 ## Registro de cambios
+
+- 2026-12-20 — Los efectos ya no pausan la música (cambio común en `lib/gameAudio.js`).
 
 - 2026-12-20 — Confirmado como excepción a «seguir donde lo dejé»: es una carrera corta (≈ 15-40 s) y los juegos con tiempo se terminan (regla del dueño). Se guardan el mejor tiempo y el silencio.
 
