@@ -22,6 +22,7 @@ export const newFarm = () => ({
   weedAt: null, // última vez que se miró si salen malas hierbas o se ensucia la casa
   house: { dirt: HOUSE_PARTS.map(() => false), snow: false }, // ventanas y puerta sucias, nieve en la puerta
   decor: Array(DECOR_COUNT).fill(null), // id de decoración
+  decorAt: Array(DECOR_COUNT).fill(null), // desde cuándo junta monedas cada adorno
   harvests: 0,
   storage: {}, // granero: { id de ITEMS: cantidad }
   orders: [], // pedidos de los vecinos: { id, who, needs: { item: n }, coins, xp }
@@ -49,6 +50,9 @@ export const sanitize = (raw) => {
       snow: raw.house?.snow === true,
     },
     decor: list(raw.decor, DECOR_COUNT, (d) => !!decorById(d)),
+    // Partidas de antes no tienen `decorAt`: sus adornos empiezan con las monedas listas (0).
+    decorAt: Array.from({ length: DECOR_COUNT }, (_, k) => (decorById(raw.decor?.[k])
+      ? (Number.isFinite(raw.decorAt?.[k]) ? raw.decorAt[k] : 0) : null)),
     harvests: Math.floor(num(raw.harvests, 0)),
     storage: Object.fromEntries(Object.entries(raw.storage || {})
       .filter(([k, n]) => ITEMS[k] && Number.isInteger(n) && n > 0)),
@@ -292,7 +296,7 @@ export const whyNot = (state, kind, item) => {
 };
 
 /** Compra un animal, un árbol o un adorno y lo pone en el primer sitio libre. */
-export const buyItem = (state, kind, id) => {
+export const buyItem = (state, kind, id, now = Date.now()) => {
   const item = ITEM[kind]?.(id);
   if (!item) return { state, msg: 'pickSeed' };
   const why = whyNot(state, kind, item);
@@ -302,8 +306,66 @@ export const buyItem = (state, kind, id) => {
   const value = kind === 'animal' ? { animal: id, fedAt: null }
     : kind === 'tree' ? { tree: id, phase: 'young', start: null } : id;
   const paid = { ...state, coins: state.coins - item.cost, [key]: setAt(state[key], slot, value) };
+  if (kind === 'decor') paid.decorAt = setAt(state.decorAt, slot, now);
   const r = kind === 'decor' ? reward(paid, 0, item.xp) : { state: paid, levelUp: null };
   return { ...r, index: slot };
+};
+
+/** Cuánto le falta a un adorno para tener sus moneditas (0…1). */
+export const decorProgress = (state, k, now, speed = 1) => {
+  const item = decorById(state.decor[k]);
+  if (!item) return 0;
+  return Math.min(1, Math.max(0, ((now - (state.decorAt[k] ?? now)) / 1000) * speed / item.every));
+};
+
+/** Toque en un adorno: si ya tiene sus moneditas, se apanham; un sitio vacío abre la tienda. */
+export const tapDecor = (state, k, now, speed = 1) => {
+  const item = decorById(state.decor[k]);
+  if (!item) return { state, msg: 'openShop', tab: 'decor' };
+  if (decorProgress(state, k, now, speed) < 1) {
+    const left = Math.ceil(item.every / speed - (now - state.decorAt[k]) / 1000);
+    return { state, msg: 'decorWait', seconds: Math.max(1, left) };
+  }
+  return {
+    state: { ...state, coins: state.coins + item.coins, decorAt: setAt(state.decorAt, k, now) },
+    fx: [{ kind: 'collect', emoji: '🪙', text: `+${item.coins} 🪙` }],
+  };
+};
+
+/** Qué sitio del campo corresponde a cada tipo de toque, para poder quitar lo que hay. */
+const KIND_OF = { pen: 'animal', tree: 'tree', decor: 'decor' };
+
+/**
+ * ¿Qué hay en este sitio que se pueda quitar? Devuelve { kind, id, emoji, refund } o null.
+ * Se devuelve la mitad de lo que costó (una planta, la mitad de la semilla).
+ */
+export const removeInfo = (state, type, i) => {
+  if (type === 'plot') {
+    const plot = i < state.unlocked ? state.plots[i] : null;
+    const crop = plot && !plot.weed ? cropById(plot.crop) : null;
+    return crop ? { kind: 'crop', id: crop.id, emoji: crop.emoji, refund: Math.floor(crop.cost / 2) } : null;
+  }
+  const kind = KIND_OF[type];
+  const value = kind ? state[SLOTS[kind]][i] : null;
+  if (!value) return null;
+  const id = kind === 'animal' ? value.animal : kind === 'tree' ? value.tree : value;
+  const item = ITEM[kind](id);
+  if (!item) return null;
+  const emoji = kind === 'tree' ? (id === 'pine' ? '🎄' : '🌳') : item.emoji;
+  return { kind, id, emoji, refund: Math.floor(item.cost / 2) };
+};
+
+/** Quita lo que hay en un sitio (planta, animal, árbol o adorno) y deja el sitio libre para otra cosa. */
+export const removeAt = (state, type, i) => {
+  const info = removeInfo(state, type, i);
+  if (!info) return { state, msg: 'nothingHere' };
+  const key = type === 'plot' ? 'plots' : SLOTS[info.kind];
+  const next = { ...state, coins: state.coins + info.refund, [key]: setAt(state[key], i, null) };
+  if (type === 'decor') next.decorAt = setAt(state.decorAt, i, null);
+  return {
+    state: next,
+    fx: [{ kind: 'remove', emoji: '💨', text: info.refund ? `+${info.refund} 🪙` : '' }],
+  };
 };
 
 /** Cosas que se desbloquean justo en `level` (para el cartel de subir de nivel). */

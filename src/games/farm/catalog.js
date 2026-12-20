@@ -57,14 +57,14 @@ export const BITE_MIN = 2.5; // segundos mínimos hasta que pica
 export const BITE_MAX = 7; // máximos
 export const BITE_WINDOW = 3; // segundos para tocar cuando pica
 
-/** Decoración: solo adorna; da un poco de XP al comprarla. */
+/** Decoración: adorna, da un poco de XP al comprarla y junta `coins` moneditas cada `every` segundos (se tocan para apanhar). */
 export const DECOR = [
-  { id: 'tulips', emoji: '🌷', cost: 20, xp: 1, level: 1 },
-  { id: 'mushroom', emoji: '🍄', cost: 30, xp: 2, level: 2 },
-  { id: 'tree', emoji: '🌳', cost: 60, xp: 3, level: 3 },
-  { id: 'dog', emoji: '🐶', cost: 150, xp: 5, level: 4 },
-  { id: 'cat', emoji: '🐱', cost: 150, xp: 5, level: 4 },
-  { id: 'fountain', emoji: '⛲', cost: 250, xp: 8, level: 5 },
+  { id: 'tulips', emoji: '🌷', cost: 20, xp: 1, level: 1, coins: 1, every: 120 },
+  { id: 'mushroom', emoji: '🍄', cost: 30, xp: 2, level: 2, coins: 2, every: 180 },
+  { id: 'tree', emoji: '🌳', cost: 60, xp: 3, level: 3, coins: 3, every: 240 },
+  { id: 'dog', emoji: '🐶', cost: 150, xp: 5, level: 4, coins: 5, every: 300 },
+  { id: 'cat', emoji: '🐱', cost: 150, xp: 5, level: 4, coins: 5, every: 300 },
+  { id: 'fountain', emoji: '⛲', cost: 250, xp: 8, level: 5, coins: 8, every: 360 },
 ];
 
 export const PLOT_COUNT = 16; // 4 × 4 huertos

@@ -2933,7 +2933,7 @@
     },
     "farm": {
       "goal": "¡Planta, riega y cosecha para hacer crecer tu granja!",
-      "help": "Elige una semilla abajo y toca la tierra para plantar. Toca la gota 💧 para regar. Cuando brille ✨, tócala para cosechar. Arranca las malas hierbas ✋, riega los árboles y barre sus hojas 🧹, da de comer a los animales 🌾, limpia el granero 🧽 y pesca en el lago 🎣: toca el agua y, cuando salga ❗, ¡toca rápido! En el granero 🧺 cocinas recetas y entregas pedidos a los vecinos.",
+      "help": "Elige una semilla abajo y toca la tierra para plantar. Toca la gota 💧 para regar. Cuando brille ✨, tócala para cosechar. Arranca las malas hierbas ✋, riega los árboles y barre sus hojas 🧹, da de comer a los animales 🌾, limpia el granero 🧽 y pesca en el lago 🎣: toca el agua y, cuando salga ❗, ¡toca rápido! En el granero 🧺 cocinas recetas y entregas pedidos a los vecinos. Los adornos juntan moneditas 🪙: tócalos para cogerlas. Con 🗑️ Quitar puedes quitar cosas y poner otras.",
       "boardLabel": "Granja: granero y huertos a la izquierda; corral, árboles frutales y lago a la derecha",
       "coinsLabel_one": "{{count}} moneda",
       "coinsLabel_other": "{{count}} monedas",
@@ -2974,7 +2974,9 @@
         "escaped": "¡Se escapó! Lanza otra vez.",
         "clean": "¡Ya está limpio!",
         "missing": "Te faltan cosas en el granero.",
-        "notSeason": "Esta receta es solo de Navidad."
+        "notSeason": "Esta receta es solo de Navidad.",
+        "nothingHere": "Aquí no hay nada que quitar.",
+        "decorWait": "Está juntando moneditas. Faltan {{seconds}} s."
       },
       "crops": {
         "carrot": "Zanahoria",
@@ -3060,7 +3062,13 @@
         "scarf": "Bufanda de lana",
         "lemonade": "Limonada con miel",
         "christmasCookies": "Galletas de Navidad"
-      }
+      },
+      "removeBtn": "Quitar",
+      "removeDone": "Listo",
+      "removeHelp": "Toca lo que quieras quitar.",
+      "removeAsk": "¿Quitar: {{name}}?",
+      "removeRefund": "Te devuelven 🪙 {{coins}}.",
+      "fullHint": "Aquí ya no queda sitio libre. Usa 🗑️ Quitar para hacer hueco."
     },
     "storyMaker": {
       "intro": "¡Vamos a inventar historias! Elige un juego.",

@@ -2912,7 +2912,7 @@
     },
     "farm": {
       "goal": "Plant, water and harvest to grow your farm!",
-      "help": "Pick a seed below and tap the soil to plant it. Tap the drop 💧 to water it. When it sparkles ✨, tap to harvest. Pull out weeds ✋, water the trees and sweep up their leaves 🧹, feed the animals 🌾, clean the barn 🧽 and fish in the pond 🎣: tap the water and, when ❗ shows, tap fast! In the barn 🧺 you cook recipes and deliver orders to your neighbours.",
+      "help": "Pick a seed below and tap the soil to plant it. Tap the drop 💧 to water it. When it sparkles ✨, tap to harvest. Pull out weeds ✋, water the trees and sweep up their leaves 🧹, feed the animals 🌾, clean the barn 🧽 and fish in the pond 🎣: tap the water and, when ❗ shows, tap fast! In the barn 🧺 you cook recipes and deliver orders to your neighbours. Decorations save up coins 🪙: tap them to collect. With 🗑️ Remove you can take things away and put others.",
       "boardLabel": "Farm: barn and plots on the left; animal pen, fruit trees and pond on the right",
       "coinsLabel_one": "{{count}} coin",
       "coinsLabel_other": "{{count}} coins",
@@ -2953,7 +2953,9 @@
         "escaped": "It got away! Cast again.",
         "clean": "It's already clean!",
         "missing": "Some things are missing from the barn.",
-        "notSeason": "This recipe is only for Christmas."
+        "notSeason": "This recipe is only for Christmas.",
+        "nothingHere": "Nothing to remove here.",
+        "decorWait": "Saving up coins. {{seconds}} s left."
       },
       "crops": {
         "carrot": "Carrot",
@@ -3039,7 +3041,13 @@
         "scarf": "Wool scarf",
         "lemonade": "Honey lemonade",
         "christmasCookies": "Christmas cookies"
-      }
+      },
+      "removeBtn": "Remove",
+      "removeDone": "Done",
+      "removeHelp": "Tap what you want to remove.",
+      "removeAsk": "Remove: {{name}}?",
+      "removeRefund": "You get 🪙 {{coins}} back.",
+      "fullHint": "No free spot left here. Use 🗑️ Remove to make space."
     },
     "storyMaker": {
       "intro": "Let's make up stories! Pick a game.",

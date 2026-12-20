@@ -6,17 +6,18 @@ Juego de granja para Peques (sección Descubrir): plantar, esperar, cosechar, ga
 
 - `catalog.js`: semillas, animales, adornos, precio de los huertos, niveles (XP) y regalo al subir de nivel.
 - `model.js`: reglas como funciones puras (`tapPlot`, `tapPen`, `buyPlot`, `buyItem`, `sanitize`…). Reciben el estado y `now`, y devuelven `{ state, fx, msg, levelUp }`.
-- `Field.js`: escena de Phaser (lienzo 1000 × 700). Solo dibuja el estado que le pasa React y avisa de los toques (`onTap({ type: 'plot'|'pen'|'tree'|'pond'|'house', index })`). Casa y huertos a la izquierda; corral (una fila de 4), frutales (3) y lago a la derecha.
-- `index.js`: `createFarm({ parent, onTap })` → `{ setFarm, effect, shake, destroy }`.
+- `Field.js`: escena de Phaser (lienzo 1000 × 700). Solo dibuja el estado que le pasa React y avisa de los toques (`onTap({ type: 'plot'|'pen'|'tree'|'decor'|'pond'|'house', index })`). Casa y huertos a la izquierda; corral (una fila de 4), frutales (3) y lago a la derecha.
+- `index.js`: `createFarm({ parent, onTap })` → `{ setFarm, effect, shake, setRemoveMode, destroy }`.
 - `src/pages/Games/Farm.jsx` + `Farm.css`: barra de monedas, nivel y estación, semillas, tienda, avisos y cartel de subir de nivel (React).
 - `src/pages/Games/FarmBarn.jsx`: ventana del granero (pedidos, cocina y lo guardado).
 
 ## Reglas
 
 - 16 huertos (4 × 4); se empieza con 6 y 50 monedas. El siguiente huerto cuesta 50, 100, 150…; solo se puede comprar el que sigue (el candado con precio).
-- Tocar tierra vacía planta la semilla elegida (cuesta monedas). Mientras crece sale una gota 💧: regar hace que crezca el doble de rápido desde ese momento. Cuando brilla ✨, tocar cosecha: monedas y estrellas (XP).
+- Tocar tierra vacía planta la semilla elegida (cuesta monedas); una etiqueta redonda arriba a la izquierda del huerto muestra qué se plantó mientras aún es un brote. Mientras crece sale una gota 💧: regar hace que crezca el doble de rápido desde ese momento. Cuando brilla ✨, tocar cosecha: monedas y estrellas (XP).
 - Corral con 4 sitios. Un animal tiene hambre (🌾): tocar le da de comer; pasado su tiempo da su producto (🥚 🥛 🧶 🍯) y tocar lo recoge. Un sitio vacío abre la tienda.
-- Adornos (6 sitios): solo decoran y dan un poco de XP.
+- Adornos (6 sitios): dan un poco de XP al comprarlos y juntan moneditas (`coins` cada `every` segundos del catálogo: 🌷 1/2 min … ⛲ 8/6 min). Una barra amarilla muestra lo que falta; cuando salta 🪙, tocar el adorno las recoge (no se acumulan más). Un sitio vacío abre la tienda en «Enfeites». Partidas de antes empiezan con las monedas listas.
+- **Tirar** (botón 🗑️ de la barra): en ese modo cada cosa que se puede quitar (planta, animal, árbol o adorno) lleva una 🗑️; tocarla pregunta y, si se dice que sí, la quita y devuelve la mitad de lo que costó (`removeInfo`/`removeAt`), dejando el sitio libre para comprar otra cosa. Si la tienda no tiene sitio libre en una pestaña, lo dice y sugiere 🗑️.
 - **Árboles frutales** (3 sitios, pestaña «Árboles» de la tienda): manzano, naranjo, cerezo y limonero (desde el nivel 2). Cada fase solo avanza regada (💧): arbolito → florece → fruta ✨. Al recoger la fruta caen las hojas 🍂 y hay que barrerlas (🧹, +2 XP); luego vuelve a tener sed. **Pinito de Navidad** 🎄: solo se vende en Navidad (`isChristmasSeason()`), da regalos 🎁 y suelta agujas; si ya está plantado se queda todo el año.
 - **Malas hierbas**: salen solas en los huertos vacíos (media `WEED_MEAN`, también con el juego cerrado, hasta una hora); no se puede plantar encima; tocarlas las arranca (+1 XP).
 - **Granero** (Luis prefirió el granero a una casa): las dos ventanas y el portón se ensucian solos (`DIRT_MEAN`); tocarlas las limpia (+1 XP). En Navidad nieva en el tejado y se acumula nieve en la puerta (`SNOW_MEAN`); tocarla la quita (+2 XP).
@@ -40,7 +41,7 @@ Dice el objetivo al abrir y «¡Has subido de nivel!». Ambas frases están en `
 
 ## Ideas para siguientes versiones
 
-Sonidos, más semillas y animales, pedidos (entregar cosechas a cambio de premios), mover adornos, cosechar varias cosas con un gesto, estaciones del año. El progreso de la granja aún no viaja con la cuenta del jugador (`SYNCED` mezcla listas uniendo, y eso rompería los huertos).
+Sonidos, más semillas y animales, mover adornos de sitio, cosechar varias cosas con un gesto.
 
 ## Registro de cambios
 
@@ -49,3 +50,4 @@ Sonidos, más semillas y animales, pedidos (entregar cosechas a cambio de premio
 - 2026-12-20: árboles frutales (regar, recoger, barrer hojas), pinito de Navidad, malas hierbas, granero más bonito que se ensucia y con nieve en Navidad, corral más pequeño y lago para pescar; lienzo de 1000 × 700.
 - 2026-12-20: la granja va con la cuenta del jugador (se sincroniza y no se comparte con otra cuenta del mismo dispositivo).
 - 2026-12-20: arreglo: tocar un botón de la tienda o del granero ya no toca también el campo de debajo (Phaser escuchaba los toques de toda la ventana; ahora `input.windowEvents: false`).
+- 2026-12-20: etiqueta con el icono de lo plantado en cada huerto; botón 🗑️ Tirar para quitar plantas, animales, árboles y adornos (devuelve la mitad); los adornos juntan moneditas que se recogen tocándolos.
