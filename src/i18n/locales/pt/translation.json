@@ -1734,7 +1734,10 @@
       "solved": "resolvido",
       "allDone": "Resolveste o último desafio. És um verdadeiro manitas!",
       "stuckTitle": "Ups, não há espaço!",
-      "stuckText": "Nenhum parafuso livre tem uma caixa da sua cor com espaço. Não faz mal: desfaz a última jogada ou começa de novo."
+      "stuckText": "Nenhum parafuso livre tem uma caixa da sua cor com espaço. Não faz mal: desfaz a última jogada ou começa de novo.",
+      "finish": "Terminar sozinho",
+      "finishing": "A terminar…",
+      "finishHint": "Já não podes ficar preso: os parafusos que faltam saem sozinhos"
     },
     "sudoku": {
       "goal": "Preenche cada quadrado vazio para que cada linha, cada coluna e cada caixa tenham todos os desenhos ou números uma só vez.",
