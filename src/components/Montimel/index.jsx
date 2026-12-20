@@ -145,7 +145,13 @@ export default function Montimel() {
             </a>
           }
         >
-          <iframe className="montimel-frame" src={SITE_URL} title={t('montimel.frameTitle')} />
+          <iframe
+            className="montimel-frame"
+            src={SITE_URL}
+            title={t('montimel.frameTitle')}
+            sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-forms"
+            referrerPolicy="no-referrer"
+          />
           <p className="montimel-note">{t('montimel.note')}</p>
         </Modal>
       )}
