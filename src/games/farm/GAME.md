@@ -47,3 +47,4 @@ Sonidos, más semillas y animales, pedidos (entregar cosechas a cambio de premio
 - 2026-12-19: primera versión.
 - 2026-12-20 (PR #115): granero con lo guardado, cocina, pedidos de los vecinos y estaciones del año.
 - 2026-12-20: árboles frutales (regar, recoger, barrer hojas), pinito de Navidad, malas hierbas, granero más bonito que se ensucia y con nieve en Navidad, corral más pequeño y lago para pescar; lienzo de 1000 × 700.
+- 2026-12-20: arreglo: tocar un botón de la tienda o del granero ya no toca también el campo de debajo (Phaser escuchaba los toques de toda la ventana; ahora `input.windowEvents: false`).
