@@ -6,6 +6,7 @@ import { COIN_STEPS, MACHINES, evaluateSpin, randomSymbol, spinGrid, totalBetOf 
 import { earn, spend, useWallet } from '../../../games/casino/wallet';
 import { sfx } from '../../../games/casino/sfx';
 import CasinoBar from './CasinoBar';
+import CasinoLounge from './CasinoLounge';
 import './Casino.css';
 
 const rng = randomRng();
@@ -224,7 +225,7 @@ const SlotMachine = ({ machineId }) => {
   );
 };
 
-export const SlotFruits = () => <SlotMachine machineId="slotFruits" />;
-export const SlotPirate = () => <SlotMachine machineId="slotPirate" />;
-export const SlotCosmic = () => <SlotMachine machineId="slotCosmic" />;
+export const SlotFruits = () => <CasinoLounge><SlotMachine machineId="slotFruits" /></CasinoLounge>;
+export const SlotPirate = () => <CasinoLounge><SlotMachine machineId="slotPirate" /></CasinoLounge>;
+export const SlotCosmic = () => <CasinoLounge><SlotMachine machineId="slotCosmic" /></CasinoLounge>;
 export default SlotFruits;

@@ -3347,6 +3347,31 @@
         "K": "king",
         "A": "ace"
       },
+      "lounge": {
+        "sign": "Grand Casino",
+        "callWaiter": "Call the waiter",
+        "hello": "Hello! Anything from the bar?",
+        "menuTitle": "Bar menu",
+        "menuHint": "Paid with pretend coins. Everything is alcohol-free.",
+        "noThanks": "No, thanks",
+        "goodLuck": "Very well! Good luck. 🍀",
+        "later": "I'll come back later. Good luck!",
+        "served": "Here you are: {{name}}! Enjoy. 🍀",
+        "noCoins": "Oops, you don't have enough coins for {{name}}. Maybe next time!",
+        "sip": "Take a sip of {{name}}",
+        "drinks": {
+          "cola": "Cola soda",
+          "water": "Cool water",
+          "orange": "Orange juice",
+          "lemonade": "Lemonade",
+          "coffee": "Coffee",
+          "tea": "Tea",
+          "shake": "Strawberry shake",
+          "mocktail": "Mocktail",
+          "popcorn": "Popcorn",
+          "icecream": "Ice cream"
+        }
+      },
       "suits": {
         "s": "spades",
         "h": "hearts",
