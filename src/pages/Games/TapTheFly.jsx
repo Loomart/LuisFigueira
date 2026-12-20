@@ -4,7 +4,7 @@ import GameSettingsGate from '../../components/GameSettingsGate';
 import MusicControl from '../../components/MusicControl';
 import { STORAGE_KEYS } from '../../config/constants';
 import { useRankedScore } from '../../hooks/usePlayer';
-import { useConsent } from '../../context/useConsent';
+import { useCanPersist } from '../../hooks/useCanPersist';
 import useSpeech from '../../hooks/useSpeech';
 import { voiceLine } from '../../lib/voice/text';
 import { createEngine } from '../../games/tapTheFly/engine';
@@ -169,8 +169,7 @@ const Play = ({ settings, muted, onMute, onEnd, track }) => {
 const TapTheFly = ({ settings }) => {
   const { t, i18n } = useTranslation();
   const speak = useSpeech();
-  const { consent } = useConsent() || { consent: { preferences: false } };
-  const canPersist = Boolean(consent?.preferences);
+  const canPersist = useCanPersist();
   const [prefs, setPrefs] = useState(() => loadPrefs(canPersist));
   const [phase, setPhase] = useState('intro'); // intro | play | end
   const [run, setRun] = useState(0);

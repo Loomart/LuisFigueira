@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
-import { useConsent } from '../../context/useConsent';
+import { useCanPersist } from '../../hooks/useCanPersist';
 import GameSettingsGate from '../../components/GameSettingsGate';
 import { STORAGE_KEYS } from '../../config/constants';
 import { numberWord } from '../../lib/voice/text';
@@ -377,8 +377,7 @@ const LevelSelect = ({ progress, canPersist, onPick }) => {
 
 const LettersNumbers = ({ settings }) => {
   const { t } = useTranslation();
-  const { consent } = useConsent() || { consent: { preferences: false } };
-  const canPersist = !!consent?.preferences;
+  const canPersist = useCanPersist();
   const [progress, setProgress] = useState(() => loadProgress(canPersist));
   const [index, setIndex] = useResumeState('lettersNumbers', 'level', null);
   const raw = t('games.alphabet.letters', { returnObjects: true });
