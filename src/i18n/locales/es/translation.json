@@ -3550,6 +3550,13 @@
       "debt": "Debes {{count}}",
       "repay": "Devolver préstamo ({{count}})",
       "repaid": "Préstamo devuelto: {{count}} monedas."
+    },
+    "crashed": {
+      "title": "¡Uy! Este juego se ha atascado.",
+      "text": "Algo ha fallado al abrir el juego. Prueba otra vez; si vuelve a pasar, avisa con el botón de la mariquita.",
+      "reloadText": "La web se ha actualizado mientras estaba abierta. Recarga la página para traer la versión nueva.",
+      "retry": "Probar otra vez",
+      "reload": "Recargar la página"
     }
   },
   "projects": {

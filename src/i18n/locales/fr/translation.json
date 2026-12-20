@@ -3544,6 +3544,13 @@
       "debt": "Vous devez {{count}}",
       "repay": "Rembourser le prêt ({{count}})",
       "repaid": "Prêt remboursé : {{count}} pièces."
+    },
+    "crashed": {
+      "title": "Oups ! Ce jeu est bloqué.",
+      "text": "Un problème est survenu à l'ouverture du jeu. Réessaie ; si cela recommence, préviens-nous avec le bouton de la coccinelle.",
+      "reloadText": "Le site a été mis à jour pendant qu'il était ouvert. Recharge la page pour obtenir la nouvelle version.",
+      "retry": "Réessayer",
+      "reload": "Recharger la page"
     }
   },
   "projects": {

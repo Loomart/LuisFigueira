@@ -3529,6 +3529,13 @@
       "debt": "You owe {{count}}",
       "repay": "Pay back loan ({{count}})",
       "repaid": "Loan paid back: {{count}} coins."
+    },
+    "crashed": {
+      "title": "Oops! This game got stuck.",
+      "text": "Something went wrong while opening the game. Try again; if it happens again, tell us with the ladybird button.",
+      "reloadText": "The site was updated while it was open. Reload the page to get the new version.",
+      "retry": "Try again",
+      "reload": "Reload the page"
     }
   },
   "projects": {
