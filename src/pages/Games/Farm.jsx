@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
-import { useConsent } from '../../context/useConsent';
+import { useCanPersist } from '../../hooks/useCanPersist';
 import { useRankedScore } from '../../hooks/usePlayer';
 import { useGameSettings } from '../../hooks/useGameSettings';
 import { STORAGE_KEYS } from '../../config/constants';
@@ -17,7 +17,8 @@ import {
 import FarmBarn from './FarmBarn';
 import './Farm.css';
 
-// La granja se guarda en localStorage solo con consentimiento de preferencias; si no,
+// La granja se guarda en localStorage con consentimiento de preferencias o con la cuenta sincronizada
+// (viaja con la cuenta, src/lib/progressSync.js); si no,
 // vive en memoria mientras la página siga abierta.
 let memoryFarm = null;
 const loadFarm = (canPersist) => {
@@ -133,8 +134,7 @@ const Shop = ({ farm, snowy, onBuy, onBuyPlot, onClose, onRestart, startTab }) =
 const Farm = () => {
   const { t } = useTranslation();
   const speak = useSpeech();
-  const { consent } = useConsent() || { consent: { preferences: false } };
-  const canPersist = !!consent?.preferences;
+  const canPersist = useCanPersist();
   const { settings } = useGameSettings('farm');
   const speed = Math.max(1, Number(settings?.speed) || 1);
   const snowy = isChristmasSeason();

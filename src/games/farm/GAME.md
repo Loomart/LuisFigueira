@@ -32,7 +32,7 @@ Juego de granja para Peques (sección Descubrir): plantar, esperar, cosechar, ga
 
 ## Guardado
 
-Todo el estado en `localStorage` (`STORAGE_KEYS.FARM`, `game.farm.state`) solo con consentimiento de preferencias; si no, en memoria mientras la página siga abierta. `sanitize()` descarta un estado de otra versión (`v`) o con datos raros.
+Todo el estado en `localStorage` (`STORAGE_KEYS.FARM`, `game.farm.state`) con consentimiento de preferencias o con la cuenta del jugador (`useCanPersist`); si no, en memoria mientras la página siga abierta. Viaja con la cuenta (`SYNCED` en `src/lib/progressSync.js`): la granja no se mezcla por partes, se queda entera la que tenga más experiencia (`xp`). Cada cuenta tiene su granja aunque compartan dispositivo. `sanitize()` descarta un estado de otra versión (`v`) o con datos raros.
 
 ## Voz
 
@@ -47,3 +47,5 @@ Sonidos, más semillas y animales, pedidos (entregar cosechas a cambio de premio
 - 2026-12-19: primera versión.
 - 2026-12-20 (PR #115): granero con lo guardado, cocina, pedidos de los vecinos y estaciones del año.
 - 2026-12-20: árboles frutales (regar, recoger, barrer hojas), pinito de Navidad, malas hierbas, granero más bonito que se ensucia y con nieve en Navidad, corral más pequeño y lago para pescar; lienzo de 1000 × 700.
+- 2026-12-20: la granja va con la cuenta del jugador (se sincroniza y no se comparte con otra cuenta del mismo dispositivo).
+- 2026-12-20: arreglo: tocar un botón de la tienda o del granero ya no toca también el campo de debajo (Phaser escuchaba los toques de toda la ventana; ahora `input.windowEvents: false`).

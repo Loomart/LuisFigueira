@@ -68,3 +68,10 @@ export const deleteSave = async (id, canPersist) => {
   if (!canPersist) return;
   try { await run('readwrite', (s) => s.delete(id)); } catch { /* no-op */ }
 };
+
+/** Borra todas las partidas (al cambiar de cuenta en el mismo navegador). */
+export const clearSaves = async () => {
+  memory.clear();
+  if (typeof indexedDB === 'undefined') return;
+  try { await run('readwrite', (s) => s.clear()); } catch { /* no-op */ }
+};
