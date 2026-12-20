@@ -24,6 +24,9 @@ export function createBoard({ parent, onChange, onWin }) {
     height: HEIGHT,
     transparent: true,
     banner: false,
+    // Tablero de puzles/granja: 30 fps bastan y ahorran batería (en móvil, 60 fps constantes la gastan).
+    fps: { limit: 30 },
+    render: { powerPreference: 'low-power' },
     audio: { noAudio: true },
     scale: { mode: Phaser.Scale.FIT, autoCenter: Phaser.Scale.CENTER_BOTH },
     scene: [Board],

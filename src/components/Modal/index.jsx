@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { useTranslation } from 'react-i18next';
 import useDialog from '../../hooks/useDialog';
+import { holdCalm, releaseCalm } from '../../lib/calm';
 import './Modal.css';
 
 /**
@@ -16,6 +17,13 @@ const Modal = ({ title, onClose, children, actions, className = '', fullscreenBu
   const dialogRef = useDialog(onClose);
   const canFullscreen = fullscreenButton && typeof document !== 'undefined' && document.fullscreenEnabled;
   const [isFull, setIsFull] = useState(false);
+
+  // Con un modal abierto la página de detrás está tapada: sus adornos animados no deben gastar batería.
+  useEffect(() => {
+    const id = Symbol('modal');
+    holdCalm(id);
+    return () => releaseCalm(id);
+  }, []);
 
   // Pantalla completa de TODA la página (no solo del diálogo): así los avisos y paneles que se pintan
   // fuera del diálogo (música, tiempo de juego, overlays de las aventuras) siguen visibles y no se queda la pantalla oscura.

@@ -23,6 +23,9 @@ export function createFarm({ parent, onTap }) {
     height: HEIGHT,
     backgroundColor: '#74b95a',
     banner: false,
+    // Tablero de puzles/granja: 30 fps bastan y ahorran batería (en móvil, 60 fps constantes la gastan).
+    fps: { limit: 30 },
+    render: { powerPreference: 'low-power' },
     audio: { noAudio: true },
     scale: { mode: Phaser.Scale.FIT, autoCenter: Phaser.Scale.CENTER_BOTH },
     scene: [Field],
