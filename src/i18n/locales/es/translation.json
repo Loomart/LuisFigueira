@@ -3368,6 +3368,31 @@
         "K": "rey",
         "A": "as"
       },
+      "lounge": {
+        "sign": "Gran Casino",
+        "callWaiter": "Llamar al camarero",
+        "hello": "¡Buenas! ¿Le apetece algo del bar?",
+        "menuTitle": "Carta del bar",
+        "menuHint": "Se paga con monedas ficticias. Todo sin alcohol.",
+        "noThanks": "No, gracias",
+        "goodLuck": "¡Muy bien! Que tenga suerte. 🍀",
+        "later": "Vuelvo más tarde. ¡Suerte!",
+        "served": "¡Aquí tiene: {{name}}! Que lo disfrute. 🍀",
+        "noCoins": "Vaya, no le llegan las monedas para {{name}}. ¡Otra vez será!",
+        "sip": "Beber un sorbo de {{name}}",
+        "drinks": {
+          "cola": "Refresco de cola",
+          "water": "Agua fresca",
+          "orange": "Zumo de naranja",
+          "lemonade": "Limonada",
+          "coffee": "Café",
+          "tea": "Té",
+          "shake": "Batido de fresa",
+          "mocktail": "Cóctel sin alcohol",
+          "popcorn": "Palomitas",
+          "icecream": "Helado"
+        }
+      },
       "suits": {
         "s": "picas",
         "h": "corazones",

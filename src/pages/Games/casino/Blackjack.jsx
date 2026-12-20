@@ -6,6 +6,7 @@ import * as bj from '../../../games/casino/blackjack';
 import { earn, spend, useWallet } from '../../../games/casino/wallet';
 import { sfx } from '../../../games/casino/sfx';
 import CasinoBar from './CasinoBar';
+import CasinoLounge from './CasinoLounge';
 import ChipPicker from './ChipPicker';
 import PlayingCard from './PlayingCard';
 import './Casino.css';
@@ -170,4 +171,6 @@ const Blackjack = () => {
   );
 };
 
-export default Blackjack;
+const BlackjackInLounge = () => <CasinoLounge><Blackjack /></CasinoLounge>;
+
+export default BlackjackInLounge;
