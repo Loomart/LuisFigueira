@@ -4518,7 +4518,8 @@
           "Un adulte doit se connecter pour utiliser les jeux et les pages Crypto et Généalogie. Dans les jeux, créer un joueur est facultatif : cela sert seulement à enregistrer les scores d'un enfant et à les afficher dans les classements, et doit être fait par un parent ou un tuteur.",
           "Quand un adulte se connecte, nous enregistrons son adresse e-mail ou l'identifiant du compte du service qu'il choisit (Google, Apple, Microsoft et d'autres). Ce service peut aussi transmettre le nom et la photo de profil du compte de l'adulte ; nous ne les affichons ni ne les utilisons jamais.",
           "Pour l'enfant, nous enregistrons seulement un surnom fait de mots fixes (un animal, un mot et un numéro, rien n'est tapé à la main), son meilleur score dans chaque jeu classé et la date du consentement de l'adulte. Nous ne collectons ni le vrai nom, ni l'âge, ni la photo, ni la localisation, ni les coordonnées de l'enfant.",
-          "Tirage de Noël (du 1er décembre au 6 janvier) : chaque joueur reçoit un seul billet à 5 chiffres, conservé avec son joueur et supprimé avec lui. C'est gratuit, sans achat, et visible uniquement depuis le compte du joueur. Si tu gagnes, c'est toi qui nous écris via le formulaire de contact et ce n'est qu'alors que nous traitons les données envoyées pour remettre le cadeau."
+          "Tirage de Noël (du 1er décembre au 6 janvier) : chaque joueur reçoit un seul billet à 5 chiffres, conservé avec son joueur et supprimé avec lui. C'est gratuit, sans achat, et visible uniquement depuis le compte du joueur. Si tu gagnes, c'est toi qui nous écris via le formulaire de contact et ce n'est qu'alors que nous traitons les données envoyées pour remettre le cadeau.",
+          "Animal Tamagotchi : si tu es connecté, le site enregistre dans ton compte l’état de ton animal (faim, humeur, âge et peu d’autre). Il ne contient aucune donnée personnelle et est supprimé avec le compte."
         ]
       },
       {
@@ -4798,5 +4799,78 @@
     "error": "Le signalement n'a pas pu être envoyé. Réessayez dans un moment.",
     "wait": "Attendez {{seconds}} s avant d'envoyer un autre signalement.",
     "privacy": "Le signalement inclut la page ou le jeu ouvert, la langue, le mode et le type de navigateur. N'écrivez pas de données personnelles."
+  },
+  "tamagotchi": {
+    "title": "Tamagotchi",
+    "pet": "Ton Tamagotchi : touche pour ouvrir l’appareil, glisse pour le déplacer",
+    "menu": "Menu du Tamagotchi",
+    "stages": {
+      "egg": "Œuf",
+      "baby": "Bébé",
+      "child": "Enfant",
+      "teen": "Jeune",
+      "adult": "Adulte"
+    },
+    "stats": {
+      "hunger": "Faim",
+      "fun": "Humeur",
+      "energy": "Énergie",
+      "health": "Santé"
+    },
+    "actions": {
+      "meal": "Repas",
+      "snack": "Friandise",
+      "play": "Jouer",
+      "clean": "Nettoyer",
+      "medicine": "Médicament",
+      "sleep": "Lumière (dormir)",
+      "status": "État"
+    },
+    "buttons": {
+      "a": "Bouton A : icône suivante",
+      "b": "Bouton B : valider",
+      "c": "Bouton C : fermer"
+    },
+    "age": {
+      "minutes_one": "{{count}} minute",
+      "minutes_other": "{{count}} minutes",
+      "hours_one": "{{count}} heure",
+      "hours_other": "{{count}} heures",
+      "days_one": "{{count}} jour",
+      "days_other": "{{count}} jours"
+    },
+    "generation": "Animal n° {{n}}",
+    "moods": {
+      "egg": "Il va bientôt éclore…",
+      "happy": "Il est content !",
+      "ok": "Tout est calme.",
+      "hungry": "Il a faim !",
+      "sad": "Il est triste.",
+      "tired": "Il a sommeil.",
+      "sick": "Il est malade !",
+      "sleep": "Zzz…",
+      "dead": ""
+    },
+    "msg": {
+      "ate": "Miam miam !",
+      "played": "Quel amusement !",
+      "cleaned": "Tout propre !",
+      "healed": "Il va mieux !",
+      "sleep": "Bonne nuit…",
+      "wake": "Bonjour !",
+      "full": "Il n’a pas faim.",
+      "tired": "Trop fatigué pour jouer.",
+      "hungry": "Trop faim pour jouer.",
+      "nothing": "Rien à nettoyer.",
+      "healthy": "Il n’est pas malade.",
+      "rested": "Il n’a pas sommeil.",
+      "sleeping": "Il dort.",
+      "egg": "C’est encore un œuf.",
+      "dead": "Il n’est plus avec nous.",
+      "unknown": ""
+    },
+    "dead": "Il est parti au paradis des Tamagotchi…",
+    "newEgg": "Nouvel œuf",
+    "hide": "Cacher"
   }
 }

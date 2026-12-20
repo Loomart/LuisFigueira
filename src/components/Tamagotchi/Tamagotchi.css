@@ -1,0 +1,107 @@
+/* Tamagotchi: mascota de píxeles que pasea por la web y aparato de huevo con pantalla LCD. */
+.tama-pet {
+  position: fixed;
+  z-index: 855; /* bajo la nieve (900) y los modales (1000) */
+  width: 64px;
+  height: 64px;
+  pointer-events: none;
+  transition: left 2.6s linear, bottom 0.45s cubic-bezier(0.5, 0, 1, 0.7);
+}
+.tama-pet.dragging { transition: none; }
+.tama-hit {
+  position: absolute;
+  inset: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: grab;
+  pointer-events: auto;
+  touch-action: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.tama-pet.dragging .tama-hit { cursor: grabbing; }
+.tama-hit:focus-visible { outline: 2px solid #ffd45a; outline-offset: 3px; border-radius: 14px; }
+.tama-body { display: block; width: 100%; height: 100%; transform: scaleX(var(--face, 1)); transform-origin: 50% 100%; }
+.tama-sprite { width: 100%; height: 100%; display: block; filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.35)); }
+.tama-shadow {
+  position: absolute; left: 14%; right: 14%; bottom: -3px; height: 6px; border-radius: 50%;
+  background: rgba(0, 0, 0, 0.25); filter: blur(2px); z-index: -1;
+}
+.tama-pet.walk .tama-body { animation: tamaWalk 0.42s steps(2) infinite; }
+.tama-pet.jump .tama-body { animation: tamaJump 0.9s ease-in-out; }
+.tama-pet.dead .tama-body { animation: tamaFloat 2.4s ease-in-out infinite; opacity: 0.85; }
+.tama-pet.asleep .tama-body { animation: tamaBreathe 3s ease-in-out infinite; }
+.tama-pet.idle:not(.dead):not(.asleep) .tama-body { animation: tamaIdle 1.6s steps(2) infinite; }
+.tama-alert {
+  position: absolute; top: -10px; right: -2px; width: 20px; height: 20px; border-radius: 50%;
+  background: #ff5a6e; color: #fff; font: 700 14px/20px system-ui, sans-serif; text-align: center;
+  animation: tamaPing 1s ease-in-out infinite;
+}
+.tama-zzz { position: absolute; top: -14px; right: 0; font: 700 12px/1 monospace; color: #6d7bff; animation: tamaFloat 2s ease-in-out infinite; }
+
+@keyframes tamaWalk { 0% { transform: scaleX(var(--face, 1)) translateY(0); } 50% { transform: scaleX(var(--face, 1)) translateY(-4px); } }
+@keyframes tamaJump {
+  0%, 100% { transform: scaleX(var(--face, 1)) translateY(0) scaleY(1); }
+  15% { transform: scaleX(var(--face, 1)) translateY(0) scaleY(0.82); }
+  50% { transform: scaleX(var(--face, 1)) translateY(-46px) scaleY(1.08); }
+  85% { transform: scaleX(var(--face, 1)) translateY(0) scaleY(0.85); }
+}
+@keyframes tamaIdle { 50% { transform: scaleX(var(--face, 1)) translateY(-2px); } }
+@keyframes tamaBreathe { 50% { transform: scaleX(var(--face, 1)) scaleY(0.94); } }
+@keyframes tamaFloat { 50% { transform: scaleX(var(--face, 1)) translateY(-8px); } }
+@keyframes tamaPing { 50% { transform: scale(1.25); } }
+
+/* Aparato: huevo de plástico con pantalla, iconos y tres botones. */
+.tama-device {
+  position: fixed;
+  z-index: 1001;
+  width: 268px;
+  padding: 14px 18px 12px;
+  border-radius: 48% 48% 46% 46% / 38% 38% 62% 62%;
+  background: radial-gradient(circle at 35% 20%, #ffe0f0, #ff8fc0 55%, #e0569a);
+  border: 3px solid #b23a7c;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45), inset 0 3px 6px rgba(255, 255, 255, 0.55), inset 0 -6px 10px rgba(120, 20, 70, 0.35);
+  font-family: ui-monospace, 'Courier New', monospace;
+  color: #23301a;
+}
+.tama-menu { display: flex; justify-content: center; gap: 2px; padding-top: 22px; }
+.tama-icon {
+  width: 30px; height: 30px; padding: 0; border: 2px solid transparent; border-radius: 8px;
+  background: rgba(255, 255, 255, 0.35); font-size: 16px; line-height: 1; cursor: pointer;
+}
+.tama-icon.on { border-color: #23301a; background: #fff; }
+.tama-icon:focus-visible, .tama-buttons button:focus-visible, .tama-link:focus-visible { outline: 2px solid #ffd45a; outline-offset: 2px; }
+.tama-lcd {
+  margin: 8px 6px 10px; border-radius: 10px; border: 4px solid #5d2a48;
+  background: #c4d19c; box-shadow: inset 0 0 12px rgba(35, 48, 26, 0.45);
+  min-height: 150px; position: relative; overflow: hidden;
+}
+.tama-lcd::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: repeating-linear-gradient(0deg, rgba(35, 48, 26, 0.07) 0 1px, transparent 1px 3px); }
+.tama-view { position: relative; height: 150px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; padding: 6px; }
+.tama-view .tama-sprite { width: 84px; height: 84px; filter: grayscale(0.55) contrast(1.1); animation: tamaIdle 1.4s steps(2) infinite; }
+.tama-view.mood-dead .tama-sprite { animation: tamaFloat 2.4s ease-in-out infinite; }
+.tama-poop-slot { position: absolute; bottom: 32px; left: calc(10px + var(--i) * 22px); }
+.tama-poop { width: 20px; height: 17px; display: block; }
+.tama-skull { position: absolute; top: 8px; left: 10px; font-size: 18px; }
+.tama-view .tama-zzz { top: 10px; right: 22px; }
+.tama-note { margin: 4px 0 0; font-size: 12px; font-weight: 700; text-align: center; min-height: 16px; }
+.tama-status { padding: 8px 10px; font-size: 12px; }
+.tama-status p { margin: 0 0 6px; font-weight: 700; }
+.tama-small { font-size: 11px; opacity: 0.75; margin-top: 6px !important; }
+.tama-hearts { display: flex; justify-content: space-between; align-items: center; margin: 3px 0; }
+.tama-hearts b { letter-spacing: 3px; font-weight: 400; }
+.tama-hearts i { font-style: normal; color: rgba(35, 48, 26, 0.25); }
+.tama-hearts i.on { color: #23301a; }
+.tama-buttons { display: flex; justify-content: center; gap: 18px; }
+.tama-buttons button {
+  width: 38px; height: 38px; border-radius: 50%; border: 2px solid #b23a7c;
+  background: radial-gradient(circle at 35% 30%, #fff3a0, #ffc83d 60%, #d99a14);
+  font: 700 14px monospace; color: #5a3a00; cursor: pointer; box-shadow: 0 3px 0 #a56a00;
+}
+.tama-buttons button:active { transform: translateY(2px); box-shadow: 0 1px 0 #a56a00; }
+.tama-foot { display: flex; justify-content: center; gap: 12px; margin-top: 6px; padding-bottom: 8px; }
+.tama-link { background: none; border: 0; padding: 2px 4px; color: #5a1840; font: 600 11px monospace; text-decoration: underline; cursor: pointer; }
+
+@media (prefers-reduced-motion: reduce) {
+  .tama-pet, .tama-pet * , .tama-view *, .tama-alert, .tama-zzz { animation: none !important; transition: none !important; }
+}
