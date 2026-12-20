@@ -3320,7 +3320,6 @@
       "inPlay": "{{count}} in play",
       "onTable": "{{count}} on the table",
       "bestHint": "Your coin record",
-      "refill": "Refill {{count}} free coins",
       "mute": "Mute sounds",
       "unmute": "Turn sounds on",
       "seatedBack": "We gave you back {{count}} coins that were left on the table.",
@@ -3330,7 +3329,7 @@
       "bet": "Bet",
       "chip": "Chip value",
       "rules": "Rules",
-      "fake": "Pretend coins just for fun: no real money is bet here and coins can't be bought. If you run out, you get more for free.",
+      "fake": "Pretend coins just for fun: no real money is bet here and coins can't be bought. If you run out, you can take a loan, at most one a day.",
       "cardHidden": "Face-down card",
       "cardName": "{{rank}} of {{suit}}",
       "ranks": {
@@ -3523,7 +3522,13 @@
         "freeWon": "{{count}} free spins!",
         "freeTotal": "Free spins total: {{count}}",
         "noWin": "No win"
-      }
+      },
+      "loan": "Borrow {{count}}",
+      "loanTaken": "Loan granted: {{count}} coins. Next loan tomorrow.",
+      "loanTomorrow": "That's all the coins for today! Take a break and come back tomorrow: the bank will lend you more. 🌙",
+      "debt": "You owe {{count}}",
+      "repay": "Pay back loan ({{count}})",
+      "repaid": "Loan paid back: {{count}} coins."
     }
   },
   "projects": {

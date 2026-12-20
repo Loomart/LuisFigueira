@@ -14,7 +14,8 @@ Seis juegos en la sección **Casino** de `/games` (`category: 'casino'`, `audien
 ## Monedas
 
 - **Ficticias**: nunca dinero real, no se compran y no hay nada que cobrar. Cada pantalla lo dice (`games.casino.fake`).
-- **Un solo monedero** para los seis juegos (`wallet.js`, `useWallet()`): 1000 monedas al empezar; si bajan de 50 y no hay monedas en la mesa de Hold'em, botón para recargar 1000 gratis. Guarda también el récord (`best`) y el silencio.
+- **Un solo monedero** para los seis juegos (`wallet.js`, `useWallet()`): 1000 monedas al empezar. Guarda también el récord (`best`) y el silencio.
+- **Préstamo, uno al día**: si bajan de 50 y no hay monedas en la mesa de Hold'em, botón «Pedir préstamo» de 1000 (`takeLoan`). Queda como deuda (`debt`, se ve en la barra) y apunta el día local (`lastLoan`); si ya se pidió hoy sale un mensaje amable para volver mañana (`loanTomorrow`), para no pasar el día jugando. La deuda se puede devolver cuando quedan al menos 100 monedas después (`repayLoan`); no devolverla no bloquea nada.
 - Se guarda en `localStorage` (`STORAGE_KEYS.CASINO`) cuando el juego puede guardar (`useCanPersist`: cookies de preferencias o jugador con sesión). Está en `SYNCED` de `src/lib/progressSync.js`, así viaja con la cuenta (al mezclar gana el número mayor).
 - Las monedas apostadas se quitan al girar/repartir y se cobran al terminar. Si se cierra el juego con la ruleta o los rodillos girando, el premio se cobra igual (al desmontar).
 - En Hold'em se lleva a la mesa una cantidad (`buyIn`) y queda apuntada en `seated.holdem`; al levantarse vuelve al saldo. Si la partida se pierde (p. ej. recargar sin consentimiento), al abrir el juego `CasinoBar` devuelve esas monedas.
