@@ -100,10 +100,15 @@ export const trackSection = (path) => {
   resume();
 };
 
+/** Juego abierto ahora ('' = ninguno), aunque la medición esté desactivada. */
+let openDetail = '';
+export const currentDetail = () => openDetail;
+
 /** Dentro de una sección, el detalle (p. ej. el juego abierto). '' = ninguno. */
 export const trackDetail = (value) => {
-  if (!enabled() || !section) return;
   const clean = String(value || '').replace(/[^A-Za-z0-9_-]/g, '').slice(0, 40);
+  openDetail = clean; // también sin medición: lo usa el aviso de incidencias
+  if (!enabled() || !section) return;
   if (clean === detail) return;
   flush();
   detail = clean;

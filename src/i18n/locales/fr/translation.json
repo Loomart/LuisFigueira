@@ -3810,7 +3810,8 @@
       "games": "Jeux",
       "predictor": "Prédicteur",
       "visits": "Visites",
-      "raffle": "Tirage"
+      "raffle": "Tirage",
+      "incidents": "Incidents"
     },
     "predictor": {
       "title": "Prédicteur",
@@ -3979,6 +3980,25 @@
         "privacy": "Confidentialité",
         "other": "Autres pages"
       }
+    },
+    "incidents": {
+      "title": "Incidents",
+      "subtitle": "Signalements envoyés par les visiteurs avec le bouton de la coccinelle.",
+      "onlyOpen": "En attente seulement",
+      "reload": "Actualiser",
+      "empty": "Aucun signalement.",
+      "loadError": "Impossible de charger les signalements.",
+      "notInstalled": "supabase/incident_reports.sql n'a pas encore été exécuté dans Supabase.",
+      "resolve": "Marquer comme résolu",
+      "reopen": "Rouvrir",
+      "resolved": "Résolu",
+      "signedIn": "connecté",
+      "anonymous": "non connecté",
+      "profile": {
+        "kid": "Enfants",
+        "adult": "Adultes"
+      },
+      "where": "Où"
     }
   },
   "music": {
@@ -4437,6 +4457,12 @@
         ]
       },
       {
+        "title": "Signalements de problèmes",
+        "paragraphs": [
+          "Le bouton de la coccinelle permet de signaler un bug ou un contenu déplacé. Nous conservons le type de signalement, le texte écrit, la page ou le jeu ouvert, la langue, le mode (Enfants ou Adultes), la taille d'écran et le navigateur. Si vous êtes connecté, il est lié à votre compte ; ni adresse IP, ni nom, ni e-mail ne sont conservés. Seul l'administrateur le voit, et il est supprimé quand le problème est résolu ou le compte supprimé. Si vous êtes un enfant, demandez à un adulte d'écrire le signalement et n'incluez pas de données personnelles."
+        ]
+      },
+      {
         "title": "Temps dans chaque section",
         "paragraphs": [
           "Pour savoir quelles parties du site sont utilisées, le site mesure les secondes que chaque visite passe dans chaque section (jeux, CV, crypto…), seulement quand l'onglet est visible, ainsi que le jeu ouvert. C'est stocké dans Supabase avec un identifiant aléatoire qui ne vit que dans la mémoire de l'onglet (ni cookies ni stockage) ; ton IP n'est pas stockée. Si tu es connecté, cette activité est liée à ton compte et seul l'administrateur la voit ; elle est supprimée avec le compte. Si ton navigateur envoie « Ne pas suivre », rien n'est mesuré."
@@ -4659,5 +4685,27 @@
         }
       ]
     }
+  },
+  "reportBug": {
+    "button": "Signaler un problème",
+    "title": "Signaler un problème",
+    "intro": "Quelque chose ne marche pas ou apparaît là où il ne devrait pas ? Dites-le-nous, nous allons regarder.",
+    "kindLabel": "Que s'est-il passé ?",
+    "kinds": {
+      "broken": "Quelque chose ne marche pas",
+      "blocked": "L'écran se bloque",
+      "wrongMode": "Je vois quelque chose qui n'est pas de mon mode",
+      "content": "Contenu inapproprié",
+      "other": "Autre chose"
+    },
+    "messageLabel": "Racontez-nous ce qui s'est passé",
+    "placeholder": "Par exemple : en mode Enfants, je peux entrer au casino.",
+    "send": "Envoyer le signalement",
+    "sending": "Envoi…",
+    "close": "Fermer",
+    "thanks": "Merci ! Nous avons reçu votre signalement.",
+    "error": "Le signalement n'a pas pu être envoyé. Réessayez dans un moment.",
+    "wait": "Attendez {{seconds}} s avant d'envoyer un autre signalement.",
+    "privacy": "Le signalement inclut la page ou le jeu ouvert, la langue, le mode et le type de navigateur. N'écrivez pas de données personnelles."
   }
 }

@@ -1,0 +1,131 @@
+/* Botón «avisar de un problema»: mariquita animada. Abajo a la izquierda, justo encima del frasco de Montimel.
+   Por encima de los modales de juego (1000) para que se vea también jugando. */
+.report-bug-button {
+  --size: 48px;
+  position: fixed;
+  left: max(28px, env(safe-area-inset-left));
+  bottom: calc(max(28px, env(safe-area-inset-bottom)) + 68px + 14px);
+  z-index: 1100;
+  width: var(--size);
+  height: var(--size);
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 120, 100, 0.6);
+  background: radial-gradient(circle at 50% 35%, rgba(255, 90, 70, 0.4), transparent 65%), linear-gradient(160deg, #2a1210, #130808);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35), 0 0 16px rgba(255, 70, 50, 0.4), inset 0 1px 0 rgba(255, 210, 200, 0.35);
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.report-bug-button:hover,
+.report-bug-button:focus-visible { transform: translateY(-2px) scale(1.1); box-shadow: 0 12px 26px rgba(0, 0, 0, 0.4), 0 0 26px rgba(255, 70, 50, 0.8); }
+.report-bug-button:focus-visible { outline: 2px solid #ffd45a; outline-offset: 4px; }
+
+.report-bug-svg {
+  position: absolute;
+  inset: 5px;
+  width: calc(100% - 10px);
+  height: calc(100% - 10px);
+  overflow: visible;
+  filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.5));
+  animation: reportBugScurry 6s ease-in-out infinite;
+}
+.report-bug-legs { transform-box: fill-box; transform-origin: 50% 50%; animation: reportBugLegs 0.35s ease-in-out infinite alternate; }
+.report-bug-antennae { transform-box: fill-box; transform-origin: 50% 100%; animation: reportBugAntennae 1.1s ease-in-out infinite alternate; }
+.report-bug-eye { animation: reportBugBlink 4.5s infinite; transform-box: fill-box; transform-origin: 50% 50%; }
+
+/* Aviso que late para llamar la atención sin molestar */
+.report-bug-pulse {
+  position: absolute;
+  inset: -3px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 90, 70, 0.7);
+  animation: reportBugPulse 2.6s ease-out infinite;
+  pointer-events: none;
+}
+.report-bug-badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #ffd45a;
+  color: #5b0905;
+  font-size: 12px;
+  font-weight: 900;
+  line-height: 18px;
+  text-align: center;
+  box-shadow: 0 0 0 2px #2a1210;
+  animation: reportBugBadge 2.2s ease-in-out infinite;
+}
+
+@keyframes reportBugScurry {
+  0%, 62%, 100% { transform: translate(0, 0) rotate(0); }
+  68% { transform: translate(-2px, -2px) rotate(-14deg); }
+  76% { transform: translate(2px, -1px) rotate(12deg); }
+  84% { transform: translate(-1px, 0) rotate(-8deg); }
+  92% { transform: translate(0, 0) rotate(0); }
+}
+@keyframes reportBugLegs { from { transform: scaleX(0.94) rotate(-3deg); } to { transform: scaleX(1.06) rotate(3deg); } }
+@keyframes reportBugAntennae { from { transform: rotate(-8deg); } to { transform: rotate(8deg); } }
+@keyframes reportBugBlink { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(0.1); } }
+@keyframes reportBugPulse { 0% { transform: scale(0.9); opacity: 0.9; } 70%, 100% { transform: scale(1.45); opacity: 0; } }
+@keyframes reportBugBadge { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.18); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .report-bug-svg, .report-bug-legs, .report-bug-antennae, .report-bug-eye, .report-bug-pulse, .report-bug-badge { animation: none; }
+  .report-bug-pulse { display: none; }
+}
+
+/* Formulario */
+.report-bug-form, .report-bug-done { padding: 1rem 1.25rem 1.25rem; display: flex; flex-direction: column; gap: 0.9rem; }
+.report-bug-intro, .report-bug-privacy { margin: 0; font-size: 0.9rem; color: var(--text-muted); }
+.report-bug-privacy { font-size: 0.8rem; }
+.report-bug-kinds { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.report-bug-kinds legend { padding: 0; margin-bottom: 0.4rem; font-weight: 600; }
+.report-bug-kind {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.45rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-color);
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+.report-bug-kind input { position: absolute; opacity: 0; pointer-events: none; }
+.report-bug-kind.is-on { background: #e5251b; border-color: #e5251b; color: #fff; }
+.report-bug-kind:focus-within { outline: 2px solid #ffd45a; outline-offset: 2px; }
+.report-bug-field { display: flex; flex-direction: column; gap: 0.35rem; font-weight: 600; }
+.report-bug-field textarea {
+  font: inherit;
+  font-weight: 400;
+  padding: 0.6rem 0.75rem;
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-primary, transparent);
+  color: inherit;
+  resize: vertical;
+}
+.report-bug-field small { align-self: flex-end; font-weight: 400; color: var(--text-muted); }
+.report-bug-error { margin: 0; color: #d93025; font-size: 0.9rem; }
+.report-bug-done { align-items: center; text-align: center; }
+.report-bug-done-icon { font-size: 3rem; }
+
+@media (max-width: 600px) {
+  .report-bug-button { --size: 44px; left: max(24px, env(safe-area-inset-left)); bottom: calc(max(28px, env(safe-area-inset-bottom)) + 56px + 14px); }
+}
+.report-bug-submit {
+  align-self: flex-start;
+  padding: 0.6rem 1.3rem;
+  border: 0;
+  border-radius: 999px;
+  background: #e5251b;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.report-bug-submit:hover:not(:disabled) { background: #b81c14; }
+.report-bug-submit:disabled { opacity: 0.5; cursor: not-allowed; }
+.report-bug-submit:focus-visible { outline: 2px solid #ffd45a; outline-offset: 3px; }
+.report-bug-done .report-bug-submit { align-self: center; }
