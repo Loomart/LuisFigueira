@@ -1,0 +1,82 @@
+/* Barra social escondida en el borde derecho: asoma la pestaña y se desliza al abrirla. */
+.social-bar {
+  --tab: 40px;
+  position: fixed;
+  right: 0;
+  top: 42%;
+  z-index: 840; /* bajo el pino (850), Montimel/hucha (860), la nieve (900) y los modales (1000) */
+  display: flex;
+  align-items: stretch;
+  /* Escondida: solo se ve la pestaña (la parte de los enlaces queda fuera de la pantalla). */
+  transform: translateX(var(--hide, 0));
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.social-bar:not(.is-open) { --hide: calc(100% - var(--tab) + 8px); }
+.social-bar.is-open { --hide: 0px; }
+.social-bar:not(.is-open).is-nudging { animation: socialNudge 1.6s ease-in-out; }
+
+.social-tab {
+  flex: 0 0 var(--tab);
+  width: var(--tab);
+  min-height: 56px;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  color: #ffd45a;
+  background: linear-gradient(160deg, #24203a, #14111f);
+  border: 1px solid rgba(255, 212, 90, 0.5);
+  border-right: 0;
+  border-radius: 14px 0 0 14px;
+  box-shadow: -4px 6px 18px rgba(0, 0, 0, 0.35), 0 0 14px rgba(255, 212, 90, 0.35);
+}
+.social-tab svg { width: 22px; height: 22px; }
+.social-tab:hover svg,
+.social-tab:focus-visible svg { transform: rotate(-12deg) scale(1.15); }
+.social-tab svg { transition: transform 0.25s ease; }
+.social-tab:focus-visible { outline: 2px solid #ffd45a; outline-offset: -4px; }
+
+.social-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px;
+  background: linear-gradient(160deg, #24203a, #14111f);
+  border-top: 1px solid rgba(255, 212, 90, 0.5);
+  border-bottom: 1px solid rgba(255, 212, 90, 0.5);
+}
+.social-links[hidden] { display: flex; visibility: hidden; } /* sigue midiendo para que la pestaña asome bien */
+
+.social-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  background: rgba(255, 255, 255, 0.08);
+}
+.social-link:hover,
+.social-link:focus-visible { background: rgba(255, 255, 255, 0.2); }
+.social-link:focus-visible { outline: 2px solid #ffd45a; outline-offset: 2px; }
+.social-link svg { width: 20px; height: 20px; flex: none; }
+.social-github > svg:last-child { color: #ffd45a; width: 16px; height: 16px; }
+.social-facebook > svg { color: #6aa5ff; }
+
+@keyframes socialNudge {
+  0%, 100% { transform: translateX(var(--hide)); }
+  30%, 60% { transform: translateX(calc(var(--hide) - 26px)); }
+  45% { transform: translateX(calc(var(--hide) - 14px)); }
+}
+
+@media (max-width: 640px) {
+  .social-bar { top: 36%; --tab: 34px; }
+  .social-tab { min-height: 48px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .social-bar { transition: none; }
+}
