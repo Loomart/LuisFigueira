@@ -4871,6 +4871,16 @@
     },
     "dead": "Il est parti au paradis des Tamagotchi…",
     "newEgg": "Nouvel œuf",
-    "hide": "Cacher"
+    "hide": "Cacher",
+    "color": "Couleur de l’appareil",
+    "colors": {
+      "gray": "Gris",
+      "pink": "Rose",
+      "blue": "Bleu",
+      "green": "Vert",
+      "yellow": "Jaune",
+      "purple": "Violet",
+      "black": "Noir"
+    }
   }
 }
