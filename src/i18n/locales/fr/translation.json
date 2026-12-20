@@ -4152,6 +4152,13 @@
         "La troisième commence par J et a quatre lettres.",
         "Aujourd'hui c'est l'Épiphanie : les plus beaux cadeaux sont ces trois choses. Sais-tu lesquelles ?"
       ]
+    },
+    "exit": {
+      "title": "Hé, ne t'enfuis pas ! 🎄",
+      "text": "Un cadeau de Noël à ton nom et un tirage sont en cours 🎁",
+      "textOut": "C'est gratuit : obtiens ton numéro porte-bonheur et joue au Sorteo del Niño ✨",
+      "openOut": "Je veux mon numéro porte-bonheur !",
+      "dismiss": "Un autre jour"
     }
   },
   "donate": {

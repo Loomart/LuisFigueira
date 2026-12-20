@@ -3,6 +3,7 @@ import { isChristmasSeason } from '../../config/christmas';
 import { isSnowEnabled, subscribeSnow } from '../../lib/snow';
 import Snowfall from './Snowfall';
 import ChristmasGift from './ChristmasGift';
+import ExitGift from './ExitGift';
 import ChristmasTree from './ChristmasTree';
 import './Christmas.css';
 
@@ -18,6 +19,7 @@ export default function Christmas() {
       <ChristmasTree />
       {snowOn && !prefersReducedMotion() && <Snowfall />}
       <ChristmasGift />
+      <ExitGift />
     </>
   );
 }

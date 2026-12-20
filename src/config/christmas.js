@@ -13,6 +13,8 @@ export const CHRISTMAS = {
   giftGapMs: [30000, 55000],
   giftGapAfterCatchMs: [120000, 180000],
   giftCrossMs: 15000,
+  // Regalo de despedida (máscara al intentar salir): no antes de tantos ms en la web.
+  exitGiftMinMs: 5000,
   // Sorteo del Niño: la temporada acaba ese día. Mes 0-11. Las 3 últimas cifras del boleto
   // deben coincidir con las del primer premio (supabase/raffle.sql lo decide en el servidor).
   drawDay: { month: 0, day: 6 },

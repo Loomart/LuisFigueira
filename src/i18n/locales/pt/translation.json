@@ -4154,6 +4154,13 @@
         "A terceira começa por A e tem sete letras.",
         "Hoje é Dia de Reis: os melhores presentes são estas três coisas. Já sabes quais são?"
       ]
+    },
+    "exit": {
+      "title": "Ei, não fujas! 🎄",
+      "text": "Há um presente de Natal com o teu nome e um sorteio a decorrer 🎁",
+      "textOut": "É grátis: ganha o teu número da sorte e joga no Sorteo del Niño ✨",
+      "openOut": "Quero o meu número da sorte!",
+      "dismiss": "Fica para outro dia"
     }
   },
   "donate": {

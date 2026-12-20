@@ -4137,6 +4137,13 @@
         "The third starts with J and has three letters.",
         "Today is Three Kings' Day: the best gifts are these three things. Do you know what they are?"
       ]
+    },
+    "exit": {
+      "title": "Hey, don't slip away! 🎄",
+      "text": "A Christmas gift with your name on it and a raffle are running 🎁",
+      "textOut": "It's free: get your lucky number and play the Sorteo del Niño ✨",
+      "openOut": "I want my lucky number!",
+      "dismiss": "Another day"
     }
   },
   "donate": {
