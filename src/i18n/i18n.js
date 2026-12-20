@@ -5,6 +5,7 @@ import { initReactI18next } from 'react-i18next';
 // the detected one before the first render (see i18nReady), the rest when picked.
 import translationEN from './locales/en/translation.json';
 import { STORAGE_KEYS } from '../config/constants';
+import { reloadForNewVersion } from '../lib/staleBuild';
 
 export const SUPPORTED_LANGS = ['es', 'en', 'pt', 'fr'];
 const DEFAULT_LANG = 'en';
@@ -67,8 +68,10 @@ const lazyLocales = {
 
 // Minimal i18next backend: i18next calls read() for a language it has no
 // resources for, on init and on changeLanguage (which waits for it, so the
-// page never shows half-loaded text). If the chunk fails (offline), i18next
-// keeps showing the English fallback.
+// page never shows half-loaded text). If the chunk fails, it is usually an old
+// tab asking for a chunk that a newer deploy removed: reload once to get the new
+// build (the picked language is already in localStorage). If it still fails
+// (offline), i18next keeps showing the English fallback.
 const lazyBackend = {
   type: 'backend',
   init() {},
@@ -80,7 +83,9 @@ const lazyBackend = {
     }
     load()
       .then((mod) => callback(null, mod.default))
-      .catch((err) => callback(err, null));
+      .catch((err) => {
+        if (!reloadForNewVersion()) callback(err, null);
+      });
   }
 };
 

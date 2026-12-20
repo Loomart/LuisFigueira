@@ -9897,12 +9897,12 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - Noir
 - Orange
 - Où beaucoup d’oiseaux pondent-ils leurs œufs ?
+- Qu'est-ce qui tombe des nuages quand il pleut ?
 - Quand l’eau gèle, elle devient…
 - Quand voit-on les étoiles dans le ciel ?
 - Que fabriquent les abeilles ?
 - Que mesure un thermomètre ?
 - Que met-on aux pieds ?
-- Que tombe des nuages quand il pleut ?
 - Quel animal a un très long cou ?
 - Quel animal dort suspendu la tête en bas ?
 - Quel animal est célèbre pour changer de couleur ?
