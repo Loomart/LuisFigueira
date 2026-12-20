@@ -23,6 +23,10 @@ Puzle de coches deslizantes en un tablero 6×6, inspirado en los juegos de mesa 
 - Todos los niveles están abiertos; el siguiente sin resolver parpadea en el menú.
 - Progreso `{ nº de nivel: menos movimientos }` en `localStorage` (`STORAGE_KEYS.TRAFFIC_JAM`) solo con consentimiento de preferencias; si no, en memoria mientras la página siga abierta.
 
+## Partida a medias
+
+El nivel abierto (`useResumeState('trafficJam', 'level')`) y sus movimientos (`'moves'`, scope = nivel) se recuerdan: `onChange` manda `history` (`{ i, from, to }`) y `load(board, history)` los rehace al volver (`Board.replay`); si alguno no encaja con el nivel, o ya estaba ganado, empieza de cero. Deshacer sigue funcionando con lo rehecho.
+
 ## Formato de un nivel
 
 Cadena de 36 caracteres, fila a fila: `.` vacía, `A` coche rojo (horizontal, fila 2), otra letra = vehículo. Ejemplo (2 movimientos): `..BBB.....C.AA..C.....C.............`.
@@ -45,3 +49,4 @@ npm run verify:traffic-jam   # obligatorio: con solución, mínimo correcto, sin
 
 - 2026-12-17: primera versión (40 niveles, de 2 a 36 movimientos mínimos).
 - 2026-12-18: 40 niveles nuevos. Había 17 casi repetidos (el mismo tablero con un coche movido) y el nivel 11 saltaba de 5 a 13 vehículos. Curva más suave (2 a 36 movimientos, 3 a ~13 vehículos), `similar.mjs` y comprobaciones nuevas en `verify.mjs`.
+- 2026-12-20: el tablero a medias se recuerda (antes solo el nivel): al cerrar y volver, los coches siguen donde estaban.

@@ -150,11 +150,15 @@ const TwinAnimals = ({ settings }) => {
   const speak = useSpeech();
   const [mode, setMode] = useResumeState('twinAnimals', 'mode', 'flip');
   const [kids, setKids] = useResumeState('twinAnimals', 'kids', 2);
-  const [stage, setStage] = useState('setup'); // setup | countdown | play
+  // La partida a medias se recuerda: al volver, cuenta atrás y se sigue donde se dejó.
+  const [game, setGame] = useResumeState('twinAnimals', 'game', null);
+  const [stage, setStage] = useState(() => {
+    if (!game) return 'setup';
+    return game.phase === 'over' ? 'play' : 'countdown';
+  }); // setup | countdown | play
   const [count, setCount] = useState(3);
-  const [game, setGame] = useState(null);
   const [now, setNow] = useState(() => Date.now());
-  const gameRef = useRef(null);
+  const gameRef = useRef(game);
   const stageRef = useRef(stage);
   useEffect(() => { stageRef.current = stage; }, [stage]);
   const penaltyMs = settings.penaltyMs;
@@ -177,7 +181,7 @@ const TwinAnimals = ({ settings }) => {
         speak(animalName(next.last.animal));
       }
     }
-  }, [speak, t, animalName]);
+  }, [speak, t, animalName, setGame]);
 
   // Último acierto de cada niño: un segundo toque al mismo animal justo después (dedo que
   // rebota, o tocarlo también en la otra carta) no cuenta como fallo.

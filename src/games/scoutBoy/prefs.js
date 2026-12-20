@@ -1,5 +1,5 @@
 // Preferencias del jugador (no confundir con los ajustes del panel admin, `settings`): volumen y silencio de música
-// y efectos. Se guardan solo si hay consentimiento de cookies de preferencias (lo decide el wrapper con `store`);
+// y efectos, y la partida para «Continuar» (`run`). Se guardan solo si hay consentimiento de cookies de preferencias (lo decide el wrapper con `store`);
 // si no, duran lo que dure la partida.
 
 const clamp = (v, lo, hi, def) => (Number.isFinite(Number(v)) ? Math.min(hi, Math.max(lo, Number(v))) : def);
@@ -14,6 +14,8 @@ export const createPrefs = ({ store, music, sfx }) => {
     musicMuted: Boolean(saved.musicMuted),
     sfxVol: clamp(saved.sfxVol, 0, 1, 0.8),
     sfxMuted: Boolean(saved.sfxMuted),
+    // Partida para «Continuar»: { level, coins, lives, cp } al entrar en el último nivel o punto de control.
+    run: saved.run && typeof saved.run === 'object' && Number.isInteger(saved.run.level) ? saved.run : null,
   };
 
   const apply = () => {

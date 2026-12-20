@@ -71,6 +71,12 @@ export default class Menu extends Phaser.Scene {
       this.button(W / 2, 172, tx.newGame, 0x6b2f14, () => this.newGame());
       this.input.keyboard?.once('keydown-ENTER', () => this.resumeGame());
       this.input.keyboard?.once('keydown-SPACE', () => this.resumeGame()); // botón A del mando (src/lib/gamepad.js)
+    } else if (this.savedRun()) {
+      // Partida guardada (se cerró el juego a medias): «Continuar partida» o «Nueva partida».
+      this.button(W / 2, 125, `▶ ${tx.resume}`, 0x2e7d4a, () => this.continueRun());
+      this.button(W / 2, 172, tx.newGame, 0x6b2f14, () => this.newGame());
+      this.input.keyboard?.once('keydown-ENTER', () => this.continueRun());
+      this.input.keyboard?.once('keydown-SPACE', () => this.continueRun()); // botón A del mando (src/lib/gamepad.js)
     } else {
       this.button(W / 2, 125, `▶ ${tx.play}`, 0x6b2f14, () => this.newGame());
       this.input.keyboard?.once('keydown-ENTER', () => this.newGame());
@@ -114,6 +120,24 @@ export default class Menu extends Phaser.Scene {
     this.registry.get('sfx').play('select');
     this.scene.stop('Level');
     this.scene.start('Level', { level: this.registry.get('dev')?.level ?? 0 });
+  }
+
+  /** Partida guardada al cerrar el juego, si vale para seguir (no en modo dev). */
+  savedRun() {
+    if (this.registry.get('dev')) return null;
+    const run = this.registry.get('prefs').get('run');
+    if (!run || run.level < 0 || run.level >= LEVELS.length) return null;
+    if (run.level === 0 && !run.cp) return null; // al principio del todo: basta con «Jugar»
+    return run;
+  }
+
+  /** Sigue la partida guardada: mismo nivel, monedas, vidas y punto de control. */
+  continueRun() {
+    const run = this.savedRun();
+    if (!run) { this.newGame(); return; }
+    this.registry.get('sfx').play('select');
+    this.scene.stop('Level');
+    this.scene.start('Level', { level: run.level, coins: run.coins || 0, lives: Math.max(1, run.lives || 0), cp: run.cp || null });
   }
 
   /** Reanuda la partida pausada justo donde estaba. */

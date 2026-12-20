@@ -283,6 +283,7 @@ Las cadenas nuevas se pasan a Phaser añadiéndolas al objeto `tx` del wrapper (
 - Sin habilidades extra de los iconos de "Skills" de la hoja.
 
 ## Registro de cambios
+- 2026-12-20 — Sin consentimiento de preferencias, las preferencias y el nivel alcanzado (`reached`) se recuerdan en memoria mientras la página siga abierta (antes se perdían al cerrar el juego). La partida a medias de un nivel no se guarda: los niveles van con tiempo (regla del dueño: si el juego tiene tiempo, se termina).
 - 2026-12-20 — Mando táctil igual que el de Scout Boy: stick virtual + botón de salto con el pingüino como icono, en el módulo común `src/games/shared/touchPad.js` (antes, flechas ◀ ▶ ▲). En táctil el pingüino empieza en la columna 5 para no quedar bajo el stick (`scenes/Level.js`).
 - 2026-12-19 — Mando de consola: `src/lib/gamepad.js` convierte el mando en teclas (stick/cruceta → flechas, A → Espacio = saltar/aceptar). Menú, ajustes y final aceptan Espacio además de Enter (`scenes/Menu.js`, `scenes/Settings.js`, `scenes/End.js`).
 

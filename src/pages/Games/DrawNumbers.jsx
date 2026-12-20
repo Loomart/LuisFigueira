@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import { useResumeState } from '../../lib/gameResume';
 import useSpeech from '../../hooks/useSpeech';
 import GameSettingsGate from '../../components/GameSettingsGate';
 import './DrawNumbers.css';
@@ -206,16 +207,19 @@ const DrawNumbers = ({ settings }) => {
   const coverage = useRef(null);
   const ink = useRef({ total: 0, outside: 0 });
 
-  const [mode, setMode] = useState('numbers');
+  // Modo, símbolo, ronda, baraja, color y final se recuerdan al salir y volver
+  // (el trazo a medias no: se repasa de nuevo el mismo símbolo).
+  const [mode, setMode] = useResumeState('drawNumbers', 'mode', 'numbers', ROUNDS);
   // Inicializador sin efectos (StrictMode lo llama dos veces): baraja inicial.
   const [first] = useState(() => shuffle(SETS.numbers));
-  if (deck.current === null) deck.current = first.slice(1);
-  const [symbol, setSymbol] = useState(first[0]);
-  const [round, setRound] = useState(1);
-  const [color, setColor] = useState(COLORS[0].hex);
+  const [savedDeck, setSavedDeck] = useResumeState('drawNumbers', 'deck', () => first.slice(1), ROUNDS);
+  if (deck.current === null) deck.current = savedDeck.slice();
+  const [symbol, setSymbol] = useResumeState('drawNumbers', 'symbol', first[0], ROUNDS);
+  const [round, setRound] = useResumeState('drawNumbers', 'round', 1, ROUNDS);
+  const [color, setColor] = useResumeState('drawNumbers', 'color', COLORS[0].hex, ROUNDS);
   const [status, setStatus] = useState('idle'); // idle | ok | retry (falta camino) | messy (mucha tinta fuera)
   const [hasInk, setHasInk] = useState(false);
-  const [finished, setFinished] = useState(false);
+  const [finished, setFinished] = useResumeState('drawNumbers', 'finished', false, ROUNDS);
 
   if (!coverage.current || coverage.current.symbol !== symbol) {
     coverage.current = { symbol, strokes: emptyCoverage(symbol) };
@@ -327,8 +331,9 @@ const DrawNumbers = ({ settings }) => {
       return;
     }
     const next = takeSymbol(deck, mode, symbol);
+    setSavedDeck(deck.current.slice());
     coverage.current = { symbol: next, strokes: emptyCoverage(next) };
-    setRound((r) => r + 1);
+    setRound(round + 1);
     setSymbol(next);
     setStatus('idle');
     drawRef.current?.getContext('2d').clearRect(0, 0, SIZE, SIZE);
@@ -389,6 +394,7 @@ const DrawNumbers = ({ settings }) => {
     clearTimeout(timer.current);
     if (m !== mode) deck.current = [];
     const next = takeSymbol(deck, m, symbol);
+    setSavedDeck(deck.current.slice());
     coverage.current = { symbol: next, strokes: emptyCoverage(next) };
     setMode(m);
     setSymbol(next);
