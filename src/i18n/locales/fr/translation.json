@@ -3771,7 +3771,12 @@
       "updateError": "Impossible de mettre à jour le rôle.",
       "updated": "Rôle mis à jour.",
       "you": "vous",
-      "empty": "Aucun utilisateur trouvé."
+      "empty": "Aucun utilisateur trouvé.",
+      "delete": "Supprimer",
+      "deleted": "Utilisateur supprimé.",
+      "deleteError": "Impossible de supprimer l'utilisateur.",
+      "deleteConfirm": "Supprimer le compte de {{email}} et toutes ses données (progression, scores, mascotte) ? Action irréversible.",
+      "deleteAdminHint": "Retirez d'abord le rôle d'administrateur pour pouvoir le supprimer."
     },
     "gameSettings": {
       "title": "Réglages des jeux",

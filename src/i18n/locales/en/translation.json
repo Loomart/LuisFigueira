@@ -3756,7 +3756,12 @@
       "updateError": "The role could not be updated.",
       "updated": "Role updated.",
       "you": "you",
-      "empty": "No users found."
+      "empty": "No users found.",
+      "delete": "Delete",
+      "deleted": "User deleted.",
+      "deleteError": "The user could not be deleted.",
+      "deleteConfirm": "Delete the account of {{email}} and all its data (progress, scores, pet)? This cannot be undone.",
+      "deleteAdminHint": "Remove the admin role first to be able to delete it."
     },
     "gameSettings": {
       "title": "Game settings",
