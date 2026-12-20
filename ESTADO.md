@@ -188,6 +188,13 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 
 - Inventa historias: sus frases (96 caras de dados, 61 «¿Y si…?», 32 retos y el final) suenan con `speechSynthesis` hasta que se graben con `npm run voice:missing`. La grabación con micrófono está probada en Chromium (micrófono simulado); falta probarla en iPad/iPhone reales.
 
+- Seguridad (auditoría 2026-12-20, informe `AUDITORIA_SEGURIDAD_2026-12-20.md` en los ficheros del proyecto), pendiente:
+  - Luis: ejecutar `supabase/security_hardening.sql` en Supabase; activar MFA en su cuenta admin; revisar Supabase Auth (CAPTCHA, SMTP propio, Site URL y Redirect URLs solo sus dominios); poner la CSP y HSTS en Cloudflare (el dominio sale de GitHub Pages, donde `vercel.json` no se aplica) o un `<meta>` CSP en `index.html`.
+  - Cadena de suministro y CI: fijar por hash de commit las acciones de `ci.yml` y `deploy.yml` (`actions/checkout`, `setup-node`, `upload-pages-artifact`, `deploy-pages`); activar en GitHub secret scanning con push protection y protección de la rama `main` (PR y CI obligatorios).
+  - Estrechar `connect-src https://*.supabase.co` de la CSP al host exacto del proyecto (falta confirmar el host).
+  - Revisar los servicios `predictator-back` y `genealogia-api` (JWT en todas las rutas, CORS, rate limit, codificar parámetros hacia WikiTree).
+  - Sorteo: decidir cómo evitar boletos múltiples con muchas cuentas de correo.
+
 ## Problemas conocidos
 
 - Sin «seguir donde lo dejé» a propósito (regla del dueño: si el juego tiene tiempo, se termina): Atrapa la mosca, Polar Gangsters rápido y el nivel en curso de Polar Gangsters: Aventura y Scout Boy (estas dos recuerdan el nivel alcanzado; Scout Boy además monedas, vidas y punto de control). Superpoderes de los sentidos no guarda a propósito (datos de salud). Todos los demás siguen donde se dejaron; niveles superados y récords se guardan en todos.
