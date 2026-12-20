@@ -3432,7 +3432,8 @@
       "users": "Utilizadores",
       "games": "Jogos",
       "predictor": "Preditor",
-      "visits": "Visitas"
+      "visits": "Visitas",
+      "raffle": "Sorteio"
     },
     "predictor": {
       "title": "Preditor",
@@ -3534,6 +3535,32 @@
         "ok": "Correta",
         "failed": "Falhada"
       }
+    },
+    "raffle": {
+      "title": "Sorteio de Natal: bilhetes",
+      "subtitle": "Quem tem cada bilhete do sorteio (e-mail e jogador) e quem ganha. Só tu vês isto, como administrador.",
+      "reload": "Atualizar",
+      "notInstalled": "Falta executar supabase/raffle_admin.sql no Supabase (SQL Editor).",
+      "loadError": "Não foi possível carregar os bilhetes.",
+      "saveError": "Não foi possível guardar. Confirma que são 5 algarismos.",
+      "total": "Bilhetes distribuídos",
+      "firstPrize": "Primeiro prémio",
+      "lastThree": "Últimos 3 algarismos: {{digits}}",
+      "setTitle": "Definir o primeiro prémio",
+      "setHint": "A 6 de janeiro escreve aqui os 5 algarismos do primeiro prémio do Sorteo del Niño. A partir daí não se distribuem mais bilhetes e os vencedores (mesmos 3 últimos algarismos) ficam marcados.",
+      "save": "Guardar",
+      "clear": "Remover",
+      "clearConfirm": "Remover o primeiro prémio? Voltarão a ser distribuídos bilhetes.",
+      "winnersTitle": "Vencedores ({{count}})",
+      "winnersHint": "Confirma que o vencedor te escreveu com o seu número e acertou na adivinha.",
+      "noWinners": "Ninguém coincide com os 3 últimos algarismos.",
+      "allTitle": "Todos os bilhetes",
+      "allHint": "Cada bilhete com o e-mail e o jogador que o tem.",
+      "search": "Procurar por número, e-mail ou jogador",
+      "empty": "Ainda não há bilhetes.",
+      "ticket": "Bilhete",
+      "player": "Jogador",
+      "date": "Data"
     },
     "visits": {
       "title": "Visitas e tempo por secção",

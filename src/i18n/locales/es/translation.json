@@ -3436,7 +3436,8 @@
       "users": "Usuarios",
       "games": "Juegos",
       "predictor": "Predictor",
-      "visits": "Visitas"
+      "visits": "Visitas",
+      "raffle": "Sorteo"
     },
     "predictor": {
       "title": "Predictor",
@@ -3538,6 +3539,32 @@
         "ok": "Correcta",
         "failed": "Fallida"
       }
+    },
+    "raffle": {
+      "title": "Sorteo de Navidad: boletos",
+      "subtitle": "Quién tiene cada boleto del sorteo (correo y jugador) y quién gana. Solo lo ves tú, como administrador.",
+      "reload": "Actualizar",
+      "notInstalled": "Falta ejecutar supabase/raffle_admin.sql en Supabase (SQL Editor).",
+      "loadError": "No se pudieron cargar los boletos.",
+      "saveError": "No se pudo guardar. Comprueba que son 5 cifras.",
+      "total": "Boletos repartidos",
+      "firstPrize": "Primer premio",
+      "lastThree": "Últimas 3 cifras: {{digits}}",
+      "setTitle": "Poner el primer premio",
+      "setHint": "El 6 de enero escribe aquí las 5 cifras del primer premio del Sorteo del Niño. A partir de ahí no se reparten más boletos y se marcan los ganadores (mismas 3 últimas cifras).",
+      "save": "Guardar",
+      "clear": "Quitar",
+      "clearConfirm": "¿Quitar el primer premio? Se volverán a repartir boletos.",
+      "winnersTitle": "Ganadores ({{count}})",
+      "winnersHint": "Comprueba que el ganador te escribió con su número y que acertó la adivinanza.",
+      "noWinners": "Nadie coincide con las 3 últimas cifras.",
+      "allTitle": "Todos los boletos",
+      "allHint": "Cada boleto con el correo y el jugador que lo tiene.",
+      "search": "Buscar por número, correo o jugador",
+      "empty": "Aún no hay boletos.",
+      "ticket": "Boleto",
+      "player": "Jugador",
+      "date": "Fecha"
     },
     "visits": {
       "title": "Visitas y tiempo por sección",

@@ -13,12 +13,14 @@ import UsersPanel from './components/UsersPanel';
 import GameSettingsPanel from './components/GameSettingsPanel';
 import PredictorPanel from './components/PredictorPanel';
 import VisitsPanel from './components/VisitsPanel';
+import RafflePanel from './components/RafflePanel';
 import { useAllGameSettings } from '../../hooks/useGameSettings';
 import { useAdminPermissions } from './hooks/useAdminPermissions';
 import { useMessages } from './hooks/useMessages';
 import { useUsers } from './hooks/useUsers';
 import { usePredictor } from './hooks/usePredictor';
 import { useVisits } from './hooks/useVisits';
+import { useRaffle } from './hooks/useRaffle';
 import './Admin.css';
 
 // Its own component so the predictor API is only called while this section is open.
@@ -29,6 +31,9 @@ const PredictorSection = ({ onNotice }) => {
 
 // Igual: el informe de visitas solo se pide mientras esta sección está abierta.
 const VisitsSection = () => <VisitsPanel data={useVisits(true)} />;
+
+// Igual: los boletos del sorteo solo se piden con la pestaña abierta.
+const RaffleSection = () => <RafflePanel data={useRaffle(true)} />;
 
 /**
  * Admin page. Renders its own login / limited-access states (ProtectedRoute does not redirect).
@@ -99,6 +104,8 @@ const Admin = () => {
     can(PERMISSIONS.SYSTEM_SETTINGS) && { id: 'predictor', icon: '🔮' },
     // Solo admin: la función time_report() de Supabase vuelve a comprobarlo.
     can(PERMISSIONS.SYSTEM_SETTINGS) && { id: 'visits', icon: '📊' },
+    // Solo admin: raffle_admin_report() de Supabase vuelve a comprobarlo.
+    can(PERMISSIONS.SYSTEM_SETTINGS) && { id: 'raffle', icon: '🎟️' },
   ].filter(Boolean);
   const requested = params.get('s');
   const active = sections.some((x) => x.id === requested) ? requested : sections[0]?.id;
@@ -106,6 +113,7 @@ const Admin = () => {
   const selectSection = (id) => setParams({ s: id });
   const showPredictor = Boolean(user) && hasAccess && active === 'predictor' && realCan(PERMISSIONS.SYSTEM_SETTINGS);
   const showVisits = Boolean(user) && hasAccess && active === 'visits' && realCan(PERMISSIONS.SYSTEM_SETTINGS);
+  const showRaffle = Boolean(user) && hasAccess && active === 'raffle' && realCan(PERMISSIONS.SYSTEM_SETTINGS);
   const selectGame = (g) => setParams({ s: 'games', g }, { replace: true });
 
   return (
@@ -160,6 +168,7 @@ const Admin = () => {
             )}
             {showPredictor && <PredictorSection onNotice={setNotice} />}
             {showVisits && <VisitsSection />}
+            {showRaffle && <RaffleSection />}
             {!active && <p className="admin-muted">{t('admin.noModules')}</p>}
           </main>
         </div>

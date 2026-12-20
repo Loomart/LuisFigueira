@@ -3415,7 +3415,8 @@
       "users": "Users",
       "games": "Games",
       "predictor": "Predictor",
-      "visits": "Visits"
+      "visits": "Visits",
+      "raffle": "Raffle"
     },
     "predictor": {
       "title": "Predictor",
@@ -3517,6 +3518,32 @@
         "ok": "OK",
         "failed": "Failed"
       }
+    },
+    "raffle": {
+      "title": "Christmas raffle: tickets",
+      "subtitle": "Who holds each raffle ticket (email and player) and who wins. Only you see this, as admin.",
+      "reload": "Refresh",
+      "notInstalled": "supabase/raffle_admin.sql still needs to be run in Supabase (SQL Editor).",
+      "loadError": "The tickets could not be loaded.",
+      "saveError": "Could not save. Check it is 5 digits.",
+      "total": "Tickets handed out",
+      "firstPrize": "First prize",
+      "lastThree": "Last 3 digits: {{digits}}",
+      "setTitle": "Set the first prize",
+      "setHint": "On 6 January type here the 5 digits of the Sorteo del Niño first prize. From then on no more tickets are handed out and the winners (same last 3 digits) are marked.",
+      "save": "Save",
+      "clear": "Remove",
+      "clearConfirm": "Remove the first prize? Tickets will be handed out again.",
+      "winnersTitle": "Winners ({{count}})",
+      "winnersHint": "Check that the winner wrote to you with their number and got the riddle right.",
+      "noWinners": "Nobody matches the last 3 digits.",
+      "allTitle": "All tickets",
+      "allHint": "Each ticket with the email and player who holds it.",
+      "search": "Search by number, email or player",
+      "empty": "No tickets yet.",
+      "ticket": "Ticket",
+      "player": "Player",
+      "date": "Date"
     },
     "visits": {
       "title": "Visits and time per section",
