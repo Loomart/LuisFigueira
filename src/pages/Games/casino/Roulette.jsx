@@ -6,6 +6,7 @@ import { randomRng } from '../../../games/casino/cards';
 import { earn, spend, useWallet } from '../../../games/casino/wallet';
 import { sfx } from '../../../games/casino/sfx';
 import CasinoBar from './CasinoBar';
+import CasinoLounge from './CasinoLounge';
 import ChipPicker from './ChipPicker';
 import { chipColor } from './chips';
 import './Casino.css';
@@ -220,4 +221,6 @@ const Roulette = () => {
   );
 };
 
-export default Roulette;
+const RouletteInLounge = () => <CasinoLounge><Roulette /></CasinoLounge>;
+
+export default RouletteInLounge;

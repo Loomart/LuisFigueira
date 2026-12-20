@@ -46,6 +46,9 @@ export const sfx = {
   tick: () => play(0.05, () => tone(1500, 0.03, { type: 'square', gain: 0.025 })),
   stop: () => play(0.12, () => tone(220, 0.1, { type: 'triangle', gain: 0.12, slide: -80 })),
   lose: () => play(0.5, () => { tone(330, 0.2, { type: 'triangle', gain: 0.07 }); tone(247, 0.3, { type: 'triangle', gain: 0.07, delay: 0.18 }); }),
+  bell: () => play(0.9, () => { tone(1760, 0.8, { gain: 0.08 }); tone(2637, 0.6, { gain: 0.04 }); }),
+  pour: () => play(0.6, () => { for (let i = 0; i < 6; i += 1) tone(500 + i * 90, 0.09, { type: 'sine', gain: 0.04, delay: i * 0.08, slide: 200 }); }),
+  sip: () => play(0.25, () => tone(320, 0.18, { type: 'sine', gain: 0.06, slide: 260 })),
   win: (big = false) => play(big ? 1.4 : 0.6, () => {
     const notes = big ? [523, 659, 784, 1047, 784, 1047, 1319] : [659, 784, 1047];
     notes.forEach((f, i) => tone(f, 0.16, { type: 'triangle', gain: 0.1, delay: i * 0.11 }));
