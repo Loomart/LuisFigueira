@@ -33,7 +33,7 @@ const Fallback = ({ error, onRetry, onClose }) => {
   );
 };
 
-export default class GameErrorBoundary extends Component {
+class Boundary extends Component {
   constructor(props) {
     super(props);
     this.state = { error: null };
@@ -60,3 +60,7 @@ export default class GameErrorBoundary extends Component {
     return this.props.children;
   }
 }
+
+const GameErrorBoundary = (props) => <Boundary {...props} />;
+
+export default GameErrorBoundary;
