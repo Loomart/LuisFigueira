@@ -138,25 +138,45 @@ const getAudio = () => {
 // iOS/Safari: el primer toque en la página desbloquea el <audio> y la voz del navegador para poder
 // hablar después sin toque (al arrastrar, al empezar una ronda...). En pantallas táctiles solo
 // cuentan como toque touchend / pointerup / click, no pointerdown, así que se escuchan todos.
-const SILENCE = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
+// El silencio dura 0,1 s: un WAV sin muestras (el de antes) Safari no lo reproduce, así que el
+// <audio> nunca quedaba desbloqueado y cada frase acababa en la voz del navegador.
+const silenceWav = () => {
+  const n = 800; // 0,1 s a 8000 Hz, 8 bits, mono
+  const bytes = new Uint8Array(44 + n);
+  const v = new DataView(bytes.buffer);
+  const str = (o, t) => [...t].forEach((c, i) => v.setUint8(o + i, c.charCodeAt(0)));
+  str(0, 'RIFF'); v.setUint32(4, 36 + n, true); str(8, 'WAVE');
+  str(12, 'fmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+  v.setUint32(24, 8000, true); v.setUint32(28, 8000, true); v.setUint16(32, 1, true); v.setUint16(34, 8, true);
+  str(36, 'data'); v.setUint32(40, n, true);
+  bytes.fill(128, 44);
+  let bin = '';
+  bytes.forEach((x) => { bin += String.fromCharCode(x); });
+  return `data:audio/wav;base64,${btoa(bin)}`;
+};
 const UNLOCK_EVENTS = ['pointerdown', 'pointerup', 'touchend', 'click', 'keydown'];
+let audioUnlocked = false;
+let speechUnlocked = false;
+let silence = null;
+let armUnlock = () => {};
 if (typeof document !== 'undefined') {
-  let audioUnlocked = false;
-  let speechUnlocked = false;
   const unlock = (e) => {
     const gesture = e.type !== 'pointerdown' || e.pointerType === 'mouse';
     if (!audioUnlocked) {
       const el = getAudio();
-      if (el && !current) {
+      // Si ya suena un audio de frase, el <audio> está desbloqueado; si no, se toca el silencio.
+      if (el && current && !el.paused) audioUnlocked = true;
+      else if (el && !(current && current.clips)) {
         try {
-          el.src = SILENCE;
+          silence = silence || silenceWav();
+          el.src = silence;
           const p = el.play();
-          p?.then(() => { audioUnlocked = true; if (!current) el.pause(); }).catch(() => {});
+          p?.then(() => { audioUnlocked = true; if (!current || !current.clips) el.pause(); }).catch(() => {});
         } catch { /* noop */ }
       }
     }
     // Una frase vacía y muda dentro de un toque de verdad desbloquea speechSynthesis en iOS.
-    if (!speechUnlocked && gesture && hasSystemVoice() && !current) {
+    if (!speechUnlocked && gesture && hasSystemVoice()) {
       try {
         const u = new SpeechSynthesisUtterance(' ');
         u.volume = 0;
@@ -168,7 +188,8 @@ if (typeof document !== 'undefined') {
       UNLOCK_EVENTS.forEach((type) => document.removeEventListener(type, unlock, true));
     }
   };
-  UNLOCK_EVENTS.forEach((type) => document.addEventListener(type, unlock, true));
+  armUnlock = () => UNLOCK_EVENTS.forEach((type) => document.addEventListener(type, unlock, true));
+  armUnlock();
 }
 
 const stopAudio = () => {
@@ -180,7 +201,7 @@ const stopAudio = () => {
 };
 
 const finish = (job) => {
-  if (job.done) return;
+  if (!job || job.done) return;
   job.done = true;
   clearTimeout(job.watchdog);
   if (current === job) {
@@ -196,7 +217,9 @@ const SYSTEM_START_MS = 2500;
 const systemMaxMs = (text) => 3000 + text.length * 110;
 
 const speakSystem = (job) => {
-  if (!hasSystemVoice()) { finish(job); return; }
+  // Sin un toque previo, iOS no dice la frase: la deja en cola y la suelta con el siguiente toque
+  // (p. ej. al elegir un color), con otra voz y fuera de lugar. Mejor callar esa frase.
+  if (!hasSystemVoice() || !speechUnlocked) { finish(job); return; }
   try {
     const synth = window.speechSynthesis;
     // Safari puede tragarse un speak() justo después de cancel(): solo se cancela si hay algo.
@@ -233,6 +256,7 @@ const speakSystem = (job) => {
 const playClips = (job, idx, keys) => {
   const el = getAudio();
   if (!el) { speakSystem(job); return; }
+  job.clips = true;
   const base = `${BASE}${job.lang}/${job.gender}/`;
   const suffix = idx.rev ? `?v=${idx.rev}` : '';
   let i = 0;
@@ -248,11 +272,20 @@ const playClips = (job, idx, keys) => {
       if (first) speakSystem(job); else finish(job);
     };
     const p = el.play();
-    p?.catch?.(() => {
+    p?.then?.(() => { audioUnlocked = true; }, (err) => {
       if (job.done || job.replaced) return;
       el.onended = null;
       el.onerror = null;
-      // Sin permiso para sonar (no ha habido toque) o formato no soportado.
+      if (err?.name === 'NotAllowedError') {
+        // Sin permiso para sonar (aún no ha habido toque): la voz del navegador tampoco podría
+        // (en iOS se quedaría en cola hasta el siguiente toque). Se calla esta frase y el
+        // siguiente toque desbloquea el audio.
+        audioUnlocked = false;
+        armUnlock();
+        finish(job);
+        return;
+      }
+      // Formato no soportado u otro fallo: que lo diga el navegador.
       if (first) speakSystem(job); else finish(job);
     });
   };
@@ -290,11 +323,14 @@ export const speakLine = (line, { lang = 'en', onEnd, full = !!onEnd, owner } = 
   const canAudio = !!getAudio() && typeof fetch === 'function';
   if (!canAudio && !hasSystemVoice()) return false;
   if (current) {
-    current.replaced = true;
+    // Se guarda antes de cortar: Safari (iPad/iPhone) llama al onend/onerror de la frase del navegador
+    // DENTRO de cancel(), y ese finish() ya pone `current` a null. Leerlo después daba
+    // «null is not an object (evaluating 't.done')» y el error tumbaba el juego (pantalla en blanco/negro).
+    const prev = current;
+    prev.replaced = true;
+    current = null;
     stopAudio();
     try { window.speechSynthesis?.cancel(); } catch { /* noop */ }
-    const prev = current;
-    current = null;
     finish(prev);
   }
   seq += 1;
