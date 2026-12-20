@@ -210,6 +210,13 @@ export default class Level extends Phaser.Scene {
     const clearKeys = () => this.jumpKeys.clear(); // evita teclas «pegadas» al cambiar de ventana
     this.game.events.on('blur', clearKeys);
     this.events.once('shutdown', () => this.game.events.off('blur', clearKeys));
+    this.saveRun();
+  }
+
+  /** Recuerda desde dónde seguir si se cierra el juego (nivel, monedas, vidas y punto de control). No en modo dev. */
+  saveRun(run = { level: this.d.level, coins: this.coins, lives: this.lives, cp: this.checkpoint }) {
+    if (this.registry.get('dev')) return;
+    this.registry.get('prefs')?.set('run', run);
   }
 
   /** Botones arriba a la derecha (bajo la llave): casa (vuelve al menú pausando la partida) y ⚙ (ajustes). */
@@ -352,6 +359,7 @@ export default class Level extends Phaser.Scene {
 
   /** Game over: pantalla End con reintentar (vuelve al punto de control, con 5 vidas) o menú. */
   gameOver(reason) {
+    this.saveRun({ level: this.d.level, coins: 0, lives: START_LIVES, cp: this.checkpoint });
     this.scene.start('End', {
       win: false,
       reason,
@@ -430,6 +438,7 @@ export default class Level extends Phaser.Scene {
       cp.on = true;
       cp.img.setTexture('cpOn');
       this.checkpoint = { x: cp.x, y: cp.y, key: this.progress.key, door: this.progress.door };
+      this.saveRun();
       sfx('select');
       this.showHint(this.settingsTx.checkpoint, 1400);
       this.tweens.add({ targets: cp.img, scaleY: { from: 1.25 / RES, to: 1 / RES }, duration: 260, ease: 'Back.out' });
@@ -541,6 +550,8 @@ export default class Level extends Phaser.Scene {
     this.chest.setFrame('chestGold');
     this.hint.setAlpha(0);
     const next = this.d.level + 1 < LEVELS.length;
+    // Al ganar se sigue en el nivel siguiente; tras el último, no queda nada que continuar.
+    this.saveRun(next ? { level: this.d.level + 1, coins: this.coins, lives: this.lives, cp: null } : null);
     // Pantalla de victoria (escena End): siguiente nivel o menú si era el último.
     this.time.delayedCall(1200, () => this.scene.start('End', {
       win: true,

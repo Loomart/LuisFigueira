@@ -40,13 +40,16 @@ const Play = ({ index, onSolved, onPick, onLevels }) => {
   const [won, setWon] = useState(false);
   const [notice, setNotice] = useState(false);
   const noticeTimer = useRef(0);
+  // Tornillos ya sacados del nivel a medias: al volver se rehacen y se sigue donde se dejó.
+  const [moves, setMoves] = useResumeState('screwJam', 'moves', [], index);
+  const firstIndex = useRef(index); // lo guardado es del nivel con el que se abrió el juego
   const cbRef = useRef({});
-  cbRef.current = { index, onSolved, speak, t };
+  cbRef.current = { index, onSolved, speak, t, moves };
 
   useEffect(() => {
     const board = createBoard({
       parent: boxRef.current,
-      onChange: (s) => setState(s),
+      onChange: (s) => { setState(s); setMoves(s.moves); },
       onWin: () => {
         const { index: i, onSolved: solved, speak: say, t: tr } = cbRef.current;
         setWon(true);
@@ -61,12 +64,15 @@ const Play = ({ index, onSolved, onPick, onLevels }) => {
     });
     boardRef.current = board;
     return () => { clearTimeout(noticeTimer.current); boardRef.current = null; board.destroy(); };
-  }, []);
+  }, [setMoves]);
 
   useEffect(() => {
     setWon(false);
     setNotice(false);
-    boardRef.current?.load(level, { autoFinish: index >= AUTO_FINISH_FROM });
+    boardRef.current?.load(level, {
+      autoFinish: index >= AUTO_FINISH_FROM,
+      moves: index === firstIndex.current ? cbRef.current.moves : [],
+    });
     const { speak: say, t: tr } = cbRef.current;
     if (index === 0) say(tr('games.screwJam.goal'));
   }, [index, level]);

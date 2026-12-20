@@ -7,6 +7,10 @@ import GameSettingsGate from '../../components/GameSettingsGate';
 import { createGame } from '../../games/scoutBoy';
 import './PolarGangstersAdventure.css'; // mismo contenedor (.pga) que el otro juego de plataformas
 
+// Sin consentimiento de preferencias, lo guardado (preferencias y progreso) vive en memoria mientras la
+// página siga abierta: cerrar el juego y volver a abrirlo no lo pierde.
+let memoryPrefs = null;
+
 // Sprites del scout y hoja de tiles del mundo: { nombre: url } (idle, jump, run-0001..., tiles).
 const files = import.meta.glob(['../../assets/images/scoutBoy/*.png', '../../assets/images/scoutBoyWorld/*.png'], { eager: true, query: '?url', import: 'default' });
 const ASSETS = Object.fromEntries(
@@ -34,9 +38,12 @@ const ScoutBoy = ({ settings, onClose }) => {
     const tx = { title: t('games.items.scoutBoy.title'), play: k('play'), controls: k('controls'), controlsTouch: k('controlsTouch'), needKey: k('needKey'), gotKey: k('gotKey'), win: k('win'), again: k('again'), next: k('next'), scroll: k('scroll'), closeBtn: k('closeBtn'), riddle: t('games.scoutBoy.riddle', { returnObjects: true }), lockTitle: k('lockTitle'), open: k('open'), locked: k('locked'), unlocked: k('unlocked'), doorOpened: k('doorOpened'), lifeGot: k('lifeGot'), lifeFull: k('lifeFull'), settings: k('settings'), music: k('music'), effects: k('effects'), done: k('done'), resume: k('resume'), newGame: k('newGame'), timeUp: k('timeUp'), checkpoint: k('checkpoint'), gameOver: k('gameOver'), retry: k('retry'), menuBtn: k('menuBtn'), livesLabel: k('livesLabel'), bossDown: k('bossDown') };
     const prefsStore = {
       load: () => {
-        try { return consentRef.current.preferences ? JSON.parse(localStorage.getItem(STORAGE_KEYS.SCOUT_BOY_PREFS)) : null; } catch { return null; }
+        try {
+          return (consentRef.current.preferences && JSON.parse(localStorage.getItem(STORAGE_KEYS.SCOUT_BOY_PREFS))) || memoryPrefs;
+        } catch { return memoryPrefs; }
       },
       save: (prefs) => {
+        memoryPrefs = { ...prefs };
         try { if (consentRef.current.preferences) localStorage.setItem(STORAGE_KEYS.SCOUT_BOY_PREFS, JSON.stringify(prefs)); } catch { /* no-op */ }
       },
     };

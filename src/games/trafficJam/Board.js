@@ -79,8 +79,12 @@ export default class Board extends Phaser.Scene {
     }
   }
 
-  /** Carga un nivel (cadena de 36 caracteres) y empieza de cero. */
-  loadLevel(board) {
+  /**
+   * Carga un nivel (cadena de 36 caracteres). Sin `history` empieza de cero; con él (lo que mandó
+   * `onChange`), rehace esos movimientos para seguir la partida a medias. Si no encajan con el nivel,
+   * se ignoran.
+   */
+  loadLevel(board, history = []) {
     this.tweens.killAll();
     this.sprites.forEach((s) => s.destroy());
     this.sprites = [];
@@ -91,6 +95,7 @@ export default class Board extends Phaser.Scene {
     this.start = this.vehicles.map((v) => (v.horiz ? v.col : v.row));
     this.pos = this.start.slice();
     this.history = [];
+    this.replay(history);
     this.selected = -1;
     this.drag = null;
     this.won = false;
@@ -113,6 +118,24 @@ export default class Board extends Phaser.Scene {
     this.emitChange();
   }
 
+  /** Rehace movimientos guardados si son posibles uno a uno; si alguno no lo es, vuelve al principio. */
+  replay(history) {
+    if (!Array.isArray(history) || !history.length) return;
+    const done = [];
+    const ok = history.every((h) => {
+      const i = h?.i;
+      if (!Number.isInteger(i) || !this.vehicles[i] || this.pos[i] !== h.from || !Number.isInteger(h.to)) return false;
+      const [min, max] = this.range(i);
+      if (h.to < min || h.to > max) return false;
+      this.pos[i] = h.to;
+      done.push({ i, from: h.from, to: h.to });
+      return true;
+    });
+    // Si algo no encaja, o ya estaba ganado (se cerró durante la celebración), empieza de nuevo.
+    if (!ok || this.pos[0] === WIN_COL) { this.pos = this.start.slice(); return; }
+    this.history = done;
+  }
+
   /** Centro en píxeles del vehículo i en la posición p. */
   centerOf(i, p) {
     const v = this.vehicles[i];
@@ -129,7 +152,11 @@ export default class Board extends Phaser.Scene {
   }
 
   emitChange() {
-    this.bridge.onChange({ moves: this.history.length, canUndo: this.history.length > 0 && !this.won });
+    this.bridge.onChange({
+      moves: this.history.length,
+      canUndo: this.history.length > 0 && !this.won,
+      history: this.won ? [] : this.history.map((h) => ({ ...h })),
+    });
   }
 
   cellAt(px, py) {

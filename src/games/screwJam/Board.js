@@ -67,12 +67,18 @@ export default class Board extends Phaser.Scene {
 
   // ───────────────────────── Niveles ─────────────────────────
 
-  loadLevel(raw, { autoFinish = this.autoFinish } = {}) {
+  /**
+   * Carga un nivel. Con `moves` (la lista de tornillos sacados que manda `onChange`) los vuelve a sacar
+   * para seguir la partida a medias; si alguno no se puede sacar, empieza de cero.
+   */
+  loadLevel(raw, { autoFinish = this.autoFinish, moves = [] } = {}) {
     this.raw = raw;
     this.autoFinish = !!autoFinish;
     this.L = parseLevel(raw);
     this.st = initState(this.L);
     this.history = [];
+    this.moves = [];
+    this.replay(moves);
     this.won = false;
     this.focus = -1;
     this.rebuild(true);
@@ -80,6 +86,23 @@ export default class Board extends Phaser.Scene {
 
   reset() {
     if (this.raw) this.loadLevel(this.raw);
+  }
+
+  replay(moves) {
+    if (!Array.isArray(moves) || !moves.length) return;
+    for (const id of moves) {
+      if (!legalMoves(this.L, this.st).includes(id)) {
+        this.st = initState(this.L);
+        this.history = [];
+        this.moves = [];
+        return;
+      }
+      this.history.push(cloneState(this.st));
+      this.moves.push(id);
+      applyMove(this.L, this.st, id);
+    }
+    // Ya estaba ganado (se cerró durante la celebración): empieza de nuevo.
+    if (isWon(this.L, this.st)) { this.st = initState(this.L); this.history = []; this.moves = []; }
   }
 
   /** Termina el nivel solo (si ya no se puede perder): un tornillo tras otro, con su animación. */
@@ -111,9 +134,9 @@ export default class Board extends Phaser.Scene {
   }
 
   undo() {
-    const prev = this.history.pop();
-    if (!prev || this.won) return;
-    this.st = prev;
+    if (this.won || !this.history.length) return;
+    this.st = this.history.pop();
+    this.moves.pop();
     this.focus = -1;
     this.rebuild(false);
   }
@@ -301,6 +324,7 @@ export default class Board extends Phaser.Scene {
       return;
     }
     this.history.push(cloneState(this.st));
+    this.moves.push(id);
     const epoch = this.epoch;
     const { slot, filled, fell } = applyMove(this.L, this.st, id);
     this.busy = true;
@@ -401,6 +425,7 @@ export default class Board extends Phaser.Scene {
     const canFinish = !stuck && left > 0 && !this.finishing && this.canFinish();
     this.bridge.onChange({
       left, total, canUndo: this.history.length > 0 && !this.won && !this.finishing, stuck, canFinish, finishing: !!this.finishing,
+      moves: this.won ? [] : this.moves.slice(),
     });
   }
 

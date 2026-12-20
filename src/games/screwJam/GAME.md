@@ -27,6 +27,10 @@ Puzle de destornillar: piezas (placas) apiladas y sujetas con tornillos de color
 - Progreso `{ nº de nivel: 1 }` en `localStorage` (`STORAGE_KEYS.SCREW_JAM`) solo con consentimiento de preferencias; si no, en memoria mientras la página siga abierta.
 - Sin ajustes de administración: cambiar cajas, colores o piezas invalidaría la verificación de los niveles.
 
+## Partida a medias
+
+El nivel abierto (`useResumeState('screwJam', 'level')`) y los tornillos ya sacados (`'moves'`, lista de ids, scope = nivel) se recuerdan: `onChange` manda `moves` y `load(level, { moves })` los vuelve a sacar al volver (`Board.replay`, comprobando con `legalMoves` uno a uno; si alguno no vale, o ya estaba ganado, empieza de cero). Deshacer sigue funcionando con lo rehecho.
+
 ## Formato de un nivel
 
 `{ plates: [[x, y, w, h, [[cx, cy, color], ...], forma?], ...], boxes: [colores en orden de llegada], slots, lose }`. Medidas en casillas de un tablero 6×6; los tornillos van en el centro de la casilla `(cx, cy)`, dentro de su pieza. `forma` (opcional) es una máscara por filas dentro del rectángulo, p. ej. `'110/011'` (una S); sin ella la pieza es el rectángulo entero. Las formas no pueden tener agujeros (el dibujo solo sigue el contorno exterior). Colores 0 a 7. Cada color tiene `tornillos / 3` cajas en `boxes`. `lose` es la dificultad (ver abajo).
@@ -48,3 +52,4 @@ npm run verify:screw-jam                 # obligatorio después
 - 2026-12-18: el nivel 7 parecía imposible: con dos cajas del mismo color, el tornillo iba a la de la izquierda aunque estuviera vacía y la otra a medio llenar, y así se podía quedar atascado sin entender por qué. Ahora va a la caja que ya tiene más tornillos. Como eso cambia la dificultad, se regeneraron los niveles 7 a 124 (Principiante no cambia).
 - 2026-12-18: los tornillos ya no salen girados: girada, la cruz del rojo parecía el aspa del verde (y al revés), y la marca de la cabeza dejaba de servir para distinguir colores.
 - 2026-12-20: botón «Terminar solo» desde Experto: cuando ya no se puede perder, los tornillos que quedan salen solos, con su animación (petición del dueño: como pasar a la siguiente pero viéndolo).
+- 2026-12-20: la mesa a medias se recuerda (antes solo el nivel): al cerrar y volver, siguen fuera los tornillos ya sacados.

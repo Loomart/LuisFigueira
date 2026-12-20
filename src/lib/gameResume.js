@@ -33,15 +33,18 @@ const write = (gameId, name, scope, value, canPersist) => {
 export const useResumeState = (gameId, name, initial, scope = 0) => {
   const { consent } = useConsent() || { consent: { preferences: false } };
   const canPersist = !!consent?.preferences;
+  const restored = useRef(false);
   const [value, setValue] = useState(() => {
     const saved = read(gameId, name, scope, canPersist);
+    restored.current = !!saved;
     if (saved) return saved.v;
     return typeof initial === 'function' ? initial() : initial;
   });
   const first = useRef(true);
   useEffect(() => {
-    // La primera pasada solo repite lo que ya está guardado (o el valor inicial, que no hace falta guardar).
-    if (first.current) { first.current = false; return; }
+    // La primera pasada no repite lo que ya está guardado. El valor inicial sí se guarda: si es al azar
+    // (p. ej. la ronda nueva) y no cambia hasta más tarde, al volver tiene que ser el mismo.
+    if (first.current) { first.current = false; if (restored.current) return; }
     write(gameId, name, scope, value, canPersist);
   }, [gameId, name, scope, value, canPersist]);
   return [value, useCallback((v) => setValue(v), [])];

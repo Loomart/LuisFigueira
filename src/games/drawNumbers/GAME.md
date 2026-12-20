@@ -19,7 +19,7 @@ Juego para 3-6 años: se muestra un camino de puntos con la forma de un número 
 - `rounds` (5), `minCoverage` (50 %: parte de los puntos de cada trazo que hay que repasar), `brushSize` (26 px).
 
 ## Guardado
-**Pendiente:** este juego no usa `useResumeState`, así que si se sale a medias empieza otra partida. Es una excepción a la regla de guardar el progreso; si se toca el juego, arreglarlo (símbolo actual, ronda y final) y actualizar este apartado y `ESTADO.md`.
+`useResumeState('drawNumbers', …)` recuerda modo, símbolo, ronda, baraja, color y final (`scope` = `rounds`). El trazo a medias no se guarda: al volver se repasa otra vez el mismo símbolo.
 
 ## Voz
 `useSpeech`; frases en `scripts/voice/inventory.mjs` (cada símbolo se dice con su nombre).
@@ -27,3 +27,4 @@ Juego para 3-6 años: se muestra un camino de puntos con la forma de un número 
 ## Historial
 - 2026-12-19 (#64): la versión que ya existía al empezar este historial entra en `main`.
 - 2026-12-19: se amplían la voz y los permisos de iOS (voz desbloqueada con un toque real y tope por frase).
+- 2026-12-20: sigue donde se dejó (modo, símbolo, ronda, baraja y color) al cerrar el juego y volver.
