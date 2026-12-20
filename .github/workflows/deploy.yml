@@ -47,6 +47,7 @@ jobs:
           VITE_GOATCOUNTER_CODE: ${{ vars.VITE_GOATCOUNTER_CODE }}
           # Enlace de donación (Ko-fi, etc.). Vacío: el botón de la hucha no se muestra.
           VITE_DONATE_URL: ${{ vars.VITE_DONATE_URL }}
+          VITE_FACEBOOK_URL: ${{ vars.VITE_FACEBOOK_URL }}
         run: npm run build
 
       - name: Upload Pages artifact
