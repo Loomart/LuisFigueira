@@ -52,7 +52,7 @@
 @keyframes tamaPing { 50% { transform: scale(1.25); } }
 
 /* Aparato: huevo de plástico con pantalla, iconos y tres botones. El color de la carcasa sale de data-shell. */
-.tama-device, .tama-swatch {
+.tama-device {
   --shell-hi: #f1f1f4; --shell-mid: #c9cad2; --shell-lo: #9798a4; --shell-edge: #6c6d7a; --shell-ink: #2b2c36;
 }
 [data-shell='pink'] { --shell-hi: #ffd9ea; --shell-mid: #f59cc4; --shell-lo: #d96a9f; --shell-edge: #a8457a; --shell-ink: #5a1840; }
@@ -75,15 +75,16 @@
   color: var(--shell-ink);
 }
 /* Iconos: una fila arriba y otra abajo de la pantalla, dentro de la parte ancha del huevo. */
-.tama-menu { display: flex; justify-content: center; gap: 6px; }
+.tama-menu { display: flex; justify-content: center; gap: 12px; }
 .tama-menu-top { padding: 0 14px; }
 .tama-menu-bottom { margin-bottom: 10px; }
 .tama-icon {
-  width: 34px; height: 34px; padding: 0; border: 2px solid transparent; border-radius: 9px;
-  background: rgba(255, 255, 255, 0.4); font-size: 17px; line-height: 1; cursor: pointer;
+  width: 26px; height: 26px; padding: 0; border: 1px solid rgba(0, 0, 0, 0.25); border-radius: 50%;
+  background: rgba(255, 255, 255, 0.45); font-size: 14px; line-height: 1; cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center;
 }
-.tama-icon.on { border-color: var(--shell-ink); background: #fff; }
-.tama-icon:focus-visible, .tama-buttons button:focus-visible, .tama-link:focus-visible, .tama-swatch:focus-visible { outline: 2px solid #ffd45a; outline-offset: 2px; }
+.tama-icon.on { border: 2px solid var(--shell-ink); background: #fff; }
+.tama-icon:focus-visible, .tama-buttons button:focus-visible, .tama-link:focus-visible { outline: 2px solid #ffd45a; outline-offset: 2px; }
 .tama-lcd {
   margin: 8px 0 8px; border-radius: 10px; border: 4px solid var(--shell-edge);
   background: #c4d19c; color: #23301a; box-shadow: inset 0 0 12px rgba(35, 48, 26, 0.45);
@@ -112,13 +113,7 @@
   font: 700 14px monospace; color: #5a3a00; cursor: pointer; box-shadow: 0 3px 0 #a56a00;
 }
 .tama-buttons button:active { transform: translateY(2px); box-shadow: 0 1px 0 #a56a00; }
-.tama-colors { display: flex; justify-content: center; gap: 7px; margin-top: 10px; }
-.tama-swatch {
-  width: 18px; height: 18px; padding: 0; border-radius: 50%; cursor: pointer;
-  border: 2px solid var(--shell-edge); background: radial-gradient(circle at 35% 30%, var(--shell-hi), var(--shell-mid) 60%, var(--shell-lo));
-}
-.tama-swatch.on { outline: 2px solid var(--shell-ink); outline-offset: 2px; }
-.tama-foot { display: flex; justify-content: center; gap: 12px; margin-top: 4px; padding-bottom: 8px; }
+.tama-foot { display: flex; justify-content: center; flex-wrap: wrap; gap: 4px 10px; margin-top: 10px; padding-bottom: 8px; }
 .tama-link { background: none; border: 0; padding: 2px 4px; color: var(--shell-ink); font: 600 11px monospace; text-decoration: underline; cursor: pointer; }
 
 /* Luz apagada: pantalla oscura y bicho claro, con luna, estrellitas y respiración. */

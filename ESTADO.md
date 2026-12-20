@@ -274,3 +274,4 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 - 2026-12-20: Tamagotchi: iconos 4 arriba y 3 abajo de la pantalla (se salían del huevo); carcasa gris por defecto y selector de 7 colores guardado en la cuenta.
 - 2026-12-20: Tamagotchi: con la luz apagada la pantalla se oscurece y el bicho se ve claro (modo noche).
 - 2026-12-20: Tamagotchi: nombre (12 fijos, sin texto libre), pitidos con interruptor y minijuego «¿Izquierda o derecha?»; todo en la cuenta (sin SQL nuevo).
+- 2026-12-20: Tamagotchi: iconos pequeños y redondos; el color de la carcasa se cambia con un solo botón 🎨.

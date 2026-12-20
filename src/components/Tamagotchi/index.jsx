@@ -198,22 +198,16 @@ function Device({ pet, now, onCare, onRestart, onPaint, onRename, onMute, onClos
         <button type="button" onClick={() => (pet.dead ? onRestart() : run(item.id))} aria-label={t('tamagotchi.buttons.b')}>B</button>
         <button type="button" onClick={onClose} aria-label={t('tamagotchi.buttons.c')}>C</button>
       </div>
-      <div className="tama-colors" role="group" aria-label={t('tamagotchi.color')}>
-        {SHELLS.map((c) => (
-          <button
-            key={c}
-            type="button"
-            className={`tama-swatch${pet.shell === c ? ' on' : ''}`}
-            data-shell={c}
-            aria-label={t(`tamagotchi.colors.${c}`)}
-            aria-pressed={pet.shell === c}
-            title={t(`tamagotchi.colors.${c}`)}
-            onClick={() => onPaint(c)}
-          />
-        ))}
-      </div>
       <div className="tama-foot">
         {pet.dead && <button type="button" className="tama-link" onClick={onRestart}>{t('tamagotchi.newEgg')}</button>}
+        <button
+          type="button"
+          className="tama-link"
+          onClick={() => { beep('select', pet.mute); onPaint(SHELLS[(SHELLS.indexOf(pet.shell) + 1) % SHELLS.length]); }}
+          aria-label={`${t('tamagotchi.color')}: ${t(`tamagotchi.colors.${pet.shell}`)}`}
+        >
+          🎨 {t(`tamagotchi.colors.${pet.shell}`)}
+        </button>
         <button type="button" className="tama-link" onClick={onMute} aria-pressed={pet.mute}>{pet.mute ? '🔇' : '🔊'} {t(pet.mute ? 'tamagotchi.soundOff' : 'tamagotchi.soundOn')}</button>
         <button type="button" className="tama-link" onClick={onHide}>{t('tamagotchi.hide')}</button>
       </div>

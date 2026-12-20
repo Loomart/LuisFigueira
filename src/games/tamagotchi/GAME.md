@@ -18,7 +18,7 @@ Mascota virtual estilo Tamagotchi clásico (pixel art, aparato en forma de huevo
 - Cacas (hasta 4, una cada ~100 min si come bien) y enfermedad (más probable con cacas sin limpiar). Hambre 0 o enfermo bajan la salud; con salud 0 muere (sube al cielo) y se puede empezar «huevo nuevo» (cuenta la generación).
 - **Cerrada la web, la mascota no muere**: se simulan como mucho 16 h y la salud nunca baja de 10 por estar fuera.
 - Acciones (iconos): comida (+35 hambre), golosina (+hambre, +ánimo, −salud), jugar (+ánimo, gasta energía; no si está cansada o hambrienta), limpiar, medicina, luz (dormir/despertar; despierta sola con la energía llena), estado.
-- Colores del bicho (3) al azar al nacer. **Color de la carcasa** del aparato (gris por defecto, o rosa, azul, verde, amarillo, morado, negro) elegible con las bolitas del aparato; se guarda en la cuenta (`shell`) y se conserva al empezar otro huevo. Sin nombre libre (no se escribe texto).
+- Colores del bicho (3) al azar al nacer. **Color de la carcasa** del aparato (gris por defecto, o rosa, azul, verde, amarillo, morado, negro) elegible con el botón 🎨 del aparato (cada toque pasa al siguiente color); se guarda en la cuenta (`shell`) y se conserva al empezar otro huevo. Sin nombre libre (no se escribe texto).
 
 ## Nombre, sonido y minijuego
 
@@ -44,3 +44,4 @@ Sin voz ni sonidos (no está en `scripts/voice/inventory.mjs`).
 - 2026-12-20: iconos repartidos 4 arriba y 3 debajo de la pantalla (antes se salían del huevo); carcasa gris por defecto con selector de color.
 - 2026-12-20: con la luz apagada (durmiendo) la pantalla del aparato se oscurece y el bicho se ve claro, con luna, estrellitas, Zzz y respiración.
 - 2026-12-20: nombre de lista fija, sonidos con interruptor y minijuego «¿Izquierda o derecha?» en el icono de jugar.
+- 2026-12-20: iconos más pequeños y redondos (26 px, sin relleno de más) y selector de color de un solo botón 🎨 en lugar de la fila de bolitas.
