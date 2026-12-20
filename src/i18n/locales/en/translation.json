@@ -2020,12 +2020,18 @@
       "pickGame": "Pick a game",
       "help": {
         "points": "Best score in one game.",
-        "levels": "Levels solved."
+        "levels": "Levels solved.",
+        "sums": "Multiplications learned (right at the first try).",
+        "level": "Level the farm has reached."
       },
       "points_one": "{{count}} point",
       "points_other": "{{count}} points",
       "levels_one": "{{count}} level",
       "levels_other": "{{count}} levels",
+      "sums_one": "{{count}} multiplication",
+      "sums_other": "{{count}} multiplications",
+      "level_one": "level {{count}}",
+      "level_other": "level {{count}}",
       "empty": "No scores yet. Be the first!",
       "error": "We couldn't load the rankings.",
       "you": "(you)",

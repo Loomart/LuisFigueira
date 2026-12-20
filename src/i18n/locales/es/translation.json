@@ -2041,12 +2041,18 @@
       "pickGame": "Elige un juego",
       "help": {
         "points": "Mejor puntuación en una partida.",
-        "levels": "Niveles resueltos."
+        "levels": "Niveles resueltos.",
+        "sums": "Multiplicaciones aprendidas (acertadas a la primera).",
+        "level": "Nivel al que ha llegado la granja."
       },
       "points_one": "{{count}} punto",
       "points_other": "{{count}} puntos",
       "levels_one": "{{count}} nivel",
       "levels_other": "{{count}} niveles",
+      "sums_one": "{{count}} multiplicación",
+      "sums_other": "{{count}} multiplicaciones",
+      "level_one": "nivel {{count}}",
+      "level_other": "nivel {{count}}",
       "empty": "Aún no hay puntuaciones. ¡Sé el primero!",
       "error": "No hemos podido cargar las clasificaciones.",
       "you": "(tú)",
