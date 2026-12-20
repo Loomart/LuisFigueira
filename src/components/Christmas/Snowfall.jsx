@@ -104,7 +104,9 @@ export default function Snowfall() {
       cancelAnimationFrame(raf);
       raf = 0;
     };
-    const onVisibility = () => (document.hidden ? stop() : start());
+    const calm = () => document.documentElement.hasAttribute('data-calm');
+    const sync = () => (document.hidden || calm() ? stop() : start());
+    const onVisibility = sync;
 
     let resizeTimer = 0;
     const onResize = () => {
@@ -117,10 +119,13 @@ export default function Snowfall() {
     start();
     const themeObserver = new MutationObserver(readColor);
     themeObserver.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+    const calmObserver = new MutationObserver(sync);
+    calmObserver.observe(document.documentElement, { attributes: true, attributeFilter: ['data-calm'] });
     window.addEventListener('resize', onResize);
     document.addEventListener('visibilitychange', onVisibility);
 
     return () => {
+      calmObserver.disconnect();
       stop();
       clearTimeout(resizeTimer);
       themeObserver.disconnect();
