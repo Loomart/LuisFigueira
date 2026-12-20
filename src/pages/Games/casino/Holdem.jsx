@@ -6,6 +6,7 @@ import * as he from '../../../games/casino/holdem';
 import { earn, setSeated, spend, useWallet } from '../../../games/casino/wallet';
 import { sfx } from '../../../games/casino/sfx';
 import CasinoBar from './CasinoBar';
+import CasinoLounge from './CasinoLounge';
 import PlayingCard from './PlayingCard';
 import './Casino.css';
 
@@ -275,4 +276,6 @@ const Holdem = () => {
   );
 };
 
-export default Holdem;
+const HoldemInLounge = () => <CasinoLounge><Holdem /></CasinoLounge>;
+
+export default HoldemInLounge;

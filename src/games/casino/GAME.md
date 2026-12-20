@@ -37,3 +37,13 @@ Con `useResumeState`: apuestas puestas, últimos números y ficha de la ruleta; 
 ## Sonido y voz
 
 Efectos cortos con Web Audio (`sfx.js`), que avisan con `pingGameSound`. Sin voz: no hay frases en el inventario de voces.
+
+## Salón, camarero y bar
+
+`src/pages/Games/casino/CasinoLounge.jsx` (+ `CasinoLounge.css`, datos en `src/games/casino/lounge.js`) envuelve los seis juegos con un salón de casino: pared con bombillas que se encienden en cadena, letrero de neón, máquinas al fondo y moqueta; gente (emojis) que cruza en tres carriles a distinta velocidad, algunos con algo en la mano. La ventana del juego se viste de oscuro y dorado (`.modal-dialog:has(.casino-lounge)`) y, dentro del salón, las variables de color de los juegos se fijan en tema oscuro. En pantalla completa la sala crece.
+
+- **Camarero** 🤵: viene solo a los 20 s de abrir un juego y después cada 3 min (no con la pestaña oculta), o al pulsar la campanilla 🛎️. Pregunta si quieres algo y abre la carta; si nadie contesta en 25 s, se va.
+- **Carta del bar** (`DRINKS`): refresco de cola 10, agua 5, zumo de naranja 10, limonada 12, café 8, té 8, batido 15, cóctel sin alcohol 20, palomitas 12, helado 15. Nombres genéricos (sin marcas) y todo sin alcohol. Se paga con `spend()` del monedero común; si no llegan las monedas, el botón sale apagado.
+- **Tu bebida**: queda junto a la campanilla; cada toque es un sorbo (−20 %) y además baja sola un 4 % cada 30 s. Se recuerda con `useResumeState('casinoLounge', 'drink')`, compartida entre los seis juegos.
+- Sonidos `sfx.bell`, `sfx.pour`, `sfx.sip`. Con movimiento reducido no anda nadie (tres personas quietas) y el camarero aparece sin caminar.
+- Es solo ambiente: las bebidas no cambian nada del juego. Sin voz.

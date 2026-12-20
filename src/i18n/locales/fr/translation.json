@@ -3363,6 +3363,31 @@
         "K": "roi",
         "A": "as"
       },
+      "lounge": {
+        "sign": "Grand Casino",
+        "callWaiter": "Appeler le serveur",
+        "hello": "Bonjour ! Quelque chose du bar ?",
+        "menuTitle": "Carte du bar",
+        "menuHint": "Payé en pièces fictives. Tout est sans alcool.",
+        "noThanks": "Non, merci",
+        "goodLuck": "Très bien ! Bonne chance. 🍀",
+        "later": "Je repasse plus tard. Bonne chance !",
+        "served": "Voici : {{name}} ! Bonne dégustation. 🍀",
+        "noCoins": "Oups, pas assez de pièces pour {{name}}. Ce sera pour une autre fois !",
+        "sip": "Boire une gorgée : {{name}}",
+        "drinks": {
+          "cola": "Soda au cola",
+          "water": "Eau fraîche",
+          "orange": "Jus d'orange",
+          "lemonade": "Limonade",
+          "coffee": "Café",
+          "tea": "Thé",
+          "shake": "Milk-shake à la fraise",
+          "mocktail": "Cocktail sans alcool",
+          "popcorn": "Pop-corn",
+          "icecream": "Glace"
+        }
+      },
       "suits": {
         "s": "pique",
         "h": "cœur",
