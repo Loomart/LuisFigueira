@@ -8,6 +8,10 @@ import GameSettingsGate from '../../components/GameSettingsGate';
 import { createGame } from '../../games/polarGangsters';
 import './PolarGangstersAdventure.css';
 
+// Sin consentimiento de preferencias, lo guardado (preferencias y progreso) vive en memoria mientras la
+// página siga abierta: cerrar el juego y volver a abrirlo no lo pierde.
+let memoryPrefs = null;
+
 // Sprites recortados de la hoja "Polar Gangsters": { nombre: url }.
 const files = import.meta.glob('../../assets/images/polarGangsters/*.webp', {
   eager: true,
@@ -73,9 +77,12 @@ const Adventure = ({ settings, onClose }) => {
     };
     const prefsStore = {
       load: () => {
-        try { return consentRef.current.preferences ? JSON.parse(localStorage.getItem(STORAGE_KEYS.GAME_PREFS)) : null; } catch { return null; }
+        try {
+          return (consentRef.current.preferences && JSON.parse(localStorage.getItem(STORAGE_KEYS.GAME_PREFS))) || memoryPrefs;
+        } catch { return memoryPrefs; }
       },
       save: (prefs) => {
+        memoryPrefs = { ...prefs };
         try { if (consentRef.current.preferences) localStorage.setItem(STORAGE_KEYS.GAME_PREFS, JSON.stringify(prefs)); } catch { /* no-op */ }
       },
     };

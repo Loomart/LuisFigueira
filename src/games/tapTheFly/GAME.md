@@ -18,7 +18,7 @@ Arcade de tiempo para Peques con canvas: se tocan moscas antes de que acabe la c
 
 ## Guardado
 - Mejor puntuación y silencio en `STORAGE_KEYS.TAP_THE_FLY_PREFS`, con consentimiento o cuenta sincronizada (`useCanPersist`). Clasificación: `useRankedScore('tapTheFly', best)` (tipo `points`).
-- **Partida a medias: no se guarda** (es una partida de 45 s y reiniciarla es lo natural). Excepción deliberada a `useResumeState`.
+- **Partida a medias: no se guarda** (es una partida de 45 s y reiniciarla es lo natural). Excepción deliberada a `useResumeState`: los juegos con tiempo se terminan (regla del dueño, 2026-12-20).
 
 ## Voz
 Las puntuaciones se dicen con `numberParts` (`voiceLine`); frases en `scripts/voice/inventory.mjs`.

@@ -32,7 +32,11 @@ Juego de rapidez para **2 a 4 niños en la misma pantalla** (una tableta en la m
 - Ajustes del panel (`GAME_SETTINGS.twinAnimals`): `handSize` (2-6, por defecto 4) y `penaltyMs` (0-5000, por defecto 0: con 1,5 s los peques se quedaban bloqueados).
 - Ojo con `cqi`: se mide contra el contenedor de fuera, nunca contra el propio elemento; por eso el 🐾 de la carta boca abajo va en un `span` hijo (si no, salía gigante y tapaba las demás cartas).
 - Voz (bloque `twinAnimals` de `scripts/voice/inventory.mjs`): nombre de cada animal, «¡Ya!», empate, quién gana (4 colores) y las reglas de los 5 modos.
-- No guarda nada.
+- **Partida a medias**: `useResumeState('twinAnimals', 'game')` recuerda la partida (además de modo y nº de niños). Al volver hay otra cuenta atrás 3, 2, 1 y se sigue con las mismas cartas y puntos; 🏠 la borra.
+
+## Registro de cambios
+
+- 2026-12-20: la partida a medias se recuerda al cerrar el juego y volver (con cuenta atrás).
 
 ## Pendiente
 

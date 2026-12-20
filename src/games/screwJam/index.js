@@ -5,8 +5,8 @@ export { WIDTH, HEIGHT };
 
 /**
  * Crea la mesa de "Tornillos" dentro de `parent`.
- * `onChange({ left, total, canUndo, stuck, canFinish, finishing })`, `onWin()` y `onNotice('nobox')` avisan a React.
- * Devuelve { load(level, { autoFinish }), undo(), reset(), finish(), destroy() }; las órdenes que llegan antes de que
+ * `onChange({ left, total, canUndo, stuck, canFinish, finishing, moves })`, `onWin()` y `onNotice('nobox')` avisan a React.
+ * Devuelve { load(level, { autoFinish, moves }), undo(), reset(), finish(), destroy() }; las órdenes que llegan antes de que
  * la escena esté lista se guardan y se ejecutan al arrancar.
  */
 export function createBoard({ parent, onChange, onWin, onNotice }) {

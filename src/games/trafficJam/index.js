@@ -3,8 +3,8 @@ import Board, { WIDTH, HEIGHT } from './Board';
 
 /**
  * Crea el tablero de "Atasco" dentro de `parent`.
- * `onChange({ moves, canUndo })` y `onWin({ moves })` avisan a React.
- * Devuelve { load(board), undo(), reset(), destroy() }; las órdenes que llegan antes de que
+ * `onChange({ moves, canUndo, history })` y `onWin({ moves })` avisan a React.
+ * Devuelve { load(board, history?), undo(), reset(), destroy() } (`history`: el de `onChange`, para seguir); las órdenes que llegan antes de que
  * la escena esté lista se guardan y se ejecutan al arrancar.
  */
 export function createBoard({ parent, onChange, onWin }) {
@@ -41,7 +41,7 @@ export function createBoard({ parent, onChange, onWin }) {
     },
   });
   return {
-    load: (board) => run((s) => s.loadLevel(board)),
+    load: (board, history) => run((s) => s.loadLevel(board, history)),
     undo: () => run((s) => s.undo()),
     reset: () => run((s) => s.reset()),
     destroy: () => { scene = null; game.destroy(true); host.remove(); },

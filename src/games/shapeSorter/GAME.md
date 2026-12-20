@@ -19,10 +19,11 @@ Para 2-5 años: cada forma de color va a su contorno punteado. Se arrastra o, si
 - `shapesPerRound` (6), `shapeCount` (8).
 
 ## Guardado
-**Pendiente:** no usa `useResumeState`; si se sale a medias empieza de nuevo. Excepción a la regla de guardar el progreso; arreglarla si se toca el juego y actualizar este apartado y `ESTADO.md`.
+`useResumeState('shapeSorter', …)` recuerda la ronda (formas, colores y orden de bandeja y huecos, solo ids, sin JSX) y las formas ya encajadas; `scope` = `shapesPerRound-shapeCount`, así que si el panel cambia los ajustes empieza una ronda nueva. Al salir y volver sigue igual (en memoria siempre, en localStorage con consentimiento).
 
 ## Voz
 `useSpeech`; frases en `scripts/voice/inventory.mjs`.
 
 ## Historial
 - 2026-12-19 (#64): la versión que ya existía al empezar este historial entra en `main`.
+- 2026-12-20: sigue donde se dejó (ronda y formas encajadas) al cerrar el juego y volver.

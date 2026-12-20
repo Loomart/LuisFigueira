@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
 import GameSettingsGate from '../../components/GameSettingsGate';
+import { useResumeState } from '../../lib/gameResume';
 import './ShapeSorter.css';
 
 // Para niños de 2-5 años: cada forma de color va a su contorno punteado.
@@ -40,11 +41,16 @@ const shuffle = (arr) => {
   return a;
 };
 
+// Ronda guardable (solo ids y colores, sin JSX): formas, orden de la bandeja y de los huecos.
 const newRound = (size, poolSize) => {
   const colors = shuffle(COLORS);
   const pool = SHAPES.slice(0, Math.max(size, poolSize));
-  return shuffle(pool).slice(0, size).map((sh, i) => ({ ...sh, color: colors[i] }));
+  const shapes = shuffle(pool).slice(0, size).map((sh, i) => ({ id: sh.id, color: colors[i] }));
+  const ids = shapes.map((sh) => sh.id);
+  return { shapes, order: shuffle(ids), slots: shuffle(ids) };
 };
+
+const BY_ID = Object.fromEntries(SHAPES.map((sh) => [sh.id, sh]));
 
 const Svg = ({ shape, filled }) => (
   <svg viewBox="0 0 100 100" aria-hidden="true" fill={filled ? shape.color : 'none'}
@@ -78,10 +84,14 @@ const ShapeSorter = ({ settings }) => {
   const { t } = useTranslation();
   const speak = useSpeech();
   const size = settings.shapesPerRound;
-  const [shapes, setShapes] = useState(() => newRound(size, settings.shapeCount));
-  const [order, setOrder] = useState(() => shuffle(shapes));
-  const [slotOrder, setSlotOrder] = useState(() => shuffle(shapes));
-  const [placed, setPlaced] = useState([]);
+  // Ronda y formas ya encajadas se recuerdan al salir y volver (lo demás es de un instante).
+  const scope = `${size}-${settings.shapeCount}`;
+  const [round, setRound] = useResumeState('shapeSorter', 'round', () => newRound(size, settings.shapeCount), scope);
+  const [placed, setPlaced] = useResumeState('shapeSorter', 'placed', [], scope);
+  const shapes = round.shapes.map((sh) => ({ ...BY_ID[sh.id], color: sh.color }));
+  const byId = Object.fromEntries(shapes.map((sh) => [sh.id, sh]));
+  const order = round.order.map((id) => byId[id]);
+  const slotOrder = round.slots.map((id) => byId[id]);
   const [justPlaced, setJustPlaced] = useState(null);
   const [drag, setDrag] = useState(null); // { id, pointerId, x, y }
   const [selected, setSelected] = useState(null); // forma tocada, esperando su hueco
@@ -95,7 +105,7 @@ const ShapeSorter = ({ settings }) => {
   // Instrucción hablada al empezar cada ronda.
   useEffect(() => {
     speak(t('games.shapeSorter.hint'));
-  }, [shapes, speak, t]);
+  }, [round, speak, t]);
 
   useEffect(() => () => clearTimeout(wrongTimer.current), []);
 
@@ -103,7 +113,7 @@ const ShapeSorter = ({ settings }) => {
     if (slotId === id) {
       setSelected(null);
       const total = placed.length + 1;
-      setPlaced((p) => [...p, id]);
+      setPlaced([...placed, id]);
       setJustPlaced(id);
       const said = t('games.shapeSorter.named', { shape: name(id) });
       speak(total === shapes.length ? `${said} ${t('games.shapeSorter.wellDone')}` : said);
@@ -169,10 +179,7 @@ const ShapeSorter = ({ settings }) => {
   };
 
   const reset = () => {
-    const next = newRound(size, settings.shapeCount);
-    setShapes(next);
-    setOrder(shuffle(next));
-    setSlotOrder(shuffle(next));
+    setRound(newRound(size, settings.shapeCount));
     setPlaced([]);
     setJustPlaced(null);
     setSelected(null);

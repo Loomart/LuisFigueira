@@ -41,13 +41,16 @@ const Play = ({ index, progress, onSolved, onPick, onLevels }) => {
   const boardRef = useRef(null);
   const [state, setState] = useState({ moves: 0, canUndo: false });
   const [won, setWon] = useState(null); // { moves, stars, best }
+  // Movimientos del nivel a medias: al volver se rehacen y se sigue donde se dejó.
+  const [history, setHistory] = useResumeState('trafficJam', 'moves', [], index);
+  const firstIndex = useRef(index); // lo guardado es del nivel con el que se abrió el juego
   const cbRef = useRef({});
-  cbRef.current = { index, onSolved, speak, t };
+  cbRef.current = { index, onSolved, speak, t, history };
 
   useEffect(() => {
     const board = createBoard({
       parent: boxRef.current,
-      onChange: (s) => setState(s),
+      onChange: (s) => { setState(s); setHistory(s.history); },
       onWin: ({ moves }) => {
         const { index: i, onSolved: solved, speak: say, t: tr } = cbRef.current;
         const stars = starsFor(moves, LEVELS[i].min);
@@ -58,11 +61,11 @@ const Play = ({ index, progress, onSolved, onPick, onLevels }) => {
     });
     boardRef.current = board;
     return () => { boardRef.current = null; board.destroy(); };
-  }, []);
+  }, [setHistory]);
 
   useEffect(() => {
     setWon(null);
-    boardRef.current?.load(level.board);
+    boardRef.current?.load(level.board, index === firstIndex.current ? cbRef.current.history : []);
     const { speak: say, t: tr } = cbRef.current;
     if (index === 0) say(tr('games.trafficJam.goal'));
   }, [index, level.board]);
