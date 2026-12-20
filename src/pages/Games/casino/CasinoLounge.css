@@ -14,8 +14,9 @@
   border-bottom-right-radius: 0;
 }
 .modal-dialog:has(.casino-lounge) .modal-title { color: #f6d365; letter-spacing: 0.02em; }
-.modal-dialog:has(.casino-lounge) .modal-close,
-.modal-dialog:has(.casino-lounge) .modal-fullscreen { color: #f6d365; }
+.modal-dialog:has(.casino-lounge) .modal-close { color: #f6d365; }
+.modal-dialog:has(.casino-lounge) .modal-maximize { color: #f6d365; background: #1a1208; border-color: #8a6a1e; }
+.modal-dialog:has(.casino-lounge) .modal-maximize.is-on { background: #8a6a1e; color: #fff; }
 .modal-dialog:has(.casino-lounge) .modal-body { padding: 0; }
 
 .casino-lounge {
