@@ -4787,7 +4787,7 @@
   },
   "tamagotchi": {
     "title": "Tamagotchi",
-    "pet": "Your Tamagotchi: tap to open the device, drag it to move it",
+    "pet": "{{name}}, your Tamagotchi: tap to open the device, drag it to move it",
     "menu": "Tamagotchi menu",
     "stages": {
       "egg": "Egg",
@@ -4866,6 +4866,18 @@
       "yellow": "Yellow",
       "purple": "Purple",
       "black": "Black"
+    },
+    "rename": "Another name",
+    "soundOn": "Sound",
+    "soundOff": "Muted",
+    "game": {
+      "round": "Round {{n}}/{{total}}",
+      "ask": "Which way will it look?",
+      "left": "Left",
+      "right": "Right",
+      "hit": "You got it!",
+      "miss": "Missed!",
+      "result": "What fun! Hits: {{wins}}/{{total}}"
     }
   }
 }

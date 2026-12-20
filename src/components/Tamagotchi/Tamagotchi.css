@@ -140,3 +140,17 @@
 @media (prefers-reduced-motion: reduce) {
   .tama-pet, .tama-pet * , .tama-view *, .tama-alert, .tama-zzz { animation: none !important; transition: none !important; }
 }
+
+/* Minijuego «¿Izquierda o derecha?» dentro de la pantalla. */
+.tama-guess { justify-content: space-between; }
+.tama-round { margin: 2px 0 0; font-size: 12px; font-weight: 700; }
+.tama-guess-pet { width: 84px; height: 84px; transition: transform 0.15s steps(2); }
+.tama-guess-pet .tama-sprite { width: 100%; height: 100%; animation: none !important; }
+.tama-guess-buttons { display: flex; align-items: center; justify-content: space-between; width: 100%; gap: 4px; }
+.tama-guess-buttons .tama-note { margin: 0; flex: 1; min-height: 0; }
+.tama-guess-buttons button {
+  width: 36px; height: 30px; border: 2px solid #23301a; border-radius: 6px; background: #d9e5b8;
+  color: #23301a; font-size: 16px; cursor: pointer;
+}
+.tama-guess-buttons button:disabled { opacity: 0.5; cursor: default; }
+.tama-icon:disabled { opacity: 0.5; cursor: default; }

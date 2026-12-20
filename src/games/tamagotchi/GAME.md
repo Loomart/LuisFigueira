@@ -20,6 +20,12 @@ Mascota virtual estilo Tamagotchi clásico (pixel art, aparato en forma de huevo
 - Acciones (iconos): comida (+35 hambre), golosina (+hambre, +ánimo, −salud), jugar (+ánimo, gasta energía; no si está cansada o hambrienta), limpiar, medicina, luz (dormir/despertar; despierta sola con la energía llena), estado.
 - Colores del bicho (3) al azar al nacer. **Color de la carcasa** del aparato (gris por defecto, o rosa, azul, verde, amarillo, morado, negro) elegible con las bolitas del aparato; se guarda en la cuenta (`shell`) y se conserva al empezar otro huevo. Sin nombre libre (no se escribe texto).
 
+## Nombre, sonido y minijuego
+
+- **Nombre**: uno de 12 fijos (`NAMES`, nadie escribe texto libre, como los apodos de los jugadores); se sortea al nacer y el botón 🎲 de la pantalla de estado elige otro. Se guarda en la cuenta (`name`) ; cada huevo nuevo sortea el suyo.
+- **Sonido** (`sfx.js`): pitidos de onda cuadrada con Web Audio, solo por toques del jugador en el aparato (comer, limpiar, medicina, dormir, jugar, error). Interruptor 🔊/🔇 en el aparato, guardado en la cuenta (`mute`). Suenan encima de la música de la web sin pausarla.
+- **Minijuego «¿Izquierda o derecha?»**: el icono 🎾 abre 5 rondas en la pantalla; se adivina hacia dónde mirará la mascota (botones ◀ ▶ o flechas). Ánimo: +8 y +8 por acierto (hasta +48), gasta 12 de energía y 6 de hambre (`act(pet, 'play', now, { wins })`); no se puede jugar cansada, con hambre, dormida, muerta o siendo huevo (`playBlock`). Si se cierra el aparato a mitad, no cuenta (partida corta, no se guarda).
+
 ## Movimiento
 
 Pasea (transición CSS de `left`), salta y se queda quieta al azar; se queda quieta si el aparato está abierto, se arrastra, duerme, está muerta, es un huevo o hay «reducir movimiento». Se arrastra con puntero (umbral 6 px; un toque abre el aparato) y al soltarla cae al suelo. Un «!» avisa de que necesita algo. «Esconder» la oculta hasta recargar la página. Teclado: Enter/espacio abre; flechas cambian de icono; Escape cierra.
@@ -37,3 +43,4 @@ Sin voz ni sonidos (no está en `scripts/voice/inventory.mjs`).
 - 2026-12-20: primera versión (huevo → adulto, 6 cuidados, pasea y salta, estado en la cuenta).
 - 2026-12-20: iconos repartidos 4 arriba y 3 debajo de la pantalla (antes se salían del huevo); carcasa gris por defecto con selector de color.
 - 2026-12-20: con la luz apagada (durmiendo) la pantalla del aparato se oscurece y el bicho se ve claro, con luna, estrellitas, Zzz y respiración.
+- 2026-12-20: nombre de lista fija, sonidos con interruptor y minijuego «¿Izquierda o derecha?» en el icono de jugar.

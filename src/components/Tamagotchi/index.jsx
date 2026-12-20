@@ -2,8 +2,9 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { useAuth } from '../../context/useAuth';
-import { SHELLS, ageOf, mood as moodOf, stage as stageOf } from '../../games/tamagotchi/engine';
+import { ROUNDS, SHELLS, ageOf, mood as moodOf, playBlock, stage as stageOf } from '../../games/tamagotchi/engine';
 import { PetSprite, PoopSprite } from '../../games/tamagotchi/sprites';
+import { beep, soundFor } from '../../games/tamagotchi/sfx';
 import { useTamagotchi } from './useTamagotchi';
 import './Tamagotchi.css';
 
@@ -44,30 +45,98 @@ const formatAge = (ms, t) => {
   return t('tamagotchi.age.days', { count: Math.floor(hours / 24) });
 };
 
-function Device({ pet, now, onCare, onRestart, onPaint, onClose, onHide, left, bottom }) {
+/** Minijuego clásico: ¿hacia dónde mirará? 5 rondas; cada acierto sube el ánimo. */
+function GuessGame({ pet, now, mute, onDone }) {
+  const { t } = useTranslation();
+  const stage = stageOf(pet, now);
+  const [round, setRound] = useState(1);
+  const [wins, setWins] = useState(0);
+  const [shown, setShown] = useState(null); // { face, hit } tras adivinar
+  const lock = useRef(false);
+
+  const guess = useCallback((dir) => {
+    if (lock.current) return;
+    lock.current = true;
+    const face = Math.random() < 0.5 ? -1 : 1;
+    const hit = face === dir;
+    beep(hit ? 'ok' : 'no', mute);
+    setShown({ face, hit });
+    const nextWins = wins + (hit ? 1 : 0);
+    setTimeout(() => {
+      if (round >= ROUNDS) { onDone(nextWins); return; }
+      setWins(nextWins);
+      setRound((r) => r + 1);
+      setShown(null);
+      lock.current = false;
+    }, 900);
+  }, [wins, round, mute, onDone]);
+
+  useEffect(() => {
+    const onKey = (e) => {
+      if (e.key === 'ArrowLeft') { e.stopPropagation(); guess(-1); }
+      else if (e.key === 'ArrowRight') { e.stopPropagation(); guess(1); }
+    };
+    window.addEventListener('keydown', onKey, true);
+    return () => window.removeEventListener('keydown', onKey, true);
+  }, [guess]);
+
+  return (
+    <div className="tama-view tama-guess">
+      <p className="tama-round">{t('tamagotchi.game.round', { n: round, total: ROUNDS })} · ★ {wins}</p>
+      <div className="tama-guess-pet" style={{ transform: `scaleX(${shown ? shown.face : 1})` }}>
+        <PetSprite stage={stage} kind={pet.kind} mood={shown ? (shown.hit ? 'happy' : 'sad') : 'ok'} />
+      </div>
+      <div className="tama-guess-buttons">
+        <button type="button" onClick={() => guess(-1)} disabled={!!shown} aria-label={t('tamagotchi.game.left')}>◀</button>
+        <p className="tama-note" aria-live="polite">{shown ? t(shown.hit ? 'tamagotchi.game.hit' : 'tamagotchi.game.miss') : t('tamagotchi.game.ask')}</p>
+        <button type="button" onClick={() => guess(1)} disabled={!!shown} aria-label={t('tamagotchi.game.right')}>▶</button>
+      </div>
+    </div>
+  );
+}
+
+function Device({ pet, now, onCare, onRestart, onPaint, onRename, onMute, onClose, onHide, left, bottom }) {
   const { t } = useTranslation();
   const [sel, setSel] = useState(0);
   const [msg, setMsg] = useState('');
+  const [playing, setPlaying] = useState(false);
   const stage = stageOf(pet, now);
   const mood = moodOf(pet);
   const item = MENU[sel];
 
+  const say = (res) => { beep(soundFor(res), pet.mute); setMsg(t(`tamagotchi.msg.${res.reason}`)); };
+
   const run = (id) => {
-    if (id === 'status') { setMsg(''); return; }
-    const res = onCare(id);
-    setMsg(t(`tamagotchi.msg.${res.reason}`));
+    if (playing) return;
+    if (id === 'status') { setMsg(''); beep('select', pet.mute); return; }
+    if (id === 'play') {
+      const block = playBlock(pet, now);
+      if (block) { say({ ok: false, reason: block }); return; }
+      beep('ok', pet.mute);
+      setPlaying(true);
+      return;
+    }
+    say(onCare(id));
   };
+
+  const finishGame = useCallback((wins) => {
+    setPlaying(false);
+    const res = onCare('play', { wins });
+    beep(wins >= 3 ? 'win' : 'lose', pet.mute);
+    setMsg(res.ok ? t('tamagotchi.game.result', { wins, total: ROUNDS }) : t(`tamagotchi.msg.${res.reason}`));
+  }, [onCare, pet.mute, t]);
 
   // Botones A (siguiente icono), B (aceptar) y C (cerrar), también con el teclado.
   useEffect(() => {
     const onKey = (e) => {
       if (e.key === 'Escape') onClose();
+      else if (playing) return;
       else if (e.key === 'ArrowRight') setSel((s) => (s + 1) % MENU.length);
       else if (e.key === 'ArrowLeft') setSel((s) => (s + MENU.length - 1) % MENU.length);
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [onClose]);
+  }, [onClose, playing]);
 
   const icon = (m) => {
     const i = MENU.indexOf(m);
@@ -79,6 +148,7 @@ function Device({ pet, now, onCare, onRestart, onPaint, onClose, onHide, left, b
         aria-label={t(`tamagotchi.actions.${m.id}`)}
         aria-pressed={i === sel}
         onClick={() => { setSel(i); run(m.id); }}
+        disabled={playing}
       >
         {m.icon}
       </button>
@@ -89,14 +159,18 @@ function Device({ pet, now, onCare, onRestart, onPaint, onClose, onHide, left, b
     <div className="tama-device" data-shell={pet.shell} style={{ left, bottom }} role="dialog" aria-label={t('tamagotchi.title')}>
       <div className="tama-menu tama-menu-top" role="toolbar" aria-label={t('tamagotchi.menu')}>{TOP.map(icon)}</div>
       <div className={`tama-lcd${pet.sleeping ? ' night' : ''}`}>
-        {item.id === 'status' && !pet.dead ? (
+        {playing ? (
+          <GuessGame pet={pet} now={now} mute={pet.mute} onDone={finishGame} />
+        ) : item.id === 'status' && !pet.dead ? (
           <div className="tama-status">
-            <p>{t(`tamagotchi.stages.${stage}`)} · {formatAge(ageOf(pet, now), t)}</p>
+            <p>{pet.name}</p>
+            <p className="tama-small">{t(`tamagotchi.stages.${stage}`)} · {formatAge(ageOf(pet, now), t)}</p>
             <Hearts value={pet.hunger} label={t('tamagotchi.stats.hunger')} />
             <Hearts value={pet.fun} label={t('tamagotchi.stats.fun')} />
             <Hearts value={pet.energy} label={t('tamagotchi.stats.energy')} />
             <Hearts value={pet.health} label={t('tamagotchi.stats.health')} />
             <p className="tama-small">{t('tamagotchi.generation', { n: pet.generation })}</p>
+            <button type="button" className="tama-link" onClick={() => { beep('select', pet.mute); onRename(); }}>🎲 {t('tamagotchi.rename')}</button>
           </div>
         ) : (
           <div className={`tama-view mood-${mood}`}>
@@ -120,7 +194,7 @@ function Device({ pet, now, onCare, onRestart, onPaint, onClose, onHide, left, b
       </div>
       <div className="tama-menu tama-menu-bottom" role="toolbar" aria-label={t('tamagotchi.menu')}>{BOTTOM.map(icon)}</div>
       <div className="tama-buttons">
-        <button type="button" onClick={() => setSel((s) => (s + 1) % MENU.length)} aria-label={t('tamagotchi.buttons.a')}>A</button>
+        <button type="button" onClick={() => { if (playing) return; beep('select', pet.mute); setSel((s) => (s + 1) % MENU.length); }} aria-label={t('tamagotchi.buttons.a')}>A</button>
         <button type="button" onClick={() => (pet.dead ? onRestart() : run(item.id))} aria-label={t('tamagotchi.buttons.b')}>B</button>
         <button type="button" onClick={onClose} aria-label={t('tamagotchi.buttons.c')}>C</button>
       </div>
@@ -140,6 +214,7 @@ function Device({ pet, now, onCare, onRestart, onPaint, onClose, onHide, left, b
       </div>
       <div className="tama-foot">
         {pet.dead && <button type="button" className="tama-link" onClick={onRestart}>{t('tamagotchi.newEgg')}</button>}
+        <button type="button" className="tama-link" onClick={onMute} aria-pressed={pet.mute}>{pet.mute ? '🔇' : '🔊'} {t(pet.mute ? 'tamagotchi.soundOff' : 'tamagotchi.soundOn')}</button>
         <button type="button" className="tama-link" onClick={onHide}>{t('tamagotchi.hide')}</button>
       </div>
     </div>
@@ -155,12 +230,12 @@ export default function Tamagotchi() {
   const { user } = useAuth() || {};
   const { pathname } = useLocation();
   const hiddenHere = HIDDEN_ON.some((p) => pathname.startsWith(p));
-  const { status, pet, now, care, restart, paint } = useTamagotchi(hiddenHere ? null : user?.id ?? null);
+  const { status, pet, now, care, restart, paint, rename, toggleMute } = useTamagotchi(hiddenHere ? null : user?.id ?? null);
   if (hiddenHere || status !== 'ready' || !pet) return null;
-  return <Roamer pet={pet} now={now} care={care} restart={restart} paint={paint} />;
+  return <Roamer pet={pet} now={now} care={care} restart={restart} paint={paint} rename={rename} toggleMute={toggleMute} />;
 }
 
-function Roamer({ pet, now, care, restart, paint }) {
+function Roamer({ pet, now, care, restart, paint, rename, toggleMute }) {
   const { t } = useTranslation();
   const reduced = useMemo(() => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches, []);
   const [x, setX] = useState(() => Math.max(GROUND, Math.round(window.innerWidth * 0.55)));
@@ -248,7 +323,7 @@ function Roamer({ pet, now, care, restart, paint }) {
         <button
           type="button"
           className="tama-hit"
-          aria-label={t('tamagotchi.pet')}
+          aria-label={t('tamagotchi.pet', { name: pet.name })}
           aria-expanded={open}
           onPointerDown={onPointerDown}
           onPointerMove={onPointerMove}
@@ -271,6 +346,8 @@ function Roamer({ pet, now, care, restart, paint }) {
           onCare={care}
           onRestart={restart}
           onPaint={paint}
+          onRename={rename}
+          onMute={toggleMute}
           onClose={close}
           onHide={() => { setOpen(false); setHidden(true); }}
           left={panelLeft}
