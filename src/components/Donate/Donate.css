@@ -1,9 +1,9 @@
-/* Botón de donación: hucha de cerdito. Abajo a la izquierda, encima del botón de Montimel. */
+/* Botón de donación: hucha de cerdito. Abajo a la izquierda, encima del botón de Montimel y del de la mariquita (ReportBug). */
 .donate-button {
   --size: 64px;
   position: fixed;
   left: max(24px, env(safe-area-inset-left));
-  bottom: calc(max(28px, env(safe-area-inset-bottom)) + 68px + 22px);
+  bottom: calc(max(28px, env(safe-area-inset-bottom)) + 68px + 14px + 48px + 14px);
   z-index: 860;
   width: var(--size);
   height: var(--size);
@@ -111,5 +111,5 @@
   .donate-hearts { display: none; }
 }
 @media (max-width: 600px) {
-  .donate-button { --size: 54px; bottom: calc(max(28px, env(safe-area-inset-bottom)) + 56px + 18px); }
+  .donate-button { --size: 54px; bottom: calc(max(28px, env(safe-area-inset-bottom)) + 56px + 14px + 44px + 14px); }
 }

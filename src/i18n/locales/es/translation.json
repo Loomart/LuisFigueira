@@ -3816,7 +3816,8 @@
       "games": "Juegos",
       "predictor": "Predictor",
       "visits": "Visitas",
-      "raffle": "Sorteo"
+      "raffle": "Sorteo",
+      "incidents": "Incidencias"
     },
     "predictor": {
       "title": "Predictor",
@@ -3985,6 +3986,25 @@
         "privacy": "Privacidad",
         "other": "Otras páginas"
       }
+    },
+    "incidents": {
+      "title": "Incidencias",
+      "subtitle": "Avisos que envían los visitantes con el botón de la mariquita.",
+      "onlyOpen": "Solo pendientes",
+      "reload": "Actualizar",
+      "empty": "No hay avisos.",
+      "loadError": "No se pudieron cargar los avisos.",
+      "notInstalled": "Falta ejecutar supabase/incident_reports.sql en Supabase.",
+      "resolve": "Marcar resuelta",
+      "reopen": "Reabrir",
+      "resolved": "Resuelta",
+      "signedIn": "con sesión",
+      "anonymous": "sin sesión",
+      "profile": {
+        "kid": "Peques",
+        "adult": "Mayores"
+      },
+      "where": "Dónde"
     }
   },
   "music": {
@@ -4443,6 +4463,12 @@
         ]
       },
       {
+        "title": "Avisos de problemas",
+        "paragraphs": [
+          "El botón de la mariquita permite avisar de un fallo o de un contenido que no corresponde. Se guarda el tipo de aviso, el texto que escribas, la página o el juego abierto, el idioma, el modo (Peques o Mayores), el tamaño de pantalla y el navegador. Si has iniciado sesión, queda asociado a tu cuenta; no se guarda IP, nombre ni correo. Solo lo ve el administrador y se borra al resolver el problema o al borrar la cuenta. Si eres niño, pide a un adulto que escriba el aviso, y no incluyas datos personales."
+        ]
+      },
+      {
         "title": "Tiempo en cada sección",
         "paragraphs": [
           "Para saber qué partes de la web se usan, la web mide los segundos que cada visita pasa en cada sección (juegos, currículo, cripto…), solo mientras la pestaña está visible, y el juego abierto. Se guarda en Supabase con un identificador al azar que solo vive en la memoria de la pestaña (sin cookies ni almacenamiento); no se guarda tu IP. Si has iniciado sesión, esa actividad queda asociada a tu cuenta y solo la ve el administrador; se borra al borrar la cuenta. Si tu navegador envía «No rastrear», no se mide nada."
@@ -4665,5 +4691,27 @@
         }
       ]
     }
+  },
+  "reportBug": {
+    "button": "Avisar de un problema",
+    "title": "Avisar de un problema",
+    "intro": "¿Algo no funciona o no debería estar ahí? Cuéntanoslo y lo revisamos.",
+    "kindLabel": "¿Qué ha pasado?",
+    "kinds": {
+      "broken": "Algo no funciona",
+      "blocked": "La pantalla se bloquea",
+      "wrongMode": "Veo algo que no es de mi modo",
+      "content": "Contenido inadecuado",
+      "other": "Otra cosa"
+    },
+    "messageLabel": "Cuéntanos qué ha pasado",
+    "placeholder": "Por ejemplo: en modo Peques puedo entrar al casino.",
+    "send": "Enviar aviso",
+    "sending": "Enviando…",
+    "close": "Cerrar",
+    "thanks": "¡Gracias! Hemos recibido tu aviso.",
+    "error": "No se pudo enviar el aviso. Inténtalo de nuevo en un rato.",
+    "wait": "Espera {{seconds}} s antes de enviar otro aviso.",
+    "privacy": "Con el aviso se envía la página o el juego abierto, el idioma, el modo y el tipo de navegador. No escribas datos personales."
   }
 }

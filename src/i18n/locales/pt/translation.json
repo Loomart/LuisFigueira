@@ -3812,7 +3812,8 @@
       "games": "Jogos",
       "predictor": "Preditor",
       "visits": "Visitas",
-      "raffle": "Sorteio"
+      "raffle": "Sorteio",
+      "incidents": "Incidências"
     },
     "predictor": {
       "title": "Preditor",
@@ -3981,6 +3982,25 @@
         "privacy": "Privacidade",
         "other": "Outras páginas"
       }
+    },
+    "incidents": {
+      "title": "Incidências",
+      "subtitle": "Avisos enviados pelos visitantes com o botão da joaninha.",
+      "onlyOpen": "Só pendentes",
+      "reload": "Atualizar",
+      "empty": "Não há avisos.",
+      "loadError": "Não foi possível carregar os avisos.",
+      "notInstalled": "Falta executar supabase/incident_reports.sql no Supabase.",
+      "resolve": "Marcar como resolvida",
+      "reopen": "Reabrir",
+      "resolved": "Resolvida",
+      "signedIn": "com sessão",
+      "anonymous": "sem sessão",
+      "profile": {
+        "kid": "Crianças",
+        "adult": "Adultos"
+      },
+      "where": "Onde"
     }
   },
   "music": {
@@ -4439,6 +4459,12 @@
         ]
       },
       {
+        "title": "Avisos de problemas",
+        "paragraphs": [
+          "O botão da joaninha permite avisar de uma falha ou de um conteúdo que não corresponde. Guardamos o tipo de aviso, o texto que escreveres, a página ou o jogo aberto, o idioma, o modo (Crianças ou Adultos), o tamanho do ecrã e o navegador. Se tiveres sessão iniciada, fica associado à tua conta; não se guarda IP, nome nem e-mail. Só o administrador o vê, e é apagado quando o problema é resolvido ou a conta é apagada. Se és criança, pede a um adulto que escreva o aviso e não incluas dados pessoais."
+        ]
+      },
+      {
         "title": "Tempo em cada secção",
         "paragraphs": [
           "Para saber que partes do site são usadas, o site mede os segundos que cada visita passa em cada secção (jogos, currículo, cripto…), só enquanto o separador está visível, e o jogo aberto. Guarda-se no Supabase com um identificador aleatório que só vive na memória do separador (sem cookies nem armazenamento); o teu IP não é guardado. Se iniciaste sessão, essa atividade fica associada à tua conta e só o administrador a vê; apaga-se ao apagar a conta. Se o teu navegador enviar «Não rastrear», nada é medido."
@@ -4661,5 +4687,27 @@
         }
       ]
     }
+  },
+  "reportBug": {
+    "button": "Reportar um problema",
+    "title": "Reportar um problema",
+    "intro": "Alguma coisa não funciona ou aparece onde não devia? Conta-nos e vamos ver.",
+    "kindLabel": "O que aconteceu?",
+    "kinds": {
+      "broken": "Algo não funciona",
+      "blocked": "O ecrã fica bloqueado",
+      "wrongMode": "Vejo algo que não é do meu modo",
+      "content": "Conteúdo inadequado",
+      "other": "Outra coisa"
+    },
+    "messageLabel": "Conta-nos o que aconteceu",
+    "placeholder": "Por exemplo: no modo Crianças consigo entrar no casino.",
+    "send": "Enviar aviso",
+    "sending": "A enviar…",
+    "close": "Fechar",
+    "thanks": "Obrigado! Recebemos o teu aviso.",
+    "error": "Não foi possível enviar o aviso. Tenta outra vez daqui a pouco.",
+    "wait": "Espera {{seconds}} s antes de enviar outro aviso.",
+    "privacy": "Com o aviso seguem a página ou o jogo aberto, o idioma, o modo e o tipo de navegador. Não escrevas dados pessoais."
   }
 }
