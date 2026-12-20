@@ -3746,7 +3746,22 @@
       "cancel": "Cancelar",
       "confirm": "Eliminar",
       "replySubject": "Re: Contacto a partir do Portfolio",
-      "replyBody": "Olá {{name}},\n\nObrigado pela sua mensagem.\n\n"
+      "replyBody": "Olá {{name}},\n\nObrigado pela sua mensagem.\n\n",
+      "folders": "Pastas",
+      "unread": "Por ler",
+      "onlyUnread": "Só por ler",
+      "markAllRead": "Marcar tudo como lido",
+      "markRead": "Marcar como lida",
+      "markUnread": "Marcar como não lida",
+      "moveTo": "Mover para a pasta",
+      "new": "Nova",
+      "inboxSetup": "Para marcar mensagens como lidas e usar pastas, é preciso executar supabase/messages_inbox.sql no Supabase.",
+      "folder": {
+        "all": "Todas",
+        "inbox": "Entrada",
+        "raffle": "Sorteio",
+        "archived": "Arquivadas"
+      }
     },
     "users": {
       "title": "Gestão de utilizadores",

@@ -3729,7 +3729,22 @@
       "cancel": "Cancel",
       "confirm": "Delete",
       "replySubject": "Re: Portfolio contact",
-      "replyBody": "Hi {{name}},\n\nThank you for your message.\n\n"
+      "replyBody": "Hi {{name}},\n\nThank you for your message.\n\n",
+      "folders": "Folders",
+      "unread": "Unread",
+      "onlyUnread": "Unread only",
+      "markAllRead": "Mark all as read",
+      "markRead": "Mark as read",
+      "markUnread": "Mark as unread",
+      "moveTo": "Move to folder",
+      "new": "New",
+      "inboxSetup": "To mark messages as read and use folders, run supabase/messages_inbox.sql in Supabase.",
+      "folder": {
+        "all": "All",
+        "inbox": "Inbox",
+        "raffle": "Raffle",
+        "archived": "Archived"
+      }
     },
     "users": {
       "title": "User management",

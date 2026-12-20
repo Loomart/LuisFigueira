@@ -3,19 +3,45 @@ import { useTranslation } from 'react-i18next';
 import { PERMISSIONS } from '../../../config/rbac';
 import Modal from '../../../components/Modal';
 
-const MessagesPanel = ({ messages, loading, error, can, onDelete }) => {
+const FOLDERS = ['inbox', 'raffle', 'archived'];
+
+const MessagesPanel = ({ messages, loading, error, can, onDelete, inboxReady = true, onSetRead, onMoveTo }) => {
   const { t, i18n } = useTranslation();
   const [query, setQuery] = useState('');
   const [pendingDelete, setPendingDelete] = useState(null);
   const [deleting, setDeleting] = useState(false);
+  const [folder, setFolder] = useState('all'); // all | inbox | raffle | archived
+  const [onlyUnread, setOnlyUnread] = useState(false);
+
+  const isUnread = (m) => !m.read_at;
+  const counts = useMemo(() => {
+    const c = { all: 0, inbox: 0, raffle: 0, archived: 0, unread: {} };
+    c.unread = { all: 0, inbox: 0, raffle: 0, archived: 0 };
+    messages.forEach((m) => {
+      const f = FOLDERS.includes(m.folder) ? m.folder : 'inbox';
+      c[f] += 1;
+      c.all += 1;
+      if (isUnread(m)) {
+        c.unread[f] += 1;
+        c.unread.all += 1;
+      }
+    });
+    return c;
+  }, [messages]);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
-    if (!q) return messages;
-    return messages.filter((m) =>
-      [m.name, m.email, m.message].some((v) => (v || '').toLowerCase().includes(q))
-    );
-  }, [messages, query]);
+    return messages.filter((m) => {
+      if (folder !== 'all' && (m.folder || 'inbox') !== folder) return false;
+      if (folder === 'all' && m.folder === 'archived') return false; // archived only in its own tab
+      if (onlyUnread && m.read_at) return false;
+      if (!q) return true;
+      return [m.name, m.email, m.message].some((v) => (v || '').toLowerCase().includes(q));
+    });
+  }, [messages, query, folder, onlyUnread]);
+
+  const markAllRead = () =>
+    onSetRead(filtered.filter(isUnread).map((m) => m.id), true);
 
   const handleReply = (msg) => {
     const subject = t('admin.messages.replySubject');
@@ -51,6 +77,36 @@ const MessagesPanel = ({ messages, loading, error, can, onDelete }) => {
         )}
       </div>
 
+      {inboxReady && messages.length > 0 && (
+        <div className="message-toolbar">
+          <div className="message-folders" role="tablist" aria-label={t('admin.messages.folders')}>
+            {['all', ...FOLDERS].map((f) => (
+              <button
+                key={f}
+                type="button"
+                role="tab"
+                aria-selected={folder === f}
+                className={`message-folder${folder === f ? ' is-active' : ''}`}
+                onClick={() => setFolder(f)}
+              >
+                {t(`admin.messages.folder.${f}`)} <span className="count-badge">{counts[f]}</span>
+                {counts.unread[f] > 0 && <span className="unread-dot" title={t('admin.messages.unread')}>{counts.unread[f]}</span>}
+              </button>
+            ))}
+          </div>
+          <label className="message-unread-filter">
+            <input type="checkbox" checked={onlyUnread} onChange={(e) => setOnlyUnread(e.target.checked)} />
+            {t('admin.messages.onlyUnread')}
+          </label>
+          <button type="button" className="action-btn" onClick={markAllRead} disabled={!filtered.some(isUnread)}>
+            {t('admin.messages.markAllRead')}
+          </button>
+        </div>
+      )}
+      {!inboxReady && messages.length > 0 && (
+        <p className="admin-muted">{t('admin.messages.inboxSetup')}</p>
+      )}
+
       {error && <p className="admin-error" role="alert">{t(error)}</p>}
       {loading && <p className="admin-muted">{t('admin.loading')}</p>}
 
@@ -63,15 +119,34 @@ const MessagesPanel = ({ messages, loading, error, can, onDelete }) => {
 
       <div className="messages-list">
         {filtered.map((msg) => (
-          <article key={msg.id} className="message-card">
+          <article key={msg.id} className={`message-card${inboxReady && isUnread(msg) ? ' is-unread' : ''}`}>
             <div className="message-header">
-              <span className="message-name">{msg.name}</span>
+              <span className="message-name">
+                {inboxReady && isUnread(msg) && <span className="unread-pill">{t('admin.messages.new')}</span>} {msg.name}
+              </span>
               <time className="message-date" dateTime={msg.created_at}>{formatDate(msg.created_at)}</time>
             </div>
             <a className="message-email" href={`mailto:${msg.email}`}>{msg.email}</a>
             <p className="message-body">{msg.message}</p>
 
             <div className="message-actions">
+              {inboxReady && (
+                <>
+                  <button type="button" className="action-btn" onClick={() => onSetRead([msg.id], isUnread(msg))}>
+                    {isUnread(msg) ? t('admin.messages.markRead') : t('admin.messages.markUnread')}
+                  </button>
+                  <select
+                    className="admin-input message-move"
+                    value={FOLDERS.includes(msg.folder) ? msg.folder : 'inbox'}
+                    onChange={(e) => onMoveTo([msg.id], e.target.value)}
+                    aria-label={t('admin.messages.moveTo')}
+                  >
+                    {FOLDERS.map((f) => (
+                      <option key={f} value={f}>{t('admin.messages.folder.' + f)}</option>
+                    ))}
+                  </select>
+                </>
+              )}
               {can(PERMISSIONS.REPLY_MESSAGES) && (
                 <button type="button" className="action-btn reply" onClick={() => handleReply(msg)}>
                   {t('admin.messages.reply')}
