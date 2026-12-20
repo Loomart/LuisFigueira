@@ -4156,6 +4156,10 @@
       ]
     }
   },
+  "donate": {
+    "button": "Mealheiro do porquinho: apoiar o site com um donativo",
+    "label": "Apoiar o site"
+  },
   "montimel": {
     "button": "Montimel, cooperativa de mel: ver o site",
     "title": "Montimel · cooperativa de apicultores",

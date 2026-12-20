@@ -29,6 +29,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - `VITE_PREDICTOR_API_URL`: base URL of the `predictator-back` API used by the admin Predictor tab (the Pages deploy defaults to `https://predictator-api.onrender.com`). If missing, the tab says it is not configured.
 - `VITE_GOATCOUNTER_CODE`: optional GoatCounter site code (the `<code>` of `<code>.goatcounter.com`). If set, `src/lib/analytics.js` sends a cookieless 1-pixel image hit per route change (no script, no CSP change); skipped on localhost, the admin panel and with Do Not Track. If missing, no analytics.
 - `VITE_MONTIMEL_URL`: URL of the deployed Montimel site for the honey-jar modal (the Pages deploy defaults to `https://montimel.vercel.app/`); if missing, it opens `/montimel-preview/`.
+- `VITE_DONATE_URL`: donation link (Ko-fi, Buy Me a Coffee…). If set, `src/components/Donate/` shows a floating piggy-bank button (coins drop in, hearts rise; unrelated to the Montimel jar, stacked above it) on every page except `/games` and the admin panel; it opens the link in a new tab, stores nothing. If missing, no button. Strings under `donate.*`.
 - `VITE_GENEALOGY_API_URL`: base URL of the `genealogia-api` service used by `/genealogia` (the Pages deploy defaults to `https://genealogia-api.onrender.com`). If missing, the page says it is not configured.
 
 ## Architecture

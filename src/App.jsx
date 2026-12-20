@@ -18,6 +18,7 @@ import { useAuth } from './context/useAuth';
 import ConsentBanner from './components/ConsentBanner';
 import Christmas from './components/Christmas';
 import Montimel from './components/Montimel';
+import Donate from './components/Donate';
 import InstallApp from './components/InstallApp';
 import RequireAccount from './components/Account/RequireAccount';
 import AnalyticsTracker from './components/AnalyticsTracker';
@@ -65,6 +66,7 @@ function App() {
       </main>
       <Christmas />
       <Montimel />
+      <Donate />
       <InstallApp />
       <ConsentBanner />
     </Router>

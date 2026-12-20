@@ -45,6 +45,8 @@ jobs:
           VITE_MONTIMEL_URL: ${{ vars.VITE_MONTIMEL_URL || 'https://montimel.vercel.app/' }}
           # Estadísticas de visitas (GoatCounter): subdominio de tu cuenta, p. ej. «miweb» de miweb.goatcounter.com. Vacío: sin estadísticas.
           VITE_GOATCOUNTER_CODE: ${{ vars.VITE_GOATCOUNTER_CODE }}
+          # Enlace de donación (Ko-fi, etc.). Vacío: el botón de la hucha no se muestra.
+          VITE_DONATE_URL: ${{ vars.VITE_DONATE_URL }}
         run: npm run build
 
       - name: Upload Pages artifact

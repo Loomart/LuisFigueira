@@ -1,0 +1,115 @@
+/* Botón de donación: hucha de cerdito. Abajo a la izquierda, encima del botón de Montimel. */
+.donate-button {
+  --size: 64px;
+  position: fixed;
+  left: max(24px, env(safe-area-inset-left));
+  bottom: calc(max(28px, env(safe-area-inset-bottom)) + 68px + 22px);
+  z-index: 860;
+  width: var(--size);
+  height: var(--size);
+  display: block;
+  border-radius: 22px;
+  border: 1px solid rgba(255, 143, 176, 0.55);
+  background: radial-gradient(circle at 50% 30%, rgba(255, 143, 176, 0.35), transparent 65%), linear-gradient(160deg, #2b1030, #14081a);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35), 0 0 18px rgba(255, 90, 140, 0.4), inset 0 1px 0 rgba(255, 220, 235, 0.35);
+  text-decoration: none;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.donate-button:hover,
+.donate-button:focus-visible { transform: translateY(-2px) scale(1.08); box-shadow: 0 14px 30px rgba(0, 0, 0, 0.4), 0 0 28px rgba(255, 90, 140, 0.75); }
+.donate-button:focus-visible { outline: 2px solid #ffd45a; outline-offset: 4px; }
+
+.donate-pig {
+  position: absolute;
+  left: 50%;
+  bottom: 9%;
+  width: 82%;
+  translate: -50% 0;
+  overflow: visible;
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.5));
+  animation: donateBounce 2.4s ease-in-out infinite;
+}
+.donate-tail { transform-box: fill-box; transform-origin: 100% 100%; animation: donateTail 0.8s ease-in-out infinite alternate; }
+.donate-eye { transform-box: fill-box; transform-origin: 50% 50%; animation: donateBlink 4s infinite; }
+
+/* Monedas que caen por la ranura */
+.donate-coin {
+  position: absolute;
+  top: -6px;
+  left: 44%;
+  z-index: 3;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #fff1a8, #f5b014 70%);
+  border: 1px solid #a8620a;
+  color: #7a4a05;
+  font-size: 10px;
+  font-weight: 800;
+  line-height: 13px;
+  text-align: center;
+  opacity: 0;
+  animation: donateCoin 2.4s ease-in infinite;
+}
+.donate-coin-2 { animation-delay: -1.2s; left: 36%; }
+
+/* Corazones que suben */
+.donate-hearts i {
+  position: absolute;
+  bottom: 45%;
+  left: 55%;
+  color: #ff6b9a;
+  font-size: 12px;
+  font-style: normal;
+  opacity: 0;
+  animation: donateHeart 3s ease-out infinite;
+}
+.donate-hearts i:nth-child(2) { --dx: -14px; left: 40%; animation-delay: -1s; font-size: 9px; }
+.donate-hearts i:nth-child(1) { --dx: 10px; }
+.donate-hearts i:nth-child(3) { --dx: 22px; animation-delay: -2s; font-size: 10px; }
+
+.donate-label {
+  position: absolute;
+  left: 0;
+  bottom: calc(100% + 8px);
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  background: #d9457a;
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+.donate-button:hover .donate-label,
+.donate-button:focus-visible .donate-label { opacity: 1; }
+
+@keyframes donateBounce {
+  0%, 55%, 100% { transform: translateY(0) scale(1, 1); }
+  62% { transform: translateY(1px) scale(1.05, 0.93); }
+  72% { transform: translateY(-3px) scale(0.97, 1.05); }
+}
+@keyframes donateTail { from { transform: rotate(-12deg); } to { transform: rotate(14deg); } }
+@keyframes donateBlink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(0.1); } }
+@keyframes donateCoin {
+  0% { opacity: 0; transform: translateY(0) rotateY(0); }
+  10% { opacity: 1; }
+  50% { opacity: 1; transform: translateY(18px) rotateY(540deg); }
+  58%, 100% { opacity: 0; transform: translateY(24px) rotateY(720deg) scale(0.6); }
+}
+@keyframes donateHeart {
+  0% { opacity: 0; transform: translate(0, 0) scale(0.5); }
+  20% { opacity: 1; }
+  100% { opacity: 0; transform: translate(var(--dx, 0), -30px) scale(1.2); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .donate-button, .donate-button * { animation: none !important; transition: none !important; }
+  .donate-coin { opacity: 1; transform: translateY(8px); }
+  .donate-hearts { display: none; }
+}
+@media (max-width: 600px) {
+  .donate-button { --size: 54px; bottom: calc(max(28px, env(safe-area-inset-bottom)) + 56px + 18px); }
+}
