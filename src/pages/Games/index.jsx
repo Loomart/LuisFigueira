@@ -2,6 +2,7 @@ import { Suspense, useCallback, useEffect, useMemo, useRef, useState, useSyncExt
 import { trackDetail } from '../../lib/activity';
 import { useTranslation } from 'react-i18next';
 import Modal from '../../components/Modal';
+import GameErrorBoundary from '../../components/GameErrorBoundary';
 import VoiceToggle from '../../components/MusicControl/VoiceToggle';
 import PlayerPanel from '../../components/Player/PlayerPanel';
 import Rankings from '../../components/Player/Rankings';
@@ -307,9 +308,11 @@ const Games = () => {
       {selected && !timeUp && (
         <Modal title={t(`games.items.${selected.id}.title`)} onClose={closeModal} fullscreenButton actions={<VoiceToggle />}>
           {GameComponent ? (
-            <Suspense fallback={<p>{t('games.loading')}</p>}>
-              <GameComponent onClose={closeModal} />
-            </Suspense>
+            <GameErrorBoundary key={selected.id} onClose={closeModal}>
+              <Suspense fallback={<p>{t('games.loading')}</p>}>
+                <GameComponent onClose={closeModal} />
+              </Suspense>
+            </GameErrorBoundary>
           ) : (
             <p className="game-coming-soon">{t('games.comingSoon')}</p>
           )}
