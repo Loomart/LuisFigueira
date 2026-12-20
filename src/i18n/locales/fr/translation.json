@@ -3430,7 +3430,8 @@
       "users": "Utilisateurs",
       "games": "Jeux",
       "predictor": "Prédicteur",
-      "visits": "Visites"
+      "visits": "Visites",
+      "raffle": "Tirage"
     },
     "predictor": {
       "title": "Prédicteur",
@@ -3532,6 +3533,32 @@
         "ok": "Réussi",
         "failed": "Échoué"
       }
+    },
+    "raffle": {
+      "title": "Tirage de Noël : billets",
+      "subtitle": "Qui détient chaque billet du tirage (e-mail et joueur) et qui gagne. Toi seul le vois, en tant qu'administrateur.",
+      "reload": "Actualiser",
+      "notInstalled": "Il faut encore exécuter supabase/raffle_admin.sql dans Supabase (SQL Editor).",
+      "loadError": "Impossible de charger les billets.",
+      "saveError": "Impossible d'enregistrer. Vérifie qu'il y a 5 chiffres.",
+      "total": "Billets distribués",
+      "firstPrize": "Premier prix",
+      "lastThree": "3 derniers chiffres : {{digits}}",
+      "setTitle": "Saisir le premier prix",
+      "setHint": "Le 6 janvier, écris ici les 5 chiffres du premier prix du Sorteo del Niño. Ensuite plus aucun billet n'est distribué et les gagnants (mêmes 3 derniers chiffres) sont repérés.",
+      "save": "Enregistrer",
+      "clear": "Retirer",
+      "clearConfirm": "Retirer le premier prix ? Des billets seront de nouveau distribués.",
+      "winnersTitle": "Gagnants ({{count}})",
+      "winnersHint": "Vérifie que le gagnant t'a écrit avec son numéro et a trouvé l'énigme.",
+      "noWinners": "Personne ne correspond aux 3 derniers chiffres.",
+      "allTitle": "Tous les billets",
+      "allHint": "Chaque billet avec l'e-mail et le joueur qui le détient.",
+      "search": "Chercher par numéro, e-mail ou joueur",
+      "empty": "Pas encore de billets.",
+      "ticket": "Billet",
+      "player": "Joueur",
+      "date": "Date"
     },
     "visits": {
       "title": "Visites et temps par section",
