@@ -4856,6 +4856,16 @@
     },
     "dead": "It has gone to Tamagotchi heaven…",
     "newEgg": "New egg",
-    "hide": "Hide"
+    "hide": "Hide",
+    "color": "Device colour",
+    "colors": {
+      "gray": "Grey",
+      "pink": "Pink",
+      "blue": "Blue",
+      "green": "Green",
+      "yellow": "Yellow",
+      "purple": "Purple",
+      "black": "Black"
+    }
   }
 }

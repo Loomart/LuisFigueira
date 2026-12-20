@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { useAuth } from '../../context/useAuth';
-import { ageOf, mood as moodOf, stage as stageOf } from '../../games/tamagotchi/engine';
+import { SHELLS, ageOf, mood as moodOf, stage as stageOf } from '../../games/tamagotchi/engine';
 import { PetSprite, PoopSprite } from '../../games/tamagotchi/sprites';
 import { useTamagotchi } from './useTamagotchi';
 import './Tamagotchi.css';
@@ -13,6 +13,7 @@ const GROUND = 8;
 const PANEL_W = 268;
 
 // Iconos del menú, como en el aparato de siempre: comer, jugar, limpiar, medicina, luz y estado.
+// Como en el aparato de verdad, los iconos van repartidos: cuatro arriba y tres debajo de la pantalla.
 const MENU = [
   { id: 'meal', icon: '🍙' },
   { id: 'snack', icon: '🍬' },
@@ -22,6 +23,8 @@ const MENU = [
   { id: 'sleep', icon: '💡' },
   { id: 'status', icon: '❤️' },
 ];
+const TOP = MENU.slice(0, 4);
+const BOTTOM = MENU.slice(4);
 
 const Hearts = ({ value, label }) => {
   const full = Math.round(value / 25);
@@ -41,7 +44,7 @@ const formatAge = (ms, t) => {
   return t('tamagotchi.age.days', { count: Math.floor(hours / 24) });
 };
 
-function Device({ pet, now, onCare, onRestart, onClose, onHide, left, bottom }) {
+function Device({ pet, now, onCare, onRestart, onPaint, onClose, onHide, left, bottom }) {
   const { t } = useTranslation();
   const [sel, setSel] = useState(0);
   const [msg, setMsg] = useState('');
@@ -66,23 +69,26 @@ function Device({ pet, now, onCare, onRestart, onClose, onHide, left, bottom }) 
     return () => window.removeEventListener('keydown', onKey);
   }, [onClose]);
 
+  const icon = (m) => {
+    const i = MENU.indexOf(m);
+    return (
+      <button
+        key={m.id}
+        type="button"
+        className={`tama-icon${i === sel ? ' on' : ''}`}
+        aria-label={t(`tamagotchi.actions.${m.id}`)}
+        aria-pressed={i === sel}
+        onClick={() => { setSel(i); run(m.id); }}
+      >
+        {m.icon}
+      </button>
+    );
+  };
+
   return (
-    <div className="tama-device" style={{ left, bottom }} role="dialog" aria-label={t('tamagotchi.title')}>
-      <div className="tama-menu" role="toolbar" aria-label={t('tamagotchi.menu')}>
-        {MENU.map((m, i) => (
-          <button
-            key={m.id}
-            type="button"
-            className={`tama-icon${i === sel ? ' on' : ''}`}
-            aria-label={t(`tamagotchi.actions.${m.id}`)}
-            aria-pressed={i === sel}
-            onClick={() => { setSel(i); run(m.id); }}
-          >
-            {m.icon}
-          </button>
-        ))}
-      </div>
-      <div className="tama-lcd">
+    <div className="tama-device" data-shell={pet.shell} style={{ left, bottom }} role="dialog" aria-label={t('tamagotchi.title')}>
+      <div className="tama-menu tama-menu-top" role="toolbar" aria-label={t('tamagotchi.menu')}>{TOP.map(icon)}</div>
+      <div className={`tama-lcd${pet.sleeping ? ' night' : ''}`}>
         {item.id === 'status' && !pet.dead ? (
           <div className="tama-status">
             <p>{t(`tamagotchi.stages.${stage}`)} · {formatAge(ageOf(pet, now), t)}</p>
@@ -96,7 +102,15 @@ function Device({ pet, now, onCare, onRestart, onClose, onHide, left, bottom }) 
           <div className={`tama-view mood-${mood}`}>
             <PetSprite stage={stage} kind={pet.kind} mood={mood} />
             {Array.from({ length: pet.poops }, (_, i) => <span key={i} className="tama-poop-slot" style={{ '--i': i }}><PoopSprite /></span>)}
-            {pet.sleeping && <span className="tama-zzz" aria-hidden="true">Z z z</span>}
+            {pet.sleeping && (
+              <>
+                <span className="tama-zzz" aria-hidden="true">Z z z</span>
+                <span className="tama-moon" aria-hidden="true">🌙</span>
+                <span className="tama-star s1" aria-hidden="true">✦</span>
+                <span className="tama-star s2" aria-hidden="true">✦</span>
+                <span className="tama-star s3" aria-hidden="true">✦</span>
+              </>
+            )}
             {pet.sick && <span className="tama-skull" aria-hidden="true">☠</span>}
             <p className="tama-note" aria-live="polite">
               {pet.dead ? t('tamagotchi.dead') : msg || t(`tamagotchi.moods.${stage === 'egg' ? 'egg' : mood}`)}
@@ -104,10 +118,25 @@ function Device({ pet, now, onCare, onRestart, onClose, onHide, left, bottom }) 
           </div>
         )}
       </div>
+      <div className="tama-menu tama-menu-bottom" role="toolbar" aria-label={t('tamagotchi.menu')}>{BOTTOM.map(icon)}</div>
       <div className="tama-buttons">
         <button type="button" onClick={() => setSel((s) => (s + 1) % MENU.length)} aria-label={t('tamagotchi.buttons.a')}>A</button>
         <button type="button" onClick={() => (pet.dead ? onRestart() : run(item.id))} aria-label={t('tamagotchi.buttons.b')}>B</button>
         <button type="button" onClick={onClose} aria-label={t('tamagotchi.buttons.c')}>C</button>
+      </div>
+      <div className="tama-colors" role="group" aria-label={t('tamagotchi.color')}>
+        {SHELLS.map((c) => (
+          <button
+            key={c}
+            type="button"
+            className={`tama-swatch${pet.shell === c ? ' on' : ''}`}
+            data-shell={c}
+            aria-label={t(`tamagotchi.colors.${c}`)}
+            aria-pressed={pet.shell === c}
+            title={t(`tamagotchi.colors.${c}`)}
+            onClick={() => onPaint(c)}
+          />
+        ))}
       </div>
       <div className="tama-foot">
         {pet.dead && <button type="button" className="tama-link" onClick={onRestart}>{t('tamagotchi.newEgg')}</button>}
@@ -126,12 +155,12 @@ export default function Tamagotchi() {
   const { user } = useAuth() || {};
   const { pathname } = useLocation();
   const hiddenHere = HIDDEN_ON.some((p) => pathname.startsWith(p));
-  const { status, pet, now, care, restart } = useTamagotchi(hiddenHere ? null : user?.id ?? null);
+  const { status, pet, now, care, restart, paint } = useTamagotchi(hiddenHere ? null : user?.id ?? null);
   if (hiddenHere || status !== 'ready' || !pet) return null;
-  return <Roamer pet={pet} now={now} care={care} restart={restart} />;
+  return <Roamer pet={pet} now={now} care={care} restart={restart} paint={paint} />;
 }
 
-function Roamer({ pet, now, care, restart }) {
+function Roamer({ pet, now, care, restart, paint }) {
   const { t } = useTranslation();
   const reduced = useMemo(() => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches, []);
   const [x, setX] = useState(() => Math.max(GROUND, Math.round(window.innerWidth * 0.55)));
@@ -208,7 +237,7 @@ function Roamer({ pet, now, care, restart }) {
 
   if (hidden) return null;
   const panelLeft = Math.min(Math.max(8, x + SIZE / 2 - PANEL_W / 2), Math.max(8, window.innerWidth - PANEL_W - 8));
-  const panelBottom = Math.min(y + SIZE + 8, Math.max(8, window.innerHeight - 360));
+  const panelBottom = Math.min(y + SIZE + 8, Math.max(8, window.innerHeight - 440));
 
   return (
     <>
@@ -241,6 +270,7 @@ function Roamer({ pet, now, care, restart }) {
           now={now}
           onCare={care}
           onRestart={restart}
+          onPaint={paint}
           onClose={close}
           onHide={() => { setOpen(false); setHidden(true); }}
           left={panelLeft}

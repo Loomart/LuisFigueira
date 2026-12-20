@@ -10,6 +10,8 @@ export const VERSION = 1;
 export const MAX_OFFLINE_MS = 16 * HOUR; // lo que «pasa» como mucho mientras la web está cerrada
 export const MAX_POOPS = 4;
 export const KINDS = 3; // 3 colores de bicho, al azar al nacer
+export const SHELLS = ['gray', 'pink', 'blue', 'green', 'yellow', 'purple', 'black']; // colores de la carcasa del aparato
+export const DEFAULT_SHELL = 'gray';
 
 // Cuánto sube cada necesidad por hora despierto (dormido, un tercio).
 const RATE = { hunger: 9, fun: 7, energy: 6 };
@@ -49,6 +51,7 @@ export const newPet = (now, seed = Math.random()) => ({
   diedAt: null,
   meals: 0,
   generation: 1,
+  shell: DEFAULT_SHELL,
 });
 
 export const ageOf = (pet, now) => Math.max(0, (pet.dead ? pet.diedAt ?? now : now) - pet.born);
@@ -154,7 +157,10 @@ export const act = (pet, action, now) => {
 };
 
 /** Tras morir, un huevo nuevo que cuenta la generación. */
-export const reborn = (pet, now, seed) => ({ ...newPet(now, seed), generation: (pet?.generation || 1) + 1 });
+export const reborn = (pet, now, seed) => ({ ...newPet(now, seed), generation: (pet?.generation || 1) + 1, shell: pet?.shell || DEFAULT_SHELL });
+
+/** Cambia el color de la carcasa (no es un cuidado: vale también si duerme o está muerta). */
+export const setShell = (pet, shell) => (SHELLS.includes(shell) ? { ...pet, shell } : pet);
 
 /** Valida lo que viene del servidor (datos estropeados → null). */
 export const sanitize = (raw) => {
@@ -166,6 +172,7 @@ export const sanitize = (raw) => {
   for (const f of ['hunger', 'fun', 'energy', 'health']) pet[f] = clamp(num(raw[f], base[f]));
   pet.poops = clamp(Math.round(num(raw.poops, 0)), 0, MAX_POOPS);
   pet.kind = Math.abs(Math.round(num(raw.kind, 0))) % KINDS;
+  pet.shell = SHELLS.includes(raw.shell) ? raw.shell : DEFAULT_SHELL;
   pet.sick = !!raw.sick;
   pet.sleeping = !!raw.sleeping;
   pet.dead = !!raw.dead;

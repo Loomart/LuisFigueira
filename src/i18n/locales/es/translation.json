@@ -4877,6 +4877,16 @@
     },
     "dead": "Se ha ido al cielo de los Tamagotchi…",
     "newEgg": "Huevo nuevo",
-    "hide": "Esconder"
+    "hide": "Esconder",
+    "color": "Color del aparato",
+    "colors": {
+      "gray": "Gris",
+      "pink": "Rosa",
+      "blue": "Azul",
+      "green": "Verde",
+      "yellow": "Amarillo",
+      "purple": "Morado",
+      "black": "Negro"
+    }
   }
 }

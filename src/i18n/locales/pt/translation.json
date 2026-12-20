@@ -4873,6 +4873,16 @@
     },
     "dead": "Foi para o céu dos Tamagotchi…",
     "newEgg": "Ovo novo",
-    "hide": "Esconder"
+    "hide": "Esconder",
+    "color": "Cor do aparelho",
+    "colors": {
+      "gray": "Cinzento",
+      "pink": "Rosa",
+      "blue": "Azul",
+      "green": "Verde",
+      "yellow": "Amarelo",
+      "purple": "Roxo",
+      "black": "Preto"
+    }
   }
 }
