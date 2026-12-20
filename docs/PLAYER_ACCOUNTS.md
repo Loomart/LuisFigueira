@@ -21,6 +21,10 @@ Run `supabase/game_progress.sql` too. It only adds the `game_progress` table (on
 levels solved and records, readable and writable only by that player; deleted with the account). Without
 it the games still work, but progress stays in each browser as before.
 
+Each account keeps its own progress even on a shared device: the browser notes which account its saved
+progress belongs to, and when another account signs in it puts the previous one's aside (restored when it
+signs in again), never mixing them.
+
 ## 2. Auth URLs (once)
 
 Supabase → Authentication → URL Configuration:
