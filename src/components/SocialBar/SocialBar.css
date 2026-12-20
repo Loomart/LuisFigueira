@@ -3,7 +3,7 @@
   --tab: 40px;
   position: fixed;
   right: 0;
-  top: 42%;
+  top: 38%;
   z-index: 840; /* bajo el pino (850), Montimel/hucha (860), la nieve (900) y los modales (1000) */
   display: flex;
   align-items: stretch;
@@ -12,7 +12,7 @@
   transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
 }
 .social-bar:not(.is-open) { --hide: calc(100% - var(--tab) + 8px); }
-.social-bar.is-open { --hide: 0px; }
+.social-bar.is-open { --hide: 0px; z-index: 870; /* abierta, por encima del pino */ }
 .social-bar:not(.is-open).is-nudging { animation: socialNudge 1.6s ease-in-out; }
 
 .social-tab {
@@ -65,7 +65,25 @@
 .social-link:focus-visible { outline: 2px solid #ffd45a; outline-offset: 2px; }
 .social-link svg { width: 20px; height: 20px; flex: none; }
 .social-github > svg:last-child { color: #ffd45a; width: 16px; height: 16px; }
-.social-facebook > svg { color: #6aa5ff; }
+
+/* Redes: cuadrícula de dos columnas con insignia de color; desplaza si hay muchas. */
+.social-links { max-height: min(60vh, 430px); overflow-y: auto; }
+.social-links:has(.social-network) { display: grid; grid-template-columns: 1fr 1fr; }
+.social-links[hidden] { display: grid; }
+.social-github { grid-column: 1 / -1; }
+.social-mark {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  display: grid;
+  place-items: center;
+  border-radius: 7px;
+  font-size: 0.7rem;
+  line-height: 1;
+  color: #fff;
+  background: var(--brand);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+}
 
 @keyframes socialNudge {
   0%, 100% { transform: translateX(var(--hide)); }
@@ -74,7 +92,7 @@
 }
 
 @media (max-width: 640px) {
-  .social-bar { top: 36%; --tab: 34px; }
+  .social-bar { top: 30%; --tab: 34px; }
   .social-tab { min-height: 48px; }
 }
 @media (prefers-reduced-motion: reduce) {
