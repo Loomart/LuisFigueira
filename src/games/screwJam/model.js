@@ -196,3 +196,38 @@ export function difficulty(L, games = 600) {
   for (let i = 0; i < games; i += 1) if (!playout(L, rand)) lost += 1;
   return Math.round((lost / games) * 1000) / 1000;
 }
+
+/**
+ * ¿Ya no se puede perder? Cierto si, juegue como juegue, toda partida desde `st` acaba en victoria
+ * (ninguna jugada lleva a un atasco). Es la fase de «solo queda completar» en la que el juego ofrece
+ * terminarlo solo. Busca un atasco por profundidad con memoria; si se pasa de `limit` estados contesta
+ * `false` (aún hay demasiado por jugar para que sea seguro).
+ */
+export function cannotLose(L, st, limit = 20000) {
+  const safe = new Set();
+  let nodes = 0;
+  const dfs = (s) => {
+    if (s.removed.every(Boolean)) return true;
+    const key = stateKey(s);
+    if (safe.has(key)) return true;
+    nodes += 1;
+    if (nodes > limit) return false;
+    const moves = legalMoves(L, s);
+    if (!moves.length) return false;
+    for (const id of moves) {
+      const next = cloneState(s);
+      applyMove(L, next, id);
+      if (!dfs(next)) return false;
+    }
+    safe.add(key);
+    return true;
+  };
+  return dfs(st);
+}
+
+/** Jugada para terminar solo: la que llena una caja o sigue una empezada; si no, la primera. */
+export function autoMove(L, st) {
+  const moves = legalMoves(L, st);
+  const fill = (id) => st.slots[slotFor(st, L.screws[id].color)].n;
+  return moves.reduce((best, id) => (best < 0 || fill(id) > fill(best) ? id : best), -1);
+}

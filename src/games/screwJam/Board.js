@@ -1,6 +1,7 @@
 import Phaser from 'phaser';
 import {
   COLS, ROWS, parseLevel, plateHas, initState, cloneState, coveredBy, slotFor, applyMove, legalMoves, freeScrews, isWon,
+  cannotLose, autoMove, stateKey,
 } from './model';
 import {
   SCREW_COLORS, GLYPHS, PLATE_COLORS, drawScrew, drawPlate, drawShapedPlate, shapeOutline, drawBox, shade,
@@ -26,8 +27,10 @@ const reduced = () => !!window.matchMedia?.('(prefers-reduced-motion: reduce)').
 
 /**
  * Escena única: la mesa con las piezas atornilladas y las cajas de abajo.
- * Comunicación con React (registry `bridge`): onChange({ left, total, canUndo, stuck }), onWin(),
- * onNotice('nobox'). Órdenes desde React: loadLevel(raw), undo(), reset().
+ * Comunicación con React (registry `bridge`): onChange({ left, total, canUndo, stuck, canFinish, finishing }),
+ * onWin(), onNotice('nobox'). Órdenes desde React: loadLevel(raw, { autoFinish }), undo(), reset(), finish().
+ * Con `autoFinish`, cuando ya no se puede perder (`cannotLose`) `canFinish` pasa a cierto y `finish()` saca
+ * los tornillos que quedan uno a uno, con la misma animación que al tocarlos.
  */
 export default class Board extends Phaser.Scene {
   constructor() {
@@ -64,8 +67,9 @@ export default class Board extends Phaser.Scene {
 
   // ───────────────────────── Niveles ─────────────────────────
 
-  loadLevel(raw) {
+  loadLevel(raw, { autoFinish = this.autoFinish } = {}) {
     this.raw = raw;
+    this.autoFinish = !!autoFinish;
     this.L = parseLevel(raw);
     this.st = initState(this.L);
     this.history = [];
@@ -76,6 +80,34 @@ export default class Board extends Phaser.Scene {
 
   reset() {
     if (this.raw) this.loadLevel(this.raw);
+  }
+
+  /** Termina el nivel solo (si ya no se puede perder): un tornillo tras otro, con su animación. */
+  finish() {
+    if (this.won || !this.L || this.finishing || !this.canFinish()) return;
+    this.finishing = true;
+    this.focus = -1;
+    this.drawRing();
+    this.emit();
+    if (!this.busy) this.autoStep();
+  }
+
+  autoStep() {
+    if (!this.finishing || this.won || this.busy) return;
+    const id = autoMove(this.L, this.st);
+    if (id < 0) { this.finishing = false; this.emit(); return; }
+    this.tryUnscrew(id);
+  }
+
+  /** ¿Ya no se puede perder? (solo con `autoFinish`; se recuerda por estado porque la búsqueda cuesta) */
+  canFinish() {
+    if (!this.autoFinish || this.won) return false;
+    const key = stateKey(this.st);
+    if (this.safeKey !== key) {
+      this.safeKey = key;
+      this.safe = cannotLose(this.L, this.st);
+    }
+    return this.safe;
   }
 
   undo() {
@@ -90,6 +122,7 @@ export default class Board extends Phaser.Scene {
   rebuild(intro) {
     this.epoch += 1;
     this.busy = false;
+    this.finishing = false;
     this.tweens.killAll();
     this.sprites.forEach((s) => s.destroy());
     this.sprites = [];
@@ -203,7 +236,7 @@ export default class Board extends Phaser.Scene {
   // ───────────────────────── Entrada ─────────────────────────
 
   onDown(p) {
-    if (this.won || !this.L || this.busy) return;
+    if (this.won || !this.L || this.busy || this.finishing) return;
     const id = this.screwAt(p.x, p.y);
     if (id >= 0) { this.tryUnscrew(id); return; }
     // Toque sobre una pieza sin acertar en un tornillo: un pequeño meneo.
@@ -227,7 +260,7 @@ export default class Board extends Phaser.Scene {
   }
 
   onKey(e) {
-    if (this.won || !this.L || this.busy) return;
+    if (this.won || !this.L || this.busy || this.finishing) return;
     const free = freeScrews(this.L, this.st);
     if (!free.length) return;
     const k = e.key;
@@ -354,17 +387,26 @@ export default class Board extends Phaser.Scene {
   afterMove() {
     if (isWon(this.L, this.st)) { this.win(); return; }
     this.emit();
+    // Terminando solo: el siguiente tornillo, con una pausa corta para que se vea cada uno.
+    if (this.finishing) {
+      const epoch = this.epoch;
+      this.time.delayedCall(reduced() ? 40 : 90, () => { if (epoch === this.epoch) this.autoStep(); });
+    }
   }
 
   emit() {
     const total = this.L.screws.length;
     const left = total - this.st.removed.filter(Boolean).length;
     const stuck = !this.won && left > 0 && !legalMoves(this.L, this.st).length;
-    this.bridge.onChange({ left, total, canUndo: this.history.length > 0 && !this.won, stuck });
+    const canFinish = !stuck && left > 0 && !this.finishing && this.canFinish();
+    this.bridge.onChange({
+      left, total, canUndo: this.history.length > 0 && !this.won && !this.finishing, stuck, canFinish, finishing: !!this.finishing,
+    });
   }
 
   win() {
     this.won = true;
+    this.finishing = false;
     this.emit();
     this.time.delayedCall(reduced() ? 100 : 700, () => {
       this.celebrate();

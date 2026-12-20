@@ -6,6 +6,9 @@ import { STORAGE_KEYS } from '../../config/constants';
 import { useRankedScore } from '../../hooks/usePlayer';
 import { createBoard, WIDTH, HEIGHT } from '../../games/screwJam';
 import { LEVELS, TIERS, tierOf } from '../../games/screwJam/levels';
+
+// Desde «Experto», cuando ya no se puede perder, sale el botón «Terminar solo».
+const AUTO_FINISH_FROM = TIERS.find((tr) => tr.id === 'expert').start;
 import './ScrewJam.css';
 import { useResumeState } from '../../lib/gameResume';
 
@@ -33,7 +36,7 @@ const Play = ({ index, onSolved, onPick, onLevels }) => {
   const tier = tierOf(index);
   const boxRef = useRef(null);
   const boardRef = useRef(null);
-  const [state, setState] = useState({ left: 0, total: 0, canUndo: false, stuck: false });
+  const [state, setState] = useState({ left: 0, total: 0, canUndo: false, stuck: false, canFinish: false, finishing: false });
   const [won, setWon] = useState(false);
   const [notice, setNotice] = useState(false);
   const noticeTimer = useRef(0);
@@ -63,7 +66,7 @@ const Play = ({ index, onSolved, onPick, onLevels }) => {
   useEffect(() => {
     setWon(false);
     setNotice(false);
-    boardRef.current?.load(level);
+    boardRef.current?.load(level, { autoFinish: index >= AUTO_FINISH_FROM });
     const { speak: say, t: tr } = cbRef.current;
     if (index === 0) say(tr('games.screwJam.goal'));
   }, [index, level]);
@@ -85,6 +88,17 @@ const Play = ({ index, onSolved, onPick, onLevels }) => {
 
       <div className="sj-stats" aria-live="polite">
         <span>🔩 {t('games.screwJam.left', { count: state.left })}</span>
+        {!won && (state.canFinish || state.finishing) && (
+          <button
+            type="button"
+            className="sj-btn sj-btn--primary sj-finish"
+            onClick={() => boardRef.current?.finish()}
+            disabled={state.finishing}
+            title={t('games.screwJam.finishHint')}
+          >
+            <span aria-hidden="true">🪄</span> {t(state.finishing ? 'games.screwJam.finishing' : 'games.screwJam.finish')}
+          </button>
+        )}
       </div>
 
       <div className="sj-board-wrap" style={{ aspectRatio: `${WIDTH} / ${HEIGHT}` }}>

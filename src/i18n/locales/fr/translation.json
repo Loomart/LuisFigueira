@@ -1729,7 +1729,10 @@
       "solved": "résolu",
       "allDone": "Tu as résolu le dernier défi. Tu es un vrai bricoleur !",
       "stuckTitle": "Oups, plus de place !",
-      "stuckText": "Aucune vis libre n'a de boîte de sa couleur avec de la place. Pas de souci : annule ton dernier coup ou recommence."
+      "stuckText": "Aucune vis libre n'a de boîte de sa couleur avec de la place. Pas de souci : annule ton dernier coup ou recommence.",
+      "finish": "Terminer tout seul",
+      "finishing": "Ça se termine…",
+      "finishHint": "Tu ne peux plus être bloqué : les vis qui restent sortent toutes seules"
     },
     "sudoku": {
       "goal": "Remplis chaque case vide pour que chaque ligne, chaque colonne et chaque carré aient tous les dessins ou chiffres une seule fois.",

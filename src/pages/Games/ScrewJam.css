@@ -73,6 +73,10 @@
 .sj-btn:disabled { opacity: 0.45; cursor: default; }
 .sj-btn--primary { color: #fff; background: var(--tier-color); border-color: var(--tier-color); }
 .sj-btn--ghost { padding: 0.4rem 0.9rem; }
+.sj-finish { font-size: 1rem; padding: 0.35rem 1rem; animation: sj-finish-pop 0.35s ease-out, sj-finish-glow 1.6s ease-in-out 0.35s infinite; }
+.sj-finish:disabled { opacity: 0.8; animation: none; }
+@keyframes sj-finish-pop { from { transform: scale(0.6); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+@keyframes sj-finish-glow { 50% { box-shadow: 0 0 0 6px color-mix(in srgb, var(--tier-color) 30%, transparent); } }
 
 @media (max-width: 480px) {
   .sj-grid { gap: 0.35rem; }
@@ -84,6 +88,6 @@
 @keyframes sj-pop { from { transform: scale(0.8); opacity: 0; } }
 @keyframes sj-pulse { 50% { box-shadow: 0 0 0 7px color-mix(in srgb, var(--tier-color) 25%, transparent); } }
 @media (prefers-reduced-motion: reduce) {
-  .sj-cell.is-next, .sj-win { animation: none; }
+  .sj-cell.is-next, .sj-win, .sj-finish { animation: none; }
   .sj-tier-chevron { transition: none; }
 }

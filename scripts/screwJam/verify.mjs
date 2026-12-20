@@ -5,7 +5,9 @@
  * Uso: npm run verify:screw-jam
  */
 import { SCREW_COLORS } from '../../src/games/screwJam/draw.js';
-import { parseLevel, initState, solve, applyMove, legalMoves, freeScrews, difficulty } from '../../src/games/screwJam/model.js';
+import {
+  parseLevel, initState, solve, applyMove, legalMoves, freeScrews, difficulty, cannotLose, autoMove,
+} from '../../src/games/screwJam/model.js';
 import { LEVELS, TIERS, tierOf } from '../../src/games/screwJam/levels.js';
 import { TIER_SPECS } from '../../src/games/screwJam/tiers.js';
 
@@ -38,7 +40,18 @@ LEVELS.forEach((raw, i) => {
   if (!freeScrews(L, st).length || !legalMoves(L, st).length) { fail(`Level ${n} is stuck from the start`); return; }
   const sol = solve(L, 2000000);
   if (!sol) { fail(`Level ${n} has no solution${sol === undefined ? ' (search limit)' : ''}`); return; }
-  sol.forEach((id) => applyMove(L, st, id));
+  // «Terminar solo» (desde Experto): en algún momento de la solución ya no se puede perder, y desde ahí
+  // las jugadas automáticas terminan el nivel.
+  let finishAt = -1;
+  sol.forEach((id, k) => {
+    if (spec.id !== 'beginner' && finishAt < 0 && cannotLose(L, st)) {
+      finishAt = k;
+      const auto = { ...st, removed: st.removed.slice(), left: st.left.slice(), slots: st.slots.map((b) => (b ? { ...b } : null)) };
+      for (let m = autoMove(L, auto); m >= 0; m = autoMove(L, auto)) applyMove(L, auto, m);
+      if (!auto.removed.every(Boolean)) fail(`Level ${n}: "finish for me" does not finish it`);
+    }
+    applyMove(L, st, id);
+  });
   if (!st.removed.every(Boolean)) fail(`Level ${n}: the solution does not remove every screw`);
   const lose = difficulty(L);
   if (lose !== raw.lose) fail(`Level ${n}: stored difficulty ${raw.lose} but it is ${lose}`);
