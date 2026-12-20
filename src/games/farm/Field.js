@@ -2,7 +2,7 @@ import Phaser from 'phaser';
 import {
   PLOT_COUNT, PEN_COUNT, TREE_COUNT, DECOR_COUNT, HOUSE_PARTS, plotPrice, cropById, animalById, decorById, treeById,
 } from './catalog.js';
-import { plotProgress, penProgress, treeView, pondView } from './model.js';
+import { plotProgress, penProgress, treeView, pondView, removeInfo, decorProgress } from './model.js';
 
 // Medidas del lienzo en píxeles lógicos (Phaser lo escala para que quepa).
 export const WIDTH = 1000;
@@ -77,6 +77,16 @@ export default class Field extends Phaser.Scene {
     this.trees = Array.from({ length: TREE_COUNT }, (_, i) => this.makeTree(i));
     this.makePond();
     this.decor = DECOR_SPOTS.slice(0, DECOR_COUNT).map(([x, y]) => ({ x, y, sprite: null, id: null }));
+    this.decor.forEach((d, k) => {
+      this.zone(d.x, d.y, 84, 76, 'decor', k);
+      // Moneditas que junta el adorno: barra mientras tanto y 🪙 que salta cuando están listas.
+      d.bar = this.add.graphics().setDepth(3);
+      d.coin = emoji(this, d.x + 26, d.y - 30, '🪙', 26).setDepth(4).setVisible(false);
+      this.tweens.add({ targets: d.coin, y: d.y - 40, duration: 500, yoyo: true, repeat: -1, ease: 'Sine.inOut' });
+    });
+    // Modo «tirar»: una 🗑️ encima de cada cosa que se puede quitar.
+    this.removeMode = false;
+    this.marks = {};
 
     this.time.addEvent({ delay: 200, loop: true, callback: () => this.refresh() });
     this.bridge.ready(this);
@@ -221,13 +231,19 @@ export default class Field extends Phaser.Scene {
     const bar = this.add.graphics().setDepth(3);
     const fruit = emoji(this, cx, cy - 4, '', 40).setDepth(3).setVisible(false);
     const bubble = emoji(this, r.x + r.w - 14, r.y + 10, '💧', 24).setDepth(4).setVisible(false);
+    // Etiqueta con lo que se ha plantado, para saberlo mientras aún es un brote.
+    const tagBg = this.add.graphics().setDepth(3.5);
+    tagBg.fillStyle(0xffffff, 0.92).fillCircle(r.x + 17, r.y + 17, 15);
+    tagBg.lineStyle(2, 0x7f5530, 1).strokeCircle(r.x + 17, r.y + 17, 15);
+    tagBg.setVisible(false);
+    const tag = emoji(this, r.x + 17, r.y + 17, '', 18).setDepth(4);
     const label = this.add.text(cx, cy + 22, '', {
       fontFamily: 'system-ui, sans-serif', fontSize: '17px', fontStyle: 'bold', color: '#fff8e1',
       stroke: '#3f2a12', strokeThickness: 4,
     }).setOrigin(0.5).setDepth(4);
     this.zone(cx, cy, r.w, r.h, 'plot', i);
     this.tweens.add({ targets: bubble, scale: 1.18, duration: 520, yoyo: true, repeat: -1, ease: 'Sine.inOut' });
-    return { i, r, cx, cy, soil, plant, bar, fruit, bubble, label, key: '' };
+    return { i, r, cx, cy, soil, plant, bar, fruit, bubble, label, tag, tagBg, key: '' };
   }
 
   drawSoil(p, kind) {
@@ -295,6 +311,8 @@ export default class Field extends Phaser.Scene {
       this.tweens.killTweensOf(p.fruit);
       p.fruit.setScale(1).setAngle(0).setAlpha(1);
       p.bubble.setVisible(false);
+      p.tag.setText('');
+      p.tagBg.setVisible(false);
       if (locked) {
         this.drawSoil(p, 'locked');
         this.drawSprout(p, -1);
@@ -317,6 +335,8 @@ export default class Field extends Phaser.Scene {
           p.bubble.setText('✨').setVisible(true);
         } else {
           this.drawSprout(p, stage);
+          p.tag.setText(crop.emoji);
+          p.tagBg.setVisible(true);
           if (stage === 2) p.fruit.setText(crop.emoji).setFontSize(22).setPosition(p.cx, p.cy - 18).setVisible(true);
           if (data.wateredAt == null) p.bubble.setText('💧').setVisible(true);
         }
@@ -574,8 +594,13 @@ export default class Field extends Phaser.Scene {
 
   // ---------- Decoración ----------
   updateDecor() {
+    const now = Date.now();
     this.decor.forEach((d, k) => {
       const id = this.farm.decor[k] || null;
+      const progress = id ? decorProgress(this.farm, k, now, this.speed) : 0;
+      d.coin.setVisible(!!id && progress >= 1);
+      d.bar.clear();
+      if (id && progress < 1) this.drawBar(d.bar, d.x - 26, d.y + 30, 52, progress, 0xfacc15);
       if (id === d.id) return;
       d.sprite?.destroy();
       d.id = id;
@@ -646,6 +671,36 @@ export default class Field extends Phaser.Scene {
     this.updatePond(now);
     this.updateHouse();
     this.updateDecor();
+    this.updateMarks();
+  }
+
+  setRemoveMode(on) {
+    this.removeMode = !!on;
+    this.updateMarks();
+  }
+
+  /** En modo «tirar», marca con 🗑️ lo que se puede quitar (plantas, animales, árboles y adornos). */
+  updateMarks() {
+    const want = {};
+    if (this.removeMode && this.farm) {
+      const spots = [
+        ...this.plots.map((p) => ['plot', p.i]),
+        ...this.pens.map((p) => ['pen', p.i]),
+        ...this.trees.map((p) => ['tree', p.i]),
+        ...this.decor.map((_, k) => ['decor', k]),
+      ];
+      spots.forEach(([type, i]) => { if (removeInfo(this.farm, type, i)) want[`${type}:${i}`] = [type, i]; });
+    }
+    Object.keys(this.marks).forEach((k) => {
+      if (!want[k]) { this.tweens.killTweensOf(this.marks[k]); this.marks[k].destroy(); delete this.marks[k]; }
+    });
+    Object.entries(want).forEach(([k, [type, i]]) => {
+      if (this.marks[k]) return;
+      const a = this.anchor(type, i);
+      const m = emoji(this, a.x + 24, a.y + 2, '🗑️', 30).setDepth(11);
+      this.tweens.add({ targets: m, scale: 1.2, duration: 450, yoyo: true, repeat: -1, ease: 'Sine.inOut' });
+      this.marks[k] = m;
+    });
   }
 
   anchor(type, index) {
@@ -653,6 +708,7 @@ export default class Field extends Phaser.Scene {
     if (type === 'pen') { const p = this.pens[index]; return p && { x: p.cx, y: p.cy, top: p.r.y + 24 }; }
     if (type === 'tree') { const p = this.trees[index]; return p && { x: p.cx, y: p.base - 80, top: p.r.y + 20, base: p.base }; }
     if (type === 'pond') return { x: POND.x + 10, y: POND.y, top: POND.y - 40 };
+    if (type === 'decor') { const d = this.decor[index]; return d && { x: d.x, y: d.y, top: d.y - 24 }; }
     if (type === 'house') { const s = HOUSE_SPOTS[HOUSE_PARTS[index]]; return s && { x: s.x, y: s.y, top: s.y - 24 }; }
     return null;
   }
@@ -698,6 +754,7 @@ export default class Field extends Phaser.Scene {
     if (type === 'plot') { const p = this.plots[index]; if (p) targets = [p.soil, p.plant, p.fruit]; }
     if (type === 'pen') { const p = this.pens[index]; if (p) targets = [p.animal]; }
     if (type === 'tree') { const p = this.trees[index]; if (p) targets = [p.g]; }
+    if (type === 'decor') { const d = this.decor[index]; if (d?.sprite) targets = [d.sprite]; }
     targets.forEach((t) => {
       const x = t.x;
       this.tweens.add({ targets: t, x: x + 6, duration: 50, yoyo: true, repeat: 3, onComplete: () => t.setX(x) });

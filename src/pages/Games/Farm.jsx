@@ -11,8 +11,8 @@ import {
   CROPS, ANIMALS, TREES, DECOR, PLOT_COUNT, plotPrice, xpForLevel, seasonAt,
 } from '../../games/farm/catalog';
 import {
-  newFarm, sanitize, levelOf, tapPlot, tapPen, tapTree, tapPond, tapHouse, passTime, buyPlot, buyItem, whyNot, unlocksAt,
-  cook, deliver, skipOrder, fillOrders, canDeliver,
+  newFarm, sanitize, levelOf, tapPlot, tapPen, tapTree, tapPond, tapHouse, tapDecor, passTime, buyPlot, buyItem, whyNot,
+  unlocksAt, cook, deliver, skipOrder, fillOrders, canDeliver, removeInfo, removeAt,
 } from '../../games/farm/model';
 import FarmBarn from './FarmBarn';
 import './Farm.css';
@@ -101,6 +101,10 @@ const Shop = ({ farm, snowy, onBuy, onBuyPlot, onClose, onRestart, startTab }) =
             </div>
           </div>
         ) : (
+          <>
+          {!farm[{ animal: 'pens', tree: 'trees', decor: 'decor' }[kind]].includes(null) && (
+            <p className="farm-full-hint">{t('games.farm.fullHint')}</p>
+          )}
           <ul className="farm-items">
             {items.map((item) => {
               const why = whyNot(farm, kind, item);
@@ -125,6 +129,7 @@ const Shop = ({ farm, snowy, onBuy, onBuyPlot, onClose, onRestart, startTab }) =
               );
             })}
           </ul>
+          </>
         )}
       </div>
     </div>
@@ -146,6 +151,9 @@ const Farm = () => {
   // Estación del juego (cambia cada pocos minutos de reloj real).
   const [season, setSeason] = useState(() => seasonAt(Date.now()));
   const [askPlot, setAskPlot] = useState(false);
+  // Modo «tirar»: tocar algo del campo pregunta si se quita (devuelve metade do preço).
+  const [removing, setRemoving] = useState(false);
+  const [askRemove, setAskRemove] = useState(null); // { type, index, info }
   const [toast, setToast] = useState(null);
   const [levelUp, setLevelUp] = useState(null);
 
@@ -154,7 +162,7 @@ const Farm = () => {
   const farmRef = useRef(farm);
   const toastTimer = useRef(null);
   const live = useRef({});
-  live.current = { seed, speed, snowy, speak, t };
+  live.current = { seed, speed, snowy, speak, t, removing };
 
   const level = levelOf(farm);
   // Clasificación: nivel de la granja (el 1 es el de partida, no cuenta).
@@ -193,14 +201,21 @@ const Farm = () => {
     const board = createFarm({
       parent: boxRef.current,
       onTap: ({ type, index }) => {
-        const { seed: s, speed: sp } = live.current;
+        const { seed: s, speed: sp, removing: rm, t: tr } = live.current;
         const now = Date.now();
         const farmNow = farmRef.current;
+        if (rm) {
+          const info = removeInfo(farmNow, type, index);
+          if (info) setAskRemove({ type, index, info });
+          else showToast(tr('games.farm.msg.nothingHere'));
+          return;
+        }
         const res = type === 'plot' ? tapPlot(farmNow, index, s, now, sp)
           : type === 'pen' ? tapPen(farmNow, index, now, sp)
             : type === 'tree' ? tapTree(farmNow, index, now, sp)
-              : type === 'pond' ? tapPond(farmNow, now)
-                : tapHouse(farmNow, index);
+              : type === 'decor' ? tapDecor(farmNow, index, now, sp)
+                : type === 'pond' ? tapPond(farmNow, now)
+                  : tapHouse(farmNow, index);
         onResult(res, type, index);
       },
     });
@@ -208,9 +223,18 @@ const Farm = () => {
     const { speak: say, t: tr } = live.current;
     say(tr('games.farm.goal'));
     return () => { boardRef.current = null; board.destroy(); clearTimeout(toastTimer.current); };
-  }, [onResult]);
+  }, [onResult, showToast]);
 
   useEffect(() => { boardRef.current?.setFarm(farm, speed, snowy, season.id); }, [farm, speed, snowy, season]);
+  useEffect(() => { boardRef.current?.setRemoveMode(removing); }, [removing]);
+
+  const onRemove = () => {
+    if (!askRemove) return;
+    const { type, index } = askRemove;
+    onResult(removeAt(farmRef.current, type, index), type, index);
+    setAskRemove(null);
+  };
+  const removeName = (info) => t(`games.farm.${{ crop: 'crops', animal: 'animals', tree: 'trees', decor: 'decor' }[info.kind]}.${info.id}`);
 
   // Con el tiempo salen malas hierbas, se ensucia la casa y (en Navidad) nieva en la puerta.
   useEffect(() => {
@@ -284,12 +308,20 @@ const Farm = () => {
           {season.emoji} {t(`games.farm.seasons.${season.id}`)}
         </span>
         <span className="farm-hud-buttons">
-          <button type="button" className="farm-btn" onClick={() => { setAskPlot(false); setShop(null); setBarn('orders'); }}>
+          <button type="button" className="farm-btn" onClick={() => { setAskPlot(false); setShop(null); setRemoving(false); setBarn('orders'); }}>
             🧺 {t('games.farm.barn')}
             {readyOrders > 0 && <span className="farm-badge" aria-label={t('games.farm.readyOrders', { count: readyOrders })}>{readyOrders}</span>}
           </button>
-          <button type="button" className="farm-btn farm-btn--primary" onClick={() => { setAskPlot(false); setBarn(null); setShop('animals'); }}>
+          <button type="button" className="farm-btn farm-btn--primary" onClick={() => { setAskPlot(false); setBarn(null); setRemoving(false); setShop('animals'); }}>
             🛒 {t('games.farm.shop')}
+          </button>
+          <button
+            type="button"
+            className={`farm-btn${removing ? ' farm-btn--danger' : ''}`}
+            aria-pressed={removing}
+            onClick={() => { setAskPlot(false); setShop(null); setBarn(null); setRemoving((r) => !r); }}
+          >
+            {removing ? `✅ ${t('games.farm.removeDone')}` : `🗑️ ${t('games.farm.removeBtn')}`}
           </button>
         </span>
       </div>
@@ -297,6 +329,20 @@ const Farm = () => {
       <div className="farm-board-wrap">
         <div className="farm-board" ref={boxRef} role="application" aria-label={t('games.farm.boardLabel')} />
         {toast && <div className="farm-toast" role="status">{toast}</div>}
+        {removing && !askRemove && !toast && <div className="farm-remove-banner" role="status">🗑️ {t('games.farm.removeHelp')}</div>}
+        {askRemove && (
+          <div className="farm-overlay">
+            <div className="farm-ask">
+              <p className="farm-ask-emoji" aria-hidden="true">{askRemove.info.emoji}</p>
+              <p>{t('games.farm.removeAsk', { name: removeName(askRemove.info) })}</p>
+              {askRemove.info.refund > 0 && <p>{t('games.farm.removeRefund', { coins: askRemove.info.refund })}</p>}
+              <div className="farm-ask-actions">
+                <button type="button" className="farm-btn" onClick={() => setAskRemove(null)}>{t('games.farm.no')}</button>
+                <button type="button" className="farm-btn farm-btn--danger" onClick={onRemove}>🗑️ {t('games.farm.yes')}</button>
+              </div>
+            </div>
+          </div>
+        )}
         {askPlot && (
           <div className="farm-overlay">
             <div className="farm-ask">
