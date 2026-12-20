@@ -4154,6 +4154,10 @@
       ]
     }
   },
+  "donate": {
+    "button": "Tirelire du cochon : soutenir le site par un don",
+    "label": "Soutenir le site"
+  },
   "montimel": {
     "button": "Montimel, coopérative de miel : voir le site",
     "title": "Montimel · coopérative d’apiculteurs",

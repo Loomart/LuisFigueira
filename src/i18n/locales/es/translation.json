@@ -4160,6 +4160,10 @@
       ]
     }
   },
+  "donate": {
+    "button": "Hucha del cerdito: apoyar la web con una donación",
+    "label": "Apoya la web"
+  },
   "montimel": {
     "button": "Montimel, cooperativa de miel: ver el sitio",
     "title": "Montimel · cooperativa de apicultores",
