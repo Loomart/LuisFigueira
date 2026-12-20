@@ -100,7 +100,7 @@ const Admin = () => {
 
   // Secciones del menú visibles para el rol mostrado.
   const sections = [
-    can(PERMISSIONS.VIEW_MESSAGES) && { id: 'messages', icon: '📬', badge: messagesData.messages.length },
+    can(PERMISSIONS.VIEW_MESSAGES) && { id: 'messages', icon: '📬', badge: messagesData.inboxReady ? messagesData.messages.filter((m) => !m.read_at).length : messagesData.messages.length },
     can(PERMISSIONS.MANAGE_USERS) && { id: 'users', icon: '👥' },
     can(PERMISSIONS.EDIT_CONTENT) && { id: 'games', icon: '🎮' },
     // Solo admin: la API del predictor vuelve a comprobarlo con la sesión.
@@ -151,6 +151,9 @@ const Admin = () => {
                 error={messagesData.error}
                 can={can}
                 onDelete={handleDeleteMessage}
+                inboxReady={messagesData.inboxReady}
+                onSetRead={messagesData.setRead}
+                onMoveTo={messagesData.moveTo}
               />
             )}
             {active === 'users' && (

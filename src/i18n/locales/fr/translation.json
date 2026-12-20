@@ -3744,7 +3744,22 @@
       "cancel": "Annuler",
       "confirm": "Supprimer",
       "replySubject": "Re: Contact via le portfolio",
-      "replyBody": "Bonjour {{name}},\n\nMerci pour votre message.\n\n"
+      "replyBody": "Bonjour {{name}},\n\nMerci pour votre message.\n\n",
+      "folders": "Dossiers",
+      "unread": "Non lus",
+      "onlyUnread": "Non lus seulement",
+      "markAllRead": "Tout marquer comme lu",
+      "markRead": "Marquer comme lu",
+      "markUnread": "Marquer comme non lu",
+      "moveTo": "Déplacer vers le dossier",
+      "new": "Nouveau",
+      "inboxSetup": "Pour marquer les messages comme lus et utiliser des dossiers, exécutez supabase/messages_inbox.sql dans Supabase.",
+      "folder": {
+        "all": "Tous",
+        "inbox": "Réception",
+        "raffle": "Tirage",
+        "archived": "Archivés"
+      }
     },
     "users": {
       "title": "Gestion des utilisateurs",
