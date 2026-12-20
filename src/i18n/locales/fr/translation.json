@@ -325,6 +325,10 @@
       "arcade": {
         "title": "Jeux rapides",
         "description": "Des petits jeux pour jouer seul ou avec un ami."
+      },
+      "casino": {
+        "title": "Casino",
+        "description": "Roulette, cartes et machines à sous avec des pièces pour de faux : jamais d'argent réel."
       }
     },
     "count_one": "{{count}} jeu",
@@ -490,6 +494,30 @@
       "senseCheck": {
         "title": "Super sens",
         "description": "Yeux d'aigle, couleurs cachées et oreilles de lapin : des jeux qui donnent des indices sur la vue, les couleurs et l'ouïe."
+      },
+      "roulette": {
+        "title": "Roulette",
+        "description": "Roulette européenne : misez sur des numéros, des couleurs, des douzaines ou des colonnes et lancez la bille."
+      },
+      "blackjack": {
+        "title": "Blackjack",
+        "description": "Approchez-vous de 21 plus que le croupier sans dépasser. Avec les conseils de la stratégie de base."
+      },
+      "holdem": {
+        "title": "Texas Hold'em",
+        "description": "Poker sans limite contre 1 à 5 adversaires de l'ordinateur : bluffez, relancez ou couchez-vous."
+      },
+      "slotFruits": {
+        "title": "Fruits porte-bonheur",
+        "description": "Machine à sous classique à 3 rouleaux et 5 lignes : cerises, cloches et sept."
+      },
+      "slotPirate": {
+        "title": "Trésor pirate",
+        "description": "Machine à 5 rouleaux et 10 lignes avec joker et cartes au trésor pour des tours gratuits."
+      },
+      "slotCosmic": {
+        "title": "Voyage cosmique",
+        "description": "243 façons de gagner, étoiles joker et tours gratuits ×3."
       }
     },
     "ticTacToe": {
@@ -3301,6 +3329,191 @@
         "allGood": "Tout s'est bien passé dans ces jeux !",
         "always": "Cela ne remplace pas une consultation : si vous remarquez quelque chose d'inhabituel au quotidien, parlez-en à un médecin même si tout s'est bien passé ici."
       }
+    },
+    "casino": {
+      "coins": "pièces",
+      "inPlay": "{{count}} en jeu",
+      "onTable": "{{count}} sur la table",
+      "bestHint": "Votre record de pièces",
+      "refill": "Recharger {{count}} pièces gratuites",
+      "mute": "Couper les sons",
+      "unmute": "Activer les sons",
+      "seatedBack": "Nous vous rendons {{count}} pièces restées sur la table.",
+      "notEnough": "Vous n'avez pas assez de pièces.",
+      "win": "Vous gagnez {{count}} pièces !",
+      "lose": "Vous perdez {{count}} pièces.",
+      "bet": "Mise",
+      "chip": "Valeur du jeton",
+      "rules": "Règles",
+      "fake": "Pièces pour de faux, juste pour jouer : aucun argent réel n'est misé ici et les pièces ne s'achètent pas. Si vous n'en avez plus, elles se rechargent gratuitement.",
+      "cardHidden": "Carte face cachée",
+      "cardName": "{{rank}} de {{suit}}",
+      "ranks": {
+        "2": "deux",
+        "3": "trois",
+        "4": "quatre",
+        "5": "cinq",
+        "6": "six",
+        "7": "sept",
+        "8": "huit",
+        "9": "neuf",
+        "T": "dix",
+        "J": "valet",
+        "Q": "dame",
+        "K": "roi",
+        "A": "as"
+      },
+      "suits": {
+        "s": "pique",
+        "h": "cœur",
+        "d": "carreau",
+        "c": "trèfle"
+      },
+      "roulette": {
+        "even": "Pair",
+        "odd": "Impair",
+        "dozenShort": "{{n}}ᵉ douzaine",
+        "betNames": {
+          "n": "Plein sur le {{n}}",
+          "red": "Rouge",
+          "black": "Noir",
+          "even": "Pair",
+          "odd": "Impair",
+          "low": "Manque (1-18)",
+          "high": "Passe (19-36)",
+          "dozen": "{{n}}ᵉ douzaine",
+          "column": "Colonne {{n}}"
+        },
+        "pays": "paie {{count}} pour 1",
+        "noMoreBets": "Rien ne va plus…",
+        "lost": "Vous perdez {{count}} pièces.",
+        "help": "Choisissez un jeton, touchez les cases où miser et appuyez sur Lancer.",
+        "history": "Derniers numéros",
+        "clear": "Effacer",
+        "repeat": "Répéter la mise",
+        "spin": "Lancer"
+      },
+      "blackjack": {
+        "dealer": "Croupier",
+        "tableRule": "Le blackjack paie 3 pour 2 · Le croupier reste à 17",
+        "placeBet": "Placez votre mise et appuyez sur Distribuer.",
+        "results": {
+          "blackjack": "Blackjack !",
+          "win": "Gagné",
+          "lose": "Perdu",
+          "push": "Égalité",
+          "bust": "Dépassé"
+        },
+        "hit": "Carte",
+        "stand": "Rester",
+        "double": "Doubler",
+        "split": "Séparer",
+        "hint": "Conseil",
+        "hintSays": "La stratégie de base dit : {{move}}.",
+        "deal": "Distribuer",
+        "rules": "Celui qui s'approche le plus de 21 sans dépasser gagne. Les figures valent 10 et l'as 1 ou 11. Le croupier tire jusqu'à 17 ou plus. Vous pouvez doubler la mise avec vos deux premières cartes (une seule carte de plus) et séparer deux cartes de même valeur en deux mains (jusqu'à 4). On joue avec 6 jeux.",
+        "keys": "Clavier : H carte, Espace rester, D doubler, S séparer."
+      },
+      "holdem": {
+        "you": "Vous",
+        "setupTitle": "Asseyez-vous à la table",
+        "setupText": "Poker Texas Hold'em sans limite. Blindes de {{small}} et {{big}} pièces. Vous apportez à la table les pièces choisies et repartez avec votre tapis en vous levant.",
+        "opponents": "Adversaires",
+        "buyIn": "Pièces pour la table",
+        "sit": "S'asseoir",
+        "rules": "Chaque joueur reçoit 2 cartes cachées et 5 cartes communes sortent au centre (3 au flop, 1 au turn et 1 à la river). Il y a un tour d'enchères avant et après chaque distribution. La meilleure main de 5 cartes gagne le pot, ou celui qui reste quand tous les autres se couchent.",
+        "ranking": "Mains de la meilleure à la moins bonne : quinte flush, carré, full, couleur, quinte, brelan, double paire, paire et carte haute.",
+        "pot": "Pot",
+        "dealerButton": "Bouton du donneur",
+        "allIn": "Tapis",
+        "hands": {
+          "high": "Carte haute",
+          "pair": "Paire",
+          "twoPair": "Double paire",
+          "trips": "Brelan",
+          "straight": "Quinte",
+          "flush": "Couleur",
+          "fullHouse": "Full",
+          "quads": "Carré",
+          "straightFlush": "Quinte flush"
+        },
+        "bots": {
+          "owl": "Hibou",
+          "fox": "Renard",
+          "bear": "Ours",
+          "cat": "Chat",
+          "shark": "Requin",
+          "robot": "Robot",
+          "octopus": "Pieuvre",
+          "lion": "Lion"
+        },
+        "log": {
+          "joins": "{{name}} s'assoit à la table",
+          "smallBlind": "{{name}} paie la petite blinde ({{count}})",
+          "bigBlind": "{{name}} paie la grosse blinde ({{count}})",
+          "fold": "{{name}} se couche",
+          "check": "{{name}} parole",
+          "call": "{{name}} suit {{count}}",
+          "bet": "{{name}} mise {{count}}",
+          "raise": "{{name}} relance à {{count}}",
+          "allIn": "{{name}} fait tapis ({{count}})"
+        },
+        "potWon": "{{names}} gagne {{count}} avec {{hand}}",
+        "everyoneFolded": "les autres se sont couchés",
+        "fold": "Se coucher",
+        "check": "Parole",
+        "call": "Suivre {{count}}",
+        "betTo": "Miser {{count}}",
+        "raiseTo": "Relancer à {{count}}",
+        "raiseAmount": "Montant de la relance",
+        "halfPot": "½ pot",
+        "thinking": "{{name}} réfléchit…",
+        "nextHand": "Main suivante",
+        "rebuy": "Racheter {{count}}",
+        "leave": "Se lever avec {{count}}",
+        "logYou": {
+          "joins": "Vous vous asseyez",
+          "smallBlind": "Vous payez la petite blinde ({{count}})",
+          "bigBlind": "Vous payez la grosse blinde ({{count}})",
+          "fold": "Vous vous couchez",
+          "check": "Vous dites parole",
+          "call": "Vous suivez {{count}}",
+          "bet": "Vous misez {{count}}",
+          "raise": "Vous relancez à {{count}}",
+          "allIn": "Vous faites tapis ({{count}})"
+        },
+        "potWonYou": "Vous gagnez {{count}} avec {{hand}} !",
+        "potSplit": "{{names}} se partagent {{count}} avec {{hand}}"
+      },
+      "slots": {
+        "paytable": "Table des gains",
+        "machines": {
+          "slotFruits": {
+            "paytable": "Gains par ligne, de gauche à droite, multipliés par les pièces de chaque ligne. Deux cerises en début de ligne paient déjà."
+          },
+          "slotPirate": {
+            "paytable": "Gains par ligne, de gauche à droite depuis le premier rouleau, multipliés par les pièces de chaque ligne."
+          },
+          "slotCosmic": {
+            "paytable": "Gains pour chaque façon de gagner : le symbole compte sur n'importe quelle rangée de rouleaux consécutifs depuis la gauche. Multipliés par les pièces par unité."
+          }
+        },
+        "wild": "Joker : remplace n'importe quel symbole sauf le bonus.",
+        "scatter": "Bonus : paie n'importe où ({{pays}} à la mise minimale). 3 ou plus donnent {{spins}} tours gratuits ou plus avec des gains ×{{multiplier}}.",
+        "linesNote": "{{count}} lignes : la mise totale vaut {{units}} × pièces par ligne.",
+        "waysNote": "243 façons de gagner : la mise totale vaut {{units}} × pièces par unité.",
+        "less": "Miser moins",
+        "more": "Miser plus",
+        "totalBet": "Mise totale",
+        "spin": "Lancer",
+        "free": "Gratuit",
+        "auto": "Auto ×{{count}}",
+        "stopAuto": "Arrêter ({{count}})",
+        "freeLeft": "Tours gratuits : {{count}} (×{{multiplier}})",
+        "freeWon": "{{count}} tours gratuits !",
+        "freeTotal": "Total des tours gratuits : {{count}}",
+        "noWin": "Pas de gain"
+      }
     }
   },
   "projects": {
@@ -4208,7 +4421,7 @@
       {
         "title": "Durée de conservation",
         "paragraphs": [
-          "Les données du compte, les surnoms, les scores et la progression des jeux (niveaux réussis et records) sont gardés jusqu'à la suppression du compte. Les messages de contact sont gardés seulement le temps d'y répondre."
+          "Les données du compte, les surnoms, les scores et la progression des jeux (niveaux réussis, records et pièces fictives du casino) sont gardés jusqu'à la suppression du compte. Les messages de contact sont gardés seulement le temps d'y répondre."
         ]
       },
       {

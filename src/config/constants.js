@@ -17,6 +17,7 @@ export const STORAGE_KEYS = {
   SUDOKU: 'game.sudoku.progress', // niveles resueltos de Sudoku (solo con consentimiento de preferencias)
   MAZE: 'game.maze.progress', // laberintos superados y temática elegida (solo con consentimiento de preferencias)
   JIGSAW: 'game.jigsaw.prefs', // puzzles: último tamaño, estilo de pieza, giro y mesa elegidos (solo con consentimiento de preferencias; las partidas a medias van en IndexedDB)
+  CASINO: 'game.casino.wallet', // monedero común de los juegos de casino: monedas ficticias, récord y silencio (con consentimiento de preferencias o cuenta sincronizada)
   FARM: 'game.farm.state', // granja de «Mi granja»: monedas, nivel, huertos, animales y adornos (solo con consentimiento de preferencias)
   LETTERS_NUMBERS: 'game.lettersNumbers.progress', // niveles superados de "Letras y números" (solo con consentimiento de preferencias)
   TIMES_TABLES: 'game.timesTables.prefs', // tablas de multiplicar: tablas elegidas, bolitas sí/no y multiplicaciones ya acertadas (solo con consentimiento de preferencias)
