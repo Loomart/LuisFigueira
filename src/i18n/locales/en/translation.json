@@ -4522,7 +4522,7 @@
         "title": "Saved on your device",
         "paragraphs": [
           "With your consent to preference cookies, the site saves settings on your device, such as theme, language, music, voice, Christmas snow, whether you have seen the “add to home screen” hint, game progress, the game mode (Little ones or Older) and play-time limits. Without consent they are kept only while the page is open. If you sign in, the sign-in session is also saved on the device so you stay signed in. None of this is used to track you.",
-          "Photos you upload to the jigsaw game never leave your device: they are cropped and cut into pieces in your browser. If you accept preference cookies, unfinished puzzles (with their photo) are kept in your browser storage so you can continue another day, and they are deleted when you finish the puzzle or delete it. Without consent they only last while the page is open.",
+          "Photos you upload to the jigsaw game never leave your device: they are cropped and cut into pieces in your browser. If you accept preference cookies or play signed in to an account, unfinished puzzles (with their photo) are kept in your browser storage (never uploaded to the account) so you can continue another day, and they are deleted when you finish the puzzle or delete it. Without consent they only last while the page is open.",
           "The “Story Maker” game can record the story a child tells with the microphone, only if “Record” is pressed and the browser gives permission. The recording stays in the page memory so you can listen to it: it is never sent or saved, and it is deleted when you change story or close the game."
         ]
       },
