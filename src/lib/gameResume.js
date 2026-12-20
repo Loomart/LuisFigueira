@@ -55,3 +55,11 @@ export const clearResume = (gameId) => {
     for (const k of Object.keys(localStorage)) if (k.startsWith(prefix)) localStorage.removeItem(k);
   } catch { /* sin almacenamiento */ }
 };
+
+// Olvida todas las partidas a medias de todos los juegos (al cambiar de cuenta en el mismo navegador).
+export const clearAllResume = () => {
+  memory.clear();
+  try {
+    for (const k of Object.keys(localStorage)) if (k.startsWith(STORAGE_KEYS.GAME_RESUME)) localStorage.removeItem(k);
+  } catch { /* sin almacenamiento */ }
+};
