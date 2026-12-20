@@ -4500,6 +4500,13 @@
       "dismiss": "Another day"
     }
   },
+  "socialBar": {
+    "title": "Social links",
+    "open": "Open the social bar",
+    "close": "Close the social bar",
+    "star": "Star it on GitHub",
+    "facebook": "Like it on Facebook"
+  },
   "donate": {
     "button": "Piggy bank: support the site with a donation",
     "label": "Support the site"

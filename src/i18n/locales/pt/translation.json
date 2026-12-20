@@ -4517,6 +4517,13 @@
       "dismiss": "Fica para outro dia"
     }
   },
+  "socialBar": {
+    "title": "Redes e apoio",
+    "open": "Abrir a barra social",
+    "close": "Fechar a barra social",
+    "star": "Dá uma estrela no GitHub",
+    "facebook": "Dá «Gosto» no Facebook"
+  },
   "donate": {
     "button": "Mealheiro do porquinho: apoiar o site com um donativo",
     "label": "Apoiar o site"

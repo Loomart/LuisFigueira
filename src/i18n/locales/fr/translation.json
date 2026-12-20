@@ -4515,6 +4515,13 @@
       "dismiss": "Un autre jour"
     }
   },
+  "socialBar": {
+    "title": "Réseaux et soutien",
+    "open": "Ouvrir la barre sociale",
+    "close": "Fermer la barre sociale",
+    "star": "Mets une étoile sur GitHub",
+    "facebook": "Aime la page sur Facebook"
+  },
   "donate": {
     "button": "Tirelire du cochon : soutenir le site par un don",
     "label": "Soutenir le site"
