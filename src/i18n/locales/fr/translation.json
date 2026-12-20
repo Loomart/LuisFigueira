@@ -3335,7 +3335,6 @@
       "inPlay": "{{count}} en jeu",
       "onTable": "{{count}} sur la table",
       "bestHint": "Votre record de pièces",
-      "refill": "Recharger {{count}} pièces gratuites",
       "mute": "Couper les sons",
       "unmute": "Activer les sons",
       "seatedBack": "Nous vous rendons {{count}} pièces restées sur la table.",
@@ -3345,7 +3344,7 @@
       "bet": "Mise",
       "chip": "Valeur du jeton",
       "rules": "Règles",
-      "fake": "Pièces pour de faux, juste pour jouer : aucun argent réel n'est misé ici et les pièces ne s'achètent pas. Si vous n'en avez plus, elles se rechargent gratuitement.",
+      "fake": "Pièces pour de faux, juste pour jouer : aucun argent réel n'est misé ici et les pièces ne s'achètent pas. Si vous n'en avez plus, vous pouvez emprunter, au plus une fois par jour.",
       "cardHidden": "Carte face cachée",
       "cardName": "{{rank}} de {{suit}}",
       "ranks": {
@@ -3513,7 +3512,13 @@
         "freeWon": "{{count}} tours gratuits !",
         "freeTotal": "Total des tours gratuits : {{count}}",
         "noWin": "Pas de gain"
-      }
+      },
+      "loan": "Emprunter {{count}}",
+      "loanTaken": "Prêt accordé : {{count}} pièces. Prochain prêt demain.",
+      "loanTomorrow": "C'est fini pour les pièces aujourd'hui ! Faites une pause et revenez demain : la banque vous en prêtera d'autres. 🌙",
+      "debt": "Vous devez {{count}}",
+      "repay": "Rembourser le prêt ({{count}})",
+      "repaid": "Prêt remboursé : {{count}} pièces."
     }
   },
   "projects": {

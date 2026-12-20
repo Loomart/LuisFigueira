@@ -3337,7 +3337,6 @@
       "inPlay": "{{count}} em jogo",
       "onTable": "{{count}} na mesa",
       "bestHint": "O teu recorde de moedas",
-      "refill": "Recarregar {{count}} moedas grátis",
       "mute": "Silenciar sons",
       "unmute": "Ligar sons",
       "seatedBack": "Devolvemos-te {{count}} moedas que ficaram na mesa.",
@@ -3347,7 +3346,7 @@
       "bet": "Aposta",
       "chip": "Valor da ficha",
       "rules": "Regras",
-      "fake": "Moedas a fingir só para jogar: aqui não se aposta dinheiro real nem se podem comprar moedas. Se acabarem, recarregam-se grátis.",
+      "fake": "Moedas a fingir só para jogar: aqui não se aposta dinheiro real nem se podem comprar moedas. Se acabarem, podes pedir um empréstimo, no máximo um por dia.",
       "cardHidden": "Carta virada para baixo",
       "cardName": "{{rank}} de {{suit}}",
       "ranks": {
@@ -3515,7 +3514,13 @@
         "freeWon": "{{count}} jogadas grátis!",
         "freeTotal": "Total das jogadas grátis: {{count}}",
         "noWin": "Sem prémio"
-      }
+      },
+      "loan": "Pedir empréstimo de {{count}}",
+      "loanTaken": "Empréstimo concedido: {{count}} moedas. O próximo empréstimo, amanhã.",
+      "loanTomorrow": "Acabaram-se as moedas por hoje! Descansa um pouco e volta amanhã: o banco empresta-te mais. 🌙",
+      "debt": "Deves {{count}}",
+      "repay": "Devolver empréstimo ({{count}})",
+      "repaid": "Empréstimo devolvido: {{count}} moedas."
     }
   },
   "projects": {
