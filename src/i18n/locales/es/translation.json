@@ -4162,9 +4162,7 @@
     "exit": {
       "title": "¡Eh, no te escapes! 🎄",
       "text": "Hay un regalo de Navidad con tu nombre y un sorteo en marcha 🎁",
-      "textIn": "Tu número de la suerte ya está listo. ¿Has mirado si es el ganador?",
       "textOut": "Es gratis: consigue tu número de la suerte y juega al Sorteo del Niño ✨",
-      "openIn": "¡Quiero ver mi número!",
       "openOut": "¡Quiero mi número de la suerte!",
       "dismiss": "Otro día"
     }

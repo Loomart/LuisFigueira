@@ -4156,9 +4156,7 @@
     "exit": {
       "title": "Hé, ne t'enfuis pas ! 🎄",
       "text": "Un cadeau de Noël à ton nom et un tirage sont en cours 🎁",
-      "textIn": "Ton numéro porte-bonheur est prêt. As-tu vérifié s'il gagne ?",
       "textOut": "C'est gratuit : obtiens ton numéro porte-bonheur et joue au Sorteo del Niño ✨",
-      "openIn": "Je veux voir mon numéro !",
       "openOut": "Je veux mon numéro porte-bonheur !",
       "dismiss": "Un autre jour"
     }

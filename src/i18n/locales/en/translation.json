@@ -4141,9 +4141,7 @@
     "exit": {
       "title": "Hey, don't slip away! 🎄",
       "text": "A Christmas gift with your name on it and a raffle are running 🎁",
-      "textIn": "Your lucky number is ready. Have you checked if it's the winner?",
       "textOut": "It's free: get your lucky number and play the Sorteo del Niño ✨",
-      "openIn": "Show me my number!",
       "openOut": "I want my lucky number!",
       "dismiss": "Another day"
     }

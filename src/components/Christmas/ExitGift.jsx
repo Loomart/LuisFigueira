@@ -16,7 +16,9 @@ export default function ExitGift() {
   const { t } = useTranslation();
   const { pathname } = useLocation();
   const { status } = usePlayer();
-  const signedIn = status === 'ready';
+  // Solo a quien aún no tiene jugador: quien ya tiene sesión volverá a jugar por sí mismo.
+  const statusRef = useRef(status);
+  statusRef.current = status;
   const hidden = CHRISTMAS.giftHiddenOn.some((p) => pathname.startsWith(p));
   const [stage, setStage] = useState('idle'); // idle | mask | card
   const shown = useRef(false);
@@ -26,7 +28,7 @@ export default function ExitGift() {
   useEffect(() => {
     if (hidden) return undefined;
     const trigger = () => {
-      if (shown.current || Date.now() - since.current < CHRISTMAS.exitGiftMinMs) return;
+      if (shown.current || !(statusRef.current === 'signedOut' || statusRef.current === 'needsPlayer') || Date.now() - since.current < CHRISTMAS.exitGiftMinMs) return;
       shown.current = true;
       setStage('mask');
     };
@@ -65,9 +67,9 @@ export default function ExitGift() {
         <div className="xmas-exit-gift" aria-hidden="true"><GiftBox /></div>
         <h2>{t('christmas.exit.title')}</h2>
         <p>{t('christmas.exit.text')}</p>
-        <p className="xmas-exit-ask">{t(signedIn ? 'christmas.exit.textIn' : 'christmas.exit.textOut')}</p>
+        <p className="xmas-exit-ask">{t('christmas.exit.textOut')}</p>
         <button type="button" ref={btn} className="xmas-raffle-cta" onClick={() => setStage('card')}>
-          {t(signedIn ? 'christmas.exit.openIn' : 'christmas.exit.openOut')}
+          {t('christmas.exit.openOut')}
         </button>
         <button type="button" className="xmas-raffle-later" onClick={() => setStage('idle')}>
           {t('christmas.exit.dismiss')}
