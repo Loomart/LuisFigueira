@@ -3,9 +3,29 @@ import { useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import './SocialBar.css';
 
-// Repositorio de la web (para la estrella) y página de Facebook (opcional: sin la variable no se muestra).
+// Repositorio de la web (para la estrella).
 const GITHUB_URL = 'https://github.com/Loomart/LuisFigueira';
-const FACEBOOK_URL = import.meta.env.VITE_FACEBOOK_URL || '';
+
+// Redes sociales: cada una sale solo si el repo define su variable (Vite solo sustituye
+// `import.meta.env.VITE_X` escrito tal cual, por eso no se construyen los nombres).
+// `mark` es la insignia de color (letra o símbolo), no el logotipo oficial.
+const env = import.meta.env;
+const NETWORKS = [
+  { id: 'instagram', label: 'Instagram', mark: 'IG', color: '#e1306c', url: env.VITE_INSTAGRAM_URL },
+  { id: 'youtube', label: 'YouTube', mark: '▶', color: '#ff0000', url: env.VITE_YOUTUBE_URL },
+  { id: 'twitch', label: 'Twitch', mark: 'Tw', color: '#9146ff', url: env.VITE_TWITCH_URL },
+  { id: 'tiktok', label: 'TikTok', mark: '♪', color: '#25f4ee', url: env.VITE_TIKTOK_URL },
+  { id: 'facebook', label: 'Facebook', mark: 'f', color: '#1877f2', url: env.VITE_FACEBOOK_URL },
+  { id: 'x', label: 'X', mark: 'X', color: '#8a8f98', url: env.VITE_X_URL },
+  { id: 'threads', label: 'Threads', mark: '@', color: '#b0b0b0', url: env.VITE_THREADS_URL },
+  { id: 'bluesky', label: 'Bluesky', mark: '☁', color: '#1185fe', url: env.VITE_BLUESKY_URL },
+  { id: 'linkedin', label: 'LinkedIn', mark: 'in', color: '#0a66c2', url: env.VITE_LINKEDIN_URL },
+  { id: 'pinterest', label: 'Pinterest', mark: 'P', color: '#e60023', url: env.VITE_PINTEREST_URL },
+  { id: 'telegram', label: 'Telegram', mark: '✈', color: '#2aabee', url: env.VITE_TELEGRAM_URL },
+  { id: 'whatsapp', label: 'WhatsApp', mark: '✆', color: '#25d366', url: env.VITE_WHATSAPP_URL },
+  { id: 'discord', label: 'Discord', mark: 'D', color: '#5865f2', url: env.VITE_DISCORD_URL },
+  { id: 'mastodon', label: 'Mastodon', mark: 'M', color: '#6364ff', url: env.VITE_MASTODON_URL },
+].filter((n) => /^https?:\/\//i.test(n.url || ''));
 
 // Zonas donde no aparece: juegos (los niños no deben pulsar enlaces externos) y panel privado.
 const HIDDEN_ON = ['/games', '/panel-privado-8743'];
@@ -27,19 +47,12 @@ const GithubIcon = () => (
     />
   </svg>
 );
-const FacebookIcon = () => (
-  <svg viewBox="0 0 24 24" aria-hidden="true">
-    <path
-      fill="currentColor"
-      d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.95.4-1.7 1.8-1.7h1.6V3.8c-.3 0-1.3-.2-2.5-.2-2.6 0-4.3 1.6-4.3 4.4v2.5H7.3v3.3h2.8V22h3.4z"
-    />
-  </svg>
-);
 
 /**
  * Barra social escondida en el borde derecho: solo asoma una pestaña con una estrella y, de vez en
  * cuando, se mueve un poco para que se note. Al pulsar (o con el ratón / el teclado) se despliega
- * con enlaces para dar una estrella al repositorio de GitHub y, si hay variable, ir a Facebook.
+ * con un enlace para dar una estrella al repositorio de GitHub y los de las redes sociales cuyo
+ * enlace esté definido (Instagram, YouTube, Twitch, TikTok, Facebook…).
  * Solo son enlaces a otra pestaña: no carga scripts ni guarda nada.
  */
 export default function SocialBar() {
@@ -106,12 +119,19 @@ export default function SocialBar() {
           <span>{t('socialBar.star')}</span>
           <StarIcon />
         </a>
-        {FACEBOOK_URL && (
-          <a className="social-link social-facebook" href={FACEBOOK_URL} target="_blank" rel="noopener noreferrer">
-            <FacebookIcon />
-            <span>{t('socialBar.facebook')}</span>
+        {NETWORKS.map((n) => (
+          <a
+            key={n.id}
+            className="social-link social-network"
+            href={n.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{ '--brand': n.color }}
+          >
+            <b className="social-mark" aria-hidden="true">{n.mark}</b>
+            <span>{n.label}</span>
           </a>
-        )}
+        ))}
       </div>
     </aside>
   );
