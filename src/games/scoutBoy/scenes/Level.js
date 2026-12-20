@@ -8,6 +8,7 @@ import LifeRunners from '../lifeRunner';
 import { play as sfx } from '../sfx';
 import Enemies, { ENEMY_TYPES } from '../enemies';
 import Boss from '../boss';
+import { createTouchPad } from '../../shared/touchPad';
 
 // Movimiento portado de polarGangsters: velocidad constante al instante (sin rampa) y salto variable por recorte.
 const RUN = 210;
@@ -190,7 +191,7 @@ export default class Level extends Phaser.Scene {
     // Música de nivel (si ya suena, no se corta; al cambiar de pista hay fundido).
     this.registry.get('music').start('game');
     // Al reanudar desde el menú, descarta teclas y botones «pegados».
-    this.events.on('resume', () => { this.jumpKeys.clear(); this.touch && Object.keys(this.touch).forEach((k) => { this.touch[k] = false; }); });
+    this.events.on('resume', () => { this.jumpKeys.clear(); if (this.touchPad) this.touch = this.touchPad.reset(); });
 
     this.cursors = this.input.keyboard.createCursorKeys();
     this.keys = this.input.keyboard.addKeys('W,A,S,D,J,X,SHIFT');
@@ -233,83 +234,26 @@ export default class Level extends Phaser.Scene {
   }
 
   /**
-   * Controles táctiles (solo con puntero "grueso"), como un mando de consola: un **stick virtual** fijo a la izquierda
-   * (el pomo sigue al pulgar en cualquier dirección) y, a la derecha, ✊ atacar y ⤒ saltar.
-   * Stick → izquierda/derecha (andar), arriba (escaleras) y abajo (escaleras / deslizarse al moverse).
+   * Controles táctiles (solo con puntero "grueso"): el mando común de `games/shared/touchPad.js` (stick virtual a la
+   * izquierda y, a la derecha, ✊ atacar y ⤒ saltar). Stick → izquierda/derecha (andar), arriba (escaleras) y abajo
+   * (escaleras / deslizarse al moverse). El mismo mando lo usa Polar Gangsters: Aventura.
    */
   buildTouch() {
-    this.touch = { left: false, right: false, up: false, down: false, jump: false, attack: false };
-    this.touchBtns = null;
-    this.stick = null;
-    if (!window.matchMedia?.('(pointer: coarse)').matches) return;
-    const W = VIEW_W;
-    const H = VIEW_H;
-    const fixed = (o, d) => o.setScrollFactor(0).setDepth(d);
-    const sx = 108;
-    const sy = H - 96;
-    const base = 64;
-    fixed(this.add.circle(sx, sy, base, 0x000000, 0.28).setStrokeStyle(4, 0xffffff, 0.6), 200);
-    fixed(this.add.circle(sx, sy, base * 0.62).setStrokeStyle(2, 0xffffff, 0.28), 200);
-    // Marcas de la cruceta (solo orientativas).
-    [['▲', 0, -1], ['▼', 0, 1], ['◀', -1, 0], ['▶', 1, 0]].forEach(([g, dx, dy]) => {
-      fixed(this.add.text(sx + dx * base * 0.8, sy + dy * base * 0.8, g, { ...FONT, fontSize: '14px', color: '#fff' }).setOrigin(0.5).setAlpha(0.55), 201);
+    this.touchPad = createTouchPad(this, {
+      viewH: VIEW_H,
+      res: RES,
+      font: FONT,
+      buttons: [
+        // Icono = fotograma del propio scout (puñetazo / salto).
+        { x: VIEW_W - 160, y: VIEW_H - 50, r: 38, flag: 'attack', icon: 'attack-0003', onPress: () => this.attack() },
+        { x: VIEW_W - 66, y: VIEW_H - 64, r: 48, flag: 'jump', icon: 'jump', onPress: (time) => { this.jumpAt = time; } },
+      ],
     });
-    const knob = fixed(this.add.circle(sx, sy, 30, 0xffffff, 0.55).setStrokeStyle(3, 0xffffff, 0.95), 202);
-    this.stick = { x: sx, y: sy, r: base, travel: base * 0.8, zone: base * 1.7, pid: null, knob };
-    this.touchBtns = [
-      { x: W - 160, y: H - 50, r: 38, flag: 'attack', icon: 'attack-0003' },
-      { x: W - 66, y: H - 64, r: 48, flag: 'jump', icon: 'jump' },
-    ].map((bt) => {
-      // Icono = fotograma del propio scout (puñetazo / salto): no depende de la fuente de emojis del dispositivo.
-      const src = this.textures.get(bt.icon).getSourceImage();
-      return {
-        ...bt,
-        circle: fixed(this.add.circle(bt.x, bt.y, bt.r, 0xffffff, 0.25).setStrokeStyle(3, 0xffffff, 0.6), 200),
-        image: fixed(this.add.image(bt.x, bt.y + bt.r * 0.08, bt.icon).setScale((bt.r * 1.35) / src.height).setAlpha(0.95), 201),
-      };
-    });
+    this.touch = this.touchPad ? this.touchPad.reset() : { left: false, right: false, up: false, down: false, jump: false, attack: false };
   }
 
-  /**
-   * Lee los dedos: uno "agarra" el stick al tocar dentro de su zona y lo conserva hasta soltar (aunque se salga);
-   * los demás pulsan botones. Salto y ataque se generan por flanco.
-   */
   readTouch(time) {
-    if (!this.touchBtns) return;
-    const prev = this.touch;
-    const t = { left: false, right: false, up: false, down: false, jump: false, attack: false };
-    const st = this.stick;
-    const ptrs = this.input.manager.pointers;
-    let ptr = st.pid === null ? null : ptrs.find((q) => q.id === st.pid && q.isDown);
-    if (!ptr) {
-      st.pid = null;
-      ptr = ptrs.find((q) => q.isDown && Phaser.Math.Distance.Between(q.x / RES, q.y / RES, st.x, st.y) <= st.zone) || null;
-      if (ptr) st.pid = ptr.id;
-    }
-    let nx = 0;
-    let ny = 0;
-    if (ptr) {
-      const dx = ptr.x / RES - st.x;
-      const dy = ptr.y / RES - st.y;
-      const len = Math.hypot(dx, dy) || 1;
-      const k = Math.min(1, len / st.travel) / len; // vector acotado al radio de recorrido
-      nx = dx * k;
-      ny = dy * k;
-      t.left = nx < -0.35;
-      t.right = nx > 0.35;
-      t.up = ny < -0.5;
-      t.down = ny > 0.5;
-    }
-    st.knob.setPosition(st.x + nx * st.travel, st.y + ny * st.travel).setFillStyle(0xffffff, ptr ? 0.8 : 0.55);
-
-    ptrs.forEach((q) => {
-      if (!q.isDown || q.id === st.pid) return;
-      this.touchBtns.forEach((b) => { if (Phaser.Math.Distance.Between(q.x / RES, q.y / RES, b.x, b.y) <= b.r + 10) t[b.flag] = true; });
-    });
-    if (t.jump && !prev.jump) this.jumpAt = time;
-    if (t.attack && !prev.attack) this.attack();
-    this.touchBtns.forEach((b) => b.circle.setFillStyle(0xffffff, t[b.flag] ? 0.55 : 0.25));
-    this.touch = t;
+    if (this.touchPad) this.touch = this.touchPad.read(time);
   }
 
   /** Pieza de suelo según los vecinos: hierba arriba (con extremos redondeados junto a un hueco) o plataforma flotante con roca colgante. */

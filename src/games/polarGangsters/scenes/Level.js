@@ -3,6 +3,7 @@ import { LEVELS, TILE, ROWS, GROUND_ROW } from '../levels';
 import { buildBackground } from '../backgrounds';
 import { FONT, openSettingsButton } from './Menu';
 import { PenguinRig } from '../rig';
+import { createTouchPad } from '../../shared/touchPad';
 
 const RUN = 210;
 const COYOTE_MS = 110;
@@ -89,6 +90,8 @@ export default class Level extends Phaser.Scene {
     this.cannonGrp = this.physics.add.staticGroup(); // los cañones se pueden pisar y destruir
 
     this.buildMap();
+    // En táctil el stick tapa las primeras columnas: el pingüino empieza en la columna 5 (en escritorio, donde marca `P`).
+    if (window.matchMedia?.('(pointer: coarse)').matches && this.spawn.x < TILE * 5) this.spawn.x = TILE * 5 + TILE / 2;
     this.buildPlayer();
     this.buildHud();
     this.buildTouch();
@@ -129,10 +132,6 @@ export default class Level extends Phaser.Scene {
     const onBlur = () => this.jumpKeys.clear(); // evita teclas "pegadas" al cambiar de ventana
     this.game.events.on('blur', onBlur);
     this.events.once('shutdown', () => this.game.events.off('blur', onBlur)); // si no, se acumula uno por nivel
-    this.input.on('pointerdown', (p) => {
-      const b = this.touchBtns?.find((btn) => btn.flag === 'jump');
-      if (b && Math.hypot(p.x - b.x, p.y - b.y) < b.r * 1.35) this.jumpAt = this.time.now;
-    });
 
     if (this.bossLevel) this.sfx('bossIntro');
     this.title(this.bossLevel ? (LEVELS[this.d.level].final ? this.tx.boss : this.tx.boss1) : this.tx.level.replace('{{n}}', this.d.level + 1));
@@ -661,35 +660,24 @@ export default class Level extends Phaser.Scene {
     this.shownLives = lives;
   }
 
+  /**
+   * Controles táctiles (solo con puntero "grueso"): el mismo mando que Scout Boy (`games/shared/touchPad.js`):
+   * stick virtual abajo a la izquierda (izquierda/derecha para correr) y botón de salto abajo a la derecha con el
+   * pingüino elegido como icono. El salto se registra en el mismo `pointerdown` (ver GAME.md, «El salto se registra
+   * por evento»).
+   */
   buildTouch() {
-    // Controles táctiles solo en dispositivos con puntero "grueso" (móviles/tablets).
-    this.touchBtns = null;
-    if (!window.matchMedia?.('(pointer: coarse)').matches) return;
     const { width: W, height: H } = this.scale;
-    const y = H - 62;
-    this.touchBtns = [
-      { x: 70, y, r: 46, flag: 'left', label: '◀' },
-      { x: 180, y, r: 46, flag: 'right', label: '▶' },
-      { x: W - 80, y, r: 52, flag: 'jump', label: '▲' },
-    ].map((b) => ({
-      ...b,
-      circle: this.add.circle(b.x, b.y, b.r, 0xffffff, 0.25).setStrokeStyle(3, 0xffffff, 0.6).setScrollFactor(0).setDepth(200),
-      text: this.add.text(b.x, b.y, b.label, { ...FONT, fontSize: '36px', color: '#fff' }).setOrigin(0.5).setScrollFactor(0).setDepth(201),
-    }));
+    this.touchPad = createTouchPad(this, {
+      viewH: H,
+      font: FONT,
+      buttons: [{ x: W - 66, y: H - 64, r: 48, flag: 'jump', icon: this.d.hero, onPress: (time) => { this.jumpAt = time; } }],
+    });
+    if (this.touchPad) this.touch = this.touchPad.reset();
   }
 
-  /** Lee todos los dedos cada frame: deslizar de ◀ a ▶ cambia de botón y se puede saltar a la vez que se corre. */
-  pollTouch() {
-    if (!this.touchBtns) return;
-    const t = this.touch;
-    t.left = false; t.right = false; t.jump = false;
-    this.input.manager.pointers.forEach((p) => {
-      if (!p.isDown) return;
-      this.touchBtns.forEach((b) => {
-        if (Math.hypot(p.x - b.x, p.y - b.y) < b.r * 1.35) t[b.flag] = true;
-      });
-    });
-    this.touchBtns.forEach((b) => b.circle.setFillStyle(0xffffff, t[b.flag] ? 0.55 : 0.25));
+  pollTouch(time) {
+    if (this.touchPad) this.touch = this.touchPad.read(time);
   }
 
   /** Botón de casa: pausa la partida y abre el menú principal, que ofrece «Continuar» (ver Menu.js). */
@@ -704,7 +692,7 @@ export default class Level extends Phaser.Scene {
     g.fillStyle(0x0d3b56, 1).fillRect(x - 2 * k, y + 3 * k, 4 * k, 5.5 * k); // puerta
     btn.on('pointerup', () => this.goMenu());
     // Al volver con «Continuar» no deben quedar teclas ni botones táctiles «pegados».
-    const onResume = () => { this.jumpKeys.clear(); if (this.touch) Object.keys(this.touch).forEach((f) => { this.touch[f] = false; }); };
+    const onResume = () => { this.jumpKeys.clear(); if (this.touchPad) this.touch = this.touchPad.reset(); };
     this.events.on('resume', onResume);
     this.events.once('shutdown', () => this.events.off('resume', onResume));
   }
@@ -848,7 +836,7 @@ export default class Level extends Phaser.Scene {
 
   // ---------- bucle ----------
   update(time, delta) {
-    this.pollTouch();
+    this.pollTouch(time);
     if (this.bg) this.bg.layers.forEach(({ ts, f }) => { ts.tilePositionX = this.cameras.main.scrollX * f; });
     this.rig.update(delta, this.player); // también al terminar (cae y se tiñe de rojo)
     if (this.finished) return;
