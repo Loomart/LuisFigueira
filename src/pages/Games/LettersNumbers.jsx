@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
 import { useCanPersist } from '../../hooks/useCanPersist';
+import { useRankedScore } from '../../hooks/usePlayer';
 import GameSettingsGate from '../../components/GameSettingsGate';
 import { STORAGE_KEYS } from '../../config/constants';
 import { numberWord } from '../../lib/voice/text';
@@ -384,6 +385,7 @@ const LettersNumbers = ({ settings }) => {
   const letters = Array.isArray(raw) ? raw : [];
 
   useEffect(() => { setProgress(loadProgress(canPersist)); }, [canPersist]);
+  useRankedScore('lettersNumbers', LEVELS.filter((lv) => progress[lv.id]).length);
 
   const onSolved = useCallback((i) => {
     setProgress((prev) => {
