@@ -5,6 +5,12 @@ import Modal from '../../../components/Modal';
 
 const FOLDERS = ['inbox', 'raffle', 'archived'];
 
+// A stored email is user input: only a plain address becomes a mailto link, so `a@b.c?bcc=x`,
+// commas or line breaks can never add recipients or headers when the admin presses Reply.
+const SAFE_EMAIL = /^[^@\s,;?&<>"'()[\]\\]+@[^@\s,;?&<>"'()[\]\\]+\.[^@\s,;?&<>"'()[\]\\]+$/;
+const safeMailto = (email, query = '') =>
+  SAFE_EMAIL.test(email || '') ? `mailto:${email}${query}` : null;
+
 const MessagesPanel = ({ messages, loading, error, can, onDelete, inboxReady = true, onSetRead, onMoveTo }) => {
   const { t, i18n } = useTranslation();
   const [query, setQuery] = useState('');
@@ -46,7 +52,8 @@ const MessagesPanel = ({ messages, loading, error, can, onDelete, inboxReady = t
   const handleReply = (msg) => {
     const subject = t('admin.messages.replySubject');
     const body = t('admin.messages.replyBody', { name: msg.name });
-    window.location.href = `mailto:${msg.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    const href = safeMailto(msg.email, `?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`);
+    if (href) window.location.href = href;
   };
 
   const confirmDelete = async () => {
@@ -126,7 +133,7 @@ const MessagesPanel = ({ messages, loading, error, can, onDelete, inboxReady = t
               </span>
               <time className="message-date" dateTime={msg.created_at}>{formatDate(msg.created_at)}</time>
             </div>
-            <a className="message-email" href={`mailto:${msg.email}`}>{msg.email}</a>
+            <a className="message-email" href={safeMailto(msg.email) || undefined}>{msg.email}</a>
             <p className="message-body">{msg.message}</p>
 
             <div className="message-actions">
