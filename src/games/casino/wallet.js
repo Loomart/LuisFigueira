@@ -3,6 +3,8 @@
 //  - Siempre en memoria mientras la página siga abierta.
 //  - En localStorage (STORAGE_KEYS.CASINO) cuando el juego puede guardar (`useCanPersist`: cookies de
 //    preferencias o jugador con sesión iniciada; en ese caso viaja con la cuenta, ver lib/progressSync.js).
+//  - Si se acaban, un préstamo de LOAN_AMOUNT monedas, como mucho uno al día (fecha local), que queda como
+//    deuda (`debt`) y se puede devolver cuando se tengan monedas de sobra.
 //  - `seated`: monedas que están sobre una mesa (la pila de Texas Hold'em). Siguen siendo del jugador:
 //    si la partida se pierde (p. ej. sin poder guardar), al volver se devuelven al saldo.
 import { useEffect, useSyncExternalStore } from 'react';
@@ -10,10 +12,17 @@ import { STORAGE_KEYS } from '../../config/constants';
 import { useCanPersist } from '../../hooks/useCanPersist';
 
 export const START_COINS = 1000;
-/** Por debajo de esto (y sin monedas en la mesa) se puede recargar gratis hasta START_COINS. */
-export const REFILL_BELOW = 50;
+/** Préstamo: cuánto se presta y por debajo de cuántas monedas (sin monedas en la mesa) se puede pedir. */
+export const LOAN_AMOUNT = 1000;
+export const LOAN_BELOW = 50;
+/** Para devolver el préstamo hay que quedarse con al menos esto después. */
+export const REPAY_KEEP = 100;
 
-const fresh = () => ({ coins: START_COINS, best: START_COINS, refills: 0, muted: false, seated: {} });
+/** Fecha local del día (AAAA-MM-DD): solo un préstamo por día. */
+export const today = (d = new Date()) =>
+  `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+
+const fresh = () => ({ coins: START_COINS, best: START_COINS, loans: 0, debt: 0, lastLoan: '', muted: false, seated: {} });
 
 const clean = (raw) => {
   if (!raw || typeof raw !== 'object') return null;
@@ -23,7 +32,10 @@ const clean = (raw) => {
     for (const [k, v] of Object.entries(raw.seated)) if (n(v) > 0) seated[k] = n(v);
   }
   const coins = n(raw.coins, START_COINS);
-  return { coins, best: Math.max(n(raw.best), coins), refills: n(raw.refills), muted: raw.muted === true, seated };
+  const lastLoan = typeof raw.lastLoan === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(raw.lastLoan) ? raw.lastLoan : '';
+  return {
+    coins, best: Math.max(n(raw.best), coins), loans: n(raw.loans ?? raw.refills), debt: n(raw.debt), lastLoan, muted: raw.muted === true, seated,
+  };
 };
 
 const readStored = () => {
@@ -67,12 +79,25 @@ export const earn = (amount) => {
 };
 
 export const seatedTotal = (s = get()) => Object.values(s.seated).reduce((a, b) => a + b, 0);
-export const canRefill = (s = get()) => s.coins < REFILL_BELOW && seatedTotal(s) === 0;
+/** ¿Hace falta un préstamo? 'available' si se puede pedir hoy, 'tomorrow' si ya se pidió hoy, null si no hace falta. */
+export const loanStatus = (s = get()) => {
+  if (s.coins >= LOAN_BELOW || seatedTotal(s) > 0) return null;
+  return s.lastLoan === today() ? 'tomorrow' : 'available';
+};
 
-export const refill = () => {
+export const takeLoan = () => {
   const s = get();
-  if (!canRefill(s)) return false;
-  set({ ...s, coins: START_COINS, refills: s.refills + 1 });
+  if (loanStatus(s) !== 'available') return false;
+  set({ ...s, coins: s.coins + LOAN_AMOUNT, debt: s.debt + LOAN_AMOUNT, loans: s.loans + 1, lastLoan: today() });
+  return true;
+};
+
+export const canRepay = (s = get()) => s.debt > 0 && s.coins >= s.debt + REPAY_KEEP;
+
+export const repayLoan = () => {
+  const s = get();
+  if (!canRepay(s)) return false;
+  set({ ...s, coins: s.coins - s.debt, debt: 0 });
   return true;
 };
 
