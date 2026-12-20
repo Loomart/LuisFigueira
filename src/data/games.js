@@ -18,6 +18,7 @@ export const gameCategories = [
   { id: 'discover', emoji: '🔎', color: '#0891b2' },
   { id: 'adventure', emoji: '🗺️', color: '#ea580c' },
   { id: 'arcade', emoji: '🕹️', color: '#db2777' },
+  { id: 'casino', emoji: '🎰', color: '#b8860b' },
 ];
 
 /**
@@ -307,5 +308,55 @@ export const games = [
     audience: ['kid', 'adult'],
     cover: { colors: ['#d9f99d', '#f59e0b'], main: '🪰', extras: ['🐞', '⏱️', '⭐'] },
     component: lazy(() => import('../pages/Games/TapTheFly')),
+  },
+
+  // Casino: monedas ficticias en un monedero común (src/games/casino/), nunca dinero real
+  {
+    id: 'roulette',
+    emoji: '🎡',
+    category: 'casino',
+    audience: ['adult'],
+    cover: { colors: ['#166534', '#052e16'], main: '🎡', extras: ['🔴', '⚫', '🪙'] },
+    component: lazy(() => import('../pages/Games/casino/Roulette')),
+  },
+  {
+    id: 'blackjack',
+    emoji: '🃏',
+    category: 'casino',
+    audience: ['adult'],
+    cover: { colors: ['#15803d', '#14532d'], main: '🃏', extras: ['♠️', '♥️', '🪙'] },
+    component: lazy(() => import('../pages/Games/casino/Blackjack')),
+  },
+  {
+    id: 'holdem',
+    emoji: '♠️',
+    category: 'casino',
+    audience: ['adult'],
+    cover: { colors: ['#1e3a8a', '#0f172a'], main: '♠️', extras: ['🦊', '🦉', '🪙'] },
+    component: lazy(() => import('../pages/Games/casino/Holdem')),
+  },
+  {
+    id: 'slotFruits',
+    emoji: '🍒',
+    category: 'casino',
+    audience: ['adult'],
+    cover: { colors: ['#f97316', '#7c2d12'], main: '🍒', extras: ['7️⃣', '🔔', '🍋'] },
+    component: lazy(() => import('../pages/Games/casino/Slots').then((m) => ({ default: m.SlotFruits }))),
+  },
+  {
+    id: 'slotPirate',
+    emoji: '🏴‍☠️',
+    category: 'casino',
+    audience: ['adult'],
+    cover: { colors: ['#0ea5e9', '#082f49'], main: '🏴‍☠️', extras: ['👑', '🗺️', '🦜'] },
+    component: lazy(() => import('../pages/Games/casino/Slots').then((m) => ({ default: m.SlotPirate }))),
+  },
+  {
+    id: 'slotCosmic',
+    emoji: '🚀',
+    category: 'casino',
+    audience: ['adult'],
+    cover: { colors: ['#7c3aed', '#1e1b4b'], main: '🚀', extras: ['🪐', '👽', '🌟'] },
+    component: lazy(() => import('../pages/Games/casino/Slots').then((m) => ({ default: m.SlotCosmic }))),
   },
 ];

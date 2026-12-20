@@ -14,6 +14,7 @@
     "verify:maze": "node scripts/maze/verify.mjs",
     "verify:twin-animals": "node scripts/twinAnimals/verify.mjs",
     "verify:quiz-rocket": "node scripts/quizRocket/verify.mjs",
+    "verify:casino": "node scripts/casino/verify.mjs",
     "voice:inventory": "node scripts/voice/inventory.mjs",
     "voice:check": "node scripts/voice/inventory.mjs --check",
     "voice:missing": "node scripts/voice/missing.mjs"

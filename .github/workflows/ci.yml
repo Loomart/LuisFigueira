@@ -54,5 +54,8 @@ jobs:
       - name: Quiz Rocket questions and rules
         run: npm run verify:quiz-rocket
 
+      - name: Casino rules and slot payouts
+        run: npm run verify:casino
+
       - name: Voice phrase list is up to date
         run: npm run voice:check

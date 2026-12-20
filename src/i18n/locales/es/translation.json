@@ -325,6 +325,10 @@
       "arcade": {
         "title": "Juego rápido",
         "description": "Partidas cortas para jugar solo o con un amigo."
+      },
+      "casino": {
+        "title": "Casino",
+        "description": "Ruleta, cartas y tragaperras con monedas de mentira: nunca dinero real."
       }
     },
     "count_one": "{{count}} juego",
@@ -490,6 +494,30 @@
       "senseCheck": {
         "title": "Superpoderes de los sentidos",
         "description": "Ojos de águila, colores escondidos y orejas de conejo: juegos que dan pistas sobre la vista, los colores y el oído."
+      },
+      "roulette": {
+        "title": "Ruleta",
+        "description": "Ruleta europea: apuesta a números, colores, docenas o columnas y lanza la bola."
+      },
+      "blackjack": {
+        "title": "Blackjack",
+        "description": "Acércate a 21 sin pasarte y gana a la banca. Con consejo de la estrategia básica."
+      },
+      "holdem": {
+        "title": "Texas Hold'em",
+        "description": "Póquer sin límite contra 1 a 5 rivales del ordenador: farolea, sube o retírate."
+      },
+      "slotFruits": {
+        "title": "Frutas de la suerte",
+        "description": "Tragaperras clásica de 3 rodillos y 5 líneas: cerezas, campanas y sietes."
+      },
+      "slotPirate": {
+        "title": "Tesoro pirata",
+        "description": "Tragaperras de 5 rodillos y 10 líneas con comodín y mapas de tiradas gratis."
+      },
+      "slotCosmic": {
+        "title": "Viaje cósmico",
+        "description": "Tragaperras de 243 maneras de ganar, estrellas comodín y tiradas gratis ×3."
       }
     },
     "ticTacToe": {
@@ -3301,6 +3329,191 @@
         "allGood": "¡Todo ha ido bien en estos juegos!",
         "always": "Esto no sustituye a una consulta: si notáis algo raro en el día a día, hablad con un médico aunque aquí haya ido bien."
       }
+    },
+    "casino": {
+      "coins": "monedas",
+      "inPlay": "{{count}} en juego",
+      "onTable": "{{count}} en la mesa",
+      "bestHint": "Tu récord de monedas",
+      "refill": "Recargar {{count}} monedas gratis",
+      "mute": "Silenciar sonidos",
+      "unmute": "Activar sonidos",
+      "seatedBack": "Te devolvemos {{count}} monedas que se quedaron en la mesa.",
+      "notEnough": "No tienes monedas suficientes.",
+      "win": "¡Ganas {{count}} monedas!",
+      "lose": "Pierdes {{count}} monedas.",
+      "bet": "Apuesta",
+      "chip": "Valor de la ficha",
+      "rules": "Reglas",
+      "fake": "Monedas ficticias para jugar: aquí no se apuesta dinero real ni se pueden comprar monedas. Si se acaban, se recargan gratis.",
+      "cardHidden": "Carta boca abajo",
+      "cardName": "{{rank}} de {{suit}}",
+      "ranks": {
+        "2": "dos",
+        "3": "tres",
+        "4": "cuatro",
+        "5": "cinco",
+        "6": "seis",
+        "7": "siete",
+        "8": "ocho",
+        "9": "nueve",
+        "T": "diez",
+        "J": "jota",
+        "Q": "reina",
+        "K": "rey",
+        "A": "as"
+      },
+      "suits": {
+        "s": "picas",
+        "h": "corazones",
+        "d": "diamantes",
+        "c": "tréboles"
+      },
+      "roulette": {
+        "even": "Par",
+        "odd": "Impar",
+        "dozenShort": "{{n}}.ª 12",
+        "betNames": {
+          "n": "Pleno al {{n}}",
+          "red": "Rojo",
+          "black": "Negro",
+          "even": "Par",
+          "odd": "Impar",
+          "low": "Falta (1-18)",
+          "high": "Pasa (19-36)",
+          "dozen": "{{n}}.ª docena",
+          "column": "Columna {{n}}"
+        },
+        "pays": "paga {{count}} a 1",
+        "noMoreBets": "No va más…",
+        "lost": "Pierdes {{count}} monedas.",
+        "help": "Elige ficha, toca las casillas donde quieras apostar y pulsa Girar.",
+        "history": "Últimos números",
+        "clear": "Quitar",
+        "repeat": "Repetir apuesta",
+        "spin": "Girar"
+      },
+      "blackjack": {
+        "dealer": "Banca",
+        "tableRule": "Blackjack paga 3 a 2 · La banca se planta en 17",
+        "placeBet": "Haz tu apuesta y pulsa Repartir.",
+        "results": {
+          "blackjack": "¡Blackjack!",
+          "win": "Ganas",
+          "lose": "Pierdes",
+          "push": "Empate",
+          "bust": "Te pasas"
+        },
+        "hit": "Pedir",
+        "stand": "Plantarse",
+        "double": "Doblar",
+        "split": "Separar",
+        "hint": "Consejo",
+        "hintSays": "La estrategia básica dice: {{move}}.",
+        "deal": "Repartir",
+        "rules": "Gana quien se acerque más a 21 sin pasarse. Las figuras valen 10 y el as 1 u 11. La banca pide hasta tener 17 o más. Puedes doblar la apuesta con tus dos primeras cartas (recibes una sola carta más) y separar dos cartas del mismo valor en dos manos (hasta 4). Se juega con 6 barajas.",
+        "keys": "Teclado: H o P pedir, Espacio plantarse, D doblar, S separar."
+      },
+      "holdem": {
+        "you": "Tú",
+        "setupTitle": "Siéntate a la mesa",
+        "setupText": "Póquer Texas Hold'em sin límite. Ciegas de {{small}} y {{big}} monedas. Llevas a la mesa las monedas que elijas y te las llevas al levantarte.",
+        "opponents": "Rivales",
+        "buyIn": "Monedas para la mesa",
+        "sit": "Sentarse",
+        "rules": "Cada jugador recibe 2 cartas tapadas y en el centro salen 5 comunitarias (3 en el flop, 1 en el turn y 1 en el river). Hay una ronda de apuestas antes y después de cada reparto. Gana el bote la mejor jugada de 5 cartas, o quien siga en la mano cuando los demás se retiran.",
+        "ranking": "Jugadas de mejor a peor: escalera de color, póquer, full, color, escalera, trío, doble pareja, pareja y carta alta.",
+        "pot": "Bote",
+        "dealerButton": "Botón del repartidor",
+        "allIn": "Con todo",
+        "hands": {
+          "high": "Carta alta",
+          "pair": "Pareja",
+          "twoPair": "Doble pareja",
+          "trips": "Trío",
+          "straight": "Escalera",
+          "flush": "Color",
+          "fullHouse": "Full",
+          "quads": "Póquer",
+          "straightFlush": "Escalera de color"
+        },
+        "bots": {
+          "owl": "Búho",
+          "fox": "Zorro",
+          "bear": "Oso",
+          "cat": "Gato",
+          "shark": "Tiburón",
+          "robot": "Robot",
+          "octopus": "Pulpo",
+          "lion": "León"
+        },
+        "log": {
+          "joins": "{{name}} se sienta a la mesa",
+          "smallBlind": "{{name}} pone la ciega pequeña ({{count}})",
+          "bigBlind": "{{name}} pone la ciega grande ({{count}})",
+          "fold": "{{name}} se retira",
+          "check": "{{name}} pasa",
+          "call": "{{name}} iguala {{count}}",
+          "bet": "{{name}} apuesta {{count}}",
+          "raise": "{{name}} sube a {{count}}",
+          "allIn": "{{name}} va con todo ({{count}})"
+        },
+        "potWon": "{{names}} gana {{count}} con {{hand}}",
+        "everyoneFolded": "los demás retirados",
+        "fold": "Retirarse",
+        "check": "Pasar",
+        "call": "Igualar {{count}}",
+        "betTo": "Apostar {{count}}",
+        "raiseTo": "Subir a {{count}}",
+        "raiseAmount": "Cantidad de la subida",
+        "halfPot": "½ bote",
+        "thinking": "{{name}} está pensando…",
+        "nextHand": "Siguiente mano",
+        "rebuy": "Volver a comprar {{count}}",
+        "leave": "Levantarse con {{count}}",
+        "logYou": {
+          "joins": "Te sientas a la mesa",
+          "smallBlind": "Pones la ciega pequeña ({{count}})",
+          "bigBlind": "Pones la ciega grande ({{count}})",
+          "fold": "Te retiras",
+          "check": "Pasas",
+          "call": "Igualas {{count}}",
+          "bet": "Apuestas {{count}}",
+          "raise": "Subes a {{count}}",
+          "allIn": "Vas con todo ({{count}})"
+        },
+        "potWonYou": "¡Ganas {{count}} con {{hand}}!",
+        "potSplit": "{{names}} se reparten {{count}} con {{hand}}"
+      },
+      "slots": {
+        "paytable": "Tabla de premios",
+        "machines": {
+          "slotFruits": {
+            "paytable": "Premios por línea, de izquierda a derecha, multiplicados por las monedas de cada línea. Dos cerezas al principio de una línea ya pagan."
+          },
+          "slotPirate": {
+            "paytable": "Premios por línea, de izquierda a derecha desde el primer rodillo, multiplicados por las monedas de cada línea."
+          },
+          "slotCosmic": {
+            "paytable": "Premios por cada manera de ganar: el símbolo cuenta en cualquier fila de rodillos seguidos desde la izquierda. Se multiplican por las monedas de cada unidad."
+          }
+        },
+        "wild": "Comodín: sustituye a cualquier símbolo menos al bono.",
+        "scatter": "Bono: paga en cualquier sitio ({{pays}} con la apuesta mínima). 3 o más dan {{spins}} tiradas gratis o más con premios ×{{multiplier}}.",
+        "linesNote": "{{count}} líneas: la apuesta total es {{units}} × monedas por línea.",
+        "waysNote": "243 maneras de ganar: la apuesta total es {{units}} × monedas por unidad.",
+        "less": "Apostar menos",
+        "more": "Apostar más",
+        "totalBet": "Apuesta total",
+        "spin": "Girar",
+        "free": "Gratis",
+        "auto": "Auto ×{{count}}",
+        "stopAuto": "Parar ({{count}})",
+        "freeLeft": "Tiradas gratis: {{count}} (×{{multiplier}})",
+        "freeWon": "¡{{count}} tiradas gratis!",
+        "freeTotal": "Total de las tiradas gratis: {{count}}",
+        "noWin": "Sin premio"
+      }
     }
   },
   "projects": {
@@ -4208,7 +4421,7 @@
       {
         "title": "Cuánto tiempo guardamos los datos",
         "paragraphs": [
-          "Los datos de la cuenta, los apodos, las puntuaciones y el progreso de los juegos (niveles superados y récords) se guardan hasta que se borra la cuenta. Los mensajes de contacto se guardan solo el tiempo necesario para responderlos."
+          "Los datos de la cuenta, los apodos, las puntuaciones y el progreso de los juegos (niveles superados, récords y monedas ficticias del casino) se guardan hasta que se borra la cuenta. Los mensajes de contacto se guardan solo el tiempo necesario para responderlos."
         ]
       },
       {

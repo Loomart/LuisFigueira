@@ -24,6 +24,7 @@ const SYNCED = [
   { key: STORAGE_KEYS.LETTERS_NUMBERS },
   { key: STORAGE_KEYS.TIMES_TABLES },
   { key: STORAGE_KEYS.TAP_THE_FLY_PREFS },
+  { key: STORAGE_KEYS.CASINO },
 ];
 
 const POLL_MS = 4000;

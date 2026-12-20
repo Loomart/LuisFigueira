@@ -325,6 +325,10 @@
       "arcade": {
         "title": "Quick play",
         "description": "Short games to play alone or with a friend."
+      },
+      "casino": {
+        "title": "Casino",
+        "description": "Roulette, cards and slots with pretend coins: never real money."
       }
     },
     "count_one": "{{count}} game",
@@ -490,6 +494,30 @@
       "senseCheck": {
         "title": "Super senses",
         "description": "Eagle eyes, hidden colours and bunny ears: games that give clues about sight, colours and hearing."
+      },
+      "roulette": {
+        "title": "Roulette",
+        "description": "European roulette: bet on numbers, colours, dozens or columns and spin the ball."
+      },
+      "blackjack": {
+        "title": "Blackjack",
+        "description": "Get closer to 21 than the dealer without going bust. With basic-strategy hints."
+      },
+      "holdem": {
+        "title": "Texas Hold'em",
+        "description": "No-limit poker against 1 to 5 computer opponents: bluff, raise or fold."
+      },
+      "slotFruits": {
+        "title": "Lucky Fruits",
+        "description": "Classic 3-reel, 5-line slot: cherries, bells and sevens."
+      },
+      "slotPirate": {
+        "title": "Pirate Treasure",
+        "description": "5-reel, 10-line slot with wilds and treasure maps for free spins."
+      },
+      "slotCosmic": {
+        "title": "Cosmic Voyage",
+        "description": "243 ways to win, wild stars and free spins at ×3."
       }
     },
     "ticTacToe": {
@@ -3280,6 +3308,191 @@
         "allGood": "Everything went well in these games!",
         "always": "This does not replace a check-up: if you notice anything odd in everyday life, talk to a doctor even if everything went well here."
       }
+    },
+    "casino": {
+      "coins": "coins",
+      "inPlay": "{{count}} in play",
+      "onTable": "{{count}} on the table",
+      "bestHint": "Your coin record",
+      "refill": "Refill {{count}} free coins",
+      "mute": "Mute sounds",
+      "unmute": "Turn sounds on",
+      "seatedBack": "We gave you back {{count}} coins that were left on the table.",
+      "notEnough": "You don't have enough coins.",
+      "win": "You win {{count}} coins!",
+      "lose": "You lose {{count}} coins.",
+      "bet": "Bet",
+      "chip": "Chip value",
+      "rules": "Rules",
+      "fake": "Pretend coins just for fun: no real money is bet here and coins can't be bought. If you run out, you get more for free.",
+      "cardHidden": "Face-down card",
+      "cardName": "{{rank}} of {{suit}}",
+      "ranks": {
+        "2": "two",
+        "3": "three",
+        "4": "four",
+        "5": "five",
+        "6": "six",
+        "7": "seven",
+        "8": "eight",
+        "9": "nine",
+        "T": "ten",
+        "J": "jack",
+        "Q": "queen",
+        "K": "king",
+        "A": "ace"
+      },
+      "suits": {
+        "s": "spades",
+        "h": "hearts",
+        "d": "diamonds",
+        "c": "clubs"
+      },
+      "roulette": {
+        "even": "Even",
+        "odd": "Odd",
+        "dozenShort": "Dozen {{n}}",
+        "betNames": {
+          "n": "Straight on {{n}}",
+          "red": "Red",
+          "black": "Black",
+          "even": "Even",
+          "odd": "Odd",
+          "low": "Low (1-18)",
+          "high": "High (19-36)",
+          "dozen": "Dozen {{n}}",
+          "column": "Column {{n}}"
+        },
+        "pays": "pays {{count}} to 1",
+        "noMoreBets": "No more bets…",
+        "lost": "You lose {{count}} coins.",
+        "help": "Pick a chip, tap where you want to bet and press Spin.",
+        "history": "Last numbers",
+        "clear": "Clear",
+        "repeat": "Repeat bet",
+        "spin": "Spin"
+      },
+      "blackjack": {
+        "dealer": "Dealer",
+        "tableRule": "Blackjack pays 3 to 2 · Dealer stands on 17",
+        "placeBet": "Place your bet and press Deal.",
+        "results": {
+          "blackjack": "Blackjack!",
+          "win": "Win",
+          "lose": "Lose",
+          "push": "Push",
+          "bust": "Bust"
+        },
+        "hit": "Hit",
+        "stand": "Stand",
+        "double": "Double",
+        "split": "Split",
+        "hint": "Hint",
+        "hintSays": "Basic strategy says: {{move}}.",
+        "deal": "Deal",
+        "rules": "Whoever gets closest to 21 without going over wins. Face cards are worth 10 and an ace 1 or 11. The dealer draws until reaching 17 or more. You can double your bet on your first two cards (you get exactly one more card) and split two cards of the same value into two hands (up to 4). Played with 6 decks.",
+        "keys": "Keyboard: H hit, Space stand, D double, S split."
+      },
+      "holdem": {
+        "you": "You",
+        "setupTitle": "Take a seat",
+        "setupText": "No-limit Texas Hold'em poker. Blinds of {{small}} and {{big}} coins. You bring the coins you choose to the table and take them back when you leave.",
+        "opponents": "Opponents",
+        "buyIn": "Coins for the table",
+        "sit": "Sit down",
+        "rules": "Each player gets 2 face-down cards and 5 shared cards come out in the middle (3 on the flop, 1 on the turn and 1 on the river). There is a betting round before and after each deal. The best 5-card hand wins the pot, or whoever is still in when everyone else folds.",
+        "ranking": "Hands from best to worst: straight flush, four of a kind, full house, flush, straight, three of a kind, two pair, pair and high card.",
+        "pot": "Pot",
+        "dealerButton": "Dealer button",
+        "allIn": "All in",
+        "hands": {
+          "high": "High card",
+          "pair": "Pair",
+          "twoPair": "Two pair",
+          "trips": "Three of a kind",
+          "straight": "Straight",
+          "flush": "Flush",
+          "fullHouse": "Full house",
+          "quads": "Four of a kind",
+          "straightFlush": "Straight flush"
+        },
+        "bots": {
+          "owl": "Owl",
+          "fox": "Fox",
+          "bear": "Bear",
+          "cat": "Cat",
+          "shark": "Shark",
+          "robot": "Robot",
+          "octopus": "Octopus",
+          "lion": "Lion"
+        },
+        "log": {
+          "joins": "{{name}} sits down",
+          "smallBlind": "{{name}} posts the small blind ({{count}})",
+          "bigBlind": "{{name}} posts the big blind ({{count}})",
+          "fold": "{{name}} folds",
+          "check": "{{name}} checks",
+          "call": "{{name}} calls {{count}}",
+          "bet": "{{name}} bets {{count}}",
+          "raise": "{{name}} raises to {{count}}",
+          "allIn": "{{name}} goes all in ({{count}})"
+        },
+        "potWon": "{{names}} wins {{count}} with {{hand}}",
+        "everyoneFolded": "everyone else folded",
+        "fold": "Fold",
+        "check": "Check",
+        "call": "Call {{count}}",
+        "betTo": "Bet {{count}}",
+        "raiseTo": "Raise to {{count}}",
+        "raiseAmount": "Raise amount",
+        "halfPot": "½ pot",
+        "thinking": "{{name}} is thinking…",
+        "nextHand": "Next hand",
+        "rebuy": "Buy in again for {{count}}",
+        "leave": "Leave with {{count}}",
+        "logYou": {
+          "joins": "You sit down",
+          "smallBlind": "You post the small blind ({{count}})",
+          "bigBlind": "You post the big blind ({{count}})",
+          "fold": "You fold",
+          "check": "You check",
+          "call": "You call {{count}}",
+          "bet": "You bet {{count}}",
+          "raise": "You raise to {{count}}",
+          "allIn": "You go all in ({{count}})"
+        },
+        "potWonYou": "You win {{count}} with {{hand}}!",
+        "potSplit": "{{names}} split {{count}} with {{hand}}"
+      },
+      "slots": {
+        "paytable": "Paytable",
+        "machines": {
+          "slotFruits": {
+            "paytable": "Line wins from left to right, multiplied by the coins on each line. Two cherries at the start of a line already pay."
+          },
+          "slotPirate": {
+            "paytable": "Line wins from left to right starting on the first reel, multiplied by the coins on each line."
+          },
+          "slotCosmic": {
+            "paytable": "Wins for every way: a symbol counts in any row of adjacent reels starting from the left. Multiplied by the coins per unit."
+          }
+        },
+        "wild": "Wild: replaces any symbol except the bonus.",
+        "scatter": "Bonus: pays anywhere ({{pays}} at the minimum bet). 3 or more give {{spins}} or more free spins with ×{{multiplier}} wins.",
+        "linesNote": "{{count}} lines: the total bet is {{units}} × coins per line.",
+        "waysNote": "243 ways to win: the total bet is {{units}} × coins per unit.",
+        "less": "Bet less",
+        "more": "Bet more",
+        "totalBet": "Total bet",
+        "spin": "Spin",
+        "free": "Free",
+        "auto": "Auto ×{{count}}",
+        "stopAuto": "Stop ({{count}})",
+        "freeLeft": "Free spins: {{count}} (×{{multiplier}})",
+        "freeWon": "{{count}} free spins!",
+        "freeTotal": "Free spins total: {{count}}",
+        "noWin": "No win"
+      }
     }
   },
   "projects": {
@@ -4187,7 +4400,7 @@
       {
         "title": "How long we keep data",
         "paragraphs": [
-          "Account data, nicknames, scores and game progress (levels solved and records) are kept until the account is deleted. Contact messages are kept only as long as needed to answer them."
+          "Account data, nicknames, scores and game progress (levels solved, records and pretend casino coins) are kept until the account is deleted. Contact messages are kept only as long as needed to answer them."
         ]
       },
       {
