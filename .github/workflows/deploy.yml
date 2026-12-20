@@ -48,6 +48,19 @@ jobs:
           # Enlace de donación (Ko-fi, etc.). Vacío: el botón de la hucha no se muestra.
           VITE_DONATE_URL: ${{ vars.VITE_DONATE_URL }}
           VITE_FACEBOOK_URL: ${{ vars.VITE_FACEBOOK_URL }}
+          VITE_INSTAGRAM_URL: ${{ vars.VITE_INSTAGRAM_URL }}
+          VITE_YOUTUBE_URL: ${{ vars.VITE_YOUTUBE_URL }}
+          VITE_TWITCH_URL: ${{ vars.VITE_TWITCH_URL }}
+          VITE_TIKTOK_URL: ${{ vars.VITE_TIKTOK_URL }}
+          VITE_X_URL: ${{ vars.VITE_X_URL }}
+          VITE_THREADS_URL: ${{ vars.VITE_THREADS_URL }}
+          VITE_BLUESKY_URL: ${{ vars.VITE_BLUESKY_URL }}
+          VITE_LINKEDIN_URL: ${{ vars.VITE_LINKEDIN_URL }}
+          VITE_PINTEREST_URL: ${{ vars.VITE_PINTEREST_URL }}
+          VITE_TELEGRAM_URL: ${{ vars.VITE_TELEGRAM_URL }}
+          VITE_WHATSAPP_URL: ${{ vars.VITE_WHATSAPP_URL }}
+          VITE_DISCORD_URL: ${{ vars.VITE_DISCORD_URL }}
+          VITE_MASTODON_URL: ${{ vars.VITE_MASTODON_URL }}
         run: npm run build
 
       - name: Upload Pages artifact

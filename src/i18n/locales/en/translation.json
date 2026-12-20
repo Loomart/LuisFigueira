@@ -4529,8 +4529,7 @@
     "title": "Social links",
     "open": "Open the social bar",
     "close": "Close the social bar",
-    "star": "Star it on GitHub",
-    "facebook": "Like it on Facebook"
+    "star": "Star it on GitHub"
   },
   "donate": {
     "button": "Piggy bank: support the site with a donation",
