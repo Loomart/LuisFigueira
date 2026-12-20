@@ -46,5 +46,18 @@ export const useUsers = (enabled) => {
     }
   }, []);
 
-  return { users, loading, error, reload: load, updateRole };
+  /** Deletes the account through the admin-only RPC (see supabase/admin_delete_user.sql). */
+  const removeUser = useCallback(async (userId) => {
+    try {
+      const { error: err } = await supabase.rpc('admin_delete_user', { p_user: userId });
+      if (err) throw err;
+      setUsers((prev) => prev.filter((u) => u.id !== userId));
+      return true;
+    } catch (err) {
+      logger.error('Error deleting user:', err);
+      return false;
+    }
+  }, []);
+
+  return { users, loading, error, reload: load, updateRole, removeUser };
 };

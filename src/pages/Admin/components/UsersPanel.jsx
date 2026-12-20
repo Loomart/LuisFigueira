@@ -1,7 +1,7 @@
 import { useTranslation } from 'react-i18next';
 import { ROLES } from '../../../config/rbac';
 
-const UsersPanel = ({ users, loading, error, currentUserId, onChangeRole }) => {
+const UsersPanel = ({ users, loading, error, currentUserId, onChangeRole, onDelete }) => {
   const { t, i18n } = useTranslation();
 
   return (
@@ -25,6 +25,7 @@ const UsersPanel = ({ users, loading, error, currentUserId, onChangeRole }) => {
                 <th>{t('admin.users.email')}</th>
                 <th>{t('admin.users.created')}</th>
                 <th>{t('admin.users.role')}</th>
+                <th aria-label={t('admin.users.delete')} />
               </tr>
             </thead>
             <tbody>
@@ -51,6 +52,20 @@ const UsersPanel = ({ users, loading, error, currentUserId, onChangeRole }) => {
                           <option key={r} value={r}>{t(`admin.roles.${r}`)}</option>
                         ))}
                       </select>
+                    </td>
+                    <td>
+                      <button
+                        type="button"
+                        className="btn btn-secondary"
+                        disabled={isSelf || u.role === 'admin'}
+                        title={u.role === 'admin' ? t('admin.users.deleteAdminHint') : undefined}
+                        onClick={() => {
+                          if (window.confirm(t('admin.users.deleteConfirm', { email: u.email }))) onDelete(u.id);
+                        }}
+                        aria-label={`${t('admin.users.delete')} · ${u.email}`}
+                      >
+                        🗑️ {t('admin.users.delete')}
+                      </button>
                     </td>
                   </tr>
                 );

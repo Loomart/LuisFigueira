@@ -3777,7 +3777,12 @@
       "updateError": "No se pudo actualizar el rol.",
       "updated": "Rol actualizado.",
       "you": "tú",
-      "empty": "No se encontraron usuarios."
+      "empty": "No se encontraron usuarios.",
+      "delete": "Borrar",
+      "deleted": "Usuario borrado.",
+      "deleteError": "No se pudo borrar el usuario.",
+      "deleteConfirm": "¿Borrar la cuenta de {{email}} y todos sus datos (progreso, puntuaciones, mascota)? No se puede deshacer.",
+      "deleteAdminHint": "Quita antes el rol de administrador para poder borrarla."
     },
     "gameSettings": {
       "title": "Parámetros de los juegos",

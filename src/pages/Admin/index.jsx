@@ -73,6 +73,13 @@ const Admin = () => {
       : { type: 'error', message: t('admin.users.updateError') });
   };
 
+  const handleDeleteUser = async (id) => {
+    const ok = await usersData.removeUser(id);
+    setNotice(ok
+      ? { type: 'success', message: t('admin.users.deleted') }
+      : { type: 'error', message: t('admin.users.deleteError') });
+  };
+
   const handleSaveGameSettings = async (gameId, values) => {
     const ok = await gameSettings.save(gameId, values);
     setNotice(ok
@@ -163,6 +170,7 @@ const Admin = () => {
                 error={usersData.error}
                 currentUserId={user.id}
                 onChangeRole={handleChangeRole}
+                onDelete={handleDeleteUser}
               />
             )}
             {active === 'games' && (

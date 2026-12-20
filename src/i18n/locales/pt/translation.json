@@ -3773,7 +3773,12 @@
       "updateError": "Não foi possível atualizar o perfil.",
       "updated": "Perfil atualizado.",
       "you": "você",
-      "empty": "Nenhum utilizador encontrado."
+      "empty": "Nenhum utilizador encontrado.",
+      "delete": "Apagar",
+      "deleted": "Utilizador apagado.",
+      "deleteError": "Não foi possível apagar o utilizador.",
+      "deleteConfirm": "Apagar a conta de {{email}} e todos os seus dados (progresso, pontuações, mascote)? Não pode ser desfeito.",
+      "deleteAdminHint": "Retire primeiro o perfil de administrador para a poder apagar."
     },
     "gameSettings": {
       "title": "Parâmetros dos jogos",
