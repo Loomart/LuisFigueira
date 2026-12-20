@@ -2,6 +2,8 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <!-- Same policy as vercel.json (minus frame-ancestors, which a meta tag cannot set): GitHub Pages sends no headers, so this is its only CSP. Keep both in step. -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob:; connect-src 'self' https://kkhmiuuxdqjbdjwstmzd.supabase.co https://api.coingecko.com https://cryptocurrency.cv https://predictator-api.onrender.com https://genealogia-api.onrender.com https://api.alternative.me; frame-src 'self' https://montimel.vercel.app; base-uri 'self'; form-action 'self'" />
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
