@@ -2912,8 +2912,8 @@
     },
     "farm": {
       "goal": "Plant, water and harvest to grow your farm!",
-      "help": "Pick a seed below and tap the soil to plant it. Tap the drop 💧 to water it (it grows twice as fast). When it sparkles ✨, tap it to harvest. Tap animals to feed them 🌾 and they will give you a present.",
-      "boardLabel": "Farm: vegetable plots on the left and animal pen on the right",
+      "help": "Pick a seed below and tap the soil to plant it. Tap the drop 💧 to water it. When it sparkles ✨, tap to harvest. Pull out weeds ✋, water the trees and sweep up their leaves 🧹, feed the animals 🌾, clean the barn 🧽 and fish in the pond 🎣: tap the water and, when ❗ shows, tap fast! In the barn 🧺 you cook recipes and deliver orders to your neighbours.",
+      "boardLabel": "Farm: barn and plots on the left; animal pen, fruit trees and pond on the right",
       "coinsLabel_one": "{{count}} coin",
       "coinsLabel_other": "{{count}} coins",
       "xpLabel": "Stars for the next level",
@@ -2923,6 +2923,7 @@
       "seeds": "Seeds",
       "tabs": {
         "animals": "Animals",
+        "trees": "Trees",
         "decor": "Decorations",
         "land": "Land"
       },
@@ -2947,7 +2948,12 @@
         "growing": "It's growing. {{seconds}} s to go.",
         "busy": "It's getting its present ready.",
         "full": "No room left",
-        "landFull": "You already have every plot!"
+        "landFull": "You already have every plot!",
+        "wait": "Wait for a bite… when ❗ shows, tap!",
+        "escaped": "It got away! Cast again.",
+        "clean": "It's already clean!",
+        "missing": "Some things are missing from the barn.",
+        "notSeason": "This recipe is only for Christmas."
       },
       "crops": {
         "carrot": "Carrot",
@@ -2971,6 +2977,68 @@
         "dog": "Dog",
         "cat": "Cat",
         "fountain": "Fountain"
+      },
+      "trees": {
+        "apple": "Apple tree",
+        "orange": "Orange tree",
+        "cherry": "Cherry tree",
+        "lemon": "Lemon tree",
+        "pine": "Little Christmas tree"
+      },
+      "barn": "Barn",
+      "barnTabs": {
+        "orders": "Orders",
+        "kitchen": "Kitchen",
+        "storage": "Storage"
+      },
+      "storageEmpty": "Nothing stored yet. What you harvest, collect and catch is kept here.",
+      "cook": "Cook",
+      "deliver": "Deliver",
+      "skipLabel": "Swap this order for another one",
+      "ordersHelp": "Your forest neighbours ask for things from the barn. Deliver them and they pay more!",
+      "readyOrders_one": "{{count}} order ready to deliver",
+      "readyOrders_other": "{{count}} orders ready to deliver",
+      "seasons": {
+        "spring": "Spring",
+        "summer": "Summer",
+        "autumn": "Autumn",
+        "winter": "Winter"
+      },
+      "seasonHelp": "Seasons change every few minutes. Seeds with the season's picture sell for more.",
+      "inSeason": "In season: sells for more",
+      "items": {
+        "carrot": "Carrot",
+        "tomato": "Tomato",
+        "corn": "Corn",
+        "strawberry": "Strawberry",
+        "sunflower": "Sunflower",
+        "pumpkin": "Pumpkin",
+        "watermelon": "Watermelon",
+        "egg": "Egg",
+        "milk": "Milk",
+        "wool": "Wool",
+        "honey": "Honey",
+        "apple": "Apple",
+        "orange": "Orange",
+        "cherry": "Cherry",
+        "lemon": "Lemon",
+        "gift": "Present",
+        "fish": "Fish",
+        "tropical": "Tropical fish",
+        "blowfish": "Blowfish"
+      },
+      "recipes": {
+        "salad": "Salad",
+        "soup": "Vegetable soup",
+        "omelette": "Omelette",
+        "pancakes": "Pancakes",
+        "applePie": "Apple pie",
+        "juice": "Orange juice",
+        "cake": "Strawberry cake",
+        "fishDish": "Fish with vegetables",
+        "scarf": "Wool scarf",
+        "lemonade": "Honey lemonade",
+        "christmasCookies": "Christmas cookies"
       }
     },
     "storyMaker": {

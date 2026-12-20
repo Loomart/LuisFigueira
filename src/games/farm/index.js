@@ -4,7 +4,7 @@ import Field, { WIDTH, HEIGHT } from './Field';
 /**
  * Crea el dibujo de «Mi granja» dentro de `parent`.
  * `onTap({ type, index })` avisa a React de cada toque en un huerto o en el corral.
- * Devuelve { setFarm(state, speed), effect(type, index, fx), shake(type, index), destroy() };
+ * Devuelve { setFarm(state, speed, snowy, season), effect(type, index, fx), shake(type, index), destroy() };
  * las órdenes que llegan antes de que la escena esté lista se guardan y se ejecutan al arrancar.
  */
 export function createFarm({ parent, onTap }) {
@@ -39,7 +39,7 @@ export function createFarm({ parent, onTap }) {
     },
   });
   return {
-    setFarm: (state, speed) => run((s) => s.setFarm(state, speed)),
+    setFarm: (state, speed, snowy, season) => run((s) => s.setFarm(state, speed, snowy, season)),
     effect: (type, index, fx) => run((s) => s.effect(type, index, fx)),
     shake: (type, index) => run((s) => s.shake(type, index)),
     destroy: () => { scene = null; game.destroy(true); host.remove(); },

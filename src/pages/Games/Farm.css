@@ -12,13 +12,13 @@
 
 .farm-board-wrap {
   position: relative;
-  /* El lienzo mide 1000 × 640; que quepa también en pantallas bajas. */
-  width: min(100%, 900px, max(280px, calc((90dvh - 330px) * 1.5625)));
-  aspect-ratio: 1000 / 640;
-  border-radius: 18px; overflow: hidden;
+  /* El lienzo mide 1000 × 700; que quepa también en pantallas bajas. */
+  width: min(100%, 900px, max(280px, calc((90dvh - 330px) * 1.4286)));
+  aspect-ratio: 1000 / 700;
+  border-radius: 18px;
   box-shadow: 0 6px 20px var(--shadow-color, rgba(0, 0, 0, 0.2));
 }
-.farm-board { width: 100%; height: 100%; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+.farm-board { width: 100%; height: 100%; border-radius: 18px; overflow: hidden; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
 .farm-board canvas { display: block; }
 
 .farm-toast {
@@ -51,7 +51,7 @@
 .farm-shop-head { display: flex; align-items: center; gap: 0.6rem; }
 .farm-shop-head h3 { margin: 0; flex: 1; text-align: left; font-size: 1.2rem; }
 .farm-x { font: inherit; font-size: 1.1rem; width: 2.2rem; height: 2.2rem; border-radius: 50%; cursor: pointer; border: 2px solid var(--border-color); background: var(--card-bg); color: var(--text-color); }
-.farm-tabs { display: flex; gap: 0.4rem; margin: 0.6rem 0; }
+.farm-tabs { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.6rem 0; }
 .farm-tab {
   flex: 1; font: inherit; font-weight: 700; padding: 0.45rem; cursor: pointer; border-radius: 12px;
   color: var(--text-color); background: var(--card-bg); border: 2px solid var(--border-color);
@@ -112,4 +112,52 @@
   .farm-xp { width: 80px; }
   .farm-seed { min-width: 70px; }
   .farm-seed-emoji { font-size: 1.6rem; }
+  .farm-tab { flex: 1 1 auto; font-size: 0.85rem; padding: 0.35rem 0.6rem; }
+  /* En el móvil el tablero es bajo: la tienda y el granero crecen hacia abajo, por encima de las semillas. */
+  .farm-overlay--panel { bottom: auto; min-height: 100%; align-items: flex-start; border-radius: 18px; }
+  .farm-overlay--panel .farm-shop { max-height: none; }
+  .farm-items { grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); }
+}
+
+/* Estación, granero (armazém, cocina, pedidos). */
+.farm-season { font-weight: 800; padding: 0.25rem 0.7rem; border-radius: 999px; background: color-mix(in srgb, var(--farm-green) 14%, var(--card-bg)); }
+.farm-hud-buttons { display: inline-flex; gap: 0.4rem; }
+.farm-hud-buttons .farm-btn { position: relative; }
+.farm-badge {
+  position: absolute; top: -6px; right: -6px; min-width: 1.3rem; height: 1.3rem; padding: 0 0.3rem;
+  display: inline-flex; align-items: center; justify-content: center; border-radius: 999px;
+  font-size: 0.8rem; color: #fff; background: #ef4444; animation: farm-bounce 0.7s ease-in-out infinite alternate;
+}
+.farm-seed { position: relative; }
+.farm-seed-hot { position: absolute; top: -8px; right: -6px; font-size: 1rem; }
+.farm-empty { margin: 0.2rem 0 0.6rem; font-size: 0.9rem; opacity: 0.8; }
+.farm-store { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 0.4rem; }
+.farm-store li {
+  display: flex; flex-direction: column; align-items: center; padding: 0.4rem; border-radius: 12px;
+  background: color-mix(in srgb, var(--farm-green) 8%, var(--card-bg)); border: 2px solid var(--border-color);
+}
+.farm-store-emoji { font-size: 1.8rem; line-height: 1.2; }
+.farm-store-name { font-size: 0.8rem; font-weight: 700; }
+.farm-store-n { font-weight: 800; }
+.farm-recipes, .farm-orders { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.45rem; }
+.farm-recipe, .farm-order {
+  display: flex; align-items: center; gap: 0.6rem; padding: 0.45rem 0.6rem; border-radius: 14px; text-align: left;
+  background: color-mix(in srgb, var(--farm-green) 6%, var(--card-bg)); border: 2px solid var(--border-color);
+}
+.farm-recipe.is-locked { opacity: 0.55; }
+.farm-order.is-ready { border-color: var(--farm-green); box-shadow: 0 0 0 3px color-mix(in srgb, var(--farm-green) 30%, transparent); }
+.farm-recipe-emoji, .farm-order-who { font-size: 2rem; line-height: 1; }
+.farm-recipe-body { flex: 1; display: flex; flex-direction: column; gap: 0.2rem; min-width: 0; }
+.farm-recipe-name { font-weight: 800; }
+.farm-recipe-lock, .farm-order-prize { font-size: 0.85rem; font-weight: 700; }
+.farm-needs { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+.farm-need {
+  display: inline-flex; align-items: center; gap: 0.15rem; padding: 0.1rem 0.4rem; border-radius: 999px;
+  font-size: 0.85rem; font-weight: 800; background: color-mix(in srgb, #ef4444 14%, var(--card-bg));
+}
+.farm-need.is-ok { background: color-mix(in srgb, var(--farm-green) 22%, var(--card-bg)); }
+.farm-order-actions { display: inline-flex; gap: 0.3rem; }
+.farm-recipe .farm-btn, .farm-order .farm-btn { white-space: nowrap; font-size: 0.85rem; padding: 0.4rem 0.7rem; }
+@media (max-width: 520px) {
+  .farm-recipe, .farm-order { flex-wrap: wrap; }
 }

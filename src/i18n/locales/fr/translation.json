@@ -2927,8 +2927,8 @@
     },
     "farm": {
       "goal": "Plante, arrose et récolte pour faire grandir ta ferme !",
-      "help": "Choisis une graine en bas et touche la terre pour planter. Touche la goutte 💧 pour arroser (ça pousse deux fois plus vite). Quand ça brille ✨, touche pour récolter. Touche les animaux pour les nourrir 🌾, puis ils te donnent un cadeau.",
-      "boardLabel": "Ferme : potagers à gauche et enclos des animaux à droite",
+      "help": "Choisis une graine en bas et touche la terre pour planter. Touche la goutte 💧 pour arroser. Quand ça brille ✨, touche pour récolter. Arrache les mauvaises herbes ✋, arrose les arbres et balaie leurs feuilles 🧹, nourris les animaux 🌾, nettoie la grange 🧽 et pêche dans l'étang 🎣 : touche l'eau et, quand ❗ apparaît, touche vite ! Dans la grange 🧺, tu cuisines des recettes et livres les commandes des voisins.",
+      "boardLabel": "Ferme : grange et potagers à gauche ; enclos, arbres fruitiers et étang à droite",
       "coinsLabel_one": "{{count}} pièce",
       "coinsLabel_other": "{{count}} pièces",
       "xpLabel": "Étoiles pour le niveau suivant",
@@ -2938,6 +2938,7 @@
       "seeds": "Graines",
       "tabs": {
         "animals": "Animaux",
+        "trees": "Arbres",
         "decor": "Décorations",
         "land": "Terrain"
       },
@@ -2962,7 +2963,12 @@
         "growing": "Ça pousse. Encore {{seconds}} s.",
         "busy": "Il prépare son cadeau.",
         "full": "Plus de place",
-        "landFull": "Tu as déjà tous les potagers !"
+        "landFull": "Tu as déjà tous les potagers !",
+        "wait": "Attends que ça morde… quand ❗ apparaît, touche !",
+        "escaped": "Il s'est échappé ! Relance.",
+        "clean": "C'est déjà propre !",
+        "missing": "Il manque des choses dans la grange.",
+        "notSeason": "Cette recette est seulement pour Noël."
       },
       "crops": {
         "carrot": "Carotte",
@@ -2986,6 +2992,68 @@
         "dog": "Chien",
         "cat": "Chat",
         "fountain": "Fontaine"
+      },
+      "trees": {
+        "apple": "Pommier",
+        "orange": "Oranger",
+        "cherry": "Cerisier",
+        "lemon": "Citronnier",
+        "pine": "Petit sapin de Noël"
+      },
+      "barn": "Grange",
+      "barnTabs": {
+        "orders": "Commandes",
+        "kitchen": "Cuisine",
+        "storage": "Réserve"
+      },
+      "storageEmpty": "Rien n'est encore rangé. Ce que tu récoltes, ramasses et pêches est gardé ici.",
+      "cook": "Cuisiner",
+      "deliver": "Livrer",
+      "skipLabel": "Changer cette commande",
+      "ordersHelp": "Tes voisins de la forêt te demandent des choses de la grange. Livre-les et ils paient plus !",
+      "readyOrders_one": "{{count}} commande prête à livrer",
+      "readyOrders_other": "{{count}} commandes prêtes à livrer",
+      "seasons": {
+        "spring": "Printemps",
+        "summer": "Été",
+        "autumn": "Automne",
+        "winter": "Hiver"
+      },
+      "seasonHelp": "Les saisons changent toutes les quelques minutes. Les graines avec le dessin de la saison se vendent plus cher.",
+      "inSeason": "De saison : se vend plus cher",
+      "items": {
+        "carrot": "Carotte",
+        "tomato": "Tomate",
+        "corn": "Maïs",
+        "strawberry": "Fraise",
+        "sunflower": "Tournesol",
+        "pumpkin": "Citrouille",
+        "watermelon": "Pastèque",
+        "egg": "Œuf",
+        "milk": "Lait",
+        "wool": "Laine",
+        "honey": "Miel",
+        "apple": "Pomme",
+        "orange": "Orange",
+        "cherry": "Cerise",
+        "lemon": "Citron",
+        "gift": "Cadeau",
+        "fish": "Poisson",
+        "tropical": "Poisson tropical",
+        "blowfish": "Poisson-globe"
+      },
+      "recipes": {
+        "salad": "Salade",
+        "soup": "Soupe de légumes",
+        "omelette": "Omelette",
+        "pancakes": "Crêpes",
+        "applePie": "Tarte aux pommes",
+        "juice": "Jus d'orange",
+        "cake": "Gâteau aux fraises",
+        "fishDish": "Poisson aux légumes",
+        "scarf": "Écharpe en laine",
+        "lemonade": "Limonade au miel",
+        "christmasCookies": "Biscuits de Noël"
       }
     },
     "storyMaker": {

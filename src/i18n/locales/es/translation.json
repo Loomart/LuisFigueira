@@ -2933,8 +2933,8 @@
     },
     "farm": {
       "goal": "¡Planta, riega y cosecha para hacer crecer tu granja!",
-      "help": "Elige una semilla abajo y toca la tierra para plantar. Toca la gota 💧 para regar (crece el doble de rápido). Cuando brille ✨, tócala para cosechar. Los animales comen al tocarlos 🌾 y luego te dan su regalo.",
-      "boardLabel": "Granja: huertos a la izquierda y corral de animales a la derecha",
+      "help": "Elige una semilla abajo y toca la tierra para plantar. Toca la gota 💧 para regar. Cuando brille ✨, tócala para cosechar. Arranca las malas hierbas ✋, riega los árboles y barre sus hojas 🧹, da de comer a los animales 🌾, limpia el granero 🧽 y pesca en el lago 🎣: toca el agua y, cuando salga ❗, ¡toca rápido! En el granero 🧺 cocinas recetas y entregas pedidos a los vecinos.",
+      "boardLabel": "Granja: granero y huertos a la izquierda; corral, árboles frutales y lago a la derecha",
       "coinsLabel_one": "{{count}} moneda",
       "coinsLabel_other": "{{count}} monedas",
       "xpLabel": "Estrellas para el siguiente nivel",
@@ -2944,6 +2944,7 @@
       "seeds": "Semillas",
       "tabs": {
         "animals": "Animales",
+        "trees": "Árboles",
         "decor": "Adornos",
         "land": "Tierra"
       },
@@ -2968,7 +2969,12 @@
         "growing": "Está creciendo. Faltan {{seconds}} s.",
         "busy": "Está preparando su regalo.",
         "full": "No queda sitio",
-        "landFull": "¡Ya tienes todos los huertos!"
+        "landFull": "¡Ya tienes todos los huertos!",
+        "wait": "Espera a que pique… ¡cuando salga ❗, toca!",
+        "escaped": "¡Se escapó! Lanza otra vez.",
+        "clean": "¡Ya está limpio!",
+        "missing": "Te faltan cosas en el granero.",
+        "notSeason": "Esta receta es solo de Navidad."
       },
       "crops": {
         "carrot": "Zanahoria",
@@ -2992,6 +2998,68 @@
         "dog": "Perro",
         "cat": "Gato",
         "fountain": "Fuente"
+      },
+      "trees": {
+        "apple": "Manzano",
+        "orange": "Naranjo",
+        "cherry": "Cerezo",
+        "lemon": "Limonero",
+        "pine": "Pinito de Navidad"
+      },
+      "barn": "Granero",
+      "barnTabs": {
+        "orders": "Pedidos",
+        "kitchen": "Cocina",
+        "storage": "Guardado"
+      },
+      "storageEmpty": "Aún no hay nada guardado. Lo que cosechas, recoges y pescas se guarda aquí.",
+      "cook": "Cocinar",
+      "deliver": "Entregar",
+      "skipLabel": "Cambiar este pedido por otro",
+      "ordersHelp": "Los vecinos del bosque te piden cosas del granero. ¡Entrégaselas y te pagan más!",
+      "readyOrders_one": "{{count}} pedido listo para entregar",
+      "readyOrders_other": "{{count}} pedidos listos para entregar",
+      "seasons": {
+        "spring": "Primavera",
+        "summer": "Verano",
+        "autumn": "Otoño",
+        "winter": "Invierno"
+      },
+      "seasonHelp": "Las estaciones cambian cada pocos minutos. Las semillas con el dibujo de la estación se venden más caras.",
+      "inSeason": "De temporada: se vende más cara",
+      "items": {
+        "carrot": "Zanahoria",
+        "tomato": "Tomate",
+        "corn": "Maíz",
+        "strawberry": "Fresa",
+        "sunflower": "Girasol",
+        "pumpkin": "Calabaza",
+        "watermelon": "Sandía",
+        "egg": "Huevo",
+        "milk": "Leche",
+        "wool": "Lana",
+        "honey": "Miel",
+        "apple": "Manzana",
+        "orange": "Naranja",
+        "cherry": "Cereza",
+        "lemon": "Limón",
+        "gift": "Regalo",
+        "fish": "Pez",
+        "tropical": "Pez tropical",
+        "blowfish": "Pez globo"
+      },
+      "recipes": {
+        "salad": "Ensalada",
+        "soup": "Sopa de verduras",
+        "omelette": "Tortilla",
+        "pancakes": "Tortitas",
+        "applePie": "Tarta de manzana",
+        "juice": "Zumo de naranja",
+        "cake": "Tarta de fresas",
+        "fishDish": "Pescado con verduras",
+        "scarf": "Bufanda de lana",
+        "lemonade": "Limonada con miel",
+        "christmasCookies": "Galletas de Navidad"
       }
     },
     "storyMaker": {

@@ -1,14 +1,15 @@
 # Mi granja (`farm`)
 
-Juego de granja para Peques (sección Descubrir): plantar, esperar, cosechar, ganar monedas y comprar más cosas. Primera versión, pensada para ir mejorándola. Todo es original: nombre genérico, dibujos hechos con Phaser (granero, tierra, corral, nubes) y emojis del sistema. No hay parte social ni online.
+Juego de granja para Peques (sección Descubrir): plantar, esperar, cosechar, ganar monedas y comprar más cosas; cuidar árboles frutales, arrancar malas hierbas, limpiar la casa y pescar en el lago. Se va mejorando por partes. Todo es original: nombre genérico, dibujos hechos con Phaser (granero, tierra, corral, nubes) y emojis del sistema. No hay parte social ni online.
 
 ## Archivos
 
 - `catalog.js`: semillas, animales, adornos, precio de los huertos, niveles (XP) y regalo al subir de nivel.
 - `model.js`: reglas como funciones puras (`tapPlot`, `tapPen`, `buyPlot`, `buyItem`, `sanitize`…). Reciben el estado y `now`, y devuelven `{ state, fx, msg, levelUp }`.
-- `Field.js`: escena de Phaser. Solo dibuja el estado que le pasa React y avisa de los toques (`onTap({ type: 'plot'|'pen', index })`).
+- `Field.js`: escena de Phaser (lienzo 1000 × 700). Solo dibuja el estado que le pasa React y avisa de los toques (`onTap({ type: 'plot'|'pen'|'tree'|'pond'|'house', index })`). Casa y huertos a la izquierda; corral (una fila de 4), frutales (3) y lago a la derecha.
 - `index.js`: `createFarm({ parent, onTap })` → `{ setFarm, effect, shake, destroy }`.
-- `src/pages/Games/Farm.jsx` + `Farm.css`: barra de monedas y nivel, semillas, tienda, avisos y cartel de subir de nivel (React).
+- `src/pages/Games/Farm.jsx` + `Farm.css`: barra de monedas, nivel y estación, semillas, tienda, avisos y cartel de subir de nivel (React).
+- `src/pages/Games/FarmBarn.jsx`: ventana del granero (pedidos, cocina y lo guardado).
 
 ## Reglas
 
@@ -16,6 +17,15 @@ Juego de granja para Peques (sección Descubrir): plantar, esperar, cosechar, ga
 - Tocar tierra vacía planta la semilla elegida (cuesta monedas). Mientras crece sale una gota 💧: regar hace que crezca el doble de rápido desde ese momento. Cuando brilla ✨, tocar cosecha: monedas y estrellas (XP).
 - Corral con 4 sitios. Un animal tiene hambre (🌾): tocar le da de comer; pasado su tiempo da su producto (🥚 🥛 🧶 🍯) y tocar lo recoge. Un sitio vacío abre la tienda.
 - Adornos (6 sitios): solo decoran y dan un poco de XP.
+- **Árboles frutales** (3 sitios, pestaña «Árboles» de la tienda): manzano, naranjo, cerezo y limonero (desde el nivel 2). Cada fase solo avanza regada (💧): arbolito → florece → fruta ✨. Al recoger la fruta caen las hojas 🍂 y hay que barrerlas (🧹, +2 XP); luego vuelve a tener sed. **Pinito de Navidad** 🎄: solo se vende en Navidad (`isChristmasSeason()`), da regalos 🎁 y suelta agujas; si ya está plantado se queda todo el año.
+- **Malas hierbas**: salen solas en los huertos vacíos (media `WEED_MEAN`, también con el juego cerrado, hasta una hora); no se puede plantar encima; tocarlas las arranca (+1 XP).
+- **Granero** (Luis prefirió el granero a una casa): las dos ventanas y el portón se ensucian solos (`DIRT_MEAN`); tocarlas las limpia (+1 XP). En Navidad nieva en el tejado y se acumula nieve en la puerta (`SNOW_MEAN`); tocarla la quita (+2 XP).
+- **Lago**: tocar el agua lanza la caña; entre 2,5 y 7 s después pica (❗) y hay `BITE_WINDOW` (3 s) para tocar y pescar: 🐟, 🐠, 🐡 o una bota 👢 (`CATCHES`). Tocar antes no espanta al pez; si se pasa el tiempo, se escapa y el siguiente toque vuelve a lanzar.
+- `passTime()` (malas hierbas, suciedad, nieve) y `fillOrders()` los llama React cada 3 s.
+- **Granero (botón 🧺)**: todo lo que se cosecha, se recoge de los animales y los árboles y se pesca (menos la bota) da sus monedas como siempre **y además** se guarda en el granero (`storage`, ids de `ITEMS`).
+  - **Cocina**: 11 recetas (`RECIPES`) que gastan cosas del granero y dan monedas y XP al momento; las galletas de Navidad solo en Navidad.
+  - **Pedidos**: 3 vecinos del bosque (animales, sin nombres de personas) piden 1-3 cosas que el jugador puede conseguir ya (`availableItems`: semillas de su nivel, productos de sus animales, fruta de sus árboles, peces); pagan `ORDER_BONUS` (1,6) × lo que valen y XP. 🔄 cambia un pedido por otro gratis.
+- **Estaciones**: primavera, verano, otoño e invierno se suceden cada `SEASON_MINUTES` (15) de reloj real, iguales para todos (`seasonAt(now)`). Cambian el color del campo y lo que cae del cielo (🌸, 🦋, 🍂, ❄️). Las cosechas de temporada (`SEASONS[].crops`, marcadas en la barra de semillas) se venden por `SEASON_BONUS` (1,5) × su precio.
 - Niveles: XP necesaria `5·n·(n−1)` (nivel 2 con 10, 3 con 30, 4 con 60…). Cada nivel da `10·n` monedas de regalo y desbloquea semillas, animales o adornos (`level` en el catálogo).
 - El tiempo va con `Date.now()`: las plantas y los animales siguen creciendo con el juego cerrado.
 - Parámetro del panel: `speed` (1-10, por defecto 1) multiplica la velocidad de crecer.
@@ -30,8 +40,10 @@ Dice el objetivo al abrir y «¡Has subido de nivel!». Ambas frases están en `
 
 ## Ideas para siguientes versiones
 
-Sonidos, más semillas y animales, pedidos (entregar cosechas a cambio de premios), granero con lo cosechado, mover adornos, cosechar varias cosas con un gesto, temporadas.
+Sonidos, más semillas y animales, pedidos (entregar cosechas a cambio de premios), mover adornos, cosechar varias cosas con un gesto, estaciones del año. El progreso de la granja aún no viaja con la cuenta del jugador (`SYNCED` mezcla listas uniendo, y eso rompería los huertos).
 
 ## Registro de cambios
 
 - 2026-12-19: primera versión.
+- 2026-12-20 (PR #115): granero con lo guardado, cocina, pedidos de los vecinos y estaciones del año.
+- 2026-12-20: árboles frutales (regar, recoger, barrer hojas), pinito de Navidad, malas hierbas, granero más bonito que se ensucia y con nieve en Navidad, corral más pequeño y lago para pescar; lienzo de 1000 × 700.
