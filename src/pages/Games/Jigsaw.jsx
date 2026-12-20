@@ -1,13 +1,14 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { useConsent } from '../../context/useConsent';
+import { useCanPersist } from '../../hooks/useCanPersist';
+import { useResumeState } from '../../lib/gameResume';
 import { STORAGE_KEYS } from '../../config/constants';
 import { SIZES, STYLES, gridFor, newSeed } from '../../games/jigsaw/cut';
 import { STARTERS, STARTER_ASPECT, starterUrl } from '../../games/jigsaw/starters';
 import {
   loadImage, rasterize, cropPhoto, cropFrame, clampCenter, toBlob, thumbnail,
 } from '../../games/jigsaw/image';
-import { listSaves, putSave, deleteSave } from '../../games/jigsaw/storage';
+import { listSaves, putSave, deleteSave, photoOf } from '../../games/jigsaw/storage';
 import JigsawBoard from './JigsawBoard';
 import './Jigsaw.css';
 
@@ -257,8 +258,8 @@ const HomeStep = ({ saves, canPersist, error, onResume, onDelete, onStarter, onF
 
 const Jigsaw = () => {
   const { t } = useTranslation();
-  const { consent } = useConsent() || { consent: { preferences: false } };
-  const canPersist = !!consent?.preferences;
+  // Con cookies de preferencias o con un jugador con sesión iniciada, las partidas quedan en el navegador.
+  const canPersist = useCanPersist();
   const [step, setStep] = useState('home');
   const [saves, setSaves] = useState([]);
   const [error, setError] = useState(false);
@@ -269,9 +270,15 @@ const Jigsaw = () => {
   const [prefs, setPrefsState] = useState(() => loadPrefs(canPersist));
   const [game, setGame] = useState(null); // { id, puzzle, saved, meta }
   const urls = useRef(new Set());
+  // Partida que estaba en la mesa al cerrar el juego: al volver se abre sola.
+  const [openId, setOpenId] = useResumeState('jigsaw', 'open', null);
+  const autoTried = useRef(false);
+  const [restoring, setRestoring] = useState(() => !!openId);
 
   const setPrefs = useCallback((p) => { setPrefsState(p); savePrefs(p, canPersist); }, [canPersist]);
-  const refresh = useCallback(() => { listSaves(canPersist).then(setSaves).catch(() => setSaves([])); }, [canPersist]);
+  const refresh = useCallback(() => listSaves(canPersist)
+    .then((list) => { setSaves(list); return list; })
+    .catch(() => { setSaves([]); return []; }), [canPersist]);
   useEffect(() => { refresh(); setPrefsState(loadPrefs(canPersist)); }, [canPersist, refresh]);
   const track = (url) => { urls.current.add(url); return url; };
   useEffect(() => () => urls.current.forEach((u) => URL.revokeObjectURL(u)), []);
@@ -317,6 +324,7 @@ const Jigsaw = () => {
         puzzle: { image: canvas, cols: meta.cols, rows: meta.rows, cw, ch, style: meta.style, rotate: meta.rotate, seed: meta.seed },
       });
       setStep('play');
+      setOpenId(meta.id);
     } catch {
       setError(true);
       setStep('home');
@@ -332,6 +340,7 @@ const Jigsaw = () => {
       source: src.kind === 'starter' ? { kind: 'starter', id: src.id } : { kind: 'photo', url: src.url },
       blob: src.blob || null,
       thumb: src.kind === 'starter' ? starterUrl(src.id) : src.thumb,
+      dataUrl: src.kind === 'photo' && !src.blob ? src.url : null, // sin Blob, la foto va como data:
       aspect: src.aspect, cols, rows,
       style: prefs.style, rotate: prefs.rotate, theme: prefs.theme,
       seed: newSeed(), // un corte nuevo en cada partida
@@ -341,11 +350,13 @@ const Jigsaw = () => {
   };
 
   const resume = (s) => {
+    const blob = s.source.kind === 'starter' ? null : photoOf(s);
     const src = s.source.kind === 'starter'
       ? s.source
-      : { kind: 'photo', url: s.blob ? track(URL.createObjectURL(s.blob)) : s.source.url };
-    const meta = { ...s, source: src };
-    setSource({ ...src, blob: s.blob, thumb: s.thumb, aspect: s.aspect });
+      : { kind: 'photo', url: blob ? track(URL.createObjectURL(blob)) : s.dataUrl || s.source.url };
+    const { photo: _photo, ...rest } = s;
+    const meta = { ...rest, blob, source: src };
+    setSource({ ...src, blob, thumb: s.thumb, aspect: s.aspect });
     openGame(meta, { board: s.board, elapsed: s.elapsed, moves: s.moves });
   };
 
@@ -364,6 +375,7 @@ const Jigsaw = () => {
       id: m.id,
       source: m.source.kind === 'starter' ? m.source : { kind: 'photo' },
       blob: m.blob || null,
+      dataUrl: m.blob ? null : m.dataUrl || null,
       thumb: m.thumb,
       aspect: m.aspect, cols: m.cols, rows: m.rows, style: m.style, rotate: m.rotate, theme: m.theme, seed: m.seed,
       board: snap.board, elapsed: snap.elapsed, moves: snap.moves, progress: snap.progress,
@@ -375,16 +387,32 @@ const Jigsaw = () => {
   const onFinished = useCallback(() => {
     const m = metaRef.current;
     if (m) deleteSave(m.id, canPersist).catch(() => {});
-  }, [canPersist]);
+    setOpenId(null);
+  }, [canPersist, setOpenId]);
+
+  // Al volver al juego: si se cerró con un puzzle en la mesa, se sigue con él.
+  useEffect(() => {
+    if (autoTried.current || !openId) return;
+    autoTried.current = true;
+    refresh().then((list) => {
+      const s = list.find((x) => x.id === openId);
+      if (s) resume(s);
+      else setOpenId(null);
+      setRestoring(false);
+    });
+    // Solo al abrir el juego.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   const toMenu = () => {
     setGame(null);
     setStep('home');
+    setOpenId(null);
     // Deja que la mesa guarde al desmontarse antes de leer la lista.
     setTimeout(refresh, 150);
   };
 
-  if (busy) return <p className="jg-loading-page">{t('games.jigsaw.loading')}</p>;
+  if (busy || restoring) return <p className="jg-loading-page">{t('games.jigsaw.loading')}</p>;
 
   if (step === 'play' && game) {
     return (
