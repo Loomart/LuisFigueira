@@ -6,9 +6,10 @@ import { useRankedScore } from '../../hooks/usePlayer';
 import { useGameSettings } from '../../hooks/useGameSettings';
 import { STORAGE_KEYS } from '../../config/constants';
 import { createFarm } from '../../games/farm';
-import { CROPS, ANIMALS, DECOR, PLOT_COUNT, plotPrice, xpForLevel } from '../../games/farm/catalog';
+import { isChristmasSeason } from '../../config/christmas';
+import { CROPS, ANIMALS, TREES, DECOR, PLOT_COUNT, plotPrice, xpForLevel } from '../../games/farm/catalog';
 import {
-  newFarm, sanitize, levelOf, tapPlot, tapPen, buyPlot, buyItem, whyNot, unlocksAt,
+  newFarm, sanitize, levelOf, tapPlot, tapPen, tapTree, tapPond, tapHouse, passTime, buyPlot, buyItem, whyNot, unlocksAt,
 } from '../../games/farm/model';
 import './Farm.css';
 
@@ -30,15 +31,22 @@ const saveFarm = (farm, canPersist) => {
   try { localStorage.setItem(STORAGE_KEYS.FARM, JSON.stringify(farm)); } catch { /* no-op */ }
 };
 
-const SHOP_TABS = ['animals', 'decor', 'land'];
+const SHOP_TABS = ['animals', 'trees', 'decor', 'land'];
+const KIND = { animals: 'animal', trees: 'tree', decor: 'decor' };
+// El pinito solo se vende en Navidad (si ya está plantado, se queda).
+const shopItems = (tab, snowy) => (tab === 'animals' ? ANIMALS
+  : tab === 'trees' ? TREES.filter((x) => !x.season || snowy) : DECOR);
+// Dibujo del artículo en la tienda: los árboles enseñan el árbol y lo que dan.
+const shopEmoji = (tab, item) => (tab === 'trees' ? (item.id === 'pine' ? '🎄' : '🌳') : item.emoji);
+const shopProduct = (tab, item) => (tab === 'trees' ? ` → ${item.emoji}` : item.product ? ` → ${item.product}` : '');
 
-const Shop = ({ farm, onBuy, onBuyPlot, onClose, onRestart, startTab }) => {
+const Shop = ({ farm, snowy, onBuy, onBuyPlot, onClose, onRestart, startTab }) => {
   const { t } = useTranslation();
   const [tab, setTab] = useState(startTab || 'animals');
   const [confirmRestart, setConfirmRestart] = useState(false);
   const level = levelOf(farm);
-  const items = tab === 'animals' ? ANIMALS : DECOR;
-  const kind = tab === 'animals' ? 'animal' : 'decor';
+  const items = shopItems(tab, snowy);
+  const kind = KIND[tab];
   const full = farm.unlocked >= PLOT_COUNT;
   const price = plotPrice(farm.unlocked);
 
@@ -92,7 +100,7 @@ const Shop = ({ farm, onBuy, onBuyPlot, onClose, onRestart, startTab }) => {
             {items.map((item) => {
               const why = whyNot(farm, kind, item);
               const locked = item.level > level;
-              const product = item.product ? ` → ${item.product}` : '';
+              const product = shopProduct(tab, item);
               return (
                 <li key={item.id}>
                   <button
@@ -101,7 +109,7 @@ const Shop = ({ farm, onBuy, onBuyPlot, onClose, onRestart, startTab }) => {
                     disabled={!!why}
                     onClick={() => onBuy(kind, item.id)}
                   >
-                    <span className="farm-item-emoji" aria-hidden="true">{locked ? '🔒' : item.emoji}</span>
+                    <span className="farm-item-emoji" aria-hidden="true">{locked ? '🔒' : shopEmoji(tab, item)}</span>
                     <span className="farm-item-name">{t(`games.farm.${tab}.${item.id}`)}{product}</span>
                     <span className="farm-item-price">
                       {locked ? t('games.farm.level', { n: item.level })
@@ -125,6 +133,7 @@ const Farm = () => {
   const canPersist = !!consent?.preferences;
   const { settings } = useGameSettings('farm');
   const speed = Math.max(1, Number(settings?.speed) || 1);
+  const snowy = isChristmasSeason();
 
   const [farm, setFarm] = useState(() => loadFarm(canPersist));
   const [seed, setSeed] = useState('carrot');
@@ -138,7 +147,7 @@ const Farm = () => {
   const farmRef = useRef(farm);
   const toastTimer = useRef(null);
   const live = useRef({});
-  live.current = { seed, speed, speak, t };
+  live.current = { seed, speed, snowy, speak, t };
 
   const level = levelOf(farm);
   // Clasificación: nivel de la granja (el 1 es el de partida, no cuenta).
@@ -166,9 +175,9 @@ const Farm = () => {
       say(tr('games.farm.levelUp'), { full: true });
     }
     if (res.msg === 'buyPlot') setAskPlot(true);
-    else if (res.msg === 'openShop') setShop('animals');
+    else if (res.msg === 'openShop') setShop(res.tab || 'animals');
     else if (res.msg) {
-      if (index != null && res.msg !== 'growing' && res.msg !== 'busy') boardRef.current?.shake(type, index);
+      if (index != null && !['growing', 'busy', 'wait', 'escaped', 'clean'].includes(res.msg)) boardRef.current?.shake(type, index);
       showToast(tr(`games.farm.msg.${res.msg}`, { seconds: res.seconds }));
     }
   }, [commit, showToast]);
@@ -179,9 +188,12 @@ const Farm = () => {
       onTap: ({ type, index }) => {
         const { seed: s, speed: sp } = live.current;
         const now = Date.now();
-        const res = type === 'plot'
-          ? tapPlot(farmRef.current, index, s, now, sp)
-          : tapPen(farmRef.current, index, now, sp);
+        const farmNow = farmRef.current;
+        const res = type === 'plot' ? tapPlot(farmNow, index, s, now, sp)
+          : type === 'pen' ? tapPen(farmNow, index, now, sp)
+            : type === 'tree' ? tapTree(farmNow, index, now, sp)
+              : type === 'pond' ? tapPond(farmNow, now)
+                : tapHouse(farmNow, index);
         onResult(res, type, index);
       },
     });
@@ -191,7 +203,19 @@ const Farm = () => {
     return () => { boardRef.current = null; board.destroy(); clearTimeout(toastTimer.current); };
   }, [onResult]);
 
-  useEffect(() => { boardRef.current?.setFarm(farm, speed); }, [farm, speed]);
+  useEffect(() => { boardRef.current?.setFarm(farm, speed, snowy); }, [farm, speed, snowy]);
+
+  // Con el tiempo salen malas hierbas, se ensucia la casa y (en Navidad) nieva en la puerta.
+  useEffect(() => {
+    const tick = () => {
+      const { speed: sp, snowy: sn } = live.current;
+      const next = passTime(farmRef.current, Date.now(), { speed: sp, snowy: sn });
+      if (next !== farmRef.current) commit(next);
+    };
+    tick();
+    const id = setInterval(tick, 3000);
+    return () => clearInterval(id);
+  }, [commit]);
   useEffect(() => { saveFarm(farm, canPersist); }, [farm, canPersist]);
 
   const onBuy = (kind, id) => {
@@ -200,6 +224,7 @@ const Farm = () => {
     if (!res.msg) {
       setShop(null);
       if (kind === 'animal') boardRef.current?.effect('pen', res.index, { kind: 'unlock', text: '🎉' });
+      if (kind === 'tree') boardRef.current?.effect('tree', res.index, { kind: 'unlock', text: '🎉' });
     }
   };
   const onBuyPlot = () => {
@@ -278,6 +303,7 @@ const Farm = () => {
         {shop && (
           <Shop
             farm={farm}
+            snowy={snowy}
             startTab={shop}
             onBuy={onBuy}
             onBuyPlot={onBuyPlot}

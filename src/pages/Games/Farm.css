@@ -12,9 +12,9 @@
 
 .farm-board-wrap {
   position: relative;
-  /* El lienzo mide 1000 × 640; que quepa también en pantallas bajas. */
-  width: min(100%, 900px, max(280px, calc((90dvh - 330px) * 1.5625)));
-  aspect-ratio: 1000 / 640;
+  /* El lienzo mide 1000 × 700; que quepa también en pantallas bajas. */
+  width: min(100%, 900px, max(280px, calc((90dvh - 330px) * 1.4286)));
+  aspect-ratio: 1000 / 700;
   border-radius: 18px; overflow: hidden;
   box-shadow: 0 6px 20px var(--shadow-color, rgba(0, 0, 0, 0.2));
 }
@@ -51,7 +51,7 @@
 .farm-shop-head { display: flex; align-items: center; gap: 0.6rem; }
 .farm-shop-head h3 { margin: 0; flex: 1; text-align: left; font-size: 1.2rem; }
 .farm-x { font: inherit; font-size: 1.1rem; width: 2.2rem; height: 2.2rem; border-radius: 50%; cursor: pointer; border: 2px solid var(--border-color); background: var(--card-bg); color: var(--text-color); }
-.farm-tabs { display: flex; gap: 0.4rem; margin: 0.6rem 0; }
+.farm-tabs { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.6rem 0; }
 .farm-tab {
   flex: 1; font: inherit; font-weight: 700; padding: 0.45rem; cursor: pointer; border-radius: 12px;
   color: var(--text-color); background: var(--card-bg); border: 2px solid var(--border-color);
@@ -112,4 +112,6 @@
   .farm-xp { width: 80px; }
   .farm-seed { min-width: 70px; }
   .farm-seed-emoji { font-size: 1.6rem; }
+  .farm-tab { flex: 1 1 40%; font-size: 0.85rem; padding: 0.35rem; }
+  .farm-items { grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); }
 }

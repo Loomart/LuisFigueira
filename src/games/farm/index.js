@@ -36,7 +36,7 @@ export function createFarm({ parent, onTap }) {
     },
   });
   return {
-    setFarm: (state, speed) => run((s) => s.setFarm(state, speed)),
+    setFarm: (state, speed, snowy) => run((s) => s.setFarm(state, speed, snowy)),
     effect: (type, index, fx) => run((s) => s.effect(type, index, fx)),
     shake: (type, index) => run((s) => s.shake(type, index)),
     destroy: () => { scene = null; game.destroy(true); host.remove(); },

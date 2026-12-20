@@ -2929,8 +2929,8 @@
     },
     "farm": {
       "goal": "¡Planta, riega y cosecha para hacer crecer tu granja!",
-      "help": "Elige una semilla abajo y toca la tierra para plantar. Toca la gota 💧 para regar (crece el doble de rápido). Cuando brille ✨, tócala para cosechar. Los animales comen al tocarlos 🌾 y luego te dan su regalo.",
-      "boardLabel": "Granja: huertos a la izquierda y corral de animales a la derecha",
+      "help": "Elige una semilla abajo y toca la tierra para plantar. Toca la gota 💧 para regar. Cuando brille ✨, tócala para cosechar. Arranca las malas hierbas ✋, riega los árboles y barre sus hojas 🧹, da de comer a los animales 🌾, limpia la casa 🧽 y pesca en el lago 🎣: toca el agua y, cuando salga ❗, ¡toca rápido!",
+      "boardLabel": "Granja: casa y huertos a la izquierda; corral, árboles frutales y lago a la derecha",
       "coinsLabel_one": "{{count}} moneda",
       "coinsLabel_other": "{{count}} monedas",
       "xpLabel": "Estrellas para el siguiente nivel",
@@ -2940,6 +2940,7 @@
       "seeds": "Semillas",
       "tabs": {
         "animals": "Animales",
+        "trees": "Árboles",
         "decor": "Adornos",
         "land": "Tierra"
       },
@@ -2964,7 +2965,10 @@
         "growing": "Está creciendo. Faltan {{seconds}} s.",
         "busy": "Está preparando su regalo.",
         "full": "No queda sitio",
-        "landFull": "¡Ya tienes todos los huertos!"
+        "landFull": "¡Ya tienes todos los huertos!",
+        "wait": "Espera a que pique… ¡cuando salga ❗, toca!",
+        "escaped": "¡Se escapó! Lanza otra vez.",
+        "clean": "¡Ya está limpio!"
       },
       "crops": {
         "carrot": "Zanahoria",
@@ -2988,6 +2992,13 @@
         "dog": "Perro",
         "cat": "Gato",
         "fountain": "Fuente"
+      },
+      "trees": {
+        "apple": "Manzano",
+        "orange": "Naranjo",
+        "cherry": "Cerezo",
+        "lemon": "Limonero",
+        "pine": "Pinito de Navidad"
       }
     },
     "storyMaker": {

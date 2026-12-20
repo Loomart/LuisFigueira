@@ -21,6 +21,42 @@ export const ANIMALS = [
   { id: 'bee', emoji: '🐝', product: '🍯', cost: 600, time: 480, sell: 120, xp: 10, level: 6 },
 ];
 
+/**
+ * Árboles frutales: precio, tiempo de crecer (de arbolito a árbol), tiempo de dar fruto,
+ * monedas y XP por cosecha. Cada fase necesita riego para avanzar; tras recoger la fruta
+ * caen las hojas y hay que barrerlas antes de que vuelva a florecer.
+ */
+export const TREES = [
+  { id: 'apple', emoji: '🍎', cost: 120, grow: 90, time: 120, sell: 40, xp: 4, level: 2 },
+  { id: 'orange', emoji: '🍊', cost: 200, grow: 150, time: 180, sell: 60, xp: 6, level: 3 },
+  { id: 'cherry', emoji: '🍒', cost: 300, grow: 200, time: 240, sell: 85, xp: 8, level: 4 },
+  { id: 'lemon', emoji: '🍋', cost: 400, grow: 240, time: 300, sell: 110, xp: 10, level: 5 },
+  // Pinito de Navidad: solo se vende en Navidad (`season`); da regalos y suelta agujas en vez de hojas.
+  { id: 'pine', emoji: '🎁', cost: 80, grow: 60, time: 90, sell: 30, xp: 3, level: 1, season: 'christmas' },
+];
+export const CLEAN_XP = 1; // XP por limpiar una ventana o la puerta
+export const SNOW_XP = 2; // XP por quitar la nieve de la puerta
+export const DIRT_MEAN = 240; // segundos de media hasta que se ensucia cada parte de la casa
+export const SNOW_MEAN = 120; // segundos de media hasta que nieva en la puerta (solo en Navidad)
+export const HOUSE_PARTS = ['windowLeft', 'windowRight', 'door'];
+export const SWEEP_XP = 2; // XP por barrer las hojas
+export const WEED_XP = 1; // XP por arrancar una mala hierba
+export const WEED_MEAN = 150; // segundos de media hasta que sale una mala hierba en un huerto vacío
+
+/**
+ * Lago: se lanza la caña, al rato pica un pez (unos segundos para tocar) y se pesca algo al azar.
+ * `chance` suma 1.
+ */
+export const CATCHES = [
+  { id: 'fish', emoji: '🐟', sell: 6, xp: 1, chance: 0.55 },
+  { id: 'tropical', emoji: '🐠', sell: 12, xp: 1, chance: 0.25 },
+  { id: 'blowfish', emoji: '🐡', sell: 25, xp: 2, chance: 0.1 },
+  { id: 'boot', emoji: '👢', sell: 1, xp: 1, chance: 0.1 },
+];
+export const BITE_MIN = 2.5; // segundos mínimos hasta que pica
+export const BITE_MAX = 7; // máximos
+export const BITE_WINDOW = 3; // segundos para tocar cuando pica
+
 /** Decoración: solo adorna; da un poco de XP al comprarla. */
 export const DECOR = [
   { id: 'tulips', emoji: '🌷', cost: 20, xp: 1, level: 1 },
@@ -34,6 +70,7 @@ export const DECOR = [
 export const PLOT_COUNT = 16; // 4 × 4 huertos
 export const START_PLOTS = 6;
 export const PEN_COUNT = 4; // sitios en el corral
+export const TREE_COUNT = 3; // sitios en el huerto de frutales
 export const DECOR_COUNT = 6; // sitios para adornos
 export const START_COINS = 50;
 
@@ -52,4 +89,5 @@ export const levelBonus = (level) => 10 * level;
 
 export const cropById = (id) => CROPS.find((c) => c.id === id);
 export const animalById = (id) => ANIMALS.find((a) => a.id === id);
+export const treeById = (id) => TREES.find((t) => t.id === id);
 export const decorById = (id) => DECOR.find((d) => d.id === id);

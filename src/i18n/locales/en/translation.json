@@ -2908,8 +2908,8 @@
     },
     "farm": {
       "goal": "Plant, water and harvest to grow your farm!",
-      "help": "Pick a seed below and tap the soil to plant it. Tap the drop 💧 to water it (it grows twice as fast). When it sparkles ✨, tap it to harvest. Tap animals to feed them 🌾 and they will give you a present.",
-      "boardLabel": "Farm: vegetable plots on the left and animal pen on the right",
+      "help": "Pick a seed below and tap the soil to plant it. Tap the drop 💧 to water it. When it sparkles ✨, tap to harvest. Pull out weeds ✋, water the trees and sweep up their leaves 🧹, feed the animals 🌾, clean the house 🧽 and fish in the pond 🎣: tap the water and, when ❗ shows, tap fast!",
+      "boardLabel": "Farm: house and plots on the left; animal pen, fruit trees and pond on the right",
       "coinsLabel_one": "{{count}} coin",
       "coinsLabel_other": "{{count}} coins",
       "xpLabel": "Stars for the next level",
@@ -2919,6 +2919,7 @@
       "seeds": "Seeds",
       "tabs": {
         "animals": "Animals",
+        "trees": "Trees",
         "decor": "Decorations",
         "land": "Land"
       },
@@ -2943,7 +2944,10 @@
         "growing": "It's growing. {{seconds}} s to go.",
         "busy": "It's getting its present ready.",
         "full": "No room left",
-        "landFull": "You already have every plot!"
+        "landFull": "You already have every plot!",
+        "wait": "Wait for a bite… when ❗ shows, tap!",
+        "escaped": "It got away! Cast again.",
+        "clean": "It's already clean!"
       },
       "crops": {
         "carrot": "Carrot",
@@ -2967,6 +2971,13 @@
         "dog": "Dog",
         "cat": "Cat",
         "fountain": "Fountain"
+      },
+      "trees": {
+        "apple": "Apple tree",
+        "orange": "Orange tree",
+        "cherry": "Cherry tree",
+        "lemon": "Lemon tree",
+        "pine": "Little Christmas tree"
       }
     },
     "storyMaker": {

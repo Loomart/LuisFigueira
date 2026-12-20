@@ -2923,8 +2923,8 @@
     },
     "farm": {
       "goal": "Plante, arrose et récolte pour faire grandir ta ferme !",
-      "help": "Choisis une graine en bas et touche la terre pour planter. Touche la goutte 💧 pour arroser (ça pousse deux fois plus vite). Quand ça brille ✨, touche pour récolter. Touche les animaux pour les nourrir 🌾, puis ils te donnent un cadeau.",
-      "boardLabel": "Ferme : potagers à gauche et enclos des animaux à droite",
+      "help": "Choisis une graine en bas et touche la terre pour planter. Touche la goutte 💧 pour arroser. Quand ça brille ✨, touche pour récolter. Arrache les mauvaises herbes ✋, arrose les arbres et balaie leurs feuilles 🧹, nourris les animaux 🌾, nettoie la maison 🧽 et pêche dans l'étang 🎣 : touche l'eau et, quand ❗ apparaît, touche vite !",
+      "boardLabel": "Ferme : maison et potagers à gauche ; enclos, arbres fruitiers et étang à droite",
       "coinsLabel_one": "{{count}} pièce",
       "coinsLabel_other": "{{count}} pièces",
       "xpLabel": "Étoiles pour le niveau suivant",
@@ -2934,6 +2934,7 @@
       "seeds": "Graines",
       "tabs": {
         "animals": "Animaux",
+        "trees": "Arbres",
         "decor": "Décorations",
         "land": "Terrain"
       },
@@ -2958,7 +2959,10 @@
         "growing": "Ça pousse. Encore {{seconds}} s.",
         "busy": "Il prépare son cadeau.",
         "full": "Plus de place",
-        "landFull": "Tu as déjà tous les potagers !"
+        "landFull": "Tu as déjà tous les potagers !",
+        "wait": "Attends que ça morde… quand ❗ apparaît, touche !",
+        "escaped": "Il s'est échappé ! Relance.",
+        "clean": "C'est déjà propre !"
       },
       "crops": {
         "carrot": "Carotte",
@@ -2982,6 +2986,13 @@
         "dog": "Chien",
         "cat": "Chat",
         "fountain": "Fontaine"
+      },
+      "trees": {
+        "apple": "Pommier",
+        "orange": "Oranger",
+        "cherry": "Cerisier",
+        "lemon": "Citronnier",
+        "pine": "Petit sapin de Noël"
       }
     },
     "storyMaker": {
