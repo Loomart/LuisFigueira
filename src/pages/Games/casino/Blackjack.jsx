@@ -1,15 +1,18 @@
-import { useEffect, useState } from 'react';
+import { Suspense, lazy, useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useResumeState } from '../../../lib/gameResume';
 import { randomRng } from '../../../games/casino/cards';
 import * as bj from '../../../games/casino/blackjack';
 import { earn, spend, useWallet } from '../../../games/casino/wallet';
 import { sfx } from '../../../games/casino/sfx';
+import { hasWebGL } from '../../../games/casino/croupier3d/webgl';
 import CasinoBar from './CasinoBar';
 import CasinoLounge from './CasinoLounge';
 import ChipPicker from './ChipPicker';
 import PlayingCard from './PlayingCard';
 import './Casino.css';
+
+const Croupier3D = lazy(() => import('./Croupier3D'));
 
 const GAME = 'blackjack';
 const rng = randomRng();
@@ -28,19 +31,42 @@ const Blackjack = () => {
   const [chip, setChip] = useResumeState(GAME, 'chip', 5);
   const [hint, setHint] = useState('');
   const [message, setMessage] = useState('');
+  // Mesa 3D con croupier (si el navegador tiene WebGL) o la mesa 2D de siempre.
+  const [canUse3d, setCanUse3d] = useState(hasWebGL);
+  const [want3d, setWant3d] = useResumeState(GAME, 'view3d', true);
+  const use3d = canUse3d && want3d;
+  // Mientras el croupier reparte no se enseñan totales ni resultados.
+  const [busy, setBusy] = useState(false);
+  const dealing = use3d && busy;
 
   const playing = table.phase === 'play';
   const done = table.phase === 'done';
   const staked = playing ? table.hands.reduce((a, h) => a + h.bet, 0) : 0;
 
   // Al terminar una mano se cobra lo ganado (una sola vez, también si se vuelve a abrir el juego).
+  // El sonido de ganar o perder espera a que el croupier termine de repartir.
+  const [result, setResult] = useState(null);
   useEffect(() => {
     if (table.phase !== 'done' || table.paidOut) return;
     earn(table.returned);
     setTable({ ...table, paidOut: true });
-    if (table.net > 0) sfx.win(table.hands.some((h) => h.result === 'blackjack'));
-    else if (table.net < 0) sfx.lose();
+    setResult({ net: table.net, bj: table.hands.some((h) => h.result === 'blackjack') });
   }, [table, setTable]);
+  useEffect(() => {
+    if (!result || dealing) return;
+    if (result.net > 0) sfx.win(result.bj);
+    else if (result.net < 0) sfx.lose();
+    setResult(null);
+  }, [result, dealing]);
+
+  // Lo que el croupier 3D tiene que poner en la mesa.
+  const view = useMemo(() => ({
+    round: table.round || 0,
+    dealer: table.dealer,
+    hidden: table.phase === 'play',
+    hands: table.hands.map((h) => ({ cards: h.cards, bet: h.bet, result: h.result })),
+  }), [table]);
+  const onSound = useMemo(() => ({ card: () => sfx.card(), chip: () => sfx.chip() }), []);
 
   const addChip = () => {
     if (playing) return;
@@ -56,15 +82,15 @@ const Blackjack = () => {
     if (!spend(amount)) { setMessage(t('games.casino.notEnough')); return; }
     setMessage('');
     setHint('');
-    sfx.card();
-    setTable(bj.deal({ ...table, paidOut: false }, amount, rng));
+    if (use3d) setBusy(true); else sfx.card();
+    setTable(bj.deal({ ...table, paidOut: false, round: (table.round || 0) + 1 }, amount, rng));
   };
 
   const run = (fn, extra = 0) => {
     if (extra && !spend(extra)) { setMessage(t('games.casino.notEnough')); return; }
     setMessage('');
     setHint('');
-    sfx.card();
+    if (use3d) setBusy(true); else sfx.card();
     setTable(fn(table, rng));
   };
 
@@ -99,36 +125,73 @@ const Blackjack = () => {
   return (
     <div className="casino casino-blackjack">
       <CasinoBar inPlay={staked || (!playing ? bet : 0)} />
-      <div className="felt bj-felt">
-        <div className="bj-row">
-          <span className="bj-who">{t('games.casino.blackjack.dealer')}</span>
-          <div className="bj-cards">
-            {dealerCards.map((c, i) => <PlayingCard key={i} card={c} hidden={dealerHidden && i === 1} delay={i * 80} />)}
-          </div>
-          {dealerCards.length > 0 && (dealerHidden ? <span className="bj-total">{bj.cardValue(dealerCards[0])}</span> : <Total cards={dealerCards} />)}
-        </div>
-        <p className="bj-rule">{t('games.casino.blackjack.tableRule')}</p>
-        <div className="bj-hands">
-          {table.hands.map((h, i) => (
-            <div key={i} className={`bj-hand${playing && i === table.active ? ' bj-active' : ''}${h.result ? ` bj-${h.result}` : ''}`}>
-              <div className="bj-cards">
-                {h.cards.map((c, k) => <PlayingCard key={k} card={c} delay={k * 80} />)}
-              </div>
-              <div className="bj-hand-info">
-                <Total cards={h.cards} />
+      {use3d ? (
+        <div className="felt bj-felt bj-felt-3d">
+          <Suspense fallback={<div className="bj-3d bj-3d-loading" />}>
+            <Croupier3D view={view} onBusy={setBusy} onSound={onSound} onFail={() => setCanUse3d(false)} />
+          </Suspense>
+          {dealerCards.length > 0 && !dealing && (
+            <span className="bj-3d-dealer">
+              {t('games.casino.blackjack.dealer')}{' '}
+              {dealerHidden ? <span className="bj-total">{bj.cardValue(dealerCards[0])}</span> : <Total cards={dealerCards} />}
+            </span>
+          )}
+          <div className="bj-3d-hands">
+            {table.hands.map((h, i) => (
+              <div key={i} className={`bj-hand-info bj-3d-hand${playing && i === table.active && !dealing ? ' bj-active' : ''}${h.result && !dealing ? ` bj-${h.result}` : ''}`}>
+                {!dealing && <Total cards={h.cards} />}
                 <span className="bj-bet">🪙 {h.bet}</span>
-                {h.result && (
+                {h.result && !dealing && (
                   <span className="bj-result">
                     {t(`games.casino.blackjack.results.${h.result}`)}
                     {h.returned > h.bet ? ` +${h.returned - h.bet}` : ''}
                   </span>
                 )}
               </div>
-            </div>
-          ))}
-          {!table.hands.length && <p className="bj-empty">{t('games.casino.blackjack.placeBet')}</p>}
+            ))}
+            {!table.hands.length && <p className="bj-empty">{t('games.casino.blackjack.placeBet')}</p>}
+          </div>
+          <button type="button" className="casino-btn casino-btn-ghost bj-view-toggle" onClick={() => setWant3d(false)}>
+            {t('games.casino.blackjack.view2d')}
+          </button>
         </div>
-      </div>
+      ) : (
+        <div className="felt bj-felt">
+          {canUse3d && (
+            <button type="button" className="casino-btn casino-btn-ghost bj-view-toggle" onClick={() => setWant3d(true)}>
+              {t('games.casino.blackjack.view3d')}
+            </button>
+          )}
+          <div className="bj-row">
+            <span className="bj-who">{t('games.casino.blackjack.dealer')}</span>
+            <div className="bj-cards">
+              {dealerCards.map((c, i) => <PlayingCard key={i} card={c} hidden={dealerHidden && i === 1} delay={i * 80} />)}
+            </div>
+            {dealerCards.length > 0 && (dealerHidden ? <span className="bj-total">{bj.cardValue(dealerCards[0])}</span> : <Total cards={dealerCards} />)}
+          </div>
+          <p className="bj-rule">{t('games.casino.blackjack.tableRule')}</p>
+          <div className="bj-hands">
+            {table.hands.map((h, i) => (
+              <div key={i} className={`bj-hand${playing && i === table.active ? ' bj-active' : ''}${h.result ? ` bj-${h.result}` : ''}`}>
+                <div className="bj-cards">
+                  {h.cards.map((c, k) => <PlayingCard key={k} card={c} delay={k * 80} />)}
+                </div>
+                <div className="bj-hand-info">
+                  <Total cards={h.cards} />
+                  <span className="bj-bet">🪙 {h.bet}</span>
+                  {h.result && (
+                    <span className="bj-result">
+                      {t(`games.casino.blackjack.results.${h.result}`)}
+                      {h.returned > h.bet ? ` +${h.returned - h.bet}` : ''}
+                    </span>
+                  )}
+                </div>
+              </div>
+            ))}
+            {!table.hands.length && <p className="bj-empty">{t('games.casino.blackjack.placeBet')}</p>}
+          </div>
+        </div>
+      )}
 
       {hint && <p className="casino-tip" role="status">💡 {hint}</p>}
       {message && <p className="casino-warn" role="alert">{message}</p>}
@@ -143,7 +206,7 @@ const Blackjack = () => {
         </div>
       ) : (
         <div className="bj-betting">
-          {done && (
+          {done && !dealing && (
             <p className={`casino-outcome ${table.net > 0 ? 'is-win' : table.net < 0 ? 'is-lose' : ''}`} role="status">
               {table.net > 0 ? t('games.casino.win', { count: table.net }) : table.net < 0 ? t('games.casino.lose', { count: -table.net }) : t('games.casino.blackjack.results.push')}
             </p>

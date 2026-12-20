@@ -35,6 +35,15 @@ Con `useResumeState`: apuestas puestas, últimos números y ficha de la ruleta; 
 
 `npm run verify:casino` (también en CI): coberturas y pagos de la ruleta, 120 000 manos de blackjack con estrategia básica (retorno ≈ 99,5 %), manos de póquer conocidas y 1000 manos de Hold'em entre rivales sin crear ni perder monedas, y el RTP de cada tragaperras con 400 000 tiradas (debe quedar entre 92 % y 98 %; hoy ≈ 96 %). Al cambiar pesos o premios de una máquina, vuelve a lanzarlo.
 
+## Croupier 3D (blackjack)
+
+`src/games/casino/croupier3d/scene.js` (Three.js) + `src/pages/Games/casino/Croupier3D.jsx` (cargado con `React.lazy`, así Three.js solo se descarga al abrir el blackjack). Sin modelos descargados: el croupier son cápsulas y esferas, y los brazos se colocan con cinemática inversa de dos huesos (hombro, codo, muñeca). Cartas, tapete, fichas y fondo se dibujan en `canvas` como texturas.
+
+- `Blackjack.jsx` pasa una vista (`round`, cartas de la banca y de cada mano, apuestas, resultados). La escena la compara con lo que hay en la mesa y pone en cola lo que falta: recoger la mano anterior, poner las fichas, mover cartas al separar, repartir (primer reparto jugador-banca-jugador-banca), destapar la oculta antes de que la banca saque, cobrar lo perdido y pagar lo ganado. `round` sube en cada reparto (se guarda en la mesa).
+- Las reglas no cambian: el estado se calcula al momento y la escena solo lo anima. Mientras reparte (`onBusy`) no se enseñan totales, resultados ni el sonido de ganar/perder; las monedas se cobran al momento.
+- Al abrir con una mano a medias, la mesa se coloca sin animar. Con movimiento reducido todo pasa de golpe y solo se dibuja cuando algo cambia.
+- Botón «Mesa 2D» / «🎩 Croupier 3D» (`useResumeState('blackjack', 'view3d')`); sin WebGL (`webgl.js`) o si la escena falla, mesa 2D.
+
 ## Sonido y voz
 
 Efectos cortos con Web Audio (`sfx.js`), que avisan con `pingGameSound`. Sin voz: no hay frases en el inventario de voces.
