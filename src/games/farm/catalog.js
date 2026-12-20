@@ -15,10 +15,10 @@ export const CROPS = [
 
 /** Animales: precio, cada cuánto dan su producto tras comer, monedas y XP al recogerlo. */
 export const ANIMALS = [
-  { id: 'chicken', emoji: '🐔', product: '🥚', cost: 100, time: 60, sell: 15, xp: 2, level: 2 },
-  { id: 'cow', emoji: '🐄', product: '🥛', cost: 250, time: 180, sell: 45, xp: 5, level: 3 },
-  { id: 'sheep', emoji: '🐑', product: '🧶', cost: 400, time: 300, sell: 70, xp: 7, level: 5 },
-  { id: 'bee', emoji: '🐝', product: '🍯', cost: 600, time: 480, sell: 120, xp: 10, level: 6 },
+  { id: 'chicken', emoji: '🐔', product: '🥚', productId: 'egg', cost: 100, time: 60, sell: 15, xp: 2, level: 2 },
+  { id: 'cow', emoji: '🐄', product: '🥛', productId: 'milk', cost: 250, time: 180, sell: 45, xp: 5, level: 3 },
+  { id: 'sheep', emoji: '🐑', product: '🧶', productId: 'wool', cost: 400, time: 300, sell: 70, xp: 7, level: 5 },
+  { id: 'bee', emoji: '🐝', product: '🍯', productId: 'honey', cost: 600, time: 480, sell: 120, xp: 10, level: 6 },
 ];
 
 /**
@@ -91,3 +91,54 @@ export const cropById = (id) => CROPS.find((c) => c.id === id);
 export const animalById = (id) => ANIMALS.find((a) => a.id === id);
 export const treeById = (id) => TREES.find((t) => t.id === id);
 export const decorById = (id) => DECOR.find((d) => d.id === id);
+
+// ---------- Armazém del granero, cocina, pedidos y estaciones ----------
+
+/** Lo que da cada árbol al recogerlo (el pinito da regalos). */
+export const treeItem = (treeId) => (treeId === 'pine' ? 'gift' : treeId);
+
+/**
+ * Todo lo que se puede guardar en el granero: id → { emoji, value }. `value` es lo que vale
+ * una unidad (para calcular premios de pedidos). Se rellena con el resto del catálogo.
+ */
+export const ITEMS = {};
+CROPS.forEach((c) => { ITEMS[c.id] = { emoji: c.emoji, value: c.sell, level: c.level }; });
+ANIMALS.forEach((a) => { ITEMS[a.productId] = { emoji: a.product, value: a.sell, level: a.level, from: a.id }; });
+TREES.forEach((t) => { ITEMS[treeItem(t.id)] = { emoji: t.emoji, value: t.sell, level: t.level, from: t.id }; });
+CATCHES.filter((c) => c.id !== 'boot').forEach((c) => { ITEMS[c.id] = { emoji: c.emoji, value: c.sell, level: 1, fish: true }; });
+
+/** Recetas de la cocina: ingredientes del granero → monedas y XP al momento. */
+export const RECIPES = [
+  { id: 'salad', emoji: '🥗', needs: { carrot: 2, tomato: 1 }, sell: 45, xp: 4, level: 1 },
+  { id: 'soup', emoji: '🍲', needs: { carrot: 2, tomato: 2, corn: 1 }, sell: 95, xp: 7, level: 2 },
+  { id: 'omelette', emoji: '🍳', needs: { egg: 2, tomato: 1 }, sell: 70, xp: 5, level: 2 },
+  { id: 'pancakes', emoji: '🥞', needs: { egg: 2, milk: 1 }, sell: 140, xp: 9, level: 3 },
+  { id: 'applePie', emoji: '🥧', needs: { apple: 3, egg: 1 }, sell: 170, xp: 10, level: 3 },
+  { id: 'juice', emoji: '🧃', needs: { orange: 3 }, sell: 210, xp: 11, level: 3 },
+  { id: 'cake', emoji: '🎂', needs: { egg: 2, milk: 1, strawberry: 2 }, sell: 260, xp: 14, level: 4 },
+  { id: 'fishDish', emoji: '🍱', needs: { fish: 2, tropical: 1, carrot: 1 }, sell: 90, xp: 6, level: 2 },
+  { id: 'scarf', emoji: '🧣', needs: { wool: 2 }, sell: 190, xp: 10, level: 5 },
+  { id: 'lemonade', emoji: '🥤', needs: { lemon: 2, honey: 1 }, sell: 420, xp: 20, level: 6 },
+  { id: 'christmasCookies', emoji: '🍪', needs: { egg: 1, milk: 1, gift: 1 }, sell: 150, xp: 9, level: 2, season: 'christmas' },
+];
+
+/** Vecinos que hacen pedidos (animales del bosque, sin nombres de personas). */
+export const NEIGHBOURS = ['🐻', '🦊', '🐰', '🦉', '🐸', '🦔', '🐿️', '🦡'];
+export const ORDER_COUNT = 3;
+export const ORDER_BONUS = 1.6; // un pedido paga esto × lo que valen sus cosas
+
+/**
+ * Estaciones del juego: se suceden cada SEASON_MINUTES (reloj real), cambian el paisaje y las
+ * cosechas de temporada (`crops`) se venden por SEASON_BONUS × su precio.
+ */
+export const SEASON_MINUTES = 15;
+export const SEASON_BONUS = 1.5;
+export const SEASONS = [
+  { id: 'spring', emoji: '🌸', crops: ['strawberry', 'tomato'] },
+  { id: 'summer', emoji: '☀️', crops: ['watermelon', 'sunflower', 'corn'] },
+  { id: 'autumn', emoji: '🍂', crops: ['pumpkin', 'carrot'] },
+  { id: 'winter', emoji: '❄️', crops: ['carrot', 'tomato'] },
+];
+export const seasonAt = (now) => SEASONS[Math.floor(now / (SEASON_MINUTES * 60000)) % SEASONS.length];
+/** Milisegundos que le quedan a la estación de `now`. */
+export const seasonLeft = (now) => SEASON_MINUTES * 60000 - (now % (SEASON_MINUTES * 60000));

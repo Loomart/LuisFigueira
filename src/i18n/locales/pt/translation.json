@@ -2928,7 +2928,7 @@
     },
     "farm": {
       "goal": "Planta, rega e colhe para fazer crescer a tua quinta!",
-      "help": "Escolhe uma semente em baixo e toca na terra para plantar. Toca na gota 💧 para regar. Quando brilhar ✨, toca para colher. Arranca as ervas daninhas ✋, rega as árvores e varre as folhas 🧹, dá de comer aos animais 🌾, limpa o celeiro 🧽 e pesca no lago 🎣: toca na água e, quando aparecer ❗, toca depressa!",
+      "help": "Escolhe uma semente em baixo e toca na terra para plantar. Toca na gota 💧 para regar. Quando brilhar ✨, toca para colher. Arranca as ervas daninhas ✋, rega as árvores e varre as folhas 🧹, dá de comer aos animais 🌾, limpa o celeiro 🧽 e pesca no lago 🎣: toca na água e, quando aparecer ❗, toca depressa! No celeiro 🧺 cozinhas receitas e entregas pedidos aos vizinhos.",
       "boardLabel": "Quinta: celeiro e hortas à esquerda; cercado, árvores de fruto e lago à direita",
       "coinsLabel_one": "{{count}} moeda",
       "coinsLabel_other": "{{count}} moedas",
@@ -2967,7 +2967,9 @@
         "landFull": "Já tens todas as hortas!",
         "wait": "Espera que o peixe morda… quando aparecer ❗, toca!",
         "escaped": "Fugiu! Lança outra vez.",
-        "clean": "Já está limpo!"
+        "clean": "Já está limpo!",
+        "missing": "Faltam-te coisas no celeiro.",
+        "notSeason": "Esta receita é só do Natal."
       },
       "crops": {
         "carrot": "Cenoura",
@@ -2998,6 +3000,61 @@
         "cherry": "Cerejeira",
         "lemon": "Limoeiro",
         "pine": "Pinheirinho de Natal"
+      },
+      "barn": "Celeiro",
+      "barnTabs": {
+        "orders": "Pedidos",
+        "kitchen": "Cozinha",
+        "storage": "Armazém"
+      },
+      "storageEmpty": "Ainda não há nada guardado. O que colhes, apanhas e pescas fica guardado aqui.",
+      "cook": "Cozinhar",
+      "deliver": "Entregar",
+      "skipLabel": "Trocar este pedido por outro",
+      "ordersHelp": "Os vizinhos do bosque pedem-te coisas do celeiro. Entrega-lhas e pagam-te mais!",
+      "readyOrders_one": "{{count}} pedido pronto para entregar",
+      "readyOrders_other": "{{count}} pedidos prontos para entregar",
+      "seasons": {
+        "spring": "Primavera",
+        "summer": "Verão",
+        "autumn": "Outono",
+        "winter": "Inverno"
+      },
+      "seasonHelp": "As estações mudam a cada poucos minutos. As sementes com o desenho da estação vendem-se mais caras.",
+      "inSeason": "Da época: vende-se mais cara",
+      "items": {
+        "carrot": "Cenoura",
+        "tomato": "Tomate",
+        "corn": "Milho",
+        "strawberry": "Morango",
+        "sunflower": "Girassol",
+        "pumpkin": "Abóbora",
+        "watermelon": "Melancia",
+        "egg": "Ovo",
+        "milk": "Leite",
+        "wool": "Lã",
+        "honey": "Mel",
+        "apple": "Maçã",
+        "orange": "Laranja",
+        "cherry": "Cereja",
+        "lemon": "Limão",
+        "gift": "Presente",
+        "fish": "Peixe",
+        "tropical": "Peixe tropical",
+        "blowfish": "Peixe-balão"
+      },
+      "recipes": {
+        "salad": "Salada",
+        "soup": "Sopa de legumes",
+        "omelette": "Omelete",
+        "pancakes": "Panquecas",
+        "applePie": "Tarte de maçã",
+        "juice": "Sumo de laranja",
+        "cake": "Bolo de morango",
+        "fishDish": "Peixe com legumes",
+        "scarf": "Cachecol de lã",
+        "lemonade": "Limonada com mel",
+        "christmasCookies": "Bolachas de Natal"
       }
     },
     "storyMaker": {

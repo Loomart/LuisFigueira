@@ -7,10 +7,14 @@ import { useGameSettings } from '../../hooks/useGameSettings';
 import { STORAGE_KEYS } from '../../config/constants';
 import { createFarm } from '../../games/farm';
 import { isChristmasSeason } from '../../config/christmas';
-import { CROPS, ANIMALS, TREES, DECOR, PLOT_COUNT, plotPrice, xpForLevel } from '../../games/farm/catalog';
+import {
+  CROPS, ANIMALS, TREES, DECOR, PLOT_COUNT, plotPrice, xpForLevel, seasonAt,
+} from '../../games/farm/catalog';
 import {
   newFarm, sanitize, levelOf, tapPlot, tapPen, tapTree, tapPond, tapHouse, passTime, buyPlot, buyItem, whyNot, unlocksAt,
+  cook, deliver, skipOrder, fillOrders, canDeliver,
 } from '../../games/farm/model';
+import FarmBarn from './FarmBarn';
 import './Farm.css';
 
 // La granja se guarda en localStorage solo con consentimiento de preferencias; si no,
@@ -51,7 +55,7 @@ const Shop = ({ farm, snowy, onBuy, onBuyPlot, onClose, onRestart, startTab }) =
   const price = plotPrice(farm.unlocked);
 
   return (
-    <div className="farm-overlay" role="dialog" aria-modal="true" aria-label={t('games.farm.shop')}>
+    <div className="farm-overlay farm-overlay--panel" role="dialog" aria-modal="true" aria-label={t('games.farm.shop')}>
       <div className="farm-shop">
         <div className="farm-shop-head">
           <h3>🛒 {t('games.farm.shop')}</h3>
@@ -138,6 +142,9 @@ const Farm = () => {
   const [farm, setFarm] = useState(() => loadFarm(canPersist));
   const [seed, setSeed] = useState('carrot');
   const [shop, setShop] = useState(null); // null o pestaña inicial
+  const [barn, setBarn] = useState(null); // null o pestaña inicial del granero
+  // Estación del juego (cambia cada pocos minutos de reloj real).
+  const [season, setSeason] = useState(() => seasonAt(Date.now()));
   const [askPlot, setAskPlot] = useState(false);
   const [toast, setToast] = useState(null);
   const [levelUp, setLevelUp] = useState(null);
@@ -203,14 +210,16 @@ const Farm = () => {
     return () => { boardRef.current = null; board.destroy(); clearTimeout(toastTimer.current); };
   }, [onResult]);
 
-  useEffect(() => { boardRef.current?.setFarm(farm, speed, snowy); }, [farm, speed, snowy]);
+  useEffect(() => { boardRef.current?.setFarm(farm, speed, snowy, season.id); }, [farm, speed, snowy, season]);
 
   // Con el tiempo salen malas hierbas, se ensucia la casa y (en Navidad) nieva en la puerta.
   useEffect(() => {
     const tick = () => {
       const { speed: sp, snowy: sn } = live.current;
-      const next = passTime(farmRef.current, Date.now(), { speed: sp, snowy: sn });
+      const now = Date.now();
+      const next = fillOrders(passTime(farmRef.current, now, { speed: sp, snowy: sn }));
       if (next !== farmRef.current) commit(next);
+      setSeason((prev) => (prev.id === seasonAt(now).id ? prev : seasonAt(now)));
     };
     tick();
     const id = setInterval(tick, 3000);
@@ -236,6 +245,16 @@ const Farm = () => {
       boardRef.current?.effect('plot', res.index, { kind: 'unlock', text: '🎉' });
     }
   };
+  // Granero: cocinar y entregar pedidos. El efecto sale sobre la puerta del granero.
+  const onBarnResult = (res) => {
+    onResult(res);
+    if (!res.msg && res.fx) res.fx.forEach((fx) => boardRef.current?.effect('house', 2, fx));
+  };
+  const onCook = (id) => onBarnResult(cook(farmRef.current, id, snowy));
+  const onDeliver = (id) => onBarnResult(deliver(farmRef.current, id));
+  const onSkip = (id) => commit(skipOrder(farmRef.current, id).state);
+  const readyOrders = farm.orders.filter((o) => canDeliver(farm, o)).length;
+
   const onRestart = () => {
     commit(newFarm());
     setSeed('carrot');
@@ -261,9 +280,18 @@ const Farm = () => {
             <span style={{ width: `${Math.round(((farm.xp - xpFrom) / (xpTo - xpFrom)) * 100)}%` }} />
           </span>
         </span>
-        <button type="button" className="farm-btn farm-btn--primary" onClick={() => { setAskPlot(false); setShop('animals'); }}>
-          🛒 {t('games.farm.shop')}
-        </button>
+        <span className="farm-season" title={t('games.farm.seasonHelp')}>
+          {season.emoji} {t(`games.farm.seasons.${season.id}`)}
+        </span>
+        <span className="farm-hud-buttons">
+          <button type="button" className="farm-btn" onClick={() => { setAskPlot(false); setShop(null); setBarn('orders'); }}>
+            🧺 {t('games.farm.barn')}
+            {readyOrders > 0 && <span className="farm-badge" aria-label={t('games.farm.readyOrders', { count: readyOrders })}>{readyOrders}</span>}
+          </button>
+          <button type="button" className="farm-btn farm-btn--primary" onClick={() => { setAskPlot(false); setBarn(null); setShop('animals'); }}>
+            🛒 {t('games.farm.shop')}
+          </button>
+        </span>
       </div>
 
       <div className="farm-board-wrap">
@@ -300,6 +328,17 @@ const Farm = () => {
             </div>
           </div>
         )}
+        {barn && (
+          <FarmBarn
+            farm={farm}
+            christmas={snowy}
+            startTab={barn}
+            onCook={onCook}
+            onDeliver={onDeliver}
+            onSkip={onSkip}
+            onClose={() => setBarn(null)}
+          />
+        )}
         {shop && (
           <Shop
             farm={farm}
@@ -316,6 +355,7 @@ const Farm = () => {
       <div className="farm-seeds" role="radiogroup" aria-label={t('games.farm.seeds')}>
         {CROPS.map((c) => {
           const locked = c.level > level;
+          const hot = !locked && season.crops.includes(c.id);
           return (
             <button
               key={c.id}
@@ -325,8 +365,9 @@ const Farm = () => {
               disabled={locked}
               className={`farm-seed${seed === c.id ? ' is-on' : ''}${!locked && farm.coins < c.cost ? ' is-poor' : ''}`}
               onClick={() => setSeed(c.id)}
-              title={t(`games.farm.crops.${c.id}`)}
+              title={hot ? `${t(`games.farm.crops.${c.id}`)} · ${t('games.farm.inSeason')}` : t(`games.farm.crops.${c.id}`)}
             >
+              {hot && <span className="farm-seed-hot" aria-label={t('games.farm.inSeason')}>{season.emoji}</span>}
               <span className="farm-seed-emoji" aria-hidden="true">{locked ? '🔒' : c.emoji}</span>
               <span className="farm-seed-name">{t(`games.farm.crops.${c.id}`)}</span>
               <span className="farm-seed-cost">{locked ? t('games.farm.level', { n: c.level }) : `🪙 ${c.cost}`}</span>

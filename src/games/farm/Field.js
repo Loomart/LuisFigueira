@@ -107,23 +107,24 @@ export default class Field extends Phaser.Scene {
       this.tweens.add({ targets: c, x: x + 60 + k * 20, duration: 9000 + k * 2500, yoyo: true, repeat: -1, ease: 'Sine.inOut' });
     });
 
-    // Marco del huerto.
+    // Marco del huerto, valla del corral y tierra de los árboles: por encima del color de la estación.
+    const f = this.add.graphics().setDepth(0.7);
     const fw = COLS * PLOT_W + (COLS - 1) * PLOT_GAP;
     const fh = 4 * PLOT_H + 3 * PLOT_GAP;
-    g.fillStyle(0x8b5a2b, 1).fillRoundedRect(FIELD_X - 14, FIELD_Y - 14, fw + 28, fh + 28, 18);
-    g.fillStyle(0x6b4423, 1).fillRoundedRect(FIELD_X - 8, FIELD_Y - 8, fw + 16, fh + 16, 14);
+    f.fillStyle(0x8b5a2b, 1).fillRoundedRect(FIELD_X - 14, FIELD_Y - 14, fw + 28, fh + 28, 18);
+    f.fillStyle(0x6b4423, 1).fillRoundedRect(FIELD_X - 8, FIELD_Y - 8, fw + 16, fh + 16, 14);
 
     // Corral: una fila de cuatro sitios con valla.
     const pw = PEN_COUNT * PEN_W + (PEN_COUNT - 1) * PEN_GAP;
-    g.fillStyle(0x9ad27f, 1).fillRoundedRect(RIGHT_X - 10, PEN_Y - 10, pw + 20, PEN_H + 20, 16);
-    g.lineStyle(5, 0xf5f0e1, 1).strokeRoundedRect(RIGHT_X - 10, PEN_Y - 10, pw + 20, PEN_H + 20, 16);
-    g.lineStyle(3, 0xd6cdb4, 1);
+    f.fillStyle(0x9ad27f, 1).fillRoundedRect(RIGHT_X - 10, PEN_Y - 10, pw + 20, PEN_H + 20, 16);
+    f.lineStyle(5, 0xf5f0e1, 1).strokeRoundedRect(RIGHT_X - 10, PEN_Y - 10, pw + 20, PEN_H + 20, 16);
+    f.lineStyle(3, 0xd6cdb4, 1);
     for (let x = RIGHT_X; x <= RIGHT_X + pw; x += 32) g.lineBetween(x, PEN_Y - 18, x, PEN_Y - 4);
 
     // Frutales: tierra bajo cada árbol.
     for (let i = 0; i < TREE_COUNT; i += 1) {
       const r = treeRect(i);
-      g.fillStyle(0x8a6a3c, 0.55).fillEllipse(r.x + r.w / 2, r.y + r.h - 16, 104, 26);
+      f.fillStyle(0x8a6a3c, 0.55).fillEllipse(r.x + r.w / 2, r.y + r.h - 16, 104, 26);
     }
   }
 
@@ -591,11 +592,49 @@ export default class Field extends Phaser.Scene {
   }
 
   // ---------- Órdenes desde React ----------
-  setFarm(farm, speed = 1, snowy = false) {
+  setFarm(farm, speed = 1, snowy = false, season = 'spring') {
     this.farm = farm;
     this.speed = speed;
     this.snowy = snowy;
+    this.setSeason(season);
     this.refresh();
+  }
+
+  // ---------- Estaciones ----------
+  /** Cambia el color del campo y lo que cae del cielo según la estación. */
+  setSeason(id) {
+    if (id === this.season) return;
+    this.season = id;
+    if (!this.seasonG) {
+      this.seasonG = this.add.graphics().setDepth(0.6);
+      this.time.addEvent({ delay: 900, loop: true, callback: () => this.seasonParticle() });
+    }
+    const g = this.seasonG;
+    g.clear();
+    if (id === 'summer') g.fillStyle(0xfde047, 0.1).fillRect(0, 126, WIDTH, HEIGHT - 126);
+    if (id === 'autumn') g.fillStyle(0xd97706, 0.22).fillRect(0, 126, WIDTH, HEIGHT - 126);
+    if (id === 'winter') {
+      g.fillStyle(0xffffff, 0.4).fillRect(0, 126, WIDTH, HEIGHT - 126);
+      g.fillStyle(0xffffff, 0.9).fillEllipse(300, 132, 700, 22).fillEllipse(820, 134, 640, 24);
+    }
+  }
+
+  seasonParticle() {
+    const icon = { spring: '🌸', summer: '🦋', autumn: '🍂', winter: '❄️' }[this.season];
+    if (!icon || (this.season === 'summer' && Math.random() < 0.6)) return;
+    const x = Math.random() * WIDTH;
+    const p = emoji(this, x, -20, icon, this.season === 'summer' ? 26 : 20).setDepth(7).setAlpha(0.85);
+    if (this.season === 'summer') {
+      // La mariposa cruza volando en vez de caer.
+      p.setPosition(-20, 160 + Math.random() * 400);
+      this.tweens.add({ targets: p, x: WIDTH + 20, duration: 9000, onComplete: () => { this.tweens.killTweensOf(p); p.destroy(); } });
+      this.tweens.add({ targets: p, y: p.y - 40, duration: 700, yoyo: true, repeat: -1, ease: 'Sine.inOut' });
+      return;
+    }
+    this.tweens.add({
+      targets: p, y: HEIGHT + 20, x: x + (Math.random() * 160 - 80), angle: Math.random() * 360,
+      duration: 6000 + Math.random() * 3000, ease: 'Linear', onComplete: () => p.destroy(),
+    });
   }
 
   refresh() {
