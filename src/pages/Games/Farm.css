@@ -97,6 +97,15 @@
 .farm-btn:disabled { opacity: 0.45; cursor: default; }
 .farm-btn--primary { color: #fff; background: var(--farm-green); border-color: var(--farm-green); }
 .farm-btn--danger { color: #fff; background: #dc2626; border-color: #dc2626; }
+.farm-full-hint { margin: 0 0 0.6rem; padding: 0.4rem 0.7rem; border-radius: 10px; background: #fef3c7; color: #78350f; font-weight: 700; text-align: center; }
+.farm-ask-emoji { font-size: 2.6rem; line-height: 1; }
+/* Modo «tirar»: aviso arriba del campo. */
+.farm-remove-banner {
+  position: absolute; bottom: 0.4rem; left: 50%; transform: translateX(-50%); z-index: 3;
+  max-width: calc(100% - 1rem); padding: 0.25rem 0.8rem; border-radius: 999px; white-space: nowrap;
+  background: #dc2626; color: #fff; font-weight: 700; font-size: clamp(0.75rem, 2.4vw, 0.95rem); text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25); pointer-events: none;
+}
 .farm-btn--ghost { font-size: 0.9rem; padding: 0.35rem 0.8rem; }
 
 @keyframes farm-pop { from { transform: scale(0.85); opacity: 0; } to { transform: scale(1); opacity: 1; } }
