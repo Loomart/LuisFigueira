@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { useTranslation } from 'react-i18next';
 import useDialog from '../../hooks/useDialog';
@@ -9,14 +9,23 @@ import './Modal.css';
  * Accessible modal: closes on Esc / backdrop click, locks body scroll,
  * moves focus into the dialog, keeps Tab inside it and restores focus on close.
  * `actions` (optional) sit in the header, before the close button.
- * `fullscreenButton` adds a header button that puts the page in full screen (the dialog fills it)
- * (hidden where the browser can't, e.g. iPhone Safari).
+ * `maximizable` adds a ⛶ button inside the content (top-right corner, like the jigsaw's) that makes the
+ * dialog fill the window without its header. It is CSS only (no browser full-screen API), so it also
+ * works on iPhone. Escape leaves it first, without closing. `maximized` / `onMaximizedChange` let the
+ * parent keep the choice between dialogs (otherwise it lives inside the modal).
  */
-const Modal = ({ title, onClose, children, actions, className = '', fullscreenButton = false }) => {
+const Modal = ({
+  title, onClose, children, actions, className = '',
+  maximizable = false, maximized: maximizedProp, onMaximizedChange,
+}) => {
   const { t } = useTranslation();
   const dialogRef = useDialog(onClose);
-  const canFullscreen = fullscreenButton && typeof document !== 'undefined' && document.fullscreenEnabled;
-  const [isFull, setIsFull] = useState(false);
+  const [maxLocal, setMaxLocal] = useState(false);
+  const isMax = maximizable && (maximizedProp ?? maxLocal);
+  const setMax = useCallback((v) => {
+    setMaxLocal(v);
+    onMaximizedChange?.(v);
+  }, [onMaximizedChange]);
 
   // Con un modal abierto la página de detrás está tapada: sus adornos animados no deben gastar batería.
   useEffect(() => {
@@ -25,35 +34,25 @@ const Modal = ({ title, onClose, children, actions, className = '', fullscreenBu
     return () => releaseCalm(id);
   }, []);
 
-  // Pantalla completa de TODA la página (no solo del diálogo): así los avisos y paneles que se pintan
-  // fuera del diálogo (música, tiempo de juego, overlays de las aventuras) siguen visibles y no se queda la pantalla oscura.
-  const enteredRef = useRef(false);
+  // Maximizado, Escape solo sale de maximizar (en captura, antes que el Escape que cierra el diálogo).
   useEffect(() => {
-    if (!canFullscreen) return undefined;
-    const sync = () => {
-      const on = !!document.fullscreenElement;
-      setIsFull(on);
-      if (!on) enteredRef.current = false;
+    if (!isMax) return undefined;
+    const onKey = (e) => {
+      if (e.key !== 'Escape' || e.defaultPrevented) return;
+      e.stopPropagation();
+      e.preventDefault();
+      setMax(false);
     };
-    document.addEventListener('fullscreenchange', sync);
-    return () => {
-      document.removeEventListener('fullscreenchange', sync);
-      if (enteredRef.current && document.fullscreenElement) document.exitFullscreen?.().catch(() => {});
-    };
-  }, [canFullscreen]);
+    window.addEventListener('keydown', onKey, true);
+    return () => window.removeEventListener('keydown', onKey, true);
+  }, [isMax, setMax]);
 
-  const toggleFullscreen = useCallback(() => {
-    if (document.fullscreenElement) document.exitFullscreen?.().catch(() => {});
-    else {
-      enteredRef.current = true;
-      document.documentElement.requestFullscreen?.().catch(() => { enteredRef.current = false; });
-    }
-  }, []);
+  const maxLabel = t(isMax ? 'games.exitFullscreen' : 'games.fullscreen');
 
   return createPortal(
     <div className="modal-backdrop" onClick={onClose}>
       <div
-        className={`modal-dialog ${className}${isFull ? ' modal-dialog--full' : ''}`}
+        className={`modal-dialog ${className}${isMax ? ' modal-dialog--full' : ''}`}
         role="dialog"
         aria-modal="true"
         aria-label={title}
@@ -61,32 +60,33 @@ const Modal = ({ title, onClose, children, actions, className = '', fullscreenBu
         ref={dialogRef}
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="modal-header">
-          <h2 className="modal-title">{title}</h2>
-          {actions && <div className="modal-actions">{actions}</div>}
-          {canFullscreen && (
-            <button
-              type="button"
-              className="modal-fullscreen"
-              onClick={toggleFullscreen}
-              aria-pressed={isFull}
-              aria-label={t(isFull ? 'games.exitFullscreen' : 'games.fullscreen')}
-              title={t(isFull ? 'games.exitFullscreen' : 'games.fullscreen')}
-            >
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                {isFull ? (
-                  <path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5" />
-                ) : (
-                  <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" />
-                )}
-              </svg>
+        {!isMax && (
+          <div className="modal-header">
+            <h2 className="modal-title">{title}</h2>
+            {actions && <div className="modal-actions">{actions}</div>}
+            <button type="button" className="modal-close" onClick={onClose} aria-label={t('games.close')}>
+              ×
             </button>
+          </div>
+        )}
+        <div className="modal-main">
+          <div className="modal-body">{children}</div>
+          {maximizable && (
+            <div className="modal-float">
+              {isMax && actions}
+              <button
+                type="button"
+                className={`modal-maximize${isMax ? ' is-on' : ''}`}
+                onClick={() => setMax(!isMax)}
+                aria-pressed={isMax}
+                aria-label={maxLabel}
+                title={maxLabel}
+              >
+                ⛶
+              </button>
+            </div>
           )}
-          <button type="button" className="modal-close" onClick={onClose} aria-label={t('games.close')}>
-            ×
-          </button>
         </div>
-        <div className="modal-body">{children}</div>
       </div>
     </div>,
     document.body

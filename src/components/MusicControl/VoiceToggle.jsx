@@ -19,7 +19,7 @@ const VoiceToggle = () => {
   return (
     <button
       type="button"
-      className="modal-fullscreen voice-toggle"
+      className="modal-icon-btn voice-toggle"
       onClick={toggle}
       aria-pressed={!enabled}
       aria-label={label}

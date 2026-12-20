@@ -34,3 +34,4 @@ No hay script `verify:*`: el corte y la mesa son deterministas con la semilla. S
 ## Registro de cambios
 
 - 2026-12-19: juego nuevo.
+- 2026-12-20: su botón ⛶ de pantalla completa pasa a ser el modelo del botón «maximizar» de todos los juegos (`maximizable` en `src/components/Modal`). Puzzles lleva `ownMaximize: true` en `games.js` para no tener dos: sigue con el suyo en la barra de herramientas.

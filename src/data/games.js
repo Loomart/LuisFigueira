@@ -149,6 +149,8 @@ export const games = [
     category: 'learn',
     audience: ['kid', 'adult'],
     cover: { colors: ['#fbcfe8', '#7c3aed'], main: '🧩', extras: ['📷', '🦕'] },
+    // Tiene su propio botón ⛶ en la barra de herramientas (el modelo del botón común): sin el de la ventana.
+    ownMaximize: true,
     component: lazy(() => import('../pages/Games/Jigsaw')),
   },
 

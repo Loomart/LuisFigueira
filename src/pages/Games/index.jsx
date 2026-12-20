@@ -66,6 +66,8 @@ const Games = () => {
   const [openIds, setOpenIds] = useState(() => new Set());
   const restored = useRef(false);
   const closeModal = useCallback(() => setSelectedId(null), []);
+  // Maximizar (botón ⛶ dentro del juego): se recuerda en memoria al pasar de un juego a otro.
+  const [maximized, setMaximized] = useState(false);
   const timeLimit = usePlayTime();
   const player = usePlayer();
   // Back from a social / email sign-in (?player=1): reopen the player panel, past the grown-up question.
@@ -306,7 +308,14 @@ const Games = () => {
       )}
 
       {selected && !timeUp && (
-        <Modal title={t(`games.items.${selected.id}.title`)} onClose={closeModal} fullscreenButton actions={<VoiceToggle />}>
+        <Modal
+          title={t(`games.items.${selected.id}.title`)}
+          onClose={closeModal}
+          maximizable={!selected.ownMaximize}
+          maximized={maximized}
+          onMaximizedChange={setMaximized}
+          actions={<VoiceToggle />}
+        >
           {GameComponent ? (
             <GameErrorBoundary key={selected.id} onClose={closeModal}>
               <Suspense fallback={<p>{t('games.loading')}</p>}>

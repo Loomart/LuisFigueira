@@ -77,7 +77,8 @@
   gap: 0.5rem;
 }
 
-.modal-fullscreen {
+/* Small icon button for `actions` in the header (e.g. the voice toggle). */
+.modal-icon-btn {
   background: none;
   border: none;
   color: var(--text-color);
@@ -89,12 +90,69 @@
   align-items: center;
 }
 
-.modal-fullscreen:hover,
-.modal-fullscreen:focus-visible {
+.modal-icon-btn:hover,
+.modal-icon-btn:focus-visible {
   background: var(--bg-alt);
 }
 
-/* Page in full screen: the dialog fills it, the body takes the rest. */
+/* Content area: holds the scrolling body and, over its top-right corner, the floating maximize button
+   (it stays put while the body scrolls). */
+.modal-main {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+}
+
+.modal-main > .modal-body { flex: 1; min-height: 0; }
+
+/* Leave a strip at the top for the floating buttons, so they never cover the game. */
+.modal-main:has(> .modal-float) > .modal-body { padding-top: 3rem; }
+
+.modal-float {
+  position: absolute;
+  top: 0.35rem;
+  right: 0.35rem;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+/* Same look as the jigsaw's ⛶ tool button. */
+.modal-maximize {
+  min-width: 2.5rem;
+  height: 2.5rem;
+  font: inherit;
+  font-size: 1.15rem;
+  font-weight: 800;
+  line-height: 1;
+  cursor: pointer;
+  color: var(--text-color);
+  background: var(--card-bg);
+  border: 2px solid var(--border-color);
+  border-radius: 10px;
+  box-shadow: 0 2px 6px var(--shadow-color);
+  opacity: 0.9;
+}
+
+.modal-maximize:hover,
+.modal-maximize:focus-visible { opacity: 1; }
+.modal-maximize.is-on { background: #7c3aed; border-color: #7c3aed; color: #fff; }
+
+/* Maximized, the header's actions (voice) move next to the button with the same look. */
+.modal-float .modal-icon-btn {
+  margin: 0;
+  height: 2.5rem;
+  min-width: 2.5rem;
+  justify-content: center;
+  background: var(--card-bg);
+  border: 2px solid var(--border-color);
+  border-radius: 10px;
+}
+
+/* Maximized: the dialog fills the window, without header, and the body takes all of it. */
 .modal-dialog--full {
   max-width: none;
   max-height: none;
@@ -104,9 +162,6 @@
   border: none;
 }
 
-.modal-dialog--full .modal-body {
-  flex: 1;
-  min-height: 0;
-}
+.modal-dialog--full .modal-main > .modal-body { padding: 3rem 0.75rem 0.75rem; }
 
 .modal-backdrop:has(.modal-dialog--full) { padding: 0; }
