@@ -136,7 +136,33 @@ as $$
   end;
 $$;
 
+-- How fast a score may grow, per game: {first-time allowance, units per second}.
+-- A score can never rise faster than a person could play, so sending 100000 straight away
+-- is clamped. Keep in the same order of magnitude as the real games (honest players are never
+-- blocked: a clamped score catches up as time passes and the next submission raises it).
+create or replace function public.score_rate(p_game text)
+returns numeric[]
+language sql
+immutable
+set search_path = public
+as $$
+  select case p_game
+    when 'tapTheFly' then array[4000, 40]
+    when 'trafficJam' then array[8, 1.0 / 30]
+    when 'screwJam' then array[20, 1.0 / 20]
+    when 'sudoku' then array[20, 1.0 / 30]
+    when 'maze' then array[18, 1.0 / 20]
+    when 'lettersNumbers' then array[8, 1.0 / 20]
+    when 'timesTables' then array[30, 1.0 / 5]
+    when 'farm' then array[20, 1.0 / 60]
+    else null
+  end;
+$$;
+
 -- Saves a score, keeping the best one. Returns the player's best for that game.
+-- The score is limited by score_limit() and by how much time has passed (score_rate()):
+-- the first one is allowed an initial amount plus the time since the player was created;
+-- later rises only what the time since the last rise allows.
 create or replace function public.submit_score(p_game text, p_score integer)
 returns integer
 language plpgsql
@@ -145,6 +171,11 @@ set search_path = public
 as $$
 declare
   max_score integer := public.score_limit(p_game);
+  rate numeric[] := public.score_rate(p_game);
+  prev integer;
+  ref timestamptz;
+  allowed integer;
+  wanted integer;
   best integer;
 begin
   if auth.uid() is null then
@@ -153,15 +184,31 @@ begin
   if not exists (select 1 from public.players where id = auth.uid()) then
     raise exception 'Primero crea un jugador.' using errcode = '42501';
   end if;
-  if max_score is null then
+  if max_score is null or rate is null then
     raise exception 'Juego desconocido.' using errcode = '22023';
   end if;
   if p_score is null or p_score < 0 or p_score > max_score then
     raise exception 'Puntuación fuera de rango.' using errcode = '22023';
   end if;
 
+  select s.score, s.updated_at into prev, ref
+  from public.scores s where s.player_id = auth.uid() and s.game_id = p_game;
+
+  if not found then
+    select created_at into ref from public.players where id = auth.uid();
+    allowed := floor(rate[1] + rate[2] * extract(epoch from now() - ref));
+  else
+    allowed := prev + floor(rate[2] * extract(epoch from now() - ref));
+  end if;
+
+  wanted := least(p_score, allowed, max_score);
+  if wanted <= 0 then
+    select score into best from public.scores where player_id = auth.uid() and game_id = p_game;
+    return coalesce(best, 0);
+  end if;
+
   insert into public.scores as s (player_id, game_id, score)
-  values (auth.uid(), p_game, p_score)
+  values (auth.uid(), p_game, wanted)
   on conflict (player_id, game_id) do update
     set score = excluded.score, updated_at = now()
     where excluded.score > s.score;
