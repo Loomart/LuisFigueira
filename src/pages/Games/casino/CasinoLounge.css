@@ -1,0 +1,286 @@
+/* Salón de casino alrededor de los juegos: pared con luces, gente que pasa, camarero y bar. */
+
+/* La ventana del juego se viste de casino (oscura con dorado) cuando dentro hay un salón. */
+.modal-dialog:has(.casino-lounge) {
+  background: #12091c;
+  color: #f8f1e4;
+  border-color: rgba(212, 175, 55, 0.55);
+}
+.modal-dialog:has(.casino-lounge) .modal-header {
+  border-bottom-color: rgba(212, 175, 55, 0.45);
+  background: linear-gradient(180deg, #2a0f1f, #12091c);
+  border-radius: inherit;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+.modal-dialog:has(.casino-lounge) .modal-title { color: #f6d365; letter-spacing: 0.02em; }
+.modal-dialog:has(.casino-lounge) .modal-close,
+.modal-dialog:has(.casino-lounge) .modal-fullscreen { color: #f6d365; }
+.modal-dialog:has(.casino-lounge) .modal-body { padding: 0; }
+
+.casino-lounge {
+  /* Los juegos usan estas variables: dentro del salón, siempre tema oscuro de casino. */
+  --text-color: #f8f1e4;
+  --text-muted: #cbbfa8;
+  --card-bg: rgba(28, 16, 38, 0.88);
+  --border-color: rgba(212, 175, 55, 0.4);
+  --shadow-color: rgba(0, 0, 0, 0.55);
+  --bg-alt: rgba(255, 255, 255, 0.08);
+  position: relative;
+  min-height: 100%;
+  color: var(--text-color);
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(246, 211, 101, 0.18), transparent 55%),
+    radial-gradient(circle at 25% 25%, rgba(212, 175, 55, 0.08) 2px, transparent 3px) 0 0 / 28px 28px,
+    radial-gradient(circle at 75% 75%, rgba(160, 30, 60, 0.18) 3px, transparent 4px) 0 0 / 28px 28px,
+    linear-gradient(180deg, #3a0d22 0, #1d0a1e 150px, #140a1d 100%);
+  padding-bottom: 1.5rem;
+}
+
+/* ---------- La sala de arriba (pared, letrero, gente, camarero) */
+.lounge-hall {
+  position: relative;
+  height: 150px;
+  overflow: hidden;
+  border-bottom: 3px solid #a8841f;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+  background:
+    linear-gradient(180deg, transparent 62%, rgba(0, 0, 0, 0.35) 62%),
+    repeating-linear-gradient(90deg, #5b1530 0 38px, #4a1027 38px 76px);
+}
+.lounge-hall::after { /* moqueta */
+  content: '';
+  position: absolute;
+  inset: 62% 0 0;
+  background:
+    radial-gradient(circle, #d4af37 1.5px, transparent 2px) 0 0 / 18px 18px,
+    linear-gradient(180deg, #2c0b3a, #1b0726);
+  opacity: 0.9;
+}
+
+.lounge-wall { position: absolute; inset: 0 0 38%; z-index: 0; }
+.lounge-bulbs {
+  position: absolute;
+  top: 6px;
+  left: 0;
+  right: 0;
+  height: 10px;
+  background: radial-gradient(circle, #fff6c8 0 3px, #f6d365 3.5px, transparent 5px) 0 0 / 22px 10px repeat-x;
+  filter: drop-shadow(0 0 4px #f6d365);
+  animation: loungeChase 0.9s steps(2) infinite;
+}
+@keyframes loungeChase { to { background-position: 22px 0; } }
+
+.lounge-sign {
+  position: absolute;
+  top: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 0.1rem 0.9rem;
+  border: 2px solid #ff5fa2;
+  border-radius: 10px;
+  font-weight: 900;
+  font-size: 1.15rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #ffe1f0;
+  text-shadow: 0 0 6px #ff5fa2, 0 0 14px #ff2d87;
+  box-shadow: 0 0 10px rgba(255, 95, 162, 0.6), inset 0 0 8px rgba(255, 95, 162, 0.5);
+  animation: loungeNeon 4s infinite;
+}
+@keyframes loungeNeon {
+  0%, 18%, 22%, 100% { opacity: 1; }
+  20% { opacity: 0.45; }
+}
+
+.lounge-machines {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-around;
+  font-size: 1.7rem;
+  opacity: 0.55;
+  filter: saturate(0.7) drop-shadow(0 0 6px rgba(246, 211, 101, 0.5));
+}
+.lounge-machines span:nth-child(2) { visibility: hidden; } /* hueco para el letrero */
+.lounge-machines span:nth-child(6) { visibility: hidden; }
+
+/* ---------- Gente que pasa */
+.lounge-walkers { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+.lounge-walker {
+  position: absolute;
+  left: 0;
+  display: flex;
+  align-items: flex-end;
+  animation: loungeCross 20s linear forwards;
+  will-change: transform;
+}
+.lounge-walker.lane-0 { bottom: 48px; font-size: 1.9rem; filter: brightness(0.7); }
+.lounge-walker.lane-1 { bottom: 26px; font-size: 2.4rem; filter: brightness(0.85); }
+.lounge-walker.lane-2 { bottom: 4px; font-size: 2.9rem; }
+.lounge-walker-body { display: inline-block; animation: loungeBob 0.55s ease-in-out infinite alternate; }
+.lounge-walker-carry { font-size: 0.55em; margin-left: -0.35em; margin-bottom: 0.3em; }
+@keyframes loungeCross {
+  from { transform: translateX(calc(100cqw + 10px)); }
+  to { transform: translateX(-70px); }
+}
+.lounge-hall { container-type: inline-size; }
+.lounge-walker.to-right { animation-name: loungeCross; animation-direction: reverse; }
+@keyframes loungeBob {
+  from { transform: translateY(0) rotate(-3deg); }
+  to { transform: translateY(-4px) rotate(3deg); }
+}
+.is-still .lounge-walker { animation: none; }
+.is-still .lounge-walker-body,
+.is-still .lounge-bulbs,
+.is-still .lounge-sign { animation: none; }
+
+/* ---------- Camarero */
+.lounge-waiter {
+  position: absolute;
+  bottom: 4px;
+  right: 22%;
+  z-index: 3;
+  display: flex;
+  align-items: flex-start;
+  font-size: 3rem;
+  transition: transform 2.4s ease-in-out;
+  transform: translateX(0);
+}
+.lounge-waiter.is-away,
+.lounge-waiter.is-leaving { transform: translateX(calc(22cqw + 90px)); }
+.lounge-waiter.is-away { visibility: hidden; transition: none; }
+.lounge-waiter.is-coming .lounge-waiter-body,
+.lounge-waiter.is-leaving .lounge-waiter-body { animation: loungeBob 0.45s ease-in-out infinite alternate; }
+.lounge-waiter-tray { font-size: 0.6em; margin-left: -0.4em; margin-top: 0.25em; }
+.is-still .lounge-waiter { transition: none; }
+.is-still .lounge-waiter-body { animation: none !important; }
+
+.lounge-say {
+  position: absolute;
+  z-index: 4;
+  right: calc(22% + 3.6rem);
+  bottom: 62px;
+  max-width: min(60%, 320px);
+  margin: 0;
+  padding: 0.4rem 0.75rem;
+  border-radius: 14px 14px 2px 14px;
+  background: #fffaf0;
+  color: #2a1a0a;
+  font-size: 0.88rem;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  animation: loungePop 0.25s ease-out;
+}
+@keyframes loungePop { from { transform: scale(0.6); opacity: 0; } }
+
+/* ---------- Mi bebida y la campanilla */
+.lounge-tools {
+  position: absolute;
+  z-index: 5;
+  top: 8px;
+  right: 8px;
+  display: flex;
+  gap: 0.4rem;
+}
+.lounge-bell,
+.lounge-drink {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 2px solid rgba(246, 211, 101, 0.8);
+  background: rgba(20, 8, 26, 0.85);
+  font-size: 1.35rem;
+  cursor: pointer;
+  overflow: hidden;
+}
+.lounge-bell:hover:not(:disabled), .lounge-bell:focus-visible,
+.lounge-drink:hover, .lounge-drink:focus-visible { box-shadow: 0 0 0 3px rgba(246, 211, 101, 0.45); }
+.lounge-bell:disabled { opacity: 0.4; cursor: default; }
+.lounge-drink-level {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: var(--left, 100%);
+  background: rgba(246, 211, 101, 0.22);
+  transition: height 0.4s;
+  pointer-events: none;
+}
+
+/* ---------- Carta del bar */
+.lounge-menu {
+  position: absolute;
+  z-index: 20;
+  top: 134px;
+  right: 1rem;
+  width: min(340px, calc(100% - 2rem));
+  padding: 0.8rem;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #fffaf0, #f3e6c8);
+  color: #2a1a0a;
+  border: 2px solid #a8841f;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.55);
+  animation: loungePop 0.25s ease-out;
+}
+.lounge-menu-head { display: flex; flex-direction: column; margin-bottom: 0.5rem; }
+.lounge-menu-head strong { font-size: 1.05rem; }
+.lounge-menu-head span { font-size: 0.8rem; opacity: 0.75; }
+.lounge-menu-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.35rem;
+}
+.lounge-menu-list button {
+  width: 100%;
+  min-height: 44px;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-rows: auto auto;
+  column-gap: 0.4rem;
+  align-items: center;
+  text-align: left;
+  font: inherit;
+  padding: 0.3rem 0.5rem;
+  border-radius: 10px;
+  border: 1px solid rgba(168, 132, 31, 0.5);
+  background: #fff;
+  color: inherit;
+  cursor: pointer;
+}
+.lounge-menu-list button:hover:not(:disabled),
+.lounge-menu-list button:focus-visible { border-color: #a8841f; box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.5); }
+.lounge-menu-list button:disabled { opacity: 0.45; cursor: not-allowed; }
+.lounge-menu-emoji { grid-row: span 2; font-size: 1.5rem; }
+.lounge-menu-name { font-size: 0.85rem; font-weight: 700; line-height: 1.15; }
+.lounge-menu-price { font-size: 0.78rem; font-variant-numeric: tabular-nums; color: #7a5a10; }
+.casino-btn.lounge-menu-no { width: 100%; margin-top: 0.5rem; min-height: 38px; padding: 0.3rem; color: #2a1a0a; border-color: rgba(168, 132, 31, 0.6); }
+
+/* ---------- El juego, encima de la moqueta */
+.lounge-game { position: relative; z-index: 1; padding: 1rem 1rem 0; }
+
+/* Pantalla completa: la sala ocupa todo y se ve más grande. */
+.modal-dialog--full .casino-lounge { min-height: 100%; }
+.modal-dialog--full .lounge-hall { height: 210px; }
+.modal-dialog--full .lounge-walker.lane-0 { bottom: 66px; font-size: 2.5rem; }
+.modal-dialog--full .lounge-walker.lane-1 { bottom: 36px; font-size: 3.2rem; }
+.modal-dialog--full .lounge-walker.lane-2 { bottom: 6px; font-size: 3.9rem; }
+.modal-dialog--full .lounge-waiter { font-size: 4rem; }
+.modal-dialog--full .lounge-say { bottom: 90px; }
+.modal-dialog--full .lounge-menu { top: 190px; }
+.modal-dialog--full .lounge-sign { font-size: 1.5rem; top: 24px; }
+.modal-dialog--full .lounge-machines { font-size: 2.3rem; }
+
+@media (max-width: 480px) {
+  .lounge-hall { height: 130px; }
+  .lounge-sign { font-size: 0.9rem; }
+  .lounge-menu { top: 116px; }
+  .lounge-game { padding: 0.75rem 0.5rem 0; }
+}
