@@ -3765,7 +3765,8 @@
       "games": "Games",
       "predictor": "Predictor",
       "visits": "Visits",
-      "raffle": "Raffle"
+      "raffle": "Raffle",
+      "incidents": "Issues"
     },
     "predictor": {
       "title": "Predictor",
@@ -3934,6 +3935,25 @@
         "privacy": "Privacy",
         "other": "Other pages"
       }
+    },
+    "incidents": {
+      "title": "Issues",
+      "subtitle": "Reports sent by visitors with the ladybug button.",
+      "onlyOpen": "Open only",
+      "reload": "Refresh",
+      "empty": "No reports.",
+      "loadError": "The reports could not be loaded.",
+      "notInstalled": "supabase/incident_reports.sql has not been run in Supabase yet.",
+      "resolve": "Mark resolved",
+      "reopen": "Reopen",
+      "resolved": "Resolved",
+      "signedIn": "signed in",
+      "anonymous": "signed out",
+      "profile": {
+        "kid": "Kids",
+        "adult": "Adults"
+      },
+      "where": "Where"
     }
   },
   "music": {
@@ -4392,6 +4412,12 @@
         ]
       },
       {
+        "title": "Problem reports",
+        "paragraphs": [
+          "The ladybug button lets you report a bug or content that doesn't belong. We store the type of report, the text you write, the page or game that is open, the language, the mode (Kids or Adults), the screen size and the browser. If you are signed in, it is linked to your account; no IP address, name or email is stored. Only the administrator can see it, and it is deleted when the problem is resolved or the account is deleted. If you are a child, ask an adult to write the report, and don't include personal data."
+        ]
+      },
+      {
         "title": "Time in each section",
         "paragraphs": [
           "To know which parts of the site are used, the site measures the seconds each visit spends in each section (games, resume, crypto…), only while the tab is visible, plus which game is open. It is stored in Supabase with a random identifier that only lives in the tab's memory (no cookies or storage); your IP is not stored. If you are signed in, that activity is tied to your account and only the administrator can see it; it is deleted with the account. If your browser sends \"Do Not Track\", nothing is measured."
@@ -4615,5 +4641,27 @@
         }
       ]
     }
+  },
+  "reportBug": {
+    "button": "Report a problem",
+    "title": "Report a problem",
+    "intro": "Is something broken or showing where it shouldn't? Tell us and we'll look into it.",
+    "kindLabel": "What happened?",
+    "kinds": {
+      "broken": "Something doesn't work",
+      "blocked": "The screen freezes",
+      "wrongMode": "I see something not meant for my mode",
+      "content": "Inappropriate content",
+      "other": "Something else"
+    },
+    "messageLabel": "Tell us what happened",
+    "placeholder": "For example: in Kids mode I can enter the casino.",
+    "send": "Send report",
+    "sending": "Sending…",
+    "close": "Close",
+    "thanks": "Thank you! We got your report.",
+    "error": "The report could not be sent. Please try again in a while.",
+    "wait": "Wait {{seconds}} s before sending another report.",
+    "privacy": "The report includes the page or game that is open, the language, the mode and the browser type. Don't write personal data."
   }
 }

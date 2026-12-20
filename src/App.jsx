@@ -19,6 +19,7 @@ import ConsentBanner from './components/ConsentBanner';
 import Christmas from './components/Christmas';
 import Montimel from './components/Montimel';
 import Donate from './components/Donate';
+import ReportBug from './components/ReportBug';
 import SocialBar from './components/SocialBar';
 import InstallApp from './components/InstallApp';
 import RequireAccount from './components/Account/RequireAccount';
@@ -68,6 +69,7 @@ function App() {
       <Christmas />
       <Montimel />
       <Donate />
+      <ReportBug />
       <SocialBar />
       <InstallApp />
       <ConsentBanner />
