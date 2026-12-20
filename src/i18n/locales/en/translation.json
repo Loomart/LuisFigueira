@@ -4503,7 +4503,8 @@
           "A grown-up must sign in to use the games and the Crypto and Genealogy pages. Inside the games, creating a player is optional: it only lets a child's scores be saved and shown in the rankings, and it must be done by a parent or guardian.",
           "When a grown-up signs in, we store their email address or the account ID of the service they choose (Google, Apple, Microsoft and others). That service may also share the name and profile picture of the grown-up's account; we never show or use them.",
           "For the child we store only a nickname made from fixed words (an animal, a word and a number, with nothing typed by hand), the best score in each ranked game, and the date the grown-up gave consent. We do not collect the child's real name, age, photo, location or contact details.",
-          "Christmas raffle (1 December to 6 January): each player is given a single 5-digit ticket, stored with their player and deleted with it. It is free, requires no purchase, and is only visible from the player's own account. If you win, you write to us through the contact form and only then do we handle the details you send to deliver the gift."
+          "Christmas raffle (1 December to 6 January): each player is given a single 5-digit ticket, stored with their player and deleted with it. It is free, requires no purchase, and is only visible from the player's own account. If you win, you write to us through the contact form and only then do we handle the details you send to deliver the gift.",
+          "Tamagotchi pet: if you are signed in, the site saves your pet’s state (hunger, mood, age and little else) in your account. It holds no personal data and is deleted with the account."
         ]
       },
       {
@@ -4783,5 +4784,78 @@
     "error": "The report could not be sent. Please try again in a while.",
     "wait": "Wait {{seconds}} s before sending another report.",
     "privacy": "The report includes the page or game that is open, the language, the mode and the browser type. Don't write personal data."
+  },
+  "tamagotchi": {
+    "title": "Tamagotchi",
+    "pet": "Your Tamagotchi: tap to open the device, drag it to move it",
+    "menu": "Tamagotchi menu",
+    "stages": {
+      "egg": "Egg",
+      "baby": "Baby",
+      "child": "Child",
+      "teen": "Teen",
+      "adult": "Adult"
+    },
+    "stats": {
+      "hunger": "Hunger",
+      "fun": "Mood",
+      "energy": "Energy",
+      "health": "Health"
+    },
+    "actions": {
+      "meal": "Meal",
+      "snack": "Snack",
+      "play": "Play",
+      "clean": "Clean",
+      "medicine": "Medicine",
+      "sleep": "Light (sleep)",
+      "status": "Status"
+    },
+    "buttons": {
+      "a": "Button A: next icon",
+      "b": "Button B: select",
+      "c": "Button C: close"
+    },
+    "age": {
+      "minutes_one": "{{count}} minute",
+      "minutes_other": "{{count}} minutes",
+      "hours_one": "{{count}} hour",
+      "hours_other": "{{count}} hours",
+      "days_one": "{{count}} day",
+      "days_other": "{{count}} days"
+    },
+    "generation": "Pet no. {{n}}",
+    "moods": {
+      "egg": "It is about to hatch…",
+      "happy": "It is happy!",
+      "ok": "All quiet.",
+      "hungry": "It is hungry!",
+      "sad": "It is sad.",
+      "tired": "It is sleepy.",
+      "sick": "It is sick!",
+      "sleep": "Zzz…",
+      "dead": ""
+    },
+    "msg": {
+      "ate": "Yum yum!",
+      "played": "So much fun!",
+      "cleaned": "Squeaky clean!",
+      "healed": "It feels better now!",
+      "sleep": "Good night…",
+      "wake": "Good morning!",
+      "full": "It is not hungry.",
+      "tired": "Too tired to play.",
+      "hungry": "Too hungry to play.",
+      "nothing": "Nothing to clean.",
+      "healthy": "It is not sick.",
+      "rested": "It is not sleepy.",
+      "sleeping": "It is sleeping.",
+      "egg": "It is still an egg.",
+      "dead": "It is no longer with us.",
+      "unknown": ""
+    },
+    "dead": "It has gone to Tamagotchi heaven…",
+    "newEgg": "New egg",
+    "hide": "Hide"
   }
 }

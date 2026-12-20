@@ -4520,7 +4520,8 @@
           "Para usar os jogos e as páginas Crypto e Genealogia é preciso que um adulto inicie sessão. Dentro dos jogos, criar um jogador é opcional: serve apenas para guardar as pontuações de uma criança e mostrá-las nas classificações, e tem de ser feito pelo pai, mãe ou tutor.",
           "Quando um adulto inicia sessão, guardamos o seu email ou o identificador da conta do serviço que escolher (Google, Apple, Microsoft e outros). Esse serviço pode partilhar também o nome e a foto de perfil da conta do adulto; nunca os mostramos nem usamos.",
           "Da criança guardamos apenas uma alcunha formada por palavras fixas (um animal, uma palavra e um número, sem nada escrito à mão), a melhor pontuação em cada jogo com classificação e a data em que o adulto deu o consentimento. Não recolhemos o nome real, a idade, a foto, a localização nem dados de contacto da criança.",
-          "Sorteio de Natal (de 1 de dezembro a 6 de janeiro): cada jogador recebe um único bilhete de 5 algarismos, guardado junto do seu jogador e apagado com ele. É grátis, sem compra, e só se vê na conta do próprio jogador. Se ganhares, és tu que nos escreves pelo formulário de contacto e só então tratamos os dados que nos enviares para entregar o presente."
+          "Sorteio de Natal (de 1 de dezembro a 6 de janeiro): cada jogador recebe um único bilhete de 5 algarismos, guardado junto do seu jogador e apagado com ele. É grátis, sem compra, e só se vê na conta do próprio jogador. Se ganhares, és tu que nos escreves pelo formulário de contacto e só então tratamos os dados que nos enviares para entregar o presente.",
+          "Mascote Tamagotchi: se tiveres sessão iniciada, a web guarda na tua conta o estado da mascote (fome, humor, idade e pouco mais). Não contém dados pessoais e é apagado com a conta."
         ]
       },
       {
@@ -4800,5 +4801,78 @@
     "error": "Não foi possível enviar o aviso. Tenta outra vez daqui a pouco.",
     "wait": "Espera {{seconds}} s antes de enviar outro aviso.",
     "privacy": "Com o aviso seguem a página ou o jogo aberto, o idioma, o modo e o tipo de navegador. Não escrevas dados pessoais."
+  },
+  "tamagotchi": {
+    "title": "Tamagotchi",
+    "pet": "O teu Tamagotchi: toca para abrir o aparelho, arrasta para o mover",
+    "menu": "Menu do Tamagotchi",
+    "stages": {
+      "egg": "Ovo",
+      "baby": "Bebé",
+      "child": "Criança",
+      "teen": "Jovem",
+      "adult": "Adulto"
+    },
+    "stats": {
+      "hunger": "Fome",
+      "fun": "Humor",
+      "energy": "Energia",
+      "health": "Saúde"
+    },
+    "actions": {
+      "meal": "Refeição",
+      "snack": "Guloseima",
+      "play": "Brincar",
+      "clean": "Limpar",
+      "medicine": "Medicamento",
+      "sleep": "Luz (dormir)",
+      "status": "Estado"
+    },
+    "buttons": {
+      "a": "Botão A: ícone seguinte",
+      "b": "Botão B: aceitar",
+      "c": "Botão C: fechar"
+    },
+    "age": {
+      "minutes_one": "{{count}} minuto",
+      "minutes_other": "{{count}} minutos",
+      "hours_one": "{{count}} hora",
+      "hours_other": "{{count}} horas",
+      "days_one": "{{count}} dia",
+      "days_other": "{{count}} dias"
+    },
+    "generation": "Mascote n.º {{n}}",
+    "moods": {
+      "egg": "Está quase a nascer…",
+      "happy": "Está feliz!",
+      "ok": "Tudo calmo.",
+      "hungry": "Tem fome!",
+      "sad": "Está triste.",
+      "tired": "Tem sono.",
+      "sick": "Está doente!",
+      "sleep": "Zzz…",
+      "dead": ""
+    },
+    "msg": {
+      "ate": "Nham nham!",
+      "played": "Que divertido!",
+      "cleaned": "Limpinho!",
+      "healed": "Já se sente melhor!",
+      "sleep": "Boa noite…",
+      "wake": "Bom dia!",
+      "full": "Não tem fome.",
+      "tired": "Está cansado demais para brincar.",
+      "hungry": "Tem demasiada fome para brincar.",
+      "nothing": "Não há nada para limpar.",
+      "healthy": "Não está doente.",
+      "rested": "Não tem sono.",
+      "sleeping": "Está a dormir.",
+      "egg": "Ainda é um ovo.",
+      "dead": "Já não está connosco.",
+      "unknown": ""
+    },
+    "dead": "Foi para o céu dos Tamagotchi…",
+    "newEgg": "Ovo novo",
+    "hide": "Esconder"
   }
 }
