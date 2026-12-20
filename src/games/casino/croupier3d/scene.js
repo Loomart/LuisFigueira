@@ -781,7 +781,7 @@ export const createBlackjackScene = (container, { rule = '', reducedMotion = fal
     const narrow = THREE.MathUtils.clamp(1.6 - camera.aspect, 0, 0.8);
     camera.fov = 46 + narrow * 12;
     camera.position.set(0, 0.6 + narrow * 0.08, 0.92 + narrow * 0.3);
-    camera.lookAt(0, 0.25 - narrow * 0.05, -0.22);
+    camera.lookAt(0, 0.27 - narrow * 0.05, -0.22);
     camera.updateProjectionMatrix();
     requestRender();
   };
