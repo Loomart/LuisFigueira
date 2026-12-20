@@ -51,3 +51,4 @@ Sonidos, más semillas y animales, mover adornos de sitio, cosechar varias cosas
 - 2026-12-20: la granja va con la cuenta del jugador (se sincroniza y no se comparte con otra cuenta del mismo dispositivo).
 - 2026-12-20: arreglo: tocar un botón de la tienda o del granero ya no toca también el campo de debajo (Phaser escuchaba los toques de toda la ventana; ahora `input.windowEvents: false`).
 - 2026-12-20: etiqueta con el icono de lo plantado en cada huerto; botón 🗑️ Tirar para quitar plantas, animales, árboles y adornos (devuelve la mitad); los adornos juntan moneditas que se recogen tocándolos.
+- 2026-12-20: los árboles frutales llevan también la etiqueta con el fruto que darán (arriba a la izquierda, como los huertos) desde que se plantan; se quita cuando sale el fruto.

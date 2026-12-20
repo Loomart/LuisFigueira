@@ -426,8 +426,14 @@ export default class Field extends Phaser.Scene {
     const pile = [[-30, 4], [0, 8], [28, 2]].map(([dx, dy]) => emoji(this, cx + dx, base + dy, '🍂', 22).setDepth(3).setVisible(false));
     const bubble = emoji(this, r.x + r.w - 16, r.y + 16, '', 24).setDepth(4);
     this.tweens.add({ targets: bubble, scale: 1.18, duration: 520, yoyo: true, repeat: -1, ease: 'Sine.inOut' });
+    // Etiqueta con el fruto que dará, como en los huertos, para saberlo antes de que salga.
+    const tagBg = this.add.graphics().setDepth(3.5);
+    tagBg.fillStyle(0xffffff, 0.92).fillCircle(r.x + 17, r.y + 17, 15);
+    tagBg.lineStyle(2, 0x7f5530, 1).strokeCircle(r.x + 17, r.y + 17, 15);
+    tagBg.setVisible(false);
+    const tag = emoji(this, r.x + 17, r.y + 17, '', 18).setDepth(4);
     this.zone(cx, r.y + r.h / 2, r.w, r.h, 'tree', i);
-    return { i, r, cx, base, cy: base - 70, g, bar, fruits, pile, bubble, key: '' };
+    return { i, r, cx, base, cy: base - 70, g, bar, fruits, pile, bubble, tag, tagBg, key: '' };
   }
 
   drawTree(p, t, view) {
@@ -487,6 +493,8 @@ export default class Field extends Phaser.Scene {
       p.fruits.forEach((f) => { this.tweens.killTweensOf(f); f.setVisible(false).setAngle(0); });
       p.pile.forEach((f) => f.setVisible(false));
       p.bubble.setText('');
+      p.tag.setText('');
+      p.tagBg.setVisible(false);
       if (!t) {
         p.g.clear();
         this.dashedRect(p.g, { x: p.r.x + 8, y: p.r.y + 20, w: p.r.w - 16, h: p.r.h - 28 });
@@ -494,6 +502,10 @@ export default class Field extends Phaser.Scene {
       } else {
         const tree = treeById(t.tree);
         this.drawTree(p, t, view);
+        if (view.stage !== 'fruit') {
+          p.tag.setText(tree.emoji);
+          p.tagBg.setVisible(true);
+        }
         if (fresh) {
           p.g.setScale(1);
         }
