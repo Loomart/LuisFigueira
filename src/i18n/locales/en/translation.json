@@ -255,7 +255,8 @@
         "Spring Boot + Render (genealogia-api)",
         "ESLint",
         "Web App Manifest (installable PWA)",
-        "Claude Code (AI)"
+        "Claude Code (AI)",
+        "Three.js (WebGL, 3D in the browser)"
       ]
     },
     "export": {
@@ -3421,7 +3422,10 @@
         "hintSays": "Basic strategy says: {{move}}.",
         "deal": "Deal",
         "rules": "Whoever gets closest to 21 without going over wins. Face cards are worth 10 and an ace 1 or 11. The dealer draws until reaching 17 or more. You can double your bet on your first two cards (you get exactly one more card) and split two cards of the same value into two hands (up to 4). Played with 6 decks.",
-        "keys": "Keyboard: H hit, Space stand, D double, S split."
+        "keys": "Keyboard: H hit, Space stand, D double, S split.",
+        "view3d": "🎩 3D dealer",
+        "view2d": "2D table",
+        "croupierAlt": "3D blackjack table: the dealer deals the cards"
       },
       "holdem": {
         "you": "You",

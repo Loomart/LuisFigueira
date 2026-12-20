@@ -255,7 +255,8 @@
         "Spring Boot + Render (genealogia-api)",
         "ESLint",
         "Web App Manifest (PWA instalable)",
-        "Claude Code (asistente de IA)"
+        "Claude Code (asistente de IA)",
+        "Three.js (WebGL, 3D en el navegador)"
       ]
     },
     "export": {
@@ -3442,7 +3443,10 @@
         "hintSays": "La estrategia básica dice: {{move}}.",
         "deal": "Repartir",
         "rules": "Gana quien se acerque más a 21 sin pasarse. Las figuras valen 10 y el as 1 u 11. La banca pide hasta tener 17 o más. Puedes doblar la apuesta con tus dos primeras cartas (recibes una sola carta más) y separar dos cartas del mismo valor en dos manos (hasta 4). Se juega con 6 barajas.",
-        "keys": "Teclado: H o P pedir, Espacio plantarse, D doblar, S separar."
+        "keys": "Teclado: H o P pedir, Espacio plantarse, D doblar, S separar.",
+        "view3d": "🎩 Croupier 3D",
+        "view2d": "Mesa 2D",
+        "croupierAlt": "Mesa de blackjack en 3D: el croupier reparte las cartas"
       },
       "holdem": {
         "you": "Tú",

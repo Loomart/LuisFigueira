@@ -255,7 +255,8 @@
         "Spring Boot + Render (genealogia-api)",
         "ESLint",
         "Web App Manifest (PWA installable)",
-        "Claude Code (AI)"
+        "Claude Code (AI)",
+        "Three.js (WebGL, 3D dans le navigateur)"
       ]
     },
     "export": {
@@ -3436,7 +3437,10 @@
         "hintSays": "La stratégie de base dit : {{move}}.",
         "deal": "Distribuer",
         "rules": "Celui qui s'approche le plus de 21 sans dépasser gagne. Les figures valent 10 et l'as 1 ou 11. Le croupier tire jusqu'à 17 ou plus. Vous pouvez doubler la mise avec vos deux premières cartes (une seule carte de plus) et séparer deux cartes de même valeur en deux mains (jusqu'à 4). On joue avec 6 jeux.",
-        "keys": "Clavier : H carte, Espace rester, D doubler, S séparer."
+        "keys": "Clavier : H carte, Espace rester, D doubler, S séparer.",
+        "view3d": "🎩 Croupier 3D",
+        "view2d": "Table 2D",
+        "croupierAlt": "Table de blackjack en 3D : le croupier distribue les cartes"
       },
       "holdem": {
         "you": "Vous",
