@@ -26,7 +26,16 @@ export default function useSpeech() {
   useEffect(() => { prepareVoice(lang); }, [lang]);
 
   const speak = useCallback(
-    (line, { onEnd, full = !!onEnd } = {}) => speakLine(line, { lang, onEnd, full, owner }),
+    (line, { onEnd, full = !!onEnd } = {}) => {
+      // La voz nunca debe tumbar un juego: speak se llama dentro de efectos de React, y un error ahí
+      // desmonta toda la página (pantalla en blanco o negra).
+      try {
+        return speakLine(line, { lang, onEnd, full, owner });
+      } catch (err) {
+        if (import.meta.env?.DEV) console.error('[voz]', err);
+        return false;
+      }
+    },
     [lang, owner],
   );
 
