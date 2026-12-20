@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
-import { useConsent } from '../../context/useConsent';
+import { useCanPersist } from '../../hooks/useCanPersist';
 import GameSettingsGate from '../../components/GameSettingsGate';
 import { STORAGE_KEYS } from '../../config/constants';
 import { numberWord } from '../../lib/voice/text';
@@ -452,8 +452,7 @@ const Menu = ({ prefs, maxFactor, canPersist, onChange, onPlay }) => {
 /* ------------------------------------------------------------------ juego */
 
 const TimesTables = ({ settings }) => {
-  const { consent } = useConsent() || { consent: { preferences: false } };
-  const canPersist = !!consent?.preferences;
+  const canPersist = useCanPersist();
   const [prefs, setPrefs] = useState(() => loadPrefs(canPersist));
   const [screen, setScreen] = useResumeState('timesTables', 'screen', { name: 'menu' });
   const [game, setGame] = useResumeState('timesTables', 'game', 0); // clave para empezar una partida nueva

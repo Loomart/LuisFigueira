@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
-import { useConsent } from '../../context/useConsent';
+import { useCanPersist } from '../../hooks/useCanPersist';
 import { STORAGE_KEYS } from '../../config/constants';
 import { useRankedScore } from '../../hooks/usePlayer';
 import { useGameSettings } from '../../hooks/useGameSettings';
@@ -324,8 +324,7 @@ const ShapeIcon = ({ shape }) => (
 );
 
 const Maze = () => {
-  const { consent } = useConsent() || { consent: { preferences: false } };
-  const canPersist = !!consent?.preferences;
+  const canPersist = useCanPersist();
   const { settings } = useGameSettings('maze');
   const [progress, setProgress] = useState(() => loadProgress(canPersist));
   const [index, setIndex] = useResumeState('maze', 'level', null);

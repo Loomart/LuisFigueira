@@ -2,6 +2,7 @@ import { useEffect, useSyncExternalStore } from 'react';
 import { useAuth } from '../context/useAuth';
 import { playerStore } from '../lib/player';
 import { submitScore } from '../lib/scores';
+import { progressSync } from '../lib/progressSync';
 
 /** Player state only (no syncing): for games that submit scores. */
 export const usePlayerState = () => useSyncExternalStore(playerStore.subscribe, playerStore.get);
@@ -13,7 +14,14 @@ const usePlayer = () => {
   useEffect(() => {
     if (!loading) playerStore.sync(userId);
   }, [userId, loading]);
-  return usePlayerState();
+  const state = usePlayerState();
+  const ready = state.status === 'ready';
+  // El progreso de los juegos viaja con la cuenta del jugador.
+  useEffect(() => {
+    if (ready && userId) progressSync.start(userId);
+    else if (!loading && !userId) progressSync.stop();
+  }, [ready, userId, loading]);
+  return state;
 };
 
 /**

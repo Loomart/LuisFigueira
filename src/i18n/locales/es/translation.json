@@ -4078,7 +4078,7 @@
       {
         "title": "Cuánto tiempo guardamos los datos",
         "paragraphs": [
-          "Los datos de la cuenta, los apodos y las puntuaciones se guardan hasta que se borra la cuenta. Los mensajes de contacto se guardan solo el tiempo necesario para responderlos."
+          "Los datos de la cuenta, los apodos, las puntuaciones y el progreso de los juegos (niveles superados y récords) se guardan hasta que se borra la cuenta. Los mensajes de contacto se guardan solo el tiempo necesario para responderlos."
         ]
       },
       {
