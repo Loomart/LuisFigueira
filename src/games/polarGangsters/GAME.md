@@ -148,7 +148,7 @@ La hoja trae cada personaje como **una sola imagen**, así que `rig.js` (`Pengui
 - **Pistas** (`TRACKS` en `music.js`, 8 compases en bucle con un redoble al final): `menu` (132 bpm, C–Am–F–G, batería llena) y `game` (116 bpm, Am–F–C–G, más aventurera y con la batería más ligera para no cansar jugando). Para cambiar una melodía edita `bars` (`[paso 0-7, nota MIDI, duración]`); el ritmo, en `bpm`/`swing`/`drums`; el bajo y los acordes, en `schedule`. Para añadir una pista, nueva entrada en `TRACKS` y `music.start('nombre')`.
 - **Quién la controla**: `Menu` pide `start()` (= `'menu'`) y de nuevo tras el primer clic (política de autoplay); `Level` pide `start('game')` al crearse (si ya suena esa pista no hace nada, así no se corta al pasar de nivel; al cambiar de pista hay un fundido de ~1 s); `End` llama a `stop()` (fade-out de 0,4 s). **`Menu` no para la música al salir**: si lo hiciera, `stop()` podría llegar después del `start('game')` de `Level` y dejar el nivel sin música.
 - Botón ♪ para silenciar **solo la música**, arriba a la derecha **solo en el menú principal** (en `Level` se quitó: el silencio está en Ajustes ☰); el volumen y el silencio los gestiona `prefs.js` (ver Ajustes del jugador). Se pausa con la pestaña oculta.
-- Mientras suena, avisa a `src/lib/gameAudio.js` (`holdGameAudio`/`releaseGameAudio`) para que la música de fondo de la web se pause; los efectos de `sfx.js` llaman a `pingGameSound`.
+- Mientras suena, avisa a `src/lib/gameAudio.js` (`holdGameAudio`/`releaseGameAudio`) para que la música de fondo de la web se pause; los efectos de `sfx.js` suenan por encima sin pausar nada.
 - `index.js` mantiene `audio: { noAudio: true }`: **Phaser no gestiona audio**; todo el sonido pasa por `music.js` y `sfx.js`. Si algún día se añaden efectos con archivos, hay que quitar eso y revisar la CSP.
 
 ## Móvil / táctil
@@ -283,6 +283,8 @@ Las cadenas nuevas se pasan a Phaser añadiéndolas al objeto `tx` del wrapper (
 - Sin habilidades extra de los iconos de "Skills" de la hoja.
 
 ## Registro de cambios
+
+- 2026-12-20 — Los efectos de `sfx.js` ya no pausan la música de la web (se quita `pingGameSound`); la pausa con `holdGameAudio` mientras suena la música propia del juego se mantiene.
 - 2026-12-20 — Sin consentimiento de preferencias, las preferencias y el nivel alcanzado (`reached`) se recuerdan en memoria mientras la página siga abierta (antes se perdían al cerrar el juego). La partida a medias de un nivel no se guarda: los niveles van con tiempo (regla del dueño: si el juego tiene tiempo, se termina).
 - 2026-12-20 — Mando táctil igual que el de Scout Boy: stick virtual + botón de salto con el pingüino como icono, en el módulo común `src/games/shared/touchPad.js` (antes, flechas ◀ ▶ ▲). En táctil el pingüino empieza en la columna 5 para no quedar bajo el stick (`scenes/Level.js`).
 - 2026-12-19 — Mando de consola: `src/lib/gamepad.js` convierte el mando en teclas (stick/cruceta → flechas, A → Espacio = saltar/aceptar). Menú, ajustes y final aceptan Espacio además de Enter (`scenes/Menu.js`, `scenes/Settings.js`, `scenes/End.js`).

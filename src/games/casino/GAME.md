@@ -49,7 +49,7 @@ Con `useResumeState`: apuestas puestas, últimos números y ficha de la ruleta; 
 
 ## Sonido y voz
 
-Efectos cortos con Web Audio (`sfx.js`), que avisan con `pingGameSound`. Sin voz: no hay frases en el inventario de voces.
+Efectos cortos con Web Audio (`sfx.js`), que suenan por encima de la música de la web sin pararla. Sin voz: no hay frases en el inventario de voces.
 
 ## Salón, camarero y bar
 
@@ -69,3 +69,4 @@ Efectos cortos con Web Audio (`sfx.js`), que avisan con `pingGameSound`. Sin voz
 - 2026-12-20 (#111): blackjack en 3D con croupier de figuras que reparte las cartas.
 - 2026-12-20: el croupier pasa a ser un personaje humano animado (Quaternius, CC0) vestido en Blender, con cinemática inversa en los brazos y saludo al hacer blackjack.
 - 2026-12-20: el croupier tiene boca (sonrisa) y está suavizado (subdivisión de un nivel y sombreado suave); el traje, menos brillante.
+- 2026-12-20: los efectos (fichas, cartas, ruleta, tragaperras) ya no pausan la música de la web.

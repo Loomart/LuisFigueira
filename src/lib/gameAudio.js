@@ -1,24 +1,18 @@
-// Aviso compartido de "un juego está sonando", para que la música de fondo de la web (backgroundMusic.js)
-// se pause mientras suenan efectos, música o voz de un juego y vuelva después donde se quedó.
-//  - Efectos cortos: pingGameSound(segundos) en cada sonido (tapTheFly, scoutBoy, polarGangsters...).
-//  - Música propia de un juego: holdGameAudio(clave) al empezar y releaseGameAudio(clave) al parar.
+// Aviso compartido entre los juegos y la música de fondo de la web (backgroundMusic.js).
+//  - Efectos cortos (encajar una pieza, una moneda, un golpe...): no avisan de nada. Suenan por encima de
+//    la música, que sigue sin cortarse (decisión de Luis, 2026-12-20: los sonidos deben ser independientes).
 //  - Voz: los audios pregrabados (lib/voice/player.js) hacen holdGameAudio('voice'); la del navegador
-//    (Web Speech) se detecta sola consultando speechSynthesis.speaking.
-// Un juego nuevo con sonido solo tiene que llamar a pingGameSound o holdGameAudio.
+//    (Web Speech) se detecta sola consultando speechSynthesis.speaking. Mientras habla, la música solo
+//    baja de volumen para que se entienda, sin pararse.
+//  - Lo que sí necesita silencio (la música propia de un juego, la prueba de oído, grabar la voz):
+//    holdGameAudio(clave) al empezar y releaseGameAudio(clave) al parar; la música se pausa y vuelve
+//    después donde se quedó.
 
+const VOICE = 'voice';
 const holds = new Set();
 const listeners = new Set();
-let busyUntil = 0; // performance.now() hasta el que suena algún efecto
 
 const notify = () => listeners.forEach((fn) => { try { fn(); } catch { /* noop */ } });
-
-/** Un efecto que dura `seconds` empieza ahora (incluye su retardo si lo tiene). */
-export const pingGameSound = (seconds = 0.3) => {
-  const until = performance.now() + Math.max(0.05, seconds) * 1000;
-  const wasBusy = isGameAudioBusy();
-  if (until > busyUntil) busyUntil = until;
-  if (!wasBusy) notify();
-};
 
 /** Sonido largo sin final conocido (p. ej. la música de un juego). */
 export const holdGameAudio = (key) => {
@@ -40,11 +34,11 @@ const speaking = () => {
   }
 };
 
-/** ¿Suena ahora mismo algo de un juego? */
-export const isGameAudioBusy = () => holds.size > 0 || performance.now() < busyUntil || speaking();
+/** ¿Pide ahora un juego silencio (su propia música, una prueba de oído, una grabación)? La voz no cuenta. */
+export const isGameAudioBusy = () => [...holds].some((k) => k !== VOICE);
 
-/** ¿Habla ahora la voz (audio pregrabado o del navegador)? La música de un juego solo se baja con esto. */
-export const isVoiceBusy = () => holds.has('voice') || speaking();
+/** ¿Habla ahora la voz (audio pregrabado o del navegador)? La música solo se baja con esto. */
+export const isVoiceBusy = () => holds.has(VOICE) || speaking();
 
 /** Avisa al empezar a sonar algo (el final se detecta consultando isGameAudioBusy). */
 export const subscribeGameAudio = (fn) => {

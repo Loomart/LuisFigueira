@@ -13,7 +13,7 @@ Rompecabezas de fotos (`jigsaw`, Peques y Mayores, sección Aprender). El jugado
 | `src/games/jigsaw/starters.js` | Los 10 dibujos de inicio, SVG originales hechos con código (granja, mar, espacio, dinosaurios, selva, castillo, golosinas, jardín, invierno, globos). |
 | `src/games/jigsaw/image.js` | Cargar imagen, recortar/girar la foto (`cropPhoto`), lienzo del tamaño del puzzle (`rasterize`), miniaturas. |
 | `src/games/jigsaw/storage.js` | Partidas guardadas (IndexedDB o memoria). |
-| `src/games/jigsaw/sound.js` | "Clac" al encajar y melodía al terminar (Web Audio, con `pingGameSound`). |
+| `src/games/jigsaw/sound.js` | "Clac" al encajar y melodía al terminar (Web Audio; suenan por encima de la música de la web sin cortarla). |
 
 ## Reglas
 
@@ -37,3 +37,4 @@ No hay script `verify:*`: el corte y la mesa son deterministas con la semilla. S
 - 2026-12-19: juego nuevo.
 - 2026-12-20: su botón ⛶ de pantalla completa pasa a ser el modelo del botón «maximizar» de todos los juegos (`maximizable` en `src/components/Modal`). Puzzles lleva `ownMaximize: true` en `games.js` para no tener dos: sigue con el suyo en la barra de herramientas.
 - 2026-12-20: arreglo «subí una foto, cerré y desapareció»: guarda también con cuenta iniciada (`useCanPersist`), la foto como bytes en IndexedDB, escribe antes de recortar la lista y al volver al juego abre directamente el puzzle que estaba en la mesa.
+- 2026-12-20: el «clac» al encajar y la melodía final ya no cortan la música de la web: suenan por encima (antes `pingGameSound` la pausaba en cada pieza).

@@ -4,8 +4,9 @@
 //  - 74 bpm con swing, 16 compases (ii-V-I en Do con un puente en Fa): piano eléctrico (FM suave con trémolo),
 //    contrabajo, batería con escobillas, vibráfono en vueltas alternas y un crujido de vinilo muy bajo.
 //  - Pausar es suspender el AudioContext: el tiempo de audio se congela y al reanudar sigue en el mismo punto.
-//  - Se pausa sola mientras suena un juego (lib/gameAudio) y vuelve tras un pequeño margen sin sonidos,
-//    para no parpadear entre efectos seguidos ni pisar las explicaciones de voz.
+//  - Los efectos de los juegos suenan por encima sin cortarla. Mientras habla la voz baja de volumen
+//    (VOICE_DUCK) y sube al acabar. Solo se pausa si un juego pide silencio (holdGameAudio: su propia música,
+//    la prueba de oído, grabar la voz) y vuelve tras un pequeño margen (lib/gameAudio).
 //  - Los navegadores solo dejan sonar tras un gesto: empieza con el primer toque o tecla en la página.
 //  - Un juego puede poner su propia música con setGameTrack(pista): la lounge se calla (y guarda su compás),
 //    suena la del juego con el mismo play/pausa/volumen, y al quitarla (null) vuelve la lounge. Los efectos
@@ -22,7 +23,7 @@ const TICK_MS = 90;
 const LEVEL = 0.55; // ganancia con el volumen al 100 %
 const RESUME_DELAY_MS = 1200; // silencio del juego necesario antes de volver
 const POLL_MS = 200;
-const GAME_DUCK = 0.3; // volumen relativo de la música de un juego mientras habla la voz
+const VOICE_DUCK = 0.3; // volumen relativo de la música (la lounge o la de un juego) mientras habla la voz
 const SWITCH_FADE = 0.35; // s de fundido al cambiar entre la lounge y la música de un juego
 export const DEFAULT_VOLUME = 0.25;
 
@@ -310,7 +311,8 @@ let suspendTimer = null;
 let pollTimer = null;
 let lastBusy = 0;
 
-const target = () => LEVEL * state.volume * state.volume * 1.6; // curva suave: el volumen bajo es de verdad bajo
+// Curva suave (el volumen bajo es de verdad bajo); la lounge baja mientras habla la voz.
+const target = () => LEVEL * state.volume * state.volume * 1.6 * (!gameTrack && voiceDucked ? VOICE_DUCK : 1);
 const audible = () => state.playing && state.started && !state.ducked && !document.hidden;
 
 const ramp = (value, seconds) => {
@@ -343,7 +345,7 @@ const apply = () => {
 // Volumen de la música del juego: baja mientras habla la voz y se calla si el juego está silenciado.
 const applyGameDuck = (seconds = 0.25) => {
   if (!ctx || !gameTrack) return;
-  const v = gameMuted ? 0 : voiceDucked ? GAME_DUCK : 1;
+  const v = gameMuted ? 0 : voiceDucked ? VOICE_DUCK : 1;
   const now = ctx.currentTime;
   gameDuck.gain.cancelScheduledValues(now);
   gameDuck.gain.setValueAtTime(gameDuck.gain.value, now);
@@ -352,15 +354,14 @@ const applyGameDuck = (seconds = 0.25) => {
 
 const poll = () => {
   const now = performance.now();
-  if (gameTrack) {
-    // Con música de juego, los efectos no la pausan: solo la voz la baja un poco.
-    const voice = isVoiceBusy();
-    if (voice !== voiceDucked) {
-      voiceDucked = voice;
-      applyGameDuck(voice ? 0.15 : 0.6);
-    }
-    return;
+  // Los efectos no la pausan: la voz solo la baja un poco (la del juego o la lounge).
+  const voice = isVoiceBusy();
+  if (voice !== voiceDucked) {
+    voiceDucked = voice;
+    if (gameTrack) applyGameDuck(voice ? 0.15 : 0.6);
+    else if (ctx && audible()) ramp(target(), voice ? 0.15 : 0.6);
   }
+  if (gameTrack) return;
   if (isGameAudioBusy()) {
     lastBusy = now;
     if (!state.ducked) { state.ducked = true; emit(); apply(); }
@@ -433,7 +434,7 @@ export const backgroundMusic = {
     voiceDucked = false;
     gameMuted = false;
     state.game = !!gameTrack;
-    if (gameTrack) state.ducked = false; // los efectos del juego ya no pausan
+    if (gameTrack) state.ducked = false; // con su música, el juego ya no pausa nada
     lastBusy = performance.now(); // al volver a la lounge, espera a que el juego calle
     if (ctx) {
       const now = ctx.currentTime;

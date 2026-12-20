@@ -2,7 +2,6 @@
 // no cambia). Mismo estilo "cartoon" que la música. Volumen y silencio propios (menú de ajustes, ver prefs.js).
 // Uso: registry.get('sfx').play('jump'). Para añadir un sonido: nueva entrada en SOUNDS.
 
-import { pingGameSound } from '../../lib/gameAudio';
 
 const hz = (midi) => 440 * 2 ** ((midi - 69) / 12);
 const MIN_GAP = 0.03; // s mínimos entre dos reproducciones del mismo sonido (evita saturar al coger muchas monedas)
@@ -30,7 +29,6 @@ export const createSfx = () => {
 
   // Tono que desliza de f0 a f1 Hz.
   const tone = (type, f0, f1, dur, vol, delay = 0) => {
-    pingGameSound(delay + dur); // pausa la música de la web mientras suena
     const t = ctx.currentTime + delay;
     const osc = ctx.createOscillator();
     const g = ctx.createGain();
@@ -48,7 +46,6 @@ export const createSfx = () => {
 
   // Ruido filtrado (golpes, explosiones); la frecuencia del filtro va de f0 a f1.
   const noise = (dur, vol, type, f0, f1 = f0, delay = 0) => {
-    pingGameSound(delay + dur);
     if (!noiseBuf) {
       noiseBuf = ctx.createBuffer(1, ctx.sampleRate, ctx.sampleRate);
       const d = noiseBuf.getChannelData(0);

@@ -206,3 +206,4 @@ Más niveles, HUD y tiempo, música/sfx, ajustes, reducir el peso de los PNG (co
 - **Mando de consola:** `src/lib/gamepad.js` convierte el mando en teclas mientras el juego está abierto (stick/cruceta → flechas, A → Espacio = saltar/aceptar, X/Y → atacar, B → Escape = pausa/cerrar panel, LB/RB → Mayús, Menu → Enter). Menú, ajustes, final y cerradura aceptan Espacio además de Enter.
 - **Mando táctil común:** el stick y los botones pasan a `src/games/shared/touchPad.js`, que ahora usa también Polar Gangsters: Aventura (mismo mando en los dos juegos). Salto y puño se registran en el `pointerdown`.
 - 2026-12-20: «Continuar partida» al volver a abrir el juego: nivel, monedas, vidas y punto de control donde se dejó (antes siempre empezaba en el nivel 1). Sin consentimiento, preferencias y partida viven en memoria mientras la página está abierta.
+- 2026-12-20: los efectos (`sfx.js`) ya no pausan la música de la web (se quita `pingGameSound`).
