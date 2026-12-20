@@ -2065,12 +2065,18 @@
       "pickGame": "Escolhe um jogo",
       "help": {
         "points": "Melhor pontuação num jogo.",
-        "levels": "Níveis resolvidos."
+        "levels": "Níveis resolvidos.",
+        "sums": "Multiplicações aprendidas (certas à primeira).",
+        "level": "Nível a que a quinta chegou."
       },
       "points_one": "{{count}} ponto",
       "points_other": "{{count}} pontos",
       "levels_one": "{{count}} nível",
       "levels_other": "{{count}} níveis",
+      "sums_one": "{{count}} multiplicação",
+      "sums_other": "{{count}} multiplicações",
+      "level_one": "nível {{count}}",
+      "level_other": "nível {{count}}",
       "empty": "Ainda não há pontuações. Sê o primeiro!",
       "error": "Não conseguimos carregar as classificações.",
       "you": "(tu)",

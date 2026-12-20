@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
 import { useConsent } from '../../context/useConsent';
+import { useRankedScore } from '../../hooks/usePlayer';
 import { useGameSettings } from '../../hooks/useGameSettings';
 import { STORAGE_KEYS } from '../../config/constants';
 import { createFarm } from '../../games/farm';
@@ -140,6 +141,8 @@ const Farm = () => {
   live.current = { seed, speed, speak, t };
 
   const level = levelOf(farm);
+  // Clasificación: nivel de la granja (el 1 es el de partida, no cuenta).
+  useRankedScore('farm', level > 1 ? level : 0);
   const xpFrom = xpForLevel(level);
   const xpTo = xpForLevel(level + 1);
 

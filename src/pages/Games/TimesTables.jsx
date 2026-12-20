@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
 import { useCanPersist } from '../../hooks/useCanPersist';
+import { useRankedScore } from '../../hooks/usePlayer';
 import GameSettingsGate from '../../components/GameSettingsGate';
 import { STORAGE_KEYS } from '../../config/constants';
 import { numberWord } from '../../lib/voice/text';
@@ -458,6 +459,8 @@ const TimesTables = ({ settings }) => {
   const [game, setGame] = useResumeState('timesTables', 'game', 0); // clave para empezar una partida nueva
 
   useEffect(() => { setPrefs(loadPrefs(canPersist)); }, [canPersist]);
+  // Clasificación: multiplicaciones aprendidas (acertadas a la primera), de todas las tablas.
+  useRankedScore('timesTables', Object.values(prefs.progress).reduce((n, list) => n + list.length, 0));
 
   const update = useCallback((patch) => {
     setPrefs((prev) => {

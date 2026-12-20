@@ -2063,12 +2063,18 @@
       "pickGame": "Choisis un jeu",
       "help": {
         "points": "Meilleur score en une partie.",
-        "levels": "Niveaux résolus."
+        "levels": "Niveaux résolus.",
+        "sums": "Multiplications apprises (justes du premier coup).",
+        "level": "Niveau atteint par la ferme."
       },
       "points_one": "{{count}} point",
       "points_other": "{{count}} points",
       "levels_one": "{{count}} niveau",
       "levels_other": "{{count}} niveaux",
+      "sums_one": "{{count}} multiplication",
+      "sums_other": "{{count}} multiplications",
+      "level_one": "niveau {{count}}",
+      "level_other": "niveau {{count}}",
       "empty": "Pas encore de scores. Sois le premier !",
       "error": "Impossible de charger les classements.",
       "you": "(toi)",

@@ -5,6 +5,8 @@
  * kind:
  *   'points' – best score in one game (Tap the Fly)
  *   'levels' – number of levels solved (puzzle games)
+ *   'sums'   – multiplications learned (Times tables)
+ *   'level'  – level reached (My Farm)
  */
 import { supabase } from './supabase';
 import { logger } from './logger';
@@ -16,6 +18,9 @@ export const RANKED_GAMES = [
   { id: 'screwJam', kind: 'levels', max: 124 },
   { id: 'sudoku', kind: 'levels', max: 124 },
   { id: 'maze', kind: 'levels', max: 108 },
+  { id: 'lettersNumbers', kind: 'levels', max: 8 },
+  { id: 'timesTables', kind: 'sums', max: 100 },
+  { id: 'farm', kind: 'level', max: 200 },
 ];
 
 const sent = new Map(); // `${userId}:${gameId}` → best score already sent this session

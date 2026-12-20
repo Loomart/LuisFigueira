@@ -129,6 +129,9 @@ as $$
     when 'screwJam' then 124
     when 'sudoku' then 124
     when 'maze' then 108
+    when 'lettersNumbers' then 8
+    when 'timesTables' then 100
+    when 'farm' then 200
     else null
   end;
 $$;
