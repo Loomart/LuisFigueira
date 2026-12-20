@@ -28,6 +28,8 @@ export const STORAGE_KEYS = {
   SNOW: 'site.snow', // nieve navideña: 'on' u 'off' (solo con consentimiento de preferencias)
   INSTALL_HINT: 'site.installHint', // aviso «añadir a la pantalla de inicio» ya visto: 'seen' (solo con consentimiento de preferencias)
   GAME_RESUME: 'game.resume.', // prefijo de las partidas a medias (nivel, tablero, ronda) para seguir donde se dejó (solo con consentimiento de preferencias; si no, en memoria)
+  PROGRESS_OWNER: 'game.progress.owner', // id de la cuenta dueña del progreso de juego guardado en este navegador, para no mezclar cuentas (con consentimiento de preferencias o cuenta sincronizada)
+  PROGRESS_SHELF: 'game.progress.shelf.', // prefijo: progreso apartado de otra cuenta que usó este navegador, se le devuelve cuando vuelve a entrar
   GAME_PROFILE: 'games.profile', // modo de /games en este dispositivo: 'kid' (Peques) o 'adult' (Mayores) (solo con consentimiento de preferencias)
 };
 
