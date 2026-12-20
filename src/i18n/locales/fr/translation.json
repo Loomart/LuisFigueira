@@ -4802,7 +4802,7 @@
   },
   "tamagotchi": {
     "title": "Tamagotchi",
-    "pet": "Ton Tamagotchi : touche pour ouvrir l’appareil, glisse pour le déplacer",
+    "pet": "{{name}}, ton Tamagotchi : touche pour ouvrir l’appareil, glisse pour le déplacer",
     "menu": "Menu du Tamagotchi",
     "stages": {
       "egg": "Œuf",
@@ -4824,7 +4824,8 @@
       "clean": "Nettoyer",
       "medicine": "Médicament",
       "sleep": "Lumière (dormir)",
-      "status": "État"
+      "status": "État",
+      "settings": "Réglages"
     },
     "buttons": {
       "a": "Bouton A : icône suivante",
@@ -4872,15 +4873,17 @@
     "dead": "Il est parti au paradis des Tamagotchi…",
     "newEgg": "Nouvel œuf",
     "hide": "Cacher",
-    "color": "Couleur de l’appareil",
-    "colors": {
-      "gray": "Gris",
-      "pink": "Rose",
-      "blue": "Bleu",
-      "green": "Vert",
-      "yellow": "Jaune",
-      "purple": "Violet",
-      "black": "Noir"
+    "rename": "Autre nom",
+    "soundOn": "Son",
+    "soundOff": "Muet",
+    "game": {
+      "round": "Manche {{n}}/{{total}}",
+      "ask": "De quel côté va-t-il regarder ?",
+      "left": "Gauche",
+      "right": "Droite",
+      "hit": "Bien vu !",
+      "miss": "Raté !",
+      "result": "Quel amusement ! Réussites : {{wins}}/{{total}}"
     }
   }
 }

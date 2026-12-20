@@ -10,13 +10,14 @@ export const VERSION = 1;
 export const MAX_OFFLINE_MS = 16 * HOUR; // lo que «pasa» como mucho mientras la web está cerrada
 export const MAX_POOPS = 4;
 export const KINDS = 3; // 3 colores de bicho, al azar al nacer
-export const SHELLS = ['gray', 'pink', 'blue', 'green', 'yellow', 'purple', 'black']; // colores de la carcasa del aparato
-export const DEFAULT_SHELL = 'gray';
+// Nombres fijos (nadie escribe texto libre): se elige uno al nacer y se puede cambiar por otro de la lista.
+export const NAMES = ['Pipo', 'Nube', 'Bolita', 'Chispa', 'Mochi', 'Tito', 'Luna', 'Copo', 'Coco', 'Pixel', 'Fresa', 'Trufa'];
+export const ROUNDS = 5; // rondas del minijuego «¿Izquierda o derecha?»
 
 // Cuánto sube cada necesidad por hora despierto (dormido, un tercio).
 const RATE = { hunger: 9, fun: 7, energy: 6 };
 const STARVE_HEALTH = 10; // salud que se pierde por hora con hambre 0
-const SLEEP_GAIN = 25; // energía que se recupera por hora dormido
+const SLEEP_GAIN = 300; // energía que se recupera por hora dormido (de 0 a 100 en ~20 min)
 const POOP_EVERY = 100 * MIN; // una caca cada tanto despierto y bien comido
 const SICK_CHANCE_PER_POOP_HOUR = 0.35;
 
@@ -51,7 +52,8 @@ export const newPet = (now, seed = Math.random()) => ({
   diedAt: null,
   meals: 0,
   generation: 1,
-  shell: DEFAULT_SHELL,
+  name: NAMES[Math.floor(seed * 997) % NAMES.length],
+  mute: false,
 });
 
 export const ageOf = (pet, now) => Math.max(0, (pet.dead ? pet.diedAt ?? now : now) - pet.born);
@@ -109,7 +111,18 @@ export const tick = (pet, now, online = true, rand = Math.random) => {
 export const ACTIONS = ['meal', 'snack', 'play', 'clean', 'medicine', 'sleep'];
 
 /** Aplica una acción. Devuelve { pet, ok, reason } (si no se puede, el bicho no cambia). */
-export const act = (pet, action, now) => {
+/** Motivo por el que ahora no se puede jugar (o null). */
+export const playBlock = (pet, now) => {
+  if (pet.dead) return 'dead';
+  if (stage(pet, now) === 'egg') return 'egg';
+  if (pet.sleeping) return 'sleeping';
+  if (pet.energy < 15) return 'tired';
+  if (pet.hunger < 10) return 'hungry';
+  return null;
+};
+
+/** `extra.wins`: aciertos del minijuego (0..ROUNDS). Sin él, un juego rápido de +30 de ánimo. */
+export const act = (pet, action, now, extra = {}) => {
   const refuse = (reason) => ({ pet, ok: false, reason });
   if (pet.dead) return refuse('dead');
   if (stage(pet, now) === 'egg') return refuse('egg');
@@ -133,7 +146,7 @@ export const act = (pet, action, now) => {
     case 'play':
       if (pet.energy < 15) return refuse('tired');
       if (pet.hunger < 10) return refuse('hungry');
-      p.fun = clamp(pet.fun + 30);
+      p.fun = clamp(pet.fun + (Number.isInteger(extra.wins) ? 8 + 8 * Math.min(ROUNDS, Math.max(0, extra.wins)) : 30));
       p.energy = clamp(pet.energy - 12);
       p.hunger = clamp(pet.hunger - 6);
       return { pet: p, ok: true, reason: 'played' };
@@ -157,10 +170,15 @@ export const act = (pet, action, now) => {
 };
 
 /** Tras morir, un huevo nuevo que cuenta la generación. */
-export const reborn = (pet, now, seed) => ({ ...newPet(now, seed), generation: (pet?.generation || 1) + 1, shell: pet?.shell || DEFAULT_SHELL });
+export const reborn = (pet, now, seed) => ({ ...newPet(now, seed), generation: (pet?.generation || 1) + 1, mute: !!pet?.mute });
 
-/** Cambia el color de la carcasa (no es un cuidado: vale también si duerme o está muerta). */
-export const setShell = (pet, shell) => (SHELLS.includes(shell) ? { ...pet, shell } : pet);
+/** Otro nombre de la lista (distinto del actual). */
+export const nextName = (pet, rand = Math.random) => {
+  const others = NAMES.filter((n) => n !== pet.name);
+  return { ...pet, name: others[Math.floor(rand() * others.length)] };
+};
+
+export const setMute = (pet, mute) => ({ ...pet, mute: !!mute });
 
 /** Valida lo que viene del servidor (datos estropeados → null). */
 export const sanitize = (raw) => {
@@ -172,7 +190,8 @@ export const sanitize = (raw) => {
   for (const f of ['hunger', 'fun', 'energy', 'health']) pet[f] = clamp(num(raw[f], base[f]));
   pet.poops = clamp(Math.round(num(raw.poops, 0)), 0, MAX_POOPS);
   pet.kind = Math.abs(Math.round(num(raw.kind, 0))) % KINDS;
-  pet.shell = SHELLS.includes(raw.shell) ? raw.shell : DEFAULT_SHELL;
+  pet.name = NAMES.includes(raw.name) ? raw.name : NAMES[0];
+  pet.mute = !!raw.mute;
   pet.sick = !!raw.sick;
   pet.sleeping = !!raw.sleeping;
   pet.dead = !!raw.dead;

@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { supabase, supabaseConfigured } from '../../lib/supabase';
 import { logger } from '../../lib/logger';
-import { act, newPet, reborn, sanitize, setShell, tick } from '../../games/tamagotchi/engine';
+import { act, newPet, nextName, reborn, sanitize, setMute, tick } from '../../games/tamagotchi/engine';
 
 const TICK_MS = 15000;
 const SAVE_MS = 1500;
@@ -97,10 +97,10 @@ export function useTamagotchi(userId) {
   useEffect(() => () => clearTimeout(saveTimer.current), []);
 
   /** Cuida a la mascota. Devuelve { ok, reason }. */
-  const care = useCallback((action) => {
+  const care = useCallback((action, extra) => {
     const t = Date.now();
     const current = tick(petRef.current, t, true);
-    const res = act(current, action, t);
+    const res = act(current, action, t, extra);
     commit(res.pet, true);
     setNow(t);
     if (res.ok) scheduleSave();
@@ -114,10 +114,15 @@ export function useTamagotchi(userId) {
     scheduleSave();
   }, [commit, scheduleSave]);
 
-  const paint = useCallback((shell) => {
-    commit(setShell(petRef.current, shell), true);
+  const rename = useCallback(() => {
+    commit(nextName(petRef.current), true);
     scheduleSave();
   }, [commit, scheduleSave]);
 
-  return { status, pet, now, care, restart, paint };
+  const toggleMute = useCallback(() => {
+    commit(setMute(petRef.current, !petRef.current.mute), true);
+    scheduleSave();
+  }, [commit, scheduleSave]);
+
+  return { status, pet, now, care, restart, rename, toggleMute };
 }
