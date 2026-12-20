@@ -1,4 +1,5 @@
-import React from 'react';
+import React, { useEffect } from 'react';
+import { watchIdle } from './lib/calm';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 
 import Header from './components/Header';
@@ -27,6 +28,9 @@ import AnalyticsTracker from './components/AnalyticsTracker';
 import ActivityTracker from './components/ActivityTracker';
 
 function App() {
+  // Sin tocar nada durante unos segundos, los adornos animados se pausan (batería).
+  useEffect(() => watchIdle(20000), []);
+
   const ProtectedRoute = ({ children }) => {
     const { loading } = useAuth();
     
