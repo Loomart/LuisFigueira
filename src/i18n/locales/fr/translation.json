@@ -4514,8 +4514,7 @@
     "title": "Réseaux et soutien",
     "open": "Ouvrir la barre sociale",
     "close": "Fermer la barre sociale",
-    "star": "Mets une étoile sur GitHub",
-    "facebook": "Aime la page sur Facebook"
+    "star": "Mets une étoile sur GitHub"
   },
   "donate": {
     "button": "Tirelire du cochon : soutenir le site par un don",
