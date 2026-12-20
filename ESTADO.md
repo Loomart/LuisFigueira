@@ -191,7 +191,7 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 - Seguridad (auditoría 2026-12-20, informe `AUDITORIA_SEGURIDAD_2026-12-20.md` en los ficheros del proyecto), pendiente:
   - Luis: `supabase/security_hardening.sql` ya ejecutado en Supabase (2026-12-20). Pendiente: activar MFA en su cuenta admin; revisar Supabase Auth (CAPTCHA, SMTP propio, Site URL y Redirect URLs solo sus dominios); poner HSTS y `frame-ancestors`/`X-Frame-Options` en Cloudflare (el dominio sale de GitHub Pages, donde `vercel.json` no se aplica; la CSP ya va también en un `<meta>` de `index.html`).
   - Cadena de suministro y CI: fijar por hash de commit las acciones de `ci.yml` y `deploy.yml` (`actions/checkout`, `setup-node`, `upload-pages-artifact`, `deploy-pages`); activar en GitHub secret scanning con push protection y protección de la rama `main` (PR y CI obligatorios).
-  - Estrechar `connect-src https://*.supabase.co` de la CSP al host exacto del proyecto (falta confirmar el host).
+  - Estrechar  de la CSP al host exacto del proyecto (falta confirmar el host).
   - Revisar los servicios `predictator-back` y `genealogia-api` (JWT en todas las rutas, CORS, rate limit, codificar parámetros hacia WikiTree).
   - Sorteo: decidir cómo evitar boletos múltiples con muchas cuentas de correo.
 
@@ -203,6 +203,7 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 
 ## Registro de cambios
 
+- 2026-12-20: la CSP (`index.html` y `vercel.json`) solo permite conectar al proyecto de Supabase del sitio (`kkhmiuuxdqjbdjwstmzd.supabase.co`) en vez de cualquier `*.supabase.co`. Si cambias de proyecto, actualiza los dos ficheros.
 - 2026-12-20: `index.html` lleva la misma CSP que `vercel.json` en un `<meta http-equiv>` (sin `frame-ancestors`), porque el dominio sale de GitHub Pages, que no manda cabeceras. Comprobado sin violaciones en `/`, `/cv`, `/contacto`, `/games` y `/privacidad`. Si cambias la CSP, cámbiala en los dos sitios.
 - 2026-12-20: `supabase/security_hardening.sql` (requiere ejecutarlo en Supabase): `messages` solo admite `name`, `email`, `message` y `hp` desde la web y valida el correo; `track_time()` con tope global; el correo del perfil debe ser el de la sesión; `handle_new_user()` con `search_path` fijo; `submit_score()` limita cuánto puede subir una puntuación según el tiempo (`score_rate()`, también en `players.sql`). Pendiente de Luis: activar MFA en su cuenta admin de Supabase.
 - 2026-12-20: auditoría de seguridad (`AUDITORIA_SEGURIDAD_2026-12-20.md`): el botón «Responder» del panel solo abre `mailto:` con un correo de forma válida (sin `?`, comas ni espacios); el iframe de Montimel lleva `sandbox` y `referrerPolicy="no-referrer"`; la CSP de Vercel limita `frame-src` a `https://montimel.vercel.app`; CI corre `npm audit --omit=dev --audit-level=high`; Dependabot semanal (npm y GitHub Actions). SQL ya ejecutado por Luis (2026-12-20).
