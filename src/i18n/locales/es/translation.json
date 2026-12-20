@@ -3750,7 +3750,22 @@
       "cancel": "Cancelar",
       "confirm": "Eliminar",
       "replySubject": "Re: Contacto desde Portfolio",
-      "replyBody": "Hola {{name}},\n\nGracias por tu mensaje.\n\n"
+      "replyBody": "Hola {{name}},\n\nGracias por tu mensaje.\n\n",
+      "folders": "Carpetas",
+      "unread": "Sin leer",
+      "onlyUnread": "Solo sin leer",
+      "markAllRead": "Marcar todo como leído",
+      "markRead": "Marcar como leído",
+      "markUnread": "Marcar como no leído",
+      "moveTo": "Mover a carpeta",
+      "new": "Nuevo",
+      "inboxSetup": "Para marcar mensajes como leídos y usar carpetas hay que ejecutar supabase/messages_inbox.sql en Supabase.",
+      "folder": {
+        "all": "Todos",
+        "inbox": "Entrada",
+        "raffle": "Sorteo",
+        "archived": "Archivados"
+      }
     },
     "users": {
       "title": "Gestión de usuarios",
