@@ -43,6 +43,7 @@
 .sm-mode:hover { transform: translateY(-3px) rotate(-1deg); }
 .sm-mode-dice { border-color: #fdba74; }
 .sm-mode-whatIf { border-color: #93c5fd; }
+.sm-mode-challenge { border-color: #86efac; }
 .sm-mode-icon { font-size: 3.2rem; }
 .sm-mode-title { font-size: 1.3rem; font-weight: 900; }
 .sm-mode-text { opacity: 0.85; font-weight: 600; }

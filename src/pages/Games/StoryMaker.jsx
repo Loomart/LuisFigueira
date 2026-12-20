@@ -3,7 +3,8 @@ import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
 import { cancelVoice } from '../../lib/voice/player';
 import { holdGameAudio, releaseGameAudio } from '../../lib/gameAudio';
-import { DICE, WHAT_IFS, rollFace, shuffle } from '../../games/storyMaker/data';
+import { useResumeState } from '../../lib/gameResume';
+import { CHALLENGES, DICE, WHAT_IFS, rollFace, shuffle } from '../../games/storyMaker/data';
 import './StoryMaker.css';
 
 // Inventa historias (peques): dos modos para imaginar en voz alta.
@@ -11,12 +12,17 @@ import './StoryMaker.css';
 //    el principio de una historia que la voz lee; el niño inventa cómo sigue. Tocar un dado
 //    lo vuelve a tirar solo a él.
 //  - ¿Y si…?: una pregunta disparatada con su dibujo para contestar con la imaginación.
+//  - Retos: una consigna para contar (cantando, con voz de robot, que acabe con un abrazo…).
+// Todo el contenido es fijo (data.js + locales): no se llama a ninguna IA.
+// «Seguir donde lo dejé»: el modo, los dados y la pregunta o reto en curso se recuerdan
+// (useResumeState); la grabación no, a propósito.
 // En los dos se puede grabar la historia con el micrófono y escucharla. La grabación solo
 // vive en la memoria de la página: no se guarda ni se envía a ningún sitio.
 
 const ROLL_MS = 650;
 const MAX_RECORD_S = 180;
 const AUDIO_KEY = 'storyMakerRecorder';
+const GAME = 'storyMaker';
 
 const faceOf = (die, id) => die.faces.find((f) => f.id === id);
 const randomRoll = () => Object.fromEntries(DICE.map((d) => [d.id, rollFace(d)]));
@@ -149,7 +155,8 @@ const Recorder = ({ resetKey }) => {
 const StoryDice = ({ onMenu }) => {
   const { t } = useTranslation();
   const speak = useSpeech();
-  const [faces, setFaces] = useState(randomRoll);
+  // Si cambian las caras de los dados (nueva versión), se descarta lo guardado.
+  const [faces, setFaces] = useResumeState(GAME, 'faces', randomRoll, DICE.map((d) => d.faces.length).join('-'));
   const [rolling, setRolling] = useState(() => DICE.map((d) => d.id));
   const [story, setStory] = useState(0); // cambia con cada tirada completa: borra la grabación
   const facesRef = useRef(faces);
@@ -173,7 +180,7 @@ const StoryDice = ({ onMenu }) => {
       setRolling([]);
       speak(readAll ? storyText(next) : lineOf(ids[0], next[ids[0]]));
     }, ROLL_MS);
-  }, [speak, storyText, lineOf]);
+  }, [speak, storyText, lineOf, setFaces]);
 
   // Al entrar, los dados giran una vez y se lee la primera historia.
   useEffect(() => {
@@ -236,28 +243,30 @@ const StoryDice = ({ onMenu }) => {
   );
 };
 
-const WhatIf = ({ onMenu }) => {
+// Tarjetas de una en una (¿Y si…? y Retos): baraja sin repetir hasta acabarla.
+const Cards = ({ onMenu, mode, items, textKey, icon, anotherKey }) => {
   const { t } = useTranslation();
   const speak = useSpeech();
-  const [deck, setDeck] = useState(() => shuffle(WHAT_IFS));
-  const [index, setIndex] = useState(0);
-  const item = deck[index];
-  const text = t(`games.storyMaker.whatIf.${item.id}`);
+  // Se guarda el orden (ids) y la posición; si la lista cambia de tamaño, se baraja de nuevo.
+  const [deal, setDeal] = useResumeState(GAME, mode, () => ({ ids: shuffle(items).map((x) => x.id), index: 0 }), items.length);
+  const byId = (id) => items.find((x) => x.id === id);
+  const item = byId(deal.ids[deal.index]) || items[0];
+  const text = t(`games.storyMaker.${textKey}.${item.id}`);
 
   useEffect(() => { speak(text); }, [text, speak]);
 
   const next = () => {
-    if (index + 1 >= deck.length) {
-      setDeck((d) => shuffle(d.filter((x) => x.id !== item.id)).concat(item));
-      setIndex(0);
-    } else setIndex((i) => i + 1);
+    if (deal.index + 1 >= deal.ids.length) {
+      // Nueva vuelta: la última sale al final para no repetirla seguida.
+      setDeal({ ids: shuffle(deal.ids.filter((id) => id !== item.id)).concat(item.id), index: 0 });
+    } else setDeal({ ...deal, index: deal.index + 1 });
   };
 
   return (
     <div className="sm-play">
       <div className="sm-top">
         <button type="button" className="sm-btn sm-small" onClick={onMenu} aria-label={t('games.storyMaker.menu')}>🏠</button>
-        <span className="sm-title">💭 {t('games.storyMaker.modes.whatIf.title')}</span>
+        <span className="sm-title">{icon} {t(`games.storyMaker.modes.${mode}.title`)}</span>
         <button type="button" className="sm-btn sm-small" onClick={() => speak(text)} aria-label={t('games.storyMaker.listen')}>🔊</button>
       </div>
       <div className="sm-cloud" key={item.id}>
@@ -265,24 +274,37 @@ const WhatIf = ({ onMenu }) => {
         <p className="sm-cloud-text">{text}</p>
       </div>
       <div className="sm-actions">
-        <button type="button" className="sm-btn sm-go" onClick={next}>➡️ {t('games.storyMaker.another')}</button>
+        <button type="button" className="sm-btn sm-go" onClick={next}>➡️ {t(anotherKey)}</button>
       </div>
       <Recorder resetKey={item.id} />
     </div>
   );
 };
 
+const MODES = [
+  { id: 'dice', icon: '🎲' },
+  { id: 'whatIf', icon: '💭', items: WHAT_IFS, textKey: 'whatIf', anotherKey: 'games.storyMaker.another' },
+  { id: 'challenge', icon: '🏅', items: CHALLENGES, textKey: 'challenges', anotherKey: 'games.storyMaker.anotherChallenge' },
+];
+
 const StoryMaker = () => {
   const { t } = useTranslation();
   const speak = useSpeech();
-  const [mode, setMode] = useState(null);
+  const [mode, setMode] = useResumeState(GAME, 'mode', null);
 
   useEffect(() => {
     if (!mode) speak(t('games.storyMaker.intro'));
   }, [mode, speak, t]);
 
   if (mode === 'dice') return <div className="sm"><StoryDice onMenu={() => setMode(null)} /></div>;
-  if (mode === 'whatIf') return <div className="sm"><WhatIf onMenu={() => setMode(null)} /></div>;
+  const cardMode = MODES.find((m) => m.id === mode && m.items);
+  if (cardMode) {
+    return (
+      <div className="sm">
+        <Cards key={cardMode.id} mode={cardMode.id} onMenu={() => setMode(null)} {...cardMode} />
+      </div>
+    );
+  }
 
   return (
     <div className="sm">
@@ -291,7 +313,7 @@ const StoryMaker = () => {
         <p className="sm-intro">{t('games.storyMaker.intro')}</p>
       </div>
       <div className="sm-menu">
-        {[{ id: 'dice', icon: '🎲' }, { id: 'whatIf', icon: '💭' }].map((m) => (
+        {MODES.map((m) => (
           <button key={m.id} type="button" className={`sm-mode sm-mode-${m.id}`} onClick={() => setMode(m.id)}>
             <span className="sm-mode-icon" aria-hidden="true">{m.icon}</span>
             <span className="sm-mode-title">{t(`games.storyMaker.modes.${m.id}.title`)}</span>
