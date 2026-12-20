@@ -1733,7 +1733,10 @@
       "solved": "solved",
       "allDone": "You solved the last puzzle. You're a real handyman!",
       "stuckTitle": "Oops, no room!",
-      "stuckText": "No free screw has a box of its colour with room. No worries: undo your last move or start again."
+      "stuckText": "No free screw has a box of its colour with room. No worries: undo your last move or start again.",
+      "finish": "Finish for me",
+      "finishing": "Finishing…",
+      "finishHint": "You can no longer get stuck: the screws that are left come out by themselves"
     },
     "sudoku": {
       "goal": "Fill every empty square so each row, each column and each box has every picture or number once.",

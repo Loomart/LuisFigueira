@@ -1739,7 +1739,10 @@
       "solved": "resuelto",
       "allDone": "Has resuelto el último reto. ¡Eres un manitas!",
       "stuckTitle": "¡Ups, no hay hueco!",
-      "stuckText": "Ningún tornillo libre tiene una caja de su color con sitio. No pasa nada: deshaz el último movimiento o empieza de nuevo."
+      "stuckText": "Ningún tornillo libre tiene una caja de su color con sitio. No pasa nada: deshaz el último movimiento o empieza de nuevo.",
+      "finish": "Terminar solo",
+      "finishing": "Terminando…",
+      "finishHint": "Ya no te puedes atascar: los tornillos que quedan se sacan solos"
     },
     "sudoku": {
       "goal": "Rellena cada casilla vacía para que cada fila, cada columna y cada caja tengan todos los dibujos o números una sola vez.",
