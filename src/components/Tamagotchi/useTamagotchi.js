@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { supabase, supabaseConfigured } from '../../lib/supabase';
 import { logger } from '../../lib/logger';
-import { act, newPet, nextName, reborn, sanitize, setMute, setShell, tick } from '../../games/tamagotchi/engine';
+import { act, newPet, nextName, reborn, sanitize, setMute, tick } from '../../games/tamagotchi/engine';
 
 const TICK_MS = 15000;
 const SAVE_MS = 1500;
@@ -114,11 +114,6 @@ export function useTamagotchi(userId) {
     scheduleSave();
   }, [commit, scheduleSave]);
 
-  const paint = useCallback((shell) => {
-    commit(setShell(petRef.current, shell), true);
-    scheduleSave();
-  }, [commit, scheduleSave]);
-
   const rename = useCallback(() => {
     commit(nextName(petRef.current), true);
     scheduleSave();
@@ -129,5 +124,5 @@ export function useTamagotchi(userId) {
     scheduleSave();
   }, [commit, scheduleSave]);
 
-  return { status, pet, now, care, restart, paint, rename, toggleMute };
+  return { status, pet, now, care, restart, rename, toggleMute };
 }

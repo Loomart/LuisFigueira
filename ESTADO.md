@@ -275,3 +275,5 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 - 2026-12-20: Tamagotchi: con la luz apagada la pantalla se oscurece y el bicho se ve claro (modo noche).
 - 2026-12-20: Tamagotchi: nombre (12 fijos, sin texto libre), pitidos con interruptor y minijuego «¿Izquierda o derecha?»; todo en la cuenta (sin SQL nuevo).
 - 2026-12-20: Tamagotchi: iconos pequeños y redondos; el color de la carcasa se cambia con un solo botón 🎨.
+- 2026-12-20: Tamagotchi: dormida carga la energía en ~20 min (antes tardaba horas) y los ajustes (color, nombre, sonido, esconder) van en una pantalla ⚙️ del LCD.
+- 2026-12-20: Tamagotchi estilo clásico: menú de iconos dentro de la pantalla (A gira, B acepta, C cancela) y carcasa que sigue el tema claro/oscuro (sin elegir color).

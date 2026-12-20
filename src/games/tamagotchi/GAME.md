@@ -18,17 +18,17 @@ Mascota virtual estilo Tamagotchi clásico (pixel art, aparato en forma de huevo
 - Cacas (hasta 4, una cada ~100 min si come bien) y enfermedad (más probable con cacas sin limpiar). Hambre 0 o enfermo bajan la salud; con salud 0 muere (sube al cielo) y se puede empezar «huevo nuevo» (cuenta la generación).
 - **Cerrada la web, la mascota no muere**: se simulan como mucho 16 h y la salud nunca baja de 10 por estar fuera.
 - Acciones (iconos): comida (+35 hambre), golosina (+hambre, +ánimo, −salud), jugar (+ánimo, gasta energía; no si está cansada o hambrienta), limpiar, medicina, luz (dormir/despertar; despierta sola con la energía llena), estado.
-- Colores del bicho (3) al azar al nacer. **Color de la carcasa** del aparato (gris por defecto, o rosa, azul, verde, amarillo, morado, negro) elegible con el botón 🎨 del aparato (cada toque pasa al siguiente color); se guarda en la cuenta (`shell`) y se conserva al empezar otro huevo. Sin nombre libre (no se escribe texto).
+- Colores del bicho (3) al azar al nacer. **Carcasa**: no se elige; sigue el tema de la web (`data-theme`: crema suave en claro, azul pizarra suave en oscuro). Sin nombre libre (no se escribe texto).
 
 ## Nombre, sonido y minijuego
 
-- **Nombre**: uno de 12 fijos (`NAMES`, nadie escribe texto libre, como los apodos de los jugadores); se sortea al nacer y el botón 🎲 de la pantalla de estado elige otro. Se guarda en la cuenta (`name`) ; cada huevo nuevo sortea el suyo.
-- **Sonido** (`sfx.js`): pitidos de onda cuadrada con Web Audio, solo por toques del jugador en el aparato (comer, limpiar, medicina, dormir, jugar, error). Interruptor 🔊/🔇 en el aparato, guardado en la cuenta (`mute`). Suenan encima de la música de la web sin pausarla.
+- **Nombre**: uno de 12 fijos (`NAMES`, nadie escribe texto libre, como los apodos de los jugadores); se sortea al nacer y ⚙️ Ajustes → 🎲 elige otro. Se guarda en la cuenta (`name`) ; cada huevo nuevo sortea el suyo.
+- **Sonido** (`sfx.js`): pitidos de onda cuadrada con Web Audio, solo por toques del jugador en el aparato (comer, limpiar, medicina, dormir, jugar, error). Interruptor 🔊/🔇 en ⚙️ Ajustes, guardado en la cuenta (`mute`). Suenan encima de la música de la web sin pausarla.
 - **Minijuego «¿Izquierda o derecha?»**: el icono 🎾 abre 5 rondas en la pantalla; se adivina hacia dónde mirará la mascota (botones ◀ ▶ o flechas). Ánimo: +8 y +8 por acierto (hasta +48), gasta 12 de energía y 6 de hambre (`act(pet, 'play', now, { wins })`); no se puede jugar cansada, con hambre, dormida, muerta o siendo huevo (`playBlock`). Si se cierra el aparato a mitad, no cuenta (partida corta, no se guarda).
 
 ## Movimiento
 
-Pasea (transición CSS de `left`), salta y se queda quieta al azar; se queda quieta si el aparato está abierto, se arrastra, duerme, está muerta, es un huevo o hay «reducir movimiento». Se arrastra con puntero (umbral 6 px; un toque abre el aparato) y al soltarla cae al suelo. Un «!» avisa de que necesita algo. «Esconder» la oculta hasta recargar la página. Teclado: Enter/espacio abre; flechas cambian de icono; Escape cierra.
+Pasea (transición CSS de `left`), salta y se queda quieta al azar; se queda quieta si el aparato está abierto, se arrastra, duerme, está muerta, es un huevo o hay «reducir movimiento». Se arrastra con puntero (umbral 6 px; un toque abre el aparato) y al soltarla cae al suelo. Un «!» avisa de que necesita algo. ⚙️ Ajustes → «Esconder» la oculta hasta recargar la página. Teclado: Enter/espacio abre; flechas cambian de icono; Escape cierra.
 
 ## Guardado
 
@@ -45,3 +45,5 @@ Sin voz ni sonidos (no está en `scripts/voice/inventory.mjs`).
 - 2026-12-20: con la luz apagada (durmiendo) la pantalla del aparato se oscurece y el bicho se ve claro, con luna, estrellitas, Zzz y respiración.
 - 2026-12-20: nombre de lista fija, sonidos con interruptor y minijuego «¿Izquierda o derecha?» en el icono de jugar.
 - 2026-12-20: iconos más pequeños y redondos (26 px, sin relleno de más) y selector de color de un solo botón 🎨 en lugar de la fila de bolitas.
+- 2026-12-20: dormida recupera la energía mucho más rápido (300/h: de 0 a 100 en ~20 min; antes 25/h, parecía que no cargaba) y muestra ⚡ % en la pantalla; los enlaces del pie (color, nombre, sonido, esconder) pasan a una pantalla ⚙️ Ajustes dentro del LCD (7+1 iconos: 4 arriba, 4 abajo).
+- 2026-12-20: aparato clásico: el menú de 8 iconos va dentro de la pantalla, arriba, y gira con A; B acepta y C cancela (en la pantalla principal cierra). Se quita el selector de color: la carcasa sigue el tema claro/oscuro.

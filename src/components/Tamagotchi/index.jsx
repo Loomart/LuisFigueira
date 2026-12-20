@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { useAuth } from '../../context/useAuth';
-import { ROUNDS, SHELLS, ageOf, mood as moodOf, playBlock, stage as stageOf } from '../../games/tamagotchi/engine';
+import { ROUNDS, ageOf, mood as moodOf, playBlock, stage as stageOf } from '../../games/tamagotchi/engine';
 import { PetSprite, PoopSprite } from '../../games/tamagotchi/sprites';
 import { beep, soundFor } from '../../games/tamagotchi/sfx';
 import { useTamagotchi } from './useTamagotchi';
@@ -13,8 +13,7 @@ const SIZE = 64;
 const GROUND = 8;
 const PANEL_W = 268;
 
-// Iconos del menú, como en el aparato de siempre: comer, jugar, limpiar, medicina, luz y estado.
-// Como en el aparato de verdad, los iconos van repartidos: cuatro arriba y tres debajo de la pantalla.
+// Como en el aparato de siempre: el menú de iconos va arriba, dentro de la pantalla, y gira con el botón A.
 const MENU = [
   { id: 'meal', icon: '🍙' },
   { id: 'snack', icon: '🍬' },
@@ -23,9 +22,8 @@ const MENU = [
   { id: 'medicine', icon: '💊' },
   { id: 'sleep', icon: '💡' },
   { id: 'status', icon: '❤️' },
+  { id: 'settings', icon: '⚙️' },
 ];
-const TOP = MENU.slice(0, 4);
-const BOTTOM = MENU.slice(4);
 
 const Hearts = ({ value, label }) => {
   const full = Math.round(value / 25);
@@ -95,7 +93,7 @@ function GuessGame({ pet, now, mute, onDone }) {
   );
 }
 
-function Device({ pet, now, onCare, onRestart, onPaint, onRename, onMute, onClose, onHide, left, bottom }) {
+function Device({ pet, now, onCare, onRestart, onRename, onMute, onClose, onHide, left, bottom }) {
   const { t } = useTranslation();
   const [sel, setSel] = useState(0);
   const [msg, setMsg] = useState('');
@@ -108,7 +106,7 @@ function Device({ pet, now, onCare, onRestart, onPaint, onRename, onMute, onClos
 
   const run = (id) => {
     if (playing) return;
-    if (id === 'status') { setMsg(''); beep('select', pet.mute); return; }
+    if (id === 'status' || id === 'settings') { setMsg(''); beep('select', pet.mute); return; }
     if (id === 'play') {
       const block = playBlock(pet, now);
       if (block) { say({ ok: false, reason: block }); return; }
@@ -117,6 +115,14 @@ function Device({ pet, now, onCare, onRestart, onPaint, onRename, onMute, onClos
       return;
     }
     say(onCare(id));
+  };
+
+  // C = cancelar: sale del minijuego o de una pantalla; en la pantalla principal cierra el aparato.
+  const cancel = () => {
+    beep('select', pet.mute);
+    if (playing) setPlaying(false);
+    else if (item.id === 'status' || item.id === 'settings') setSel(0);
+    else onClose();
   };
 
   const finishGame = useCallback((wins) => {
@@ -156,11 +162,22 @@ function Device({ pet, now, onCare, onRestart, onPaint, onRename, onMute, onClos
   };
 
   return (
-    <div className="tama-device" data-shell={pet.shell} style={{ left, bottom }} role="dialog" aria-label={t('tamagotchi.title')}>
-      <div className="tama-menu tama-menu-top" role="toolbar" aria-label={t('tamagotchi.menu')}>{TOP.map(icon)}</div>
+    <div className="tama-device" style={{ left, bottom }} role="dialog" aria-label={t('tamagotchi.title')}>
       <div className={`tama-lcd${pet.sleeping ? ' night' : ''}`}>
+        <div className="tama-strip" role="toolbar" aria-label={t('tamagotchi.menu')}>{MENU.map(icon)}</div>
         {playing ? (
           <GuessGame pet={pet} now={now} mute={pet.mute} onDone={finishGame} />
+        ) : item.id === 'settings' ? (
+          <div className="tama-settings">
+            <button type="button" onClick={() => { beep('select', pet.mute); onRename(); }}>
+              <span aria-hidden="true">🎲</span> {t('tamagotchi.rename')}: {pet.name}
+            </button>
+            <button type="button" onClick={onMute} aria-pressed={pet.mute}>
+              <span aria-hidden="true">{pet.mute ? '🔇' : '🔊'}</span> {t(pet.mute ? 'tamagotchi.soundOff' : 'tamagotchi.soundOn')}
+            </button>
+            <button type="button" onClick={onHide}><span aria-hidden="true">🙈</span> {t('tamagotchi.hide')}</button>
+            {pet.dead && <button type="button" onClick={onRestart}><span aria-hidden="true">🥚</span> {t('tamagotchi.newEgg')}</button>}
+          </div>
         ) : item.id === 'status' && !pet.dead ? (
           <div className="tama-status">
             <p>{pet.name}</p>
@@ -169,8 +186,7 @@ function Device({ pet, now, onCare, onRestart, onPaint, onRename, onMute, onClos
             <Hearts value={pet.fun} label={t('tamagotchi.stats.fun')} />
             <Hearts value={pet.energy} label={t('tamagotchi.stats.energy')} />
             <Hearts value={pet.health} label={t('tamagotchi.stats.health')} />
-            <p className="tama-small">{t('tamagotchi.generation', { n: pet.generation })}</p>
-            <button type="button" className="tama-link" onClick={() => { beep('select', pet.mute); onRename(); }}>🎲 {t('tamagotchi.rename')}</button>
+            <p className="tama-small">{t('tamagotchi.generation', { n: pet.generation })} · ⚡ {Math.round(pet.energy)}%</p>
           </div>
         ) : (
           <div className={`tama-view mood-${mood}`}>
@@ -187,29 +203,15 @@ function Device({ pet, now, onCare, onRestart, onPaint, onRename, onMute, onClos
             )}
             {pet.sick && <span className="tama-skull" aria-hidden="true">☠</span>}
             <p className="tama-note" aria-live="polite">
-              {pet.dead ? t('tamagotchi.dead') : msg || t(`tamagotchi.moods.${stage === 'egg' ? 'egg' : mood}`)}
+              {pet.dead ? t('tamagotchi.dead') : msg || `${t(`tamagotchi.moods.${stage === 'egg' ? 'egg' : mood}`)}${pet.sleeping ? ` ⚡ ${Math.round(pet.energy)}%` : ''}`}
             </p>
           </div>
         )}
       </div>
-      <div className="tama-menu tama-menu-bottom" role="toolbar" aria-label={t('tamagotchi.menu')}>{BOTTOM.map(icon)}</div>
       <div className="tama-buttons">
         <button type="button" onClick={() => { if (playing) return; beep('select', pet.mute); setSel((s) => (s + 1) % MENU.length); }} aria-label={t('tamagotchi.buttons.a')}>A</button>
         <button type="button" onClick={() => (pet.dead ? onRestart() : run(item.id))} aria-label={t('tamagotchi.buttons.b')}>B</button>
-        <button type="button" onClick={onClose} aria-label={t('tamagotchi.buttons.c')}>C</button>
-      </div>
-      <div className="tama-foot">
-        {pet.dead && <button type="button" className="tama-link" onClick={onRestart}>{t('tamagotchi.newEgg')}</button>}
-        <button
-          type="button"
-          className="tama-link"
-          onClick={() => { beep('select', pet.mute); onPaint(SHELLS[(SHELLS.indexOf(pet.shell) + 1) % SHELLS.length]); }}
-          aria-label={`${t('tamagotchi.color')}: ${t(`tamagotchi.colors.${pet.shell}`)}`}
-        >
-          🎨 {t(`tamagotchi.colors.${pet.shell}`)}
-        </button>
-        <button type="button" className="tama-link" onClick={onMute} aria-pressed={pet.mute}>{pet.mute ? '🔇' : '🔊'} {t(pet.mute ? 'tamagotchi.soundOff' : 'tamagotchi.soundOn')}</button>
-        <button type="button" className="tama-link" onClick={onHide}>{t('tamagotchi.hide')}</button>
+        <button type="button" onClick={cancel} aria-label={t('tamagotchi.buttons.c')}>C</button>
       </div>
     </div>
   );
@@ -224,12 +226,12 @@ export default function Tamagotchi() {
   const { user } = useAuth() || {};
   const { pathname } = useLocation();
   const hiddenHere = HIDDEN_ON.some((p) => pathname.startsWith(p));
-  const { status, pet, now, care, restart, paint, rename, toggleMute } = useTamagotchi(hiddenHere ? null : user?.id ?? null);
+  const { status, pet, now, care, restart, rename, toggleMute } = useTamagotchi(hiddenHere ? null : user?.id ?? null);
   if (hiddenHere || status !== 'ready' || !pet) return null;
-  return <Roamer pet={pet} now={now} care={care} restart={restart} paint={paint} rename={rename} toggleMute={toggleMute} />;
+  return <Roamer pet={pet} now={now} care={care} restart={restart} rename={rename} toggleMute={toggleMute} />;
 }
 
-function Roamer({ pet, now, care, restart, paint, rename, toggleMute }) {
+function Roamer({ pet, now, care, restart, rename, toggleMute }) {
   const { t } = useTranslation();
   const reduced = useMemo(() => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches, []);
   const [x, setX] = useState(() => Math.max(GROUND, Math.round(window.innerWidth * 0.55)));
@@ -339,7 +341,6 @@ function Roamer({ pet, now, care, restart, paint, rename, toggleMute }) {
           now={now}
           onCare={care}
           onRestart={restart}
-          onPaint={paint}
           onRename={rename}
           onMute={toggleMute}
           onClose={close}

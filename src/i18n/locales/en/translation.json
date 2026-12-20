@@ -4809,7 +4809,8 @@
       "clean": "Clean",
       "medicine": "Medicine",
       "sleep": "Light (sleep)",
-      "status": "Status"
+      "status": "Status",
+      "settings": "Settings"
     },
     "buttons": {
       "a": "Button A: next icon",
@@ -4857,16 +4858,6 @@
     "dead": "It has gone to Tamagotchi heaven…",
     "newEgg": "New egg",
     "hide": "Hide",
-    "color": "Device colour",
-    "colors": {
-      "gray": "Grey",
-      "pink": "Pink",
-      "blue": "Blue",
-      "green": "Green",
-      "yellow": "Yellow",
-      "purple": "Purple",
-      "black": "Black"
-    },
     "rename": "Another name",
     "soundOn": "Sound",
     "soundOff": "Muted",

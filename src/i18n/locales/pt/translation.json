@@ -4826,7 +4826,8 @@
       "clean": "Limpar",
       "medicine": "Medicamento",
       "sleep": "Luz (dormir)",
-      "status": "Estado"
+      "status": "Estado",
+      "settings": "Definições"
     },
     "buttons": {
       "a": "Botão A: ícone seguinte",
@@ -4874,16 +4875,6 @@
     "dead": "Foi para o céu dos Tamagotchi…",
     "newEgg": "Ovo novo",
     "hide": "Esconder",
-    "color": "Cor do aparelho",
-    "colors": {
-      "gray": "Cinzento",
-      "pink": "Rosa",
-      "blue": "Azul",
-      "green": "Verde",
-      "yellow": "Amarelo",
-      "purple": "Roxo",
-      "black": "Preto"
-    },
     "rename": "Outro nome",
     "soundOn": "Som",
     "soundOff": "Sem som",
