@@ -27,6 +27,9 @@ export function createFarm({ parent, onTap }) {
     fps: { limit: 30 },
     render: { powerPreference: 'low-power' },
     audio: { noAudio: true },
+    // Sin esto Phaser también escucha los toques en toda la ventana: un toque en la tienda
+    // u otro panel encima del campo llegaba al huerto o al corral de debajo.
+    input: { windowEvents: false },
     scale: { mode: Phaser.Scale.FIT, autoCenter: Phaser.Scale.CENTER_BOTH },
     scene: [Field],
     callbacks: {
