@@ -255,7 +255,8 @@
         "Spring Boot + Render (genealogia-api)",
         "ESLint",
         "Web App Manifest (PWA instalável)",
-        "Claude Code (assistente de IA)"
+        "Claude Code (assistente de IA)",
+        "Three.js (WebGL, 3D no navegador)"
       ]
     },
     "export": {
@@ -3438,7 +3439,10 @@
         "hintSays": "A estratégia básica diz: {{move}}.",
         "deal": "Dar cartas",
         "rules": "Ganha quem chegar mais perto de 21 sem passar. As figuras valem 10 e o ás 1 ou 11. A banca pede até ter 17 ou mais. Podes dobrar a aposta com as duas primeiras cartas (recebes só mais uma) e separar duas cartas do mesmo valor em duas mãos (até 4). Joga-se com 6 baralhos.",
-        "keys": "Teclado: H ou P pedir, Espaço ficar, D dobrar, S separar."
+        "keys": "Teclado: H ou P pedir, Espaço ficar, D dobrar, S separar.",
+        "view3d": "🎩 Croupier 3D",
+        "view2d": "Mesa 2D",
+        "croupierAlt": "Mesa de blackjack em 3D: o croupier distribui as cartas"
       },
       "holdem": {
         "you": "Tu",
