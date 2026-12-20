@@ -4072,7 +4072,7 @@
       {
         "title": "Durée de conservation",
         "paragraphs": [
-          "Les données du compte, les surnoms et les scores sont gardés jusqu'à la suppression du compte. Les messages de contact sont gardés seulement le temps d'y répondre."
+          "Les données du compte, les surnoms, les scores et la progression des jeux (niveaux réussis et records) sont gardés jusqu'à la suppression du compte. Les messages de contact sont gardés seulement le temps d'y répondre."
         ]
       },
       {

@@ -15,6 +15,12 @@ you already ran). It is safe to run again.
 It creates `players` (nickname only), `scores` (best score per game) and the functions
 `submit_score`, `leaderboard`, `my_rank` and `delete_my_account`.
 
+### Game progress (once, after `players.sql`)
+
+Run `supabase/game_progress.sql` too. It only adds the `game_progress` table (one row per player with
+levels solved and records, readable and writable only by that player; deleted with the account). Without
+it the games still work, but progress stays in each browser as before.
+
 ## 2. Auth URLs (once)
 
 Supabase → Authentication → URL Configuration:

@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import useSpeech from '../../hooks/useSpeech';
-import { useConsent } from '../../context/useConsent';
+import { useCanPersist } from '../../hooks/useCanPersist';
 import { STORAGE_KEYS } from '../../config/constants';
 import { useRankedScore } from '../../hooks/usePlayer';
 import { geometry, parseLevel, conflicts } from '../../games/sudoku/model';
@@ -396,8 +396,7 @@ const LevelSelect = ({ progress, canPersist, tab, onTab, onPick }) => {
 };
 
 const Sudoku = () => {
-  const { consent } = useConsent() || { consent: { preferences: false } };
-  const canPersist = !!consent?.preferences;
+  const canPersist = useCanPersist();
   const [progress, setProgress] = useState(() => loadProgress(canPersist));
   const [index, setIndex] = useResumeState('sudoku', 'level', null);
   // Pestaña del menú: al entrar, la de la primera dificultad con niveles sin resolver; después, la que
