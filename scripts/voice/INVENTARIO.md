@@ -37,6 +37,7 @@ Las frases con muchas combinaciones se graban por trozos y la web las encadena:
 | positions | 313 | 313 | 313 | 313 |
 | sameDifferent | 101 | 101 | 101 | 101 |
 | spotTheDifference | 12 | 12 | 12 | 12 |
+| seekFind | 383 | 383 | 383 | 383 |
 | alphabet | 82 | 105 | 79 | 105 |
 | lettersNumbers | 388 | 383 | 383 | 383 |
 | timesTables | 216 | 216 | 216 | 216 |
@@ -46,7 +47,7 @@ Las frases con muchas combinaciones se graban por trozos y la web las encadena:
 | screwJam | 2 | 2 | 2 | 2 |
 | sudoku | 2 | 2 | 2 | 2 |
 | maze | 19 | 19 | 19 | 19 |
-| **Total sin repetir** | **2598** | **2617** | **2610** | **2628** |
+| **Total sin repetir** | **2973** | **2991** | **2989** | **3003** |
 
 Cada idioma se graba con dos voces (femenina y masculina).
 
@@ -1828,6 +1829,394 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - 3
 - 4
 - 5
+
+</details>
+
+<details><summary>seekFind (383)</summary>
+
+- ¡Busca el aguacate!
+- ¡Busca el árbol de Navidad!
+- ¡Busca el árbol!
+- ¡Busca el arcoíris!
+- ¡Busca el autobús!
+- ¡Busca el avión!
+- ¡Busca el balón de baloncesto!
+- ¡Busca el balón de fútbol!
+- ¡Busca el barco!
+- ¡Busca el brócoli!
+- ¡Busca el búho!
+- ¡Busca el caballo!
+- ¡Busca el cactus!
+- ¡Busca el calamar!
+- ¡Busca el camello!
+- ¡Busca el camión de bomberos!
+- ¡Busca el camión!
+- ¡Busca el candado!
+- ¡Busca el cangrejo!
+- ¡Busca el canguro!
+- ¡Busca el caracol!
+- ¡Busca el caramelo!
+- ¡Busca el cepillo de dientes!
+- ¡Busca el cerdito!
+- ¡Busca el chocolate!
+- ¡Busca el coche de policía!
+- ¡Busca el coche!
+- ¡Busca el cocodrilo!
+- ¡Busca el cohete!
+- ¡Busca el cometa!
+- ¡Busca el conejo!
+- ¡Busca el copo de nieve!
+- ¡Busca el cruasán!
+- ¡Busca el cubo!
+- ¡Busca el dado!
+- ¡Busca el delfín!
+- ¡Busca el despertador!
+- ¡Busca el dónut!
+- ¡Busca el elefante!
+- ¡Busca el erizo!
+- ¡Busca el extraterrestre!
+- ¡Busca el flamenco!
+- ¡Busca el gato!
+- ¡Busca el girasol!
+- ¡Busca el globo!
+- ¡Busca el gusano!
+- ¡Busca el helado!
+- ¡Busca el helicóptero!
+- ¡Busca el hipopótamo!
+- ¡Busca el huevo frito!
+- ¡Busca el imán!
+- ¡Busca el kiwi!
+- ¡Busca el lápiz!
+- ¡Busca el lazo!
+- ¡Busca el león!
+- ¡Busca el libro!
+- ¡Busca el limón!
+- ¡Busca el loro!
+- ¡Busca el maíz!
+- ¡Busca el mando de juegos!
+- ¡Busca el martillo!
+- ¡Busca el melocotón!
+- ¡Busca el mono!
+- ¡Busca el monopatín!
+- ¡Busca el muñeco de nieve!
+- ¡Busca el osito de peluche!
+- ¡Busca el pájaro!
+- ¡Busca el pan!
+- ¡Busca el panda!
+- ¡Busca el paraguas!
+- ¡Busca el patín de hielo!
+- ¡Busca el patinete!
+- ¡Busca el pato!
+- ¡Busca el pavo!
+- ¡Busca el pepino!
+- ¡Busca el perrito caliente!
+- ¡Busca el perro!
+- ¡Busca el pez globo!
+- ¡Busca el pez tropical!
+- ¡Busca el pez!
+- ¡Busca el planeta!
+- ¡Busca el plátano!
+- ¡Busca el platillo volante!
+- ¡Busca el pollito!
+- ¡Busca el pulpo!
+- ¡Busca el queso!
+- ¡Busca el ratón!
+- ¡Busca el rayo!
+- ¡Busca el regalo!
+- ¡Busca el reno!
+- ¡Busca el robot!
+- ¡Busca el satélite!
+- ¡Busca el sol!
+- ¡Busca el sombrero de copa!
+- ¡Busca el tambor!
+- ¡Busca el tarro de miel!
+- ¡Busca el taxi!
+- ¡Busca el telescopio!
+- ¡Busca el tiburón!
+- ¡Busca el tigre!
+- ¡Busca el tomate!
+- ¡Busca el tractor!
+- ¡Busca el trébol!
+- ¡Busca el tren!
+- ¡Busca el trineo!
+- ¡Busca el tulipán!
+- ¡Busca el vaso de leche!
+- ¡Busca el velero!
+- ¡Busca el yoyó!
+- ¡Busca el zorro!
+- ¡Busca la abeja!
+- ¡Busca la ambulancia!
+- ¡Busca la araña!
+- ¡Busca la ballena!
+- ¡Busca la berenjena!
+- ¡Busca la bicicleta!
+- ¡Busca la bombilla!
+- ¡Busca la bufanda!
+- ¡Busca la cabra!
+- ¡Busca la calabaza!
+- ¡Busca la cama!
+- ¡Busca la camiseta!
+- ¡Busca la campana!
+- ¡Busca la caracola!
+- ¡Busca la cebra!
+- ¡Busca la cera de colores!
+- ¡Busca la cometa!
+- ¡Busca la corona!
+- ¡Busca la cuchara!
+- ¡Busca la escoba!
+- ¡Busca la estrella!
+- ¡Busca la foca!
+- ¡Busca la fresa!
+- ¡Busca la galleta!
+- ¡Busca la gallina!
+- ¡Busca la gamba!
+- ¡Busca la gota de agua!
+- ¡Busca la guitarra!
+- ¡Busca la hamburguesa!
+- ¡Busca la hoja de otoño!
+- ¡Busca la hormiga!
+- ¡Busca la jirafa!
+- ¡Busca la langosta!
+- ¡Busca la llave!
+- ¡Busca la luna!
+- ¡Busca la magdalena!
+- ¡Busca la manzana!
+- ¡Busca la mariposa!
+- ¡Busca la mariquita!
+- ¡Busca la mochila!
+- ¡Busca la moto!
+- ¡Busca la naranja!
+- ¡Busca la nube!
+- ¡Busca la ola!
+- ¡Busca la oruga!
+- ¡Busca la oveja!
+- ¡Busca la pera!
+- ¡Busca la pieza de puzle!
+- ¡Busca la piña!
+- ¡Busca la piñata!
+- ¡Busca la piruleta!
+- ¡Busca la pizza!
+- ¡Busca la rana!
+- ¡Busca la rosa!
+- ¡Busca la sandía!
+- ¡Busca la serpiente!
+- ¡Busca la seta!
+- ¡Busca la silla!
+- ¡Busca la tarta!
+- ¡Busca la taza!
+- ¡Busca la Tierra!
+- ¡Busca la tortuga!
+- ¡Busca la trompeta!
+- ¡Busca la vaca!
+- ¡Busca la varita mágica!
+- ¡Busca la vela!
+- ¡Busca la zanahoria!
+- ¡Busca la zapatilla!
+- ¡Busca las cerezas!
+- ¡Busca las cosas que son de color amarillo!
+- ¡Busca las cosas que son de color azul!
+- ¡Busca las cosas que son de color naranja!
+- ¡Busca las cosas que son de color rojo!
+- ¡Busca las cosas que son de color verde!
+- ¡Busca las gafas!
+- ¡Busca las muñecas rusas!
+- ¡Busca las palomitas!
+- ¡Busca las patatas fritas!
+- ¡Busca las tijeras!
+- ¡Busca las uvas!
+- ¡Busca los arándanos!
+- ¡Busca los guantes!
+- ¡Busca los vaqueros!
+- ¡Encuentra los dibujos de la lista!
+- ¡Lámina completa!
+- el aguacate
+- el árbol
+- el árbol de Navidad
+- el arcoíris
+- el autobús
+- el avión
+- el balón de baloncesto
+- el balón de fútbol
+- el barco
+- el brócoli
+- el búho
+- el caballo
+- el cactus
+- el calamar
+- el camello
+- el camión
+- el camión de bomberos
+- el candado
+- el cangrejo
+- el canguro
+- el caracol
+- el caramelo
+- el cepillo de dientes
+- el cerdito
+- el chocolate
+- el coche
+- el coche de policía
+- el cocodrilo
+- el cohete
+- el cometa
+- el conejo
+- el copo de nieve
+- el cruasán
+- el cubo
+- el dado
+- el delfín
+- el despertador
+- el dónut
+- el elefante
+- el erizo
+- el extraterrestre
+- el flamenco
+- el gato
+- el girasol
+- el globo
+- el gusano
+- el helado
+- el helicóptero
+- el hipopótamo
+- el huevo frito
+- el imán
+- el kiwi
+- el lápiz
+- el lazo
+- el león
+- el libro
+- el limón
+- el loro
+- el maíz
+- el mando de juegos
+- el martillo
+- el melocotón
+- el mono
+- el monopatín
+- el muñeco de nieve
+- el osito de peluche
+- el pájaro
+- el pan
+- el panda
+- el paraguas
+- el patín de hielo
+- el patinete
+- el pato
+- el pavo
+- el pepino
+- el perrito caliente
+- el perro
+- el pez
+- el pez globo
+- el pez tropical
+- el planeta
+- el plátano
+- el platillo volante
+- el pollito
+- el pulpo
+- el queso
+- el ratón
+- el rayo
+- el regalo
+- el reno
+- el robot
+- el satélite
+- el sol
+- el sombrero de copa
+- el tambor
+- el tarro de miel
+- el taxi
+- el telescopio
+- el tiburón
+- el tigre
+- el tomate
+- el tractor
+- el trébol
+- el tren
+- el trineo
+- el tulipán
+- el vaso de leche
+- el velero
+- el yoyó
+- el zorro
+- la abeja
+- la ambulancia
+- la araña
+- la ballena
+- la berenjena
+- la bicicleta
+- la bombilla
+- la bufanda
+- la cabra
+- la calabaza
+- la cama
+- la camiseta
+- la campana
+- la caracola
+- la cebra
+- la cera de colores
+- la cometa
+- la corona
+- la cuchara
+- la escoba
+- la estrella
+- la foca
+- la fresa
+- la galleta
+- la gallina
+- la gamba
+- la gota de agua
+- la guitarra
+- la hamburguesa
+- la hoja de otoño
+- la hormiga
+- la jirafa
+- la langosta
+- la llave
+- la luna
+- la magdalena
+- la manzana
+- la mariposa
+- la mariquita
+- la mochila
+- la moto
+- la naranja
+- la nube
+- la ola
+- la oruga
+- la oveja
+- la pera
+- la pieza de puzle
+- la piña
+- la piñata
+- la piruleta
+- la pizza
+- la rana
+- la rosa
+- la sandía
+- la serpiente
+- la seta
+- la silla
+- la tarta
+- la taza
+- la Tierra
+- la tortuga
+- la trompeta
+- la vaca
+- la varita mágica
+- la vela
+- la zanahoria
+- la zapatilla
+- las cerezas
+- las gafas
+- las muñecas rusas
+- las palomitas
+- las patatas fritas
+- las tijeras
+- las uvas
+- los arándanos
+- los guantes
+- los vaqueros
 
 </details>
 
@@ -4743,6 +5132,394 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - Find the 6 differences!
 - Well done!
 - You found them all!
+
+</details>
+
+<details><summary>seekFind (383)</summary>
+
+- Find the aeroplane!
+- Find the alarm clock!
+- Find the alien!
+- Find the ambulance!
+- Find the ant!
+- Find the apple!
+- Find the aubergine!
+- Find the autumn leaf!
+- Find the avocado!
+- Find the backpack!
+- Find the balloon!
+- Find the banana!
+- Find the basketball!
+- Find the bed!
+- Find the bee!
+- Find the bell!
+- Find the bicycle!
+- Find the bird!
+- Find the birthday cake!
+- Find the biscuit!
+- Find the blueberries!
+- Find the book!
+- Find the bow!
+- Find the bread!
+- Find the broccoli!
+- Find the broom!
+- Find the bucket!
+- Find the burger!
+- Find the bus!
+- Find the butterfly!
+- Find the cactus!
+- Find the camel!
+- Find the candle!
+- Find the car!
+- Find the carrot!
+- Find the cat!
+- Find the caterpillar!
+- Find the chair!
+- Find the cheese!
+- Find the cherries!
+- Find the chick!
+- Find the chips!
+- Find the chocolate bar!
+- Find the Christmas tree!
+- Find the cloud!
+- Find the comet!
+- Find the corn!
+- Find the cow!
+- Find the crab!
+- Find the crayon!
+- Find the crocodile!
+- Find the croissant!
+- Find the crown!
+- Find the cucumber!
+- Find the cup!
+- Find the cupcake!
+- Find the dice!
+- Find the dog!
+- Find the dolphin!
+- Find the doughnut!
+- Find the drawings on the list!
+- Find the drum!
+- Find the duck!
+- Find the Earth!
+- Find the elephant!
+- Find the fire engine!
+- Find the fish!
+- Find the flamingo!
+- Find the flying saucer!
+- Find the football!
+- Find the four-leaf clover!
+- Find the fox!
+- Find the fried egg!
+- Find the frog!
+- Find the game controller!
+- Find the giraffe!
+- Find the glass of milk!
+- Find the glasses!
+- Find the gloves!
+- Find the goat!
+- Find the grapes!
+- Find the guitar!
+- Find the hammer!
+- Find the hedgehog!
+- Find the helicopter!
+- Find the hen!
+- Find the hippo!
+- Find the honey pot!
+- Find the horse!
+- Find the hot dog!
+- Find the ice cream!
+- Find the ice skate!
+- Find the jeans!
+- Find the kangaroo!
+- Find the key!
+- Find the kite!
+- Find the kiwi!
+- Find the ladybird!
+- Find the lemon!
+- Find the light bulb!
+- Find the lightning bolt!
+- Find the lion!
+- Find the lobster!
+- Find the lollipop!
+- Find the lorry!
+- Find the magic wand!
+- Find the magnet!
+- Find the monkey!
+- Find the moon!
+- Find the motorbike!
+- Find the mouse!
+- Find the mushroom!
+- Find the nesting dolls!
+- Find the octopus!
+- Find the orange!
+- Find the owl!
+- Find the padlock!
+- Find the panda!
+- Find the parrot!
+- Find the peach!
+- Find the pear!
+- Find the pencil!
+- Find the pig!
+- Find the piñata!
+- Find the pineapple!
+- Find the pizza!
+- Find the planet!
+- Find the police car!
+- Find the popcorn!
+- Find the present!
+- Find the pufferfish!
+- Find the pumpkin!
+- Find the puzzle piece!
+- Find the rabbit!
+- Find the rainbow!
+- Find the reindeer!
+- Find the robot!
+- Find the rocket!
+- Find the rose!
+- Find the sailing boat!
+- Find the satellite!
+- Find the scarf!
+- Find the scissors!
+- Find the scooter!
+- Find the seal!
+- Find the seashell!
+- Find the shark!
+- Find the sheep!
+- Find the ship!
+- Find the shrimp!
+- Find the skateboard!
+- Find the sledge!
+- Find the snail!
+- Find the snake!
+- Find the snowflake!
+- Find the snowman!
+- Find the spider!
+- Find the spoon!
+- Find the squid!
+- Find the star!
+- Find the strawberry!
+- Find the sun!
+- Find the sunflower!
+- Find the sweet!
+- Find the T-shirt!
+- Find the taxi!
+- Find the teddy bear!
+- Find the telescope!
+- Find the things that are blue!
+- Find the things that are green!
+- Find the things that are orange!
+- Find the things that are red!
+- Find the things that are yellow!
+- Find the tiger!
+- Find the tomato!
+- Find the toothbrush!
+- Find the top hat!
+- Find the tractor!
+- Find the train!
+- Find the trainer!
+- Find the tree!
+- Find the tropical fish!
+- Find the trumpet!
+- Find the tulip!
+- Find the turkey!
+- Find the turtle!
+- Find the umbrella!
+- Find the water drop!
+- Find the watermelon!
+- Find the wave!
+- Find the whale!
+- Find the worm!
+- Find the yo-yo!
+- Find the zebra!
+- Page complete!
+- the aeroplane
+- the alarm clock
+- the alien
+- the ambulance
+- the ant
+- the apple
+- the aubergine
+- the autumn leaf
+- the avocado
+- the backpack
+- the balloon
+- the banana
+- the basketball
+- the bed
+- the bee
+- the bell
+- the bicycle
+- the bird
+- the birthday cake
+- the biscuit
+- the blueberries
+- the book
+- the bow
+- the bread
+- the broccoli
+- the broom
+- the bucket
+- the burger
+- the bus
+- the butterfly
+- the cactus
+- the camel
+- the candle
+- the car
+- the carrot
+- the cat
+- the caterpillar
+- the chair
+- the cheese
+- the cherries
+- the chick
+- the chips
+- the chocolate bar
+- the Christmas tree
+- the cloud
+- the comet
+- the corn
+- the cow
+- the crab
+- the crayon
+- the crocodile
+- the croissant
+- the crown
+- the cucumber
+- the cup
+- the cupcake
+- the dice
+- the dog
+- the dolphin
+- the doughnut
+- the drum
+- the duck
+- the Earth
+- the elephant
+- the fire engine
+- the fish
+- the flamingo
+- the flying saucer
+- the football
+- the four-leaf clover
+- the fox
+- the fried egg
+- the frog
+- the game controller
+- the giraffe
+- the glass of milk
+- the glasses
+- the gloves
+- the goat
+- the grapes
+- the guitar
+- the hammer
+- the hedgehog
+- the helicopter
+- the hen
+- the hippo
+- the honey pot
+- the horse
+- the hot dog
+- the ice cream
+- the ice skate
+- the jeans
+- the kangaroo
+- the key
+- the kite
+- the kiwi
+- the ladybird
+- the lemon
+- the light bulb
+- the lightning bolt
+- the lion
+- the lobster
+- the lollipop
+- the lorry
+- the magic wand
+- the magnet
+- the monkey
+- the moon
+- the motorbike
+- the mouse
+- the mushroom
+- the nesting dolls
+- the octopus
+- the orange
+- the owl
+- the padlock
+- the panda
+- the parrot
+- the peach
+- the pear
+- the pencil
+- the pig
+- the piñata
+- the pineapple
+- the pizza
+- the planet
+- the police car
+- the popcorn
+- the present
+- the pufferfish
+- the pumpkin
+- the puzzle piece
+- the rabbit
+- the rainbow
+- the reindeer
+- the robot
+- the rocket
+- the rose
+- the sailing boat
+- the satellite
+- the scarf
+- the scissors
+- the scooter
+- the seal
+- the seashell
+- the shark
+- the sheep
+- the ship
+- the shrimp
+- the skateboard
+- the sledge
+- the snail
+- the snake
+- the snowflake
+- the snowman
+- the spider
+- the spoon
+- the squid
+- the star
+- the strawberry
+- the sun
+- the sunflower
+- the sweet
+- the T-shirt
+- the taxi
+- the teddy bear
+- the telescope
+- the tiger
+- the tomato
+- the toothbrush
+- the top hat
+- the tractor
+- the train
+- the trainer
+- the tree
+- the tropical fish
+- the trumpet
+- the tulip
+- the turkey
+- the turtle
+- the umbrella
+- the water drop
+- the watermelon
+- the wave
+- the whale
+- the worm
+- the yo-yo
+- the zebra
 
 </details>
 
@@ -7680,6 +8457,394 @@ Cada idioma se graba con dos voces (femenina y masculina).
 
 </details>
 
+<details><summary>seekFind (383)</summary>
+
+- a abelha
+- a abóbora
+- a ambulância
+- a aranha
+- a árvore
+- a árvore de Natal
+- a baleia
+- a banana
+- a beringela
+- a bicicleta
+- a bola de basquetebol
+- a bola de futebol
+- a bolacha
+- a borboleta
+- a cabra
+- a cadeira
+- a cama
+- a cartola
+- a cenoura
+- a chave
+- a chávena
+- a cobra
+- a colher
+- a concha
+- a coroa
+- a escova de dentes
+- a estrela
+- a foca
+- a folha de outono
+- a formiga
+- a galinha
+- a girafa
+- a gota de água
+- a guitarra
+- a joaninha
+- a lagarta
+- a lagosta
+- a lâmpada
+- a laranja
+- a lua
+- a lula
+- a maçã
+- a melancia
+- a minhoca
+- a mochila
+- a mota
+- a nuvem
+- a onda
+- a ovelha
+- a peça de puzzle
+- a pera
+- a piñata
+- a piza
+- a rã
+- a raposa
+- a rena
+- a rosa
+- a sapatilha
+- a t-shirt
+- a tablete de chocolate
+- a tartaruga
+- a Terra
+- a tesoura
+- a trotinete
+- a túlipa
+- a vaca
+- a varinha mágica
+- a vassoura
+- a vela
+- a zebra
+- as batatas fritas
+- as calças de ganga
+- as cerejas
+- as luvas
+- as matrioscas
+- as pipocas
+- as uvas
+- Encontra os desenhos da lista!
+- o abacate
+- o ananás
+- o arco-íris
+- o autocarro
+- o avião
+- o balão
+- o balde
+- o bolo de anos
+- o boneco de neve
+- o cachecol
+- o cachorro-quente
+- o cadeado
+- o camarão
+- o camelo
+- o camião
+- o canguru
+- o cão
+- o caracol
+- o caranguejo
+- o carro
+- o carro da polícia
+- o carro dos bombeiros
+- o cato
+- o cavalo
+- o chupa-chupa
+- o coelho
+- o cogumelo
+- o comando de jogos
+- o comboio
+- o cometa
+- o copo de leite
+- o crocodilo
+- o croissant
+- o dado
+- o despertador
+- o disco voador
+- o donut
+- o elefante
+- o extraterrestre
+- o flamingo
+- o floco de neve
+- o foguetão
+- o gato
+- o gelado
+- o girassol
+- o golfinho
+- o guarda-chuva
+- o hambúrguer
+- o helicóptero
+- o hipopótamo
+- o íman
+- o ioiô
+- o kiwi
+- o laço
+- o lápis
+- o lápis de cera
+- o leão
+- o limão
+- o livro
+- o macaco
+- o martelo
+- o milho
+- o mocho
+- o morango
+- o navio
+- o ouriço
+- o ovo estrelado
+- o panda
+- o pão
+- o papagaio
+- o papagaio de papel
+- o pássaro
+- o patim de gelo
+- o pato
+- o peixe
+- o peixe tropical
+- o peixe-balão
+- o pepino
+- o peru
+- o pêssego
+- o pintainho
+- o planeta
+- o polvo
+- o porquinho
+- o pote de mel
+- o presente
+- o queijo
+- o queque
+- o raio
+- o rato
+- o rebuçado
+- o robô
+- o satélite
+- o sino
+- o skate
+- o sol
+- o tambor
+- o táxi
+- o telescópio
+- o tigre
+- o tomate
+- o trator
+- o trenó
+- o trevo
+- o trompete
+- o tubarão
+- o ursinho de peluche
+- o veleiro
+- os brócolos
+- os mirtilos
+- os óculos
+- Página completa!
+- Procura a abelha!
+- Procura a abóbora!
+- Procura a ambulância!
+- Procura a aranha!
+- Procura a árvore de Natal!
+- Procura a árvore!
+- Procura a baleia!
+- Procura a banana!
+- Procura a beringela!
+- Procura a bicicleta!
+- Procura a bola de basquetebol!
+- Procura a bola de futebol!
+- Procura a bolacha!
+- Procura a borboleta!
+- Procura a cabra!
+- Procura a cadeira!
+- Procura a cama!
+- Procura a cartola!
+- Procura a cenoura!
+- Procura a chave!
+- Procura a chávena!
+- Procura a cobra!
+- Procura a colher!
+- Procura a concha!
+- Procura a coroa!
+- Procura a escova de dentes!
+- Procura a estrela!
+- Procura a foca!
+- Procura a folha de outono!
+- Procura a formiga!
+- Procura a galinha!
+- Procura a girafa!
+- Procura a gota de água!
+- Procura a guitarra!
+- Procura a joaninha!
+- Procura a lagarta!
+- Procura a lagosta!
+- Procura a lâmpada!
+- Procura a laranja!
+- Procura a lua!
+- Procura a lula!
+- Procura a maçã!
+- Procura a melancia!
+- Procura a minhoca!
+- Procura a mochila!
+- Procura a mota!
+- Procura a nuvem!
+- Procura a onda!
+- Procura a ovelha!
+- Procura a peça de puzzle!
+- Procura a pera!
+- Procura a piñata!
+- Procura a piza!
+- Procura a rã!
+- Procura a raposa!
+- Procura a rena!
+- Procura a rosa!
+- Procura a sapatilha!
+- Procura a t-shirt!
+- Procura a tablete de chocolate!
+- Procura a tartaruga!
+- Procura a Terra!
+- Procura a tesoura!
+- Procura a trotinete!
+- Procura a túlipa!
+- Procura a vaca!
+- Procura a varinha mágica!
+- Procura a vassoura!
+- Procura a vela!
+- Procura a zebra!
+- Procura as batatas fritas!
+- Procura as calças de ganga!
+- Procura as cerejas!
+- Procura as coisas que são amarelas!
+- Procura as coisas que são azuis!
+- Procura as coisas que são cor de laranja!
+- Procura as coisas que são verdes!
+- Procura as coisas que são vermelhas!
+- Procura as luvas!
+- Procura as matrioscas!
+- Procura as pipocas!
+- Procura as uvas!
+- Procura o abacate!
+- Procura o ananás!
+- Procura o arco-íris!
+- Procura o autocarro!
+- Procura o avião!
+- Procura o balão!
+- Procura o balde!
+- Procura o bolo de anos!
+- Procura o boneco de neve!
+- Procura o cachecol!
+- Procura o cachorro-quente!
+- Procura o cadeado!
+- Procura o camarão!
+- Procura o camelo!
+- Procura o camião!
+- Procura o canguru!
+- Procura o cão!
+- Procura o caracol!
+- Procura o caranguejo!
+- Procura o carro da polícia!
+- Procura o carro dos bombeiros!
+- Procura o carro!
+- Procura o cato!
+- Procura o cavalo!
+- Procura o chupa-chupa!
+- Procura o coelho!
+- Procura o cogumelo!
+- Procura o comando de jogos!
+- Procura o comboio!
+- Procura o cometa!
+- Procura o copo de leite!
+- Procura o crocodilo!
+- Procura o croissant!
+- Procura o dado!
+- Procura o despertador!
+- Procura o disco voador!
+- Procura o donut!
+- Procura o elefante!
+- Procura o extraterrestre!
+- Procura o flamingo!
+- Procura o floco de neve!
+- Procura o foguetão!
+- Procura o gato!
+- Procura o gelado!
+- Procura o girassol!
+- Procura o golfinho!
+- Procura o guarda-chuva!
+- Procura o hambúrguer!
+- Procura o helicóptero!
+- Procura o hipopótamo!
+- Procura o íman!
+- Procura o ioiô!
+- Procura o kiwi!
+- Procura o laço!
+- Procura o lápis de cera!
+- Procura o lápis!
+- Procura o leão!
+- Procura o limão!
+- Procura o livro!
+- Procura o macaco!
+- Procura o martelo!
+- Procura o milho!
+- Procura o mocho!
+- Procura o morango!
+- Procura o navio!
+- Procura o ouriço!
+- Procura o ovo estrelado!
+- Procura o panda!
+- Procura o pão!
+- Procura o papagaio de papel!
+- Procura o papagaio!
+- Procura o pássaro!
+- Procura o patim de gelo!
+- Procura o pato!
+- Procura o peixe tropical!
+- Procura o peixe-balão!
+- Procura o peixe!
+- Procura o pepino!
+- Procura o peru!
+- Procura o pêssego!
+- Procura o pintainho!
+- Procura o planeta!
+- Procura o polvo!
+- Procura o porquinho!
+- Procura o pote de mel!
+- Procura o presente!
+- Procura o queijo!
+- Procura o queque!
+- Procura o raio!
+- Procura o rato!
+- Procura o rebuçado!
+- Procura o robô!
+- Procura o satélite!
+- Procura o sino!
+- Procura o skate!
+- Procura o sol!
+- Procura o tambor!
+- Procura o táxi!
+- Procura o telescópio!
+- Procura o tigre!
+- Procura o tomate!
+- Procura o trator!
+- Procura o trenó!
+- Procura o trevo!
+- Procura o trompete!
+- Procura o tubarão!
+- Procura o ursinho de peluche!
+- Procura o veleiro!
+- Procura os brócolos!
+- Procura os mirtilos!
+- Procura os óculos!
+
+</details>
+
 <details><summary>alphabet (79)</summary>
 
 - Esse é o á.
@@ -10603,6 +11768,394 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - Trouve les 5 différences !
 - Trouve les 6 différences !
 - Tu les as toutes trouvées !
+
+</details>
+
+<details><summary>seekFind (383)</summary>
+
+- Cherche les choses qui sont bleues !
+- Cherche les choses qui sont jaunes !
+- Cherche les choses qui sont orange !
+- Cherche les choses qui sont rouges !
+- Cherche les choses qui sont vertes !
+- l'abeille
+- l'aimant
+- l'ambulance
+- l'ampoule
+- l'ananas
+- l'araignée
+- l'arbre
+- l'arc-en-ciel
+- l'aubergine
+- l'avion
+- l'avocat
+- l'écharpe
+- l'éclair
+- l'éléphant
+- l'escargot
+- l'étoile
+- l'extraterrestre
+- l'hélicoptère
+- l'hippopotame
+- l'œuf au plat
+- l'oiseau
+- l'orange
+- l'ours en peluche
+- la baguette magique
+- la baleine
+- la banane
+- la basket
+- la bougie
+- la brosse à dents
+- la carotte
+- la chaise
+- la chenille
+- la chèvre
+- la citrouille
+- la clé
+- la cloche
+- la coccinelle
+- la comète
+- la couronne
+- la crevette
+- la cuillère
+- la dinde
+- la feuille d'automne
+- la fourmi
+- la fraise
+- la fusée
+- la girafe
+- la glace
+- la goutte d'eau
+- la grenouille
+- la guitare
+- la luge
+- la lune
+- la manette de jeu
+- la moto
+- la pastèque
+- la pêche
+- la pièce de puzzle
+- la pieuvre
+- la piñata
+- la pizza
+- la planète
+- la poire
+- la pomme
+- la poule
+- la rose
+- la soucoupe volante
+- la souris
+- la sucette
+- la tablette de chocolat
+- la tasse
+- la Terre
+- la tomate
+- la tortue
+- la trompette
+- la trottinette
+- la tulipe
+- la vache
+- la vague
+- la voiture
+- la voiture de police
+- le balai
+- le ballon de basket
+- le ballon de baudruche
+- le ballon de foot
+- le bateau
+- le beignet
+- le biscuit
+- le bonbon
+- le bonhomme de neige
+- le brocoli
+- le bus
+- le cactus
+- le cadeau
+- le cadenas
+- le calmar
+- le camion
+- le camion de pompiers
+- le canard
+- le cerf-volant
+- le chameau
+- le champignon
+- le chapeau haut-de-forme
+- le chat
+- le cheval
+- le chien
+- le citron
+- le cochon
+- le concombre
+- le coquillage
+- le crabe
+- le crayon
+- le crayon de cire
+- le crocodile
+- le croissant
+- le cupcake
+- le dauphin
+- le dé
+- le flamant rose
+- le flocon de neige
+- le fromage
+- le gâteau d'anniversaire
+- le hamburger
+- le hérisson
+- le hibou
+- le homard
+- le hot-dog
+- le jean
+- le kangourou
+- le kiwi
+- le lapin
+- le lion
+- le lit
+- le livre
+- le maïs
+- le marteau
+- le mouton
+- le nœud
+- le nuage
+- le pain
+- le panda
+- le papillon
+- le parapluie
+- le patin à glace
+- le perroquet
+- le phoque
+- le poisson
+- le poisson tropical
+- le poisson-globe
+- le pop-corn
+- le pot de miel
+- le poussin
+- le raisin
+- le renard
+- le renne
+- le requin
+- le réveil
+- le robot
+- le sac à dos
+- le sapin de Noël
+- le satellite
+- le seau
+- le serpent
+- le singe
+- le skateboard
+- le soleil
+- le tambour
+- le taxi
+- le tee-shirt
+- le télescope
+- le tigre
+- le tournesol
+- le tracteur
+- le train
+- le trèfle
+- le vélo
+- le ver de terre
+- le verre de lait
+- le voilier
+- le yoyo
+- le zèbre
+- les cerises
+- les ciseaux
+- les frites
+- les gants
+- les lunettes
+- les myrtilles
+- les poupées russes
+- Page terminée !
+- Trouve l'abeille !
+- Trouve l'aimant !
+- Trouve l'ambulance !
+- Trouve l'ampoule !
+- Trouve l'ananas !
+- Trouve l'araignée !
+- Trouve l'arbre !
+- Trouve l'arc-en-ciel !
+- Trouve l'aubergine !
+- Trouve l'avion !
+- Trouve l'avocat !
+- Trouve l'écharpe !
+- Trouve l'éclair !
+- Trouve l'éléphant !
+- Trouve l'escargot !
+- Trouve l'étoile !
+- Trouve l'extraterrestre !
+- Trouve l'hélicoptère !
+- Trouve l'hippopotame !
+- Trouve l'œuf au plat !
+- Trouve l'oiseau !
+- Trouve l'orange !
+- Trouve l'ours en peluche !
+- Trouve la baguette magique !
+- Trouve la baleine !
+- Trouve la banane !
+- Trouve la basket !
+- Trouve la bougie !
+- Trouve la brosse à dents !
+- Trouve la carotte !
+- Trouve la chaise !
+- Trouve la chenille !
+- Trouve la chèvre !
+- Trouve la citrouille !
+- Trouve la clé !
+- Trouve la cloche !
+- Trouve la coccinelle !
+- Trouve la comète !
+- Trouve la couronne !
+- Trouve la crevette !
+- Trouve la cuillère !
+- Trouve la dinde !
+- Trouve la feuille d'automne !
+- Trouve la fourmi !
+- Trouve la fraise !
+- Trouve la fusée !
+- Trouve la girafe !
+- Trouve la glace !
+- Trouve la goutte d'eau !
+- Trouve la grenouille !
+- Trouve la guitare !
+- Trouve la luge !
+- Trouve la lune !
+- Trouve la manette de jeu !
+- Trouve la moto !
+- Trouve la pastèque !
+- Trouve la pêche !
+- Trouve la pièce de puzzle !
+- Trouve la pieuvre !
+- Trouve la piñata !
+- Trouve la pizza !
+- Trouve la planète !
+- Trouve la poire !
+- Trouve la pomme !
+- Trouve la poule !
+- Trouve la rose !
+- Trouve la soucoupe volante !
+- Trouve la souris !
+- Trouve la sucette !
+- Trouve la tablette de chocolat !
+- Trouve la tasse !
+- Trouve la Terre !
+- Trouve la tomate !
+- Trouve la tortue !
+- Trouve la trompette !
+- Trouve la trottinette !
+- Trouve la tulipe !
+- Trouve la vache !
+- Trouve la vague !
+- Trouve la voiture !
+- Trouve la voiture de police !
+- Trouve le balai !
+- Trouve le ballon de basket !
+- Trouve le ballon de baudruche !
+- Trouve le ballon de foot !
+- Trouve le bateau !
+- Trouve le beignet !
+- Trouve le biscuit !
+- Trouve le bonbon !
+- Trouve le bonhomme de neige !
+- Trouve le brocoli !
+- Trouve le bus !
+- Trouve le cactus !
+- Trouve le cadeau !
+- Trouve le cadenas !
+- Trouve le calmar !
+- Trouve le camion !
+- Trouve le camion de pompiers !
+- Trouve le canard !
+- Trouve le cerf-volant !
+- Trouve le chameau !
+- Trouve le champignon !
+- Trouve le chapeau haut-de-forme !
+- Trouve le chat !
+- Trouve le cheval !
+- Trouve le chien !
+- Trouve le citron !
+- Trouve le cochon !
+- Trouve le concombre !
+- Trouve le coquillage !
+- Trouve le crabe !
+- Trouve le crayon !
+- Trouve le crayon de cire !
+- Trouve le crocodile !
+- Trouve le croissant !
+- Trouve le cupcake !
+- Trouve le dauphin !
+- Trouve le dé !
+- Trouve le flamant rose !
+- Trouve le flocon de neige !
+- Trouve le fromage !
+- Trouve le gâteau d'anniversaire !
+- Trouve le hamburger !
+- Trouve le hérisson !
+- Trouve le hibou !
+- Trouve le homard !
+- Trouve le hot-dog !
+- Trouve le jean !
+- Trouve le kangourou !
+- Trouve le kiwi !
+- Trouve le lapin !
+- Trouve le lion !
+- Trouve le lit !
+- Trouve le livre !
+- Trouve le maïs !
+- Trouve le marteau !
+- Trouve le mouton !
+- Trouve le nœud !
+- Trouve le nuage !
+- Trouve le pain !
+- Trouve le panda !
+- Trouve le papillon !
+- Trouve le parapluie !
+- Trouve le patin à glace !
+- Trouve le perroquet !
+- Trouve le phoque !
+- Trouve le poisson !
+- Trouve le poisson tropical !
+- Trouve le poisson-globe !
+- Trouve le pop-corn !
+- Trouve le pot de miel !
+- Trouve le poussin !
+- Trouve le raisin !
+- Trouve le renard !
+- Trouve le renne !
+- Trouve le requin !
+- Trouve le réveil !
+- Trouve le robot !
+- Trouve le sac à dos !
+- Trouve le sapin de Noël !
+- Trouve le satellite !
+- Trouve le seau !
+- Trouve le serpent !
+- Trouve le singe !
+- Trouve le skateboard !
+- Trouve le soleil !
+- Trouve le tambour !
+- Trouve le taxi !
+- Trouve le tee-shirt !
+- Trouve le télescope !
+- Trouve le tigre !
+- Trouve le tournesol !
+- Trouve le tracteur !
+- Trouve le train !
+- Trouve le trèfle !
+- Trouve le vélo !
+- Trouve le ver de terre !
+- Trouve le verre de lait !
+- Trouve le voilier !
+- Trouve le yoyo !
+- Trouve le zèbre !
+- Trouve les cerises !
+- Trouve les ciseaux !
+- Trouve les dessins de la liste !
+- Trouve les frites !
+- Trouve les gants !
+- Trouve les lunettes !
+- Trouve les myrtilles !
+- Trouve les poupées russes !
 
 </details>
 
