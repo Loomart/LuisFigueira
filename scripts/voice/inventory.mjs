@@ -30,6 +30,8 @@ import { ANIMALS as TWIN_ANIMALS } from '../../src/games/twinAnimals/deck.js';
 import { COLORS as TWIN_COLORS, MODES as TWIN_MODES } from '../../src/games/twinAnimals/engine.js';
 import { QUESTIONS as QUIZ_QUESTIONS } from '../../src/games/quizRocket/questions.js';
 import { COLORS as QUIZ_COLORS, LADDER as QUIZ_LADDER } from '../../src/games/quizRocket/engine.js';
+import { PAGES as SEEK_FIND_PAGES } from '../../src/games/seekFind/engine.js';
+import { THINGS as SEEK_FIND_THINGS } from '../../src/games/seekFind/things.js';
 import { CHALLENGES as STORY_CHALLENGES, DICE as STORY_DICE, WHAT_IFS as STORY_WHAT_IFS } from '../../src/games/storyMaker/data.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
@@ -262,6 +264,16 @@ const GAMES = {
     const { min, max } = GAME_SETTINGS.spotTheDifference.differences;
     range(min, max).forEach((count) => say(t('games.spotTheDifference.prompt', { count })));
     range(1, max - 1).forEach((n) => say(String(n))); // cuenta las que lleva
+  },
+  seekFind: (t, say) => {
+    say(t('games.seekFind.prompt'));
+    say(t('games.seekFind.pageDone'));
+    SEEK_FIND_PAGES.filter((p) => p.kind === 'color').forEach((p) => say(t(`games.seekFind.colorPrompt.${p.id}`)));
+    SEEK_FIND_THINGS.forEach(({ id }) => {
+      const thing = t(`games.seekFind.things.${id}`);
+      say(thing); // al encontrarla
+      say(t('games.seekFind.find', { thing })); // al tocarla en la lista
+    });
   },
   alphabet: (t, say) => {
     say(t('games.alphabet.wellDone'));

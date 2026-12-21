@@ -267,6 +267,14 @@ export const games = [
     cover: { colors: ['#fed7aa', '#f43f5e'], main: '❓', extras: ['🦒', '🚀'] },
     component: lazy(() => import('../pages/Games/WhatIsIt')),
   },
+  {
+    id: 'seekFind',
+    emoji: '🔍',
+    category: 'discover',
+    audience: ['kid', 'adult'],
+    cover: { colors: ['#e0f2fe', '#0ea5e9'], main: '🔍', extras: ['🐞', '🎈', '🚀'] },
+    component: lazy(() => import('../pages/Games/SeekFind')),
+  },
 
   // Aventura: plataformas con mundos para explorar
   {

@@ -33,6 +33,10 @@ export const GAME_SETTINGS = {
     seconds: { default: 5, min: 1, max: 60, step: 1, unit: 's' },
     rounds: { default: 10, min: 1, max: 60, step: 1 },
   },
+  seekFind: {
+    hints: HINTS, // tras 3 fallos seguidos, una cosa de la lista late en la lámina
+    colorBoard: { default: 0, min: 0, max: 1, step: 1, toggle: true }, // 1 = láminas temáticas en color (más fácil)
+  },
   chores: {
     rounds: { default: 5, min: 1, max: 20, step: 1 },
     options: { default: 3, min: 2, max: 5, step: 1 },
