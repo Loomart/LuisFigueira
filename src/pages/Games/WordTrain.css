@@ -1,0 +1,43 @@
+/* El tren de las palabras */
+.wt-picture { font-size: 2.2rem; line-height: 1; vertical-align: middle; }
+.wt-scene {
+  position: relative; overflow: hidden; width: min(720px, 100%); padding: 2.2rem 0.5rem 0.9rem;
+  border-radius: 20px; background: linear-gradient(#bae6fd, #e0f2fe 60%, #86efac 60%, #4ade80);
+}
+.wt-hills {
+  position: absolute; left: 0; right: 0; bottom: 38%; height: 45%;
+  background: radial-gradient(ellipse at 20% 100%, #86efac 0 38%, transparent 39%), radial-gradient(ellipse at 75% 100%, #6ee7b7 0 45%, transparent 46%);
+}
+.wt-track {
+  position: absolute; left: 0; right: 0; bottom: 0.6rem; height: 14px; border-top: 4px solid #64748b;
+  background: repeating-linear-gradient(90deg, #92400e 0 10px, transparent 10px 28px);
+}
+.wt-train { position: relative; display: block; margin: 0 auto; width: 100%; max-width: calc(var(--wt-w) * 1px); overflow: visible; }
+.wt-train.is-in { animation: wt-in 0.9s ease-out; }
+.wt-train.is-go { animation: wt-go 2.3s 0.25s ease-in forwards; }
+.wt-letter { fill: #fff; paint-order: stroke; stroke: rgba(15, 23, 42, 0.35); stroke-width: 4px; animation: wt-drop 0.35s ease-out; }
+.wt-ghost { fill: #cbd5e1; }
+.wt-smoke { fill: #fff; opacity: 0; animation: wt-smoke 1.5s linear infinite; transform-box: fill-box; transform-origin: center; }
+.is-in .wt-wheel { animation: wt-spin 0.45s linear 2; }
+.is-go .wt-wheel { animation: wt-spin 0.45s linear infinite; }
+
+.wt-tiles { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.7rem; max-width: 34rem; }
+.wt-tile {
+  width: 4.6rem; height: 4.6rem; font: inherit; font-size: 2.6rem; font-weight: 800; line-height: 1; color: #fff;
+  background: color-mix(in srgb, var(--wt-color) 82%, #000); border: 4px solid rgba(255, 255, 255, 0.55); border-radius: 18px;
+  box-shadow: 0 5px 12px var(--shadow-color); cursor: pointer; transition: transform 0.15s ease, opacity 0.2s ease;
+}
+.wt-tile:hover:not(:disabled), .wt-tile:focus-visible { transform: scale(1.07); }
+.wt-tile.is-used { opacity: 0.15; transform: scale(0.85); cursor: default; }
+
+@keyframes wt-in { from { transform: translateX(110%); } }
+@keyframes wt-go { to { transform: translateX(-125%); } }
+@keyframes wt-spin { to { transform: rotate(-360deg); } }
+@keyframes wt-drop { from { transform: translateY(-60px); opacity: 0; } }
+@keyframes wt-smoke { 0% { opacity: 0.9; transform: scale(0.5); } 100% { opacity: 0; transform: translate(26px, -30px) scale(1.9); } }
+
+@media (max-width: 420px) { .wt-tile { width: 4rem; height: 4rem; font-size: 2.2rem; } .wt-tiles { gap: 0.55rem; } }
+@media (prefers-reduced-motion: reduce) {
+  .wt-train.is-in, .wt-letter, .wt-wheel { animation: none !important; }
+  .wt-smoke { animation: none; }
+}

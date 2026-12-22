@@ -60,5 +60,8 @@ jobs:
       - name: Casino rules and slot payouts
         run: npm run verify:casino
 
+      - name: Letters and numbers games
+        run: npm run verify:learning-games
+
       - name: Voice phrase list is up to date
         run: npm run voice:check

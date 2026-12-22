@@ -1,0 +1,35 @@
+/* Une los puntos */
+.dd-paper { position: relative; width: min(520px, 100%, 58vh); min-width: min(300px, 100%); }
+.dd-board {
+  display: block; width: 100%; aspect-ratio: 1; touch-action: none; cursor: crosshair; user-select: none; -webkit-user-select: none;
+  background: #fffdf5; border: 3px solid var(--border-color); border-radius: 22px; box-shadow: 0 6px 16px var(--shadow-color);
+}
+.dd-line { fill: none; stroke: #4f46e5; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.dd-loose { opacity: 0.5; stroke-dasharray: 3 3; }
+.dd-dot circle { fill: #1e293b; }
+.dd-dot text { font-size: 6px; font-weight: 800; fill: #1e293b; }
+.dd-dot.is-on circle { fill: #4f46e5; }
+.dd-dot.is-on text { fill: #94a3b8; }
+.dd-dot.is-wrong circle { fill: #e11d48; }
+.dd-dot.is-wrong text { fill: #e11d48; }
+.dd-dot:focus { outline: none; }
+.dd-dot:focus-visible circle:last-of-type { stroke: #f59e0b; stroke-width: 2; }
+.dd-dot circle.dd-pulse { fill: #f59e0b; opacity: 0.55; animation: dd-pulse 1.1s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.dd-picture { animation: dd-reveal 0.8s ease-out; transform-box: fill-box; transform-origin: center; }
+
+.dd-album { list-style: none; width: 100%; display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 0.7rem; }
+.dd-card {
+  display: flex; flex-direction: column; align-items: center; gap: 0.2rem; width: 100%; padding: 0.5rem; font: inherit; font-weight: 800;
+  color: var(--text-color); background: var(--card-bg); border: 2px solid var(--border-color); border-radius: 18px; cursor: pointer;
+  transition: transform 0.15s ease;
+}
+.dd-card svg { width: 100%; aspect-ratio: 1; border-radius: 12px; background: #fffdf5; }
+.dd-card:hover, .dd-card:focus-visible { transform: translateY(-3px); border-color: var(--primary-color); }
+.dd-card.is-next { border-color: var(--primary-color); box-shadow: 0 0 0 3px var(--glow); }
+.dd-card .dd-picture { animation: none; }
+.dd-card-dot { fill: #94a3b8; }
+
+@keyframes dd-pulse { 50% { transform: scale(1.6); opacity: 0.2; } }
+@keyframes dd-reveal { 0% { transform: scale(0.85); opacity: 0; } 60% { transform: scale(1.05) rotate(-2deg); } 100% { transform: scale(1); } }
+@media (max-width: 420px) { .dd-album { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.5rem; } .dd-card { font-size: 0.85rem; padding: 0.35rem; } .dd-dot text { font-size: 6.6px; } }
+@media (prefers-reduced-motion: reduce) { .dd-pulse, .dd-picture { animation: none !important; } }

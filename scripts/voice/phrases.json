@@ -3,7 +3,7 @@
  "keyFormula": "voiceKey(texto) de src/lib/voice/key.js",
  "languages": {
   "es": {
-   "count": 2973,
+   "count": 3079,
    "phrases": [
     {
      "key": "0000cc4a60183b",
@@ -16,6 +16,7 @@
      "key": "000179817e3bc2",
      "text": "veintiocho",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -81,6 +82,13 @@
      "text": "el arcoíris",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "00260e03b2c2cf",
+     "text": "¡Dado!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -290,7 +298,8 @@
      "key": "007804a93b7b4a",
      "text": "o",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -298,6 +307,13 @@
      "text": "¿Qué letra va después de la ese?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "007c23294a498d",
+     "text": "¡Pelota!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -346,7 +362,8 @@
      "key": "0090ec55e4fcfa",
      "text": "ye",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -508,7 +525,8 @@
      "key": "00e26ca3034f0e",
      "text": "ese",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -565,6 +583,13 @@
      "text": "Son las nueve y diez.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "00f08582ba4013",
+     "text": "¡Es una corona!",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -635,6 +660,7 @@
      "key": "010f5fa64a84a6",
      "text": "cuarenta y seis",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -777,6 +803,13 @@
      "text": "¡Sí! La fresa no es un vehículo.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "0130b6609eeb1e",
+     "text": "¡Fresa!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -977,6 +1010,13 @@
      ]
     },
     {
+     "key": "0170679fd5e5b0",
+     "text": "Une las letras en orden.",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "01735f334cd657",
      "text": "Pato",
      "games": [
@@ -1015,7 +1055,8 @@
      "key": "01877bef3930e4",
      "text": "ele",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -1036,6 +1077,7 @@
      "key": "01a30eb1ba9857",
      "text": "veintisiete",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -1094,6 +1136,13 @@
      "text": "La respuesta era: Amarillo",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "01b76bc244c2a4",
+     "text": "¡Rosa!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -1249,6 +1298,7 @@
      "key": "01e8cfd6005a8f",
      "text": "treinta y uno",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -1301,6 +1351,13 @@
      "text": "En un coche",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "0204e794488070",
+     "text": "¿Cómo se escribe flor?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -1599,6 +1656,13 @@
      ]
     },
     {
+     "key": "028681bff581f5",
+     "text": "¿Cómo se escribe rosa?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "0287b8a1dff955",
      "text": "Koala",
      "games": [
@@ -1798,6 +1862,8 @@
      "key": "02da45eb965d31",
      "text": "cuarenta",
      "games": [
+      "dotToDot",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -1897,6 +1963,7 @@
      "key": "02f3239466d898",
      "text": "cuarenta y tres",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -1948,6 +2015,13 @@
      "text": "y un tulipán.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "0301230c80275c",
+     "text": "¿Cómo se escribe cohete?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -2011,6 +2085,13 @@
      "text": "el mono",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "031e29783af0a3",
+     "text": "¡Uva!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -2161,6 +2242,13 @@
      ]
     },
     {
+     "key": "034e5b012a08fd",
+     "text": "¿Cómo se escribe ojo?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "03500f78b631ee",
      "text": "¡Sí! El balón está fuera de la cesta.",
      "games": [
@@ -2221,6 +2309,13 @@
      "text": "Busca el animal que está en una de tus cartas y en la del centro. ¡Tócalo y esa carta va al centro! Gana quien se quede sin cartas primero.",
      "games": [
       "twinAnimals"
+     ]
+    },
+    {
+     "key": "0365129e917122",
+     "text": "¡Tren!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -2309,6 +2404,13 @@
      ]
     },
     {
+     "key": "038139dd3cea2c",
+     "text": "¡Todavía tengo hambre!",
+     "games": [
+      "hungryMonster"
+     ]
+    },
+    {
      "key": "0383e55ea2ba85",
      "text": "piña",
      "games": [
@@ -2383,6 +2485,13 @@
      "text": "¿Qué figura está escondida?",
      "games": [
       "senseCheck"
+     ]
+    },
+    {
+     "key": "039779813b7b1f",
+     "text": "¿Cómo se escribe huevo?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -2517,6 +2626,13 @@
      "text": "¿Cuántos colores se suelen contar en el arcoíris?",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "03dbb0d7b5cccf",
+     "text": "¡Pan!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -2738,6 +2854,13 @@
      ]
     },
     {
+     "key": "04234f260fd46d",
+     "text": "¿Cómo se escribe barco?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "0423bc17d7aa0d",
      "text": "¿Cuánto es uno por ocho?",
      "games": [
@@ -2878,6 +3001,13 @@
      ]
     },
     {
+     "key": "046de5dab19e6e",
+     "text": "¡Es una seta!",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "046fee187f595f",
      "text": "De repente, ¡todo empezó a flotar!",
      "games": [
@@ -2993,6 +3123,9 @@
      "key": "048865e40107a5",
      "text": "cuatro",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -3073,6 +3206,13 @@
      "text": "¿Dónde está el número quince?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "049e537880775d",
+     "text": "¿Cómo se escribe casa?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -3264,6 +3404,7 @@
      "key": "04dbab184d0832",
      "text": "cuarenta y nueve",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -3336,6 +3477,13 @@
      "text": "Son las ocho menos veinte.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "050e6ab14b9560",
+     "text": "¡Helado!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -3419,7 +3567,8 @@
      "key": "0532aa5c024c0b",
      "text": "jota",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -3701,6 +3850,8 @@
      "key": "05877b1ef4bbca",
      "text": "veintiuno",
      "games": [
+      "dotToDot",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -3731,6 +3882,9 @@
      "key": "059318e62c2700",
      "text": "diecinueve",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -3918,6 +4072,13 @@
      ]
     },
     {
+     "key": "05e3bb932c2779",
+     "text": "¡Chu, chu!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "05e4f3de445b29",
      "text": "¡Has conseguido",
      "games": [
@@ -3963,6 +4124,9 @@
      "key": "05f43ae4d84243",
      "text": "seis",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -3987,6 +4151,13 @@
      "text": "y una fresa.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "06022a9217b5ea",
+     "text": "¡Cebra!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -4050,6 +4221,13 @@
      "text": "Son las dos y veinte.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "0618813f7ac5e9",
+     "text": "hacia delante.",
+     "games": [
+      "frogJump"
      ]
     },
     {
@@ -4295,6 +4473,7 @@
      "key": "0675569a101d39",
      "text": "setenta",
      "games": [
+      "dotToDot",
       "tapTheFly"
      ]
     },
@@ -4538,6 +4717,13 @@
      ]
     },
     {
+     "key": "06c088e319656b",
+     "text": "¡Es un árbol de Navidad!",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "06c20c9666a93e",
      "text": "¿Dónde está la e?",
      "games": [
@@ -4606,6 +4792,13 @@
      "text": "¡Busca el gato!",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "06eabbcb8564a8",
+     "text": "¡Quiero",
+     "games": [
+      "hungryMonster"
      ]
     },
     {
@@ -4700,6 +4893,13 @@
      ]
     },
     {
+     "key": "0710e0f7127213",
+     "text": "¿Cómo se escribe pie?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "07188b2e31131d",
      "text": "La respuesta era: 100 °C",
      "games": [
@@ -4787,6 +4987,7 @@
      "key": "072c3ac8837563",
      "text": "treinta y siete",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -4816,6 +5017,7 @@
      "key": "073b1785061b18",
      "text": "cien",
      "games": [
+      "dotToDot",
       "tapTheFly"
      ]
     },
@@ -4944,14 +5146,16 @@
      "key": "0762c9a0d1b3c7",
      "text": "te",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
      "key": "0764f0d2335c0f",
      "text": "be",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -5074,6 +5278,13 @@
      ]
     },
     {
+     "key": "0797ab75364e1c",
+     "text": "¡Es un gato!",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "079dc145dfe7e3",
      "text": "¿Qué número va después del veintidós?",
      "games": [
@@ -5119,6 +5330,9 @@
      "key": "07b4701cf336f4",
      "text": "siete",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -5265,6 +5479,13 @@
      ]
     },
     {
+     "key": "07dda99cdac27f",
+     "text": "¡Lobo!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "07ddf1f2b06f06",
      "text": "Aquí el perro está encima de la mesa. ¡Inténtalo otra vez!",
      "games": [
@@ -5297,6 +5518,13 @@
      "text": "De repente, ¡los animales empezaron a hablar!",
      "games": [
       "storyMaker"
+     ]
+    },
+    {
+     "key": "080a973c49d842",
+     "text": "¿Cómo se escribe uva?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -5350,6 +5578,13 @@
      ]
     },
     {
+     "key": "081f3901a11bcd",
+     "text": "Salta",
+     "games": [
+      "frogJump"
+     ]
+    },
+    {
      "key": "08224a39df88da",
      "text": "el perrito caliente",
      "games": [
@@ -5361,6 +5596,13 @@
      "text": "¿Cuánto es diez por tres?",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "082976e3c6d51e",
+     "text": "menos",
+     "games": [
+      "hungryMonster"
      ]
     },
     {
@@ -5403,6 +5645,13 @@
      "text": "la camiseta",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "083cb061a10595",
+     "text": "¿Cómo se escribe globo?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -5458,6 +5707,9 @@
      "key": "085367590e59de",
      "text": "diecisiete",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -5494,6 +5746,7 @@
      "key": "0861c4743e9f8f",
      "text": "cuarenta y uno",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -5545,6 +5798,13 @@
      "text": "¡Busca la hormiga!",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "08755952176894",
+     "text": "¡Perro!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -5727,8 +5987,16 @@
      "key": "08c05473a4ab05",
      "text": "veintiséis",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "08c23866dd4e80",
+     "text": "¡Tigre!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -5861,6 +6129,7 @@
      "key": "08fb7a3243fc04",
      "text": "cero",
      "games": [
+      "frogJump",
       "numbers",
       "tapTheFly"
      ]
@@ -5883,6 +6152,7 @@
      "key": "08fce1e1661cdc",
      "text": "treinta y ocho",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -5940,6 +6210,7 @@
      "key": "091cab2f322e5b",
      "text": "veintitrés",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -6006,6 +6277,13 @@
      "text": "Lleva al conejo hasta la zanahoria.",
      "games": [
       "maze"
+     ]
+    },
+    {
+     "key": "093ef8374d344c",
+     "text": "¡Pez!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -6271,6 +6549,7 @@
      "key": "09a423505a9718",
      "text": "treinta y dos",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -6279,7 +6558,8 @@
      "key": "09a528dd3c5d7d",
      "text": "hache",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -6357,7 +6637,8 @@
      "key": "09c1f95c6d9b09",
      "text": "ene",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -6518,10 +6799,18 @@
      ]
     },
     {
+     "key": "09fe062a58af1c",
+     "text": "Une los números en orden.",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "0a00fa2e32b1b9",
      "text": "cu",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -6999,6 +7288,13 @@
      ]
     },
     {
+     "key": "0aafce660e81a8",
+     "text": "¿Cómo se escribe perro?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "0aafe51109bd03",
      "text": "¿Cuánto es tres por diez?",
      "games": [
@@ -7044,6 +7340,8 @@
      "key": "0ac8c35483f2d1",
      "text": "cuarenta y cinco",
      "games": [
+      "dotToDot",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -7087,6 +7385,7 @@
      "key": "0ad2e3763f0fc7",
      "text": "cuarenta y dos",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -7187,6 +7486,7 @@
      "key": "0af9a7e894ee29",
      "text": "cuarenta y siete",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -7293,6 +7593,7 @@
      "key": "0b2a0813ad1690",
      "text": "veinticuatro",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -7322,6 +7623,9 @@
      "key": "0b371ea167017f",
      "text": "trece",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -7463,7 +7767,8 @@
      "key": "0b81991ab92a35",
      "text": "efe",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -7471,6 +7776,13 @@
      "text": "y una rosa.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "0b83be5671bbe5",
+     "text": "¡Conejo!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -7529,6 +7841,7 @@
       "animalSounds",
       "clock",
       "colors",
+      "dotToDot",
       "numbers",
       "oddOneOut",
       "positions",
@@ -7650,7 +7963,8 @@
      "key": "0bb7e8f3ee5b78",
      "text": "ge",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -7693,6 +8007,13 @@
      "text": "¿Qué letra va antes de la i?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0bd53bd5e1bdbb",
+     "text": "hacia atrás.",
+     "games": [
+      "frogJump"
      ]
     },
     {
@@ -7830,6 +8151,13 @@
      ]
     },
     {
+     "key": "0c01bef5484988",
+     "text": "¿Cómo se escribe mono?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "0c038f0e92db91",
      "text": "¡Busca el melocotón!",
      "games": [
@@ -7897,6 +8225,13 @@
      "text": "Dibuja el número dos",
      "games": [
       "drawNumbers"
+     ]
+    },
+    {
+     "key": "0c211607521d7f",
+     "text": "¡Es un diamante!",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -7984,6 +8319,20 @@
      ]
     },
     {
+     "key": "0c45122850cce0",
+     "text": "¡Cohete!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
+     "key": "0c460f77807b24",
+     "text": "¡Tomate!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "0c4626d9956028",
      "text": "Son las diez y diez.",
      "games": [
@@ -8064,6 +8413,9 @@
      "key": "0c621a29d770b1",
      "text": "tres",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -8152,6 +8504,13 @@
      "text": "El plátano",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "0c92fda5a67fc9",
+     "text": "¿Cómo se escribe pato?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -8390,6 +8749,13 @@
      "text": "sesenta y dos",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0cf6781ddeb5a8",
+     "text": "Salta de cinco en cinco.",
+     "games": [
+      "frogJump"
      ]
     },
     {
@@ -8711,6 +9077,9 @@
      "key": "0d8e25abbe3868",
      "text": "ocho",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -8742,6 +9111,9 @@
      "key": "0d95a8323aa739",
      "text": "catorce",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -8764,6 +9136,7 @@
      "key": "0da0bd2ec1eaa6",
      "text": "treinta y nueve",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -8786,7 +9159,8 @@
      "key": "0dad3f3365ed2b",
      "text": "e",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -9163,6 +9537,13 @@
      ]
     },
     {
+     "key": "0e36864513a696",
+     "text": "¿Cómo se escribe luna?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "0e40726399acf7",
      "text": "¡Has conseguido 28 puntos!",
      "games": [
@@ -9208,6 +9589,7 @@
      "key": "0e52265bb0d3dd",
      "text": "treinta y tres",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -9216,6 +9598,7 @@
      "key": "0e5924965e51da",
      "text": "veintidós",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -9257,6 +9640,13 @@
      ]
     },
     {
+     "key": "0e6863db218fde",
+     "text": "Cuenta de cinco en cinco.",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "0e68e7a13f5b21",
      "text": "¿Con qué letra empieza ostra?",
      "games": [
@@ -9289,6 +9679,13 @@
      "text": "De repente, ¡empezó a nevar!",
      "games": [
       "storyMaker"
+     ]
+    },
+    {
+     "key": "0e73d5cf94f5f0",
+     "text": "¡Queso!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -9436,6 +9833,13 @@
      "text": "El panda",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "0eb2355c0cfc93",
+     "text": "más",
+     "games": [
+      "hungryMonster"
      ]
     },
     {
@@ -9680,7 +10084,8 @@
      "key": "0f1c7314217e5c",
      "text": "eñe",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -9890,6 +10295,9 @@
      "key": "0f546262103113",
      "text": "once",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -9962,6 +10370,20 @@
      "text": "La respuesta era: El elefante",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "0f7503808027be",
+     "text": "¡Es una manzana!",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
+     "key": "0f7a18d63ec6b5",
+     "text": "¡Sol!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -10071,6 +10493,13 @@
      ]
     },
     {
+     "key": "0fa847b23cde0a",
+     "text": "¡Barco!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "0faa0caaf834bd",
      "text": "Son las tres menos veinticinco.",
      "games": [
@@ -10088,6 +10517,8 @@
      "key": "0fac1355de1caf",
      "text": "treinta",
      "games": [
+      "dotToDot",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -10174,6 +10605,13 @@
      "text": "¡Muy bien! Todo en su sitio.",
      "games": [
       "connectPaths"
+     ]
+    },
+    {
+     "key": "0fd3483b346e62",
+     "text": "¡Es un cohete!",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -10395,6 +10833,20 @@
      ]
     },
     {
+     "key": "10192374997ae6",
+     "text": "¡Es una mariposa!",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
+     "key": "101af2eae67a77",
+     "text": "¿Cómo se escribe tomate?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "101bb59a743136",
      "text": "¡Busca el camión!",
      "games": [
@@ -10496,6 +10948,7 @@
      "key": "102e347ec03ccd",
      "text": "ochenta",
      "games": [
+      "dotToDot",
       "tapTheFly"
      ]
     },
@@ -10675,6 +11128,20 @@
      ]
     },
     {
+     "key": "1077eb4aef05b2",
+     "text": "¡Pato!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
+     "key": "10781688b982e3",
+     "text": "¡Libro!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "1079fcb3f38838",
      "text": "¿Qué letra va antes de la ene?",
      "games": [
@@ -10742,6 +11209,13 @@
      "text": "Son las doce y diez.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "109aff66a1274b",
+     "text": "¡Uf, es demasiado! Quita un poco.",
+     "games": [
+      "hungryMonster"
      ]
     },
     {
@@ -11162,6 +11636,7 @@
      "key": "11210acafda5bf",
      "text": "cuarenta y ocho",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -11272,6 +11747,13 @@
      ]
     },
     {
+     "key": "114db09a290a2f",
+     "text": "¡Es un dinosaurio!",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "114df1b4675278",
      "text": "¡Has superado todos los niveles!",
      "games": [
@@ -11359,6 +11841,9 @@
      "key": "11690eace560e5",
      "text": "dieciocho",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -11399,6 +11884,13 @@
      ]
     },
     {
+     "key": "11719b5d9078f5",
+     "text": "¡Es un corazón!",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "1177531a9fbf5e",
      "text": "¡Sí! El perro está fuera de la cesta.",
      "games": [
@@ -11417,6 +11909,13 @@
      "text": "¿Cuánto es uno por siete?",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "11791ae4cd00ce",
+     "text": "¿Cómo se escribe tigre?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -11683,7 +12182,8 @@
      "key": "11dcb3c0fc5f59",
      "text": "zeta",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -11732,6 +12232,7 @@
      "key": "11ec0912c2a158",
      "text": "veintinueve",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -11812,6 +12313,13 @@
      "games": [
       "alphabet",
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "120662dd971350",
+     "text": "¡Mono!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -11916,6 +12424,9 @@
      "key": "12311cd445a810",
      "text": "diez",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -12084,6 +12595,13 @@
      ]
     },
     {
+     "key": "1271b3768cdcfd",
+     "text": "Cuenta de dos en dos.",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "127353aacda011",
      "text": "¡Has conseguido 93 puntos!",
      "games": [
@@ -12200,6 +12718,7 @@
      "key": "128f7663c9908d",
      "text": "cincuenta y cinco",
      "games": [
+      "dotToDot",
       "tapTheFly"
      ]
     },
@@ -12591,6 +13110,13 @@
      ]
     },
     {
+     "key": "1312d5fc379e7d",
+     "text": "¡Gato!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "1317bc5b63d2d2",
      "text": "¿Cuánto es dos por ocho?",
      "games": [
@@ -12665,6 +13191,13 @@
      "text": "Negro",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "13315169f5f971",
+     "text": "¡Es un pez!",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -12847,6 +13380,9 @@
      "key": "1377d5f483a502",
      "text": "dieciséis",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -12877,6 +13413,13 @@
      "text": "Son las cuatro y cuarto.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "1388dfc521f5cc",
+     "text": "¡Oso!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -13025,6 +13568,13 @@
      "text": "¡Sí! El balón está al lado de la mesa.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "13cfadc8533f96",
+     "text": "¡Flor!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -13179,6 +13729,8 @@
      "key": "141cd11ec43409",
      "text": "treinta y cinco",
      "games": [
+      "dotToDot",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -13208,6 +13760,7 @@
      "key": "1425dc4e9b265f",
      "text": "noventa",
      "games": [
+      "dotToDot",
       "tapTheFly"
      ]
     },
@@ -13358,6 +13911,13 @@
      "games": [
       "alphabet",
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "145be06e00e624",
+     "text": "¿Cómo se escribe sol?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -13646,7 +14206,8 @@
      "key": "14bbf829cdedd9",
      "text": "ka",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -13661,6 +14222,13 @@
      "text": "Blanco",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "14c974da83df45",
+     "text": "¿Cómo se escribe queso?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -13815,6 +14383,13 @@
      "text": "¡Octógono! ¡Muy bien!",
      "games": [
       "shapeSorter"
+     ]
+    },
+    {
+     "key": "15077e172fa666",
+     "text": "¡Vaca!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -13996,6 +14571,7 @@
      "key": "15409ce3e65ddb",
      "text": "treinta y seis",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -14299,7 +14875,8 @@
      "key": "15a3a8fa8272df",
      "text": "pe",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -14847,6 +15424,13 @@
      ]
     },
     {
+     "key": "1663e40ab55eb1",
+     "text": "¿Cómo se escribe libro?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "1669953fe5df48",
      "text": "Aquí el perro está detrás de las cajas. ¡Inténtalo otra vez!",
      "games": [
@@ -14916,6 +15500,20 @@
      "games": [
       "alphabet",
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "167de8148cefbd",
+     "text": "¡Es una casa!",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
+     "key": "1680acec431209",
+     "text": "¿Cómo se escribe mar?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -15188,6 +15786,9 @@
      "key": "16d4ed7f02722d",
      "text": "quince",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -15197,6 +15798,13 @@
      "text": "la cuchara",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "16d9a2f5eb2c31",
+     "text": "¿Cómo se escribe conejo?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -15259,6 +15867,7 @@
      "key": "16ef6f842209c4",
      "text": "cuarenta y cuatro",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -15449,7 +16058,8 @@
      "key": "173b44fdde7e71",
      "text": "de",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -15579,6 +16189,13 @@
      ]
     },
     {
+     "key": "176d5013bf7329",
+     "text": "¿Cómo se escribe llave?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "176dd1fcbff380",
      "text": "Son las once y veinte.",
      "games": [
@@ -15638,6 +16255,8 @@
      "key": "177d9bee416785",
      "text": "veinticinco",
      "games": [
+      "dotToDot",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -15748,9 +16367,19 @@
      ]
     },
     {
+     "key": "17ba236e5f4f6f",
+     "text": "¡Llave!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "17ba240b759900",
      "text": "cinco",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -15869,6 +16498,13 @@
      ]
     },
     {
+     "key": "17f5ae771dae17",
+     "text": "¡Luna!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "17fd833837007e",
      "text": "¡Busca el hipopótamo!",
      "games": [
@@ -15886,7 +16522,8 @@
      "key": "1805829f8cd567",
      "text": "uve",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -15943,6 +16580,13 @@
      "text": "¿Cómo se llama la cría de la rana?",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "181cdb01b0a66c",
+     "text": "¿Cómo se escribe helado?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -16016,6 +16660,13 @@
      ]
     },
     {
+     "key": "183ace705b6f91",
+     "text": "¡Globo!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "183b6b347722be",
      "text": "Todo pasó en una feria.",
      "games": [
@@ -16064,6 +16715,13 @@
      "games": [
       "alphabet",
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1848fe8d7f9b0c",
+     "text": "¿Cómo se escribe cebra?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -16362,6 +17020,13 @@
      ]
     },
     {
+     "key": "18ae150018b357",
+     "text": "Cuenta hacia atrás.",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "18b10f784d78f9",
      "text": "¿Cuántos planetas tiene el sistema solar?",
      "games": [
@@ -16558,6 +17223,13 @@
      ]
     },
     {
+     "key": "18fa4d60ba678c",
+     "text": "¡Rana!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "18fedf5178b730",
      "text": "y una manzana verde: son iguales.",
      "games": [
@@ -16583,6 +17255,13 @@
      "text": "Busca el gato debajo del árbol.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1909fea00a08f4",
+     "text": "¡Pie!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -16653,6 +17332,13 @@
      "text": "La respuesta era: 10",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "191b538d9ecd38",
+     "text": "¡Coche!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -17131,6 +17817,9 @@
      "key": "19e5a159a77b87",
      "text": "doce",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -17217,6 +17906,13 @@
      "text": "48",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "1a0ecb1dd8df7e",
+     "text": "¡Es una estrella!",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -17573,7 +18269,8 @@
      "key": "1abd82ebacb7eb",
      "text": "uve doble",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -17657,6 +18354,9 @@
      "key": "1af0d8767507e1",
      "text": "veinte",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -17761,6 +18461,13 @@
      ]
     },
     {
+     "key": "1b1740c29e7abf",
+     "text": "¿Cómo se escribe rana?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "1b175d8a9400a4",
      "text": "¿Cuánto es nueve por ocho?",
      "games": [
@@ -17842,6 +18549,9 @@
      "key": "1b42f8c8c42691",
      "text": "dos",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -17886,6 +18596,9 @@
      "key": "1b55b16f3615c8",
      "text": "uno",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -17910,6 +18623,13 @@
      "text": "¡Has conseguido 26 puntos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1b57360670a6b1",
+     "text": "¡Casa!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -18204,13 +18924,16 @@
      "key": "1bc3df3fa1b548",
      "text": "erre",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
      "key": "1bc6875e58ddf6",
      "text": "cincuenta",
      "games": [
+      "dotToDot",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -18270,6 +18993,20 @@
      "text": "La respuesta era: 2",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "1bdc340b5ec31a",
+     "text": "¿Cómo se escribe tren?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
+     "key": "1bdd80bd11aab7",
+     "text": "¿Cómo se escribe fresa?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -18346,7 +19083,8 @@
      "key": "1bf6b6bc93539d",
      "text": "u",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -18458,7 +19196,8 @@
      "key": "1c2ba782c97901",
      "text": "a",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -18529,6 +19268,13 @@
      "text": "¿Cuánto es siete por diez?",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "1c388687da0f0c",
+     "text": "¡Mar!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -18792,6 +19538,13 @@
      ]
     },
     {
+     "key": "1c94d54776a4df",
+     "text": "¿Cómo se escribe pez?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "1c9514857dd471",
      "text": "el trineo",
      "games": [
@@ -18839,6 +19592,13 @@
      "text": "Esa es la ye.",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "1cae5820fdcae5",
+     "text": "¿Cómo se escribe coche?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -19038,6 +19798,13 @@
      ]
     },
     {
+     "key": "1cfe8acbd65011",
+     "text": "Cuenta de diez en diez.",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "1cfe926c061c87",
      "text": "Busca el perro fuera de la cesta.",
      "games": [
@@ -19111,6 +19878,9 @@
      "key": "1d123ac9c884ac",
      "text": "nueve",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -19195,6 +19965,13 @@
      ]
     },
     {
+     "key": "1d3966ed141a7a",
+     "text": "¿Cómo se escribe dado?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "1d3b5ffc4c4736",
      "text": "¿Qué número va antes del cuarenta y tres?",
      "games": [
@@ -19221,6 +19998,13 @@
      "games": [
       "quizRocket",
       "shapeSorter"
+     ]
+    },
+    {
+     "key": "1d3ef7c4034ab0",
+     "text": "¡Es un barco!",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -19334,6 +20118,7 @@
      "key": "1d5e7a361bbb00",
      "text": "treinta y cuatro",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -19409,6 +20194,13 @@
      ]
     },
     {
+     "key": "1d773122fa9977",
+     "text": "¿Cómo se escribe vaca?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "1d7b5db133cffb",
      "text": "¡Sí! El gato hace miau.",
      "games": [
@@ -19448,6 +20240,13 @@
      "text": "¡Busca algo rosa!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "1d88209b00c288",
+     "text": "¿Cómo se escribe gato?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -19556,6 +20355,13 @@
      ]
     },
     {
+     "key": "1db0f15a3b8c3f",
+     "text": "¿Cómo se escribe pan?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "1db3caa5ebdc17",
      "text": "¿Qué número va después del treinta y ocho?",
      "games": [
@@ -19566,7 +20372,8 @@
      "key": "1dc1ec174684ce",
      "text": "i",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -19613,10 +20420,18 @@
      ]
     },
     {
+     "key": "1dd53a652087a0",
+     "text": "¡Es una montaña!",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "1ddb242c807d41",
      "text": "equis",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -19670,6 +20485,13 @@
      ]
     },
     {
+     "key": "1e031c53de295f",
+     "text": "¡Ojo!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "1e03825527a799",
      "text": "¡Triángulo!",
      "games": [
@@ -19687,7 +20509,8 @@
      "key": "1e089a04689a0d",
      "text": "ce",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -19838,6 +20661,13 @@
      ]
     },
     {
+     "key": "1e4bbb4c21540b",
+     "text": "¡Es una ballena!",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "1e4d2f49aa09cf",
      "text": "Queso",
      "games": [
@@ -19941,6 +20771,13 @@
      "games": [
       "quizRocket",
       "spotTheDifference"
+     ]
+    },
+    {
+     "key": "1e6a7f659c1dae",
+     "text": "¿Cómo se escribe lobo?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -20130,6 +20967,13 @@
      "text": "¿Cuántos días tiene una semana?",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "1ead26e4649846",
+     "text": "¡Huevo!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -20386,6 +21230,13 @@
      ]
     },
     {
+     "key": "1ef9223748b111",
+     "text": "¿Cómo se escribe pelota?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "1efa07e4bd6943",
      "text": "Es la una y veinticinco.",
      "games": [
@@ -20438,6 +21289,7 @@
      "key": "1f0b6cb1ee3a9a",
      "text": "sesenta",
      "games": [
+      "dotToDot",
       "tapTheFly"
      ]
     },
@@ -20565,7 +21417,8 @@
      "key": "1f4c45148a021e",
      "text": "eme",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -20661,6 +21514,13 @@
      ]
     },
     {
+     "key": "1f6d6dae973cc4",
+     "text": "Salta de dos en dos.",
+     "games": [
+      "frogJump"
+     ]
+    },
+    {
      "key": "1f70aac728c985",
      "text": "Un limón",
      "games": [
@@ -20714,6 +21574,13 @@
      "text": "el plátano",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "1f876286a716d5",
+     "text": "¿Cómo se escribe oso?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -20956,6 +21823,13 @@
      ]
     },
     {
+     "key": "1ff4bc56ff5aa0",
+     "text": "¡Cuenta atrás! Explota los números de mayor a menor.",
+     "games": [
+      "bubblePop"
+     ]
+    },
+    {
      "key": "1ff8074c84b264",
      "text": "La hormiga",
      "games": [
@@ -20979,7 +21853,7 @@
    ]
   },
   "en": {
-   "count": 2991,
+   "count": 3096,
    "phrases": [
     {
      "key": "000056d6379bba",
@@ -21146,6 +22020,9 @@
      "key": "00592ab6aa47cb",
      "text": "twelve",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -21451,6 +22328,7 @@
      "key": "00f2e5bdaa6594",
      "text": "twenty-four",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -21474,6 +22352,13 @@
      "text": "Here the cat is behind the tree. Try again!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "00fb15ff2ce21e",
+     "text": "Hat!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -21631,6 +22516,13 @@
      ]
     },
     {
+     "key": "013bd73d57366d",
+     "text": "Count in fives.",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "013f09f985cb0b",
      "text": "Find the tomato!",
      "games": [
@@ -21662,6 +22554,7 @@
      "key": "0153cb76e89604",
      "text": "twenty-eight",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -21706,6 +22599,13 @@
      "text": "Where is number twenty-two?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "015fbd03a3a3ff",
+     "text": "How do you spell boat?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -21874,7 +22774,8 @@
      "key": "01934266764119",
      "text": "gee",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -21994,6 +22895,13 @@
      "text": "Which number comes after forty-eight?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "01c717dfa57049",
+     "text": "Bus!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -22183,6 +23091,13 @@
      "text": "the birthday cake",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "02167aec43e9df",
+     "text": "How do you spell lion?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -22477,6 +23392,7 @@
      "key": "02884f4a1b4489",
      "text": "twenty-six",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -22486,6 +23402,13 @@
      "text": "Which number comes after twenty-six?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "028c3837104ec4",
+     "text": "How do you spell fish?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -22500,6 +23423,13 @@
      "text": "Mars",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "0297696894bd1a",
+     "text": "How do you spell moon?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -22644,10 +23574,24 @@
      ]
     },
     {
+     "key": "02da105ce75759",
+     "text": "How do you spell snake?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "02e0148b7f8e5f",
      "text": "You reached the stars!",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "02e43015e9042e",
+     "text": "House!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -22773,6 +23717,7 @@
      "key": "0317a34de9a8fc",
      "text": "twenty-nine",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -22951,6 +23896,7 @@
      "key": "0357e65530701b",
      "text": "forty-one",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -23012,6 +23958,13 @@
      ]
     },
     {
+     "key": "036a20a7f7ce37",
+     "text": "Countdown! Pop the numbers from biggest to smallest.",
+     "games": [
+      "bubblePop"
+     ]
+    },
+    {
      "key": "036f50dfab7acf",
      "text": "Star",
      "games": [
@@ -23022,7 +23975,8 @@
      "key": "0372119f752ffe",
      "text": "zee",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -23391,6 +24345,13 @@
      ]
     },
     {
+     "key": "03f232d7276e11",
+     "text": "It's an apple!",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "03f25145f461f2",
      "text": "Find the cat near the tree.",
      "games": [
@@ -23636,6 +24597,13 @@
      ]
     },
     {
+     "key": "04570f3d6ab347",
+     "text": "It's a diamond!",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "045863dc2b2d5d",
      "text": "Find the cup!",
      "games": [
@@ -23660,6 +24628,7 @@
      "key": "045b7a2584054f",
      "text": "thirty-eight",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -23690,6 +24659,13 @@
      "text": "Once upon a time there was a mermaid.",
      "games": [
       "storyMaker"
+     ]
+    },
+    {
+     "key": "045dc39c070513",
+     "text": "Horse!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -24235,6 +25211,13 @@
      ]
     },
     {
+     "key": "0516346965c1f4",
+     "text": "How do you spell banana?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "0519e38e6ea387",
      "text": "It's five past seven.",
      "games": [
@@ -24332,6 +25315,13 @@
      "text": "Find the teddy bear to the right of the chair.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "053f93cba29aaf",
+     "text": "Book!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -24498,6 +25488,13 @@
      ]
     },
     {
+     "key": "058c1a3ff3fb7a",
+     "text": "How do you spell cat?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "058df0f7a373f2",
      "text": "It's quarter past twelve.",
      "games": [
@@ -24595,6 +25592,7 @@
       "animalSounds",
       "clock",
       "colors",
+      "dotToDot",
       "numbers",
       "oddOneOut",
       "positions",
@@ -24691,6 +25689,13 @@
      ]
     },
     {
+     "key": "05d52283490971",
+     "text": "minus",
+     "games": [
+      "hungryMonster"
+     ]
+    },
+    {
      "key": "05db1469cf12ee",
      "text": "Where is the letter double you?",
      "games": [
@@ -24724,6 +25729,13 @@
      "text": "Yes! The balloon is not a fruit.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "05e3daacb23d83",
+     "text": "How do you spell key?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -24808,6 +25820,8 @@
      "key": "05fe75348e089c",
      "text": "thirty",
      "games": [
+      "dotToDot",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -24925,6 +25939,13 @@
      ]
     },
     {
+     "key": "062793eb42a624",
+     "text": "It's a rocket!",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "062ce556b42121",
      "text": "the sweet",
      "games": [
@@ -25017,10 +26038,24 @@
      ]
     },
     {
+     "key": "065b30fbf521eb",
+     "text": "It's a heart!",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "065c4ebdfc200b",
      "text": "Find something green!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "06601580fdc86d",
+     "text": "How do you spell egg?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -25070,6 +26105,13 @@
      "text": "Find the teddy bear behind the boxes.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0670544725f008",
+     "text": "It's a cat!",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -25136,10 +26178,24 @@
      ]
     },
     {
+     "key": "06809be35f0204",
+     "text": "How do you spell bear?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "0689633dd14107",
      "text": "Find the flying saucer!",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "068ff86945ae5c",
+     "text": "Fish!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -25248,6 +26304,20 @@
      ]
     },
     {
+     "key": "06b91fcdea7981",
+     "text": "Sun!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
+     "key": "06c1b48f1ec75c",
+     "text": "Cheese!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "06c36567345828",
      "text": "Yes! Thirty-two!",
      "games": [
@@ -25258,7 +26328,8 @@
      "key": "06c7dd197531b4",
      "text": "see",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -25308,6 +26379,13 @@
      "text": "Here the teddy bear is on the bed. Try again!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "06d6e1c1ad56d7",
+     "text": "I'm still hungry!",
+     "games": [
+      "hungryMonster"
      ]
     },
     {
@@ -25834,6 +26912,7 @@
      "key": "078b0cfd8d2896",
      "text": "sixty",
      "games": [
+      "dotToDot",
       "tapTheFly"
      ]
     },
@@ -25945,6 +27024,13 @@
      ]
     },
     {
+     "key": "07aa5af0cee51f",
+     "text": "Phew, that's too much! Take some away.",
+     "games": [
+      "hungryMonster"
+     ]
+    },
+    {
      "key": "07ae6c5f93bf95",
      "text": "Panda",
      "games": [
@@ -25956,6 +27042,13 @@
      "text": "What is ten times two?",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "07b759e1a52167",
+     "text": "How do you spell frog?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -26071,6 +27164,13 @@
      ]
     },
     {
+     "key": "07df4409347748",
+     "text": "Choo choo!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "07df52c7b9fbeb",
      "text": "Find the teddy bear to the left of the chair.",
      "games": [
@@ -26102,6 +27202,9 @@
      "key": "07ead9ef4f1e65",
      "text": "eighteen",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -26478,6 +27581,13 @@
      ]
     },
     {
+     "key": "0882266c5a960a",
+     "text": "Cat!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "0888d6bdb084e9",
      "text": "Glass",
      "games": [
@@ -26622,6 +27732,13 @@
      "text": "The blue whale",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "08cc5ed8236702",
+     "text": "How do you spell dog?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -26773,6 +27890,13 @@
      ]
     },
     {
+     "key": "08f6774e3a8fe5",
+     "text": "Dog!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "08fe230dbb19fe",
      "text": "fifty-seven",
      "games": [
@@ -26875,6 +27999,13 @@
      "text": "You got 1000 stars!",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "09206b9b9ee3a3",
+     "text": "Bear!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -27063,7 +28194,8 @@
      "key": "096b2836c1e97d",
      "text": "ay",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -27176,6 +28308,7 @@
      "key": "09983124b5863d",
      "text": "fifty-five",
      "games": [
+      "dotToDot",
       "tapTheFly"
      ]
     },
@@ -27244,6 +28377,13 @@
      ]
     },
     {
+     "key": "09aeff13aa742d",
+     "text": "Flower!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "09b07b196670d3",
      "text": "What letter does up start with?",
      "games": [
@@ -27286,6 +28426,13 @@
      ]
     },
     {
+     "key": "09bb0fbf5ce1b4",
+     "text": "How do you spell rocket?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "09bc71a08524bc",
      "text": "plane",
      "games": [
@@ -27310,6 +28457,7 @@
      "key": "09c3f7ce437e15",
      "text": "forty-six",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -27410,6 +28558,13 @@
      "text": "Yes! The cat is next to the box.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "09d5e026dd462a",
+     "text": "Count in twos.",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -27529,7 +28684,8 @@
      "key": "0a089aa93ff4e0",
      "text": "kay",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -27622,6 +28778,13 @@
      "text": "Which number comes before twenty-seven?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0a3277fb168b3e",
+     "text": "forward.",
+     "games": [
+      "frogJump"
      ]
     },
     {
@@ -27805,7 +28968,8 @@
      "key": "0a7cf2729d762c",
      "text": "double you",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -27820,6 +28984,13 @@
      "text": "Green",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "0a8326e3265ca2",
+     "text": "Moon!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -27847,7 +29018,8 @@
      "key": "0a8c6362296423",
      "text": "en",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -27938,6 +29110,7 @@
      "key": "0abe00ad03d39c",
      "text": "twenty-three",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -27974,6 +29147,7 @@
      "key": "0ac3fbb7b5f00a",
      "text": "twenty-two",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -28017,6 +29191,7 @@
      "key": "0adddd56bdd1d2",
      "text": "zero",
      "games": [
+      "frogJump",
       "numbers",
       "tapTheFly"
      ]
@@ -28071,6 +29246,13 @@
      ]
     },
     {
+     "key": "0afe42d94645bd",
+     "text": "It's a dinosaur!",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "0aff06df44b785",
      "text": "Find the ball behind the tree.",
      "games": [
@@ -28082,6 +29264,13 @@
      "text": "Which superpower shall we try?",
      "games": [
       "senseCheck"
+     ]
+    },
+    {
+     "key": "0b002d95dd3746",
+     "text": "Jump",
+     "games": [
+      "frogJump"
      ]
     },
     {
@@ -28141,6 +29330,13 @@
      ]
     },
     {
+     "key": "0b23df84b02487",
+     "text": "How do you spell hat?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "0b254a5513f055",
      "text": "Which number comes before forty-nine?",
      "games": [
@@ -28193,6 +29389,8 @@
      "key": "0b3b95a7c6f5b1",
      "text": "forty-five",
      "games": [
+      "dotToDot",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -28282,9 +29480,19 @@
      ]
     },
     {
+     "key": "0b50f6df5d6dee",
+     "text": "Jump in fives.",
+     "games": [
+      "frogJump"
+     ]
+    },
+    {
      "key": "0b539b5ce6e6de",
      "text": "nine",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -28679,6 +29887,13 @@
      ]
     },
     {
+     "key": "0bcd4e0bb3330b",
+     "text": "How do you spell tree?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "0bcdfb8d995a65",
      "text": "Landing! You keep 50 stars.",
      "games": [
@@ -28728,6 +29943,13 @@
      ]
     },
     {
+     "key": "0be914c04743ed",
+     "text": "Lion!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "0beabba7a9f3fd",
      "text": "the orange",
      "games": [
@@ -28773,6 +29995,7 @@
      "key": "0bf6101f97430a",
      "text": "forty-three",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -28802,6 +30025,8 @@
      "key": "0c0e8ca6c5e972",
      "text": "thirty-five",
      "games": [
+      "dotToDot",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -29103,6 +30328,13 @@
      ]
     },
     {
+     "key": "0c94a0fad3690d",
+     "text": "How do you spell duck?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "0c956d91379127",
      "text": "What if you could breathe underwater? What would you find?",
      "games": [
@@ -29155,6 +30387,7 @@
      "key": "0c9d47b7e950d1",
      "text": "thirty-four",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -29191,7 +30424,8 @@
      "key": "0ca6fcc46987f2",
      "text": "jay",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -29205,6 +30439,9 @@
      "key": "0cadd509649be3",
      "text": "two",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -29291,6 +30528,7 @@
      "key": "0ccfd4db7cebca",
      "text": "forty-two",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -29373,6 +30611,13 @@
      ]
     },
     {
+     "key": "0cea4426fdaa8e",
+     "text": "It's a boat!",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "0cec4be2524b0b",
      "text": "What if your toys woke up at night? What would they play?",
      "games": [
@@ -29408,6 +30653,13 @@
      ]
     },
     {
+     "key": "0cefdf0d7b12f3",
+     "text": "How do you spell rabbit?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "0cf08c508386d8",
      "text": "Find the guitar!",
      "games": [
@@ -29432,6 +30684,7 @@
      "key": "0cf657db0d6c6e",
      "text": "forty-eight",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -29525,6 +30778,13 @@
      "text": "It's eleven o'clock.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "0d10bbda47a3b5",
+     "text": "Egg!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -29689,6 +30949,13 @@
      ]
     },
     {
+     "key": "0d4dde8efbe09e",
+     "text": "Apple!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "0d5284efc99b3c",
      "text": "Find the grapes!",
      "games": [
@@ -29706,7 +30973,8 @@
      "key": "0d54000bd12816",
      "text": "aitch",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -29792,6 +31060,13 @@
      "text": "Yes! The puzzle is not a fruit.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "0d73e79cd30f67",
+     "text": "It's a house!",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -29914,6 +31189,13 @@
      ]
     },
     {
+     "key": "0dbb40e094d71c",
+     "text": "How do you spell cake?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "0dbfd712498dfa",
      "text": "The chick says tweet tweet. Try again!",
      "games": [
@@ -29970,6 +31252,13 @@
      ]
     },
     {
+     "key": "0dd467e93dd70c",
+     "text": "It's a mountain!",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "0dd74de014d8cd",
      "text": "the cupcake",
      "games": [
@@ -29995,6 +31284,13 @@
      "text": "eighty-eight",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0de03810e29b51",
+     "text": "Key!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -30162,6 +31458,13 @@
      ]
     },
     {
+     "key": "0e2194bf5dbfc9",
+     "text": "Snake!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "0e2203a634020a",
      "text": "Landing! You keep 150 stars.",
      "games": [
@@ -30228,6 +31531,7 @@
      "key": "0e2f9932c757d3",
      "text": "forty-nine",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -30398,8 +31702,16 @@
      "key": "0e5b90942508a3",
      "text": "thirty-six",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0e5c095060b173",
+     "text": "It's a star!",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -30894,6 +32206,13 @@
      ]
     },
     {
+     "key": "0f1e043f11f88c",
+     "text": "It's a fish!",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "0f1fb0f24ea12e",
      "text": "Find the teddy bear out of the basket.",
      "games": [
@@ -30926,6 +32245,13 @@
      "text": "Which animal sleeps hanging upside down?",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "0f4605e96411d3",
+     "text": "Duck!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -31094,6 +32420,13 @@
      "text": "green",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "0f898a7aff34b4",
+     "text": "Rocket!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -31371,6 +32704,13 @@
      ]
     },
     {
+     "key": "1002e6994f0390",
+     "text": "How do you spell flower?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "100386a9884126",
      "text": "It all happened on an island.",
      "games": [
@@ -31416,6 +32756,9 @@
      "key": "100fc331ec9d20",
      "text": "sixteen",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -31439,6 +32782,13 @@
      "text": "Ask a grown-up for a word and make up a story with it.",
      "games": [
       "storyMaker"
+     ]
+    },
+    {
+     "key": "101c009ab13787",
+     "text": "Frog!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -31488,6 +32838,13 @@
      "text": "It's one o'clock.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "102eef78619cf9",
+     "text": "How do you spell cheese?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -31543,6 +32900,7 @@
      "key": "103c3f963df766",
      "text": "thirty-two",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -31586,7 +32944,8 @@
      "key": "1049399d6d7e74",
      "text": "pee",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -31834,7 +33193,8 @@
      "key": "1093e45d63cfc8",
      "text": "you",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -31932,7 +33292,8 @@
      "key": "10c5262160a502",
      "text": "cue",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -31940,6 +33301,20 @@
      "text": "Yes, it's red, like the ladybug!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "10ccb0ffa84776",
+     "text": "How do you spell pig?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
+     "key": "10d53770097e51",
+     "text": "Robot!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -32125,6 +33500,13 @@
      ]
     },
     {
+     "key": "1121b69f473ffb",
+     "text": "How do you spell sun?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "11222e9374f4b1",
      "text": "What is six times three?",
      "games": [
@@ -32219,7 +33601,8 @@
      "key": "113af841471c8a",
      "text": "em",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -32314,6 +33697,13 @@
      ]
     },
     {
+     "key": "11717ecf038d9f",
+     "text": "Cake!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "11722c479b3ca6",
      "text": "Which letter comes before gee?",
      "games": [
@@ -32352,7 +33742,8 @@
      "key": "118e430c1f7791",
      "text": "oh",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -32577,13 +33968,15 @@
      "key": "11e68c9a779364",
      "text": "ef",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
      "key": "11ea64db7bdf64",
      "text": "one hundred",
      "games": [
+      "dotToDot",
       "tapTheFly"
      ]
     },
@@ -32640,6 +34033,9 @@
      "key": "12020888cee298",
      "text": "eight",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -32719,6 +34115,9 @@
      "key": "1213a0254a7f5a",
      "text": "seventeen",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -32825,6 +34224,9 @@
      "key": "123570ddcd8bb8",
      "text": "six",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -32918,7 +34320,8 @@
      "key": "1253c9c5456701",
      "text": "vee",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -33072,6 +34475,8 @@
      "key": "1278e298902171",
      "text": "fifty",
      "games": [
+      "dotToDot",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -33277,6 +34682,13 @@
      "text": "You got 16 points!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "12d25530de000c",
+     "text": "How do you spell tiger?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -33539,6 +34951,20 @@
      ]
     },
     {
+     "key": "134fb5ca85b2f0",
+     "text": "Boat!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
+     "key": "1355c4855a9d19",
+     "text": "How do you spell book?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "13566f9e560b1e",
      "text": "and a taxi: they're the same.",
      "games": [
@@ -33741,6 +35167,9 @@
      "key": "13bd27d754fe74",
      "text": "seven",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -33827,6 +35256,7 @@
      "key": "13df59fe55f0f0",
      "text": "forty-four",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -33933,6 +35363,7 @@
      "key": "13ff4056c6ddf8",
      "text": "thirty-nine",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -34230,6 +35661,8 @@
      "key": "145016b6478828",
      "text": "twenty-one",
      "games": [
+      "dotToDot",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -34372,6 +35805,13 @@
      "text": "Find the scooter!",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "148c78a3f9f567",
+     "text": "It's a whale!",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -34614,6 +36054,13 @@
      ]
     },
     {
+     "key": "14f389affd8185",
+     "text": "Monkey!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "14f780a802c72c",
      "text": "Which part of the body pumps blood?",
      "games": [
@@ -34694,6 +36141,9 @@
      "key": "150d8b41c5215a",
      "text": "fifteen",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -34744,6 +36194,7 @@
      "key": "1522d4d65cec77",
      "text": "forty-seven",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -34875,7 +36326,8 @@
      "key": "155f025cd917f0",
      "text": "ex",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -35010,6 +36462,7 @@
      "key": "158d619fe61863",
      "text": "thirty-three",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -35101,6 +36554,13 @@
      ]
     },
     {
+     "key": "15b64ae1befb43",
+     "text": "How do you spell zebra?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "15b9114b0091b9",
      "text": "Spring",
      "games": [
@@ -35167,6 +36627,7 @@
      "key": "15cd36c2be03dd",
      "text": "thirty-seven",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -35421,7 +36882,8 @@
      "key": "160d315bfa466a",
      "text": "ee",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -35436,6 +36898,13 @@
      "text": "Yes! The cat is under the table.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1616a5e5f1be7d",
+     "text": "Mouse!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -35719,6 +37188,13 @@
      ]
     },
     {
+     "key": "167c4c3360c7f2",
+     "text": "back.",
+     "games": [
+      "frogJump"
+     ]
+    },
+    {
      "key": "167f884d7349e2",
      "text": "the taxi",
      "games": [
@@ -35858,6 +37334,13 @@
      "text": "The answer was: The Pacific",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "16c2c3676f8f34",
+     "text": "Join the letters in order.",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -36118,6 +37601,20 @@
      "text": "It's five o'clock.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "17371ace4a83e9",
+     "text": "How do you spell apple?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
+     "key": "17373d4290175a",
+     "text": "How do you spell bus?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -36408,6 +37905,13 @@
      ]
     },
     {
+     "key": "17be3cefd7bea0",
+     "text": "How do you spell cow?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "17c933afcba4fd",
      "text": "Which number comes after forty-six?",
      "games": [
@@ -36537,6 +38041,9 @@
      "key": "17fbb8a4c39c09",
      "text": "one",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -36701,6 +38208,8 @@
      "key": "183edc43afc642",
      "text": "twenty-five",
      "games": [
+      "dotToDot",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -36745,6 +38254,13 @@
      "text": "Honey",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "184a6508d6cfcf",
+     "text": "How do you spell horse?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -36874,6 +38390,13 @@
      ]
     },
     {
+     "key": "1863e30332a824",
+     "text": "Tiger!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "186b1e67aca6f3",
      "text": "Yes! Thirty-four!",
      "games": [
@@ -36948,6 +38471,13 @@
      "text": "Find the dog on the box.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1885607276b93a",
+     "text": "Zebra!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -37162,6 +38692,13 @@
      ]
     },
     {
+     "key": "18d5843a39daea",
+     "text": "It's a Christmas tree!",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "18d8b6b8f98919",
      "text": "Purple",
      "games": [
@@ -37180,6 +38717,13 @@
      "text": "Level complete! Well done!",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "18daaef5c52a4f",
+     "text": "Jump in twos.",
+     "games": [
+      "frogJump"
      ]
     },
     {
@@ -37207,6 +38751,7 @@
      "key": "18e4ad8d411b4c",
      "text": "twenty-seven",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -37229,6 +38774,9 @@
      "key": "18f5c767b98347",
      "text": "fourteen",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -37265,7 +38813,8 @@
      "key": "18fe6185d4c248",
      "text": "eye",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -37307,6 +38856,9 @@
      "key": "1911879c8eaa98",
      "text": "twenty",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -37315,6 +38867,9 @@
      "key": "19129f8e861e30",
      "text": "nineteen",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -37351,7 +38906,8 @@
      "key": "1927308d795091",
      "text": "why",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -37372,7 +38928,8 @@
      "key": "192ae06808e23f",
      "text": "tee",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -37488,9 +39045,19 @@
      ]
     },
     {
+     "key": "196c616ae2f47b",
+     "text": "Count in tens.",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "19789db145d86e",
      "text": "eleven",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -37514,6 +39081,13 @@
      "text": "Find the things that are yellow!",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "197ab909ccea87",
+     "text": "How do you spell monkey?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -37798,10 +39372,18 @@
      ]
     },
     {
+     "key": "19cd06b0eec94e",
+     "text": "How do you spell train?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "19d1c0633fcbdb",
      "text": "bee",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -37836,13 +39418,16 @@
      "key": "19ec26c899cd74",
      "text": "ess",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
      "key": "19ec53b1d8562e",
      "text": "forty",
      "games": [
+      "dotToDot",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -37866,6 +39451,13 @@
      "text": "A! Well done!",
      "games": [
       "drawNumbers"
+     ]
+    },
+    {
+     "key": "19f834c44ec9c6",
+     "text": "Tree!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -38091,6 +39683,13 @@
      "text": "ninety-nine",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1a4d46d347e2ae",
+     "text": "Rabbit!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -38322,6 +39921,9 @@
      "key": "1a92c8fef96a59",
      "text": "thirteen",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -38401,6 +40003,9 @@
      "key": "1ab7106f008175",
      "text": "three",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -38851,6 +40456,7 @@
      "key": "1b57742e55cefe",
      "text": "eighty",
      "games": [
+      "dotToDot",
       "tapTheFly"
      ]
     },
@@ -38907,7 +40513,15 @@
      "key": "1b6894eee76d6f",
      "text": "seventy",
      "games": [
+      "dotToDot",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1b6b279a44b428",
+     "text": "How do you spell bee?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -38932,6 +40546,13 @@
      ]
     },
     {
+     "key": "1b7b3fef7225b2",
+     "text": "Train!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "1b7f9739882d8d",
      "text": "Yes! The teddy bear is not an animal.",
      "games": [
@@ -38944,6 +40565,13 @@
      "games": [
       "alphabet",
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1b923ce159a2da",
+     "text": "How do you spell robot?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -39162,7 +40790,8 @@
      "key": "1bce399fd6e9c4",
      "text": "dee",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -39204,6 +40833,7 @@
      "key": "1be55466fe8727",
      "text": "ninety",
      "games": [
+      "dotToDot",
       "tapTheFly"
      ]
     },
@@ -39391,6 +41021,13 @@
      ]
     },
     {
+     "key": "1c321a0d2541ea",
+     "text": "It's a crown!",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "1c332baf65e1a8",
      "text": "Gold",
      "games": [
@@ -39408,6 +41045,9 @@
      "key": "1c33ddb0ddcabb",
      "text": "four",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -39424,6 +41064,7 @@
      "key": "1c38a25db365f1",
      "text": "thirty-one",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -39570,6 +41211,13 @@
      ]
     },
     {
+     "key": "1c66032e3df3d6",
+     "text": "Bee!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "1c66ce7749b078",
      "text": "Which one is: Water the plants?",
      "games": [
@@ -39683,6 +41331,13 @@
      ]
     },
     {
+     "key": "1c9219d70dd3e3",
+     "text": "It's a butterfly!",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "1c95a94001c928",
      "text": "Hexagon!",
      "games": [
@@ -39760,6 +41415,13 @@
      ]
     },
     {
+     "key": "1ca05b5202ee1d",
+     "text": "plus",
+     "games": [
+      "hungryMonster"
+     ]
+    },
+    {
      "key": "1ca0ba66599b3f",
      "text": "It all happened at a funfair.",
      "games": [
@@ -39774,10 +41436,24 @@
      ]
     },
     {
+     "key": "1ca44201bcc4f7",
+     "text": "Pig!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "1ca748c7029b56",
      "text": "the wave",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "1caa885a047fad",
+     "text": "How do you spell house?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -39980,7 +41656,8 @@
      "key": "1cf6de985db701",
      "text": "Star!",
      "games": [
-      "shapeSorter"
+      "shapeSorter",
+      "wordTrain"
      ]
     },
     {
@@ -40108,6 +41785,13 @@
      "text": "Find the dog behind the boxes.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1d2bd6c7dfa1f6",
+     "text": "It's a mushroom!",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -40361,7 +42045,8 @@
      "key": "1d9ddb97ecd5e5",
      "text": "ar",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -40470,6 +42155,13 @@
      ]
     },
     {
+     "key": "1dc70600aab99e",
+     "text": "How do you spell star?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "1dc7ae94237332",
      "text": "Yes, it's orange, like the carrot!",
      "games": [
@@ -40522,6 +42214,9 @@
      "key": "1dd20df6c36cc4",
      "text": "five",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -40595,6 +42290,13 @@
      "text": "Here the ball is on the bed. Try again!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1df470f0cb3175",
+     "text": "Count backwards.",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -41033,6 +42735,13 @@
      ]
     },
     {
+     "key": "1e8502e732f709",
+     "text": "Banana!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "1e868d41f20355",
      "text": "Find the moon!",
      "games": [
@@ -41078,7 +42787,8 @@
      "key": "1e9688b0473543",
      "text": "el",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -41302,6 +43012,9 @@
      "key": "1ef3268322e92f",
      "text": "ten",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -41411,6 +43124,13 @@
      "text": "60",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "1f17d27b3f9294",
+     "text": "I want",
+     "games": [
+      "hungryMonster"
      ]
     },
     {
@@ -41836,6 +43556,13 @@
      ]
     },
     {
+     "key": "1fa535e7871fbc",
+     "text": "How do you spell mouse?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "1fa5ae215aca67",
      "text": "the shrimp",
      "games": [
@@ -41848,6 +43575,13 @@
      "games": [
       "alphabet",
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1fa94467156924",
+     "text": "Cow!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -41884,6 +43618,13 @@
      "text": "the candle",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "1fb56947eda9b5",
+     "text": "Join the numbers in order.",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -42078,8 +43819,15 @@
    ]
   },
   "pt": {
-   "count": 2989,
+   "count": 3089,
    "phrases": [
+    {
+     "key": "000152b43c6bf6",
+     "text": "Como se escreve queijo?",
+     "games": [
+      "wordTrain"
+     ]
+    },
     {
      "key": "0002f540f27073",
      "text": "Sim! Ó de ovo.",
@@ -42120,6 +43868,7 @@
      "key": "0011c58eaa9dec",
      "text": "quarenta e seis",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -42252,6 +44001,13 @@
      ]
     },
     {
+     "key": "003ec46b80c485",
+     "text": "Ainda tenho fome!",
+     "games": [
+      "hungryMonster"
+     ]
+    },
+    {
      "key": "0043e1c1f4ccbf",
      "text": "Muito bem! Todas as peças estão soltas!",
      "games": [
@@ -42375,6 +44131,9 @@
      "key": "007b36b374f556",
      "text": "catorze",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -42404,7 +44163,8 @@
      "key": "0088bab53401ee",
      "text": "zê",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -42457,6 +44217,13 @@
      ]
     },
     {
+     "key": "00a194b967d4cb",
+     "text": "Conta para trás.",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "00a202f08dcacb",
      "text": "Ainda não. O ponteiro pequeno marca as horas e o grande, os minutos.",
      "games": [
@@ -42468,6 +44235,13 @@
      "text": "Sim! O gato está em cima da cadeira.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "00a51d81f4162a",
+     "text": "Como se escreve urso?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -42610,6 +44384,13 @@
      "text": "Nível superado! Muito bem!",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "00e9b0309adcdd",
+     "text": "Como se escreve dado?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -42767,6 +44548,20 @@
      ]
     },
     {
+     "key": "011fceb5bb7520",
+     "text": "Lua!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
+     "key": "0122620ea00bb0",
+     "text": "Conta de cinco em cinco.",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "0122c96a2ce687",
      "text": "e um pintainho: são diferentes.",
      "games": [
@@ -42889,6 +44684,9 @@
      "key": "016562b94c2fde",
      "text": "quinze",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -42950,6 +44748,13 @@
      ]
     },
     {
+     "key": "01836e38d99c75",
+     "text": "Une as letras por ordem.",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "0187108a8ef13f",
      "text": "Sim! O morango não é um brinquedo.",
      "games": [
@@ -42960,7 +44765,8 @@
      "key": "01877bef3930e4",
      "text": "ele",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -43066,6 +44872,13 @@
      "text": "Sim! Vinte e quatro.",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "01b9fcc9653fa8",
+     "text": "Chave!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -43268,6 +45081,9 @@
      "key": "0204a161c1c90a",
      "text": "oito",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -43450,6 +45266,13 @@
      ]
     },
     {
+     "key": "024fe0943c7367",
+     "text": "Pato!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "0250a850f51cb0",
      "text": "Que número vem depois do dois?",
      "games": [
@@ -43478,10 +45301,24 @@
      ]
     },
     {
+     "key": "0255297956b5e8",
+     "text": "Tigre!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "02566b2de64f6b",
      "text": "Era uma vez um robô.",
      "games": [
       "storyMaker"
+     ]
+    },
+    {
+     "key": "025a819aef1a1f",
+     "text": "É um foguetão!",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -43552,6 +45389,20 @@
      "text": "Encontra o gato em cima da cama.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "027260d03cef4d",
+     "text": "Uva!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
+     "key": "02727706efcbba",
+     "text": "É uma casa!",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -43812,6 +45663,7 @@
      "key": "02d904af9bd449",
      "text": "trinta e quatro",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -44200,6 +46052,7 @@
      "key": "0385230748c590",
      "text": "trinta e oito",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -44356,8 +46209,17 @@
      "key": "03a8851808f0aa",
      "text": "quarenta",
      "games": [
+      "dotToDot",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "03aa7db68e027e",
+     "text": "É uma montanha!",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -44623,6 +46485,9 @@
      "key": "0416628dcb1bae",
      "text": "onze",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -44702,6 +46567,13 @@
      "text": "Nunca",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "04462bddf3df0a",
+     "text": "Como se escreve mar?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -44796,6 +46668,13 @@
      ]
     },
     {
+     "key": "04770be89e79e0",
+     "text": "Como se escreve uva?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "048159c34bae08",
      "text": "Sim! A bola está em cima da mesa.",
      "games": [
@@ -44884,6 +46763,13 @@
      "text": "Qual é: Pôr a mesa?",
      "games": [
       "chores"
+     ]
+    },
+    {
+     "key": "04a330e10088a7",
+     "text": "Mar!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -45059,6 +46945,7 @@
      "key": "04ddc5df211675",
      "text": "vinte e nove",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -45076,6 +46963,13 @@
      "text": "É a tua vez, foguetão amarelo!",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "04efd2003c7152",
+     "text": "Pouca-terra!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -45232,7 +47126,8 @@
      "key": "0532aa5c024c0b",
      "text": "jota",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -45316,6 +47211,13 @@
      ]
     },
     {
+     "key": "0558e713ddd02a",
+     "text": "Como se escreve vaca?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "055d27c57235d9",
      "text": "Onde está o número quarenta e nove?",
      "games": [
@@ -45361,6 +47263,9 @@
      "key": "056d04cc759065",
      "text": "dezasseis",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -45721,6 +47626,8 @@
      "key": "05e9527ffcebf4",
      "text": "trinta",
      "games": [
+      "dotToDot",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -45785,6 +47692,9 @@
      "key": "05f43ae4d84243",
      "text": "seis",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -45802,6 +47712,13 @@
      "text": "Sim! A bola está em cima da cama.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0600971ee408da",
+     "text": "Como se escreve boi?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -45857,6 +47774,9 @@
      "key": "060d134825466e",
      "text": "doze",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -45918,6 +47838,13 @@
      ]
     },
     {
+     "key": "062804b1f9aec5",
+     "text": "para trás.",
+     "games": [
+      "frogJump"
+     ]
+    },
+    {
      "key": "06292a33fdd4bc",
      "text": "Quanto é dois vezes um?",
      "games": [
@@ -45949,6 +47876,9 @@
      "key": "063988bafbfd7d",
      "text": "treze",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -46088,6 +48018,13 @@
      ]
     },
     {
+     "key": "0671438c02e321",
+     "text": "Como se escreve livro?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "0672a16320eb12",
      "text": "Onde está o número vinte e quatro?",
      "games": [
@@ -46105,6 +48042,7 @@
      "key": "0675569a101d39",
      "text": "setenta",
      "games": [
+      "dotToDot",
       "tapTheFly"
      ]
     },
@@ -46119,7 +48057,8 @@
      "key": "06788c93972a3f",
      "text": "ó",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -46182,6 +48121,7 @@
      "key": "068e824de89cb2",
      "text": "cinquenta e cinco",
      "games": [
+      "dotToDot",
       "tapTheFly"
      ]
     },
@@ -46225,6 +48165,13 @@
      "text": "Que horas são?",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "06a6cb564f250a",
+     "text": "Salta de cinco em cinco.",
+     "games": [
+      "frogJump"
      ]
     },
     {
@@ -46287,6 +48234,7 @@
      "key": "06c02cddc69cfe",
      "text": "quarenta e oito",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -46414,6 +48362,8 @@
      "key": "06e9e22f25113b",
      "text": "vinte e um",
      "games": [
+      "dotToDot",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -46580,6 +48530,13 @@
      ]
     },
     {
+     "key": "072b3321221c43",
+     "text": "Lobo!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "072c80f96a4c9b",
      "text": "A resposta era: Astronauta",
      "games": [
@@ -46657,6 +48614,13 @@
      ]
     },
     {
+     "key": "0741b33f19c8fc",
+     "text": "Une os números por ordem.",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "0743adf6c2845a",
      "text": "Leva a abelha até à flor.",
      "games": [
@@ -46706,6 +48670,13 @@
      ]
     },
     {
+     "key": "075914017a1080",
+     "text": "Como se escreve casa?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "075ac4631733ca",
      "text": "Que letra vem depois do dâblio?",
      "games": [
@@ -46752,6 +48723,13 @@
      "text": "e umas cerejas: são iguais.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "0767cc6065fb31",
+     "text": "Boi!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -46901,6 +48879,7 @@
       "animalSounds",
       "clock",
       "colors",
+      "dotToDot",
       "numbers",
       "oddOneOut",
       "positions",
@@ -47039,6 +49018,13 @@
      ]
     },
     {
+     "key": "07d4615b1e6a61",
+     "text": "mais",
+     "games": [
+      "hungryMonster"
+     ]
+    },
+    {
      "key": "07dbf1d3f6f64b",
      "text": "E se nunca fosse de noite? Quando dormirias?",
      "games": [
@@ -47158,6 +49144,34 @@
      ]
     },
     {
+     "key": "08190ab2c35c7e",
+     "text": "Salta de dois em dois.",
+     "games": [
+      "frogJump"
+     ]
+    },
+    {
+     "key": "081f3901a11bcd",
+     "text": "Salta",
+     "games": [
+      "frogJump"
+     ]
+    },
+    {
+     "key": "0820ee9da203f3",
+     "text": "Contagem decrescente! Rebenta os números do maior ao mais pequeno.",
+     "games": [
+      "bubblePop"
+     ]
+    },
+    {
+     "key": "082976e3c6d51e",
+     "text": "menos",
+     "games": [
+      "hungryMonster"
+     ]
+    },
+    {
      "key": "082add5da1e0f7",
      "text": "o tubarão",
      "games": [
@@ -47253,6 +49267,13 @@
      "text": "Sim! O sapato não é um brinquedo.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "08560062506188",
+     "text": "Como se escreve sapo?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -47695,6 +49716,7 @@
      "key": "0906d2c63c285f",
      "text": "trinta e sete",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -47918,6 +49940,13 @@
      ]
     },
     {
+     "key": "096c8000e2bc8d",
+     "text": "Rato!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "096fea0cf414a0",
      "text": "Encontra o ursinho fora do cesto.",
      "games": [
@@ -47999,6 +50028,13 @@
      "text": "o camelo",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "098bcaf2b3fe94",
+     "text": "Como se escreve mel?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -48159,7 +50195,8 @@
      "key": "09c1f95c6d9b09",
      "text": "ene",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -48320,6 +50357,7 @@
      "key": "0a01774a853b20",
      "text": "cem",
      "games": [
+      "dotToDot",
       "tapTheFly"
      ]
     },
@@ -48481,6 +50519,9 @@
      "key": "0a4b8004ef0b9a",
      "text": "dois",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -48614,9 +50655,17 @@
      ]
     },
     {
+     "key": "0a73867188aa82",
+     "text": "Dado!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "0a742802bebe17",
      "text": "trinta e um",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -48950,6 +50999,7 @@
      "key": "0acedab20a3abe",
      "text": "trinta e dois",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -48958,6 +51008,9 @@
      "key": "0acfaeef2e4d9c",
      "text": "três",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -49016,6 +51069,7 @@
      "key": "0adddd56bdd1d2",
      "text": "zero",
      "games": [
+      "frogJump",
       "numbers",
       "tapTheFly"
      ]
@@ -49284,6 +51338,9 @@
      "key": "0b4ded8cce2a02",
      "text": "vinte",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -49415,10 +51472,18 @@
      ]
     },
     {
+     "key": "0b7f9560f85d99",
+     "text": "Coelho!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "0b81991ab92a35",
      "text": "efe",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -49446,6 +51511,7 @@
      "key": "0b8c10a823771f",
      "text": "vinte e oito",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -49476,6 +51542,13 @@
      "text": "Leva o ovo para o sítio certo!",
      "games": [
       "connectPaths"
+     ]
+    },
+    {
+     "key": "0b977c95e991b8",
+     "text": "Como se escreve flor?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -49514,6 +51587,13 @@
      ]
     },
     {
+     "key": "0baeaaaa5b97dd",
+     "text": "Quero",
+     "games": [
+      "hungryMonster"
+     ]
+    },
+    {
      "key": "0bb15d60dc1561",
      "text": "Procura o trompete!",
      "games": [
@@ -49525,6 +51605,13 @@
      "text": "noventa e nove",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0bb4e6b75ad929",
+     "text": "para a frente.",
+     "games": [
+      "frogJump"
      ]
     },
     {
@@ -49728,6 +51815,9 @@
      "key": "0c06a937961106",
      "text": "quatro",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -49966,6 +52056,13 @@
      ]
     },
     {
+     "key": "0c5b5f0f0f5fe9",
+     "text": "Como se escreve bola?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "0c5f2ec6cb0b72",
      "text": "Encontra a bola à direita da cadeira.",
      "games": [
@@ -49998,6 +52095,13 @@
      "text": "Losango!",
      "games": [
       "shapeSorter"
+     ]
+    },
+    {
+     "key": "0c6ba8783b9fc7",
+     "text": "É uma estrela!",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -50201,8 +52305,18 @@
      "key": "0cab8496618416",
      "text": "dezanove",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0caec7f594194c",
+     "text": "Como se escreve gato?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -50374,6 +52488,13 @@
      ]
     },
     {
+     "key": "0cf684d4c38e06",
+     "text": "Peixe!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "0cf721200e6b9b",
      "text": "Canadá",
      "games": [
@@ -50461,6 +52582,7 @@
      "key": "0d1130483d08ed",
      "text": "oitenta",
      "games": [
+      "dotToDot",
       "tapTheFly"
      ]
     },
@@ -50630,7 +52752,8 @@
      "key": "0d4ec4d4cc4193",
      "text": "tê",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -50708,6 +52831,13 @@
      "text": "Que letra vem depois do vê?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0d63865f82c0c3",
+     "text": "Ufa, é demasiado! Tira um pouco.",
+     "games": [
+      "hungryMonster"
      ]
     },
     {
@@ -50932,6 +53062,9 @@
      "key": "0d9f9e7fb307a0",
      "text": "sete",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -50964,6 +53097,13 @@
      "text": "De repente, toda a gente começou a dançar!",
      "games": [
       "storyMaker"
+     ]
+    },
+    {
+     "key": "0daa7013e23fc5",
+     "text": "Como se escreve rato?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -51062,6 +53202,13 @@
      "text": "Sim! O ursinho está dentro do cesto.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0dbdae6786b88c",
+     "text": "Como se escreve macaco?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -51166,6 +53313,7 @@
      "key": "0dd4af0ce97837",
      "text": "trinta e três",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -51174,6 +53322,9 @@
      "key": "0dd53d9d48af53",
      "text": "dezassete",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -52047,6 +54198,7 @@
      "key": "0ef3b5ec009e39",
      "text": "quarenta e nove",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -52143,6 +54295,13 @@
      ]
     },
     {
+     "key": "0f126e447fac8c",
+     "text": "Como se escreve barco?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "0f136ef78f3e6c",
      "text": "Sim! Dezassete.",
      "games": [
@@ -52220,6 +54379,13 @@
      ]
     },
     {
+     "key": "0f2f484626e00f",
+     "text": "Flor!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "0f2fbef2c8662e",
      "text": "Só mais um minuto! Está na hora de acabar o jogo.",
      "games": [
@@ -52293,6 +54459,7 @@
      "key": "0f4950cda1294f",
      "text": "quarenta e sete",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -52449,6 +54616,13 @@
      "text": "Pede a um adulto uma palavra e inventa uma história com ela.",
      "games": [
       "storyMaker"
+     ]
+    },
+    {
+     "key": "0f7421bf477ae3",
+     "text": "Como se escreve zebra?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -52735,6 +54909,8 @@
      "key": "0fcccf16015849",
      "text": "cinquenta",
      "games": [
+      "dotToDot",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -52758,6 +54934,13 @@
      "text": "Encontra o ursinho em cima da mesa.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0fd838b9aee8cc",
+     "text": "É um peixe!",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -52898,6 +55081,7 @@
      "key": "1013f499c21748",
      "text": "vinte e quatro",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -52913,7 +55097,8 @@
      "key": "101b9c32b6fbd4",
      "text": "guê",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -52942,6 +55127,13 @@
      "text": "Joaninha",
      "games": [
       "twinAnimals"
+     ]
+    },
+    {
+     "key": "102dea01214805",
+     "text": "Urso!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -53312,6 +55504,7 @@
      "key": "10a448c0ebdde2",
      "text": "vinte e seis",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -53394,6 +55587,13 @@
      ]
     },
     {
+     "key": "10c88a953aa072",
+     "text": "Como se escreve banana?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "10cff18ec273e5",
      "text": "Procura o camarão!",
      "games": [
@@ -53446,6 +55646,8 @@
      "key": "10d9be1f74e6a8",
      "text": "vinte e cinco",
      "games": [
+      "dotToDot",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -53931,6 +56133,7 @@
      "key": "118e06f51558df",
      "text": "trinta e seis",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -53946,7 +56149,8 @@
      "key": "1194cd1672198a",
      "text": "á",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -53960,7 +56164,8 @@
      "key": "119f483ad04274",
      "text": "dê",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -54087,6 +56292,13 @@
      "text": "Um dia, apareceu uma varinha mágica.",
      "games": [
       "storyMaker"
+     ]
+    },
+    {
+     "key": "11e1e67c5b33f1",
+     "text": "Gato!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -54261,6 +56473,7 @@
      "key": "12197014a98cd3",
      "text": "sessenta",
      "games": [
+      "dotToDot",
       "tapTheFly"
      ]
     },
@@ -54432,6 +56645,9 @@
      "key": "125394bcd11580",
      "text": "um",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -54712,6 +56928,13 @@
      ]
     },
     {
+     "key": "12ce1bb366e47d",
+     "text": "Como se escreve lobo?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "12cf837feda294",
      "text": "De repente, tocou um telefone!",
      "games": [
@@ -54757,7 +56980,8 @@
      "key": "12ea8e340fb9e9",
      "text": "ípsilon",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -54835,6 +57059,13 @@
      "text": "Conseguiste 56 pontos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "131638bbc97439",
+     "text": "É um barco!",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -55194,7 +57425,8 @@
      "key": "13959b235b2418",
      "text": "xis",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -55237,6 +57469,13 @@
      "text": "E se os teus brinquedos acordassem à noite? A que brincariam?",
      "games": [
       "storyMaker"
+     ]
+    },
+    {
+     "key": "13b173444f02cb",
+     "text": "Macaco!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -55437,6 +57676,13 @@
      ]
     },
     {
+     "key": "1409da0c0af3d3",
+     "text": "Casa!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "140bb63087ff96",
      "text": "Sim! O cão está ao lado da caixa.",
      "games": [
@@ -55482,6 +57728,7 @@
      "key": "1425dc4e9b265f",
      "text": "noventa",
      "games": [
+      "dotToDot",
       "tapTheFly"
      ]
     },
@@ -55560,7 +57807,8 @@
      "key": "1449a37a852b04",
      "text": "agá",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -55585,6 +57833,13 @@
      ]
     },
     {
+     "key": "145a87b7835928",
+     "text": "Queijo!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "145c2619c1e170",
      "text": "Dez vezes seis, sessenta.",
      "games": [
@@ -55595,7 +57850,8 @@
      "key": "145c3fd85543da",
      "text": "pê",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -56282,6 +58538,13 @@
      ]
     },
     {
+     "key": "1563061a214121",
+     "text": "Como se escreve tomate?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "1563b6143029b8",
      "text": "Encontra o ursinho à frente da caixa.",
      "games": [
@@ -56411,7 +58674,8 @@
      "key": "1584fedbfee314",
      "text": "capa",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -56747,6 +59011,9 @@
      "key": "161636882a62d5",
      "text": "dezoito",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -56846,7 +59113,8 @@
      "key": "163248ce9f5903",
      "text": "cê",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -56962,6 +59230,13 @@
      ]
     },
     {
+     "key": "1660a29f4239d4",
+     "text": "É uma borboleta!",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "166a79f1eb6b66",
      "text": "e um sol.",
      "games": [
@@ -56983,9 +59258,17 @@
      ]
     },
     {
+     "key": "1671de42aa9a7c",
+     "text": "Como se escreve peixe?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "16780f5c7a1f62",
      "text": "trinta e nove",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -56995,6 +59278,13 @@
      "text": "Sim! O cão está debaixo da árvore.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "167b44bff56b62",
+     "text": "Como se escreve ovo?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -57155,9 +59445,19 @@
      "key": "16b401ae24d1b7",
      "text": "nove",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "16b57534f39a09",
+     "text": "É uma coroa!",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -57199,6 +59499,7 @@
      "key": "16c12735308fac",
      "text": "vinte e três",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -57353,6 +59654,13 @@
      ]
     },
     {
+     "key": "16edd8a4382f2b",
+     "text": "Como se escreve chave?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "16ee1ec5913ae1",
      "text": "Quanto é três vezes quatro?",
      "games": [
@@ -57433,6 +59741,7 @@
      "key": "170e8bce0b6f33",
      "text": "quarenta e dois",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -57936,6 +60245,13 @@
      ]
     },
     {
+     "key": "17b3ed0b135088",
+     "text": "Como se escreve carro?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "17b701e7964971",
      "text": "Com que letra começa ônibus?",
      "games": [
@@ -57946,6 +60262,9 @@
      "key": "17ba240b759900",
      "text": "cinco",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -58281,6 +60600,13 @@
      ]
     },
     {
+     "key": "18207a1de261e2",
+     "text": "Conta de dois em dois.",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "18232ff62e030b",
      "text": "Aterragem! Ficas com 200 estrelas.",
      "games": [
@@ -58373,6 +60699,20 @@
      ]
     },
     {
+     "key": "184512780d0106",
+     "text": "Como se escreve coelho?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
+     "key": "1845ced9d3b024",
+     "text": "Como se escreve tigre?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "184b9d1a3711b6",
      "text": "Esse é o pê.",
      "games": [
@@ -58397,6 +60737,7 @@
      "key": "185cd9d98ed0dc",
      "text": "vinte e dois",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -58482,7 +60823,15 @@
      "key": "1882522b435c1e",
      "text": "dâblio",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
+     ]
+    },
+    {
+     "key": "1885607276b93a",
+     "text": "Zebra!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -58504,6 +60853,13 @@
      "text": "Boa!",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "188b1970dc3124",
+     "text": "Bolo!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -58581,6 +60937,13 @@
      "text": "Esse é o erre.",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "18aa05e3767738",
+     "text": "Sol!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -58928,6 +61291,13 @@
      ]
     },
     {
+     "key": "1920dc908de8fb",
+     "text": "Livro!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "19214b0ba12d47",
      "text": "Um dia, apareceu uma pena dourada.",
      "games": [
@@ -58981,6 +61351,20 @@
      "text": "Encontra o ursinho longe da árvore.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "19323cf34b1a7e",
+     "text": "Como se escreve gelado?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
+     "key": "19329cccc63fab",
+     "text": "É um cogumelo!",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -59101,6 +61485,13 @@
      "text": "as luvas",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "1958337438e56b",
+     "text": "É um coração!",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -59504,6 +61895,13 @@
      ]
     },
     {
+     "key": "19ef7553d50719",
+     "text": "Carro!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "19f25dff50908d",
      "text": "Aqui, o cão está debaixo da cama. Tenta outra vez!",
      "games": [
@@ -59756,6 +62154,13 @@
      ]
     },
     {
+     "key": "1a4b8d881b926c",
+     "text": "Barco!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "1a4ea642dd8524",
      "text": "Sim! O autocarro não é roupa.",
      "games": [
@@ -59780,6 +62185,7 @@
      "key": "1a53cce7bfe003",
      "text": "quarenta e um",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -59789,6 +62195,13 @@
      "text": "São oito e meia.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "1a5e8301c01422",
+     "text": "Como se escreve lua?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -59810,6 +62223,13 @@
      "text": "Estrela!",
      "games": [
       "shapeSorter"
+     ]
+    },
+    {
+     "key": "1a65839a6c8564",
+     "text": "É um dinossauro!",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -59859,6 +62279,9 @@
      "key": "1a7f44ea06d69a",
      "text": "dez",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -59924,7 +62347,8 @@
      "key": "1a96c837e30123",
      "text": "esse",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -60086,7 +62510,8 @@
      "key": "1af3179b8fd7b0",
      "text": "quê",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -60139,6 +62564,13 @@
      ]
     },
     {
+     "key": "1b03194204bf75",
+     "text": "Porco!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "1b031b978e1b8a",
      "text": "Quanto é quatro vezes oito?",
      "games": [
@@ -60178,6 +62610,13 @@
      "text": "A resposta era: 25",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "1b1107eca47aa3",
+     "text": "Mel!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -60296,6 +62735,13 @@
      ]
     },
     {
+     "key": "1b3d0c06788790",
+     "text": "Vaca!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "1b40b58abc0ac7",
      "text": "Aqui, o cão está ao lado da caixa. Tenta outra vez!",
      "games": [
@@ -60321,6 +62767,13 @@
      "text": "Quanto é 5 − 1?",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "1b4b2baa3d62da",
+     "text": "Como se escreve sol?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -60404,7 +62857,8 @@
      "key": "1b6120bfbd1d4f",
      "text": "vê",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -60525,6 +62979,13 @@
      "text": "Sim! O gato está em cima da árvore.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1b7fd97fee23ba",
+     "text": "É um gato!",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -60748,7 +63209,8 @@
      "key": "1bc3df3fa1b548",
      "text": "erre",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -60756,6 +63218,13 @@
      "text": "Um panda",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "1bcbaa9ec2f5fa",
+     "text": "É um diamante!",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -60843,10 +63312,18 @@
      ]
     },
     {
+     "key": "1bf6b6974cdb48",
+     "text": "É uma baleia!",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "1bf6b6bc93539d",
      "text": "u",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -60910,6 +63387,7 @@
      "key": "1c20f8a60cbf02",
      "text": "vinte e sete",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -61016,6 +63494,7 @@
      "key": "1c49b87b324b83",
      "text": "quarenta e três",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -61340,6 +63819,7 @@
      "key": "1cc5ef153f8ceb",
      "text": "quarenta e quatro",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -61398,6 +63878,13 @@
      "text": "Sim! O ursinho está perto da árvore.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1ce3df020bc486",
+     "text": "Tomate!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -61627,6 +64114,13 @@
      ]
     },
     {
+     "key": "1d472b0c204d61",
+     "text": "Gelado!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "1d4c697322d67d",
      "text": "O pato",
      "games": [
@@ -61666,6 +64160,13 @@
      "text": "e um limão: são iguais.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "1d622522e69091",
+     "text": "É uma maçã!",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -61761,6 +64262,13 @@
      ]
     },
     {
+     "key": "1d96914cceeb04",
+     "text": "Conta de dez em dez.",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "1d9d60bb5580fc",
      "text": "São quatro e dez.",
      "games": [
@@ -61841,7 +64349,8 @@
      "key": "1dc1ec174684ce",
      "text": "i",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -61849,6 +64358,13 @@
      "text": "Esse é castanho. Tenta de novo!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "1dccff71ce7b15",
+     "text": "É uma árvore de Natal!",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -61897,6 +64413,8 @@
      "key": "1ddeabff76b366",
      "text": "trinta e cinco",
      "games": [
+      "dotToDot",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -62061,6 +64579,13 @@
      "text": "e um rato: são diferentes.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "1e33c963d66460",
+     "text": "Como se escreve porco?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -62247,6 +64772,13 @@
      ]
     },
     {
+     "key": "1e8502e732f709",
+     "text": "Banana!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "1e8a5caa337404",
      "text": "São cinco menos cinco.",
      "games": [
@@ -62297,6 +64829,20 @@
      ]
     },
     {
+     "key": "1e9775bae5ad4e",
+     "text": "Bola!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
+     "key": "1e9a65deb05d64",
+     "text": "Sapo!",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "1e9b41a382f011",
      "text": "Que número vem antes do trinta e um?",
      "games": [
@@ -62329,6 +64875,13 @@
      "text": "São sete menos dez.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "1ea492200d1784",
+     "text": "Ovo!",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -62469,7 +65022,8 @@
      "key": "1ed866cdfd09e0",
      "text": "bê",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -62477,6 +65031,13 @@
      "text": "Procura a laranja!",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "1edda26b1e272a",
+     "text": "Como se escreve pato?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -62522,6 +65083,13 @@
      ]
     },
     {
+     "key": "1ef0886a778ad9",
+     "text": "Como se escreve bolo?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "1ef61eeb8c8421",
      "text": "Como se chama uma figura com 8 lados?",
      "games": [
@@ -62546,7 +65114,8 @@
      "key": "1efd8451e926d5",
      "text": "é",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -62786,7 +65355,8 @@
      "key": "1f4c45148a021e",
      "text": "eme",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -62814,6 +65384,8 @@
      "key": "1f5688e85838da",
      "text": "quarenta e cinco",
      "games": [
+      "dotToDot",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -63159,8 +65731,15 @@
    ]
   },
   "fr": {
-   "count": 3003,
+   "count": 3107,
    "phrases": [
+    {
+     "key": "0004ad0ed2f4b7",
+     "text": "Tomate !",
+     "games": [
+      "wordTrain"
+     ]
+    },
     {
      "key": "00051b1d7aef33",
      "text": "Où est elle ?",
@@ -63319,6 +65898,8 @@
      "key": "0044f093524fd9",
      "text": "trente-cinq",
      "games": [
+      "dotToDot",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -63453,7 +66034,8 @@
      "key": "007804a93b7b4a",
      "text": "o",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -63698,6 +66280,13 @@
      ]
     },
     {
+     "key": "00d90878d2b457",
+     "text": "Feu !",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "00dc9b466e4e24",
      "text": "Il est deux heures moins cinq.",
      "games": [
@@ -63757,6 +66346,7 @@
      "key": "00e8887e606242",
      "text": "quarante-sept",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -63840,6 +66430,13 @@
      ]
     },
     {
+     "key": "011b02db3a7c67",
+     "text": "Loup !",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "0123f2c7d9bc97",
      "text": "Oui ! Le ballon est sous le lit.",
      "games": [
@@ -63858,6 +66455,13 @@
      "text": "Lequel de ces animaux est le plus grand ?",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "012e124ff5cb3c",
+     "text": "Comment s'écrit jus ?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -63955,6 +66559,9 @@
      "key": "016562b94c2fde",
      "text": "quinze",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -64170,6 +66777,13 @@
      ]
     },
     {
+     "key": "01aec0658a01f0",
+     "text": "Comment s'écrit mer ?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "01b1315a7e4d4e",
      "text": "Le crocodile",
      "games": [
@@ -64314,6 +66928,13 @@
      "text": "Bravo ! Le chien adore les os.",
      "games": [
       "connectPaths"
+     ]
+    },
+    {
+     "key": "01e89fbb7f39b7",
+     "text": "Comment s'écrit ours ?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -64506,6 +67127,13 @@
      ]
     },
     {
+     "key": "02603b09745b2a",
+     "text": "Banane !",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "02619e544c66c3",
      "text": "Oui, c'est violet, comme la boule de cristal !",
      "games": [
@@ -64559,6 +67187,20 @@
      "text": "Ici, le chat est sous la table. Essaie encore !",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "026a74537829f0",
+     "text": "Nez !",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
+     "key": "026e0fd7769867",
+     "text": "C'est un cœur !",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -64695,6 +67337,13 @@
      ]
     },
     {
+     "key": "02ad466e80bf11",
+     "text": "C'est une maison !",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "02bc1931c269e0",
      "text": "Octogone",
      "games": [
@@ -64755,6 +67404,13 @@
      "text": "Cinq fois deux, dix.",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "02d9e54976e032",
+     "text": "Avion !",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -64996,6 +67652,13 @@
      ]
     },
     {
+     "key": "0341878e758399",
+     "text": "Comment s'écrit lune ?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "03421ceddf4517",
      "text": "Quand voit-on les étoiles dans le ciel ?",
      "games": [
@@ -65028,6 +67691,13 @@
      "text": "Ici, le chat est à gauche de la chaise. Essaie encore !",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "034fbc70d6db3f",
+     "text": "C'est une pomme !",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -65206,6 +67876,13 @@
      ]
     },
     {
+     "key": "039a674e001823",
+     "text": "Main !",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "039aeda3df51ed",
      "text": "le kangourou",
      "games": [
@@ -65251,7 +67928,8 @@
      "key": "03a6eccb83e091",
      "text": "ku",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -65311,6 +67989,13 @@
      ]
     },
     {
+     "key": "03c677fe4f4c6a",
+     "text": "Comment s'écrit livre ?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "03c90027ebcc48",
      "text": "Où est la lettre vé ?",
      "games": [
@@ -65323,6 +68008,13 @@
      "text": "Triangle",
      "games": [
       "shapeSorter"
+     ]
+    },
+    {
+     "key": "03cbaacb59ec51",
+     "text": "Bateau !",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -65537,6 +68229,13 @@
      ]
     },
     {
+     "key": "040fc8e010025e",
+     "text": "Lit !",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "0414e9d5367217",
      "text": "Où est la lettre i ?",
      "games": [
@@ -65548,6 +68247,9 @@
      "key": "0416628dcb1bae",
      "text": "onze",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -65591,6 +68293,7 @@
      "key": "042aee01626375",
      "text": "soixante-dix",
      "games": [
+      "dotToDot",
       "tapTheFly"
      ]
     },
@@ -65704,6 +68407,8 @@
      "key": "044d7b341be7f7",
      "text": "cinquante",
      "games": [
+      "dotToDot",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -65790,6 +68495,13 @@
      "text": "Tu as gagné 76 points !",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "04767fbf9b02f0",
+     "text": "Roi !",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -65931,6 +68643,13 @@
      "text": "Trouve l'ourson devant la boîte.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "049563bf994736",
+     "text": "C'est un poisson !",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -66251,6 +68970,13 @@
      ]
     },
     {
+     "key": "05080989b7ff9d",
+     "text": "Sel !",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "050e4fc3c490c1",
      "text": "Trouve le chien !",
      "games": [
@@ -66290,6 +69016,13 @@
      "text": "Pareil ou différent ?",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "051c7c97c5f615",
+     "text": "Fleur !",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -66395,6 +69128,13 @@
      "text": "et une fraise : ce n'est pas pareil.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "0539bbd5b86838",
+     "text": "Comment s'écrit vache ?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -66525,6 +69265,13 @@
      ]
     },
     {
+     "key": "055d787afe63ea",
+     "text": "Ours !",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "055fd50586f1f2",
      "text": "De quelle couleur est le ciel quand il fait beau ?",
      "games": [
@@ -66605,6 +69352,7 @@
      "key": "057db98db542d1",
      "text": "quarante-six",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -66912,6 +69660,13 @@
      ]
     },
     {
+     "key": "05da25f5b56efc",
+     "text": "Livre !",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "05db6ce22c230a",
      "text": "Ça, c'est bé.",
      "games": [
@@ -67193,6 +69948,13 @@
      ]
     },
     {
+     "key": "065d6a345f2624",
+     "text": "Rose !",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "065f4f0ca48b1f",
      "text": "Il est six heures et quart.",
      "games": [
@@ -67306,6 +70068,13 @@
      ]
     },
     {
+     "key": "069c0e4486bada",
+     "text": "Tigre !",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "069ce2151e4bce",
      "text": "Trouve l'arc-en-ciel !",
      "games": [
@@ -67379,6 +70148,8 @@
      "key": "06b1af2545e491",
      "text": "quarante",
      "games": [
+      "dotToDot",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -67437,6 +70208,13 @@
      "text": "Où est le nombre vingt-cinq ?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "06c972ed946b46",
+     "text": "C'est un dinosaure !",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -67527,7 +70305,8 @@
      "key": "06e6f7a509f7fe",
      "text": "gé",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -67562,6 +70341,9 @@
      "key": "06f1047e8bef3f",
      "text": "dix-sept",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -67687,6 +70469,13 @@
      ]
     },
     {
+     "key": "07192888edacbd",
+     "text": "Compte à l'envers.",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "071e2d880a25fb",
      "text": "Trouve quelque chose de jaune !",
      "games": [
@@ -67719,6 +70508,13 @@
      "text": "Quel superpouvoir on essaie ?",
      "games": [
       "senseCheck"
+     ]
+    },
+    {
+     "key": "072e7cfdb5810a",
+     "text": "Comment s'écrit avion ?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -67877,6 +70673,13 @@
      ]
     },
     {
+     "key": "07604a0b5ffd3c",
+     "text": "Comment s'écrit train ?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "0762c2c08e1c69",
      "text": "Ramasse les étoiles et emmène la fusée jusqu'à la planète.",
      "games": [
@@ -67990,6 +70793,13 @@
      ]
     },
     {
+     "key": "0788e8c9d8c61c",
+     "text": "Comment s'écrit fleur ?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "078ab89c8c8aad",
      "text": "Trouve le chien devant le panier.",
      "games": [
@@ -68071,6 +70881,7 @@
      "key": "079988c4876943",
      "text": "quatre-vingt-dix",
      "games": [
+      "dotToDot",
       "tapTheFly"
      ]
     },
@@ -68216,6 +71027,13 @@
      ]
     },
     {
+     "key": "07dbca57d75331",
+     "text": "Comment s'écrit sel ?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "07e1a03a070746",
      "text": "Trouve le yoyo !",
      "games": [
@@ -68346,6 +71164,13 @@
      "text": "Oui ! Le chien est à droite de la chaise.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "081f3824d8203a",
+     "text": "Comment s'écrit chat ?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -68521,8 +71346,16 @@
      "key": "08605d4fdcdf20",
      "text": "vingt-deux",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "08633882810d57",
+     "text": "Comment s'écrit lion ?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -68550,6 +71383,7 @@
      "key": "086d157e6e88fd",
      "text": "quarante-huit",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -68572,6 +71406,7 @@
      "key": "0874122ac6f935",
      "text": "quarante-deux",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -68601,7 +71436,8 @@
      "key": "087c48d5432e72",
      "text": "i grec",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -68734,6 +71570,9 @@
      "key": "089eb442d70de9",
      "text": "un",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -69123,7 +71962,8 @@
      "key": "092f33e5ac8162",
      "text": "elle",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -69369,6 +72209,7 @@
      "key": "09a561cc67f563",
      "text": "vingt-sept",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -69428,6 +72269,13 @@
      "text": "Combien font dix fois neuf ?",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "09bb2c40e2f2d0",
+     "text": "en avant.",
+     "games": [
+      "frogJump"
      ]
     },
     {
@@ -69561,6 +72409,13 @@
      "text": "Oui ! L'ourson est derrière l'arbre.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "09e8073189c213",
+     "text": "Saute de deux en deux.",
+     "games": [
+      "frogJump"
      ]
     },
     {
@@ -69771,6 +72626,9 @@
      "key": "0a395655012a06",
      "text": "dix-neuf",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -69858,6 +72716,13 @@
      "text": "Soudain, une porte secrète s’est ouverte !",
      "games": [
       "storyMaker"
+     ]
+    },
+    {
+     "key": "0a4e7a34ab20b3",
+     "text": "Comment s'écrit robot ?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -69977,6 +72842,9 @@
      "key": "0a8629f129d6c4",
      "text": "quatre",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -70057,6 +72925,13 @@
      "text": "L’hélium",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "0a9ed6a3fce779",
+     "text": "Relie les nombres dans l'ordre.",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -70372,6 +73247,7 @@
      "key": "0b2e8d0f88bb31",
      "text": "vingt-quatre",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -70538,6 +73414,13 @@
      ]
     },
     {
+     "key": "0b61a42fbbb762",
+     "text": "Comment s'écrit rose ?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "0b6240986849cd",
      "text": "Où est le nombre quatorze ?",
      "games": [
@@ -70674,6 +73557,7 @@
      "key": "0b84ceece4cd8d",
      "text": "trente-huit",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -70899,6 +73783,9 @@
      "key": "0bdc339fc0a3fa",
      "text": "neuf",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -70919,10 +73806,24 @@
      ]
     },
     {
+     "key": "0bf9468a3545dd",
+     "text": "Comment s'écrit soleil ?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "0bff5a13d9d9e7",
      "text": "Oui ! La pastèque, ce n'est pas un véhicule.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "0c010bde0ca8e4",
+     "text": "Pomme !",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -70982,6 +73883,13 @@
      ]
     },
     {
+     "key": "0c10c12d352c6a",
+     "text": "Compte de cinq en cinq.",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "0c1abc99d5bf89",
      "text": "Oui ! Le bateau, ce n'est pas un animal.",
      "games": [
@@ -71022,6 +73930,13 @@
      "text": "Oui ! Le ballon est sur la table.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0c2ff3cd1183d8",
+     "text": "Comment s'écrit chien ?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -71158,7 +74073,8 @@
      "key": "0c62a61c4e2212",
      "text": "effe",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -71251,6 +74167,13 @@
      "text": "Trouve le chat dans le panier.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0c844fcdb6e528",
+     "text": "moins",
+     "games": [
+      "hungryMonster"
      ]
     },
     {
@@ -71422,6 +74345,13 @@
      ]
     },
     {
+     "key": "0cb39690cb9f56",
+     "text": "C'est une fusée !",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "0cb46612ababaf",
      "text": "cinquante-trois",
      "games": [
@@ -71489,6 +74419,9 @@
      "key": "0cdb2403058d8a",
      "text": "quatorze",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -71623,8 +74556,18 @@
      "key": "0d12ba72bed761",
      "text": "dix-huit",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0d12f87d172678",
+     "text": "Comment s'écrit lapin ?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -71871,8 +74814,17 @@
      "key": "0d64692ca0f72f",
      "text": "trente",
      "games": [
+      "dotToDot",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0d66dd0850a2be",
+     "text": "Chien !",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -71963,7 +74915,8 @@
      "key": "0d9084e3134283",
      "text": "ache",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -72026,7 +74979,8 @@
      "key": "0dad3f3365ed2b",
      "text": "e",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -72166,6 +75120,7 @@
      "key": "0de82eb614b428",
      "text": "vingt-six",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -72174,7 +75129,8 @@
      "key": "0deb948ca0b903",
      "text": "vé",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -72189,6 +75145,13 @@
      "text": "Trouve quelque chose de noir !",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "0dee5a69aa6a68",
+     "text": "Comment s'écrit pomme ?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -72343,6 +75306,7 @@
      "key": "0e1e26e943231a",
      "text": "cinquante-cinq",
      "games": [
+      "dotToDot",
       "tapTheFly"
      ]
     },
@@ -72750,6 +75714,8 @@
      "key": "0ebe904962ba7c",
      "text": "quarante-cinq",
      "games": [
+      "dotToDot",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -72947,6 +75913,8 @@
      "key": "0ef7e0af974a20",
      "text": "vingt-cinq",
      "games": [
+      "dotToDot",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -73011,6 +75979,9 @@
      "key": "0f1e6814a67187",
      "text": "vingt",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -73178,6 +76149,13 @@
      ]
     },
     {
+     "key": "0f61ed7e636835",
+     "text": "Comment s'écrit bus ?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "0f6b8ce9fcc33f",
      "text": "Soudain, un arc-en-ciel est apparu !",
      "games": [
@@ -73211,6 +76189,13 @@
      "text": "et une tulipe : c'est pareil.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "0f700a39968b27",
+     "text": "C'est un papillon !",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -73364,6 +76349,9 @@
      "key": "0fa28864d035a2",
      "text": "seize",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -73510,6 +76498,13 @@
      ]
     },
     {
+     "key": "0fe489e3f3df96",
+     "text": "Robot !",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "0fe909c85ccae2",
      "text": "les mains",
      "games": [
@@ -73634,6 +76629,7 @@
      "key": "102edb45df0248",
      "text": "trente-neuf",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -73822,6 +76818,13 @@
      ]
     },
     {
+     "key": "10805c0a324bb7",
+     "text": "en arrière.",
+     "games": [
+      "frogJump"
+     ]
+    },
+    {
      "key": "1080b068156248",
      "text": "Où est le nombre seize ?",
      "games": [
@@ -73939,6 +76942,7 @@
      "key": "10ada5d16ffb16",
      "text": "trente-sept",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -74147,6 +77151,13 @@
      ]
     },
     {
+     "key": "11047526483b88",
+     "text": "C'est une étoile !",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "11077dc2d614ad",
      "text": "Ici, l'ourson est sous la chaise. Essaie encore !",
      "games": [
@@ -74172,6 +77183,13 @@
      "text": "Quel nombre vient après trente-quatre ?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "110ecb40629134",
+     "text": "Comment s'écrit banane ?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -74222,6 +77240,13 @@
      "text": "Trouve les frites !",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "1119c2f90eb191",
+     "text": "Ballon !",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -74348,6 +77373,7 @@
      "key": "113d0535deec68",
      "text": "trente-trois",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -74399,6 +77425,13 @@
      "text": "Tu les as toutes trouvées !",
      "games": [
       "spotTheDifference"
+     ]
+    },
+    {
+     "key": "114f498971912a",
+     "text": "Comment s'écrit main ?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -74540,6 +77573,13 @@
      "text": "neuf mille",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1180a6bf1656ef",
+     "text": "Maison !",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -74709,7 +77749,8 @@
      "key": "11b99c76685dc2",
      "text": "bé",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -74779,7 +77820,15 @@
      "key": "11cebd3724c85d",
      "text": "té",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
+     ]
+    },
+    {
+     "key": "11d144564efee3",
+     "text": "Citron !",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -75005,6 +78054,9 @@
      "key": "123570ddcd8bb8",
      "text": "six",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -75424,6 +78476,13 @@
      ]
     },
     {
+     "key": "12cb01d50f3994",
+     "text": "Ouf, c'est trop ! Enlève un peu.",
+     "games": [
+      "hungryMonster"
+     ]
+    },
+    {
      "key": "12cbae7787b599",
      "text": "Oui ! Le chien est sur une boîte.",
      "games": [
@@ -75528,6 +78587,7 @@
       "animalSounds",
       "clock",
       "colors",
+      "dotToDot",
       "numbers",
       "oddOneOut",
       "positions",
@@ -75816,6 +78876,7 @@
      "key": "134dfceb3d033c",
      "text": "trente-deux",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -75832,6 +78893,13 @@
      "text": "banane",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "13541e870eb85e",
+     "text": "Compte à rebours ! Éclate les nombres du plus grand au plus petit.",
+     "games": [
+      "bubblePop"
      ]
     },
     {
@@ -76013,7 +79081,8 @@
      "key": "13839e241d09e0",
      "text": "cé",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -76066,6 +79135,13 @@
      ]
     },
     {
+     "key": "1394e59b7d3b86",
+     "text": "Lion !",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "139d63e40d03f4",
      "text": "Oui ! Le chat est sur la chaise.",
      "games": [
@@ -76084,6 +79160,13 @@
      "text": "Combien font trois fois trois ?",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "13b1f4e95ebcd1",
+     "text": "Comment s'écrit nez ?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -76160,6 +79243,7 @@
      "key": "13cf94519ad147",
      "text": "cent",
      "games": [
+      "dotToDot",
       "tapTheFly"
      ]
     },
@@ -76168,6 +79252,13 @@
      "text": "Trouve l'ourson près de l'arbre.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "13d3d12e2fc478",
+     "text": "Comment s'écrit robe ?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -76238,6 +79329,13 @@
      "text": "Quel nombre vient après quarante-sept ?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "13f0b6e69d7637",
+     "text": "Jus !",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -76367,6 +79465,13 @@
      ]
     },
     {
+     "key": "141388ed1566b9",
+     "text": "Saute de cinq en cinq.",
+     "games": [
+      "frogJump"
+     ]
+    },
+    {
      "key": "1415fc8618fd69",
      "text": "Quelle lettre vient après enne ?",
      "games": [
@@ -76444,9 +79549,19 @@
      ]
     },
     {
+     "key": "1432dcba26c669",
+     "text": "C'est un chat !",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "1432e7af653fe3",
      "text": "dix",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -76702,6 +79817,7 @@
      "key": "149879c1920f2f",
      "text": "vingt-neuf",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -76745,6 +79861,9 @@
      "key": "14ae8fa7a49fc3",
      "text": "deux",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -76765,10 +79884,18 @@
      ]
     },
     {
+     "key": "14b40bcb3f9b43",
+     "text": "Comment s'écrit maison ?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "14bbf829cdedd9",
      "text": "ka",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -76790,6 +79917,13 @@
      "text": "La réponse était : Le papillon",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "14c55b8379a257",
+     "text": "C'est un champignon !",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -76857,6 +79991,13 @@
      ]
     },
     {
+     "key": "14dc9bde564994",
+     "text": "C'est une couronne !",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "14def0fe3e45a3",
      "text": "Par quelle lettre commence orange ?",
      "games": [
@@ -76868,6 +80009,13 @@
      "text": "Trouve la baleine !",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "14dffa079653ad",
+     "text": "Comment s'écrit roi ?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -76902,7 +80050,8 @@
      "key": "14f69325a2abd2",
      "text": "enne",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -77208,6 +80357,13 @@
      ]
     },
     {
+     "key": "15919281b883aa",
+     "text": "Compte de deux en deux.",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "1593a016cf26f0",
      "text": "Tu as gagné 16 points !",
      "games": [
@@ -77358,7 +80514,8 @@
      "key": "15cb500bf2d7d2",
      "text": "ixe",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -77429,6 +80586,13 @@
      "text": "étoile",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "15e5590f51db4a",
+     "text": "Train !",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -77615,6 +80779,13 @@
      ]
     },
     {
+     "key": "1620c29c4e8f76",
+     "text": "C'est une baleine !",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "162126ff21233e",
      "text": "Par quelle lettre commence école ?",
      "games": [
@@ -77682,6 +80853,7 @@
      "key": "163194ad4ea2d2",
      "text": "quatre-vingts",
      "games": [
+      "dotToDot",
       "tapTheFly"
      ]
     },
@@ -77815,6 +80987,7 @@
      "key": "16586dae67c03b",
      "text": "zéro",
      "games": [
+      "frogJump",
       "numbers",
       "tapTheFly"
      ]
@@ -77841,6 +81014,13 @@
      ]
     },
     {
+     "key": "166249cc45247d",
+     "text": "C'est un diamant !",
+     "games": [
+      "dotToDot"
+     ]
+    },
+    {
      "key": "1663ad3d632b06",
      "text": "Raconte ce que ferait un bonhomme de neige à la plage.",
      "games": [
@@ -77852,6 +81032,13 @@
      "text": "Quelle lettre vient après pé ?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "166728f2eb3b88",
+     "text": "C'est un sapin de Noël !",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -77887,6 +81074,13 @@
      "text": "La réponse était : 1000",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "166fe065acaabf",
+     "text": "Tchou tchou !",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -77949,6 +81143,7 @@
      "key": "1680763e21e9c2",
      "text": "vingt-huit",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -78006,7 +81201,8 @@
      "key": "169740889f7978",
      "text": "double vé",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -78530,6 +81726,13 @@
      ]
     },
     {
+     "key": "174ab8d58d0c79",
+     "text": "Comment s'écrit pain ?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "174c42d545d6e8",
      "text": "De quelle couleur est une banane mûre ?",
      "games": [
@@ -78540,6 +81743,7 @@
      "key": "1752e7c5f09f1a",
      "text": "trente et un",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -79097,6 +82301,9 @@
      "key": "180becf30fa13d",
      "text": "trois",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -79318,6 +82525,7 @@
      "key": "186021849f7114",
      "text": "quarante-trois",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -79326,7 +82534,8 @@
      "key": "18622cbdac36ad",
      "text": "emme",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -79400,6 +82609,20 @@
      ]
     },
     {
+     "key": "18773130044a24",
+     "text": "Pain !",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
+     "key": "18783ae7d290d0",
+     "text": "Chat !",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "187e0335bc936e",
      "text": "Oui ! Trente-trois !",
      "games": [
@@ -79463,6 +82686,13 @@
      ]
     },
     {
+     "key": "1891e3f01c34eb",
+     "text": "Soleil !",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "18958c8e1089b2",
      "text": "Raconte un voyage dans l'espace et ce que tu mettrais dans ton sac.",
      "games": [
@@ -79509,6 +82739,13 @@
      "text": "Emmène l'abeille au bon endroit !",
      "games": [
       "connectPaths"
+     ]
+    },
+    {
+     "key": "18a96eda271ba7",
+     "text": "Orange !",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -79593,6 +82830,13 @@
      "text": "Ranger les jouets ! Bravo !",
      "games": [
       "chores"
+     ]
+    },
+    {
+     "key": "18c7404a81c239",
+     "text": "Comment s'écrit feu ?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -79690,6 +82934,9 @@
      "key": "18f2c1e2a22578",
      "text": "treize",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -79698,6 +82945,7 @@
      "key": "18fd50ff7e54f8",
      "text": "quarante-neuf",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -79762,6 +83010,7 @@
      "key": "1917ca676110c3",
      "text": "quarante et un",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -79932,6 +83181,13 @@
      "text": "Combien font trois fois neuf ?",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "194d9cf4190a5e",
+     "text": "C'est une montagne !",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -80205,7 +83461,8 @@
      "key": "19a3cdf84884bf",
      "text": "dé",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -80220,6 +83477,13 @@
      "text": "Le chat",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "19a8ace9f9bff9",
+     "text": "Bus !",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -80503,6 +83767,13 @@
      ]
     },
     {
+     "key": "1a1509ff19f5ab",
+     "text": "Saute",
+     "games": [
+      "frogJump"
+     ]
+    },
+    {
      "key": "1a15e4fb251dc8",
      "text": "le nuage",
      "games": [
@@ -80633,7 +83904,8 @@
      "key": "1a4cdf7748389b",
      "text": "pé",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -80728,6 +84000,13 @@
      ]
     },
     {
+     "key": "1a6d8d70de8e2d",
+     "text": "Comment s'écrit citron ?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "1a6f03b478a1fc",
      "text": "À toi, fusée jaune !",
      "games": [
@@ -80746,6 +84025,13 @@
      "text": "Et si tu trouvais une lampe qui exauce trois vœux ? Que demanderais-tu ?",
      "games": [
       "storyMaker"
+     ]
+    },
+    {
+     "key": "1a754aa47325e4",
+     "text": "Comment s'écrit bateau ?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -80836,7 +84122,8 @@
      "key": "1a96c837e30123",
      "text": "esse",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -80978,6 +84265,8 @@
      "key": "1abfbd42c1b88b",
      "text": "vingt et un",
      "games": [
+      "dotToDot",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -81158,6 +84447,13 @@
      ]
     },
     {
+     "key": "1b3600b1783922",
+     "text": "Comment s'écrit orange ?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "1b3a76805cc139",
      "text": "La vache fait meuh. Essaie encore !",
      "games": [
@@ -81168,6 +84464,7 @@
      "key": "1b3f9dabeaf524",
      "text": "quarante-quatre",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -81184,6 +84481,9 @@
      "key": "1b4618ceac133e",
      "text": "douze",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -81249,6 +84549,9 @@
      "key": "1b5a7e33e44b39",
      "text": "sept",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -81272,6 +84575,7 @@
      "key": "1b5f541731ff79",
      "text": "trente-quatre",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -81414,7 +84718,8 @@
      "key": "1b9ed23bd141b3",
      "text": "ji",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -81463,6 +84768,9 @@
      "key": "1bab0ebdb54d18",
      "text": "huit",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -81535,7 +84843,8 @@
      "key": "1bc3df3fa1b548",
      "text": "erre",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -81543,6 +84852,13 @@
      "text": "le calmar",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "1bc7eacb35dd32",
+     "text": "Je veux",
+     "games": [
+      "hungryMonster"
      ]
     },
     {
@@ -81578,6 +84894,13 @@
      "text": "Qui fait cocorico ?",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "1bd1e67c9e7855",
+     "text": "Lapin !",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -81634,6 +84957,13 @@
      "text": "la tomate",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "1be8af0694ddb8",
+     "text": "Compte de dix en dix.",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -81711,7 +85041,8 @@
      "key": "1bf6b6bc93539d",
      "text": "u",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -81852,7 +85183,8 @@
      "key": "1c2ba782c97901",
      "text": "a",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -81895,6 +85227,13 @@
      "text": "Quel nombre vient après quarante-huit ?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1c3c81f1ff68f5",
+     "text": "Robe !",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -81959,6 +85298,13 @@
      "games": [
       "alphabet",
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1c54ee8bdc68ce",
+     "text": "Relie les lettres dans l'ordre.",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -82046,6 +85392,13 @@
      ]
     },
     {
+     "key": "1c79455529ec3d",
+     "text": "Comment s'écrit ballon ?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "1c7a30073cb202",
      "text": "Tortue",
      "games": [
@@ -82130,6 +85483,13 @@
      ]
     },
     {
+     "key": "1ca05b5202ee1d",
+     "text": "plus",
+     "games": [
+      "hungryMonster"
+     ]
+    },
+    {
      "key": "1ca0ad98f3332d",
      "text": "soixante-sept",
      "games": [
@@ -82168,6 +85528,9 @@
      "key": "1cb8930e3280ac",
      "text": "cinq",
      "games": [
+      "dotToDot",
+      "frogJump",
+      "hungryMonster",
       "lettersNumbers",
       "numbers",
       "tapTheFly"
@@ -82325,6 +85688,13 @@
      "text": "Quelle lettre vient avant ji ?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1cdf82978ecddc",
+     "text": "Comment s'écrit tomate ?",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -82615,6 +85985,13 @@
      ]
     },
     {
+     "key": "1d58925762ff0a",
+     "text": "Comment s'écrit tigre ?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "1d5acc5b41c243",
      "text": "Oui ! La chaussure, ce n'est pas un animal.",
      "games": [
@@ -82738,6 +86115,13 @@
      "text": "Tu as gagné 12 points !",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1d85ade9ae02e2",
+     "text": "C'est un bateau !",
+     "games": [
+      "dotToDot"
      ]
     },
     {
@@ -82919,7 +86303,8 @@
      "key": "1dc1ec174684ce",
      "text": "i",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -82982,6 +86367,7 @@
      "key": "1de452de4ff333",
      "text": "vingt-trois",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]
@@ -83006,6 +86392,13 @@
      "text": "Trouve la chenille !",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "1deb84f23e1b4d",
+     "text": "Lune !",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -83272,6 +86665,7 @@
      "key": "1e4bed80eb0338",
      "text": "soixante",
      "games": [
+      "dotToDot",
       "tapTheFly"
      ]
     },
@@ -83529,6 +86923,13 @@
      ]
     },
     {
+     "key": "1ec9980877395a",
+     "text": "Mer !",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "1ecaf8e2c32dc4",
      "text": "le réveil",
      "games": [
@@ -83595,7 +86996,8 @@
      "key": "1edf26bc10aa1d",
      "text": "zède",
      "games": [
-      "lettersNumbers"
+      "lettersNumbers",
+      "wordTrain"
      ]
     },
     {
@@ -83809,6 +87211,13 @@
      ]
     },
     {
+     "key": "1f2f24d7858853",
+     "text": "Comment s'écrit loup ?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "1f302d66258752",
      "text": "L'ours en peluche, c'est un jouet. Essaie encore !",
      "games": [
@@ -83898,6 +87307,13 @@
      "text": "Tu as gagné 100 points !",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1f47910c0bfca4",
+     "text": "Vache !",
+     "games": [
+      "wordTrain"
      ]
     },
     {
@@ -83996,6 +87412,13 @@
      "text": "le train",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "1f6d8c6fae72dc",
+     "text": "J'ai encore faim !",
+     "games": [
+      "hungryMonster"
      ]
     },
     {
@@ -84176,6 +87599,13 @@
      ]
     },
     {
+     "key": "1fc115cd096480",
+     "text": "Comment s'écrit lit ?",
+     "games": [
+      "wordTrain"
+     ]
+    },
+    {
      "key": "1fc140cc238c01",
      "text": "Quatre fois trois, douze.",
      "games": [
@@ -84312,6 +87742,7 @@
      "key": "1ff356b066664f",
      "text": "trente-six",
      "games": [
+      "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
      ]

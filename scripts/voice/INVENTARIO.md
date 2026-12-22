@@ -40,6 +40,11 @@ Las frases con muchas combinaciones se graban por trozos y la web las encadena:
 | seekFind | 383 | 383 | 383 | 383 |
 | alphabet | 82 | 105 | 79 | 105 |
 | lettersNumbers | 388 | 383 | 383 | 383 |
+| wordTrain | 100 | 99 | 93 | 97 |
+| hungryMonster | 55 | 55 | 55 | 55 |
+| bubblePop | 1 | 1 | 1 | 1 |
+| dotToDot | 56 | 56 | 56 | 56 |
+| frogJump | 26 | 26 | 26 | 26 |
 | timesTables | 216 | 216 | 216 | 216 |
 | tapTheFly | 229 | 228 | 246 | 236 |
 | clock | 151 | 151 | 151 | 151 |
@@ -47,7 +52,7 @@ Las frases con muchas combinaciones se graban por trozos y la web las encadena:
 | screwJam | 2 | 2 | 2 | 2 |
 | sudoku | 2 | 2 | 2 | 2 |
 | maze | 19 | 19 | 19 | 19 |
-| **Total sin repetir** | **2973** | **2991** | **2989** | **3003** |
+| **Total sin repetir** | **3079** | **3096** | **3089** | **3107** |
 
 Cada idioma se graba con dos voces (femenina y masculina).
 
@@ -2697,6 +2702,269 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - veintiuno
 - ye
 - zeta
+
+</details>
+
+<details><summary>wordTrain (100)</summary>
+
+- ¡Barco!
+- ¡Casa!
+- ¡Cebra!
+- ¡Chu, chu!
+- ¡Coche!
+- ¡Cohete!
+- ¡Conejo!
+- ¡Dado!
+- ¡Flor!
+- ¡Fresa!
+- ¡Gato!
+- ¡Globo!
+- ¡Helado!
+- ¡Huevo!
+- ¡Libro!
+- ¡Llave!
+- ¡Lobo!
+- ¡Luna!
+- ¡Mar!
+- ¡Mono!
+- ¡Ojo!
+- ¡Oso!
+- ¡Pan!
+- ¡Pato!
+- ¡Pelota!
+- ¡Perro!
+- ¡Pez!
+- ¡Pie!
+- ¡Queso!
+- ¡Rana!
+- ¡Rosa!
+- ¡Sol!
+- ¡Tigre!
+- ¡Tomate!
+- ¡Tren!
+- ¡Uva!
+- ¡Vaca!
+- ¿Cómo se escribe barco?
+- ¿Cómo se escribe casa?
+- ¿Cómo se escribe cebra?
+- ¿Cómo se escribe coche?
+- ¿Cómo se escribe cohete?
+- ¿Cómo se escribe conejo?
+- ¿Cómo se escribe dado?
+- ¿Cómo se escribe flor?
+- ¿Cómo se escribe fresa?
+- ¿Cómo se escribe gato?
+- ¿Cómo se escribe globo?
+- ¿Cómo se escribe helado?
+- ¿Cómo se escribe huevo?
+- ¿Cómo se escribe libro?
+- ¿Cómo se escribe llave?
+- ¿Cómo se escribe lobo?
+- ¿Cómo se escribe luna?
+- ¿Cómo se escribe mar?
+- ¿Cómo se escribe mono?
+- ¿Cómo se escribe ojo?
+- ¿Cómo se escribe oso?
+- ¿Cómo se escribe pan?
+- ¿Cómo se escribe pato?
+- ¿Cómo se escribe pelota?
+- ¿Cómo se escribe perro?
+- ¿Cómo se escribe pez?
+- ¿Cómo se escribe pie?
+- ¿Cómo se escribe queso?
+- ¿Cómo se escribe rana?
+- ¿Cómo se escribe rosa?
+- ¿Cómo se escribe sol?
+- ¿Cómo se escribe tigre?
+- ¿Cómo se escribe tomate?
+- ¿Cómo se escribe tren?
+- ¿Cómo se escribe uva?
+- ¿Cómo se escribe vaca?
+- a
+- be
+- ce
+- cu
+- de
+- e
+- efe
+- ele
+- eme
+- ene
+- eñe
+- equis
+- erre
+- ese
+- ge
+- hache
+- i
+- jota
+- ka
+- o
+- pe
+- te
+- u
+- uve
+- uve doble
+- ye
+- zeta
+
+</details>
+
+<details><summary>hungryMonster (55)</summary>
+
+- ¡Quiero
+- ¡Todavía tengo hambre!
+- ¡Uf, es demasiado! Quita un poco.
+- catorce
+- cinco
+- cincuenta
+- cuarenta
+- cuarenta y cinco
+- cuarenta y cuatro
+- cuarenta y dos
+- cuarenta y nueve
+- cuarenta y ocho
+- cuarenta y seis
+- cuarenta y siete
+- cuarenta y tres
+- cuarenta y uno
+- cuatro
+- diecinueve
+- dieciocho
+- dieciséis
+- diecisiete
+- diez
+- doce
+- dos
+- más
+- menos
+- nueve
+- ocho
+- once
+- quince
+- seis
+- siete
+- trece
+- treinta
+- treinta y cinco
+- treinta y cuatro
+- treinta y dos
+- treinta y nueve
+- treinta y ocho
+- treinta y seis
+- treinta y siete
+- treinta y tres
+- treinta y uno
+- tres
+- uno
+- veinte
+- veinticinco
+- veinticuatro
+- veintidós
+- veintinueve
+- veintiocho
+- veintiséis
+- veintisiete
+- veintitrés
+- veintiuno
+
+</details>
+
+<details><summary>bubblePop (1)</summary>
+
+- ¡Cuenta atrás! Explota los números de mayor a menor.
+
+</details>
+
+<details><summary>dotToDot (56)</summary>
+
+- ¡Es un árbol de Navidad!
+- ¡Es un barco!
+- ¡Es un cohete!
+- ¡Es un corazón!
+- ¡Es un diamante!
+- ¡Es un dinosaurio!
+- ¡Es un gato!
+- ¡Es un pez!
+- ¡Es una ballena!
+- ¡Es una casa!
+- ¡Es una corona!
+- ¡Es una estrella!
+- ¡Es una manzana!
+- ¡Es una mariposa!
+- ¡Es una montaña!
+- ¡Es una seta!
+- ¡Muy bien!
+- catorce
+- cien
+- cinco
+- cincuenta
+- cincuenta y cinco
+- cuarenta
+- cuarenta y cinco
+- cuatro
+- Cuenta de cinco en cinco.
+- Cuenta de diez en diez.
+- Cuenta de dos en dos.
+- Cuenta hacia atrás.
+- diecinueve
+- dieciocho
+- dieciséis
+- diecisiete
+- diez
+- doce
+- dos
+- noventa
+- nueve
+- ochenta
+- ocho
+- once
+- quince
+- seis
+- sesenta
+- setenta
+- siete
+- trece
+- treinta
+- treinta y cinco
+- tres
+- Une las letras en orden.
+- Une los números en orden.
+- uno
+- veinte
+- veinticinco
+- veintiuno
+
+</details>
+
+<details><summary>frogJump (26)</summary>
+
+- catorce
+- cero
+- cinco
+- cuatro
+- diecinueve
+- dieciocho
+- dieciséis
+- diecisiete
+- diez
+- doce
+- dos
+- hacia atrás.
+- hacia delante.
+- nueve
+- ocho
+- once
+- quince
+- Salta
+- Salta de cinco en cinco.
+- Salta de dos en dos.
+- seis
+- siete
+- trece
+- tres
+- uno
+- veinte
 
 </details>
 
@@ -6021,6 +6289,268 @@ Cada idioma se graba con dos voces (femenina y masculina).
 
 </details>
 
+<details><summary>wordTrain (99)</summary>
+
+- aitch
+- Apple!
+- ar
+- ay
+- Banana!
+- Bear!
+- bee
+- Bee!
+- Boat!
+- Book!
+- Bus!
+- Cake!
+- Cat!
+- Cheese!
+- Choo choo!
+- Cow!
+- cue
+- dee
+- Dog!
+- double you
+- Duck!
+- ee
+- ef
+- Egg!
+- el
+- em
+- en
+- ess
+- ex
+- eye
+- Fish!
+- Flower!
+- Frog!
+- gee
+- Hat!
+- Horse!
+- House!
+- How do you spell apple?
+- How do you spell banana?
+- How do you spell bear?
+- How do you spell bee?
+- How do you spell boat?
+- How do you spell book?
+- How do you spell bus?
+- How do you spell cake?
+- How do you spell cat?
+- How do you spell cheese?
+- How do you spell cow?
+- How do you spell dog?
+- How do you spell duck?
+- How do you spell egg?
+- How do you spell fish?
+- How do you spell flower?
+- How do you spell frog?
+- How do you spell hat?
+- How do you spell horse?
+- How do you spell house?
+- How do you spell key?
+- How do you spell lion?
+- How do you spell monkey?
+- How do you spell moon?
+- How do you spell mouse?
+- How do you spell pig?
+- How do you spell rabbit?
+- How do you spell robot?
+- How do you spell rocket?
+- How do you spell snake?
+- How do you spell star?
+- How do you spell sun?
+- How do you spell tiger?
+- How do you spell train?
+- How do you spell tree?
+- How do you spell zebra?
+- jay
+- kay
+- Key!
+- Lion!
+- Monkey!
+- Moon!
+- Mouse!
+- oh
+- pee
+- Pig!
+- Rabbit!
+- Robot!
+- Rocket!
+- see
+- Snake!
+- Star!
+- Sun!
+- tee
+- Tiger!
+- Train!
+- Tree!
+- vee
+- why
+- you
+- Zebra!
+- zee
+
+</details>
+
+<details><summary>hungryMonster (55)</summary>
+
+- eight
+- eighteen
+- eleven
+- fifteen
+- fifty
+- five
+- forty
+- forty-eight
+- forty-five
+- forty-four
+- forty-nine
+- forty-one
+- forty-seven
+- forty-six
+- forty-three
+- forty-two
+- four
+- fourteen
+- I want
+- I'm still hungry!
+- minus
+- nine
+- nineteen
+- one
+- Phew, that's too much! Take some away.
+- plus
+- seven
+- seventeen
+- six
+- sixteen
+- ten
+- thirteen
+- thirty
+- thirty-eight
+- thirty-five
+- thirty-four
+- thirty-nine
+- thirty-one
+- thirty-seven
+- thirty-six
+- thirty-three
+- thirty-two
+- three
+- twelve
+- twenty
+- twenty-eight
+- twenty-five
+- twenty-four
+- twenty-nine
+- twenty-one
+- twenty-seven
+- twenty-six
+- twenty-three
+- twenty-two
+- two
+
+</details>
+
+<details><summary>bubblePop (1)</summary>
+
+- Countdown! Pop the numbers from biggest to smallest.
+
+</details>
+
+<details><summary>dotToDot (56)</summary>
+
+- Count backwards.
+- Count in fives.
+- Count in tens.
+- Count in twos.
+- eight
+- eighteen
+- eighty
+- eleven
+- fifteen
+- fifty
+- fifty-five
+- five
+- forty
+- forty-five
+- four
+- fourteen
+- It's a boat!
+- It's a butterfly!
+- It's a cat!
+- It's a Christmas tree!
+- It's a crown!
+- It's a diamond!
+- It's a dinosaur!
+- It's a fish!
+- It's a heart!
+- It's a house!
+- It's a mountain!
+- It's a mushroom!
+- It's a rocket!
+- It's a star!
+- It's a whale!
+- It's an apple!
+- Join the letters in order.
+- Join the numbers in order.
+- nine
+- nineteen
+- ninety
+- one
+- one hundred
+- seven
+- seventeen
+- seventy
+- six
+- sixteen
+- sixty
+- ten
+- thirteen
+- thirty
+- thirty-five
+- three
+- twelve
+- twenty
+- twenty-five
+- twenty-one
+- two
+- Well done!
+
+</details>
+
+<details><summary>frogJump (26)</summary>
+
+- back.
+- eight
+- eighteen
+- eleven
+- fifteen
+- five
+- forward.
+- four
+- fourteen
+- Jump
+- Jump in fives.
+- Jump in twos.
+- nine
+- nineteen
+- one
+- seven
+- seventeen
+- six
+- sixteen
+- ten
+- thirteen
+- three
+- twelve
+- twenty
+- two
+- zero
+
+</details>
+
 <details><summary>timesTables (216)</summary>
 
 - A medal for the eight times table!
@@ -9314,6 +9844,262 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - vinte e um
 - xis
 - zê
+
+</details>
+
+<details><summary>wordTrain (93)</summary>
+
+- á
+- agá
+- Banana!
+- Barco!
+- bê
+- Boi!
+- Bola!
+- Bolo!
+- capa
+- Carro!
+- Casa!
+- cê
+- Chave!
+- Coelho!
+- Como se escreve banana?
+- Como se escreve barco?
+- Como se escreve boi?
+- Como se escreve bola?
+- Como se escreve bolo?
+- Como se escreve carro?
+- Como se escreve casa?
+- Como se escreve chave?
+- Como se escreve coelho?
+- Como se escreve dado?
+- Como se escreve flor?
+- Como se escreve gato?
+- Como se escreve gelado?
+- Como se escreve livro?
+- Como se escreve lobo?
+- Como se escreve lua?
+- Como se escreve macaco?
+- Como se escreve mar?
+- Como se escreve mel?
+- Como se escreve ovo?
+- Como se escreve pato?
+- Como se escreve peixe?
+- Como se escreve porco?
+- Como se escreve queijo?
+- Como se escreve rato?
+- Como se escreve sapo?
+- Como se escreve sol?
+- Como se escreve tigre?
+- Como se escreve tomate?
+- Como se escreve urso?
+- Como se escreve uva?
+- Como se escreve vaca?
+- Como se escreve zebra?
+- dâblio
+- Dado!
+- dê
+- é
+- efe
+- ele
+- eme
+- ene
+- erre
+- esse
+- Flor!
+- Gato!
+- Gelado!
+- guê
+- i
+- ípsilon
+- jota
+- Livro!
+- Lobo!
+- Lua!
+- Macaco!
+- Mar!
+- Mel!
+- ó
+- Ovo!
+- Pato!
+- pê
+- Peixe!
+- Porco!
+- Pouca-terra!
+- quê
+- Queijo!
+- Rato!
+- Sapo!
+- Sol!
+- tê
+- Tigre!
+- Tomate!
+- u
+- Urso!
+- Uva!
+- Vaca!
+- vê
+- xis
+- zê
+- Zebra!
+
+</details>
+
+<details><summary>hungryMonster (55)</summary>
+
+- Ainda tenho fome!
+- catorze
+- cinco
+- cinquenta
+- dez
+- dezanove
+- dezasseis
+- dezassete
+- dezoito
+- dois
+- doze
+- mais
+- menos
+- nove
+- oito
+- onze
+- quarenta
+- quarenta e cinco
+- quarenta e dois
+- quarenta e nove
+- quarenta e oito
+- quarenta e quatro
+- quarenta e seis
+- quarenta e sete
+- quarenta e três
+- quarenta e um
+- quatro
+- Quero
+- quinze
+- seis
+- sete
+- três
+- treze
+- trinta
+- trinta e cinco
+- trinta e dois
+- trinta e nove
+- trinta e oito
+- trinta e quatro
+- trinta e seis
+- trinta e sete
+- trinta e três
+- trinta e um
+- Ufa, é demasiado! Tira um pouco.
+- um
+- vinte
+- vinte e cinco
+- vinte e dois
+- vinte e nove
+- vinte e oito
+- vinte e quatro
+- vinte e seis
+- vinte e sete
+- vinte e três
+- vinte e um
+
+</details>
+
+<details><summary>bubblePop (1)</summary>
+
+- Contagem decrescente! Rebenta os números do maior ao mais pequeno.
+
+</details>
+
+<details><summary>dotToDot (56)</summary>
+
+- catorze
+- cem
+- cinco
+- cinquenta
+- cinquenta e cinco
+- Conta de cinco em cinco.
+- Conta de dez em dez.
+- Conta de dois em dois.
+- Conta para trás.
+- dez
+- dezanove
+- dezasseis
+- dezassete
+- dezoito
+- dois
+- doze
+- É um barco!
+- É um cogumelo!
+- É um coração!
+- É um diamante!
+- É um dinossauro!
+- É um foguetão!
+- É um gato!
+- É um peixe!
+- É uma árvore de Natal!
+- É uma baleia!
+- É uma borboleta!
+- É uma casa!
+- É uma coroa!
+- É uma estrela!
+- É uma maçã!
+- É uma montanha!
+- Muito bem!
+- nove
+- noventa
+- oitenta
+- oito
+- onze
+- quarenta
+- quarenta e cinco
+- quatro
+- quinze
+- seis
+- sessenta
+- sete
+- setenta
+- três
+- treze
+- trinta
+- trinta e cinco
+- um
+- Une as letras por ordem.
+- Une os números por ordem.
+- vinte
+- vinte e cinco
+- vinte e um
+
+</details>
+
+<details><summary>frogJump (26)</summary>
+
+- catorze
+- cinco
+- dez
+- dezanove
+- dezasseis
+- dezassete
+- dezoito
+- dois
+- doze
+- nove
+- oito
+- onze
+- para a frente.
+- para trás.
+- quatro
+- quinze
+- Salta
+- Salta de cinco em cinco.
+- Salta de dois em dois.
+- seis
+- sete
+- três
+- treze
+- um
+- vinte
+- zero
 
 </details>
 
@@ -12654,6 +13440,266 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - vingt-six
 - vingt-trois
 - zède
+
+</details>
+
+<details><summary>wordTrain (97)</summary>
+
+- a
+- ache
+- Avion !
+- Ballon !
+- Banane !
+- Bateau !
+- bé
+- Bus !
+- cé
+- Chat !
+- Chien !
+- Citron !
+- Comment s'écrit avion ?
+- Comment s'écrit ballon ?
+- Comment s'écrit banane ?
+- Comment s'écrit bateau ?
+- Comment s'écrit bus ?
+- Comment s'écrit chat ?
+- Comment s'écrit chien ?
+- Comment s'écrit citron ?
+- Comment s'écrit feu ?
+- Comment s'écrit fleur ?
+- Comment s'écrit jus ?
+- Comment s'écrit lapin ?
+- Comment s'écrit lion ?
+- Comment s'écrit lit ?
+- Comment s'écrit livre ?
+- Comment s'écrit loup ?
+- Comment s'écrit lune ?
+- Comment s'écrit main ?
+- Comment s'écrit maison ?
+- Comment s'écrit mer ?
+- Comment s'écrit nez ?
+- Comment s'écrit orange ?
+- Comment s'écrit ours ?
+- Comment s'écrit pain ?
+- Comment s'écrit pomme ?
+- Comment s'écrit robe ?
+- Comment s'écrit robot ?
+- Comment s'écrit roi ?
+- Comment s'écrit rose ?
+- Comment s'écrit sel ?
+- Comment s'écrit soleil ?
+- Comment s'écrit tigre ?
+- Comment s'écrit tomate ?
+- Comment s'écrit train ?
+- Comment s'écrit vache ?
+- dé
+- double vé
+- e
+- effe
+- elle
+- emme
+- enne
+- erre
+- esse
+- Feu !
+- Fleur !
+- gé
+- i
+- i grec
+- ixe
+- ji
+- Jus !
+- ka
+- ku
+- Lapin !
+- Lion !
+- Lit !
+- Livre !
+- Loup !
+- Lune !
+- Main !
+- Maison !
+- Mer !
+- Nez !
+- o
+- Orange !
+- Ours !
+- Pain !
+- pé
+- Pomme !
+- Robe !
+- Robot !
+- Roi !
+- Rose !
+- Sel !
+- Soleil !
+- Tchou tchou !
+- té
+- Tigre !
+- Tomate !
+- Train !
+- u
+- Vache !
+- vé
+- zède
+
+</details>
+
+<details><summary>hungryMonster (55)</summary>
+
+- cinq
+- cinquante
+- deux
+- dix
+- dix-huit
+- dix-neuf
+- dix-sept
+- douze
+- huit
+- J'ai encore faim !
+- Je veux
+- moins
+- neuf
+- onze
+- Ouf, c'est trop ! Enlève un peu.
+- plus
+- quarante
+- quarante et un
+- quarante-cinq
+- quarante-deux
+- quarante-huit
+- quarante-neuf
+- quarante-quatre
+- quarante-sept
+- quarante-six
+- quarante-trois
+- quatorze
+- quatre
+- quinze
+- seize
+- sept
+- six
+- treize
+- trente
+- trente et un
+- trente-cinq
+- trente-deux
+- trente-huit
+- trente-neuf
+- trente-quatre
+- trente-sept
+- trente-six
+- trente-trois
+- trois
+- un
+- vingt
+- vingt et un
+- vingt-cinq
+- vingt-deux
+- vingt-huit
+- vingt-neuf
+- vingt-quatre
+- vingt-sept
+- vingt-six
+- vingt-trois
+
+</details>
+
+<details><summary>bubblePop (1)</summary>
+
+- Compte à rebours ! Éclate les nombres du plus grand au plus petit.
+
+</details>
+
+<details><summary>dotToDot (56)</summary>
+
+- Bravo !
+- C'est un bateau !
+- C'est un champignon !
+- C'est un chat !
+- C'est un cœur !
+- C'est un diamant !
+- C'est un dinosaure !
+- C'est un papillon !
+- C'est un poisson !
+- C'est un sapin de Noël !
+- C'est une baleine !
+- C'est une couronne !
+- C'est une étoile !
+- C'est une fusée !
+- C'est une maison !
+- C'est une montagne !
+- C'est une pomme !
+- cent
+- cinq
+- cinquante
+- cinquante-cinq
+- Compte à l'envers.
+- Compte de cinq en cinq.
+- Compte de deux en deux.
+- Compte de dix en dix.
+- deux
+- dix
+- dix-huit
+- dix-neuf
+- dix-sept
+- douze
+- huit
+- neuf
+- onze
+- quarante
+- quarante-cinq
+- quatorze
+- quatre
+- quatre-vingt-dix
+- quatre-vingts
+- quinze
+- Relie les lettres dans l'ordre.
+- Relie les nombres dans l'ordre.
+- seize
+- sept
+- six
+- soixante
+- soixante-dix
+- treize
+- trente
+- trente-cinq
+- trois
+- un
+- vingt
+- vingt et un
+- vingt-cinq
+
+</details>
+
+<details><summary>frogJump (26)</summary>
+
+- cinq
+- deux
+- dix
+- dix-huit
+- dix-neuf
+- dix-sept
+- douze
+- en arrière.
+- en avant.
+- huit
+- neuf
+- onze
+- quatorze
+- quatre
+- quinze
+- Saute
+- Saute de cinq en cinq.
+- Saute de deux en deux.
+- seize
+- sept
+- six
+- treize
+- trois
+- un
+- vingt
+- zéro
 
 </details>
 

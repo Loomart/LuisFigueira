@@ -127,6 +127,26 @@ export const GAME_SETTINGS = {
     maxNumber: { default: 50, min: 20, max: 50, step: 5 }, // números del 1 a este
     orderCount: { default: 5, min: 3, max: 7, step: 1 }, // fichas que hay que ordenar
   },
+  wordTrain: {
+    rounds: { default: 4, min: 1, max: 10, step: 1 }, // palabras por nivel
+    extraTiles: { default: 3, min: 1, max: 5, step: 1 }, // letras que sobran en el nivel «extra»
+  },
+  hungryMonster: {
+    rounds: { default: 5, min: 1, max: 15, step: 1 },
+    showCount: { default: 1, min: 0, max: 1, step: 1, toggle: true }, // número de lo que lleva comido
+  },
+  bubblePop: {
+    rounds: { default: 4, min: 1, max: 10, step: 1 }, // los niveles de orden son siempre dos filas
+    pops: { default: 3, min: 1, max: 6, step: 1 }, // burbujas iguales que hay que explotar por ronda
+    speed: { default: 100, min: 40, max: 200, step: 10, unit: '%' },
+  },
+  dotToDot: {
+    hints: HINTS, // tras 2 fallos, el punto siguiente late (el primero late siempre)
+  },
+  frogJump: {
+    rounds: { default: 5, min: 1, max: 15, step: 1 },
+    hints: HINTS, // tras 2 fallos, la hoja buena se ilumina
+  },
   timesTables: {
     rounds: { default: 10, min: 3, max: 30, step: 1 }, // preguntas por partida
     options: { default: 4, min: 2, max: 6, step: 1 }, // respuestas para elegir
