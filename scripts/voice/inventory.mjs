@@ -32,6 +32,7 @@ import { QUESTIONS as QUIZ_QUESTIONS } from '../../src/games/quizRocket/question
 import { COLORS as QUIZ_COLORS, LADDER as QUIZ_LADDER } from '../../src/games/quizRocket/engine.js';
 import { PAGES as SEEK_FIND_PAGES } from '../../src/games/seekFind/engine.js';
 import { THINGS as SEEK_FIND_THINGS } from '../../src/games/seekFind/things.js';
+import { DRAWINGS as DOT_DRAWINGS, labelOf as dotLabel } from '../../src/games/dotToDot/drawings.js';
 import { CHALLENGES as STORY_CHALLENGES, DICE as STORY_DICE, WHAT_IFS as STORY_WHAT_IFS } from '../../src/games/storyMaker/data.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
@@ -307,6 +308,34 @@ const GAMES = {
       if (n < max) say(t('games.lettersNumbers.afterNumber', { number }));
       say(number); // ordenar
     });
+  },
+  // Los cinco usan también frases de «Letras y números» y del abecedario (preguntas, aciertos, letras y números).
+  wordTrain: (t, say) => {
+    (t('games.wordTrain.words', { returnObjects: true }) || []).forEach(({ word }) => {
+      say(t('games.wordTrain.prompt', { word }));
+      say.sentences(t('games.wordTrain.done', { word, Word: capitalize(word) }));
+    });
+    (t('games.alphabet.letters', { returnObjects: true }) || []).forEach((l) => say(l.name));
+  },
+  hungryMonster: (t, say, lang) => {
+    ['tooMuch', 'stillHungry'].forEach((k) => say(t(`games.hungryMonster.${k}`)));
+    // «¡Quiero siete!» y «¡Quiero tres más dos!», por trozos: los números ya se graban sueltos.
+    say.parts(voiceLine({ t, lang }, 'games.hungryMonster.ask', { n: 1 }, { numbers: ['n'] }));
+    ['askPlus', 'askMinus'].forEach((k) => say.parts(voiceLine({ t, lang }, `games.hungryMonster.${k}`, { a: 2, b: 1 }, { numbers: ['a', 'b'] })));
+    range(1, 50).forEach((n) => say(numberWord(n, lang))); // va contando lo que come
+  },
+  bubblePop: (t, say) => { say(t('games.bubblePop.down')); },
+  dotToDot: (t, say, lang) => {
+    keysOf(t, 'games.dotToDot.prompts').forEach((k) => say(t(`games.dotToDot.prompts.${k}`)));
+    DOT_DRAWINGS.forEach((d) => {
+      say.sentences(t('games.dotToDot.reveal', { thing: t(`games.dotToDot.things.${d.id}`) }));
+      if (d.kind !== 'letters') d.points.forEach((_, i) => say(numberWord(dotLabel(d, i), lang)));
+    });
+  },
+  frogJump: (t, say, lang) => {
+    ['skip2', 'skip5'].forEach((k) => say(t(`games.frogJump.${k}`)));
+    ['forward', 'back'].forEach((k) => say.parts(voiceLine({ t, lang }, `games.frogJump.${k}`, { n: 2 }, { numbers: ['n'] })));
+    range(0, 20).forEach((n) => say(numberWord(n, lang)));
   },
   timesTables: (t, say, lang) => {
     const w = (n) => numberWord(n, lang);

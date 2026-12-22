@@ -524,6 +524,26 @@
       "slotCosmic": {
         "title": "Cosmic Voyage",
         "description": "243 ways to win, wild stars and free spins at ×3."
+      },
+      "wordTrain": {
+        "title": "Word train",
+        "description": "Load one letter into each wagon and off it goes. Choo choo!"
+      },
+      "hungryMonster": {
+        "title": "Hungry monster",
+        "description": "It is hungry and it can count: feed it exactly what it asks for."
+      },
+      "bubblePop": {
+        "title": "Sea bubbles",
+        "description": "Pop the bubbles with the letter or number the fish asks for."
+      },
+      "dotToDot": {
+        "title": "Dot to dot",
+        "description": "Follow the numbers and letters to reveal a surprise picture."
+      },
+      "frogJump": {
+        "title": "Jumping frog",
+        "description": "Leap from lily pad to lily pad along the numbers and catch flies."
       }
     },
     "ticTacToe": {
@@ -3869,6 +3889,290 @@
       "reloadText": "The site was updated while it was open. Reload the page to get the new version.",
       "retry": "Try again",
       "reload": "Reload the page"
+    },
+    "wordTrain": {
+      "intro": "The passenger is waiting. Put the letters of its name in the wagons!",
+      "ask": "How do you spell it?",
+      "prompt": "How do you spell {{word}}?",
+      "done": "Choo choo! {{Word}}!",
+      "names": {
+        "copy": "Ghost letters",
+        "missing": "The empty wagon",
+        "short": "Short words",
+        "long": "Long words",
+        "extra": "Extra letters",
+        "lower": "Small letters"
+      },
+      "hints": {
+        "copy": "Put each letter on its shadow",
+        "missing": "Just one letter is missing",
+        "short": "3 or 4 letters, no help",
+        "long": "5 or 6 letters",
+        "extra": "Careful, some don't belong!",
+        "lower": "In lower case"
+      },
+      "words": [
+        {
+          "word": "sun",
+          "emoji": "☀️"
+        },
+        {
+          "word": "cat",
+          "emoji": "🐱"
+        },
+        {
+          "word": "dog",
+          "emoji": "🐶"
+        },
+        {
+          "word": "pig",
+          "emoji": "🐷"
+        },
+        {
+          "word": "bee",
+          "emoji": "🐝"
+        },
+        {
+          "word": "egg",
+          "emoji": "🥚"
+        },
+        {
+          "word": "bus",
+          "emoji": "🚌"
+        },
+        {
+          "word": "cow",
+          "emoji": "🐮"
+        },
+        {
+          "word": "key",
+          "emoji": "🔑"
+        },
+        {
+          "word": "hat",
+          "emoji": "🎩"
+        },
+        {
+          "word": "fish",
+          "emoji": "🐟"
+        },
+        {
+          "word": "frog",
+          "emoji": "🐸"
+        },
+        {
+          "word": "moon",
+          "emoji": "🌙"
+        },
+        {
+          "word": "star",
+          "emoji": "⭐"
+        },
+        {
+          "word": "cake",
+          "emoji": "🎂"
+        },
+        {
+          "word": "bear",
+          "emoji": "🐻"
+        },
+        {
+          "word": "duck",
+          "emoji": "🦆"
+        },
+        {
+          "word": "lion",
+          "emoji": "🦁"
+        },
+        {
+          "word": "tree",
+          "emoji": "🌳"
+        },
+        {
+          "word": "book",
+          "emoji": "📖"
+        },
+        {
+          "word": "boat",
+          "emoji": "⛵"
+        },
+        {
+          "word": "apple",
+          "emoji": "🍎"
+        },
+        {
+          "word": "house",
+          "emoji": "🏠"
+        },
+        {
+          "word": "train",
+          "emoji": "🚆"
+        },
+        {
+          "word": "mouse",
+          "emoji": "🐭"
+        },
+        {
+          "word": "tiger",
+          "emoji": "🐯"
+        },
+        {
+          "word": "zebra",
+          "emoji": "🦓"
+        },
+        {
+          "word": "snake",
+          "emoji": "🐍"
+        },
+        {
+          "word": "robot",
+          "emoji": "🤖"
+        },
+        {
+          "word": "horse",
+          "emoji": "🐴"
+        },
+        {
+          "word": "rocket",
+          "emoji": "🚀"
+        },
+        {
+          "word": "banana",
+          "emoji": "🍌"
+        },
+        {
+          "word": "cheese",
+          "emoji": "🧀"
+        },
+        {
+          "word": "rabbit",
+          "emoji": "🐰"
+        },
+        {
+          "word": "monkey",
+          "emoji": "🐵"
+        },
+        {
+          "word": "flower",
+          "emoji": "🌸"
+        }
+      ]
+    },
+    "hungryMonster": {
+      "intro": "Feed the monster: not one too many, not one too few.",
+      "want": "I want",
+      "ask": "I want {{n}}!",
+      "askPlus": "I want {{a}} plus {{b}}!",
+      "askMinus": "I want {{a}} minus {{b}}!",
+      "ready": "Done!",
+      "yum": "Yum, yum! Delicious!",
+      "tooMuch": "Phew, that's too much! Take some away.",
+      "stillHungry": "I'm still hungry!",
+      "belly": "Belly: {{n}}. Tap to take one out",
+      "takeOut": "Take out the last one",
+      "giveOne": "Give one",
+      "givePack": "Give a box of ten",
+      "names": {
+        "five": "Up to 5",
+        "ten": "Up to 10",
+        "plus": "Adding",
+        "minus": "Taking away",
+        "big": "Boxes of ten"
+      },
+      "hints": {
+        "five": "Count and feed",
+        "ten": "A hungrier monster",
+        "plus": "Put both numbers together",
+        "minus": "Take away and feed what is left",
+        "big": "From 11 to 30, with boxes and singles"
+      }
+    },
+    "bubblePop": {
+      "intro": "The puffer fish is looking for bubbles. Pop the ones it asks for!",
+      "find": "Find",
+      "left": "{{n}} to go",
+      "down": "Countdown! Pop the numbers from biggest to smallest.",
+      "names": {
+        "letters": "Letters",
+        "numbers": "Numbers",
+        "lower": "Mums and babies",
+        "alike": "Look-alikes",
+        "listen": "Fish ears",
+        "abc": "The alphabet",
+        "up": "Counting up",
+        "down": "Countdown",
+        "big": "Big numbers"
+      },
+      "hints": {
+        "letters": "Find the letter you see",
+        "numbers": "From 1 to 10",
+        "lower": "Find the small letter for each capital",
+        "alike": "b, d, p, q… tricky!",
+        "listen": "You can't see it: listen!",
+        "abc": "Letters in order",
+        "up": "1, 2, 3…",
+        "down": "10, 9, 8… lift-off!",
+        "big": "From 1 to 50"
+      }
+    },
+    "dotToDot": {
+      "intro": "Join the dots in order, by tapping or dragging your finger. What will it be?",
+      "album": "Album",
+      "albumProgress": "Pictures in your album: {{done}} of {{total}}",
+      "next": "Another picture",
+      "reveal": "Well done! It's {{thing}}!",
+      "prompts": {
+        "numbers": "Join the numbers in order.",
+        "letters": "Join the letters in order.",
+        "twos": "Count in twos.",
+        "fives": "Count in fives.",
+        "tens": "Count in tens.",
+        "back": "Count backwards."
+      },
+      "things": {
+        "house": "a house",
+        "crown": "a crown",
+        "boat": "a boat",
+        "star": "a star",
+        "fish": "a fish",
+        "mushroom": "a mushroom",
+        "heart": "a heart",
+        "cat": "a cat",
+        "gem": "a diamond",
+        "tree": "a Christmas tree",
+        "rocket": "a rocket",
+        "apple": "an apple",
+        "whale": "a whale",
+        "mountain": "a mountain",
+        "butterfly": "a butterfly",
+        "dino": "a dinosaur"
+      }
+    },
+    "frogJump": {
+      "intro": "Help the frog reach its lily pad. There is a fly waiting!",
+      "forward": "Jump {{n}} forward.",
+      "back": "Jump {{n}} back.",
+      "skip2": "Jump in twos.",
+      "skip5": "Jump in fives.",
+      "names": {
+        "find": "Find the pad",
+        "hidden": "Blank pads",
+        "forward": "Forward",
+        "back": "Backward",
+        "skip": "Big leaps",
+        "far": "The big pond"
+      },
+      "hints": {
+        "find": "Jump to the number you hear",
+        "hidden": "Where would that number be?",
+        "forward": "Going forward is adding",
+        "back": "Going back is taking away",
+        "skip": "In twos and in fives",
+        "far": "Up to 20, forward and back"
+      }
+    },
+    "learnKit": {
+      "sounds": "Sound effects"
     }
   },
   "projects": {
@@ -4146,6 +4450,26 @@
         },
         "farm": {
           "speed": "Speed: plants and animals go this many times faster"
+        },
+        "wordTrain": {
+          "rounds": "Words per level",
+          "extraTiles": "Extra letters (\"Extra letters\" level)"
+        },
+        "hungryMonster": {
+          "rounds": "Orders per level",
+          "showCount": "Show how many it has eaten"
+        },
+        "bubblePop": {
+          "rounds": "Rounds per level (2 in the ordering levels)",
+          "pops": "Bubbles to pop per round",
+          "speed": "Bubble speed"
+        },
+        "dotToDot": {
+          "hints": "Hints: after 2 mistakes, the next dot pulses"
+        },
+        "frogJump": {
+          "rounds": "Jumps per level (2 in \"Big leaps\")",
+          "hints": "Hints: after 2 mistakes, the right pad lights up"
         }
       },
       "pick": "Pick a game",

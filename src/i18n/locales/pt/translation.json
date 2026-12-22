@@ -524,6 +524,26 @@
       "slotCosmic": {
         "title": "Viagem cósmica",
         "description": "243 maneiras de ganhar, estrelas joker e jogadas grátis ×3."
+      },
+      "wordTrain": {
+        "title": "O comboio das palavras",
+        "description": "Põe uma letra em cada vagão e o comboio parte a apitar."
+      },
+      "hungryMonster": {
+        "title": "O monstro comilão",
+        "description": "Tem fome e sabe contar: dá-lhe exatamente o que pede."
+      },
+      "bubblePop": {
+        "title": "Bolhas do mar",
+        "description": "Rebenta as bolhas com a letra ou o número que o peixe pede."
+      },
+      "dotToDot": {
+        "title": "Une os pontos",
+        "description": "Segue os números e as letras e aparece um desenho surpresa."
+      },
+      "frogJump": {
+        "title": "A rã saltadora",
+        "description": "Salta de folha em folha pelos números e apanha moscas."
       }
     },
     "ticTacToe": {
@@ -3886,6 +3906,278 @@
       "reloadText": "O site foi atualizado enquanto estava aberto. Recarrega a página para ir buscar a versão nova.",
       "retry": "Tentar outra vez",
       "reload": "Recarregar a página"
+    },
+    "wordTrain": {
+      "intro": "O passageiro está à espera. Põe as letras do nome dele nos vagões!",
+      "ask": "Como se escreve?",
+      "prompt": "Como se escreve {{word}}?",
+      "done": "Pouca-terra! {{Word}}!",
+      "names": {
+        "copy": "Letras fantasma",
+        "missing": "O vagão vazio",
+        "short": "Palavras curtas",
+        "long": "Palavras longas",
+        "extra": "Letras a mais",
+        "lower": "Em minúsculas"
+      },
+      "hints": {
+        "copy": "Põe cada letra na sua sombra",
+        "missing": "Falta só uma letra",
+        "short": "De 3 ou 4 letras, sem ajuda",
+        "long": "De 5 ou 6 letras",
+        "extra": "Cuidado, nem todas servem!",
+        "lower": "Com as letras pequenas"
+      },
+      "words": [
+        {
+          "word": "sol",
+          "emoji": "☀️"
+        },
+        {
+          "word": "mar",
+          "emoji": "🌊"
+        },
+        {
+          "word": "ovo",
+          "emoji": "🥚"
+        },
+        {
+          "word": "uva",
+          "emoji": "🍇"
+        },
+        {
+          "word": "lua",
+          "emoji": "🌙"
+        },
+        {
+          "word": "mel",
+          "emoji": "🍯"
+        },
+        {
+          "word": "boi",
+          "emoji": "🐂"
+        },
+        {
+          "word": "gato",
+          "emoji": "🐱"
+        },
+        {
+          "word": "pato",
+          "emoji": "🦆"
+        },
+        {
+          "word": "casa",
+          "emoji": "🏠"
+        },
+        {
+          "word": "vaca",
+          "emoji": "🐮"
+        },
+        {
+          "word": "dado",
+          "emoji": "🎲"
+        },
+        {
+          "word": "lobo",
+          "emoji": "🐺"
+        },
+        {
+          "word": "sapo",
+          "emoji": "🐸"
+        },
+        {
+          "word": "bola",
+          "emoji": "⚽"
+        },
+        {
+          "word": "bolo",
+          "emoji": "🎂"
+        },
+        {
+          "word": "flor",
+          "emoji": "🌸"
+        },
+        {
+          "word": "urso",
+          "emoji": "🐻"
+        },
+        {
+          "word": "rato",
+          "emoji": "🐭"
+        },
+        {
+          "word": "peixe",
+          "emoji": "🐟"
+        },
+        {
+          "word": "livro",
+          "emoji": "📖"
+        },
+        {
+          "word": "porco",
+          "emoji": "🐷"
+        },
+        {
+          "word": "barco",
+          "emoji": "⛵"
+        },
+        {
+          "word": "carro",
+          "emoji": "🚗"
+        },
+        {
+          "word": "tigre",
+          "emoji": "🐯"
+        },
+        {
+          "word": "zebra",
+          "emoji": "🦓"
+        },
+        {
+          "word": "chave",
+          "emoji": "🔑"
+        },
+        {
+          "word": "tomate",
+          "emoji": "🍅"
+        },
+        {
+          "word": "banana",
+          "emoji": "🍌"
+        },
+        {
+          "word": "coelho",
+          "emoji": "🐰"
+        },
+        {
+          "word": "queijo",
+          "emoji": "🧀"
+        },
+        {
+          "word": "macaco",
+          "emoji": "🐵"
+        },
+        {
+          "word": "gelado",
+          "emoji": "🍦"
+        }
+      ]
+    },
+    "hungryMonster": {
+      "intro": "Dá de comer ao monstro: nem uma a mais, nem uma a menos.",
+      "want": "Quero",
+      "ask": "Quero {{n}}!",
+      "askPlus": "Quero {{a}} mais {{b}}!",
+      "askMinus": "Quero {{a}} menos {{b}}!",
+      "ready": "Pronto!",
+      "yum": "Nham, nham! Que bom!",
+      "tooMuch": "Ufa, é demasiado! Tira um pouco.",
+      "stillHungry": "Ainda tenho fome!",
+      "belly": "Barriga: {{n}}. Toca para tirar",
+      "takeOut": "Tirar o último",
+      "giveOne": "Dar um",
+      "givePack": "Dar uma caixa de dez",
+      "names": {
+        "five": "Até 5",
+        "ten": "Até 10",
+        "plus": "Somas",
+        "minus": "Subtrações",
+        "big": "Caixas de dez"
+      },
+      "hints": {
+        "five": "Conta e dá de comer",
+        "ten": "Um monstro com mais fome",
+        "plus": "Junta os dois números",
+        "minus": "Tira e dá-lhe o que sobra",
+        "big": "Do 11 ao 30, com caixas e soltos"
+      }
+    },
+    "bubblePop": {
+      "intro": "O peixe-balão procura bolhas. Rebenta as que ele pede!",
+      "find": "Procura",
+      "left": "Faltam {{n}}",
+      "down": "Contagem decrescente! Rebenta os números do maior ao mais pequeno.",
+      "names": {
+        "letters": "Letras",
+        "numbers": "Números",
+        "lower": "Mamãs e bebés",
+        "alike": "Letras parecidas",
+        "listen": "Ouvido de peixe",
+        "abc": "O alfabeto",
+        "up": "Contar para cima",
+        "down": "Contagem decrescente",
+        "big": "Números grandes"
+      },
+      "hints": {
+        "letters": "Procura a letra que vês",
+        "numbers": "Do 1 ao 10",
+        "lower": "Procura a minúscula de cada maiúscula",
+        "alike": "b, d, p, q… que confusão!",
+        "listen": "Não se vê: ouve bem",
+        "abc": "Letras por ordem",
+        "up": "1, 2, 3…",
+        "down": "10, 9, 8… descolagem!",
+        "big": "Do 1 ao 50"
+      }
+    },
+    "dotToDot": {
+      "intro": "Une os pontos por ordem, tocando ou arrastando o dedo. O que será?",
+      "album": "Álbum",
+      "albumProgress": "Desenhos no teu álbum: {{done}} de {{total}}",
+      "next": "Outro desenho",
+      "reveal": "Muito bem! É {{thing}}!",
+      "prompts": {
+        "numbers": "Une os números por ordem.",
+        "letters": "Une as letras por ordem.",
+        "twos": "Conta de dois em dois.",
+        "fives": "Conta de cinco em cinco.",
+        "tens": "Conta de dez em dez.",
+        "back": "Conta para trás."
+      },
+      "things": {
+        "house": "uma casa",
+        "crown": "uma coroa",
+        "boat": "um barco",
+        "star": "uma estrela",
+        "fish": "um peixe",
+        "mushroom": "um cogumelo",
+        "heart": "um coração",
+        "cat": "um gato",
+        "gem": "um diamante",
+        "tree": "uma árvore de Natal",
+        "rocket": "um foguetão",
+        "apple": "uma maçã",
+        "whale": "uma baleia",
+        "mountain": "uma montanha",
+        "butterfly": "uma borboleta",
+        "dino": "um dinossauro"
+      }
+    },
+    "frogJump": {
+      "intro": "Ajuda a rã a chegar à sua folha. Há lá uma mosca!",
+      "forward": "Salta {{n}} para a frente.",
+      "back": "Salta {{n}} para trás.",
+      "skip2": "Salta de dois em dois.",
+      "skip5": "Salta de cinco em cinco.",
+      "names": {
+        "find": "Procura a folha",
+        "hidden": "Folhas sem número",
+        "forward": "Para a frente",
+        "back": "Para trás",
+        "skip": "Saltos grandes",
+        "far": "O lago grande"
+      },
+      "hints": {
+        "find": "Salta para o número que ouves",
+        "hidden": "Onde ficaria esse número?",
+        "forward": "Avançar é somar",
+        "back": "Recuar é subtrair",
+        "skip": "De 2 em 2 e de 5 em 5",
+        "far": "Até 20, para a frente e para trás"
+      }
+    },
+    "learnKit": {
+      "sounds": "Efeitos de som"
     }
   },
   "projects": {
@@ -4163,6 +4455,26 @@
         },
         "farm": {
           "speed": "Velocidade: as plantas e os animais vão tantas vezes mais depressa"
+        },
+        "wordTrain": {
+          "rounds": "Palavras por nível",
+          "extraTiles": "Letras a mais (nível «Letras a mais»)"
+        },
+        "hungryMonster": {
+          "rounds": "Pedidos por nível",
+          "showCount": "Mostrar quantas já comeu"
+        },
+        "bubblePop": {
+          "rounds": "Rondas por nível (nos de ordem, 2)",
+          "pops": "Bolhas a rebentar por ronda",
+          "speed": "Velocidade das bolhas"
+        },
+        "dotToDot": {
+          "hints": "Pistas: após 2 falhas, o ponto seguinte pulsa"
+        },
+        "frogJump": {
+          "rounds": "Saltos por nível (em «Saltos grandes», 2)",
+          "hints": "Pistas: após 2 falhas, a folha certa ilumina-se"
         }
       },
       "pick": "Escolhe um jogo",

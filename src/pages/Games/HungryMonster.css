@@ -1,0 +1,44 @@
+/* El monstruo comilón */
+.hm-food { font-size: 1.7rem; }
+.hm-stage { position: relative; width: min(340px, 86vw, 40vh); min-width: 220px; aspect-ratio: 1; container-type: inline-size; }
+.hm-monster { width: 100%; height: 100%; overflow: visible; }
+.hm-monster.is-wait { animation: hm-breathe 2.6s ease-in-out infinite; transform-origin: 50% 100%; }
+.hm-monster.is-happy { animation: hm-dance 0.6s ease-in-out infinite; transform-origin: 50% 100%; }
+.hm-monster.is-full { animation: lk-shake 0.4s; }
+.is-happy .hm-arm-l { transform: rotate(25deg); transform-origin: 58px 170px; }
+.is-happy .hm-arm-r { transform: rotate(-25deg); transform-origin: 242px 170px; }
+.hm-belly {
+  position: absolute; left: 21%; top: 51%; width: 58%; height: 39%; padding: 0.2rem 0.5rem; border: 0; border-radius: 50%;
+  background: transparent; cursor: pointer; font: inherit; display: grid; place-items: center;
+}
+.hm-eaten { display: flex; flex-wrap: wrap; justify-content: center; align-content: center; gap: 1px; font-size: 9cqw; line-height: 1.05; }
+.hm-eaten.is-many { font-size: 6.6cqw; }
+.hm-eaten i { font-style: normal; animation: lk-pop 0.3s ease-out; }
+.hm-pack { padding: 0 0.25em; font-size: 0.8em; font-weight: 800; color: #78350f; background: #fcd34d; border: 2px solid #b45309; border-radius: 6px; }
+.hm-bite { position: absolute; left: 50%; top: 40%; font-size: 2.6rem; pointer-events: none; animation: hm-fly 0.36s ease-in forwards; }
+.hm-count {
+  position: absolute; right: -2%; top: 2%; min-width: 3.2rem; height: 3.2rem; padding: 0 0.5rem; display: grid; place-items: center;
+  font-size: 1.7rem; font-weight: 800; color: #fff; background: #4f46e5; border: 4px solid var(--card-bg); border-radius: 999px;
+}
+.hm-tray { display: flex; justify-content: center; gap: 0.6rem; flex-wrap: wrap; }
+.hm-give {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; min-width: 5rem; height: 5.4rem; padding: 0.3rem 0.7rem;
+  font: inherit; font-weight: 800; color: var(--text-color); background: var(--bg-alt);
+  border: 3px solid var(--border-color); border-radius: 20px; cursor: pointer; transition: transform 0.12s ease;
+}
+.hm-give:hover:not(:disabled), .hm-give:focus-visible { border-color: var(--primary-color); }
+.hm-give:active:not(:disabled) { transform: scale(0.92); }
+.hm-give:disabled { opacity: 0.45; cursor: default; }
+.hm-give-food { font-size: 2.5rem; line-height: 1.1; }
+.hm-minus { min-width: 3.8rem; font-size: 1.6rem; }
+.hm-ready { color: #fff; background: #15803d; border-color: #15803d; }
+
+@keyframes hm-breathe { 50% { transform: scale(1.02, 0.98); } }
+@keyframes hm-dance { 25% { transform: rotate(-5deg) translateY(-8px); } 75% { transform: rotate(5deg) translateY(-8px); } }
+@keyframes hm-fly { from { transform: translate(-50%, 240px) scale(1.2); } to { transform: translate(-50%, -20%) scale(0.4); opacity: 0; } }
+
+@media (max-width: 420px) { .hm-give { min-width: 4.3rem; padding: 0.3rem 0.45rem; } .hm-minus { min-width: 3.2rem; } }
+@media (prefers-reduced-motion: reduce) {
+  .hm-monster, .hm-eaten i { animation: none !important; }
+  .hm-bite { display: none; }
+}
