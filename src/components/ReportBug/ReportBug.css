@@ -129,3 +129,13 @@
 .report-bug-submit:disabled { opacity: 0.5; cursor: not-allowed; }
 .report-bug-submit:focus-visible { outline: 2px solid #ffd45a; outline-offset: 3px; }
 .report-bug-done .report-bug-submit { align-self: center; }
+
+/* En el móvil, con un juego (u otra ventana) abierto: más pequeña y en la esquina, en el margen que deja la
+   ventana, para no tapar el juego (hojas de la rana, puntos, fichas…). */
+@media (max-width: 700px) {
+  body:has(.modal-backdrop) .report-bug-button {
+    --size: 34px;
+    left: 6px;
+    bottom: max(3px, env(safe-area-inset-bottom));
+  }
+}
