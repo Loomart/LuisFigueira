@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import GameErrorBoundary from '../../components/GameErrorBoundary';
 import Modal from '../../components/Modal';
+import { isChristmasSeason } from '../../config/christmas';
 import { STORAGE_KEYS } from '../../config/constants';
 import { stories, storyCategories, storyIds } from '../../data/stories';
 import { useLevelProgress } from '../../games/shared/levelProgress';
@@ -14,12 +15,16 @@ import './Stories.css';
 
 const byCategory = Object.fromEntries(storyCategories.map((c) => [c.id, stories.filter((s) => s.category === c.id)]));
 
+// «Navidad y Reyes» solo está del 1 de diciembre al 6 de enero; el 7 desaparece sola y vuelve al año siguiente.
+const visibleCategories = () => storyCategories.filter((c) => c.season !== 'christmas' || isChristmasSeason());
+
 /** «Cuentos»: categorías, estantería con las portadas y el lector en un modal. */
 const Stories = () => {
   const { t } = useTranslation();
   useDocumentTitle(t('stories.title'));
-  const [saved, setCategory] = useResumeState('stories', 'category', storyCategories[0].id);
-  const category = storyCategories.find((c) => c.id === saved) || storyCategories[0];
+  const categories = visibleCategories();
+  const [saved, setCategory] = useResumeState('stories', 'category', categories[0].id);
+  const category = categories.find((c) => c.id === saved) || categories[0];
   const { progress, markDone } = useLevelProgress(STORAGE_KEYS.STORIES, storyIds);
   const [openId, setOpenId] = useState(null);
   const [maximized, setMaximized] = useState(false);
@@ -48,7 +53,7 @@ const Stories = () => {
         <p className="stories-subtitle">{t('stories.subtitle')}</p>
 
         <div className="stories-tabs" role="group" aria-label={t('stories.categoriesLabel')}>
-          {storyCategories.map((c) => (
+          {categories.map((c) => (
             <button
               key={c.id}
               type="button"

@@ -1,6 +1,6 @@
 # Cuentos (`/cuentos`)
 
-Libros ilustrados que se tocan y se mueven, para niños de 4 a 10 años. 50 cuentos en 5 categorías (10 cada una), todos distintos: clásicos, princesas y magia, fábulas, toca y juega (inventados, con poco texto) y para dormir (inventados, tranquilos). Los clásicos son de dominio público, contados con palabras propias y en versión suave (nadie muere ni se come a nadie). «Pedro y el lobo» es la fábula de Esopo, no la obra de Prokófiev.
+Libros ilustrados que se tocan y se mueven, para niños de 4 a 10 años. 62 cuentos en 6 categorías (10 cada una y 12 en Navidad y Reyes), todos distintos: clásicos, princesas y magia, fábulas, toca y juega (inventados, con poco texto) y para dormir (inventados, tranquilos). Los clásicos son de dominio público, contados con palabras propias y en versión suave (nadie muere ni se come a nadie). «Pedro y el lobo» es la fábula de Esopo, no la obra de Prokófiev.
 
 **Sin voces por decisión del dueño (2026-12-23): grabarlas cuesta dinero.** No añadas los textos a `scripts/voice/inventory.mjs` hasta que lo pida. El texto ya va separado en frases (`|`) para poder ponerlas después.
 
@@ -33,10 +33,15 @@ Además: `when` y `until` (aparece o se va tras n acciones, `true` = todas), `r`
 
 Cuentos leídos hasta el final en `STORAGE_KEYS.STORIES` (consentimiento de preferencias o cuenta sincronizada, en `SYNCED`). Página por la que se va, categoría y MAYÚSCULAS con `useResumeState('stories', …)`. Lo tocado dentro de una página no se guarda: al volver, la página empieza de nuevo. El límite de tiempo de juego no cuenta la lectura.
 
+## Categoría de temporada
+
+«Navidad y Reyes» lleva `season: 'christmas'` en `storyCategories`: la página solo la enseña si `isChristmasSeason()` (`src/config/christmas.js`, fecha del dispositivo), la primera de la lista. El 7 de enero desaparece sola y vuelve el 1 de diciembre; lo leído se conserva. En estos cuentos no se dice nunca quién trae los regalos «de verdad».
+
 ## Añadir un cuento
 
 Crea `books/<id>.js`, añádelo a `src/data/stories.js` y a `stories.books.<id>` en los cuatro idiomas, y ejecuta `npm run verify:stories`.
 
 ## Historial
 
+- 2026-12-23: categoría «Navidad y Reyes» (6 cuentos de Navidad y 6 de Reyes), solo del 1 de diciembre al 6 de enero; dibujos nuevos (Reyes Magos, camello, Papá Noel, reno, portal, roscón, trineo…) y fondo `desert`.
 - 2026-12-23: primera versión, 50 cuentos, sin voces.

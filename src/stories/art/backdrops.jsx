@@ -58,6 +58,10 @@ const BACK = {
   meadow: ({ t }) => <g><Sky t={t} /><Hills t={t} /></g>,
   forest: Forest,
   farm: ({ t }) => <g><Sky t={t} /><Hills t={t} /><g transform="translate(0 0)" stroke="#d9b25c" strokeWidth="5" opacity=".7"><path d="M560 372l60 -34M600 380l60 -40M640 386l60 -44M690 388l50 -40" /></g></g>,
+  desert: ({ t }) => {
+    const g = { night: ['#5a5482', '#484270', '#38335c'], dusk: ['#d99a6c', '#c27f58', '#a86a4a'], dawn: ['#f5cf96', '#e8b878', '#d9a262'] }[t] || ['#f7dc9c', '#efc97c', '#e3b562'];
+    return <g><Sky t={t} /><path d="M0 340Q160 250 340 330T800 300V500H0z" fill={g[0]} /><path d="M0 390Q260 310 480 384T800 350V500H0z" fill={g[1]} /><path d="M0 440Q220 396 460 436T800 418V500H0z" fill={g[2]} /></g>;
+  },
   room: ({ t }) => (t === 'night' ? <Room wall="#4b4f8f" stripe="#535899" floor="#5f4a6b" line="#514060" /> : <Room />),
   pinkroom: ({ t }) => (t === 'night' ? <Room wall="#5b4a8a" stripe="#645394" floor="#5f4a6b" line="#514060" /> : <Room wall="#ffdfe9" stripe="#ffd2e0" floor="#d7a98a" line="#c08f70" />),
   kitchen: () => <Room wall="#dff3ea" stripe="#cfeadd" floor="#d9b48a" line="#c0986c" />,

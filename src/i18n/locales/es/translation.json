@@ -4221,6 +4221,10 @@
     "another": "Otro cuento",
     "back": "Volver a los cuentos",
     "categories": {
+      "christmas": {
+        "title": "Navidad y Reyes",
+        "description": "Cuentos de Navidad y de los Reyes Magos. ¡Solo están hasta el 6 de enero!"
+      },
       "classics": {
         "title": "Clásicos",
         "description": "Los de toda la vida: lobos, cerditos y casitas de chocolate."
@@ -4453,6 +4457,54 @@
       "rainyNight": {
         "title": "Noche de tormenta",
         "description": "Cuando la lluvia se convierte en música."
+      },
+      "nutcracker": {
+        "title": "El Cascanueces",
+        "description": "Clara recibe un soldadito de madera que cobra vida."
+      },
+      "scrooge": {
+        "title": "Cuento de Navidad",
+        "description": "El señor Scrooge aprende a querer la Navidad."
+      },
+      "matchGirl": {
+        "title": "La niña de los fósforos",
+        "description": "Tres lucecitas en la nieve y una puerta que se abre."
+      },
+      "bethlehem": {
+        "title": "El portal de Belén",
+        "description": "Una estrella, un pesebre y una noche muy especial."
+      },
+      "dizzyReindeer": {
+        "title": "El reno que tenía vértigo",
+        "description": "Trufa quiere tirar del trineo, pero le dan miedo las alturas."
+      },
+      "littleFir": {
+        "title": "El pequeño abeto",
+        "description": "Un arbolito del bosque sueña con tener luces."
+      },
+      "threeKings": {
+        "title": "Los tres Reyes Magos",
+        "description": "Melchor, Gaspar y Baltasar siguen una estrella."
+      },
+      "kingsLetter": {
+        "title": "La carta que voló",
+        "description": "El viento se lleva la carta a los Reyes. ¿Llegará?"
+      },
+      "hungryCamel": {
+        "title": "El camello comilón",
+        "description": "Dátil se come la merienda de todas las casas."
+      },
+      "kingsParade": {
+        "title": "La cabalgata",
+        "description": "Carrozas, música y una lluvia de caramelos."
+      },
+      "kingsNight": {
+        "title": "La noche de Reyes",
+        "description": "Zapatos limpios, leche con galletas… ¡y a dormir!"
+      },
+      "roscon": {
+        "title": "El roscón con sorpresa",
+        "description": "¿A quién le tocará la figurita? ¿Y el haba?"
       }
     }
   },

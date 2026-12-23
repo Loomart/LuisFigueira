@@ -4205,6 +4205,10 @@
     "another": "Outro conto",
     "back": "Voltar aos contos",
     "categories": {
+      "christmas": {
+        "title": "Natal e Reis",
+        "description": "Histórias de Natal e dos Reis Magos. Só cá estão até 6 de janeiro!"
+      },
       "classics": {
         "title": "Clássicos",
         "description": "Os de sempre: lobos, porquinhos e casinhas de chocolate."
@@ -4437,6 +4441,54 @@
       "rainyNight": {
         "title": "Noite de trovoada",
         "description": "Quando a chuva se transforma em música."
+      },
+      "nutcracker": {
+        "title": "O Quebra-Nozes",
+        "description": "A Clara recebe um soldadinho de madeira que ganha vida."
+      },
+      "scrooge": {
+        "title": "Um Conto de Natal",
+        "description": "O senhor Scrooge aprende a gostar do Natal."
+      },
+      "matchGirl": {
+        "title": "A menina dos fósforos",
+        "description": "Três luzinhas na neve e uma porta que se abre."
+      },
+      "bethlehem": {
+        "title": "O presépio de Belém",
+        "description": "Uma estrela, uma manjedoura e uma noite muito especial."
+      },
+      "dizzyReindeer": {
+        "title": "A rena que tinha vertigens",
+        "description": "O Trufa quer puxar o trenó, mas tem medo das alturas."
+      },
+      "littleFir": {
+        "title": "O pequeno abeto",
+        "description": "Uma arvorezinha da floresta sonha ter luzes."
+      },
+      "threeKings": {
+        "title": "Os três Reis Magos",
+        "description": "Belchior, Gaspar e Baltasar seguem uma estrela."
+      },
+      "kingsLetter": {
+        "title": "A carta que voou",
+        "description": "O vento leva a carta aos Reis. Será que chega?"
+      },
+      "hungryCamel": {
+        "title": "O camelo comilão",
+        "description": "O Tâmara come o lanche de todas as casas."
+      },
+      "kingsParade": {
+        "title": "O cortejo dos Reis",
+        "description": "Carros enfeitados, música e uma chuva de rebuçados."
+      },
+      "kingsNight": {
+        "title": "A noite de Reis",
+        "description": "Sapatos limpos, leite com bolachas… e toca a dormir!"
+      },
+      "roscon": {
+        "title": "O bolo-rei com surpresa",
+        "description": "A quem calhará a figurinha? E a fava?"
       }
     }
   },

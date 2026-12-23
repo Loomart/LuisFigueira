@@ -4200,6 +4200,10 @@
     "another": "Another story",
     "back": "Back to the stories",
     "categories": {
+      "christmas": {
+        "title": "Christmas and Three Kings",
+        "description": "Stories about Christmas and the Three Kings. Only here until 6 January!"
+      },
       "classics": {
         "title": "Classics",
         "description": "The all-time favourites: wolves, little pigs and gingerbread houses."
@@ -4432,6 +4436,54 @@
       "rainyNight": {
         "title": "Stormy Night",
         "description": "When the rain turns into music."
+      },
+      "nutcracker": {
+        "title": "The Nutcracker",
+        "description": "Clara is given a little wooden soldier who comes to life."
+      },
+      "scrooge": {
+        "title": "A Christmas Carol",
+        "description": "Mr Scrooge learns to love Christmas."
+      },
+      "matchGirl": {
+        "title": "The Little Match Girl",
+        "description": "Three little lights in the snow and a door that opens."
+      },
+      "bethlehem": {
+        "title": "The Stable in Bethlehem",
+        "description": "A star, a manger and a very special night."
+      },
+      "dizzyReindeer": {
+        "title": "The Reindeer Who Was Afraid of Heights",
+        "description": "Truffle wants to pull the sleigh, but it’s so high up."
+      },
+      "littleFir": {
+        "title": "The Little Fir Tree",
+        "description": "A small tree in the forest dreams of having lights."
+      },
+      "threeKings": {
+        "title": "The Three Kings",
+        "description": "Melchior, Caspar and Balthazar follow a star."
+      },
+      "kingsLetter": {
+        "title": "The Letter That Flew Away",
+        "description": "The wind takes the letter to the Kings. Will it arrive?"
+      },
+      "hungryCamel": {
+        "title": "The Hungry Camel",
+        "description": "Date eats the snacks in every single house."
+      },
+      "kingsParade": {
+        "title": "The Kings’ Parade",
+        "description": "Floats, music and a shower of sweets."
+      },
+      "kingsNight": {
+        "title": "The Night of the Kings",
+        "description": "Clean shoes, milk and biscuits… and off to bed!"
+      },
+      "roscon": {
+        "title": "The Cake with a Surprise",
+        "description": "Who will find the little king? And the bean?"
       }
     }
   },

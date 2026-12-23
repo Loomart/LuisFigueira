@@ -3,6 +3,7 @@
 // cuatro idiomas. Portada: fondo + 1 a 3 dibujos, que se colocan solos. Ver src/stories/STORIES.md.
 
 export const storyCategories = [
+  { id: 'christmas', emoji: '🎄', color: '#d9343f', season: 'christmas' },
   { id: 'classics', emoji: '🐺', color: '#e2503f' },
   { id: 'fairy', emoji: '👑', color: '#c04fb8' },
   { id: 'fables', emoji: '🦊', color: '#d9822b' },
@@ -13,6 +14,19 @@ export const storyCategories = [
 const book = (id, category, bg, ...things) => ({ id, category, cover: { bg, things } });
 
 export const stories = [
+  // Navidad y Reyes (solo del 1 de diciembre al 6 de enero)
+  book('nutcracker', 'christmas', 'hall night', ['clara', { mood: 'joy' }], ['nutcracker', { mood: 'happy' }]),
+  book('scrooge', 'christmas', 'city snow', ['scrooge', { mood: 'grumpy' }], ['spirit', { mood: 'joy' }]),
+  book('matchGirl', 'christmas', 'city night', ['matchgirl', { mood: 'happy' }], ['match']),
+  book('bethlehem', 'christmas', 'desert night', ['mary'], ['manger', { baby: 1 }], ['joseph']),
+  book('dizzyReindeer', 'christmas', 'meadow snow', ['reindeer', { mood: 'wow' }], ['santa', { mood: 'joy' }]),
+  book('littleFir', 'christmas', 'forest snow', ['rabbit', { mood: 'joy' }], ['xmastree'], ['mouse', { mood: 'joy' }]),
+  book('threeKings', 'christmas', 'desert night', ['melchior', { mood: 'joy' }], ['gaspar', { mood: 'joy' }], ['balthazar', { mood: 'joy' }]),
+  book('kingsLetter', 'christmas', 'city', ['girl', { mood: 'wow' }], ['letter']),
+  book('hungryCamel', 'christmas', 'desert', ['camel', { mood: 'joy' }], ['🥖']),
+  book('kingsParade', 'christmas', 'city night', ['wagon', { c: '#d9343f', who: 'melchior' }], ['wagon', { c: '#5b54c4', who: 'balthazar' }]),
+  book('kingsNight', 'christmas', 'room night', ['pyjama', { mood: 'joy' }], ['👟'], ['pyjama2', { mood: 'joy' }]),
+  book('roscon', 'christmas', 'kitchen', ['granny', { mood: 'joy' }], ['roscon']),
   // Clásicos
   book('redHood', 'classics', 'forest', ['redhood', { mood: 'happy' }], ['wolf', { mood: 'happy' }]),
   book('threePigs', 'classics', 'meadow', ['pig', { mood: 'joy' }], ['pig', { mood: 'happy' }], ['pig', { mood: 'joy' }]),
@@ -80,6 +94,7 @@ const SPOTS = {
 };
 // Dibujos con el centro en medio (no en los pies) o que piden otro tamaño.
 const ADJUST = {
+  camel: [-20, 0, 0.95], xmastree: [0, 0, 0.95], letter: [0, -110, 1], roscon: [0, 0, 0.75], '🥖': [0, -60, 0.9], '👟': [0, -20, 0.8],
   sun: [0, -190, 0.85], cloud: [0, -190, 0.95], moon: [0, -230, 0.95], star: [0, -150, 1.2], seed: [0, -70, 1.3], fish: [0, -170, 1.2],
   castle: [0, 0, 0.75], tower: [0, 0, 0.7], barn: [0, 0, 0.7], lighthouse: [0, 0, 0.75], rocket: [0, 0, 0.8], wagon: [0, 0, 0.9],
   boat: [0, -40, 0.9], pea: [0, -40, 3], shoe: [0, 0, 1], '🍇': [0, -150, 1], ant: [0, 0, 1.3], cricket: [0, 0, 1.3], egg: [0, 0, 1.2],

@@ -4211,6 +4211,10 @@
     "another": "Un autre conte",
     "back": "Retour aux contes",
     "categories": {
+      "christmas": {
+        "title": "Noël et les Rois mages",
+        "description": "Des histoires de Noël et des Rois mages. Seulement jusqu’au 6 janvier !"
+      },
       "classics": {
         "title": "Classiques",
         "description": "Les incontournables : loups, petits cochons et maisons en pain d’épices."
@@ -4443,6 +4447,54 @@
       "rainyNight": {
         "title": "Nuit d’orage",
         "description": "Quand la pluie devient musique."
+      },
+      "nutcracker": {
+        "title": "Casse-Noisette",
+        "description": "Clara reçoit un petit soldat de bois qui prend vie."
+      },
+      "scrooge": {
+        "title": "Un chant de Noël",
+        "description": "Monsieur Scrooge apprend à aimer Noël."
+      },
+      "matchGirl": {
+        "title": "La petite fille aux allumettes",
+        "description": "Trois petites lumières dans la neige et une porte qui s’ouvre."
+      },
+      "bethlehem": {
+        "title": "L’étable de Bethléem",
+        "description": "Une étoile, une mangeoire et une nuit très spéciale."
+      },
+      "dizzyReindeer": {
+        "title": "Le renne qui avait le vertige",
+        "description": "Truffe veut tirer le traîneau, mais c’est si haut."
+      },
+      "littleFir": {
+        "title": "Le petit sapin",
+        "description": "Un petit arbre de la forêt rêve d’avoir des lumières."
+      },
+      "threeKings": {
+        "title": "Les trois Rois mages",
+        "description": "Melchior, Gaspard et Balthazar suivent une étoile."
+      },
+      "kingsLetter": {
+        "title": "La lettre qui s’envola",
+        "description": "Le vent emporte la lettre aux Rois. Arrivera-t-elle ?"
+      },
+      "hungryCamel": {
+        "title": "Le chameau gourmand",
+        "description": "Datte mange le goûter de toutes les maisons."
+      },
+      "kingsParade": {
+        "title": "Le défilé des Rois",
+        "description": "Des chars, de la musique et une pluie de bonbons."
+      },
+      "kingsNight": {
+        "title": "La nuit des Rois",
+        "description": "Chaussures propres, lait et biscuits… et au lit !"
+      },
+      "roscon": {
+        "title": "La brioche à la surprise",
+        "description": "Qui trouvera la figurine ? Et la fève ?"
       }
     }
   },
