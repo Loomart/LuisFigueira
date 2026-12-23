@@ -27,6 +27,7 @@ const SPEC = {
   monster: { c: '#8d6be8', b: '#cdbcff', ear: 'horn', in: '#ffd45e', muzzle: 'none', tail: 'none', fuzz: true },
   beast: { c: '#7a4f38', b: '#c79a74', ear: 'horn', in: '#efe0c4', muzzle: 'round', tail: 'tuft', mane: '#573524' },
   elephant: { c: '#a3b3cc', b: '#d3deee', ear: 'huge', in: '#f3bccb', muzzle: 'trunk', tail: 'thin' },
+  reindeer: { c: '#a9713f', b: '#f0d9b8', ear: 'side', in: '#e6b796', muzzle: 'round', tail: 'none', antlers: '#7a5230' },
   teddy: { c: '#d9a066', b: '#f7dcb4', ear: 'round', in: '#f3c08f', muzzle: 'round', tail: 'none', patch: true },
 };
 export const CRITTERS = Object.keys(SPEC);
@@ -88,6 +89,7 @@ export const Critter = ({ k, mood = 'happy', wear, hat, hc, c: over, ears = 1, e
       {s.spots && <path d="M8 -122Q34 -118 35 -92Q26 -82 14 -90Q4 -102 8 -122z" fill={s.spots} />}
       {s.stripes && <path d="M0 -124v13M-11 -122l3 10M11 -122l-3 10M-37 -92l10 2M37 -92l-10 2" stroke={s.stripes} strokeWidth="4" strokeLinecap="round" />}
       {s.horns && <g fill={s.horns}><path d="M10 -120q4 -18 18 -22q0 14 -8 26z" /><path d="M-10 -120q-4 -18 -18 -22q0 14 8 26z" /></g>}
+      {s.antlers && <g fill="none" stroke={s.antlers} strokeWidth="6" strokeLinecap="round"><path d="M14 -120Q20 -142 36 -154M22 -140L16 -156M29 -148L44 -144M-14 -120Q-20 -142 -36 -154M-22 -140L-16 -156M-29 -148L-44 -144" /></g>}
       {s.wool && <g fill={s.wool}><circle cx="-18" cy="-119" r="13" /><circle cy="-126" r="15" /><circle cx="18" cy="-119" r="13" /></g>}
       {s.fringe && <path d="M-14 -126Q0 -136 14 -126L8 -106L0 -114L-8 -106z" fill={s.fringe} />}
       {s.fuzz && <path d="M-12 -122l4 -14 8 10 8 -10 4 14z" fill={c} />}

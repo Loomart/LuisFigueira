@@ -47,6 +47,18 @@ const SPEC = {
   pyjama2: { sk: '#8f5b3c', h: '#2b1c22', hs: 'curls', c: '#ffa6c1', p: '#ffa6c1', dots: 1 },
   astronaut: { sk: '#f2c398', h: '#7a4a2b', hs: 'short', c: '#eef1fa', p: '#eef1fa', helmet: 1 },
   captain: { sk: '#e9b58c', h: '#e8e6f0', hs: 'short', c: '#33507f', p: '#33507f', beard: '#f3f1f8', hat: 'beanie', hc: '#d9473d' },
+  melchior: { sk: '#f6cfae', h: '#f1eef8', hs: 'long', c: '#b8324e', d: 1, beard: '#f6f3fb', cape: '#7a1f3a', hat: 'crown' },
+  gaspar: { sk: '#eebc94', h: '#a5552b', hs: 'long', c: '#2f8f6b', d: 1, beard: '#a5552b', cape: '#1f5f4a', hat: 'crown' },
+  balthazar: { sk: '#6f4530', h: '#1f1719', hs: 'short', c: '#5b54c4', d: 1, beard: '#1f1719', cape: '#e0a52e', hat: 'turban', hc: '#e8892f' },
+  santa: { sk: '#fbd0b2', h: '#f6f3fb', hs: 'short', c: '#d9343f', p: '#d9343f', beard: '#ffffff', hat: 'santa', hc: '#d9343f', belt: 1 },
+  mary: { sk: '#c98a5e', h: '#3f2a20', hs: 'short', c: '#f3ecff', d: 1, hat: 'veil', hc: '#5a8fd9' },
+  joseph: { sk: '#c08258', h: '#3f2a20', hs: 'short', c: '#8a6a45', d: 1, beard: '#3f2a20', hat: 'veil', hc: '#c9a46a' },
+  angel: { sk: '#fbd9bd', h: '#e8b34a', hs: 'curls', c: '#ffffff', d: 1, wings: '#fff6d8', hat: 'halo' },
+  nutcracker: { sk: '#ffd9bd', h: '#f1eef8', hs: 'short', c: '#d9343f', p: '#f3f0ff', beard: '#f6f3fb', hat: 'soldier', hc: '#27336b', belt: 1 },
+  clara: { sk: '#ffe0c8', h: '#a8622f', hs: 'long', c: '#8fc3f2', d: 1, bow: '#ff6f91' },
+  scrooge: { sk: '#f3d5c0', h: '#cfcad9', hs: 'short', c: '#4b4660', p: '#38344a', glasses: 1, hat: 'top', hc: '#2f2b3f' },
+  spirit: { sk: '#eef6ff', h: '#d6e8ff', hs: 'long', c: '#cfe6ff', d: 1, hat: 'halo' },
+  matchgirl: { sk: '#ffdcc2', h: '#d9953d', hs: 'braids', c: '#8a7a9c', d: 1, shawl: '#c9667a' },
   ginger: { sk: '#c8803f', h: '#c8803f', hs: 'none', c: '#c8803f', p: '#c8803f', icing: 1 },
 };
 export const PEOPLE = Object.keys(SPEC);
@@ -122,6 +134,7 @@ export const Person = ({ k, mood = 'happy', c: over, hat, hc, arms = 'down', hea
           {s.apron && <path d="M-12 -52H12L18 -18Q0 -12 -18 -18z" fill="#fff" opacity=".92" />}
           {s.shawl && <path d="M-24 -68Q0 -78 24 -68L6 -42L0 -50L-6 -42z" fill={s.shawl} />}
           {s.dots && <g fill="#fff"><circle cx="-10" cy="-58" r="3" /><circle cx="9" cy="-50" r="3" /><circle cx="-5" cy="-38" r="3" /><circle cx="12" cy="-34" r="3" /></g>}
+          {s.belt && <g><path d="M-22 -40Q0 -34 22 -40v8Q0 -26 -22 -32z" fill="#33283f" /><rect x="-6" y="-41" width="12" height="11" rx="2" fill="#ffd45e" /></g>}
           {s.icing && <g fill="#fff"><circle cy="-60" r="3.6" /><circle cy="-47" r="3.6" /><path d="M-22 -30q5 5 10 0t11 0 11 0 11 0" stroke="#fff" strokeWidth="3" fill="none" /></g>}
           {s.helmet && <g><rect x="-11" y="-60" width="22" height="16" rx="3" fill="#5a7fd6" /><circle cx="-4" cy="-52" r="2.6" fill="#ff6f61" /><circle cx="4" cy="-52" r="2.6" fill="#ffd84d" /></g>}
         </g>

@@ -56,6 +56,11 @@ export const Hat = ({ hat, color = '#e23b4e' }) => {
     case 'bonnet': return <g><path d="M-37 20q-6 -44 37 -44t37 44q-12 -20 -37 -20t-37 20z" fill="#fff" stroke="#d9d3ea" strokeWidth="2" /><path d="M-9 -20l9 6 9 -6 0 12 -9 -6 -9 6z" fill={color} /></g>;
     case 'feather': return <g><ellipse cx="0" cy="3" rx="37" ry="8" fill={color} /><path d="M-20 2q-2 -24 20 -22t21 22z" fill={color} /><path d="M14 -4q12 -34 34 -30q-6 20 -34 30" fill="#fff" /><path d="M-20 1q20 7 41 0v-5q-20 6 -41 0z" fill="#ffd45e" /></g>;
     case 'top': return <g><rect x="-17" y="-32" width="34" height="34" rx="3" fill={color} /><ellipse cx="0" cy="3" rx="28" ry="6" fill={color} /><rect x="-17" y="-8" width="34" height="6" fill="#ffd45e" /></g>;
+    case 'santa': return <g><path d="M-28 8q2 -34 30 -33q28 0 40 34q-14 -12 -22 -3l8 2z" fill={color} /><circle cx="42" cy="12" r="7.5" fill="#fff" /><rect x="-32" y="2" width="62" height="12" rx="6" fill="#fff" /></g>;
+    case 'turban': return <g><path d="M-33 12Q-38 -22 0 -26T33 12Q0 -4 -33 12z" fill={color} /><path d="M-31 4Q-4 -20 24 -18M-22 -10Q6 -6 31 6" stroke="#fff" strokeWidth="3" fill="none" opacity=".55" /><path d="M0 -20q-9 -16 0 -28q9 12 0 28z" fill="#fff" /><circle cy="-13" r="5.500" fill="#ffd45e" stroke="#e39a12" strokeWidth="1.5" /></g>;
+    case 'soldier': return <g><path d="M-22 6l-3 -46q25 -9 50 0l-3 46z" fill={color} /><path d="M-23 3q23 8 46 0" stroke="#ffd45e" strokeWidth="5" fill="none" /><circle cy="-22" r="6" fill="#ffd45e" /></g>;
+    case 'veil': return <path d="M-38 42Q-48 -26 0 -26T38 42Q29 30 30 10Q26 -8 0 -8T-30 10Q-29 30 -38 42z" fill={color} />;
+    case 'halo': return <ellipse cy="-20" rx="22" ry="6" fill="none" stroke="#ffd84d" strokeWidth="5" />;
     case 'party': return <g><path d="M-14 4L0 -34L14 4z" fill={color} /><path d="M-9 -9l16 -5M-12 0l22 -6" stroke="#fff" strokeWidth="3" /><circle cx="0" cy="-35" r="5" fill="#ffd45e" /></g>;
     case 'bow': return <g fill={color}><path d="M0 0l-17 -10v19zM0 0l17 -10v19z" /><circle r="5" /></g>;
     default: return null;
