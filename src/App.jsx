@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React, { lazy, Suspense, useEffect } from 'react';
 import { watchIdle } from './lib/calm';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 
@@ -27,6 +27,9 @@ import InstallApp from './components/InstallApp';
 import RequireAccount from './components/Account/RequireAccount';
 import AnalyticsTracker from './components/AnalyticsTracker';
 import ActivityTracker from './components/ActivityTracker';
+
+// Los dibujos de los cuentos solo se descargan al entrar en la sección.
+const Stories = lazy(() => import('./pages/Stories'));
 
 function App() {
   // Sin tocar nada durante unos segundos, los adornos animados se pausan (batería).
@@ -65,6 +68,7 @@ function App() {
           <Route path="/contacto" element={<Contact />} />
           <Route path="/panel-privado-8743" element={<ProtectedRoute><Admin /></ProtectedRoute>} />
           <Route path="/games" element={<RequireAccount area="games" emoji="🎮"><Games /></RequireAccount>} />
+          <Route path="/cuentos" element={<RequireAccount area="stories" emoji="📚"><Suspense fallback={null}><Stories /></Suspense></RequireAccount>} />
           <Route path="/crypto" element={<RequireAccount area="crypto" emoji="📈"><Crypto /></RequireAccount>} />
           <Route path="/genealogia" element={<RequireAccount area="genealogy" emoji="🌳"><Genealogy /></RequireAccount>} />
           <Route path="/privacidad" element={<Privacy />} />

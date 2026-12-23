@@ -28,7 +28,7 @@ const NETWORKS = [
 ].filter((n) => /^https?:\/\//i.test(n.url || ''));
 
 // Zonas donde no aparece: juegos (los niños no deben pulsar enlaces externos) y panel privado.
-const HIDDEN_ON = ['/games', '/panel-privado-8743'];
+const HIDDEN_ON = ['/games', '/cuentos', '/panel-privado-8743'];
 
 // Cada cuánto asoma un poco la barra para llamar la atención (ms) y cuánto dura el gesto.
 const NUDGE_EVERY = 25000;

@@ -16,6 +16,7 @@
     "verify:quiz-rocket": "node scripts/quizRocket/verify.mjs",
     "verify:casino": "node scripts/casino/verify.mjs",
     "verify:learning-games": "node scripts/learningGames/verify.mjs",
+    "verify:stories": "node scripts/stories/verify.mjs",
     "voice:inventory": "node scripts/voice/inventory.mjs",
     "voice:check": "node scripts/voice/inventory.mjs --check",
     "voice:missing": "node scripts/voice/missing.mjs"

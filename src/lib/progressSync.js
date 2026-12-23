@@ -39,6 +39,7 @@ const SYNCED = [
   { key: STORAGE_KEYS.FROG_JUMP },
   { key: STORAGE_KEYS.TIMES_TABLES },
   { key: STORAGE_KEYS.SEEK_FIND },
+  { key: STORAGE_KEYS.STORIES },
   { key: STORAGE_KEYS.TAP_THE_FLY_PREFS },
   { key: STORAGE_KEYS.CASINO },
   { key: STORAGE_KEYS.FARM, pick: (local, remote) => ((remote?.xp || 0) > (local?.xp || 0) ? remote : local) },

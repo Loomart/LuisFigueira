@@ -8,7 +8,7 @@ import { beep, soundFor } from '../../games/tamagotchi/sfx';
 import { useTamagotchi } from './useTamagotchi';
 import './Tamagotchi.css';
 
-const HIDDEN_ON = ['/games', '/panel-privado-8743'];
+const HIDDEN_ON = ['/games', '/cuentos', '/panel-privado-8743'];
 const SIZE = 64;
 const GROUND = 8;
 const PANEL_W = 268;

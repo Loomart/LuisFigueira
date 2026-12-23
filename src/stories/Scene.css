@@ -1,0 +1,58 @@
+.st-scene { display: block; width: 100%; height: 100%; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; overflow: hidden; }
+.st-scene.is-still, .st-scene.is-still * { pointer-events: none; animation: none !important; }
+.st-item { transition: transform 0.45s cubic-bezier(0.3, 1.3, 0.5, 1), opacity 0.4s ease; }
+.st-item.is-active { cursor: pointer; touch-action: manipulation; }
+.st-item.is-drag { cursor: grab; touch-action: none; }
+.st-item.is-held { cursor: grabbing; transition: none; filter: drop-shadow(0 10px 6px rgba(30, 20, 60, 0.3)); }
+.st-item:not(.is-active) { pointer-events: none; }
+.st-hit { fill: transparent; } /* agranda la zona que se toca en los dibujos pequeños */
+.st-item:focus { outline: none; }
+.st-item:focus-visible .st-size { filter: drop-shadow(0 0 5px #fff) drop-shadow(0 0 5px #4f46e5); }
+.st-size { transition: transform 0.5s cubic-bezier(0.3, 1.5, 0.5, 1); }
+.st-item.is-gone { opacity: 0; pointer-events: none; }
+.st-blown { pointer-events: none; animation: stBlown 1.1s ease-in forwards; }
+.st-item.is-goal > g { filter: drop-shadow(0 0 4px rgba(255, 246, 180, 0.95)); }
+
+.st-jump, .st-shake, .st-call, .st-cover-call > .st-cover, .st-peek { transform-box: fill-box; transform-origin: 50% 100%; }
+.st-jump { animation: stJump 0.6s ease; }
+.st-shake { animation: stShake 0.5s linear; }
+.st-call { animation: stCall 2.2s ease-in-out infinite; }
+.st-cover { transition: transform 0.6s ease, opacity 0.6s ease; }
+.st-cover-call > .st-cover:not(.is-lifted):not(.is-hinged) { animation: stCall 2.2s ease-in-out infinite; }
+.st-cover.is-lifted { transform: translate(30px, -70px) rotate(18deg); opacity: 0; }
+.st-cover.is-hinged { transform-box: fill-box; transform-origin: 0 50%; transform: scaleX(0.16) skewY(-6deg); }
+.st-peek { animation: stPeek 3.4s ease-in-out infinite; }
+
+.st-track path { stroke: #fff; stroke-width: 7; stroke-dasharray: 3 17; stroke-linecap: round; opacity: 0.9; fill: none; }
+.st-track circle, .st-target { fill: rgba(255, 255, 255, 0.35); stroke: #fff; stroke-width: 5; stroke-dasharray: 11 9; }
+.st-target { animation: stTarget 1.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; pointer-events: none; }
+.st-track { pointer-events: none; }
+.st-pop { pointer-events: none; animation: stPop 0.9s ease-out forwards; }
+.st-burst { pointer-events: none; }
+.st-burst text { opacity: 0; animation: stBurst 1.7s ease-in forwards; }
+
+.st-float { animation: stFloat 3.6s ease-in-out infinite; }
+.st-flutter { transform-box: fill-box; transform-origin: center; animation: stFlutter 0.5s ease-in-out infinite alternate; }
+.st-twinkle { animation: stTwinkle 2.6s ease-in-out infinite; }
+.st-drift { animation: stDrift 26s ease-in-out infinite alternate; }
+.st-steam { animation: stSteam 1.8s ease-in-out infinite alternate; }
+.st-sway { transform-box: fill-box; transform-origin: 50% 100%; animation: stSway 3s ease-in-out infinite alternate; }
+.st-rays { animation: stSpin 24s linear infinite; }
+.st-spin { transform-box: fill-box; transform-origin: center; }
+g.st-spin { animation: none; }
+
+@keyframes stJump { 0%, 100% { transform: none; } 25% { transform: translateY(-26px) scale(0.96, 1.06); } 55% { transform: scale(1.07, 0.93); } 75% { transform: translateY(-8px); } }
+@keyframes stShake { 0%, 100% { transform: none; } 20% { transform: rotate(-4deg) translateX(-7px); } 45% { transform: rotate(4deg) translateX(8px); } 70% { transform: rotate(-3deg) translateX(-4px); } }
+@keyframes stCall { 0%, 70%, 100% { transform: none; } 78% { transform: rotate(-4deg) scale(1.04); } 86% { transform: rotate(4deg) scale(1.04); } 93% { transform: rotate(-2deg); } }
+@keyframes stPeek { 0%, 60%, 100% { transform: translateY(12px); } 75%, 88% { transform: translateY(-8px); } }
+@keyframes stBlown { to { transform: translate(1000px, -260px) rotate(300deg); opacity: 0.6; } }
+@keyframes stTarget { 50% { transform: scale(1.12); } }
+@keyframes stPop { from { opacity: 1; transform: translateY(0) scale(0.6); } to { opacity: 0; transform: translateY(-70px) scale(1.2); } }
+@keyframes stBurst { 0% { opacity: 0; transform: translateY(-40px); } 15% { opacity: 1; } 100% { opacity: 0; transform: translateY(420px) rotate(160deg); } }
+@keyframes stFloat { 50% { transform: translateY(-12px); } }
+@keyframes stFlutter { to { transform: scaleX(0.72); } }
+@keyframes stTwinkle { 50% { opacity: 0.25; } }
+@keyframes stDrift { to { transform: translateX(46px); } }
+@keyframes stSteam { to { transform: translateY(-3px); opacity: 0.7; } }
+@keyframes stSway { from { transform: rotate(-3deg); } to { transform: rotate(3deg); } }
+@keyframes stSpin { to { transform: rotate(360deg); } }

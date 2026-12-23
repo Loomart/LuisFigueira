@@ -4186,6 +4186,266 @@
       "sounds": "Effets sonores"
     }
   },
+  "stories": {
+    "title": "Contes",
+    "subtitle": "Choisis un conte, lis-le et touche les dessins : ils bougent, se cachent et changent.",
+    "locked": {
+      "text": "Cinquante contes illustrés pour les enfants de 4 à 10 ans, avec des dessins à toucher et à déplacer : classiques, princesses, fables, livres-jeux et histoires du soir. Un adulte se connecte une fois sur cet appareil.",
+      "button": "Se connecter pour lire"
+    },
+    "categoriesLabel": "Types de contes",
+    "readCount": "{{done}} sur {{total}} lus",
+    "read": "Lu",
+    "loading": "Ouverture du conte…",
+    "loadError": "Impossible d’ouvrir le conte. Vérifie la connexion et réessaie.",
+    "retry": "Réessayer",
+    "prev": "Page précédente",
+    "next": "Page suivante",
+    "pageOf": "Page {{page}} sur {{total}}",
+    "picture": "Dessin de la page {{page}}",
+    "caps": "Lettres MAJUSCULES",
+    "done": "Bravo !",
+    "end": "Fin",
+    "endText": "Et voilà, le conte est fini !",
+    "again": "Relire",
+    "another": "Un autre conte",
+    "back": "Retour aux contes",
+    "categories": {
+      "classics": {
+        "title": "Classiques",
+        "description": "Les incontournables : loups, petits cochons et maisons en pain d’épices."
+      },
+      "fairy": {
+        "title": "Princesses et magie",
+        "description": "Des châteaux, des fées, des sorts et des fins heureuses."
+      },
+      "fables": {
+        "title": "Fables",
+        "description": "Des animaux très malins qui nous apprennent quelque chose."
+      },
+      "touch": {
+        "title": "Touche et joue",
+        "description": "Peu de texte et plein de choses à toucher. Pour les plus petits."
+      },
+      "bedtime": {
+        "title": "Pour dormir",
+        "description": "Des histoires calmes avant d’éteindre la lumière."
+      }
+    },
+    "hints": {
+      "drag": "Fais glisser chaque chose jusqu’à son cercle",
+      "slide": "Suis le chemin en pointillés avec le doigt",
+      "blow": "Touche plusieurs fois pour souffler ou pousser",
+      "hide": "Touche pour découvrir qui se cache",
+      "swap": "Touche ce qui brille et regarde-le changer",
+      "grow": "Touche plusieurs fois pour le faire grandir",
+      "spin": "Touche pour le faire tourner",
+      "note": "Touche pour le faire sonner",
+      "tap": "Touche les personnages"
+    },
+    "books": {
+      "redHood": {
+        "title": "Le Petit Chaperon rouge",
+        "description": "Une fillette, un panier et un loup très curieux."
+      },
+      "threePigs": {
+        "title": "Les Trois Petits Cochons",
+        "description": "Quelle maison résistera au souffle du loup ?"
+      },
+      "goldilocks": {
+        "title": "Boucle d’or",
+        "description": "Trois bols, trois chaises, trois lits et une surprise."
+      },
+      "uglyDuckling": {
+        "title": "Le Vilain Petit Canard",
+        "description": "Il était différent… et il était magnifique."
+      },
+      "beanstalk": {
+        "title": "Jack et le haricot magique",
+        "description": "Une plante qui monte jusqu’au château d’un géant."
+      },
+      "gingerbread": {
+        "title": "Le Bonhomme de pain d’épices",
+        "description": "Cours, cours, tu ne m’attraperas pas !"
+      },
+      "pussBoots": {
+        "title": "Le Chat botté",
+        "description": "Un chat très malin avec de très grandes bottes."
+      },
+      "sevenKids": {
+        "title": "Les Sept Chevreaux",
+        "description": "N’ouvre pas la porte avant d’avoir vu la patte."
+      },
+      "hanselGretel": {
+        "title": "Hansel et Gretel",
+        "description": "Un frère, une sœur et une maison à croquer."
+      },
+      "bremen": {
+        "title": "Les Musiciens de Brême",
+        "description": "Un âne, un chien, un chat et un coq forment un orchestre."
+      },
+      "sleepingBeauty": {
+        "title": "La Belle au bois dormant",
+        "description": "Tout un château endormi pendant cent ans."
+      },
+      "cinderella": {
+        "title": "Cendrillon",
+        "description": "Une citrouille, un bal et une pantoufle de verre."
+      },
+      "snowWhite": {
+        "title": "Blanche-Neige",
+        "description": "Sept tout petits amis et un miroir qui parle."
+      },
+      "rapunzel": {
+        "title": "Raiponce",
+        "description": "La plus longue tresse du monde."
+      },
+      "frogPrince": {
+        "title": "Le Prince grenouille",
+        "description": "Une promesse est une promesse, même faite à une grenouille."
+      },
+      "princessPea": {
+        "title": "La Princesse au petit pois",
+        "description": "Peut-on sentir un petit pois sous tant de matelas ?"
+      },
+      "thumbelina": {
+        "title": "La Petite Poucette",
+        "description": "Une fille si petite qu’elle tient dans une fleur."
+      },
+      "littleMermaid": {
+        "title": "La Petite Sirène",
+        "description": "Une sirène qui rêvait du monde d’en haut."
+      },
+      "beautyBeast": {
+        "title": "La Belle et la Bête",
+        "description": "Le plus beau est à l’intérieur."
+      },
+      "elves": {
+        "title": "Les Lutins cordonniers",
+        "description": "Qui fabrique les chaussures la nuit ?"
+      },
+      "boyWolf": {
+        "title": "Le Garçon qui criait au loup",
+        "description": "Au loup ! Est-ce vrai, cette fois ?"
+      },
+      "hareTortoise": {
+        "title": "Le Lièvre et la Tortue",
+        "description": "Une course gagnée par celle qu’on n’attend pas."
+      },
+      "antGrasshopper": {
+        "title": "La Cigale et la Fourmi",
+        "description": "L’une chante, l’autre travaille, et toutes deux apprennent."
+      },
+      "lionMouse": {
+        "title": "Le Lion et la Souris",
+        "description": "Même le plus petit peut être d’un grand secours."
+      },
+      "foxGrapes": {
+        "title": "Le Renard et les Raisins",
+        "description": "« Bah, ils sont trop verts ! » Vraiment ?"
+      },
+      "townMouse": {
+        "title": "Le Rat des villes et le Rat des champs",
+        "description": "Du fromage avec des frayeurs ou du fromage au calme."
+      },
+      "crowPitcher": {
+        "title": "Le Corbeau et la Cruche",
+        "description": "Un corbeau assoiffé et une idée géniale."
+      },
+      "goldenEggs": {
+        "title": "La Poule aux œufs d’or",
+        "description": "Que se passe-t-il quand on veut tout d’un coup ?"
+      },
+      "foxStork": {
+        "title": "Le Renard et la Cigogne",
+        "description": "Un dîner, deux plats et une petite leçon."
+      },
+      "northWind": {
+        "title": "Le Vent et le Soleil",
+        "description": "Qui fera enlever son manteau au voyageur ?"
+      },
+      "whoHides": {
+        "title": "Qui se cache ?",
+        "description": "Des portes, des feuilles et des cadeaux surprises."
+      },
+      "rainbowCloud": {
+        "title": "Le Nuage qui voulait un arc-en-ciel",
+        "description": "Un peu de pluie, un peu de soleil et… des couleurs !"
+      },
+      "farmWakes": {
+        "title": "La ferme se réveille",
+        "description": "Réveille les animaux et donne-leur le petit-déjeuner."
+      },
+      "snowFriend": {
+        "title": "Un ami de neige",
+        "description": "Fais un bonhomme de neige… qui parle !"
+      },
+      "littleSeed": {
+        "title": "La Petite Graine",
+        "description": "Plante-la, arrose-la et regarde-la grandir."
+      },
+      "moonTrip": {
+        "title": "Voyage sur la lune",
+        "description": "Trois, deux, un… décollage !"
+      },
+      "underSea": {
+        "title": "Sous la mer",
+        "description": "Des bulles, des cachettes et un coffre mystérieux."
+      },
+      "birthday": {
+        "title": "L’anniversaire de Tito",
+        "description": "Des ballons, un gâteau, des bougies et des cadeaux."
+      },
+      "forestBand": {
+        "title": "L’orchestre de la forêt",
+        "description": "Joue du tambour, du xylophone et de la chorale des oiseaux."
+      },
+      "colorTrain": {
+        "title": "Le train des couleurs",
+        "description": "Chaque wagon transporte des choses de sa couleur."
+      },
+      "sleepyForest": {
+        "title": "La forêt s’endort",
+        "description": "Dis bonne nuit à tous les animaux."
+      },
+      "sleepyMoon": {
+        "title": "La lune qui n’arrivait pas à dormir",
+        "description": "Un oreiller de nuages, une berceuse et un bonnet."
+      },
+      "fallenStar": {
+        "title": "L’étoile tombée du ciel",
+        "description": "Un petit garçon l’aide à y remonter."
+      },
+      "countSheep": {
+        "title": "Compter les moutons",
+        "description": "Un, deux, trois… et le quatrième refuse de sauter."
+      },
+      "lostTeddy": {
+        "title": "Le nounours perdu",
+        "description": "Où est-il ? Sans lui, impossible de dormir."
+      },
+      "lighthouse": {
+        "title": "Le phare qui veillait sur la mer",
+        "description": "Une lumière dans la nuit pour que personne ne se perde."
+      },
+      "monsterBed": {
+        "title": "Le monstre sous le lit",
+        "description": "Il est tout petit, tout doux et il a peur du noir."
+      },
+      "dreamBoat": {
+        "title": "Le bateau des rêves",
+        "description": "Un lit qui vogue sur les nuages."
+      },
+      "owlDay": {
+        "title": "Le hibou qui voulait voir le soleil",
+        "description": "Toute une journée sans dormir."
+      },
+      "rainyNight": {
+        "title": "Nuit d’orage",
+        "description": "Quand la pluie devient musique."
+      }
+    }
+  },
   "projects": {
     "defragg": {
       "description": "Jeu vidéo éducatif sur la cybersécurité, conçu comme un jeu de tir à la première personne sous Unity. Le joueur contrôle un personnage symbolique (un ordinateur) qui élimine les menaces numériques en tirant des paquets d'antivirus."
@@ -4659,6 +4919,7 @@
         "certifications": "Certifications",
         "contact": "Contact",
         "games": "Jeux",
+        "stories": "Contes",
         "crypto": "Crypto",
         "genealogy": "Généalogie",
         "privacy": "Confidentialité",
@@ -5108,7 +5369,7 @@
       {
         "title": "Comptes",
         "paragraphs": [
-          "Un adulte doit se connecter pour utiliser les jeux et les pages Crypto et Généalogie. Dans les jeux, créer un joueur est facultatif : cela sert seulement à enregistrer les scores d'un enfant et à les afficher dans les classements, et doit être fait par un parent ou un tuteur.",
+          "Un adulte doit se connecter pour utiliser les jeux, les contes et les pages Crypto et Généalogie. Dans les jeux, créer un joueur est facultatif : cela sert seulement à enregistrer les scores d'un enfant et à les afficher dans les classements, et doit être fait par un parent ou un tuteur.",
           "Quand un adulte se connecte, nous enregistrons son adresse e-mail ou l'identifiant du compte du service qu'il choisit (Google, Apple, Microsoft et d'autres). Ce service peut aussi transmettre le nom et la photo de profil du compte de l'adulte ; nous ne les affichons ni ne les utilisons jamais.",
           "Pour l'enfant, nous enregistrons seulement un surnom fait de mots fixes (un animal, un mot et un numéro, rien n'est tapé à la main), son meilleur score dans chaque jeu classé et la date du consentement de l'adulte. Nous ne collectons ni le vrai nom, ni l'âge, ni la photo, ni la localisation, ni les coordonnées de l'enfant.",
           "Tirage de Noël (du 1er décembre au 6 janvier) : chaque joueur reçoit un seul billet à 5 chiffres, conservé avec son joueur et supprimé avec lui. C'est gratuit, sans achat, et visible uniquement depuis le compte du joueur. Si tu gagnes, c'est toi qui nous écris via le formulaire de contact et ce n'est qu'alors que nous traitons les données envoyées pour remettre le cadeau.",
@@ -5130,7 +5391,7 @@
       {
         "title": "Ce qui est enregistré sur ton appareil",
         "paragraphs": [
-          "Si tu acceptes les cookies de préférences, le site enregistre des réglages sur ton appareil, comme le thème, la langue, la musique, la voix, la neige de Noël, le fait d'avoir vu l'astuce « ajouter à l'écran d'accueil », la progression dans les jeux, le mode de jeu (Petits ou Grands) et la limite de temps de jeu. Sans consentement, ils ne sont gardés que tant que la page est ouverte. Si tu te connectes, la session est aussi enregistrée sur l'appareil pour que tu restes connecté. Rien de tout cela ne sert à te suivre.",
+          "Si tu acceptes les cookies de préférences, le site enregistre des réglages sur ton appareil, comme le thème, la langue, la musique, la voix, la neige de Noël, le fait d'avoir vu l'astuce « ajouter à l'écran d'accueil », la progression dans les jeux, les contes lus, le mode de jeu (Petits ou Grands) et la limite de temps de jeu. Sans consentement, ils ne sont gardés que tant que la page est ouverte. Si tu te connectes, la session est aussi enregistrée sur l'appareil pour que tu restes connecté. Rien de tout cela ne sert à te suivre.",
           "Les photos que tu ajoutes au jeu de puzzles ne quittent jamais ton appareil : elles sont recadrées et découpées en pièces dans ton navigateur. Si tu acceptes les cookies de préférences ou joues avec un compte connecté, les puzzles en cours (avec leur photo) sont gardés dans le stockage de ton navigateur (jamais envoyés au compte) pour que tu puisses les reprendre un autre jour, et ils sont supprimés quand tu termines le puzzle ou le supprimes. Sans consentement, ils ne durent que tant que la page est ouverte.",
           "Le jeu « Invente des histoires » peut enregistrer avec le micro l’histoire que raconte l’enfant, seulement si l’on appuie sur « Enregistrer » et que le navigateur le permet. L’enregistrement reste dans la mémoire de la page pour l’écouter : il n’est jamais envoyé ni gardé, et il est effacé quand on change d’histoire ou qu’on ferme le jeu."
         ]
@@ -5150,7 +5411,7 @@
       {
         "title": "Temps dans chaque section",
         "paragraphs": [
-          "Pour savoir quelles parties du site sont utilisées, le site mesure les secondes que chaque visite passe dans chaque section (jeux, CV, crypto…), seulement quand l'onglet est visible, ainsi que le jeu ouvert. C'est stocké dans Supabase avec un identifiant aléatoire qui ne vit que dans la mémoire de l'onglet (ni cookies ni stockage) ; ton IP n'est pas stockée. Si tu es connecté, cette activité est liée à ton compte et seul l'administrateur la voit ; elle est supprimée avec le compte. Si ton navigateur envoie « Ne pas suivre », rien n'est mesuré."
+          "Pour savoir quelles parties du site sont utilisées, le site mesure les secondes que chaque visite passe dans chaque section (jeux, contes, CV, crypto…), seulement quand l'onglet est visible, ainsi que le jeu ou le conte ouvert. C'est stocké dans Supabase avec un identifiant aléatoire qui ne vit que dans la mémoire de l'onglet (ni cookies ni stockage) ; ton IP n'est pas stockée. Si tu es connecté, cette activité est liée à ton compte et seul l'administrateur la voit ; elle est supprimée avec le compte. Si ton navigateur envoie « Ne pas suivre », rien n'est mesuré."
         ]
       },
       {
@@ -5183,9 +5444,9 @@
     "signIn": "Connexion",
     "title": "Ton compte",
     "signedInAs": "Tu es connecté en tant que",
-    "help": "Ce compte ouvre les jeux et Crypto. Les joueurs pour les classements se créent sur la page des jeux.",
+    "help": "Ce compte ouvre les jeux, les contes et Crypto. Les joueurs pour les classements se créent sur la page des jeux.",
     "signOut": "Se déconnecter",
-    "signInIntro": "Connecte-toi pour ouvrir les jeux et les pages Crypto et Généalogie. C'est gratuit, et nous n'enregistrons que ton adresse e-mail ou l'identifiant du service choisi.",
+    "signInIntro": "Connecte-toi pour ouvrir les jeux, les contes et les pages Crypto et Généalogie. C'est gratuit, et nous n'enregistrons que ton adresse e-mail ou l'identifiant du service choisi.",
     "gateIntro": "La connexion est réservée aux adultes. Réponds d'abord à cette question :",
     "locked": "Connexion requise",
     "lockedNote": "La partie professionnelle (à propos, portfolio, CV, certifications et contact) est visible sans compte.",

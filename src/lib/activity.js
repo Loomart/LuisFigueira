@@ -18,6 +18,7 @@ const PATHS = {
   '/certificaciones': 'certifications',
   '/contacto': 'contact',
   '/games': 'games',
+  '/cuentos': 'stories',
   '/crypto': 'crypto',
   '/genealogia': 'genealogy',
   '/privacidad': 'privacy',

@@ -21,7 +21,7 @@ import '../Account/Account.css';
  * - Background music (play/pause, volume)
  * - Theme toggle (Dark/Light)
  * - Language selector
- * - Account: "Sign in" / account dialog. Games, Crypto and Genealogy need an account and
+ * - Account: "Sign in" / account dialog. Games, Stories, Crypto and Genealogy need an account and
  *   show a lock while signed out (they stay visible so a grown-up finds them).
  */
 const Header = () => {
@@ -35,7 +35,7 @@ const Header = () => {
   const [moreOpen, setMoreOpen] = useState(false);
   const moreRef = useRef(null);
   const { pathname } = useLocation();
-  const moreActive = pathname.startsWith('/games') || pathname.startsWith('/crypto') || pathname.startsWith('/genealogia');
+  const moreActive = ['/games', '/cuentos'].some((p) => pathname.startsWith(p)) || pathname.startsWith('/crypto') || pathname.startsWith('/genealogia');
 
   useEffect(() => {
     if (!moreOpen) return undefined;
@@ -91,6 +91,7 @@ const Header = () => {
                 </button>
                 <ul className="nav-more-list">
                   <li><NavLink to="/games" onClick={handleClose}>{t('games.title')}{lock}</NavLink></li>
+                  <li><NavLink to="/cuentos" onClick={handleClose}>{t('stories.title')}{lock}</NavLink></li>
                   <li><NavLink to="/crypto" onClick={handleClose}>{t('crypto.title')}{lock}</NavLink></li>
                   <li><NavLink to="/genealogia" onClick={handleClose}>{t('genealogy.title')}{lock}</NavLink></li>
                   <InstallMenuItem onOpen={handleClose} />

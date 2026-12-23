@@ -4196,6 +4196,266 @@
       "sounds": "Efectos de sonido"
     }
   },
+  "stories": {
+    "title": "Cuentos",
+    "subtitle": "Elige un cuento, léelo y toca los dibujos: se mueven, se esconden y cambian.",
+    "locked": {
+      "text": "Cincuenta cuentos ilustrados para niños de 4 a 10 años, con dibujos que se tocan y se mueven: clásicos, princesas, fábulas, libros para jugar y cuentos para dormir. Un adulto inicia sesión una vez en este dispositivo.",
+      "button": "Entrar para leer"
+    },
+    "categoriesLabel": "Tipos de cuento",
+    "readCount": "{{done}} de {{total}} leídos",
+    "read": "Leído",
+    "loading": "Abriendo el cuento…",
+    "loadError": "No se pudo abrir el cuento. Comprueba la conexión e inténtalo otra vez.",
+    "retry": "Intentar otra vez",
+    "prev": "Página anterior",
+    "next": "Página siguiente",
+    "pageOf": "Página {{page}} de {{total}}",
+    "picture": "Dibujo de la página {{page}}",
+    "caps": "Letras MAYÚSCULAS",
+    "done": "¡Muy bien!",
+    "end": "Fin",
+    "endText": "Y colorín, colorado, este cuento se ha acabado.",
+    "again": "Leer otra vez",
+    "another": "Otro cuento",
+    "back": "Volver a los cuentos",
+    "categories": {
+      "classics": {
+        "title": "Clásicos",
+        "description": "Los de toda la vida: lobos, cerditos y casitas de chocolate."
+      },
+      "fairy": {
+        "title": "Princesas y magia",
+        "description": "Castillos, hadas, hechizos y finales felices."
+      },
+      "fables": {
+        "title": "Fábulas",
+        "description": "Animales muy listos que nos enseñan algo."
+      },
+      "touch": {
+        "title": "Toca y juega",
+        "description": "Poco texto y mucho que tocar. Para los más pequeños."
+      },
+      "bedtime": {
+        "title": "Para dormir",
+        "description": "Cuentos tranquilos para antes de apagar la luz."
+      }
+    },
+    "hints": {
+      "drag": "Arrastra cada cosa hasta su círculo",
+      "slide": "Sigue el camino de puntos con el dedo",
+      "blow": "Toca varias veces para soplar o empujar",
+      "hide": "Toca para descubrir quién se esconde",
+      "swap": "Toca lo que brilla y mira cómo cambia",
+      "grow": "Toca varias veces para que crezca",
+      "spin": "Toca para que dé vueltas",
+      "note": "Toca para que suene",
+      "tap": "Toca a los personajes"
+    },
+    "books": {
+      "redHood": {
+        "title": "Caperucita Roja",
+        "description": "Una niña, una cesta y un lobo muy preguntón."
+      },
+      "threePigs": {
+        "title": "Los tres cerditos",
+        "description": "¿Qué casa aguantará el soplido del lobo?"
+      },
+      "goldilocks": {
+        "title": "Ricitos de Oro",
+        "description": "Tres platos, tres sillas, tres camas y una sorpresa."
+      },
+      "uglyDuckling": {
+        "title": "El patito feo",
+        "description": "Era diferente… y resultó ser precioso."
+      },
+      "beanstalk": {
+        "title": "Las habichuelas mágicas",
+        "description": "Una planta que llega hasta el castillo de un gigante."
+      },
+      "gingerbread": {
+        "title": "El hombre de jengibre",
+        "description": "¡Corre, corre, que no me pillarás!"
+      },
+      "pussBoots": {
+        "title": "El gato con botas",
+        "description": "Un gato muy listo con unas botas muy grandes."
+      },
+      "sevenKids": {
+        "title": "Los siete cabritillos",
+        "description": "No abras la puerta hasta ver la patita."
+      },
+      "hanselGretel": {
+        "title": "Hansel y Gretel",
+        "description": "Dos hermanos y una casita para comérsela."
+      },
+      "bremen": {
+        "title": "Los músicos de Bremen",
+        "description": "Un burro, un perro, un gato y un gallo hacen una banda."
+      },
+      "sleepingBeauty": {
+        "title": "La Bella Durmiente",
+        "description": "Un castillo entero dormido durante cien años."
+      },
+      "cinderella": {
+        "title": "Cenicienta",
+        "description": "Una calabaza, un baile y un zapato de cristal."
+      },
+      "snowWhite": {
+        "title": "Blancanieves",
+        "description": "Siete amigos pequeñitos y un espejo que habla."
+      },
+      "rapunzel": {
+        "title": "Rapunzel",
+        "description": "La trenza más larga del mundo."
+      },
+      "frogPrince": {
+        "title": "El príncipe rana",
+        "description": "Una promesa es una promesa, aunque sea a una rana."
+      },
+      "princessPea": {
+        "title": "La princesa y el guisante",
+        "description": "¿Se puede notar un guisante debajo de tantos colchones?"
+      },
+      "thumbelina": {
+        "title": "Pulgarcita",
+        "description": "Una niña tan pequeña que cabe en una flor."
+      },
+      "littleMermaid": {
+        "title": "La sirenita",
+        "description": "Una sirena que soñaba con el mundo de arriba."
+      },
+      "beautyBeast": {
+        "title": "La Bella y la Bestia",
+        "description": "Lo más bonito está por dentro."
+      },
+      "elves": {
+        "title": "Los duendes zapateros",
+        "description": "¿Quién hace los zapatos por la noche?"
+      },
+      "boyWolf": {
+        "title": "Pedro y el lobo",
+        "description": "¡Que viene el lobo! ¿Será verdad esta vez?"
+      },
+      "hareTortoise": {
+        "title": "La liebre y la tortuga",
+        "description": "Una carrera que gana quien menos te esperas."
+      },
+      "antGrasshopper": {
+        "title": "La cigarra y la hormiga",
+        "description": "Una canta, la otra trabaja y las dos aprenden."
+      },
+      "lionMouse": {
+        "title": "El león y el ratón",
+        "description": "Hasta el más pequeño puede ser una gran ayuda."
+      },
+      "foxGrapes": {
+        "title": "La zorra y las uvas",
+        "description": "«¡Bah, están verdes!» ¿Seguro?"
+      },
+      "townMouse": {
+        "title": "El ratón de campo y el de ciudad",
+        "description": "Queso con sustos o queso con calma."
+      },
+      "crowPitcher": {
+        "title": "El cuervo y la jarra",
+        "description": "Un cuervo sediento con una idea genial."
+      },
+      "goldenEggs": {
+        "title": "La gallina de los huevos de oro",
+        "description": "¿Qué pasa cuando se quiere todo de golpe?"
+      },
+      "foxStork": {
+        "title": "La zorra y la cigüeña",
+        "description": "Una cena, dos platos y una pequeña lección."
+      },
+      "northWind": {
+        "title": "El viento y el sol",
+        "description": "¿Quién le quitará el abrigo al viajero?"
+      },
+      "whoHides": {
+        "title": "¿Quién se esconde?",
+        "description": "Puertas, hojas y regalos con sorpresa."
+      },
+      "rainbowCloud": {
+        "title": "La nube que quería un arcoíris",
+        "description": "Un poco de lluvia, un poco de sol y… ¡colores!"
+      },
+      "farmWakes": {
+        "title": "La granja se despierta",
+        "description": "Despierta a los animales y dales el desayuno."
+      },
+      "snowFriend": {
+        "title": "Un amigo de nieve",
+        "description": "Haz un muñeco de nieve… ¡que habla!"
+      },
+      "littleSeed": {
+        "title": "La semillita",
+        "description": "Plántala, riégala y mira cómo crece."
+      },
+      "moonTrip": {
+        "title": "Viaje a la luna",
+        "description": "Tres, dos, uno… ¡despegue!"
+      },
+      "underSea": {
+        "title": "Bajo el mar",
+        "description": "Burbujas, escondites y un cofre misterioso."
+      },
+      "birthday": {
+        "title": "El cumpleaños de Tito",
+        "description": "Globos, tarta, velas y regalos."
+      },
+      "forestBand": {
+        "title": "La orquesta del bosque",
+        "description": "Toca los tambores, el xilófono y el coro de pájaros."
+      },
+      "colorTrain": {
+        "title": "El tren de los colores",
+        "description": "Cada vagón lleva cosas de su color."
+      },
+      "sleepyForest": {
+        "title": "El bosque se va a dormir",
+        "description": "Da las buenas noches a todos los animales."
+      },
+      "sleepyMoon": {
+        "title": "La luna que no podía dormir",
+        "description": "Una almohada de nubes, una nana y un gorro."
+      },
+      "fallenStar": {
+        "title": "La estrella que se cayó",
+        "description": "Un niño la ayuda a volver al cielo."
+      },
+      "countSheep": {
+        "title": "Contando ovejas",
+        "description": "Una, dos, tres… y la cuarta no quiere saltar."
+      },
+      "lostTeddy": {
+        "title": "El osito perdido",
+        "description": "¿Dónde estará? Sin él no hay quien duerma."
+      },
+      "lighthouse": {
+        "title": "El faro que cuidaba del mar",
+        "description": "Una luz en la noche para que nadie se pierda."
+      },
+      "monsterBed": {
+        "title": "El monstruo de debajo de la cama",
+        "description": "Es pequeñito, suave y tiene miedo a la oscuridad."
+      },
+      "dreamBoat": {
+        "title": "El barco de los sueños",
+        "description": "Una cama que navega sobre las nubes."
+      },
+      "owlDay": {
+        "title": "El búho que quería ver el sol",
+        "description": "Un día entero sin dormir."
+      },
+      "rainyNight": {
+        "title": "Noche de tormenta",
+        "description": "Cuando la lluvia se convierte en música."
+      }
+    }
+  },
   "projects": {
     "defragg": {
       "description": "Videojuego educativo con enfoque en ciberseguridad, diseñado como FPS en Unity. El jugador controla un personaje simbólico (un ordenador) que combate amenazas digitales mediante disparos de antivirus."
@@ -4669,6 +4929,7 @@
         "certifications": "Certificaciones",
         "contact": "Contacto",
         "games": "Juegos",
+        "stories": "Cuentos",
         "crypto": "Cripto",
         "genealogy": "Genealogía",
         "privacy": "Privacidad",
@@ -5118,7 +5379,7 @@
       {
         "title": "Cuentas",
         "paragraphs": [
-          "Para usar los juegos y las páginas Crypto y Genealogía hace falta que un adulto inicie sesión. Dentro de los juegos, crear un jugador es opcional: solo sirve para guardar las puntuaciones de un niño y mostrarlas en las clasificaciones, y debe hacerlo su padre, madre o tutor.",
+          "Para usar los juegos, los cuentos y las páginas Crypto y Genealogía hace falta que un adulto inicie sesión. Dentro de los juegos, crear un jugador es opcional: solo sirve para guardar las puntuaciones de un niño y mostrarlas en las clasificaciones, y debe hacerlo su padre, madre o tutor.",
           "Cuando un adulto inicia sesión, guardamos su correo o el identificador de la cuenta del servicio que elija (Google, Apple, Microsoft y otros). Ese servicio puede compartir también el nombre y la foto de perfil de la cuenta del adulto; nunca los mostramos ni los usamos.",
           "Del niño solo guardamos un apodo formado con palabras fijas (un animal, una palabra y un número, sin nada escrito a mano), su mejor puntuación en cada juego con clasificación y la fecha en que el adulto dio su consentimiento. No recogemos su nombre real, edad, foto, ubicación ni datos de contacto.",
           "Sorteo de Navidad (del 1 de diciembre al 6 de enero): a cada jugador se le asigna un único boleto de 5 cifras, que se guarda junto a su jugador y se borra con él. Es gratis, sin compra, y solo se ve desde la cuenta del propio jugador. Si ganas, nos escribes tú por el formulario de contacto y solo entonces tratamos los datos que nos envíes para entregar el regalo.",
@@ -5140,7 +5401,7 @@
       {
         "title": "Lo que se guarda en tu dispositivo",
         "paragraphs": [
-          "Si aceptas las cookies de preferencias, la web guarda ajustes en tu dispositivo, como el tema, el idioma, la música, la voz, la nieve de Navidad, si ya has visto el aviso de «añadir a la pantalla de inicio», el progreso de los juegos, el modo de juego (Peques o Mayores) y el límite de tiempo de juego. Sin consentimiento solo se mantienen mientras la página está abierta. Si inicias sesión, la sesión también se guarda en el dispositivo para que no tengas que volver a entrar. Nada de esto se usa para seguirte.",
+          "Si aceptas las cookies de preferencias, la web guarda ajustes en tu dispositivo, como el tema, el idioma, la música, la voz, la nieve de Navidad, si ya has visto el aviso de «añadir a la pantalla de inicio», el progreso de los juegos, los cuentos leídos, el modo de juego (Peques o Mayores) y el límite de tiempo de juego. Sin consentimiento solo se mantienen mientras la página está abierta. Si inicias sesión, la sesión también se guarda en el dispositivo para que no tengas que volver a entrar. Nada de esto se usa para seguirte.",
           "Las fotos que subes al juego de puzzles nunca salen de tu dispositivo: se recortan y se cortan en piezas en tu navegador. Si aceptas las cookies de preferencias o juegas con una cuenta iniciada, las partidas a medias (con su foto) se guardan en el almacenamiento de tu navegador (nunca se suben a la cuenta) para poder seguirlas otro día, y se borran al terminar el puzzle o al borrar la partida. Sin consentimiento solo se mantienen mientras la página está abierta.",
           "El juego «Inventa historias» puede grabar con el micrófono la historia que cuenta el niño, solo si se pulsa «Grabar» y el navegador da permiso. La grabación se queda en la memoria de la página para escucharla: nunca se envía ni se guarda, y se borra al cambiar de historia o al cerrar el juego."
         ]
@@ -5160,7 +5421,7 @@
       {
         "title": "Tiempo en cada sección",
         "paragraphs": [
-          "Para saber qué partes de la web se usan, la web mide los segundos que cada visita pasa en cada sección (juegos, currículo, cripto…), solo mientras la pestaña está visible, y el juego abierto. Se guarda en Supabase con un identificador al azar que solo vive en la memoria de la pestaña (sin cookies ni almacenamiento); no se guarda tu IP. Si has iniciado sesión, esa actividad queda asociada a tu cuenta y solo la ve el administrador; se borra al borrar la cuenta. Si tu navegador envía «No rastrear», no se mide nada."
+          "Para saber qué partes de la web se usan, la web mide los segundos que cada visita pasa en cada sección (juegos, cuentos, currículo, cripto…), solo mientras la pestaña está visible, y el juego o cuento abierto. Se guarda en Supabase con un identificador al azar que solo vive en la memoria de la pestaña (sin cookies ni almacenamiento); no se guarda tu IP. Si has iniciado sesión, esa actividad queda asociada a tu cuenta y solo la ve el administrador; se borra al borrar la cuenta. Si tu navegador envía «No rastrear», no se mide nada."
         ]
       },
       {
@@ -5193,9 +5454,9 @@
     "signIn": "Entrar",
     "title": "Tu cuenta",
     "signedInAs": "Has iniciado sesión como",
-    "help": "Con esta cuenta puedes usar los juegos y Crypto. Los jugadores para las clasificaciones se crean en la página de juegos.",
+    "help": "Con esta cuenta puedes usar los juegos, los cuentos y Crypto. Los jugadores para las clasificaciones se crean en la página de juegos.",
     "signOut": "Cerrar sesión",
-    "signInIntro": "Inicia sesión para abrir los juegos y las páginas Crypto y Genealogía. Es gratis y solo guardamos tu correo o el identificador del servicio que elijas.",
+    "signInIntro": "Inicia sesión para abrir los juegos, los cuentos y las páginas Crypto y Genealogía. Es gratis y solo guardamos tu correo o el identificador del servicio que elijas.",
     "gateIntro": "Iniciar sesión es para adultos. Responde primero a esta pregunta:",
     "locked": "Necesita iniciar sesión",
     "lockedNote": "Lo profesional (acerca de mí, portfolio, CV, certificaciones y contacto) se puede ver sin cuenta.",
