@@ -6,7 +6,7 @@ import './Donate.css';
 const DONATE_URL = import.meta.env.VITE_DONATE_URL || '';
 
 // Zonas donde no aparece: juegos (los niños no deben pulsar enlaces externos) y panel privado.
-const HIDDEN_ON = ['/games', '/panel-privado-8743'];
+const HIDDEN_ON = ['/games', '/cuentos', '/panel-privado-8743'];
 
 // Cerdito hucha: cuerpo rosa, ranura, orejas, hocico, patas y cola rizada.
 const PiggyBank = () => (

@@ -4175,6 +4175,266 @@
       "sounds": "Sound effects"
     }
   },
+  "stories": {
+    "title": "Stories",
+    "subtitle": "Pick a story, read it and touch the pictures: they move, hide and change.",
+    "locked": {
+      "text": "Fifty illustrated stories for children aged 4 to 10, with pictures to touch and move: classics, princesses, fables, play books and bedtime stories. A grown-up signs in once on this device.",
+      "button": "Sign in to read"
+    },
+    "categoriesLabel": "Kinds of story",
+    "readCount": "{{done}} of {{total}} read",
+    "read": "Read",
+    "loading": "Opening the story…",
+    "loadError": "The story could not be opened. Check your connection and try again.",
+    "retry": "Try again",
+    "prev": "Previous page",
+    "next": "Next page",
+    "pageOf": "Page {{page}} of {{total}}",
+    "picture": "Picture on page {{page}}",
+    "caps": "CAPITAL letters",
+    "done": "Well done!",
+    "end": "The end",
+    "endText": "And they all lived happily ever after.",
+    "again": "Read again",
+    "another": "Another story",
+    "back": "Back to the stories",
+    "categories": {
+      "classics": {
+        "title": "Classics",
+        "description": "The all-time favourites: wolves, little pigs and gingerbread houses."
+      },
+      "fairy": {
+        "title": "Princesses and magic",
+        "description": "Castles, fairies, spells and happy endings."
+      },
+      "fables": {
+        "title": "Fables",
+        "description": "Very clever animals with something to teach us."
+      },
+      "touch": {
+        "title": "Touch and play",
+        "description": "Few words and lots to touch. For the little ones."
+      },
+      "bedtime": {
+        "title": "Bedtime",
+        "description": "Quiet stories for just before lights out."
+      }
+    },
+    "hints": {
+      "drag": "Drag each thing to its circle",
+      "slide": "Follow the dotted path with your finger",
+      "blow": "Tap several times to blow or push",
+      "hide": "Tap to find out who is hiding",
+      "swap": "Tap what glows and watch it change",
+      "grow": "Tap several times to make it grow",
+      "spin": "Tap to make it spin",
+      "note": "Tap to make it play a sound",
+      "tap": "Tap the characters"
+    },
+    "books": {
+      "redHood": {
+        "title": "Little Red Riding Hood",
+        "description": "A girl, a basket and a very nosy wolf."
+      },
+      "threePigs": {
+        "title": "The Three Little Pigs",
+        "description": "Which house will stand up to the wolf’s puff?"
+      },
+      "goldilocks": {
+        "title": "Goldilocks",
+        "description": "Three bowls, three chairs, three beds and a surprise."
+      },
+      "uglyDuckling": {
+        "title": "The Ugly Duckling",
+        "description": "He was different… and turned out to be beautiful."
+      },
+      "beanstalk": {
+        "title": "Jack and the Beanstalk",
+        "description": "A plant that reaches a giant’s castle."
+      },
+      "gingerbread": {
+        "title": "The Gingerbread Man",
+        "description": "Run, run, as fast as you can!"
+      },
+      "pussBoots": {
+        "title": "Puss in Boots",
+        "description": "A very clever cat in very big boots."
+      },
+      "sevenKids": {
+        "title": "The Seven Little Kids",
+        "description": "Don’t open the door until you see the paw."
+      },
+      "hanselGretel": {
+        "title": "Hansel and Gretel",
+        "description": "A brother, a sister and a house good enough to eat."
+      },
+      "bremen": {
+        "title": "The Bremen Town Musicians",
+        "description": "A donkey, a dog, a cat and a rooster start a band."
+      },
+      "sleepingBeauty": {
+        "title": "Sleeping Beauty",
+        "description": "A whole castle asleep for a hundred years."
+      },
+      "cinderella": {
+        "title": "Cinderella",
+        "description": "A pumpkin, a ball and a glass slipper."
+      },
+      "snowWhite": {
+        "title": "Snow White",
+        "description": "Seven tiny friends and a talking mirror."
+      },
+      "rapunzel": {
+        "title": "Rapunzel",
+        "description": "The longest plait in the world."
+      },
+      "frogPrince": {
+        "title": "The Frog Prince",
+        "description": "A promise is a promise, even to a frog."
+      },
+      "princessPea": {
+        "title": "The Princess and the Pea",
+        "description": "Can you feel a pea under so many mattresses?"
+      },
+      "thumbelina": {
+        "title": "Thumbelina",
+        "description": "A girl so tiny she fits in a flower."
+      },
+      "littleMermaid": {
+        "title": "The Little Mermaid",
+        "description": "A mermaid who dreamed of the world above."
+      },
+      "beautyBeast": {
+        "title": "Beauty and the Beast",
+        "description": "The most beautiful part is on the inside."
+      },
+      "elves": {
+        "title": "The Elves and the Shoemaker",
+        "description": "Who makes the shoes at night?"
+      },
+      "boyWolf": {
+        "title": "The Boy Who Cried Wolf",
+        "description": "The wolf is coming! Is it true this time?"
+      },
+      "hareTortoise": {
+        "title": "The Hare and the Tortoise",
+        "description": "A race won by the one you least expect."
+      },
+      "antGrasshopper": {
+        "title": "The Ant and the Grasshopper",
+        "description": "One sings, one works, and both of them learn."
+      },
+      "lionMouse": {
+        "title": "The Lion and the Mouse",
+        "description": "Even the smallest friend can be a big help."
+      },
+      "foxGrapes": {
+        "title": "The Fox and the Grapes",
+        "description": "“Bah, they’re sour!” Are you sure?"
+      },
+      "townMouse": {
+        "title": "The Town Mouse and the Country Mouse",
+        "description": "Cheese with frights or cheese in peace."
+      },
+      "crowPitcher": {
+        "title": "The Crow and the Pitcher",
+        "description": "A thirsty crow with a brilliant idea."
+      },
+      "goldenEggs": {
+        "title": "The Hen That Laid Golden Eggs",
+        "description": "What happens when you want everything at once?"
+      },
+      "foxStork": {
+        "title": "The Fox and the Stork",
+        "description": "A dinner, two dishes and a little lesson."
+      },
+      "northWind": {
+        "title": "The North Wind and the Sun",
+        "description": "Who will get the traveller to take off his coat?"
+      },
+      "whoHides": {
+        "title": "Who Is Hiding?",
+        "description": "Doors, leaves and presents with a surprise."
+      },
+      "rainbowCloud": {
+        "title": "The Cloud Who Wanted a Rainbow",
+        "description": "A little rain, a little sun and… colours!"
+      },
+      "farmWakes": {
+        "title": "The Farm Wakes Up",
+        "description": "Wake the animals and give them breakfast."
+      },
+      "snowFriend": {
+        "title": "A Snowy Friend",
+        "description": "Build a snowman… who can talk!"
+      },
+      "littleSeed": {
+        "title": "The Little Seed",
+        "description": "Plant it, water it and watch it grow."
+      },
+      "moonTrip": {
+        "title": "A Trip to the Moon",
+        "description": "Three, two, one… blast off!"
+      },
+      "underSea": {
+        "title": "Under the Sea",
+        "description": "Bubbles, hiding places and a mysterious chest."
+      },
+      "birthday": {
+        "title": "Teddy’s Birthday",
+        "description": "Balloons, cake, candles and presents."
+      },
+      "forestBand": {
+        "title": "The Forest Band",
+        "description": "Play the drums, the xylophone and the bird choir."
+      },
+      "colorTrain": {
+        "title": "The Colour Train",
+        "description": "Each wagon carries things of its own colour."
+      },
+      "sleepyForest": {
+        "title": "The Forest Goes to Sleep",
+        "description": "Say good night to all the animals."
+      },
+      "sleepyMoon": {
+        "title": "The Moon Who Couldn’t Sleep",
+        "description": "A cloud pillow, a lullaby and a nightcap."
+      },
+      "fallenStar": {
+        "title": "The Star That Fell",
+        "description": "A boy helps it get back to the sky."
+      },
+      "countSheep": {
+        "title": "Counting Sheep",
+        "description": "One, two, three… and the fourth won’t jump."
+      },
+      "lostTeddy": {
+        "title": "The Lost Teddy",
+        "description": "Where can he be? No one can sleep without him."
+      },
+      "lighthouse": {
+        "title": "The Lighthouse That Watched the Sea",
+        "description": "A light in the night so no one gets lost."
+      },
+      "monsterBed": {
+        "title": "The Monster Under the Bed",
+        "description": "It’s tiny, soft and afraid of the dark."
+      },
+      "dreamBoat": {
+        "title": "The Dream Boat",
+        "description": "A bed that sails over the clouds."
+      },
+      "owlDay": {
+        "title": "The Owl Who Wanted to See the Sun",
+        "description": "A whole day without sleeping."
+      },
+      "rainyNight": {
+        "title": "Stormy Night",
+        "description": "When the rain turns into music."
+      }
+    }
+  },
   "projects": {
     "defragg": {
       "description": "Educational video game focused on cybersecurity, designed as a first-person shooter in Unity. The player controls a symbolic character (a computer) who eliminates digital threats by shooting antivirus packets."
@@ -4648,6 +4908,7 @@
         "certifications": "Certifications",
         "contact": "Contact",
         "games": "Games",
+        "stories": "Stories",
         "crypto": "Crypto",
         "genealogy": "Genealogy",
         "privacy": "Privacy",
@@ -5097,7 +5358,7 @@
       {
         "title": "Accounts",
         "paragraphs": [
-          "A grown-up must sign in to use the games and the Crypto and Genealogy pages. Inside the games, creating a player is optional: it only lets a child's scores be saved and shown in the rankings, and it must be done by a parent or guardian.",
+          "A grown-up must sign in to use the games, the stories and the Crypto and Genealogy pages. Inside the games, creating a player is optional: it only lets a child's scores be saved and shown in the rankings, and it must be done by a parent or guardian.",
           "When a grown-up signs in, we store their email address or the account ID of the service they choose (Google, Apple, Microsoft and others). That service may also share the name and profile picture of the grown-up's account; we never show or use them.",
           "For the child we store only a nickname made from fixed words (an animal, a word and a number, with nothing typed by hand), the best score in each ranked game, and the date the grown-up gave consent. We do not collect the child's real name, age, photo, location or contact details.",
           "Christmas raffle (1 December to 6 January): each player is given a single 5-digit ticket, stored with their player and deleted with it. It is free, requires no purchase, and is only visible from the player's own account. If you win, you write to us through the contact form and only then do we handle the details you send to deliver the gift.",
@@ -5119,7 +5380,7 @@
       {
         "title": "Saved on your device",
         "paragraphs": [
-          "With your consent to preference cookies, the site saves settings on your device, such as theme, language, music, voice, Christmas snow, whether you have seen the “add to home screen” hint, game progress, the game mode (Little ones or Older) and play-time limits. Without consent they are kept only while the page is open. If you sign in, the sign-in session is also saved on the device so you stay signed in. None of this is used to track you.",
+          "With your consent to preference cookies, the site saves settings on your device, such as theme, language, music, voice, Christmas snow, whether you have seen the “add to home screen” hint, game progress, the stories read, the game mode (Little ones or Older) and play-time limits. Without consent they are kept only while the page is open. If you sign in, the sign-in session is also saved on the device so you stay signed in. None of this is used to track you.",
           "Photos you upload to the jigsaw game never leave your device: they are cropped and cut into pieces in your browser. If you accept preference cookies or play signed in to an account, unfinished puzzles (with their photo) are kept in your browser storage (never uploaded to the account) so you can continue another day, and they are deleted when you finish the puzzle or delete it. Without consent they only last while the page is open.",
           "The “Story Maker” game can record the story a child tells with the microphone, only if “Record” is pressed and the browser gives permission. The recording stays in the page memory so you can listen to it: it is never sent or saved, and it is deleted when you change story or close the game."
         ]
@@ -5139,7 +5400,7 @@
       {
         "title": "Time in each section",
         "paragraphs": [
-          "To know which parts of the site are used, the site measures the seconds each visit spends in each section (games, resume, crypto…), only while the tab is visible, plus which game is open. It is stored in Supabase with a random identifier that only lives in the tab's memory (no cookies or storage); your IP is not stored. If you are signed in, that activity is tied to your account and only the administrator can see it; it is deleted with the account. If your browser sends \"Do Not Track\", nothing is measured."
+          "To know which parts of the site are used, the site measures the seconds each visit spends in each section (games, stories, resume, crypto…), only while the tab is visible, plus which game or story is open. It is stored in Supabase with a random identifier that only lives in the tab's memory (no cookies or storage); your IP is not stored. If you are signed in, that activity is tied to your account and only the administrator can see it; it is deleted with the account. If your browser sends \"Do Not Track\", nothing is measured."
         ]
       },
       {
@@ -5172,9 +5433,9 @@
     "signIn": "Sign in",
     "title": "Your account",
     "signedInAs": "You are signed in as",
-    "help": "This account opens the games and Crypto. Players for the rankings are created on the games page.",
+    "help": "This account opens the games, the stories and Crypto. Players for the rankings are created on the games page.",
     "signOut": "Sign out",
-    "signInIntro": "Sign in to open the games and the Crypto and Genealogy pages. It's free, and we only store your email address or the ID of the service you choose.",
+    "signInIntro": "Sign in to open the games, the stories and the Crypto and Genealogy pages. It's free, and we only store your email address or the ID of the service you choose.",
     "gateIntro": "Signing in is for grown-ups. First, answer this question:",
     "locked": "Requires signing in",
     "lockedNote": "The professional pages (about me, portfolio, CV, certifications and contact) are open to everyone.",

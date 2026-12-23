@@ -63,5 +63,8 @@ jobs:
       - name: Letters and numbers games
         run: npm run verify:learning-games
 
+      - name: Stories (texts, pictures and pages)
+        run: npm run verify:stories
+
       - name: Voice phrase list is up to date
         run: npm run voice:check

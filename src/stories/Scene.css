@@ -5,6 +5,7 @@
 .st-item.is-drag { cursor: grab; touch-action: none; }
 .st-item.is-held { cursor: grabbing; transition: none; filter: drop-shadow(0 10px 6px rgba(30, 20, 60, 0.3)); }
 .st-item:not(.is-active) { pointer-events: none; }
+.st-hit { fill: transparent; } /* agranda la zona que se toca en los dibujos pequeños */
 .st-item:focus { outline: none; }
 .st-item:focus-visible .st-size { filter: drop-shadow(0 0 5px #fff) drop-shadow(0 0 5px #4f46e5); }
 .st-size { transition: transform 0.5s cubic-bezier(0.3, 1.5, 0.5, 1); }

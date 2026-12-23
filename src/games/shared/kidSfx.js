@@ -65,6 +65,8 @@ export const kidSfx = {
   oops: () => tone(300, { dur: 0.18, type: 'triangle', to: 190 }),
   munch: () => [0, 0.09].forEach((at) => tone(210, { at, dur: 0.07, type: 'square', vol: 0.05, to: 120 })),
   burp: () => tone(120, { dur: 0.35, type: 'sawtooth', vol: 0.07, to: 70 }),
+  /** Pasar la página de un cuento. */
+  page: () => tone(260, { dur: 0.16, type: 'triangle', vol: 0.09, to: 520 }),
   hop: () => tone(280, { dur: 0.2, to: 640 }),
   whistle: () => [0, 0.28].forEach((at, i) => [740, 932].forEach((f) => tone(f, { at, dur: i ? 0.55 : 0.2, type: 'triangle', vol: 0.07 }))),
   /** Nota que sube por la escala: el paso n de una cadena (unir puntos, contar). */

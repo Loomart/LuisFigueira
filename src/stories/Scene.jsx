@@ -7,6 +7,7 @@ import { actionOf, artProps, goalsOf } from './pageFormat';
 import './Scene.css';
 
 const DROP_RADIUS = 85;
+const TARGET_GAP = 45; // sitios más juntos que esto comparten círculo
 const GROW_TAPS = 3;
 const POPS = ['❤️', '⭐', '✨', '🎵'];
 const HINGED = new Set(['door', 'doors', 'barndoor', 'curtain']);
@@ -126,7 +127,7 @@ const Item = ({ item, n, svgRef, onGoal, onSlide, goalsDone, goalsTotal, slideAt
   const swapped = act === 'swap' && on ? o.swap : null;
   const kind = swapped?.k || k;
   const props = { ...artProps(o), ...swapped };
-  delete props.k; delete props.x; delete props.y; delete props.s;
+  delete props.k; delete props.x; delete props.y; delete props.s; delete props.o;
   let pos = at || [x, y];
   if (swapped) pos = [swapped.x ?? x, swapped.y ?? y];
   let size = swapped?.s ?? s;
@@ -135,7 +136,7 @@ const Item = ({ item, n, svgRef, onGoal, onSlide, goalsDone, goalsTotal, slideAt
 
   const goal = !!act;
   const active = !still && !o.still && (goal || isAlive(k) || o.pop) && !(move && done && o.gone);
-  let opacity = o.o ?? 1;
+  let opacity = swapped?.o ?? o.o ?? 1;
   if (o.fade === 'in') opacity *= slideAt;
   if (o.fade === 'out') opacity *= 1 - slideAt;
   const gone = (done && o.gone) || (act === 'blow' && done && !o.stay);
@@ -180,6 +181,7 @@ const Item = ({ item, n, svgRef, onGoal, onSlide, goalsDone, goalsTotal, slideAt
             className="st-size"
             style={{ transform: `rotate(${(o.r || 0) + (act === 'spin' ? taps * 360 : 0)}deg) scale(${size * (o.flip ? -1 : 1)}, ${size})` }}
           >
+            {(move || act === 'blow' || act === 'swap') && !still && !(move && done) && <circle className="st-hit" cy={-28 / size} r={40 / size} />}
             {!cover || done || HINGED.has(cover) || still ? <Art k={kind} {...props} /> : <g className="st-peek"><Art k={kind} {...props} /></g>}
           </g>
         </g>
@@ -219,7 +221,7 @@ const Scene = ({ page, onDone, still, label }) => {
   const targets = still ? [] : page.i
     .map((it, n) => ({ n, to: it[4]?.drag }))
     .filter(({ n, to }) => to && !doneSet.has(n))
-    .filter(({ to }, i, list) => list.findIndex((q) => q.to[0] === to[0] && q.to[1] === to[1]) === i);
+    .filter(({ to }, i, list) => !list.slice(0, i).some((q) => Math.hypot(q.to[0] - to[0], q.to[1] - to[1]) < TARGET_GAP));
 
   return (
     <svg

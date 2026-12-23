@@ -7,7 +7,7 @@ export const CHRISTMAS = {
   start: { month: 11, day: 1 },
   end: { month: 0, day: 6 },
   // Rutas donde no aparece el regalo (juegos de niños y panel privado). La nieve sí.
-  giftHiddenOn: ['/games', '/panel-privado-8743'],
+  giftHiddenOn: ['/games', '/cuentos', '/panel-privado-8743'],
   // Primer regalo a los pocos segundos; después, una pausa al azar entre pasadas.
   giftFirstDelayMs: 7000,
   giftGapMs: [30000, 55000],

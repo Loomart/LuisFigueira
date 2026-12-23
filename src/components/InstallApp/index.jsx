@@ -21,7 +21,7 @@ export default function InstallApp() {
   const { pathname } = useLocation();
   const [visible, setVisible] = useState(false);
   const [guide, setGuide] = useState(false);
-  const allowed = !pathname.startsWith('/games') && !pathname.startsWith('/panel-privado');
+  const allowed = !pathname.startsWith('/games') && !pathname.startsWith('/cuentos') && !pathname.startsWith('/panel-privado');
   const ready = Boolean(consent?.decided) && allowed;
 
   useEffect(() => {
