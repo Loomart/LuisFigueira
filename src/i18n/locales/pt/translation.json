@@ -544,6 +544,10 @@
       "frogJump": {
         "title": "A rã saltadora",
         "description": "Salta de folha em folha pelos números e apanha moscas."
+      },
+      "nativity": {
+        "title": "Monta o presépio",
+        "description": "Põe cada figura no seu lugar, resolve adivinhas e cria o teu próprio presépio."
       }
     },
     "ticTacToe": {
@@ -4178,6 +4182,152 @@
     },
     "learnKit": {
       "sounds": "Efeitos de som"
+    },
+    "nativity": {
+      "intro": "Vamos montar o presépio! Escolhe uma zona e coloca as suas figuras.",
+      "introDone": "O presépio está completo! Vê como brilha à noite.",
+      "progress": "Zonas montadas: {{done}} de {{total}}",
+      "menu": "O presépio",
+      "prompt": "Leva cada figura até à sua sombra.",
+      "zoneDone": "Muito bem! Que bonito está o presépio!",
+      "riddlesDone": "Acertaste em todas as adivinhas!",
+      "freeHello": "Este é o teu presépio. Muda o que quiseres.",
+      "swipe": "Move o presépio para os lados para o veres inteiro.",
+      "night": "Noite",
+      "day": "Dia",
+      "addMore": "Junta mais",
+      "remove": "Tirar",
+      "reset": "Começar de novo",
+      "resetAsk": "Voltar a pôr tudo como no início?",
+      "yes": "Sim",
+      "no": "Não",
+      "groups": {
+        "build": "Montar",
+        "riddles": "Adivinhas",
+        "free": "Brincar à vontade"
+      },
+      "levels": {
+        "portal": "O estábulo",
+        "farm": "A capoeira",
+        "flock": "Os pastores",
+        "river": "O rio",
+        "market": "O mercado",
+        "castle": "O castelo",
+        "kings": "Os Reis Magos",
+        "riddles1": "Adivinhas fáceis",
+        "riddles2": "Adivinhas médias",
+        "riddles3": "Adivinhas difíceis",
+        "free": "O meu presépio"
+      },
+      "names": {
+        "comet": "a estrela",
+        "angel": "o anjo",
+        "mary": "Maria",
+        "joseph": "José",
+        "manger": "o Menino Jesus",
+        "ox": "a vaca",
+        "donkey": "o burro",
+        "hen": "a galinha",
+        "rooster": "o galo",
+        "pig": "o porquinho",
+        "orange": "a laranjeira",
+        "farmwoman": "a agricultora",
+        "bridge": "a ponte",
+        "washer": "a lavadeira",
+        "fisher": "o pescador",
+        "duck": "o pato",
+        "well": "o poço",
+        "shepherd": "o pastor",
+        "campfire": "a fogueira",
+        "sheep": "a ovelha",
+        "lamb": "a ovelhinha",
+        "dog": "o cão",
+        "oven": "o forno",
+        "baker": "o padeiro",
+        "chestnut": "a vendedora de castanhas",
+        "potter": "a oleira",
+        "goose": "o ganso",
+        "fort": "o castelo",
+        "soldier": "o soldado",
+        "mill": "o moinho",
+        "miller": "o moleiro",
+        "palm": "a palmeira",
+        "melchior": "Belchior",
+        "gaspar": "Gaspar",
+        "balthazar": "Baltasar",
+        "page": "o pajem"
+      },
+      "facts": {
+        "comet": "A estrela mostra onde está o estábulo.",
+        "angel": "O anjo dá a boa notícia.",
+        "mary": "Maria cuida do Menino.",
+        "joseph": "José está ao lado de Maria.",
+        "manger": "O Menino Jesus dorme na manjedoura.",
+        "ox": "A vaca aquece todos com o seu bafo.",
+        "donkey": "O burro levou Maria até Belém.",
+        "hen": "A galinha põe ovos.",
+        "rooster": "O galo acorda toda a gente de manhã.",
+        "pig": "O porquinho procura bolotas no chão.",
+        "orange": "A laranjeira está cheia de laranjas.",
+        "farmwoman": "A agricultora dá milho às galinhas.",
+        "bridge": "A ponte serve para atravessar o rio.",
+        "washer": "A lavadeira lava a roupa no rio.",
+        "fisher": "O pescador pescou um peixe.",
+        "duck": "O pato nada no rio.",
+        "well": "O poço guarda água fresca.",
+        "shepherd": "O pastor cuida das suas ovelhas.",
+        "campfire": "A fogueira aquece os pastores.",
+        "sheep": "A ovelha dá lã muito macia.",
+        "lamb": "A ovelhinha segue a mãe.",
+        "dog": "O cão guarda o rebanho.",
+        "oven": "O forno está muito quente.",
+        "baker": "O padeiro faz pão.",
+        "chestnut": "A vendedora assa castanhas.",
+        "potter": "A oleira faz jarras de barro.",
+        "goose": "O ganso nada no lago.",
+        "fort": "O castelo está no alto da montanha.",
+        "soldier": "O soldado vigia da torre.",
+        "mill": "O moinho mói o trigo com o vento.",
+        "miller": "O moleiro leva um saco de farinha.",
+        "palm": "A palmeira dá tâmaras.",
+        "melchior": "Belchior leva ouro.",
+        "gaspar": "Gaspar leva incenso.",
+        "balthazar": "Baltasar leva mirra.",
+        "page": "O pajem ilumina o caminho com a sua lanterna."
+      },
+      "riddles": {
+        "rooster": "Quem canta cocorocó ao nascer do sol?",
+        "washer": "Quem lava a roupa no rio?",
+        "pig": "Quem é cor-de-rosa e faz oinc, oinc?",
+        "baker": "Quem faz o pão?",
+        "hen": "Quem põe ovos na capoeira?",
+        "fisher": "Quem pescou um peixe?",
+        "dog": "Quem ajuda o pastor e faz ão, ão?",
+        "mill": "Tenho velas e giro com o vento. O que sou?",
+        "comet": "Brilho no céu e tenho uma cauda muito comprida. O que sou?",
+        "well": "Estou cheio de água, mas não sou o rio. O que sou?",
+        "donkey": "Tenho as orelhas muito compridas e levei Maria. Quem sou?",
+        "chestnut": "Vendo uma coisa quentinha que sai do lume. Quem sou?",
+        "bridge": "Todos me pisam para não molhar os pés. O que sou?",
+        "soldier": "Tenho capacete, lança e escudo. Quem sou?",
+        "melchior": "Sou rei e tenho a barba branca. Quem sou?",
+        "palm": "Sou alta, não tenho ramos e dou tâmaras. O que sou?",
+        "joseph": "Sou carpinteiro e estou ao lado de Maria. Quem sou?",
+        "oven": "Tenho fogo na barriga e dão-me massa de pão. O que sou?",
+        "balthazar": "Sou rei e não uso coroa, uso turbante. Quem sou?",
+        "angel": "Tenho asas, mas não sou um pássaro. Quem sou?",
+        "potter": "Com barro e água faço jarras. Quem sou?"
+      },
+      "extras": {
+        "sheep": "Ovelha",
+        "hen": "Galinha",
+        "rabbit": "Coelho",
+        "palm": "Palmeira",
+        "tree": "Pinheiro",
+        "house": "Casa",
+        "rock": "Pedra",
+        "campfire": "Fogueira"
+      }
     }
   },
   "stories": {
@@ -4489,6 +4639,10 @@
       "roscon": {
         "title": "O bolo-rei com surpresa",
         "description": "A quem calhará a figurinha? E a fava?"
+      },
+      "nativityLamb": {
+        "title": "A ovelhinha do presépio",
+        "description": "À noite, as figuras do presépio acordam. Falta uma ovelhinha!"
       }
     }
   },
@@ -4787,6 +4941,9 @@
         "frogJump": {
           "rounds": "Saltos por nível (em «Saltos grandes», 2)",
           "hints": "Pistas: após 2 falhas, a folha certa ilumina-se"
+        },
+        "nativity": {
+          "hints": "Pistas: após 2 falhas numa adivinha, a figura certa pulsa"
         }
       },
       "pick": "Escolhe um jogo",

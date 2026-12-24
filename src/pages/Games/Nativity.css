@@ -1,0 +1,40 @@
+.nv-board { display: block; height: auto; border-radius: 18px; border: 3px solid #a8713c; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.nv-hero { width: min(640px, 100%); height: auto; border-radius: 18px; border: 3px solid #a8713c; }
+.nv-menu h3 { margin-top: 0.4rem; }
+
+.nv-tray { fill: #c79a62; }
+.nv-slot { fill: #f3dfbd; stroke: #a8713c; stroke-width: 2; }
+.nv-slot.is-picked { fill: #fff6c9; stroke: #f59e0b; stroke-width: 6; }
+
+.nv-fig:focus { outline: none; }
+.nv-fig:focus-visible > g > rect { stroke: #4f46e5; stroke-width: 6; }
+.nv-still { pointer-events: none; }
+.nv-touch { cursor: pointer; }
+.nv-drag { cursor: grab; touch-action: none; }
+.nv-held { cursor: grabbing; pointer-events: none; }
+.nv-shadow.is-target { cursor: pointer; animation: nv-pulse 1.4s ease-in-out infinite; }
+.nv-fig.is-right > g > rect, .nv-fig.is-last > g > rect { stroke: #22c55e; stroke-width: 6; rx: 14px; }
+.nv-fig.is-last > g > rect { stroke: #f59e0b; stroke-dasharray: 12 8; }
+.nv-fig.is-hint { animation: nv-pulse 1s ease-in-out infinite; }
+.nv-fig.is-hint > g > rect { stroke: #facc15; stroke-width: 9; rx: 14px; }
+.nv-jump { transform-box: fill-box; transform-origin: 50% 100%; animation: nv-jump 0.55s ease; }
+.nv-blink { animation: nv-blink 1.6s ease-in-out infinite; }
+.nv-blink.is-late { animation-delay: -0.8s; }
+
+/* El tablero entero: en pantallas estrechas se ve grande y se mueve de lado. */
+.nv-wide-wrap { width: 100%; }
+.nv-wide { overflow-x: auto; border-radius: 18px; border: 3px solid #a8713c; width: fit-content; max-width: 100%; margin: 0 auto; -webkit-overflow-scrolling: touch; }
+.nv-wide svg { display: block; height: auto; width: min(1100px, calc(66vh * 1.6)); min-width: 860px; user-select: none; -webkit-user-select: none; }
+.nv-swipe { display: none; margin: 0 auto 0.3rem; }
+@media (max-width: 920px) { .nv-swipe { display: block; } }
+
+.nv-extras { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.5rem; }
+.nv-extra { width: 3.6rem; height: 3.6rem; padding: 0.25rem; background: #f3dfbd; border: 2px solid #a8713c; border-radius: 14px; cursor: pointer; }
+.nv-extra:disabled { opacity: 0.45; cursor: default; }
+.nv-extra svg { width: 100%; height: 100%; pointer-events: none; }
+.nv-ask { display: inline-flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.4rem; font-weight: 700; }
+
+@keyframes nv-pulse { 50% { opacity: 0.45; } }
+@keyframes nv-blink { 50% { opacity: 0.25; } }
+@keyframes nv-jump { 0%, 100% { transform: none; } 30% { transform: translateY(-22px) scale(0.97, 1.05); } 60% { transform: scale(1.06, 0.94); } }
+@media (prefers-reduced-motion: reduce) { .nv-jump, .nv-blink, .nv-shadow.is-target, .nv-fig.is-hint { animation: none; } }

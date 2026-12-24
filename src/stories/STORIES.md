@@ -1,6 +1,6 @@
 # Cuentos (`/cuentos`)
 
-Libros ilustrados que se tocan y se mueven, para niños de 4 a 10 años. 62 cuentos en 6 categorías (10 cada una y 12 en Navidad y Reyes), todos distintos: clásicos, princesas y magia, fábulas, toca y juega (inventados, con poco texto) y para dormir (inventados, tranquilos). Los clásicos son de dominio público, contados con palabras propias y en versión suave (nadie muere ni se come a nadie). «Pedro y el lobo» es la fábula de Esopo, no la obra de Prokófiev.
+Libros ilustrados que se tocan y se mueven, para niños de 4 a 10 años. 63 cuentos en 6 categorías (10 cada una y 13 en Navidad y Reyes), todos distintos: clásicos, princesas y magia, fábulas, toca y juega (inventados, con poco texto) y para dormir (inventados, tranquilos). Los clásicos son de dominio público, contados con palabras propias y en versión suave (nadie muere ni se come a nadie). «Pedro y el lobo» es la fábula de Esopo, no la obra de Prokófiev.
 
 **Sin voces por decisión del dueño (2026-12-23): grabarlas cuesta dinero.** No añadas los textos a `scripts/voice/inventory.mjs` hasta que lo pida. El texto ya va separado en frases (`|`) para poder ponerlas después.
 
@@ -10,7 +10,7 @@ Libros ilustrados que se tocan y se mueven, para niños de 4 a 10 años. 62 cuen
 - `books/<id>.js`: páginas de cada cuento con su texto en los cuatro idiomas. Es la excepción a «todo texto en `translation.json`»: así cada cuento se descarga solo al abrirlo. Título y resumen sí van en `stories.books.<id>`.
 - `Scene.jsx` / `Scene.css`: motor de una página (SVG de 800×500, eventos de puntero, teclado).
 - `pageFormat.js`: qué opciones son del motor y qué pistas salen.
-- `art/`: dibujos propios en SVG. `critters.jsx` (animales), `people.jsx`, `things.jsx`, `backdrops.jsx`, `registry.js` (nombre → componente). Un nombre que no existe se escribe como emoji.
+- `art/`: dibujos propios en SVG. `critters.jsx` (animales), `people.jsx`, `things.jsx`, `belen.jsx` (figuras y decorado del belén, compartidos con el juego `nativity`), `backdrops.jsx`, `registry.js` (nombre → componente). Un nombre que no existe se escribe como emoji.
 - `src/pages/Stories/`: página, portada y lector (carga aparte del resto de la web).
 
 ## Formato de una página
@@ -43,5 +43,6 @@ Crea `books/<id>.js`, añádelo a `src/data/stories.js` y a `stories.books.<id>`
 
 ## Historial
 
+- 2026-12-24: cuento «La ovejita del belén» (`nativityLamb`); fondos `belen` y `belenriver`.
 - 2026-12-23: categoría «Navidad y Reyes» (6 cuentos de Navidad y 6 de Reyes), solo del 1 de diciembre al 6 de enero; dibujos nuevos (Reyes Magos, camello, Papá Noel, reno, portal, roscón, trineo…) y fondo `desert`.
 - 2026-12-23: primera versión, 50 cuentos, sin voces.

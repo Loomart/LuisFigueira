@@ -544,6 +544,10 @@
       "frogJump": {
         "title": "La grenouille sauteuse",
         "description": "Saute de feuille en feuille sur les nombres et attrape des mouches."
+      },
+      "nativity": {
+        "title": "Monte la crèche",
+        "description": "Mets chaque santon à sa place, résous des devinettes et crée ta propre crèche."
       }
     },
     "ticTacToe": {
@@ -4184,6 +4188,152 @@
     },
     "learnKit": {
       "sounds": "Effets sonores"
+    },
+    "nativity": {
+      "intro": "Montons la crèche ! Choisis un coin et place ses personnages.",
+      "introDone": "La crèche est terminée ! Regarde comme elle brille la nuit.",
+      "progress": "Coins montés : {{done}} sur {{total}}",
+      "menu": "La crèche",
+      "prompt": "Amène chaque personnage sur son ombre.",
+      "zoneDone": "Bravo ! Que la crèche est belle !",
+      "riddlesDone": "Tu as trouvé toutes les devinettes !",
+      "freeHello": "Voici ta crèche. Déplace tout ce que tu veux.",
+      "swipe": "Fais glisser la crèche sur les côtés pour la voir en entier.",
+      "night": "Nuit",
+      "day": "Jour",
+      "addMore": "Ajoute",
+      "remove": "Enlever",
+      "reset": "Recommencer",
+      "resetAsk": "Tout remettre comme au début ?",
+      "yes": "Oui",
+      "no": "Non",
+      "groups": {
+        "build": "Monter",
+        "riddles": "Devinettes",
+        "free": "Jeu libre"
+      },
+      "levels": {
+        "portal": "L’étable",
+        "farm": "La basse-cour",
+        "flock": "Les bergers",
+        "river": "La rivière",
+        "market": "Le marché",
+        "castle": "Le château",
+        "kings": "Les Rois mages",
+        "riddles1": "Devinettes faciles",
+        "riddles2": "Devinettes moyennes",
+        "riddles3": "Devinettes difficiles",
+        "free": "Ma crèche"
+      },
+      "names": {
+        "comet": "l’étoile",
+        "angel": "l’ange",
+        "mary": "Marie",
+        "joseph": "Joseph",
+        "manger": "l’Enfant Jésus",
+        "ox": "le bœuf",
+        "donkey": "l’âne",
+        "hen": "la poule",
+        "rooster": "le coq",
+        "pig": "le petit cochon",
+        "orange": "l’oranger",
+        "farmwoman": "la fermière",
+        "bridge": "le pont",
+        "washer": "la lavandière",
+        "fisher": "le pêcheur",
+        "duck": "le canard",
+        "well": "le puits",
+        "shepherd": "le berger",
+        "campfire": "le feu de camp",
+        "sheep": "le mouton",
+        "lamb": "le petit agneau",
+        "dog": "le chien",
+        "oven": "le four",
+        "baker": "le boulanger",
+        "chestnut": "la marchande de marrons",
+        "potter": "la potière",
+        "goose": "l’oie",
+        "fort": "le château",
+        "soldier": "le soldat",
+        "mill": "le moulin",
+        "miller": "le meunier",
+        "palm": "le palmier",
+        "melchior": "Melchior",
+        "gaspar": "Gaspard",
+        "balthazar": "Balthazar",
+        "page": "le page"
+      },
+      "facts": {
+        "comet": "L’étoile montre où est l’étable.",
+        "angel": "L’ange annonce la bonne nouvelle.",
+        "mary": "Marie veille sur l’Enfant.",
+        "joseph": "Joseph est à côté de Marie.",
+        "manger": "L’Enfant Jésus dort dans la mangeoire.",
+        "ox": "Le bœuf réchauffe tout le monde avec son souffle.",
+        "donkey": "L’âne a porté Marie jusqu’à Bethléem.",
+        "hen": "La poule pond des œufs.",
+        "rooster": "Le coq réveille tout le monde le matin.",
+        "pig": "Le petit cochon cherche des glands par terre.",
+        "orange": "L’oranger est plein d’oranges.",
+        "farmwoman": "La fermière donne du maïs aux poules.",
+        "bridge": "Le pont sert à traverser la rivière.",
+        "washer": "La lavandière lave le linge dans la rivière.",
+        "fisher": "Le pêcheur a pêché un poisson.",
+        "duck": "Le canard nage dans la rivière.",
+        "well": "Le puits garde l’eau bien fraîche.",
+        "shepherd": "Le berger garde ses moutons.",
+        "campfire": "Le feu de camp réchauffe les bergers.",
+        "sheep": "Le mouton donne de la laine toute douce.",
+        "lamb": "Le petit agneau suit sa maman.",
+        "dog": "Le chien surveille le troupeau.",
+        "oven": "Le four est très chaud.",
+        "baker": "Le boulanger fait du pain.",
+        "chestnut": "La marchande grille des marrons.",
+        "potter": "La potière fait des vases en argile.",
+        "goose": "L’oie nage dans la mare.",
+        "fort": "Le château est tout en haut de la montagne.",
+        "soldier": "Le soldat monte la garde sur la tour.",
+        "mill": "Le moulin moud le blé avec le vent.",
+        "miller": "Le meunier porte un sac de farine.",
+        "palm": "Le palmier donne des dattes.",
+        "melchior": "Melchior apporte de l’or.",
+        "gaspar": "Gaspard apporte de l’encens.",
+        "balthazar": "Balthazar apporte de la myrrhe.",
+        "page": "Le page éclaire le chemin avec sa lanterne."
+      },
+      "riddles": {
+        "rooster": "Qui chante cocorico au lever du soleil ?",
+        "washer": "Qui lave le linge dans la rivière ?",
+        "pig": "Qui est rose et fait groin, groin ?",
+        "baker": "Qui fait le pain ?",
+        "hen": "Qui pond des œufs dans la basse-cour ?",
+        "fisher": "Qui a pêché un poisson ?",
+        "dog": "Qui aide le berger et fait ouaf ?",
+        "mill": "J’ai des ailes et je tourne avec le vent. Qui suis-je ?",
+        "comet": "Je brille dans le ciel et j’ai une très longue queue. Qui suis-je ?",
+        "well": "Je suis plein d’eau, mais je ne suis pas la rivière. Qui suis-je ?",
+        "donkey": "J’ai de très longues oreilles et j’ai porté Marie. Qui suis-je ?",
+        "chestnut": "Je vends quelque chose de chaud qui sort du feu. Qui suis-je ?",
+        "bridge": "Tout le monde me marche dessus pour ne pas se mouiller les pieds. Qui suis-je ?",
+        "soldier": "J’ai un casque, une lance et un bouclier. Qui suis-je ?",
+        "melchior": "Je suis un roi et j’ai la barbe blanche. Qui suis-je ?",
+        "palm": "Je suis grand, je n’ai pas de branches et je donne des dattes. Qui suis-je ?",
+        "joseph": "Je suis charpentier et je me tiens à côté de Marie. Qui suis-je ?",
+        "oven": "J’ai du feu dans le ventre et on me donne de la pâte à pain. Qui suis-je ?",
+        "balthazar": "Je suis un roi, mais je porte un turban, pas une couronne. Qui suis-je ?",
+        "angel": "J’ai des ailes, mais je ne suis pas un oiseau. Qui suis-je ?",
+        "potter": "Avec de l’argile et de l’eau, je fais des vases. Qui suis-je ?"
+      },
+      "extras": {
+        "sheep": "Mouton",
+        "hen": "Poule",
+        "rabbit": "Lapin",
+        "palm": "Palmier",
+        "tree": "Sapin",
+        "house": "Maison",
+        "rock": "Pierre",
+        "campfire": "Feu de camp"
+      }
     }
   },
   "stories": {
@@ -4495,6 +4645,10 @@
       "roscon": {
         "title": "La brioche à la surprise",
         "description": "Qui trouvera la figurine ? Et la fève ?"
+      },
+      "nativityLamb": {
+        "title": "Le petit agneau de la crèche",
+        "description": "La nuit, les santons de la crèche se réveillent. Il manque un petit agneau !"
       }
     }
   },
@@ -4793,6 +4947,9 @@
         "frogJump": {
           "rounds": "Sauts par niveau (2 dans « Grands sauts »)",
           "hints": "Indices : après 2 erreurs, la bonne feuille s'allume"
+        },
+        "nativity": {
+          "hints": "Indices : après 2 erreurs dans une devinette, le bon personnage clignote"
         }
       },
       "pick": "Choisissez un jeu",

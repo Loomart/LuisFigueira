@@ -38,6 +38,7 @@ Las frases con muchas combinaciones se graban por trozos y la web las encadena:
 | sameDifferent | 101 | 101 | 101 | 101 |
 | spotTheDifference | 12 | 12 | 12 | 12 |
 | seekFind | 383 | 383 | 383 | 383 |
+| nativity | 97 | 97 | 97 | 97 |
 | alphabet | 82 | 105 | 79 | 105 |
 | lettersNumbers | 388 | 383 | 383 | 383 |
 | wordTrain | 100 | 99 | 93 | 97 |
@@ -52,7 +53,7 @@ Las frases con muchas combinaciones se graban por trozos y la web las encadena:
 | screwJam | 2 | 2 | 2 | 2 |
 | sudoku | 2 | 2 | 2 | 2 |
 | maze | 19 | 19 | 19 | 19 |
-| **Total sin repetir** | **3079** | **3096** | **3089** | **3107** |
+| **Total sin repetir** | **3170** | **3188** | **3179** | **3200** |
 
 Cada idioma se graba con dos voces (femenina y masculina).
 
@@ -2222,6 +2223,108 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - los arándanos
 - los guantes
 - los vaqueros
+
+</details>
+
+<details><summary>nativity (97)</summary>
+
+- ¡Has acertado todas las adivinanzas!
+- ¡Muy bien! ¡Qué bonito queda el belén!
+- ¿Quién ayuda al pastor y dice guau?
+- ¿Quién canta quiquiriquí al salir el sol?
+- ¿Quién es rosa y dice oinc, oinc?
+- ¿Quién ha pescado un pez?
+- ¿Quién hace el pan?
+- ¿Quién lava la ropa en el río?
+- ¿Quién pone huevos en el corral?
+- Baltasar
+- Baltasar lleva mirra.
+- Brillo en el cielo y tengo una cola muy larga. ¿Qué soy?
+- Con barro y agua hago jarrones. ¿Quién soy?
+- el ángel
+- El ángel da la buena noticia.
+- el buey
+- El buey da calor con su aliento.
+- el burro
+- El burro llevó a María hasta Belén.
+- el castillo
+- El castillo está en lo alto de la montaña.
+- el cerdito
+- El cerdito busca bellotas en el suelo.
+- el gallo
+- El gallo despierta a todos por la mañana.
+- el ganso
+- El ganso nada en el estanque.
+- el horno
+- El horno está muy caliente.
+- el molinero
+- El molinero lleva un saco de harina.
+- el molino
+- El molino muele el trigo con el viento.
+- el naranjo
+- El naranjo está lleno de naranjas.
+- el Niño Jesús
+- El Niño Jesús duerme en el pesebre.
+- el paje
+- El paje ilumina el camino con su farol.
+- el panadero
+- El panadero hace pan.
+- el pastor
+- El pastor cuida de sus ovejas.
+- el pato
+- El pato nada en el río.
+- el perro
+- El perro vigila el rebaño.
+- el pescador
+- El pescador ha pescado un pez.
+- el pozo
+- El pozo guarda agua fresca.
+- el puente
+- El puente sirve para cruzar el río.
+- el soldado
+- El soldado vigila desde la torre.
+- Este es tu belén. Mueve lo que quieras.
+- Estoy lleno de agua, pero no soy el río. ¿Qué soy?
+- Gaspar
+- Gaspar lleva incienso.
+- José
+- José acompaña a María.
+- la alfarera
+- La alfarera hace jarrones de barro.
+- la castañera
+- La castañera asa castañas.
+- la estrella
+- La estrella señala dónde está el portal.
+- la gallina
+- La gallina pone huevos.
+- la granjera
+- La granjera da maíz a las gallinas.
+- la hoguera
+- La hoguera calienta a los pastores.
+- la lavandera
+- La lavandera lava la ropa en el río.
+- la oveja
+- La oveja da lana muy suave.
+- la ovejita
+- La ovejita sigue a su mamá.
+- la palmera
+- La palmera da dátiles.
+- Lleva cada figura a su sombra.
+- Llevo casco, lanza y escudo. ¿Quién soy?
+- María
+- María cuida del Niño.
+- Melchor
+- Melchor lleva oro.
+- Soy alta, no tengo ramas y doy dátiles. ¿Qué soy?
+- Soy carpintero y estoy al lado de María. ¿Quién soy?
+- Soy rey y no llevo corona, llevo turbante. ¿Quién soy?
+- Soy rey y tengo la barba blanca. ¿Quién soy?
+- Tengo alas, pero no soy un pájaro. ¿Quién soy?
+- Tengo aspas y giro con el viento. ¿Qué soy?
+- Tengo fuego en la barriga y me dan pan crudo. ¿Qué soy?
+- Tengo las orejas muy largas y llevé a María. ¿Quién soy?
+- Todos me pisan para no mojarse los pies. ¿Qué soy?
+- Vendo algo calentito que sale del fuego. ¿Quién soy?
 
 </details>
 
@@ -5788,6 +5891,108 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - the worm
 - the yo-yo
 - the zebra
+
+</details>
+
+<details><summary>nativity (97)</summary>
+
+- Baby Jesus
+- Baby Jesus sleeps in the manger.
+- Balthazar
+- Balthazar brings myrrh.
+- Caspar
+- Caspar brings frankincense.
+- Everyone steps on me to keep their feet dry. What am I?
+- I am a carpenter and I stand next to Mary. Who am I?
+- I am a king and I have a white beard. Who am I?
+- I am a king, but I wear a turban, not a crown. Who am I?
+- I am full of water, but I am not the river. What am I?
+- I am tall, I have no branches and I give dates. What am I?
+- I have a helmet, a spear and a shield. Who am I?
+- I have fire in my tummy and people feed me dough. What am I?
+- I have sails and I turn with the wind. What am I?
+- I have very long ears and I carried Mary. Who am I?
+- I have wings, but I am not a bird. Who am I?
+- I make vases with clay and water. Who am I?
+- I sell something warm that comes from the fire. Who am I?
+- I shine in the sky and I have a very long tail. What am I?
+- Joseph
+- Joseph is with Mary.
+- Mary
+- Mary looks after the baby.
+- Melchior
+- Melchior brings gold.
+- Take each figure to its shadow.
+- the angel
+- The angel brings the good news.
+- the baker
+- The baker makes bread.
+- the bridge
+- The bridge is for crossing the river.
+- the campfire
+- The campfire keeps the shepherds warm.
+- the castle
+- The castle is high up on the mountain.
+- the chestnut seller
+- The chestnut seller roasts chestnuts.
+- the dog
+- The dog guards the flock.
+- the donkey
+- The donkey carried Mary to Bethlehem.
+- the duck
+- The duck swims in the river.
+- the farmer
+- The farmer gives corn to the hens.
+- the fisherman
+- The fisherman has caught a fish.
+- the goose
+- The goose swims in the pond.
+- the hen
+- The hen lays eggs.
+- the little lamb
+- The little lamb follows its mum.
+- the little pig
+- The little pig looks for acorns on the ground.
+- the miller
+- The miller carries a sack of flour.
+- the orange tree
+- The orange tree is full of oranges.
+- the oven
+- The oven is very hot.
+- the ox
+- The ox keeps everyone warm with its breath.
+- the page
+- The page lights the way with a lantern.
+- the palm tree
+- The palm tree gives dates.
+- the potter
+- The potter makes clay vases.
+- the rooster
+- The rooster wakes everyone up in the morning.
+- the sheep
+- The sheep gives very soft wool.
+- the shepherd
+- The shepherd looks after his sheep.
+- the soldier
+- The soldier keeps watch from the tower.
+- the star
+- The star shows where the stable is.
+- the washerwoman
+- The washerwoman washes clothes in the river.
+- the well
+- The well is full of cool water.
+- the windmill
+- The windmill grinds wheat with the wind.
+- This is your Nativity scene. Move anything you like.
+- Well done! The Nativity scene looks lovely!
+- Who has caught a fish?
+- Who helps the shepherd and says woof?
+- Who is pink and says oink, oink?
+- Who lays eggs in the farmyard?
+- Who makes the bread?
+- Who sings cock-a-doodle-doo when the sun comes up?
+- Who washes clothes in the river?
+- You solved all the riddles!
 
 </details>
 
@@ -9375,6 +9580,108 @@ Cada idioma se graba con dos voces (femenina y masculina).
 
 </details>
 
+<details><summary>nativity (97)</summary>
+
+- a agricultora
+- A agricultora dá milho às galinhas.
+- a estrela
+- A estrela mostra onde está o estábulo.
+- a fogueira
+- A fogueira aquece os pastores.
+- a galinha
+- A galinha põe ovos.
+- a laranjeira
+- A laranjeira está cheia de laranjas.
+- a lavadeira
+- A lavadeira lava a roupa no rio.
+- a oleira
+- A oleira faz jarras de barro.
+- a ovelha
+- A ovelha dá lã muito macia.
+- a ovelhinha
+- A ovelhinha segue a mãe.
+- a palmeira
+- A palmeira dá tâmaras.
+- a ponte
+- A ponte serve para atravessar o rio.
+- a vaca
+- A vaca aquece todos com o seu bafo.
+- A vendedora assa castanhas.
+- a vendedora de castanhas
+- Acertaste em todas as adivinhas!
+- Baltasar
+- Baltasar leva mirra.
+- Belchior
+- Belchior leva ouro.
+- Brilho no céu e tenho uma cauda muito comprida. O que sou?
+- Com barro e água faço jarras. Quem sou?
+- Este é o teu presépio. Muda o que quiseres.
+- Estou cheio de água, mas não sou o rio. O que sou?
+- Gaspar
+- Gaspar leva incenso.
+- José
+- José está ao lado de Maria.
+- Leva cada figura até à sua sombra.
+- Maria
+- Maria cuida do Menino.
+- Muito bem! Que bonito está o presépio!
+- o anjo
+- O anjo dá a boa notícia.
+- o burro
+- O burro levou Maria até Belém.
+- o cão
+- O cão guarda o rebanho.
+- o castelo
+- O castelo está no alto da montanha.
+- o forno
+- O forno está muito quente.
+- o galo
+- O galo acorda toda a gente de manhã.
+- o ganso
+- O ganso nada no lago.
+- o Menino Jesus
+- O Menino Jesus dorme na manjedoura.
+- o moinho
+- O moinho mói o trigo com o vento.
+- o moleiro
+- O moleiro leva um saco de farinha.
+- o padeiro
+- O padeiro faz pão.
+- o pajem
+- O pajem ilumina o caminho com a sua lanterna.
+- o pastor
+- O pastor cuida das suas ovelhas.
+- o pato
+- O pato nada no rio.
+- o pescador
+- O pescador pescou um peixe.
+- o poço
+- O poço guarda água fresca.
+- o porquinho
+- O porquinho procura bolotas no chão.
+- o soldado
+- O soldado vigia da torre.
+- Quem ajuda o pastor e faz ão, ão?
+- Quem canta cocorocó ao nascer do sol?
+- Quem é cor-de-rosa e faz oinc, oinc?
+- Quem faz o pão?
+- Quem lava a roupa no rio?
+- Quem pescou um peixe?
+- Quem põe ovos na capoeira?
+- Sou alta, não tenho ramos e dou tâmaras. O que sou?
+- Sou carpinteiro e estou ao lado de Maria. Quem sou?
+- Sou rei e não uso coroa, uso turbante. Quem sou?
+- Sou rei e tenho a barba branca. Quem sou?
+- Tenho as orelhas muito compridas e levei Maria. Quem sou?
+- Tenho asas, mas não sou um pássaro. Quem sou?
+- Tenho capacete, lança e escudo. Quem sou?
+- Tenho fogo na barriga e dão-me massa de pão. O que sou?
+- Tenho velas e giro com o vento. O que sou?
+- Todos me pisam para não molhar os pés. O que sou?
+- Vendo uma coisa quentinha que sai do lume. Quem sou?
+
+</details>
+
 <details><summary>alphabet (79)</summary>
 
 - Esse é o á.
@@ -12942,6 +13249,108 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - Trouve les lunettes !
 - Trouve les myrtilles !
 - Trouve les poupées russes !
+
+</details>
+
+<details><summary>nativity (97)</summary>
+
+- Amène chaque personnage sur son ombre.
+- Avec de l’argile et de l’eau, je fais des vases. Qui suis-je ?
+- Balthazar
+- Balthazar apporte de la myrrhe.
+- Bravo ! Que la crèche est belle !
+- Gaspard
+- Gaspard apporte de l’encens.
+- J’ai de très longues oreilles et j’ai porté Marie. Qui suis-je ?
+- J’ai des ailes et je tourne avec le vent. Qui suis-je ?
+- J’ai des ailes, mais je ne suis pas un oiseau. Qui suis-je ?
+- J’ai du feu dans le ventre et on me donne de la pâte à pain. Qui suis-je ?
+- J’ai un casque, une lance et un bouclier. Qui suis-je ?
+- Je brille dans le ciel et j’ai une très longue queue. Qui suis-je ?
+- Je suis charpentier et je me tiens à côté de Marie. Qui suis-je ?
+- Je suis grand, je n’ai pas de branches et je donne des dattes. Qui suis-je ?
+- Je suis plein d’eau, mais je ne suis pas la rivière. Qui suis-je ?
+- Je suis un roi et j’ai la barbe blanche. Qui suis-je ?
+- Je suis un roi, mais je porte un turban, pas une couronne. Qui suis-je ?
+- Je vends quelque chose de chaud qui sort du feu. Qui suis-je ?
+- Joseph
+- Joseph est à côté de Marie.
+- l’âne
+- L’âne a porté Marie jusqu’à Bethléem.
+- l’ange
+- L’ange annonce la bonne nouvelle.
+- l’Enfant Jésus
+- L’Enfant Jésus dort dans la mangeoire.
+- l’étoile
+- L’étoile montre où est l’étable.
+- l’oie
+- L’oie nage dans la mare.
+- l’oranger
+- L’oranger est plein d’oranges.
+- la fermière
+- La fermière donne du maïs aux poules.
+- la lavandière
+- La lavandière lave le linge dans la rivière.
+- la marchande de marrons
+- La marchande grille des marrons.
+- la potière
+- La potière fait des vases en argile.
+- la poule
+- La poule pond des œufs.
+- le berger
+- Le berger garde ses moutons.
+- le bœuf
+- Le bœuf réchauffe tout le monde avec son souffle.
+- le boulanger
+- Le boulanger fait du pain.
+- le canard
+- Le canard nage dans la rivière.
+- le château
+- Le château est tout en haut de la montagne.
+- le chien
+- Le chien surveille le troupeau.
+- le coq
+- Le coq réveille tout le monde le matin.
+- le feu de camp
+- Le feu de camp réchauffe les bergers.
+- le four
+- Le four est très chaud.
+- le meunier
+- Le meunier porte un sac de farine.
+- le moulin
+- Le moulin moud le blé avec le vent.
+- le mouton
+- Le mouton donne de la laine toute douce.
+- le page
+- Le page éclaire le chemin avec sa lanterne.
+- le palmier
+- Le palmier donne des dattes.
+- le pêcheur
+- Le pêcheur a pêché un poisson.
+- le petit agneau
+- Le petit agneau suit sa maman.
+- le petit cochon
+- Le petit cochon cherche des glands par terre.
+- le pont
+- Le pont sert à traverser la rivière.
+- le puits
+- Le puits garde l’eau bien fraîche.
+- le soldat
+- Le soldat monte la garde sur la tour.
+- Marie
+- Marie veille sur l’Enfant.
+- Melchior
+- Melchior apporte de l’or.
+- Qui a pêché un poisson ?
+- Qui aide le berger et fait ouaf ?
+- Qui chante cocorico au lever du soleil ?
+- Qui est rose et fait groin, groin ?
+- Qui fait le pain ?
+- Qui lave le linge dans la rivière ?
+- Qui pond des œufs dans la basse-cour ?
+- Tout le monde me marche dessus pour ne pas se mouiller les pieds. Qui suis-je ?
+- Tu as trouvé toutes les devinettes !
+- Voici ta crèche. Déplace tout ce que tu veux.
 
 </details>
 

@@ -3,7 +3,7 @@
  "keyFormula": "voiceKey(texto) de src/lib/voice/key.js",
  "languages": {
   "es": {
-   "count": 3079,
+   "count": 3170,
    "phrases": [
     {
      "key": "0000cc4a60183b",
@@ -124,6 +124,13 @@
      "text": "Cuenta qué haría un muñeco de nieve si fuera a la playa.",
      "games": [
       "storyMaker"
+     ]
+    },
+    {
+     "key": "003d7aec9e1413",
+     "text": "la palmera",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -431,6 +438,13 @@
      ]
     },
     {
+     "key": "00b97d66380b3c",
+     "text": "el burro",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "00ba1235310912",
      "text": "¡Inventa tú el final!",
      "games": [
@@ -597,6 +611,13 @@
      "text": "¡Busca el pulpo!",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "00f3faaf3d4974",
+     "text": "¿Quién ayuda al pastor y dice guau?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -817,6 +838,13 @@
      "text": "¡Te toca, cohete amarillo!",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "0131d0f06adc2b",
+     "text": "Tengo alas, pero no soy un pájaro. ¿Quién soy?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -1057,6 +1085,13 @@
      "games": [
       "lettersNumbers",
       "wordTrain"
+     ]
+    },
+    {
+     "key": "018f6b8ab8b3ad",
+     "text": "el pozo",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -1831,6 +1866,13 @@
      ]
     },
     {
+     "key": "02cea134c887fb",
+     "text": "Brillo en el cielo y tengo una cola muy larga. ¿Qué soy?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "02ceca11b76db4",
      "text": "Cuenta lo que hiciste hoy como si fuera un cuento de magia.",
      "games": [
@@ -1856,6 +1898,13 @@
      "text": "¿Cuánto es ocho por seis?",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "02d7948bfb10b3",
+     "text": "Con barro y agua hago jarrones. ¿Quién soy?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -2889,6 +2938,20 @@
      ]
     },
     {
+     "key": "0430386a30809a",
+     "text": "Este es tu belén. Mueve lo que quieras.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
+     "key": "0430fc20dd07a7",
+     "text": "La ovejita sigue a su mamá.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "04325517a4e974",
      "text": "En una bañera",
      "games": [
@@ -3195,6 +3258,13 @@
      ]
     },
     {
+     "key": "049c093631c8c9",
+     "text": "la castañera",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "049c8aa0fe4857",
      "text": "La respuesta era: Astronauta",
      "games": [
@@ -3438,6 +3508,13 @@
      ]
     },
     {
+     "key": "04f8ccaa8673f8",
+     "text": "El paje ilumina el camino con su farol.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "04ffb0d2666bd3",
      "text": "las patatas fritas",
      "games": [
@@ -3536,6 +3613,13 @@
      ]
     },
     {
+     "key": "05275ed7767e13",
+     "text": "El molino muele el trigo con el viento.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "052e17e8b186d2",
      "text": "Busca el osito a la izquierda de la silla.",
      "games": [
@@ -3583,6 +3667,13 @@
      "text": "estrella",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "0537158b86f931",
+     "text": "¿Quién ha pescado un pez?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -4013,6 +4104,13 @@
      "text": "Guantes",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "05c58692a4f68e",
+     "text": "el molino",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -4647,6 +4745,13 @@
      ]
     },
     {
+     "key": "06a9d9b31e7cc9",
+     "text": "El castillo está en lo alto de la montaña.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "06ab65cb4900ce",
      "text": "y un lobo.",
      "games": [
@@ -5083,6 +5188,7 @@
      "text": "el perro",
      "games": [
       "connectPaths",
+      "nativity",
       "seekFind"
      ]
     },
@@ -5156,6 +5262,13 @@
      "games": [
       "lettersNumbers",
       "wordTrain"
+     ]
+    },
+    {
+     "key": "076516d16887c7",
+     "text": "la granjera",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -5250,6 +5363,13 @@
      ]
     },
     {
+     "key": "07848c6f36d121",
+     "text": "¿Quién hace el pan?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "07889e577c3533",
      "text": "Había una vez una abeja.",
      "games": [
@@ -5275,6 +5395,13 @@
      "text": "La tortuga",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "0794d0bfdd378c",
+     "text": "Baltasar lleva mirra.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -5416,6 +5543,13 @@
      ]
     },
     {
+     "key": "07ce44a3a4a8a9",
+     "text": "el buey",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "07cfd5c026e2fb",
      "text": "Pez",
      "games": [
@@ -5511,6 +5645,13 @@
      "text": "la bufanda",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "080542f04a8377",
+     "text": "El pescador ha pescado un pez.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -6626,6 +6767,13 @@
      ]
     },
     {
+     "key": "09bbad0625c788",
+     "text": "¿Quién pone huevos en el corral?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "09be00a02f525b",
      "text": "¡Sí! Uve de vaca.",
      "games": [
@@ -6806,6 +6954,13 @@
      ]
     },
     {
+     "key": "0a00965da68142",
+     "text": "el naranjo",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0a00fa2e32b1b9",
      "text": "cu",
      "games": [
@@ -6962,10 +7117,24 @@
      ]
     },
     {
+     "key": "0a469eb764aed7",
+     "text": "la alfarera",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0a48f689f2d570",
      "text": "el imán",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "0a4d2f83ac7caf",
+     "text": "el ángel",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -7080,6 +7249,13 @@
      "text": "¿Cuánto es tres por dos?",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "0a70c7f575b4ed",
+     "text": "¿Quién canta quiquiriquí al salir el sol?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -7459,6 +7635,13 @@
      "text": "¿Qué número va después del veinticuatro?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0aef15594e64f1",
+     "text": "el soldado",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -7878,6 +8061,7 @@
      "key": "0ba56cd6ef0ab9",
      "text": "el cerdito",
      "games": [
+      "nativity",
       "seekFind"
      ]
     },
@@ -8007,6 +8191,13 @@
      "text": "¿Qué letra va antes de la i?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0bd4f4ab6fe805",
+     "text": "¡Has acertado todas las adivinanzas!",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -8193,6 +8384,13 @@
      ]
     },
     {
+     "key": "0c1337164805d1",
+     "text": "La palmera da dátiles.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0c1403453d705f",
      "text": "¡Busca las cerezas!",
      "games": [
@@ -8267,6 +8465,13 @@
      "text": "¡Sí! El autobús no es un juguete.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "0c2ca955314aaa",
+     "text": "María cuida del Niño.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -8440,6 +8645,13 @@
      "text": "Un día apareció una carta secreta.",
      "games": [
       "storyMaker"
+     ]
+    },
+    {
+     "key": "0c68eacfacff96",
+     "text": "El Niño Jesús duerme en el pesebre.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -8647,6 +8859,13 @@
      ]
     },
     {
+     "key": "0ccbbc8e58d1b4",
+     "text": "El panadero hace pan.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0ccc1dbe15144a",
      "text": "Son las cinco menos cuarto.",
      "games": [
@@ -8707,6 +8926,13 @@
      "text": "¡Sí! El avión no es un animal.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "0ce653f688af56",
+     "text": "El cerdito busca bellotas en el suelo.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -8885,6 +9111,13 @@
      ]
     },
     {
+     "key": "0d221e57bb97af",
+     "text": "José acompaña a María.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0d239738ba16c6",
      "text": "Son las ocho y veinte.",
      "games": [
@@ -9060,6 +9293,13 @@
      ]
     },
     {
+     "key": "0d7c13384baaa6",
+     "text": "el castillo",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0d81613391f3b8",
      "text": "Egipto",
      "games": [
@@ -9126,6 +9366,13 @@
      ]
     },
     {
+     "key": "0d9ce15a02145a",
+     "text": "El buey da calor con su aliento.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0d9f461aac7030",
      "text": "uvas",
      "games": [
@@ -9139,6 +9386,13 @@
       "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0da5e64dfc1ef9",
+     "text": "¿Quién lava la ropa en el río?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -9618,6 +9872,13 @@
      ]
     },
     {
+     "key": "0e5e6b7fa23a20",
+     "text": "Gaspar",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0e5e809b348b85",
      "text": "¿Qué letra va después de la ye?",
      "games": [
@@ -9815,6 +10076,13 @@
      ]
     },
     {
+     "key": "0ea57802483d22",
+     "text": "¿Quién es rosa y dice oinc, oinc?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0eacf4abeef54c",
      "text": "tres mil",
      "games": [
@@ -9882,6 +10150,13 @@
      "text": "círculo",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "0ecad41a3131e6",
+     "text": "Vendo algo calentito que sale del fuego. ¿Quién soy?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -10145,6 +10420,13 @@
      ]
     },
     {
+     "key": "0f30e9040ae016",
+     "text": "el panadero",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0f31eff6e1ffe8",
      "text": "¡Muy bien! Al perro le encantan los huesos.",
      "games": [
@@ -10229,6 +10511,13 @@
      ]
     },
     {
+     "key": "0f3f16b636e9e3",
+     "text": "La alfarera hace jarrones de barro.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0f3f72b8d613c6",
      "text": "¿Con qué letra empieza elefante?",
      "games": [
@@ -10240,6 +10529,13 @@
      "text": "¡Sí! El cerdo no es un juguete.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "0f4180d004f078",
+     "text": "la hoguera",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -10524,10 +10820,24 @@
      ]
     },
     {
+     "key": "0fad4d06def215",
+     "text": "Lleva cada figura a su sombra.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0fb24218967786",
      "text": "¿Con qué letra empieza avión?",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "0fb90115926b8f",
+     "text": "Gaspar lleva incienso.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -10724,6 +11034,13 @@
      "text": "la pieza de puzle",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "0ffa29c0a80430",
+     "text": "La gallina pone huevos.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -11325,6 +11642,13 @@
      ]
     },
     {
+     "key": "10c9fa23f4456e",
+     "text": "El soldado vigila desde la torre.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "10cee6804cd00d",
      "text": "el pie",
      "games": [
@@ -11514,6 +11838,13 @@
      ]
     },
     {
+     "key": "10fc32e284cfff",
+     "text": "Soy carpintero y estoy al lado de María. ¿Quién soy?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "10fd1ca11ec7b7",
      "text": "Esa es la cu.",
      "games": [
@@ -11633,12 +11964,26 @@
      ]
     },
     {
+     "key": "1120e7ab20e116",
+     "text": "Tengo las orejas muy largas y llevé a María. ¿Quién soy?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "11210acafda5bf",
      "text": "cuarenta y ocho",
      "games": [
       "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "11236973afc174",
+     "text": "La lavandera lava la ropa en el río.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -11674,6 +12019,13 @@
      "text": "72",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "113205aa22a1e5",
+     "text": "Soy rey y tengo la barba blanca. ¿Quién soy?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -12102,6 +12454,13 @@
      ]
     },
     {
+     "key": "11d23869b45caf",
+     "text": "Baltasar",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "11d33e2f14ad95",
      "text": "¡Has subido de nivel!",
      "games": [
@@ -12270,6 +12629,13 @@
      "text": "la tarta",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "11fcbf9f637c4d",
+     "text": "el pescador",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -13011,6 +13377,20 @@
      ]
     },
     {
+     "key": "12e4053e1495d6",
+     "text": "María",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
+     "key": "12e82897212c07",
+     "text": "El pato nada en el río.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "12e871788bcbbe",
      "text": "¿Y si tu casa fuera de chocolate? ¿Qué parte te comerías?",
      "games": [
@@ -13656,6 +14036,13 @@
      ]
     },
     {
+     "key": "13f3f3ff6fb5a1",
+     "text": "El ángel da la buena noticia.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "13f9a7fa92a8a8",
      "text": "¡Sí! El calcetín no es un juguete.",
      "games": [
@@ -14218,6 +14605,13 @@
      ]
     },
     {
+     "key": "14bdc5724e0d63",
+     "text": "el horno",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "14c41a0ebf22b2",
      "text": "Blanco",
      "games": [
@@ -14519,6 +14913,13 @@
      ]
     },
     {
+     "key": "15311459b3b3b0",
+     "text": "Llevo casco, lanza y escudo. ¿Quién soy?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1531604cc78479",
      "text": "noventa y tres",
      "games": [
@@ -14627,6 +15028,13 @@
      ]
     },
     {
+     "key": "155e69d4c706e2",
+     "text": "la ovejita",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "155e69ee572626",
      "text": "Cuadrado",
      "games": [
@@ -14666,6 +15074,13 @@
      "text": "A de avión",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "1565fc68bab1a8",
+     "text": "Estoy lleno de agua, pero no soy el río. ¿Qué soy?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -14764,6 +15179,13 @@
      "text": "Aquí el perro está entre las cajas. ¡Inténtalo otra vez!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1581dcf5441cb6",
+     "text": "Melchor",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -14957,6 +15379,13 @@
      ]
     },
     {
+     "key": "15c28b6a986bbe",
+     "text": "El pastor cuida de sus ovejas.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "15c59147b00cf9",
      "text": "Siete por diez, setenta.",
      "games": [
@@ -15006,9 +15435,17 @@
      ]
     },
     {
+     "key": "15d6e6b3e5923d",
+     "text": "Tengo aspas y giro con el viento. ¿Qué soy?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "15dce43a8c5497",
      "text": "la oveja",
      "games": [
+      "nativity",
       "seekFind"
      ]
     },
@@ -15032,6 +15469,20 @@
      "games": [
       "alphabet",
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "15e1fa1304d400",
+     "text": "¡Muy bien! ¡Qué bonito queda el belén!",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
+     "key": "15e371d399ce4d",
+     "text": "el ganso",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -15462,6 +15913,7 @@
      "key": "16723c2280f854",
      "text": "el pato",
      "games": [
+      "nativity",
       "seekFind"
      ]
     },
@@ -15591,6 +16043,13 @@
      "text": "¡Hacer la colada! ¡Muy bien!",
      "games": [
       "chores"
+     ]
+    },
+    {
+     "key": "169e61b284ee9e",
+     "text": "El gallo despierta a todos por la mañana.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -15929,6 +16388,13 @@
      ]
     },
     {
+     "key": "17062c6ef19369",
+     "text": "Melchor lleva oro.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "170b151a5a2acb",
      "text": "Había una vez un conejo.",
      "games": [
@@ -16168,6 +16634,13 @@
      ]
     },
     {
+     "key": "17629736a82796",
+     "text": "El pozo guarda agua fresca.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "17641e16773561",
      "text": "El elefante",
      "games": [
@@ -16200,6 +16673,13 @@
      "text": "Son las once y veinte.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "176df1f17a6b51",
+     "text": "El puente sirve para cruzar el río.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -16446,6 +16926,13 @@
      "text": "¡Busca las cosas que son de color azul!",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "17da070afea623",
+     "text": "El ganso nada en el estanque.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -16699,6 +17186,7 @@
      "text": "la gallina",
      "games": [
       "connectPaths",
+      "nativity",
       "seekFind"
      ]
     },
@@ -16821,6 +17309,13 @@
      "text": "Inventa una historia en la que la comida cobra vida.",
      "games": [
       "storyMaker"
+     ]
+    },
+    {
+     "key": "1871ce36b933be",
+     "text": "El molinero lleva un saco de harina.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -17673,6 +18168,13 @@
      ]
     },
     {
+     "key": "19a1d5d38a1c2f",
+     "text": "La oveja da lana muy suave.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "19a1ef28715724",
      "text": "Busca el gato dentro de la cesta.",
      "games": [
@@ -17691,6 +18193,13 @@
      "text": "Son las once y cinco.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "19a9997c52f9e9",
+     "text": "José",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -17937,6 +18446,13 @@
      ]
     },
     {
+     "key": "1a1af7eca3135c",
+     "text": "El perro vigila el rebaño.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1a1ec95fbc7759",
      "text": "¡Medalla para la tabla del diez!",
      "games": [
@@ -17983,6 +18499,13 @@
      "text": "La respuesta era: El Atlántico",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "1a31baa1dfbab6",
+     "text": "el molinero",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -18717,6 +19240,13 @@
      ]
     },
     {
+     "key": "1b6c0c92222c74",
+     "text": "Todos me pisan para no mojarse los pies. ¿Qué soy?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1b6ca594e11b4c",
      "text": "pentágono",
      "games": [
@@ -18981,6 +19511,13 @@
      ]
     },
     {
+     "key": "1bd57917cb4f8c",
+     "text": "Soy alta, no tengo ramas y doy dátiles. ¿Qué soy?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1bda69616224fe",
      "text": "¿Dónde está la be?",
      "games": [
@@ -19176,6 +19713,13 @@
      "text": "¡Busca el canguro!",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "1c272caf8dad62",
+     "text": "Soy rey y no llevo corona, llevo turbante. ¿Quién soy?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -19470,6 +20014,7 @@
      "key": "1c74e16ce4ad71",
      "text": "la estrella",
      "games": [
+      "nativity",
       "seekFind"
      ]
     },
@@ -19588,6 +20133,13 @@
      ]
     },
     {
+     "key": "1cab0fc3b735e0",
+     "text": "el pastor",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1cad5e4e441e4c",
      "text": "Esa es la ye.",
      "games": [
@@ -19606,6 +20158,13 @@
      "text": "y un taxi: son diferentes.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "1cb04e0146cf72",
+     "text": "la lavandera",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -20124,6 +20683,13 @@
      ]
     },
     {
+     "key": "1d64cd7d14ab4f",
+     "text": "el gallo",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1d6738d7d2c5e7",
      "text": "el tulipán",
      "games": [
@@ -20285,6 +20851,13 @@
      ]
     },
     {
+     "key": "1d967f4fc2a508",
+     "text": "La granjera da maíz a las gallinas.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1d98c892cfb424",
      "text": "Aquí el perro está debajo de la mesa. ¡Inténtalo otra vez!",
      "games": [
@@ -20338,6 +20911,13 @@
      "text": "¡Uy! Quédate en el camino. ¡Otra vez!",
      "games": [
       "drawNumbers"
+     ]
+    },
+    {
+     "key": "1da8f6553933a8",
+     "text": "La hoguera calienta a los pastores.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -20395,6 +20975,13 @@
      "text": "¿Qué número va antes del veinte?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1dcfbd2c68a8e3",
+     "text": "el Niño Jesús",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -20574,6 +21161,13 @@
      "text": "¡Busca la gota de agua!",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "1e220920078e43",
+     "text": "El horno está muy caliente.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -20879,6 +21473,13 @@
      ]
     },
     {
+     "key": "1e872e507424c2",
+     "text": "Tengo fuego en la barriga y me dan pan crudo. ¿Qué soy?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1e8779cb074d87",
      "text": "La respuesta era: 60",
      "games": [
@@ -20991,6 +21592,13 @@
      ]
     },
     {
+     "key": "1eb47264dc6b75",
+     "text": "El naranjo está lleno de naranjas.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1eb6a1581ed56a",
      "text": "¡Atrapa las monedas y esquiva las sierras!",
      "games": [
@@ -21026,6 +21634,13 @@
      ]
     },
     {
+     "key": "1ebd507f1ce5a8",
+     "text": "el puente",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1ebdb1ea36ff35",
      "text": "De repente, ¡sonó una música mágica!",
      "games": [
@@ -21044,6 +21659,13 @@
      "text": "¿Y si tuvieras una máquina del tiempo? ¿Irías al pasado o al futuro?",
      "games": [
       "storyMaker"
+     ]
+    },
+    {
+     "key": "1ec2e6d1cb21b2",
+     "text": "el paje",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -21407,6 +22029,13 @@
      ]
     },
     {
+     "key": "1f3ec0230a1cc8",
+     "text": "La castañera asa castañas.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1f4ab4a5f47f26",
      "text": "Aquí el perro está encima de una caja. ¡Inténtalo otra vez!",
      "games": [
@@ -21454,6 +22083,13 @@
      "text": "¡Sí! El gato está debajo del árbol.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1f5365ba55ff67",
+     "text": "El burro llevó a María hasta Belén.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -21766,6 +22402,13 @@
      ]
     },
     {
+     "key": "1fe1e4466507fb",
+     "text": "La estrella señala dónde está el portal.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1fe585772c1f7d",
      "text": "¿Cuánto es cuatro por cinco?",
      "games": [
@@ -21853,7 +22496,7 @@
    ]
   },
   "en": {
-   "count": 3096,
+   "count": 3188,
    "phrases": [
     {
      "key": "000056d6379bba",
@@ -22056,6 +22699,13 @@
      ]
     },
     {
+     "key": "006ccdf24c45e4",
+     "text": "the bridge",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "00751bf5753836",
      "text": "Here the dog is on the table. Try again!",
      "games": [
@@ -22102,6 +22752,13 @@
      "text": "the lobster",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "0085ec83770c38",
+     "text": "The well is full of cool water.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -22261,6 +22918,13 @@
      ]
     },
     {
+     "key": "00c8fcd140b9f1",
+     "text": "The palm tree gives dates.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "00ca80b676bf76",
      "text": "The shark",
      "games": [
@@ -22334,6 +22998,13 @@
      ]
     },
     {
+     "key": "00f359f11aadab",
+     "text": "Who lays eggs in the farmyard?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "00f5d6b2146998",
      "text": "ten! Well done!",
      "games": [
@@ -22394,6 +23065,13 @@
      "text": "The answer was: Green",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "010db6af96cc80",
+     "text": "I am a king and I have a white beard. Who am I?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -22460,6 +23138,13 @@
      ]
     },
     {
+     "key": "0121875bdd1024",
+     "text": "The page lights the way with a lantern.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "012363e173460a",
      "text": "Yes! Seventeen!",
      "games": [
@@ -22513,6 +23198,13 @@
      "text": "library",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "013b5faa3e2711",
+     "text": "I have very long ears and I carried Mary. Who am I?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -23010,6 +23702,13 @@
      ]
     },
     {
+     "key": "01ef6d57d0f0cd",
+     "text": "The goose swims in the pond.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "01f0ebec935633",
      "text": "the sunflower",
      "games": [
@@ -23147,6 +23846,13 @@
      "text": "Here the cat is behind the box. Try again!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "022ac663e58880",
+     "text": "The bridge is for crossing the river.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -23412,6 +24118,13 @@
      ]
     },
     {
+     "key": "029194cdd133c5",
+     "text": "You solved all the riddles!",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "02950fc3000157",
      "text": "What is seven times ten?",
      "games": [
@@ -23430,6 +24143,13 @@
      "text": "How do you spell moon?",
      "games": [
       "wordTrain"
+     ]
+    },
+    {
+     "key": "029b2342be184c",
+     "text": "Who has caught a fish?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -23553,10 +24273,24 @@
      ]
     },
     {
+     "key": "02cacf78d4ba5e",
+     "text": "the ox",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "02ce39555d1b3c",
      "text": "Yes! Forty-five!",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "02d1c3a1faacca",
+     "text": "I have sails and I turn with the wind. What am I?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -23683,6 +24417,13 @@
      "text": "Yes! The ball is on the bed.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "030cbb2cfa6ed1",
+     "text": "the oven",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -24408,6 +25149,13 @@
      ]
     },
     {
+     "key": "04058c232298f9",
+     "text": "the washerwoman",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "04069f88d847dc",
      "text": "You got 71 points!",
      "games": [
@@ -24891,6 +25639,7 @@
      "key": "04b62c5ac8f052",
      "text": "the star",
      "games": [
+      "nativity",
       "seekFind"
      ]
     },
@@ -25516,6 +26265,13 @@
      ]
     },
     {
+     "key": "05956ed71f6e5e",
+     "text": "The ox keeps everyone warm with its breath.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "059883f745c312",
      "text": "Yes! The teddy bear is next to the bed.",
      "games": [
@@ -25746,6 +26502,13 @@
      ]
     },
     {
+     "key": "05e5e5df1154b2",
+     "text": "Melchior brings gold.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "05e66956cfec2c",
      "text": "Six times nine is fifty-four.",
      "games": [
@@ -25883,6 +26646,13 @@
      ]
     },
     {
+     "key": "0612a8c35125f2",
+     "text": "the page",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0613161bc17684",
      "text": "I! Well done!",
      "games": [
@@ -25943,6 +26713,13 @@
      "text": "It's a rocket!",
      "games": [
       "dotToDot"
+     ]
+    },
+    {
+     "key": "062b6ab22fe1d2",
+     "text": "I have a helmet, a spear and a shield. Who am I?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -26685,6 +27462,13 @@
      ]
     },
     {
+     "key": "0745a3e8db039c",
+     "text": "The sheep gives very soft wool.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "074751a8cdd5f3",
      "text": "Find the dog in the basket.",
      "games": [
@@ -26703,6 +27487,13 @@
      "text": "Yes! The teddy bear is on a box.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0751f134f106da",
+     "text": "I am tall, I have no branches and I give dates. What am I?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -26822,6 +27613,13 @@
      "text": "Which animal is famous for changing colour?",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "07714e744ea408",
+     "text": "The soldier keeps watch from the tower.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -27006,6 +27804,13 @@
      "text": "Trapezoid! Well done!",
      "games": [
       "shapeSorter"
+     ]
+    },
+    {
+     "key": "07a3201a0710ae",
+     "text": "Who makes the bread?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -27778,6 +28583,13 @@
      ]
     },
     {
+     "key": "08d1fe527f1166",
+     "text": "The hen lays eggs.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "08d2e5cfb3f78c",
      "text": "Smoke",
      "games": [
@@ -28089,6 +28901,7 @@
      "key": "0948e2283fa298",
      "text": "the sheep",
      "games": [
+      "nativity",
       "seekFind"
      ]
     },
@@ -28111,6 +28924,13 @@
      "text": "It's twenty-five to four.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "0950bd8871c472",
+     "text": "The dog guards the flock.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -28345,6 +29165,13 @@
      "text": "What if fish swam through the air? What would a trip to the park be like?",
      "games": [
       "storyMaker"
+     ]
+    },
+    {
+     "key": "09a87a14725f23",
+     "text": "Joseph",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -28735,6 +29562,13 @@
      "text": "You got 54 points!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0a1ecb1e199228",
+     "text": "The baker makes bread.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -29274,6 +30108,13 @@
      ]
     },
     {
+     "key": "0b01b39bc293cd",
+     "text": "the donkey",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0b04bc291b9e54",
      "text": "Landing! You keep 100 stars.",
      "games": [
@@ -29499,6 +30340,13 @@
      ]
     },
     {
+     "key": "0b54565d425408",
+     "text": "Mary looks after the baby.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0b55d19aa00ce9",
      "text": "Eight times seven is fifty-six.",
      "games": [
@@ -29566,6 +30414,13 @@
      "text": "What is five times five?",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "0b699aa195a213",
+     "text": "Balthazar brings myrrh.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -29898,6 +30753,13 @@
      "text": "Landing! You keep 50 stars.",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "0bd066a251bf6e",
+     "text": "the little pig",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -30243,6 +31105,13 @@
      ]
     },
     {
+     "key": "0c5b8362c54a78",
+     "text": "Everyone steps on me to keep their feet dry. What am I?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0c64ad2154cd45",
      "text": "and a bear.",
      "games": [
@@ -30459,6 +31328,13 @@
      "text": "Here the teddy bear is behind the box. Try again!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0cb92ceb3c1e0f",
+     "text": "I have fire in my tummy and people feed me dough. What am I?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -30681,6 +31557,13 @@
      ]
     },
     {
+     "key": "0cf5661d2a7e00",
+     "text": "Who sings cock-a-doodle-doo when the sun comes up?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0cf657db0d6c6e",
      "text": "forty-eight",
      "games": [
@@ -30701,6 +31584,13 @@
      "text": "Pentagon! Well done!",
      "games": [
       "shapeSorter"
+     ]
+    },
+    {
+     "key": "0cfe17d1be6370",
+     "text": "The campfire keeps the shepherds warm.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -30809,6 +31699,13 @@
      ]
     },
     {
+     "key": "0d1700ed1ff4df",
+     "text": "The farmer gives corn to the hens.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0d17f8de6612cd",
      "text": "One day, a top hat appeared.",
      "games": [
@@ -30869,6 +31766,13 @@
      "text": "Where is number seventeen?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0d2c8c58729ed7",
+     "text": "the castle",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -31137,6 +32041,13 @@
      "text": "How many legs does an insect have?",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "0d9c1cd956a77f",
+     "text": "the potter",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -31653,6 +32564,13 @@
      "text": "The panda",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "0e542bf27299b4",
+     "text": "The chestnut seller roasts chestnuts.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -32648,6 +33566,13 @@
      ]
     },
     {
+     "key": "0ff19407158e21",
+     "text": "The potter makes clay vases.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0ff35de3758359",
      "text": "Find the apple!",
      "games": [
@@ -32883,6 +33808,13 @@
      ]
     },
     {
+     "key": "1036feee9ebab1",
+     "text": "Baby Jesus",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "103736b9efb8c2",
      "text": "Yes! The sock is not a toy.",
      "games": [
@@ -32975,6 +33907,7 @@
      "text": "the hen",
      "games": [
       "connectPaths",
+      "nativity",
       "seekFind"
      ]
     },
@@ -33113,6 +34046,13 @@
      ]
     },
     {
+     "key": "107658b1461a81",
+     "text": "Caspar brings frankincense.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1077c89df5d02f",
      "text": "the balloon",
      "games": [
@@ -33216,6 +34156,13 @@
      "text": "blue",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "10a65613e499f5",
+     "text": "The duck swims in the river.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -33634,6 +34581,13 @@
      ]
     },
     {
+     "key": "114d15bbb51599",
+     "text": "Joseph is with Mary.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1152e1becaf584",
      "text": "100 °C",
      "games": [
@@ -33662,6 +34616,13 @@
      ]
     },
     {
+     "key": "115c185faac654",
+     "text": "the angel",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1161401a92c215",
      "text": "Find the dog on the table.",
      "games": [
@@ -33673,6 +34634,13 @@
      "text": "Collect the stars and fly the rocket to the planet.",
      "games": [
       "maze"
+     ]
+    },
+    {
+     "key": "11648abecada18",
+     "text": "I sell something warm that comes from the fire. Who am I?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -34030,6 +34998,13 @@
      ]
     },
     {
+     "key": "1201127b645fb2",
+     "text": "Who is pink and says oink, oink?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "12020888cee298",
      "text": "eight",
      "games": [
@@ -34233,6 +35208,13 @@
      ]
     },
     {
+     "key": "1237d8d5d90c73",
+     "text": "the rooster",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "12381075b38fbd",
      "text": "Yes! The cow is not a vehicle.",
      "games": [
@@ -34353,6 +35335,13 @@
      ]
     },
     {
+     "key": "1263db5fb85608",
+     "text": "Caspar",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1264237ccaa2f3",
      "text": "What if cars could fly? What would the roads look like?",
      "games": [
@@ -34420,6 +35409,13 @@
      "text": "What do we see with?",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "126d856907b853",
+     "text": "The castle is high up on the mountain.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -34594,6 +35590,13 @@
      ]
     },
     {
+     "key": "12a6df67e5fe49",
+     "text": "the palm tree",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "12a9f40ad24fd8",
      "text": "Six times eight is forty-eight.",
      "games": [
@@ -34671,6 +35674,13 @@
      ]
     },
     {
+     "key": "12c09946d175fb",
+     "text": "the farmer",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "12c706f84b28ae",
      "text": "It's twenty past one.",
      "games": [
@@ -34703,6 +35713,13 @@
      "text": "It's five to five.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "12d88fcf55be70",
+     "text": "The windmill grinds wheat with the wind.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -34878,6 +35895,13 @@
      "text": "The lion says roar. Try again!",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "132b571def465f",
+     "text": "the fisherman",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -35353,6 +36377,13 @@
      ]
     },
     {
+     "key": "13f790cc94d772",
+     "text": "I shine in the sky and I have a very long tail. What am I?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "13fe989f8753c0",
      "text": "The cow is an animal. Try again!",
      "games": [
@@ -35408,6 +36439,13 @@
      "text": "A is for airplane",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "14061b53ae45a1",
+     "text": "The fisherman has caught a fish.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -35543,6 +36581,13 @@
      "text": "One times seven is seven.",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "142573d16515a9",
+     "text": "Who washes clothes in the river?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -35714,6 +36759,13 @@
      "text": "Find the 5 differences!",
      "games": [
       "spotTheDifference"
+     ]
+    },
+    {
+     "key": "1464c988107b4c",
+     "text": "the windmill",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -35963,6 +37015,13 @@
      ]
     },
     {
+     "key": "14d0ecc6e9f6a7",
+     "text": "The oven is very hot.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "14d1d3f50c3293",
      "text": "Where is number twenty-four?",
      "games": [
@@ -36002,6 +37061,13 @@
      "text": "Here the teddy bear is behind the boxes. Try again!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "14da080ab93bc2",
+     "text": "The rooster wakes everyone up in the morning.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -36367,6 +37433,13 @@
      ]
     },
     {
+     "key": "157764ce01c2ba",
+     "text": "I am full of water, but I am not the river. What am I?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "15791b364d3a74",
      "text": "Yes! The dress is not a toy.",
      "games": [
@@ -36456,6 +37529,13 @@
      "text": "Where is ar?",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "158d5143a16470",
+     "text": "The washerwoman washes clothes in the river.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -36858,6 +37938,13 @@
      ]
     },
     {
+     "key": "16072782f02f83",
+     "text": "the chestnut seller",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1607bc7830e4e9",
      "text": "Pink",
      "games": [
@@ -36912,6 +37999,13 @@
      "text": "A is for astronaut",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "161c0768e6f022",
+     "text": "the miller",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -37097,6 +38191,13 @@
      ]
     },
     {
+     "key": "1653b4c1976c7b",
+     "text": "Balthazar",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "16558a58f5c222",
      "text": "Octopus",
      "games": [
@@ -37143,6 +38244,13 @@
      "text": "the lightning bolt",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "1670b382fefd5d",
+     "text": "Mary",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -37295,6 +38403,13 @@
      ]
     },
     {
+     "key": "16b7cc0e9b7721",
+     "text": "I have wings, but I am not a bird. Who am I?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "16bb6e97b96df6",
      "text": "Here the cat is near the tree. Try again!",
      "games": [
@@ -37309,10 +38424,24 @@
      ]
     },
     {
+     "key": "16be5df566fa32",
+     "text": "the shepherd",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "16be922a5de4e6",
      "text": "10,000",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "16bf989ef64e5d",
+     "text": "the soldier",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -37341,6 +38470,13 @@
      "text": "Join the letters in order.",
      "games": [
       "dotToDot"
+     ]
+    },
+    {
+     "key": "16c4a866d0ad2e",
+     "text": "the campfire",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -38757,6 +39893,13 @@
      ]
     },
     {
+     "key": "18e6cbea6f8ea5",
+     "text": "The star shows where the stable is.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "18e7f70cd4cb92",
      "text": "It's twenty-five past ten.",
      "games": [
@@ -38768,6 +39911,13 @@
      "text": "It's quarter past four.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "18f107b7be022a",
+     "text": "Take each figure to its shadow.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -38875,6 +40025,13 @@
      ]
     },
     {
+     "key": "19165f5947cb45",
+     "text": "The shepherd looks after his sheep.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1916f10188d3c7",
      "text": "Octagon",
      "games": [
@@ -38886,6 +40043,20 @@
      "text": "Here the ball is far from the tree. Try again!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "191a9002a71fd8",
+     "text": "The orange tree is full of oranges.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
+     "key": "191e92b096c9bb",
+     "text": "Who helps the shepherd and says woof?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -38965,6 +40136,13 @@
      "text": "The African elephant",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "193f1dc1acbcb0",
+     "text": "the well",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -39169,6 +40347,13 @@
      ]
     },
     {
+     "key": "198c4ebbd78336",
+     "text": "The miller carries a sack of flour.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "198cdef8118a42",
      "text": "and a lemon: they're the same.",
      "games": [
@@ -39215,6 +40400,13 @@
      "text": "Here the dog is to the right of the chair. Try again!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "199b0a6b1e046d",
+     "text": "the little lamb",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -39379,6 +40571,13 @@
      ]
     },
     {
+     "key": "19d1568b399728",
+     "text": "Melchior",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "19d1c0633fcbdb",
      "text": "bee",
      "games": [
@@ -39538,10 +40737,24 @@
      ]
     },
     {
+     "key": "1a11d4aca5183d",
+     "text": "The angel brings the good news.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1a1619ae7d6da0",
      "text": "Tell where lost socks go.",
      "games": [
       "storyMaker"
+     ]
+    },
+    {
+     "key": "1a1856d40912fa",
+     "text": "the baker",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -40250,6 +41463,13 @@
      ]
     },
     {
+     "key": "1b07c718f4033e",
+     "text": "I make vases with clay and water. Who am I?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1b0a34e110e964",
      "text": "and a chick: they're the same.",
      "games": [
@@ -40802,6 +42022,13 @@
      ]
     },
     {
+     "key": "1bd48c294869b8",
+     "text": "The little pig looks for acorns on the ground.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1bd8c8ad5a3fca",
      "text": "Yes, it's yellow, like the lemon!",
      "games": [
@@ -41081,6 +42308,7 @@
      "text": "the dog",
      "games": [
       "connectPaths",
+      "nativity",
       "seekFind"
      ]
     },
@@ -41614,6 +42842,7 @@
      "key": "1ce6c1b263ef4f",
      "text": "the duck",
      "games": [
+      "nativity",
       "seekFind"
      ]
     },
@@ -41686,6 +42915,20 @@
      "text": "Here the ball is behind the box. Try again!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "1cffc96f27cda7",
+     "text": "Well done! The Nativity scene looks lovely!",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
+     "key": "1d020dd1a7c000",
+     "text": "the orange tree",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -42510,6 +43753,13 @@
      ]
     },
     {
+     "key": "1e2859f34cbb83",
+     "text": "This is your Nativity scene. Move anything you like.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1e28c7435173a2",
      "text": "the bread",
      "games": [
@@ -42549,6 +43799,13 @@
      "text": "It's six o'clock.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "1e46115c98ae3d",
+     "text": "the goose",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -42806,6 +44063,13 @@
      ]
     },
     {
+     "key": "1e9f163d9d255f",
+     "text": "Baby Jesus sleeps in the manger.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1ea1d24727230c",
      "text": "Your turn, red rocket!",
      "games": [
@@ -42960,6 +44224,13 @@
      ]
     },
     {
+     "key": "1ee669084b5a70",
+     "text": "I am a carpenter and I stand next to Mary. Who am I?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1ee6db53b59b16",
      "text": "the panda",
      "games": [
@@ -43053,6 +44324,13 @@
      "text": "It's quarter past one.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "1f002eba1cf8ac",
+     "text": "The donkey carried Mary to Bethlehem.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -43159,6 +44437,13 @@
      "text": "Yes! It's the bell. It rings at break time.",
      "games": [
       "schoolThings"
+     ]
+    },
+    {
+     "key": "1f1fa4d258fa9e",
+     "text": "The little lamb follows its mum.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -43726,6 +45011,13 @@
      ]
     },
     {
+     "key": "1fdd79210f9dba",
+     "text": "I am a king, but I wear a turban, not a crown. Who am I?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1fe92eaba3bde4",
      "text": "Ten times ten is one hundred.",
      "games": [
@@ -43819,7 +45111,7 @@
    ]
   },
   "pt": {
-   "count": 3089,
+   "count": 3179,
    "phrases": [
     {
      "key": "000152b43c6bf6",
@@ -44022,6 +45314,13 @@
      ]
     },
     {
+     "key": "0048296fb179a7",
+     "text": "O forno está muito quente.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "004b099587cc52",
      "text": "Preenche cada quadrado vazio para que cada linha, cada coluna e cada caixa tenham todos os desenhos ou números uma só vez.",
      "games": [
@@ -44128,6 +45427,13 @@
      ]
     },
     {
+     "key": "006de537635e62",
+     "text": "Tenho velas e giro com o vento. O que sou?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "007b36b374f556",
      "text": "catorze",
      "games": [
@@ -44179,6 +45485,13 @@
      "text": "sessenta e sete",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0096281c13a741",
+     "text": "O moinho mói o trigo com o vento.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -44720,6 +46033,13 @@
      ]
     },
     {
+     "key": "0174fd2e85bed7",
+     "text": "o moinho",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0178113878569e",
      "text": "a Terra",
      "games": [
@@ -44774,6 +46094,13 @@
      "text": "Quanto é três vezes cinco?",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "018f5f94652e3b",
+     "text": "O pajem ilumina o caminho com a sua lanterna.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -44942,6 +46269,13 @@
      "text": "Esse é o jota.",
      "games": [
       "alphabet"
+     ]
+    },
+    {
+     "key": "01d04dcd3c808a",
+     "text": "Este é o teu presépio. Muda o que quiseres.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -45133,6 +46467,13 @@
      ]
     },
     {
+     "key": "021cff75f2bad7",
+     "text": "o galo",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "021fc6b2c42df4",
      "text": "Sim! O cão está dentro do cesto.",
      "games": [
@@ -45143,6 +46484,7 @@
      "key": "02213af858ee5f",
      "text": "o porquinho",
      "games": [
+      "nativity",
       "seekFind"
      ]
     },
@@ -45575,10 +46917,24 @@
      ]
     },
     {
+     "key": "02ab79a2a4c547",
+     "text": "O castelo está no alto da montanha.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "02afd51bf70f8f",
      "text": "São dez menos um quarto.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "02b2595637f0ec",
+     "text": "Quem põe ovos na capoeira?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -45766,6 +47122,13 @@
      "text": "Aqui, o cão está debaixo da árvore. Tenta outra vez!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "031892b95ae0c9",
+     "text": "O pastor cuida das suas ovelhas.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -45997,6 +47360,13 @@
      "text": "Sim! O gato está em cima da caixa.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "036304818d64b5",
+     "text": "a palmeira",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -46300,6 +47670,13 @@
      ]
     },
     {
+     "key": "03d0e05525e653",
+     "text": "A galinha põe ovos.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "03d3b1e960b04d",
      "text": "Quanto é sete vezes três?",
      "games": [
@@ -46598,6 +47975,13 @@
      ]
     },
     {
+     "key": "0451480735959c",
+     "text": "a agricultora",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "04527a21e13093",
      "text": "oitenta e cinco",
      "games": [
@@ -46623,6 +48007,13 @@
      "text": "Roxo",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "04633f946c2e75",
+     "text": "a ovelhinha",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -46721,6 +48112,13 @@
      "text": "Que número vem antes do três?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "048cb0d6b666ae",
+     "text": "o burro",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -46893,6 +48291,13 @@
      ]
     },
     {
+     "key": "04cd75e601d53d",
+     "text": "Leva cada figura até à sua sombra.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "04cf020e395b10",
      "text": "Marinheiro",
      "games": [
@@ -47020,6 +48425,13 @@
      "text": "100",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "0508e44ccec5f7",
+     "text": "a laranjeira",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -47455,6 +48867,13 @@
      ]
     },
     {
+     "key": "05b2feb44ad9d1",
+     "text": "o soldado",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "05b45b93b22d12",
      "text": "Encontra algo verde!",
      "games": [
@@ -47571,6 +48990,13 @@
      "text": "E se os teus sapatos pudessem saltar muito alto? Por cima de que saltarias?",
      "games": [
       "storyMaker"
+     ]
+    },
+    {
+     "key": "05de4e442adfd7",
+     "text": "Quem ajuda o pastor e faz ão, ão?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -48161,6 +49587,13 @@
      ]
     },
     {
+     "key": "06a41f1a038a68",
+     "text": "Estou cheio de água, mas não sou o rio. O que sou?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "06a570887249d3",
      "text": "Que horas são?",
      "games": [
@@ -48189,10 +49622,24 @@
      ]
     },
     {
+     "key": "06b10aec7744e3",
+     "text": "O moleiro leva um saco de farinha.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "06b25274d9d3ae",
      "text": "dois mil",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "06b2c59aaa1c97",
+     "text": "O Menino Jesus dorme na manjedoura.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -48548,6 +49995,13 @@
      "text": "Sim, é vermelho, como o camião dos bombeiros!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "073027cc938abe",
+     "text": "Quem lava a roupa no rio?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -48959,6 +50413,13 @@
      "text": "a rena",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "07be39c7729756",
+     "text": "José está ao lado de Maria.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -49488,6 +50949,13 @@
      ]
     },
     {
+     "key": "08a91919145656",
+     "text": "o poço",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "08aa4e92c032b7",
      "text": "E se encontrasses uma lâmpada que concede três desejos? O que pedirias?",
      "games": [
@@ -49527,6 +50995,13 @@
      "text": "E se pudesses construir o teu próprio castelo? Que divisões teria?",
      "games": [
       "storyMaker"
+     ]
+    },
+    {
+     "key": "08b92853f28e35",
+     "text": "A fogueira aquece os pastores.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -49607,6 +51082,13 @@
      ]
     },
     {
+     "key": "08dea69eb4f29b",
+     "text": "A agricultora dá milho às galinhas.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "08e048353492e8",
      "text": "São duas e vinte e cinco.",
      "games": [
@@ -49639,6 +51121,13 @@
      "text": "Uma maçã verde",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "08e41c94df2330",
+     "text": "Belchior",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -49761,6 +51250,7 @@
      "key": "0910e4cc5edc59",
      "text": "a estrela",
      "games": [
+      "nativity",
       "seekFind"
      ]
     },
@@ -50235,6 +51725,13 @@
      ]
     },
     {
+     "key": "09dd8ee546abe4",
+     "text": "O pescador pescou um peixe.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "09dda19b02e3af",
      "text": "De repente, caiu uma estrela do céu!",
      "games": [
@@ -50284,10 +51781,24 @@
      ]
     },
     {
+     "key": "09e9af6a596e28",
+     "text": "Belchior leva ouro.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "09e9ee88f641f0",
      "text": "Aterragem! Ficas com 500 estrelas.",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "09e9f5d08da455",
+     "text": "O padeiro faz pão.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -50478,6 +51989,13 @@
      "text": "e uma bola de futebol: são iguais.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "0a301460c4673d",
+     "text": "a lavadeira",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -51082,6 +52600,13 @@
      ]
     },
     {
+     "key": "0ae194a9a901ba",
+     "text": "A ovelhinha segue a mãe.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0ae43fe364be8a",
      "text": "São onze menos vinte e cinco.",
      "games": [
@@ -51156,6 +52681,13 @@
      "text": "Encontra a bola à frente do cesto.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0b0b6643079fcf",
+     "text": "o ganso",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -51364,6 +52896,13 @@
      "text": "Qual é o material natural mais duro?",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "0b584094641d02",
+     "text": "Sou rei e tenho a barba branca. Quem sou?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -51784,6 +53323,13 @@
      ]
     },
     {
+     "key": "0bf3c7bb1e4c28",
+     "text": "O ganso nada no lago.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0bf583c3fd53d1",
      "text": "ambulância",
      "games": [
@@ -51884,6 +53430,7 @@
      "key": "0c206b2dd3277e",
      "text": "a ovelha",
      "games": [
+      "nativity",
       "seekFind"
      ]
     },
@@ -53548,6 +55095,13 @@
      ]
     },
     {
+     "key": "0e064bd502d4f8",
+     "text": "Muito bem! Que bonito está o presépio!",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0e06ee00f8c6a7",
      "text": "biblioteca",
      "games": [
@@ -53767,6 +55321,13 @@
      ]
     },
     {
+     "key": "0e53bb4b3cef27",
+     "text": "Sou alta, não tenho ramos e dou tâmaras. O que sou?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0e54d105df0148",
      "text": "a beringela",
      "games": [
@@ -53792,6 +55353,20 @@
      "text": "15",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "0e5e6b7fa23a20",
+     "text": "Gaspar",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
+     "key": "0e5f7f60c76736",
+     "text": "o forno",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -54062,6 +55637,13 @@
      ]
     },
     {
+     "key": "0ebe11717808fc",
+     "text": "Quem é cor-de-rosa e faz oinc, oinc?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0ec0a8706af0d1",
      "text": "E se pudesses voar? Para onde irias primeiro?",
      "games": [
@@ -54143,6 +55725,13 @@
      "text": "e um gato: são iguais.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "0ee4ec4daeab49",
+     "text": "Tenho capacete, lança e escudo. Quem sou?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -54446,6 +56035,13 @@
      "text": "Um dia, apareceu um espelho mágico.",
      "games": [
       "storyMaker"
+     ]
+    },
+    {
+     "key": "0f45e512fcae13",
+     "text": "A oleira faz jarras de barro.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -54811,6 +56407,7 @@
      "key": "0fb73ba4a1a8c2",
      "text": "a vaca",
      "games": [
+      "nativity",
       "seekFind"
      ]
     },
@@ -54955,6 +56552,7 @@
      "text": "a galinha",
      "games": [
       "connectPaths",
+      "nativity",
       "seekFind"
      ]
     },
@@ -55186,6 +56784,13 @@
      ]
     },
     {
+     "key": "103fe987814a3e",
+     "text": "a ponte",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "10411c1150b1c1",
      "text": "A resposta era: Amarela",
      "games": [
@@ -55263,6 +56868,13 @@
      ]
     },
     {
+     "key": "1050fec2e85dd9",
+     "text": "Todos me pisam para não molhar os pés. O que sou?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "10511ad153687e",
      "text": "9",
      "games": [
@@ -55288,6 +56900,13 @@
      "text": "os mirtilos",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "1058c04351c687",
+     "text": "Tenho asas, mas não sou um pássaro. Quem sou?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -55545,6 +57164,13 @@
      ]
     },
     {
+     "key": "10b5939737b29c",
+     "text": "o Menino Jesus",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "10ba11bf5884ac",
      "text": "Aqui, o cão está em cima da cadeira. Tenta outra vez!",
      "games": [
@@ -55698,6 +57324,7 @@
      "key": "10fc1c877c0b2f",
      "text": "o pato",
      "games": [
+      "nativity",
       "seekFind"
      ]
     },
@@ -55818,6 +57445,13 @@
      "text": "Ups, a baliza não! Experimenta outro caminho.",
      "games": [
       "connectPaths"
+     ]
+    },
+    {
+     "key": "11329338226711",
+     "text": "A ovelha dá lã muito macia.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -56246,6 +57880,13 @@
      ]
     },
     {
+     "key": "11bddee1ae31b6",
+     "text": "Sou rei e não uso coroa, uso turbante. Quem sou?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "11c112cf537e0a",
      "text": "Quantos lados tem um quadrado?",
      "games": [
@@ -56281,10 +57922,24 @@
      ]
     },
     {
+     "key": "11cf7f505845b2",
+     "text": "Quem faz o pão?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "11d0a6d257a1d2",
      "text": "Encontra o ursinho ao lado da mesa.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "11d23869b45caf",
+     "text": "Baltasar",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -56306,6 +57961,13 @@
      "text": "Que relógio marca estas horas?",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "11e50d189cdde9",
+     "text": "O anjo dá a boa notícia.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -56531,6 +58193,13 @@
      "text": "Quem faz muuu?",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "1229865c5166a1",
+     "text": "A lavadeira lava a roupa no rio.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -56792,6 +58461,13 @@
      "text": "81",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "12868d87113889",
+     "text": "A palmeira dá tâmaras.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -57323,6 +58999,13 @@
      ]
     },
     {
+     "key": "137486807e155e",
+     "text": "o padeiro",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "137630790efc0d",
      "text": "Que letra vem depois do efe?",
      "games": [
@@ -57789,6 +59472,13 @@
      ]
     },
     {
+     "key": "143e35ca80a762",
+     "text": "O soldado vigia da torre.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1447b7f655c1b3",
      "text": "cão",
      "games": [
@@ -57880,6 +59570,13 @@
      "text": "Com que letra começa escova?",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "146bacd81838b6",
+     "text": "O pato nada no rio.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -58042,6 +59739,20 @@
      "text": "Sim! O boné não é um brinquedo.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "14aed662cfdf1e",
+     "text": "O cão guarda o rebanho.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
+     "key": "14afd8f6f3dca1",
+     "text": "o castelo",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -58233,6 +59944,20 @@
      "text": "o pêssego",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "14ef2ff15b8160",
+     "text": "A vendedora assa castanhas.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
+     "key": "14f3ff0b42d8e2",
+     "text": "Maria cuida do Menino.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -58924,6 +60649,13 @@
      ]
     },
     {
+     "key": "15ecdd49cc693e",
+     "text": "a vendedora de castanhas",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "15ee5b18869409",
      "text": "Aqui, a bola está em cima da caixa. Tenta outra vez!",
      "games": [
@@ -59251,6 +60983,13 @@
      ]
     },
     {
+     "key": "166d1c6b760e1d",
+     "text": "o moleiro",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "167077434034bf",
      "text": "Um dia, apareceu um telescópio.",
      "games": [
@@ -59475,10 +61214,24 @@
      ]
     },
     {
+     "key": "16ba6ee2ef0a2d",
+     "text": "o pajem",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "16ba81422291b9",
      "text": "Aqui, a bola está atrás da árvore. Tenta outra vez!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "16bbb97386c0ae",
+     "text": "A laranjeira está cheia de laranjas.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -59530,6 +61283,13 @@
      "text": "São nove horas.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "16c7ef462eac88",
+     "text": "Tenho fogo na barriga e dão-me massa de pão. O que sou?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -59686,6 +61446,13 @@
      "text": "A resposta era: O inverno",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "16f47737daaeac",
+     "text": "O porquinho procura bolotas no chão.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -60118,6 +61885,13 @@
      ]
     },
     {
+     "key": "177829fb98fe6e",
+     "text": "o anjo",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "177859689feb79",
      "text": "Procura o hambúrguer!",
      "games": [
@@ -60230,6 +62004,13 @@
      ]
     },
     {
+     "key": "17a87d09a36071",
+     "text": "O poço guarda água fresca.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "17adaf63d2aceb",
      "text": "cinco! Muito bem!",
      "games": [
@@ -60275,6 +62056,13 @@
      "text": "novecentos e",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "17bb18bcef4054",
+     "text": "Brilho no céu e tenho uma cauda muito comprida. O que sou?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -60813,6 +62601,13 @@
      ]
     },
     {
+     "key": "187de2e8d5fddb",
+     "text": "Com barro e água faço jarras. Quem sou?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "187e9cb211a9b3",
      "text": "São quatro e vinte.",
      "games": [
@@ -61235,6 +63030,13 @@
      ]
     },
     {
+     "key": "190bef928a2279",
+     "text": "A ponte serve para atravessar o rio.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "190d53b7863476",
      "text": "Muito bem! Metemos a bola na baliza!",
      "games": [
@@ -61417,6 +63219,13 @@
      ]
     },
     {
+     "key": "1941baf797dc74",
+     "text": "Acertaste em todas as adivinhas!",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "19450b831c018d",
      "text": "Numa aranha",
      "games": [
@@ -61442,6 +63251,13 @@
      "text": "Encontra o ursinho perto da árvore.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "194e7842507c1c",
+     "text": "Baltasar leva mirra.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -61586,6 +63402,13 @@
      ]
     },
     {
+     "key": "19828885294d54",
+     "text": "Gaspar leva incenso.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "198589f2d23755",
      "text": "Sim! Quarenta e cinco.",
      "games": [
@@ -61675,6 +63498,13 @@
      "text": "Sim, é preto, como a cartola!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "19a9997c52f9e9",
+     "text": "José",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -61965,6 +63795,13 @@
      ]
     },
     {
+     "key": "1a04e3a953108a",
+     "text": "Vendo uma coisa quentinha que sai do lume. Quem sou?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1a0547a54b2e96",
      "text": "Estrela! Muito bem!",
      "games": [
@@ -62202,6 +64039,13 @@
      "text": "Como se escreve lua?",
      "games": [
       "wordTrain"
+     ]
+    },
+    {
+     "key": "1a62fc2fe37724",
+     "text": "A vaca aquece todos com o seu bafo.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -62451,10 +64295,24 @@
      ]
     },
     {
+     "key": "1ac168aa3094e0",
+     "text": "Maria",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1ac45526982ea9",
      "text": "Num carro",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "1ac92cc7c668d0",
+     "text": "Quem canta cocorocó ao nascer do sol?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -63228,6 +65086,13 @@
      ]
     },
     {
+     "key": "1bd02c077d02c2",
+     "text": "Sou carpinteiro e estou ao lado de Maria. Quem sou?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1bd13cbbaafbb0",
      "text": "Conseguiste 18 pontos!",
      "games": [
@@ -63411,6 +65276,13 @@
      "text": "Cor-de-rosa",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "1c2dbd7631f029",
+     "text": "a oleira",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -64078,6 +65950,13 @@
      ]
     },
     {
+     "key": "1d3a84d8a62e8a",
+     "text": "Quem pescou um peixe?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1d3e3151ebedc8",
      "text": "Hexágono",
      "games": [
@@ -64234,6 +66113,13 @@
      ]
     },
     {
+     "key": "1d838f255a20ba",
+     "text": "o pescador",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1d855b2b6d9fbc",
      "text": "Um dia, apareceu uma coroa.",
      "games": [
@@ -64248,6 +66134,13 @@
      ]
     },
     {
+     "key": "1d910ecce626fa",
+     "text": "o pastor",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1d94190f8eada4",
      "text": "Encontra a bola em cima da mesa.",
      "games": [
@@ -64259,6 +66152,13 @@
      "text": "Sim! Quinze.",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1d9550e83b2dfe",
+     "text": "Tenho as orelhas muito compridas e levei Maria. Quem sou?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -64765,6 +66665,13 @@
      ]
     },
     {
+     "key": "1e7eff41643693",
+     "text": "a fogueira",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1e8152909987c9",
      "text": "São nove e dez.",
      "games": [
@@ -64913,6 +66820,13 @@
      ]
     },
     {
+     "key": "1eb414f787c426",
+     "text": "O galo acorda toda a gente de manhã.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1eb5e018324c5d",
      "text": "Que letra vem antes do ípsilon?",
      "games": [
@@ -64924,6 +66838,7 @@
      "text": "o cão",
      "games": [
       "connectPaths",
+      "nativity",
       "seekFind"
      ]
     },
@@ -65151,6 +67066,13 @@
      "text": "Tudo aconteceu numa escola.",
      "games": [
       "storyMaker"
+     ]
+    },
+    {
+     "key": "1f0b63f82f1c0a",
+     "text": "A estrela mostra onde está o estábulo.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -65409,6 +67331,13 @@
      "text": "Encontra algo vermelho!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "1f712255d4322a",
+     "text": "O burro levou Maria até Belém.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -65731,7 +67660,7 @@
    ]
   },
   "fr": {
-   "count": 3107,
+   "count": 3200,
    "phrases": [
     {
      "key": "0004ad0ed2f4b7",
@@ -65808,6 +67737,20 @@
      "text": "Combien font six fois deux ?",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "001c579f4a32d8",
+     "text": "L’âne a porté Marie jusqu’à Bethléem.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
+     "key": "001cf00d9e40fa",
+     "text": "la marchande de marrons",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -65951,6 +67894,13 @@
      "text": "et un chat : c'est pareil.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "0057cc0dc41304",
+     "text": "Joseph est à côté de Marie.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -66366,6 +68316,13 @@
      ]
     },
     {
+     "key": "00fa520a6927db",
+     "text": "Le bœuf réchauffe tout le monde avec son souffle.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "00fb00cb6639d2",
      "text": "Il est trois heures moins cinq.",
      "games": [
@@ -66384,6 +68341,13 @@
      "text": "et un soleil.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "0108839ec9c868",
+     "text": "La poule pond des œufs.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -67295,6 +69259,13 @@
      ]
     },
     {
+     "key": "028d34f6cfe0a0",
+     "text": "le boulanger",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "029533ffed87ab",
      "text": "Mars",
      "games": [
@@ -67540,6 +69511,13 @@
      ]
     },
     {
+     "key": "0316b4e41bcf42",
+     "text": "Le meunier porte un sac de farine.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "03180553c782fe",
      "text": "Dessine le chiffre six",
      "games": [
@@ -67771,6 +69749,13 @@
      ]
     },
     {
+     "key": "036b85df1b7ac5",
+     "text": "L’étoile montre où est l’étable.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "03701b33732a5c",
      "text": "Trouve la lune !",
      "games": [
@@ -67796,6 +69781,13 @@
      "text": "marron",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "0372766b312c48",
+     "text": "Gaspard apporte de l’encens.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -67869,6 +69861,13 @@
      ]
     },
     {
+     "key": "039a1be87b9dc3",
+     "text": "l’étoile",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "039a645909bfed",
      "text": "Ici, le chat est devant la boîte. Essaie encore !",
      "games": [
@@ -67908,6 +69907,13 @@
      "text": "Tu as gagné 98 points !",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "03a37631860305",
+     "text": "Le moulin moud le blé avec le vent.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -68618,6 +70624,13 @@
      ]
     },
     {
+     "key": "048bf9888489e5",
+     "text": "la fermière",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "048fceb2e42e64",
      "text": "Mettre la table ! Bravo !",
      "games": [
@@ -68681,10 +70694,24 @@
      ]
     },
     {
+     "key": "04a03db8d3e63b",
+     "text": "L’ange annonce la bonne nouvelle.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "04a10ae9ee3a31",
      "text": "Le Brésil",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "04ad9a7a990cb5",
+     "text": "Qui est rose et fait groin, groin ?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -68788,6 +70815,13 @@
      ]
     },
     {
+     "key": "04caa0d506e089",
+     "text": "le meunier",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "04caba3143881e",
      "text": "Losange ! Bravo !",
      "games": [
@@ -68855,6 +70889,13 @@
      "text": "soixante-dix-sept",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "04d9db6cfb0d07",
+     "text": "La potière fait des vases en argile.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -69103,6 +71144,13 @@
      ]
     },
     {
+     "key": "052d82bb9ec3e0",
+     "text": "Amène chaque personnage sur son ombre.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "052e5b4970b630",
      "text": "Trouve le poussin !",
      "games": [
@@ -69162,6 +71210,7 @@
      "key": "053c5f871de16b",
      "text": "le mouton",
      "games": [
+      "nativity",
       "seekFind"
      ]
     },
@@ -69365,6 +71414,13 @@
      ]
     },
     {
+     "key": "058209b3f1778b",
+     "text": "Qui pond des œufs dans la basse-cour ?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "058498f0e9b6b3",
      "text": "À toi, fusée rouge !",
      "games": [
@@ -69418,6 +71474,13 @@
      "text": "A comme abeille",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "059897d535ee59",
+     "text": "Je suis plein d’eau, mais je ne suis pas la rivière. Qui suis-je ?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -69568,6 +71631,13 @@
      ]
     },
     {
+     "key": "05bb47e707f084",
+     "text": "La fermière donne du maïs aux poules.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "05bb5feb063931",
      "text": "Un omnivore",
      "games": [
@@ -69685,6 +71755,13 @@
      "text": "Quel nombre vient avant vingt ?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "05e6dda75600ce",
+     "text": "le palmier",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -69877,6 +71954,13 @@
      ]
     },
     {
+     "key": "063c0d1dc9c13d",
+     "text": "Le page éclaire le chemin avec sa lanterne.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "063ca48727441c",
      "text": "Où est le nombre dix ?",
      "games": [
@@ -70047,6 +72131,13 @@
      ]
     },
     {
+     "key": "0685b945ae29c3",
+     "text": "le berger",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0694392128934d",
      "text": "Tu as gagné 84 points !",
      "games": [
@@ -70086,6 +72177,13 @@
      "text": "Trouve l'aimant !",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "069fcc46e1a315",
+     "text": "Le puits garde l’eau bien fraîche.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -70142,6 +72240,13 @@
      "text": "Sept fois cinq, trente-cinq.",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "06b105ceb24333",
+     "text": "le bœuf",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -70950,6 +73055,13 @@
      ]
     },
     {
+     "key": "07b41262645a9e",
+     "text": "l’Enfant Jésus",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "07b80fac4b8690",
      "text": "Ça, c'est erre.",
      "games": [
@@ -71045,6 +73157,13 @@
      "text": "le bonhomme de neige",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "07f036dc961d55",
+     "text": "le four",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -71291,6 +73410,13 @@
      "text": "Il était une fois une fée.",
      "games": [
       "storyMaker"
+     ]
+    },
+    {
+     "key": "083f412938d44c",
+     "text": "Le four est très chaud.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -72222,6 +74348,13 @@
      ]
     },
     {
+     "key": "09a87a14725f23",
+     "text": "Joseph",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "09a92ae5703d4c",
      "text": "Où est la lettre ixe ?",
      "games": [
@@ -72391,6 +74524,13 @@
      ]
     },
     {
+     "key": "09d7b16c6bb141",
+     "text": "le petit agneau",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "09d81d2720105e",
      "text": "Tout s'est passé sur une île.",
      "games": [
@@ -72472,6 +74612,13 @@
      "text": "Un chien",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "09f76b586dc21d",
+     "text": "J’ai des ailes, mais je ne suis pas un oiseau. Qui suis-je ?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -72733,6 +74880,13 @@
      ]
     },
     {
+     "key": "0a5379511d723e",
+     "text": "Avec de l’argile et de l’eau, je fais des vases. Qui suis-je ?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0a573b022d5e2e",
      "text": "Oui ! Le lapin, ce n'est pas un fruit.",
      "games": [
@@ -72862,6 +75016,13 @@
      "text": "Trouve la guitare !",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "0a8d84ea21322c",
+     "text": "Le palmier donne des dattes.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -73012,6 +75173,13 @@
      ]
     },
     {
+     "key": "0ace9fab631152",
+     "text": "Je vends quelque chose de chaud qui sort du feu. Qui suis-je ?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0ad524aed39744",
      "text": "Tout s'est passé près d’un volcan.",
      "games": [
@@ -73124,6 +75292,13 @@
      ]
     },
     {
+     "key": "0b0541e702c9ca",
+     "text": "l’oie",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0b0970b1b26673",
      "text": "Très bien !",
      "games": [
@@ -73149,6 +75324,13 @@
      "text": "Le chien fait ouaf ouaf. Essaie encore !",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "0b1504cecf8463",
+     "text": "Le pêcheur a pêché un poisson.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -73185,6 +75367,13 @@
      "text": "Tu as gagné 500 étoiles !",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "0b235302fac08c",
+     "text": "Qui aide le berger et fait ouaf ?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -73498,6 +75687,20 @@
      ]
     },
     {
+     "key": "0b73e1b18e7d4d",
+     "text": "Le berger garde ses moutons.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
+     "key": "0b7532a23a5df3",
+     "text": "Le canard nage dans la rivière.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0b79d56b051134",
      "text": "Six fois quatre, vingt-quatre.",
      "games": [
@@ -73570,10 +75773,24 @@
      ]
     },
     {
+     "key": "0b87033794fc27",
+     "text": "J’ai de très longues oreilles et j’ai porté Marie. Qui suis-je ?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0b8d8b29ab50f7",
      "text": "Trouve l'ourson derrière l'arbre.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0b8de55793734f",
+     "text": "Je suis grand, je n’ai pas de branches et je donne des dattes. Qui suis-je ?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -73644,6 +75861,13 @@
      "text": "le citron",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "0bb9620742bc29",
+     "text": "le petit cochon",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -73890,6 +76114,13 @@
      ]
     },
     {
+     "key": "0c1a2a1241279a",
+     "text": "Marie",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0c1abc99d5bf89",
      "text": "Oui ! Le bateau, ce n'est pas un animal.",
      "games": [
@@ -73902,6 +76133,13 @@
      "games": [
       "alphabet",
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0c1cbd15afbde5",
+     "text": "L’oie nage dans la mare.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -74070,6 +76308,13 @@
      ]
     },
     {
+     "key": "0c61c357c2ada3",
+     "text": "J’ai un casque, une lance et un bouclier. Qui suis-je ?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0c62a61c4e2212",
      "text": "effe",
      "games": [
@@ -74125,6 +76370,13 @@
      "text": "Emmène les fruits au bon endroit !",
      "games": [
       "connectPaths"
+     ]
+    },
+    {
+     "key": "0c72be82b3748b",
+     "text": "le pêcheur",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -74233,6 +76485,13 @@
      ]
     },
     {
+     "key": "0c94962b620cf6",
+     "text": "Le boulanger fait du pain.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0c95a8fdb7b1ce",
      "text": "le panda",
      "games": [
@@ -74282,6 +76541,13 @@
      ]
     },
     {
+     "key": "0ca13591e96603",
+     "text": "La lavandière lave le linge dans la rivière.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0ca14813973874",
      "text": "la lune",
      "games": [
@@ -74292,6 +76558,7 @@
      "key": "0ca2a03c56822b",
      "text": "le canard",
      "games": [
+      "nativity",
       "seekFind"
      ]
     },
@@ -74431,6 +76698,13 @@
      "text": "Neuf fois neuf, quatre-vingt-un.",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "0cdeac960e673c",
+     "text": "Le pont sert à traverser la rivière.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -74643,6 +76917,13 @@
      ]
     },
     {
+     "key": "0d24e0907a8ace",
+     "text": "la lavandière",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0d26b0fce4ec19",
      "text": "Tout s'est passé dans une bibliothèque.",
      "games": [
@@ -74703,6 +76984,13 @@
      "text": "Il est midi et demi.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "0d3d53ebc05b0a",
+     "text": "le soldat",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -74898,6 +77186,13 @@
      ]
     },
     {
+     "key": "0d83e8b5c18563",
+     "text": "L’Enfant Jésus dort dans la mangeoire.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0d8be3f5e896ee",
      "text": "Trouve le poisson !",
      "games": [
@@ -75054,10 +77349,24 @@
      ]
     },
     {
+     "key": "0dc43e86f560e2",
+     "text": "l’ange",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0dc65f8d61cbe9",
      "text": "Ici, le ballon est sur la table. Essaie encore !",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0dc8119f0ee9b9",
+     "text": "Je suis un roi, mais je porte un turban, pas une couronne. Qui suis-je ?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -75237,6 +77546,13 @@
      "games": [
       "quizRocket",
       "spotTheDifference"
+     ]
+    },
+    {
+     "key": "0e0d269d2bc2fd",
+     "text": "Qui lave le linge dans la rivière ?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -75648,6 +77964,13 @@
      ]
     },
     {
+     "key": "0ea355074a3107",
+     "text": "Voici ta crèche. Déplace tout ce que tu veux.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0ea3a0a4a9c670",
      "text": "Oui ! Le bateau, ce n'est pas un vêtement.",
      "games": [
@@ -75669,6 +77992,20 @@
      ]
     },
     {
+     "key": "0eaf44a8f84247",
+     "text": "le château",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
+     "key": "0eb007faa2f69c",
+     "text": "le moulin",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0eb0e6492baad3",
      "text": "Un fois dix, dix.",
      "games": [
@@ -75687,6 +78024,13 @@
      "text": "Combien font huit fois deux ?",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "0eb73568557e17",
+     "text": "Qui a pêché un poisson ?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -75920,6 +78264,13 @@
      ]
     },
     {
+     "key": "0eff4ee3ea9d06",
+     "text": "J’ai des ailes et je tourne avec le vent. Qui suis-je ?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0f03f952d82f33",
      "text": "train",
      "games": [
@@ -76079,6 +78430,13 @@
      ]
     },
     {
+     "key": "0f466311da002a",
+     "text": "le puits",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0f47c53d988e49",
      "text": "Il est onze heures moins cinq.",
      "games": [
@@ -76111,6 +78469,13 @@
      "text": "Oui ! Quarante-neuf !",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0f553396bf9def",
+     "text": "Gaspard",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -76259,6 +78624,13 @@
      "text": "Bravo ! Tout est à sa place.",
      "games": [
       "connectPaths"
+     ]
+    },
+    {
+     "key": "0f7f9372e955cd",
+     "text": "le pont",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -76456,6 +78828,20 @@
      ]
     },
     {
+     "key": "0fc86963a1c584",
+     "text": "le page",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
+     "key": "0fcbc0b691601a",
+     "text": "J’ai du feu dans le ventre et on me donne de la pâte à pain. Qui suis-je ?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "0fd1c2291e3313",
      "text": "Le fer",
      "games": [
@@ -76481,6 +78867,13 @@
      "text": "Combien font huit fois cinq ?",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "0fdccf55471b72",
+     "text": "Le petit agneau suit sa maman.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -76649,6 +79042,13 @@
      ]
     },
     {
+     "key": "103cd9a3474a02",
+     "text": "Qui chante cocorico au lever du soleil ?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "103d3da5084e9a",
      "text": "Trouve le chat sur la chaise.",
      "games": [
@@ -76716,6 +79116,13 @@
      "text": "Oui ! Six !",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "10567a8ea8cd26",
+     "text": "Melchior apporte de l’or.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -78245,6 +80652,13 @@
      ]
     },
     {
+     "key": "1271ae62ce649d",
+     "text": "l’âne",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "127af5edfcf9b8",
      "text": "et une poule : c'est pareil.",
      "games": [
@@ -78291,6 +80705,13 @@
      "text": "le ballon de baudruche",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "128470973e6deb",
+     "text": "Le petit cochon cherche des glands par terre.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -78789,6 +81210,13 @@
      ]
     },
     {
+     "key": "132efbe43e524c",
+     "text": "Marie veille sur l’Enfant.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1331adeb657eeb",
      "text": "Montre-moi : Mettre la table",
      "games": [
@@ -79026,6 +81454,13 @@
      "text": "Trouve le canard !",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "136f62283d32e2",
+     "text": "Le château est tout en haut de la montagne.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -79931,6 +82366,7 @@
      "text": "la poule",
      "games": [
       "connectPaths",
+      "nativity",
       "seekFind"
      ]
     },
@@ -80224,6 +82660,13 @@
      ]
     },
     {
+     "key": "155a17218a31ba",
+     "text": "Tout le monde me marche dessus pour ne pas se mouiller les pieds. Qui suis-je ?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "155c678b476d0c",
      "text": "Le manchot",
      "games": [
@@ -80333,6 +82776,13 @@
      "text": "Tu as gagné 50 étoiles !",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "158795f1ac68d8",
+     "text": "Tu as trouvé toutes les devinettes !",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -80793,6 +83243,13 @@
      ]
     },
     {
+     "key": "1621caa9693c10",
+     "text": "Je suis un roi et j’ai la barbe blanche. Qui suis-je ?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "16281c03660aa6",
      "text": "le satellite",
      "games": [
@@ -80855,6 +83312,13 @@
      "games": [
       "dotToDot",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1633dd0790d743",
+     "text": "La marchande grille des marrons.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -80967,6 +83431,13 @@
      "text": "Trouve l'hélicoptère !",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "1653b4c1976c7b",
+     "text": "Balthazar",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -81146,6 +83617,13 @@
       "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "16807ef07063a8",
+     "text": "Balthazar apporte de la myrrhe.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -82833,6 +85311,13 @@
      ]
     },
     {
+     "key": "18c0e95ab13354",
+     "text": "L’oranger est plein d’oranges.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "18c7404a81c239",
      "text": "Comment s'écrit feu ?",
      "games": [
@@ -82939,6 +85424,13 @@
       "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "18f3e52bd189ed",
+     "text": "le feu de camp",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -83223,6 +85715,7 @@
      "text": "le chien",
      "games": [
       "connectPaths",
+      "nativity",
       "seekFind"
      ]
     },
@@ -83378,6 +85871,13 @@
      "text": "l'éléphant",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "198af4c7a75c69",
+     "text": "Le coq réveille tout le monde le matin.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -83613,6 +86113,20 @@
      ]
     },
     {
+     "key": "19d1568b399728",
+     "text": "Melchior",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
+     "key": "19d45cf6da5556",
+     "text": "l’oranger",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "19d4a57fbb2999",
      "text": "vert",
      "games": [
@@ -83820,6 +86334,13 @@
      "text": "Montre-moi : Sortir la poubelle",
      "games": [
       "chores"
+     ]
+    },
+    {
+     "key": "1a2d6a541971b2",
+     "text": "la potière",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -84272,6 +86793,13 @@
      ]
     },
     {
+     "key": "1ad1e670719176",
+     "text": "Le feu de camp réchauffe les bergers.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1ad4af81b322df",
      "text": "Ça, c'est rose. Essaie encore !",
      "games": [
@@ -84521,6 +87049,13 @@
      "text": "la corbeille à fruits",
      "games": [
       "connectPaths"
+     ]
+    },
+    {
+     "key": "1b511a73e245df",
+     "text": "Je brille dans le ciel et j’ai une très longue queue. Qui suis-je ?",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -86445,6 +88980,13 @@
      ]
     },
     {
+     "key": "1dfdd6e7dba5c3",
+     "text": "Le soldat monte la garde sur la tour.",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1dff26a088e41b",
      "text": "Un poussin",
      "games": [
@@ -86627,6 +89169,13 @@
      ]
     },
     {
+     "key": "1e3f0b3bf6131f",
+     "text": "Je suis charpentier et je me tiens à côté de Marie. Qui suis-je ?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1e40c6a921114f",
      "text": "Tout s'est passé dans un désert.",
      "games": [
@@ -86759,6 +89308,13 @@
      "text": "Oui, c'est jaune, comme le citron !",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "1e71376ea8270e",
+     "text": "Le mouton donne de la laine toute douce.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -86948,6 +89504,13 @@
      "text": "et un soleil : ce n'est pas pareil.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "1ecfdcae949830",
+     "text": "Le chien surveille le troupeau.",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -87380,6 +89943,13 @@
      ]
     },
     {
+     "key": "1f6224c2815428",
+     "text": "Qui fait le pain ?",
+     "games": [
+      "nativity"
+     ]
+    },
+    {
      "key": "1f642a1dfd49c2",
      "text": "La réponse était : Le triangle",
      "games": [
@@ -87468,6 +90038,13 @@
      "text": "Combien font un fois sept ?",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "1f831604f30b3d",
+     "text": "le coq",
+     "games": [
+      "nativity"
      ]
     },
     {
@@ -87589,6 +90166,13 @@
      "text": "Il est sept heures moins vingt-cinq.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "1fbe6408cbf8ad",
+     "text": "Bravo ! Que la crèche est belle !",
+     "games": [
+      "nativity"
      ]
     },
     {

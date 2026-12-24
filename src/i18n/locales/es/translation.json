@@ -544,6 +544,10 @@
       "frogJump": {
         "title": "La rana saltarina",
         "description": "Salta de hoja en hoja por los números y come moscas."
+      },
+      "nativity": {
+        "title": "Monta el belén",
+        "description": "Coloca cada figura en su sitio, resuelve adivinanzas y crea tu propio belén."
       }
     },
     "ticTacToe": {
@@ -4194,6 +4198,152 @@
     },
     "learnKit": {
       "sounds": "Efectos de sonido"
+    },
+    "nativity": {
+      "intro": "¡Vamos a montar el belén! Elige una zona y coloca sus figuras.",
+      "introDone": "¡El belén está completo! Mira cómo brilla de noche.",
+      "progress": "Zonas montadas: {{done}} de {{total}}",
+      "menu": "El belén",
+      "prompt": "Lleva cada figura a su sombra.",
+      "zoneDone": "¡Muy bien! ¡Qué bonito queda el belén!",
+      "riddlesDone": "¡Has acertado todas las adivinanzas!",
+      "freeHello": "Este es tu belén. Mueve lo que quieras.",
+      "swipe": "Mueve el belén hacia los lados para verlo entero.",
+      "night": "Noche",
+      "day": "Día",
+      "addMore": "Añade más",
+      "remove": "Quitar",
+      "reset": "Empezar de nuevo",
+      "resetAsk": "¿Volver a poner todo como al principio?",
+      "yes": "Sí",
+      "no": "No",
+      "groups": {
+        "build": "Montar",
+        "riddles": "Adivinanzas",
+        "free": "Jugar libre"
+      },
+      "levels": {
+        "portal": "El portal",
+        "farm": "El corral",
+        "flock": "Los pastores",
+        "river": "El río",
+        "market": "El mercado",
+        "castle": "El castillo",
+        "kings": "Los Reyes Magos",
+        "riddles1": "Adivinanzas fáciles",
+        "riddles2": "Adivinanzas medianas",
+        "riddles3": "Adivinanzas difíciles",
+        "free": "Mi belén"
+      },
+      "names": {
+        "comet": "la estrella",
+        "angel": "el ángel",
+        "mary": "María",
+        "joseph": "José",
+        "manger": "el Niño Jesús",
+        "ox": "el buey",
+        "donkey": "el burro",
+        "hen": "la gallina",
+        "rooster": "el gallo",
+        "pig": "el cerdito",
+        "orange": "el naranjo",
+        "farmwoman": "la granjera",
+        "bridge": "el puente",
+        "washer": "la lavandera",
+        "fisher": "el pescador",
+        "duck": "el pato",
+        "well": "el pozo",
+        "shepherd": "el pastor",
+        "campfire": "la hoguera",
+        "sheep": "la oveja",
+        "lamb": "la ovejita",
+        "dog": "el perro",
+        "oven": "el horno",
+        "baker": "el panadero",
+        "chestnut": "la castañera",
+        "potter": "la alfarera",
+        "goose": "el ganso",
+        "fort": "el castillo",
+        "soldier": "el soldado",
+        "mill": "el molino",
+        "miller": "el molinero",
+        "palm": "la palmera",
+        "melchior": "Melchor",
+        "gaspar": "Gaspar",
+        "balthazar": "Baltasar",
+        "page": "el paje"
+      },
+      "facts": {
+        "comet": "La estrella señala dónde está el portal.",
+        "angel": "El ángel da la buena noticia.",
+        "mary": "María cuida del Niño.",
+        "joseph": "José acompaña a María.",
+        "manger": "El Niño Jesús duerme en el pesebre.",
+        "ox": "El buey da calor con su aliento.",
+        "donkey": "El burro llevó a María hasta Belén.",
+        "hen": "La gallina pone huevos.",
+        "rooster": "El gallo despierta a todos por la mañana.",
+        "pig": "El cerdito busca bellotas en el suelo.",
+        "orange": "El naranjo está lleno de naranjas.",
+        "farmwoman": "La granjera da maíz a las gallinas.",
+        "bridge": "El puente sirve para cruzar el río.",
+        "washer": "La lavandera lava la ropa en el río.",
+        "fisher": "El pescador ha pescado un pez.",
+        "duck": "El pato nada en el río.",
+        "well": "El pozo guarda agua fresca.",
+        "shepherd": "El pastor cuida de sus ovejas.",
+        "campfire": "La hoguera calienta a los pastores.",
+        "sheep": "La oveja da lana muy suave.",
+        "lamb": "La ovejita sigue a su mamá.",
+        "dog": "El perro vigila el rebaño.",
+        "oven": "El horno está muy caliente.",
+        "baker": "El panadero hace pan.",
+        "chestnut": "La castañera asa castañas.",
+        "potter": "La alfarera hace jarrones de barro.",
+        "goose": "El ganso nada en el estanque.",
+        "fort": "El castillo está en lo alto de la montaña.",
+        "soldier": "El soldado vigila desde la torre.",
+        "mill": "El molino muele el trigo con el viento.",
+        "miller": "El molinero lleva un saco de harina.",
+        "palm": "La palmera da dátiles.",
+        "melchior": "Melchor lleva oro.",
+        "gaspar": "Gaspar lleva incienso.",
+        "balthazar": "Baltasar lleva mirra.",
+        "page": "El paje ilumina el camino con su farol."
+      },
+      "riddles": {
+        "rooster": "¿Quién canta quiquiriquí al salir el sol?",
+        "washer": "¿Quién lava la ropa en el río?",
+        "pig": "¿Quién es rosa y dice oinc, oinc?",
+        "baker": "¿Quién hace el pan?",
+        "hen": "¿Quién pone huevos en el corral?",
+        "fisher": "¿Quién ha pescado un pez?",
+        "dog": "¿Quién ayuda al pastor y dice guau?",
+        "mill": "Tengo aspas y giro con el viento. ¿Qué soy?",
+        "comet": "Brillo en el cielo y tengo una cola muy larga. ¿Qué soy?",
+        "well": "Estoy lleno de agua, pero no soy el río. ¿Qué soy?",
+        "donkey": "Tengo las orejas muy largas y llevé a María. ¿Quién soy?",
+        "chestnut": "Vendo algo calentito que sale del fuego. ¿Quién soy?",
+        "bridge": "Todos me pisan para no mojarse los pies. ¿Qué soy?",
+        "soldier": "Llevo casco, lanza y escudo. ¿Quién soy?",
+        "melchior": "Soy rey y tengo la barba blanca. ¿Quién soy?",
+        "palm": "Soy alta, no tengo ramas y doy dátiles. ¿Qué soy?",
+        "joseph": "Soy carpintero y estoy al lado de María. ¿Quién soy?",
+        "oven": "Tengo fuego en la barriga y me dan pan crudo. ¿Qué soy?",
+        "balthazar": "Soy rey y no llevo corona, llevo turbante. ¿Quién soy?",
+        "angel": "Tengo alas, pero no soy un pájaro. ¿Quién soy?",
+        "potter": "Con barro y agua hago jarrones. ¿Quién soy?"
+      },
+      "extras": {
+        "sheep": "Oveja",
+        "hen": "Gallina",
+        "rabbit": "Conejo",
+        "palm": "Palmera",
+        "tree": "Pino",
+        "house": "Casa",
+        "rock": "Piedra",
+        "campfire": "Hoguera"
+      }
     }
   },
   "stories": {
@@ -4505,6 +4655,10 @@
       "roscon": {
         "title": "El roscón con sorpresa",
         "description": "¿A quién le tocará la figurita? ¿Y el haba?"
+      },
+      "nativityLamb": {
+        "title": "La ovejita del belén",
+        "description": "Por la noche, las figuras del belén se despiertan. ¡Falta una ovejita!"
       }
     }
   },
@@ -4803,6 +4957,9 @@
         "frogJump": {
           "rounds": "Saltos por nivel (en «Saltos grandes», 2)",
           "hints": "Pistas: tras 2 fallos, la hoja buena se ilumina"
+        },
+        "nativity": {
+          "hints": "Pistas: tras 2 fallos en una adivinanza, la figura buena late"
         }
       },
       "pick": "Elige un juego",
