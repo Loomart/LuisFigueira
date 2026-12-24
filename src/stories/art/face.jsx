@@ -60,6 +60,9 @@ export const Hat = ({ hat, color = '#e23b4e' }) => {
     case 'turban': return <g><path d="M-33 12Q-38 -22 0 -26T33 12Q0 -4 -33 12z" fill={color} /><path d="M-31 4Q-4 -20 24 -18M-22 -10Q6 -6 31 6" stroke="#fff" strokeWidth="3" fill="none" opacity=".55" /><path d="M0 -20q-9 -16 0 -28q9 12 0 28z" fill="#fff" /><circle cy="-13" r="5.500" fill="#ffd45e" stroke="#e39a12" strokeWidth="1.5" /></g>;
     case 'soldier': return <g><path d="M-22 6l-3 -46q25 -9 50 0l-3 46z" fill={color} /><path d="M-23 3q23 8 46 0" stroke="#ffd45e" strokeWidth="5" fill="none" /><circle cy="-22" r="6" fill="#ffd45e" /></g>;
     case 'veil': return <path d="M-38 42Q-48 -26 0 -26T38 42Q29 30 30 10Q26 -8 0 -8T-30 10Q-29 30 -38 42z" fill={color} />;
+    case 'scarf': return <g><path d="M-33 14Q-38 -26 0 -26T33 14Q22 -8 0 -8T-33 14z" fill={color} /><g fill="#fff" opacity=".7"><circle cx="-16" cy="-12" r="2.6" /><circle cx="2" cy="-18" r="2.6" /><circle cx="19" cy="-10" r="2.6" /></g></g>;
+    case 'chef': return <g fill="#fff" stroke="#e3dccd" strokeWidth="1.5"><circle cx="-15" cy="-20" r="14" /><circle cx="15" cy="-20" r="14" /><circle cy="-27" r="16" /><rect x="-22" y="-16" width="44" height="20" rx="5" /></g>;
+    case 'roman': return <g><path d="M-26 -24Q0 -62 26 -24L20 -18Q0 -36 -20 -18z" fill="#d23c3c" /><path d="M-33 24Q-40 -24 0 -26T33 24L23 22Q26 2 0 0T-23 22z" fill="#c9cede" stroke="#98a0b8" strokeWidth="2" /></g>;
     case 'halo': return <ellipse cy="-20" rx="22" ry="6" fill="none" stroke="#ffd84d" strokeWidth="5" />;
     case 'party': return <g><path d="M-14 4L0 -34L14 4z" fill={color} /><path d="M-9 -9l16 -5M-12 0l22 -6" stroke="#fff" strokeWidth="3" /><circle cx="0" cy="-35" r="5" fill="#ffd45e" /></g>;
     case 'bow': return <g fill={color}><path d="M0 0l-17 -10v19zM0 0l17 -10v19z" /><circle r="5" /></g>;

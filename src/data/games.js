@@ -315,6 +315,14 @@ export const games = [
     cover: { colors: ['#e0f2fe', '#0ea5e9'], main: '🔍', extras: ['🐞', '🎈', '🚀'] },
     component: lazy(() => import('../pages/Games/SeekFind')),
   },
+  {
+    id: 'nativity',
+    emoji: '⭐',
+    category: 'discover',
+    audience: ['kid'],
+    cover: { colors: ['#312e81', '#d9a45b'], main: '🐑', extras: ['⭐', '🐫', '🏰'] },
+    component: lazy(() => import('../pages/Games/Nativity')),
+  },
 
   // Aventura: plataformas con mundos para explorar
   {

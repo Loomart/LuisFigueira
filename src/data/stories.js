@@ -19,6 +19,7 @@ export const stories = [
   book('scrooge', 'christmas', 'city snow', ['scrooge', { mood: 'grumpy' }], ['spirit', { mood: 'joy' }]),
   book('matchGirl', 'christmas', 'city night', ['matchgirl', { mood: 'happy' }], ['match']),
   book('bethlehem', 'christmas', 'desert night', ['mary'], ['manger', { baby: 1 }], ['joseph']),
+  book('nativityLamb', 'christmas', 'belen night', ['shepherdcrook', { mood: 'joy' }], ['sheep', { mood: 'joy' }]),
   book('dizzyReindeer', 'christmas', 'meadow snow', ['reindeer', { mood: 'wow' }], ['santa', { mood: 'joy' }]),
   book('littleFir', 'christmas', 'forest snow', ['rabbit', { mood: 'joy' }], ['xmastree'], ['mouse', { mood: 'joy' }]),
   book('threeKings', 'christmas', 'desert night', ['melchior', { mood: 'joy' }], ['gaspar', { mood: 'joy' }], ['balthazar', { mood: 'joy' }]),

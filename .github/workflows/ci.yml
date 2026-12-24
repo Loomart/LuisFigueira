@@ -66,5 +66,8 @@ jobs:
       - name: Stories (texts, pictures and pages)
         run: npm run verify:stories
 
+      - name: Nativity scene game (figures, zones, riddles)
+        run: npm run verify:nativity
+
       - name: Voice phrase list is up to date
         run: npm run voice:check

@@ -544,6 +544,10 @@
       "frogJump": {
         "title": "Jumping frog",
         "description": "Leap from lily pad to lily pad along the numbers and catch flies."
+      },
+      "nativity": {
+        "title": "Build the Nativity Scene",
+        "description": "Put every figure in its place, solve riddles and create your own Nativity scene."
       }
     },
     "ticTacToe": {
@@ -4173,6 +4177,152 @@
     },
     "learnKit": {
       "sounds": "Sound effects"
+    },
+    "nativity": {
+      "intro": "Let’s build the Nativity scene! Choose a part and put its figures in place.",
+      "introDone": "The Nativity scene is finished! See how it shines at night.",
+      "progress": "Parts built: {{done}} of {{total}}",
+      "menu": "Nativity",
+      "prompt": "Take each figure to its shadow.",
+      "zoneDone": "Well done! The Nativity scene looks lovely!",
+      "riddlesDone": "You solved all the riddles!",
+      "freeHello": "This is your Nativity scene. Move anything you like.",
+      "swipe": "Slide the scene sideways to see all of it.",
+      "night": "Night",
+      "day": "Day",
+      "addMore": "Add more",
+      "remove": "Remove",
+      "reset": "Start again",
+      "resetAsk": "Put everything back where it was?",
+      "yes": "Yes",
+      "no": "No",
+      "groups": {
+        "build": "Build",
+        "riddles": "Riddles",
+        "free": "Free play"
+      },
+      "levels": {
+        "portal": "The stable",
+        "farm": "The farmyard",
+        "flock": "The shepherds",
+        "river": "The river",
+        "market": "The market",
+        "castle": "The castle",
+        "kings": "The Three Kings",
+        "riddles1": "Easy riddles",
+        "riddles2": "Medium riddles",
+        "riddles3": "Hard riddles",
+        "free": "My Nativity scene"
+      },
+      "names": {
+        "comet": "the star",
+        "angel": "the angel",
+        "mary": "Mary",
+        "joseph": "Joseph",
+        "manger": "Baby Jesus",
+        "ox": "the ox",
+        "donkey": "the donkey",
+        "hen": "the hen",
+        "rooster": "the rooster",
+        "pig": "the little pig",
+        "orange": "the orange tree",
+        "farmwoman": "the farmer",
+        "bridge": "the bridge",
+        "washer": "the washerwoman",
+        "fisher": "the fisherman",
+        "duck": "the duck",
+        "well": "the well",
+        "shepherd": "the shepherd",
+        "campfire": "the campfire",
+        "sheep": "the sheep",
+        "lamb": "the little lamb",
+        "dog": "the dog",
+        "oven": "the oven",
+        "baker": "the baker",
+        "chestnut": "the chestnut seller",
+        "potter": "the potter",
+        "goose": "the goose",
+        "fort": "the castle",
+        "soldier": "the soldier",
+        "mill": "the windmill",
+        "miller": "the miller",
+        "palm": "the palm tree",
+        "melchior": "Melchior",
+        "gaspar": "Caspar",
+        "balthazar": "Balthazar",
+        "page": "the page"
+      },
+      "facts": {
+        "comet": "The star shows where the stable is.",
+        "angel": "The angel brings the good news.",
+        "mary": "Mary looks after the baby.",
+        "joseph": "Joseph is with Mary.",
+        "manger": "Baby Jesus sleeps in the manger.",
+        "ox": "The ox keeps everyone warm with its breath.",
+        "donkey": "The donkey carried Mary to Bethlehem.",
+        "hen": "The hen lays eggs.",
+        "rooster": "The rooster wakes everyone up in the morning.",
+        "pig": "The little pig looks for acorns on the ground.",
+        "orange": "The orange tree is full of oranges.",
+        "farmwoman": "The farmer gives corn to the hens.",
+        "bridge": "The bridge is for crossing the river.",
+        "washer": "The washerwoman washes clothes in the river.",
+        "fisher": "The fisherman has caught a fish.",
+        "duck": "The duck swims in the river.",
+        "well": "The well is full of cool water.",
+        "shepherd": "The shepherd looks after his sheep.",
+        "campfire": "The campfire keeps the shepherds warm.",
+        "sheep": "The sheep gives very soft wool.",
+        "lamb": "The little lamb follows its mum.",
+        "dog": "The dog guards the flock.",
+        "oven": "The oven is very hot.",
+        "baker": "The baker makes bread.",
+        "chestnut": "The chestnut seller roasts chestnuts.",
+        "potter": "The potter makes clay vases.",
+        "goose": "The goose swims in the pond.",
+        "fort": "The castle is high up on the mountain.",
+        "soldier": "The soldier keeps watch from the tower.",
+        "mill": "The windmill grinds wheat with the wind.",
+        "miller": "The miller carries a sack of flour.",
+        "palm": "The palm tree gives dates.",
+        "melchior": "Melchior brings gold.",
+        "gaspar": "Caspar brings frankincense.",
+        "balthazar": "Balthazar brings myrrh.",
+        "page": "The page lights the way with a lantern."
+      },
+      "riddles": {
+        "rooster": "Who sings cock-a-doodle-doo when the sun comes up?",
+        "washer": "Who washes clothes in the river?",
+        "pig": "Who is pink and says oink, oink?",
+        "baker": "Who makes the bread?",
+        "hen": "Who lays eggs in the farmyard?",
+        "fisher": "Who has caught a fish?",
+        "dog": "Who helps the shepherd and says woof?",
+        "mill": "I have sails and I turn with the wind. What am I?",
+        "comet": "I shine in the sky and I have a very long tail. What am I?",
+        "well": "I am full of water, but I am not the river. What am I?",
+        "donkey": "I have very long ears and I carried Mary. Who am I?",
+        "chestnut": "I sell something warm that comes from the fire. Who am I?",
+        "bridge": "Everyone steps on me to keep their feet dry. What am I?",
+        "soldier": "I have a helmet, a spear and a shield. Who am I?",
+        "melchior": "I am a king and I have a white beard. Who am I?",
+        "palm": "I am tall, I have no branches and I give dates. What am I?",
+        "joseph": "I am a carpenter and I stand next to Mary. Who am I?",
+        "oven": "I have fire in my tummy and people feed me dough. What am I?",
+        "balthazar": "I am a king, but I wear a turban, not a crown. Who am I?",
+        "angel": "I have wings, but I am not a bird. Who am I?",
+        "potter": "I make vases with clay and water. Who am I?"
+      },
+      "extras": {
+        "sheep": "Sheep",
+        "hen": "Hen",
+        "rabbit": "Rabbit",
+        "palm": "Palm tree",
+        "tree": "Pine tree",
+        "house": "House",
+        "rock": "Rock",
+        "campfire": "Campfire"
+      }
     }
   },
   "stories": {
@@ -4484,6 +4634,10 @@
       "roscon": {
         "title": "The Cake with a Surprise",
         "description": "Who will find the little king? And the bean?"
+      },
+      "nativityLamb": {
+        "title": "The Little Lamb of the Nativity Scene",
+        "description": "At night, the Nativity figures wake up. One little lamb is missing!"
       }
     }
   },
@@ -4782,6 +4936,9 @@
         "frogJump": {
           "rounds": "Jumps per level (2 in \"Big leaps\")",
           "hints": "Hints: after 2 mistakes, the right pad lights up"
+        },
+        "nativity": {
+          "hints": "Hints: after 2 misses in a riddle, the right figure pulses"
         }
       },
       "pick": "Pick a game",

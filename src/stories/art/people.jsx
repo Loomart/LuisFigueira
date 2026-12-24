@@ -54,6 +54,15 @@ const SPEC = {
   mary: { sk: '#c98a5e', h: '#3f2a20', hs: 'short', c: '#f3ecff', d: 1, hat: 'veil', hc: '#5a8fd9' },
   joseph: { sk: '#c08258', h: '#3f2a20', hs: 'short', c: '#8a6a45', d: 1, beard: '#3f2a20', hat: 'veil', hc: '#c9a46a' },
   angel: { sk: '#fbd9bd', h: '#e8b34a', hs: 'curls', c: '#ffffff', d: 1, wings: '#fff6d8', hat: 'halo' },
+  shepherd: { sk: '#e2ab80', h: '#4a3226', hs: 'short', c: '#7f9a5a', p: '#6b4a34', shawl: '#f1e4c8', hat: 'straw', hc: '#8a4b2c' },
+  washer: { sk: '#eebc94', h: '#6b3b20', hs: 'bun', c: '#5fa8d9', d: 1, apron: 1, hat: 'scarf', hc: '#f08fa8' },
+  fisher: { sk: '#c68a5c', h: '#3f2a20', hs: 'short', c: '#e0a040', p: '#4b6a8a', beard: '#3f2a20', hat: 'beanie', hc: '#c4503f' },
+  baker: { sk: '#f3c49b', h: '#8a4f2a', hs: 'short', c: '#f7f1e6', p: '#7b6a5a', apron: 1, hat: 'chef' },
+  chestnutter: { sk: '#c98a5e', h: '#5a4a4a', hs: 'bun', c: '#a2553a', d: 1, shawl: '#6f7f4a', hat: 'scarf', hc: '#d9823a' },
+  potter: { sk: '#8f5b3c', h: '#2b1c22', hs: 'curls', c: '#5f8f8a', d: 1, apron: 1 },
+  roman: { sk: '#eebc94', h: '#4a2f20', hs: 'short', c: '#b23a3a', p: '#b23a3a', cape: '#8a1f2f', hat: 'roman', armor: 1 },
+  miller: { sk: '#fbd5bb', h: '#e8e6f0', hs: 'short', c: '#d9d2c4', p: '#8a6a4a', beard: '#f3f1f8', hat: 'straw', hc: '#5a8fd9' },
+  page: { sk: '#a86f48', h: '#2c1d22', hs: 'short', c: '#e2783a', p: '#5b54c4', hat: 'turban', hc: '#39a88f' },
   nutcracker: { sk: '#ffd9bd', h: '#f1eef8', hs: 'short', c: '#d9343f', p: '#f3f0ff', beard: '#f6f3fb', hat: 'soldier', hc: '#27336b', belt: 1 },
   clara: { sk: '#ffe0c8', h: '#a8622f', hs: 'long', c: '#8fc3f2', d: 1, bow: '#ff6f91' },
   scrooge: { sk: '#f3d5c0', h: '#cfcad9', hs: 'short', c: '#4b4660', p: '#38344a', glasses: 1, hat: 'top', hc: '#2f2b3f' },
@@ -132,6 +141,7 @@ export const Person = ({ k, mood = 'happy', c: over, hat, hc, arms = 'down', hea
           {s.petals && <path d="M-36 -14q8 14 14 1q7 13 15 1q7 13 15 0q8 12 14 -1q9 11 14 -2" fill={c} />}
           {s.sparkle && <g fill="#fff"><circle cx="-14" cy="-28" r="2.4" /><circle cx="10" cy="-22" r="2.4" /><circle cx="0" cy="-42" r="2.4" /><circle cx="20" cy="-34" r="2" /></g>}
           {s.apron && <path d="M-12 -52H12L18 -18Q0 -12 -18 -18z" fill="#fff" opacity=".92" />}
+          {s.armor && <g><path d="M-19 -70Q0 -78 19 -70L20 -44Q0 -36 -20 -44z" fill="#c9cede" /><path d="M-19 -58Q0 -50 19 -58M0 -72V-41" stroke="#98a0b8" strokeWidth="2.5" fill="none" /></g>}
           {s.shawl && <path d="M-24 -68Q0 -78 24 -68L6 -42L0 -50L-6 -42z" fill={s.shawl} />}
           {s.dots && <g fill="#fff"><circle cx="-10" cy="-58" r="3" /><circle cx="9" cy="-50" r="3" /><circle cx="-5" cy="-38" r="3" /><circle cx="12" cy="-34" r="3" /></g>}
           {s.belt && <g><path d="M-22 -40Q0 -34 22 -40v8Q0 -26 -22 -32z" fill="#33283f" /><rect x="-6" y="-41" width="12" height="11" rx="2" fill="#ffd45e" /></g>}

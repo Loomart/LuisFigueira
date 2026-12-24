@@ -37,6 +37,9 @@ export const GAME_SETTINGS = {
     hints: HINTS, // tras 3 fallos seguidos, una cosa de la lista late en la lámina
     colorBoard: { default: 0, min: 0, max: 1, step: 1, toggle: true }, // 1 = láminas temáticas en color (más fácil)
   },
+  nativity: {
+    hints: HINTS, // adivinanzas: tras 2 fallos, la figura buena late
+  },
   chores: {
     rounds: { default: 5, min: 1, max: 20, step: 1 },
     options: { default: 3, min: 2, max: 5, step: 1 },

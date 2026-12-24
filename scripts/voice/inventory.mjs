@@ -32,6 +32,7 @@ import { QUESTIONS as QUIZ_QUESTIONS } from '../../src/games/quizRocket/question
 import { COLORS as QUIZ_COLORS, LADDER as QUIZ_LADDER } from '../../src/games/quizRocket/engine.js';
 import { PAGES as SEEK_FIND_PAGES } from '../../src/games/seekFind/engine.js';
 import { THINGS as SEEK_FIND_THINGS } from '../../src/games/seekFind/things.js';
+import { PIECES as NATIVITY_PIECES, RIDDLES as NATIVITY_RIDDLES } from '../../src/games/nativity/pieces.js';
 import { DRAWINGS as DOT_DRAWINGS, labelOf as dotLabel } from '../../src/games/dotToDot/drawings.js';
 import { CHALLENGES as STORY_CHALLENGES, DICE as STORY_DICE, WHAT_IFS as STORY_WHAT_IFS } from '../../src/games/storyMaker/data.js';
 
@@ -275,6 +276,14 @@ const GAMES = {
       say(thing); // al encontrarla
       say(t('games.seekFind.find', { thing })); // al tocarla en la lista
     });
+  },
+  nativity: (t, say) => {
+    ['prompt', 'zoneDone', 'riddlesDone', 'freeHello'].forEach((k) => say(t(`games.nativity.${k}`)));
+    NATIVITY_PIECES.forEach(({ id }) => {
+      say(t(`games.nativity.names.${id}`)); // al cogerla
+      say(t(`games.nativity.facts.${id}`)); // al colocarla o tocarla
+    });
+    NATIVITY_RIDDLES.forEach((r) => r.pieces.forEach((id) => say(t(`games.nativity.riddles.${id}`))));
   },
   alphabet: (t, say) => {
     say(t('games.alphabet.wellDone'));

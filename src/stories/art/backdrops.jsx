@@ -1,4 +1,6 @@
 // Fondos de página (800×500). `bg` es «nombre» o «nombre momento» (day | dusk | night | snow).
+import { Cork, Foil } from './belen';
+
 const SKY = {
   day: ['#8fd6ff', '#e3f7ff'], dusk: ['#8f7fe0', '#ffc09a'], night: ['#1b2258', '#4a4f9c'], snow: ['#a9cdf0', '#eef6ff'], dawn: ['#ffd0a8', '#fff3d6'],
 };
@@ -62,6 +64,26 @@ const BACK = {
     const g = { night: ['#5a5482', '#484270', '#38335c'], dusk: ['#d99a6c', '#c27f58', '#a86a4a'], dawn: ['#f5cf96', '#e8b878', '#d9a262'] }[t] || ['#f7dc9c', '#efc97c', '#e3b562'];
     return <g><Sky t={t} /><path d="M0 340Q160 250 340 330T800 300V500H0z" fill={g[0]} /><path d="M0 390Q260 310 480 384T800 350V500H0z" fill={g[1]} /><path d="M0 440Q220 396 460 436T800 418V500H0z" fill={g[2]} /></g>;
   },
+  // Dentro del belén de casa: montañas de corcho, tierra y un río de papel de plata.
+  belen: ({ t }) => {
+    const night = t === 'night';
+    return (
+      <g>
+        <Sky t={t} />
+        <Cork d="M0 300L40 190L120 226L190 130L262 214L330 168L420 236L500 150L590 222L660 120L744 210L800 170V400H0z" night={night} />
+        <path d="M0 330Q200 290 420 322T800 306V500H0z" fill={night ? '#8c7a86' : '#d2b184'} />
+        <path d="M0 410Q240 376 480 404T800 390V500H0z" fill={night ? '#7a6876' : '#c39f70'} />
+        <g fill={night ? '#5f7a68' : '#7fa05a'}><ellipse cx="90" cy="352" rx="70" ry="12" /><ellipse cx="640" cy="342" rx="86" ry="12" /><ellipse cx="400" cy="482" rx="90" ry="12" /></g>
+      </g>
+    );
+  },
+  // Lo mismo con el río cruzando la página.
+  belenriver: ({ t }) => (
+    <g>
+      {BACK.belen({ t })}
+      <Foil d="M430 322Q420 370 380 410T300 500H540Q520 450 540 410T500 322z" night={t === 'night'} />
+    </g>
+  ),
   room: ({ t }) => (t === 'night' ? <Room wall="#4b4f8f" stripe="#535899" floor="#5f4a6b" line="#514060" /> : <Room />),
   pinkroom: ({ t }) => (t === 'night' ? <Room wall="#5b4a8a" stripe="#645394" floor="#5f4a6b" line="#514060" /> : <Room wall="#ffdfe9" stripe="#ffd2e0" floor="#d7a98a" line="#c08f70" />),
   kitchen: () => <Room wall="#dff3ea" stripe="#cfeadd" floor="#d9b48a" line="#c0986c" />,
