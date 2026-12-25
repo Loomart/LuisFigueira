@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { MAX_PLAYERS, MAX_SOLO, MIN_PLAYERS, PRESET_IDS, ROLES, ROLE_IDS, SIDES, deckProblem, presetDeck, wolvesFor } from '../../src/games/wolfVillage/roles.js';
-import { act, alive, canVote, isWolf, needed, newGame, targets, thiefMust, winnerOf, winnersOf, witchSees } from '../../src/games/wolfVillage/engine.js';
+import { act, alive, canVote, isWolf, needed, newGame, targets, gamblerMust, winnerOf, winnersOf, apothecarySees } from '../../src/games/wolfVillage/engine.js';
 import { finish, run, withBots } from '../../src/games/wolfVillage/bots.js';
 import { VOICE_KEYS } from '../../src/games/wolfVillage/voice.js';
 
@@ -62,95 +62,95 @@ const V = 'villager';
 const rule = (name, fn) => { try { check(fn(), `Regla: ${name}`); } catch (e) { fail(`Regla: ${name}: ${e.message}`); } };
 
 rule('los lobos devoran a uno', () => dead(until(table(['wolf', V, V, V, V, V]), { wolves: { target: 3 } }, 'dawn')) === '3');
-rule('el Protector salva', () => dead(until(table(['wolf', 'protector', V, V, V, V]), { protector: { target: 3 }, wolves: { target: 3 } }, 'dawn')) === '');
-rule('el Protector no repite', () => {
-  const s = until(table(['wolf', 'protector', V, V, V, V]), { protector: { target: 3 }, wolves: { target: 3 }, vote: { tie: true } }, 'debate');
-  return !targets(until(act(s), { vote: { tie: true } }, 'protector')).includes(3);
+rule('el Guardián salva', () => dead(until(table(['wolf', 'guardian', V, V, V, V]), { guardian: { target: 3 }, wolves: { target: 3 } }, 'dawn')) === '');
+rule('el Guardián no repite', () => {
+  const s = until(table(['wolf', 'guardian', V, V, V, V]), { guardian: { target: 3 }, wolves: { target: 3 }, vote: { tie: true } }, 'debate');
+  return !targets(until(act(s), { vote: { tie: true } }, 'guardian')).includes(3);
 });
-rule('la Bruja cura y envenena la misma noche', () => dead(until(table(['wolf', 'witch', V, V, V, V]), { wolves: { target: 3 }, witch: { heal: 3, poison: 4 } }, 'dawn')) === '4');
-rule('el Anciano aguanta el primer ataque', () => {
+rule('la Boticaria cura y envenena la misma noche', () => dead(until(table(['wolf', 'apothecary', V, V, V, V]), { wolves: { target: 3 }, apothecary: { heal: 3, poison: 4 } }, 'dawn')) === '4');
+rule('el Decana aguanta el primer ataque', () => {
   const s = until(table(['wolf', 'elder', V, V, V, V]), { wolves: { target: 1 }, vote: { tie: true } }, 'debate');
   return dead(s) === '' && dead(until(act(s), { wolves: { target: 1 }, vote: { tie: true } }, 'dawn')) === '1';
 });
-rule('echar al Anciano deja a la aldea sin poderes', () => {
+rule('echar al Decana deja a la aldea sin poderes', () => {
   const s = until(table(['wolf', 'elder', 'seer', V, V, V]), { seer: { target: 0 }, wolves: { target: 5 }, vote: { target: 1 } }, 'nightfall');
   const day = until(act(s), { seer: { target: 0 }, wolves: { target: 5 }, vote: { target: 1 } }, 'news');
   const seen = [];
   for (let s2 = day; s2.step.id !== 'wolves'; s2 = act(s2)) seen.push(s2.step.id);
   return day.powersLost && seen.includes('nightfall') && !seen.includes('seer');
 });
-rule('los enamorados mueren juntos', () => dead(until(table(['wolf', 'cupid', V, V, V, V, V]), { cupid: { targets: [3, 4] }, wolves: { target: 3 } }, 'dawn')) === '3,4');
+rule('los enamorados mueren juntos', () => dead(until(table(['wolf', 'matchmaker', V, V, V, V, V]), { matchmaker: { targets: [3, 4] }, wolves: { target: 3 } }, 'dawn')) === '3,4');
 rule('los enamorados de bandos distintos ganan solos', () => {
   const s = table([V, 'wolf', V]);
   s.players[0].lover = 1; s.players[1].lover = 0; s.players[2].alive = false;
   return winnerOf(s) === 'lovers' && winnersOf(s, 'lovers').join() === '0,1';
 });
 rule('el Cazador dispara al caer', () => dead(until(table(['wolf', 'hunter', V, V, V, V]), { wolves: { target: 1 }, hunter: { target: 4 } }, 'election')) === '1,4');
-rule('envenenado, el Cazador no dispara', () => dead(until(table(['wolf', 'hunter', 'witch', V, V, V, V]), { wolves: { target: 5 }, witch: { poison: 1 }, hunter: { target: 4 } }, 'election')) === '1,5');
-rule('el Tonto se salva y pierde el voto', () => {
-  const s = until(table(['wolf', 'fool', V, V, V, V]), { wolves: { target: 5 }, vote: { target: 1 } }, 'news');
+rule('envenenado, el Cazador no dispara', () => dead(until(table(['wolf', 'hunter', 'apothecary', V, V, V, V]), { wolves: { target: 5 }, apothecary: { poison: 1 }, hunter: { target: 4 } }, 'election')) === '1,5');
+rule('el Bufón se salva y pierde el voto', () => {
+  const s = until(table(['wolf', 'jester', V, V, V, V]), { wolves: { target: 5 }, vote: { target: 1 } }, 'news');
   return s.players[1].alive && !canVote(s).includes(1);
 });
-rule('en un empate paga el Chivo, que elige quién vota mañana', () => {
-  const s = until(table(['wolf', 'scapegoat', V, V, V, V, V]), { wolves: { target: 6 }, vote: { tie: true } }, 'scapegoat');
+rule('en un empate paga el Cenizo, que elige quién vota mañana', () => {
+  const s = until(table(['wolf', 'unlucky', V, V, V, V, V]), { wolves: { target: 6 }, vote: { tie: true } }, 'unlucky');
   const d = until(act(s, { targets: [2] }), { wolves: { target: 5 } }, 'vote');
   return !s.players[1].alive && canVote(d).join() === '2';
 });
-rule('el voto del Alguacil vale doble y el Cuervo suma dos', () => {
-  const s = until(table(['wolf', 'raven', V, V, V, V, V]), { raven: { target: 2 }, wolves: { target: 6 }, election: { target: 3 } }, 'vote');
+rule('el voto del Alcalde vale doble y la Cotilla suma dos', () => {
+  const s = until(table(['wolf', 'gossip', V, V, V, V, V]), { gossip: { target: 2 }, wolves: { target: 6 }, election: { target: 3 } }, 'vote');
   return act(s, { votes: { 3: 4, 5: 2 } }).result.count[2] === 3 && act(s, { votes: { 3: 4, 5: 2 } }).result.count[4] === 2;
 });
-rule('el oso gruñe si hay un lobo al lado', () => until(table(['wolf', 'bearTamer', V, V, V, V]), { wolves: { target: 4 } }, 'dawn').bear
-  && !until(table(['wolf', V, V, 'bearTamer', V, V]), { wolves: { target: 1 } }, 'dawn').bear);
-rule('la espada oxidada enferma al lobo de la izquierda', () => {
-  const s = until(table(['wolf', V, V, 'knight', V, 'wolf', V]), { wolves: { target: 3 }, vote: { tie: true } }, 'debate');
+rule('el perro ladra si hay un lobo al lado', () => until(table(['wolf', 'shepherd', V, V, V, V]), { wolves: { target: 4 } }, 'dawn').bark
+  && !until(table(['wolf', V, V, 'shepherd', V, V]), { wolves: { target: 1 } }, 'dawn').bark);
+rule('el hierro oxidado enferma al lobo de la izquierda', () => {
+  const s = until(table(['wolf', V, V, 'blacksmith', V, 'wolf', V]), { wolves: { target: 3 }, vote: { tie: true } }, 'debate');
   return s.sick === 5 && dead(until(act(s), { wolves: { target: 1 }, vote: { tie: true } }, 'dawn')) === '1,3,5';
 });
-rule('el Padre infecta en vez de devorar', () => {
-  const s = until(table(['fatherWolf', V, V, V, V, V]), { wolves: { target: 3 }, fatherWolf: { infect: true } }, 'dawn');
+rule('el Alfa recluta en vez de devorar', () => {
+  const s = until(table(['alphaWolf', V, V, V, V, V]), { wolves: { target: 3 }, alphaWolf: { infect: true } }, 'dawn');
   return dead(s) === '' && isWolf(s.players[3]);
 });
-rule('el Lobo Feroz ataca dos veces hasta que cae un lobo', () => {
-  const s = until(table(['bigWolf', 'wolf', V, V, V, V, V, V]), { wolves: { target: 3 }, bigWolf: { target: 4 }, vote: { target: 1 } }, 'nightfall');
-  const d = until(act(s), { wolves: { target: 3 }, bigWolf: { target: 4 }, vote: { target: 1 } }, 'nightfall');
+rule('el Lobo Glotón ataca dos veces hasta que cae un lobo', () => {
+  const s = until(table(['greedyWolf', 'wolf', V, V, V, V, V, V]), { wolves: { target: 3 }, greedyWolf: { target: 4 }, vote: { target: 1 } }, 'nightfall');
+  const d = until(act(s), { wolves: { target: 3 }, greedyWolf: { target: 4 }, vote: { target: 1 } }, 'nightfall');
   return dead(d) === '1,3,4' && dead(until(act(d), { wolves: { target: 5 } }, 'dawn')) === '1,3,4,5';
 });
-rule('el Niño salvaje se vuelve lobo si cae su modelo', () => isWolf(until(table(['wolf', 'wildChild', V, V, V, V]), { wildChild: { target: 3 }, wolves: { target: 3 } }, 'dawn').players[1]));
-rule('el Zorro pierde el olfato si no hay lobos', () => {
-  const s = until(table(['wolf', V, V, 'fox', V, V, V]), { fox: { target: 3 }, wolves: { target: 1 } }, 'dawn');
-  return s.players[3].foxLost;
+rule('el Huérfano se vuelve lobo si cae su modelo', () => isWolf(until(table(['wolf', 'orphan', V, V, V, V]), { orphan: { target: 3 }, wolves: { target: 3 } }, 'dawn').players[1]));
+rule('la Rastreadora pierde la pista si no hay lobos', () => {
+  const s = until(table(['wolf', V, V, 'tracker', V, V, V]), { tracker: { target: 3 }, wolves: { target: 1 } }, 'dawn');
+  return s.players[3].trailLost;
 });
-rule('el Juez hace votar dos veces', () => {
-  const s = until(table(['wolf', 'judge', V, V, V, V, V]), { judge: { use: true }, wolves: { target: 6 }, vote: { target: 2 } }, 'news');
+rule('el Pregonero hace votar dos veces', () => {
+  const s = until(table(['wolf', 'crier', V, V, V, V, V]), { crier: { use: true }, wolves: { target: 6 }, vote: { target: 2 } }, 'news');
   return until(s, {}, 'vote').step.second === true;
 });
-rule('la Sirvienta se queda con la carta del expulsado', () => {
-  const s = until(table(['wolf', 'servant', 'seer', V, V, V, V]), { seer: { target: 0 }, wolves: { target: 6 }, vote: { target: 2 }, servant: { take: true } }, 'news');
+rule('la Heredera se queda con la carta del expulsado', () => {
+  const s = until(table(['wolf', 'heiress', 'seer', V, V, V, V]), { seer: { target: 0 }, wolves: { target: 6 }, vote: { target: 2 }, heiress: { take: true } }, 'news');
   return s.players[1].role === 'seer' && dead(s) === '2,6' && s.log.at(-1).role === null;
 });
-rule('el Ángel gana si lo echan antes de la primera noche', () => {
-  const s = table(['wolf', 'angel', V, V, V, V], { queue: ['debate', 'vote'] });
-  return until(s, { vote: { target: 1 } }, 'over').winner === 'angel';
+rule('el Mártir gana si lo echan antes de la primera noche', () => {
+  const s = table(['wolf', 'martyr', V, V, V, V], { queue: ['debate', 'vote'] });
+  return until(s, { vote: { target: 1 } }, 'over').winner === 'martyr';
 });
-rule('el Flautista gana con todos encantados', () => {
-  const s = table(['wolf', 'piper', V, V]);
+rule('el Violinista gana con todos encantados', () => {
+  const s = table(['wolf', 'fiddler', V, V]);
   [0, 2, 3].forEach((i) => { s.players[i].charmed = true; });
-  return winnerOf(s) === 'piper';
+  return winnerOf(s) === 'fiddler';
 });
-rule('el Sectario gana sin nadie del otro grupo', () => {
-  const s = table(['wolf', 'sectarian', V, V]);
+rule('el Rencoroso gana sin nadie del la otra orilla', () => {
+  const s = table(['wolf', 'grudge', V, V]);
   s.players.forEach((p, i) => { p.group = i === 2 ? 2 : 1; });
   s.players[2].alive = false;
-  return winnerOf(s) === 'sectarian';
+  return winnerOf(s) === 'grudge';
 });
-rule('el Lobo blanco gana si queda solo', () => {
-  const s = table(['whiteWolf', 'wolf', V]);
+rule('el Lobo Solitario gana si queda solo', () => {
+  const s = table(['loneWolf', 'wolf', V]);
   s.players[2].alive = false;
   if (winnerOf(s) !== null) return false;
   s.players[1].alive = false;
-  return winnerOf(s) === 'whiteWolf';
+  return winnerOf(s) === 'loneWolf';
 });
-rule('la Bruja no ve a nadie si la víctima estaba protegida', () => !witchSees(until(table(['wolf', 'protector', 'witch', V, V, V]), { protector: { target: 3 }, wolves: { target: 3 } }, 'witch')).length);
+rule('la Boticaria no ve a nadie si la víctima estaba protegida', () => !apothecarySees(until(table(['wolf', 'guardian', 'apothecary', V, V, V]), { guardian: { target: 3 }, wolves: { target: 3 } }, 'apothecary')).length);
 
 // ---- Partidas simuladas
 let seed = 1;
@@ -158,9 +158,9 @@ const rnd = () => { seed = (Math.imul(seed, 1103515245) + 12345) & 0x7fffffff; r
 const any = (l) => l[Math.floor(rnd() * l.length)];
 const randomDeck = (n) => {
   const deck = Array(wolvesFor(n)).fill('wolf');
-  ['bigWolf', 'fatherWolf'].forEach((r, i) => { if (i + 1 < deck.length && rnd() < 0.5) deck[i + 1] = r; });
-  if (deck.length > 1 && rnd() < 0.4) deck[deck.length - 1] = 'whiteWolf';
-  ROLE_IDS.filter((r) => ROLES[r].side !== 'wolves' && !['villager', 'whiteWolf'].includes(r)).sort(() => rnd() - 0.5).forEach((r) => {
+  ['greedyWolf', 'alphaWolf'].forEach((r, i) => { if (i + 1 < deck.length && rnd() < 0.5) deck[i + 1] = r; });
+  if (deck.length > 1 && rnd() < 0.4) deck[deck.length - 1] = 'loneWolf';
+  ROLE_IDS.filter((r) => ROLES[r].side !== 'wolves' && !['villager', 'loneWolf'].includes(r)).sort(() => rnd() - 0.5).forEach((r) => {
     const k = ROLES[r].copies || 1;
     if (deck.length + k <= n) deck.push(...Array(k).fill(r));
   });
@@ -191,17 +191,17 @@ const randomMove = (s) => {
   const ok = targets(s);
   const maybe = (x) => (rnd() < 0.5 ? x : null);
   switch (id) {
-    case 'thief': return { card: thiefMust(s) ? 0 : any([null, 0, 1]) };
-    case 'actor': return { role: maybe(any(s.stage)) };
-    case 'cupid': case 'piper': return { targets: [...ok].sort(() => rnd() - 0.5).slice(0, needed(s)) };
-    case 'scapegoat': return { targets: [any(ok)] };
-    case 'judge': return { use: rnd() < 0.5 };
-    case 'dogWolf': return { wolf: rnd() < 0.5 };
-    case 'littleGirl': return { peek: rnd() < 0.5 };
-    case 'fatherWolf': return { infect: rnd() < 0.5 };
-    case 'servant': return { take: rnd() < 0.5 };
-    case 'fox': case 'raven': case 'whiteWolf': return { target: maybe(any(ok)) };
-    case 'witch': return { heal: s.players[s.step.seats[0]].heal && witchSees(s).length ? maybe(any(witchSees(s))) : null, poison: s.players[s.step.seats[0]].poison ? maybe(any(ok)) : null };
+    case 'gambler': return { card: gamblerMust(s) ? 0 : any([null, 0, 1]) };
+    case 'puppeteer': return { role: maybe(any(s.stage)) };
+    case 'matchmaker': case 'fiddler': return { targets: [...ok].sort(() => rnd() - 0.5).slice(0, needed(s)) };
+    case 'unlucky': return { targets: [any(ok)] };
+    case 'crier': return { use: rnd() < 0.5 };
+    case 'halfWolf': return { wolf: rnd() < 0.5 };
+    case 'watchman': return { peek: rnd() < 0.5 };
+    case 'alphaWolf': return { infect: rnd() < 0.5 };
+    case 'heiress': return { take: rnd() < 0.5 };
+    case 'tracker': case 'gossip': case 'loneWolf': return { target: maybe(any(ok)) };
+    case 'apothecary': return { heal: s.players[s.step.seats[0]].heal && apothecarySees(s).length ? maybe(any(apothecarySees(s))) : null, poison: s.players[s.step.seats[0]].poison ? maybe(any(ok)) : null };
     case 'vote': return rnd() < 0.2 ? { tie: true } : { target: any(ok) };
     default: return ok.length ? { target: any(ok) } : {};
   }

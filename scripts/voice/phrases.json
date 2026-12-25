@@ -92,13 +92,6 @@
      ]
     },
     {
-     "key": "0028a152489218",
-     "text": "El Ladrón abre los ojos y mira las cartas del centro.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "0028feab8590ff",
      "text": "quinientos",
      "games": [
@@ -543,6 +536,13 @@
      ]
     },
     {
+     "key": "00d86d3677f165",
+     "text": "El Lobo Glotón cierra los ojos.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "00dac3d230a177",
      "text": "Dibuja el número nueve",
      "games": [
@@ -834,6 +834,13 @@
      ]
     },
     {
+     "key": "012cd0051f3a7e",
+     "text": "La Cotilla cierra los ojos.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "012fd363b6a7ad",
      "text": "¡Has conseguido 63 puntos!",
      "games": [
@@ -1087,13 +1094,6 @@
      ]
     },
     {
-     "key": "0180afe8b0afa9",
-     "text": "El Zorro cierra los ojos.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "01818888c56838",
      "text": "Aquí el gato está encima de una caja. ¡Inténtalo otra vez!",
      "games": [
@@ -1116,20 +1116,6 @@
      ]
     },
     {
-     "key": "01879e973d2607",
-     "text": "El Lobo Blanco cierra los ojos.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
-     "key": "018a84ea28cb18",
-     "text": "Las Hermanas abren los ojos y se reconocen.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "018f6b8ab8b3ad",
      "text": "el pozo",
      "games": [
@@ -1141,6 +1127,13 @@
      "text": "¿Dónde está el número siete?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "01961005d926e3",
+     "text": "El Violinista cierra los ojos.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -1413,6 +1406,13 @@
      "text": "y un ratón: son iguales.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "020142bdf7409d",
+     "text": "¡Bando del Pregonero! Hoy se vota otra vez, sin debate.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -1988,13 +1988,6 @@
      ]
     },
     {
-     "key": "02df02e047c616",
-     "text": "Era justo lo que quería. ¡Gana el Ángel!",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "02df4a9f43c921",
      "text": "Son las doce y media.",
      "games": [
@@ -2141,6 +2134,13 @@
      "text": "¿Quién hace muuu?",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "030e564923ddcc",
+     "text": "El Titiritero cierra los ojos.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -2316,13 +2316,6 @@
      "text": "El salmón",
      "games": [
       "quizRocket"
-     ]
-    },
-    {
-     "key": "034433b4e107d6",
-     "text": "El Cuervo abre los ojos y elige a quién acusar.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -2649,6 +2642,13 @@
      ]
     },
     {
+     "key": "03b78c94dd624b",
+     "text": "El Guardián cierra los ojos.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "03c39095f54064",
      "text": "la escoba",
      "games": [
@@ -2812,6 +2812,13 @@
      ]
     },
     {
+     "key": "03ec934c1c8e96",
+     "text": "El Pregonero cierra los ojos.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "03ed07f0db48eb",
      "text": "cuatrocientos",
      "games": [
@@ -2837,6 +2844,13 @@
      "text": "¡Sí! El gallo hace quiquiriquí.",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "03f75d9e463524",
+     "text": "La aldea elige a su Alcalde. Su voto valdrá doble.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -2893,6 +2907,13 @@
      "text": "Saturno",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "040d06e2643340",
+     "text": "Las Gemelas abren los ojos y se saludan.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -3585,13 +3606,6 @@
      ]
     },
     {
-     "key": "0506cbe12327c4",
-     "text": "El Niño Salvaje abre los ojos y elige a su modelo.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "050798b9fcb638",
      "text": "100",
      "games": [
@@ -3860,6 +3874,13 @@
      ]
     },
     {
+     "key": "05625448e9ade8",
+     "text": "Una sola sombra bajo la luna. ¡Gana el Lobo Solitario!",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "0562855107b636",
      "text": "el balón de baloncesto",
      "games": [
@@ -3885,13 +3906,6 @@
      "text": "Aquí el osito está delante de la caja. ¡Inténtalo otra vez!",
      "games": [
       "positions"
-     ]
-    },
-    {
-     "key": "05667815ce2829",
-     "text": "El Lobo Hambriento abre los ojos y busca otra víctima.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -4083,6 +4097,13 @@
      "text": "cincuenta y nueve",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0599d929537fcf",
+     "text": "La Casamentera cierra los ojos.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -4385,13 +4406,6 @@
      ]
     },
     {
-     "key": "060c53820076fe",
-     "text": "Cupido abre los ojos y elige a dos personas.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "060ed53d18631a",
      "text": "y un coche: son diferentes.",
      "games": [
@@ -4579,6 +4593,13 @@
      "text": "el loro",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "06594ea5216f41",
+     "text": "El Medio Lobo cierra los ojos.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -4875,13 +4896,6 @@
      "text": "¡Sí! El vestido no es un animal.",
      "games": [
       "oddOneOut"
-     ]
-    },
-    {
-     "key": "06b563cf4f404a",
-     "text": "El Juez ha hablado. Hoy se vota otra vez, sin debate.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -5298,6 +5312,13 @@
      ]
     },
     {
+     "key": "074b96e0650143",
+     "text": "La Rastreadora abre los ojos y busca huellas en tres casas.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "074c178b201b4c",
      "text": "¿Con qué letra empieza espejo?",
      "games": [
@@ -5662,13 +5683,6 @@
      ]
     },
     {
-     "key": "07d17353cb0dc2",
-     "text": "El Perro Lobo cierra los ojos.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "07d46b2e83eb01",
      "text": "¿Cuál es: Hacer la cama?",
      "games": [
@@ -5905,6 +5919,13 @@
      "text": "¿Qué letra va después de la uve?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0844da540bfbd2",
+     "text": "No queda nadie en la otra orilla. ¡Gana el Rencoroso!",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -6453,6 +6474,13 @@
      ]
     },
     {
+     "key": "0916440af937a2",
+     "text": "Las Gemelas cierran los ojos.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "091cab2f322e5b",
      "text": "veintitrés",
      "games": [
@@ -6483,8 +6511,8 @@
      ]
     },
     {
-     "key": "092c754b375d97",
-     "text": "La Niña Curiosa cierra los ojos.",
+     "key": "0926d530325f8e",
+     "text": "El Pregonero abre los ojos y decide si mañana hay bando.",
      "games": [
       "wolfVillage"
      ]
@@ -6593,6 +6621,13 @@
      "text": "¡Sí! El perro está arriba del árbol.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "095a61a0327af3",
+     "text": "La Casamentera abre los ojos y empareja a dos personas.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -7081,6 +7116,13 @@
      ]
     },
     {
+     "key": "0a01474b4db1ba",
+     "text": "El Violinista abre los ojos y toca su violín.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "0a01cbbde8ad39",
      "text": "Esa es la de.",
      "games": [
@@ -7327,8 +7369,8 @@
      ]
     },
     {
-     "key": "0a683b100e25e2",
-     "text": "El Juez abre los ojos y decide si mañana se vota dos veces.",
+     "key": "0a6782090dc450",
+     "text": "El Huérfano abre los ojos y elige a quién admira.",
      "games": [
       "wolfVillage"
      ]
@@ -7632,13 +7674,6 @@
      ]
     },
     {
-     "key": "0ac5e4cf0f7bec",
-     "text": "El Flautista cierra los ojos.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "0ac8c35483f2d1",
      "text": "cuarenta y cinco",
      "games": [
@@ -7690,13 +7725,6 @@
       "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
-     ]
-    },
-    {
-     "key": "0ad49df46a9c85",
-     "text": "El Juez cierra los ojos.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -7796,13 +7824,6 @@
      "text": "¿Qué número va antes del treinta y ocho?",
      "games": [
       "lettersNumbers"
-     ]
-    },
-    {
-     "key": "0af90d8299e7ce",
-     "text": "El Zorro abre los ojos y olfatea a tres vecinos.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -7936,13 +7957,6 @@
      ]
     },
     {
-     "key": "0b2b7543f7bd7c",
-     "text": "El Comediante cierra los ojos.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "0b2d66fbe6fa0b",
      "text": "¡Busca la araña!",
      "games": [
@@ -7986,13 +8000,6 @@
      "text": "¡Busca el coche de policía!",
      "games": [
       "seekFind"
-     ]
-    },
-    {
-     "key": "0b452d1d36ba8d",
-     "text": "El Lobo Padre cierra los ojos.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -8950,13 +8957,6 @@
      ]
     },
     {
-     "key": "0ca2b0fe6972c7",
-     "text": "El Niño Salvaje cierra los ojos.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "0ca87c08ff861a",
      "text": "Son las ocho menos diez.",
      "games": [
@@ -9910,13 +9910,6 @@
      ]
     },
     {
-     "key": "0e1cbfc26ee8c3",
-     "text": "Una sola sombra bajo la luna. ¡Gana el Lobo Blanco!",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "0e1d7df864043e",
      "text": "La respuesta era: El caracol",
      "games": [
@@ -9970,6 +9963,13 @@
      "text": "La rana es un animal. ¡Inténtalo otra vez!",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "0e2e12665c29bb",
+     "text": "La Boticaria cierra los ojos.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -10921,13 +10921,6 @@
      ]
     },
     {
-     "key": "0f85ce136161cc",
-     "text": "La Bruja cierra los ojos.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "0f86b403dd7c41",
      "text": "¡Has conseguido 53 puntos!",
      "games": [
@@ -11188,13 +11181,6 @@
      "text": "seiscientos",
      "games": [
       "tapTheFly"
-     ]
-    },
-    {
-     "key": "0fed08c54dc94d",
-     "text": "El Lobo Padre abre los ojos y decide si contagia a la víctima.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -12643,6 +12629,13 @@
      ]
     },
     {
+     "key": "11b54a7f3eb256",
+     "text": "El Sereno abre los ojos y decide si enciende el farol.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "11c3a9e7d179c0",
      "text": "¡Has conseguido 9 puntos!",
      "games": [
@@ -12931,6 +12924,13 @@
      "text": "bicicleta",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "120a084cfaa351",
+     "text": "El Lobo Glotón abre los ojos y busca un segundo bocado.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -13232,13 +13232,6 @@
      "text": "¡Busca la vaca!",
      "games": [
       "seekFind"
-     ]
-    },
-    {
-     "key": "127ddd9a2995fe",
-     "text": "Los Hermanos cierran los ojos.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -14147,13 +14140,6 @@
      ]
     },
     {
-     "key": "13bfd8887e5b1b",
-     "text": "El Ladrón cierra los ojos.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "13c13744aaaf91",
      "text": "¡Muy bien, el ábaco! Contamos con él.",
      "games": [
@@ -14165,6 +14151,13 @@
      "text": "¡Sí! El león hace grrr.",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "13c8390ee243c2",
+     "text": "El Lobo Solitario cierra los ojos.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -14203,6 +14196,13 @@
      ]
     },
     {
+     "key": "13d68742a5e286",
+     "text": "El Titiritero abre los ojos y elige una marioneta.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "13d953a58176a7",
      "text": "¿Con qué letra empieza uvas?",
      "games": [
@@ -14221,13 +14221,6 @@
      "text": "¿Cuál es: Pasar la aspiradora?",
      "games": [
       "chores"
-     ]
-    },
-    {
-     "key": "13dbcc4e13f19a",
-     "text": "El Comediante abre los ojos y elige su papel de esta noche.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -14355,6 +14348,13 @@
      "text": "¡Busca las 2 diferencias!",
      "games": [
       "spotTheDifference"
+     ]
+    },
+    {
+     "key": "1418fd1d53e7bc",
+     "text": "El Tahúr cierra los ojos.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -14688,6 +14688,13 @@
      ]
     },
     {
+     "key": "1488fb97a4b8c6",
+     "text": "La Boticaria abre los ojos y mira sus frascos.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "148cc5baf9cfbd",
      "text": "Tápate el ojo derecho con la mano, sin apretar. ¡Ahora solo mira el ojo izquierdo!",
      "games": [
@@ -14748,13 +14755,6 @@
      "text": "Ocho por dos, dieciséis.",
      "games": [
       "timesTables"
-     ]
-    },
-    {
-     "key": "149a00dfc96dbd",
-     "text": "El Protector abre los ojos y elige a quién defender.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -14871,6 +14871,13 @@
      ]
     },
     {
+     "key": "14bebba9e37252",
+     "text": "El perro de la Pastora ladra. Hay un lobo en la casa de al lado.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "14c41a0ebf22b2",
      "text": "Blanco",
      "games": [
@@ -14878,8 +14885,8 @@
      ]
     },
     {
-     "key": "14c67f714998b7",
-     "text": "La aldea elige a su Alguacil. Su voto valdrá doble.",
+     "key": "14c68e2d4e2033",
+     "text": "El Guardián abre los ojos y elige dónde hacer guardia.",
      "games": [
       "wolfVillage"
      ]
@@ -14917,13 +14924,6 @@
      "text": "¡Sí! La rana no es un vehículo.",
      "games": [
       "oddOneOut"
-     ]
-    },
-    {
-     "key": "14d2981fdbe85d",
-     "text": "Las Hermanas cierran los ojos.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -15092,6 +15092,13 @@
      "text": "¡Uy, la caja no! Prueba otro camino.",
      "games": [
       "connectPaths"
+     ]
+    },
+    {
+     "key": "15114a2f52d916",
+     "text": "El Lobo Solitario abre los ojos y mira de reojo a la manada.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -15603,13 +15610,6 @@
      ]
     },
     {
-     "key": "15ad9a253fb74f",
-     "text": "El Lobo Hambriento cierra los ojos.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "15af5107faebc1",
      "text": "el taxi",
      "games": [
@@ -15752,6 +15752,13 @@
      ]
     },
     {
+     "key": "15e1d0594190ca",
+     "text": "Los Trillizos abren los ojos y se saludan.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "15e1fa1304d400",
      "text": "¡Muy bien! ¡Qué bonito queda el belén!",
      "games": [
@@ -15791,6 +15798,13 @@
      "text": "¡Has conseguido 100 puntos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "15eb1eaa7aa923",
+     "text": "El Lobo Alfa cierra los ojos.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -16176,13 +16190,6 @@
      ]
     },
     {
-     "key": "166d733f270f89",
-     "text": "La Bruja abre los ojos y mira sus pociones.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "166fe36777e13a",
      "text": "¿Qué número va antes del cuarenta y uno?",
      "games": [
@@ -16337,13 +16344,6 @@
      "text": "El gallo despierta a todos por la mañana.",
      "games": [
       "nativity"
-     ]
-    },
-    {
-     "key": "169f2f84734e1e",
-     "text": "Los Hermanos abren los ojos y se reconocen.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -16593,6 +16593,13 @@
      "text": "¿Cuánto es cinco por seis?",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "16e729603eef2d",
+     "text": "El Sereno cierra los ojos.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -17469,6 +17476,13 @@
      ]
     },
     {
+     "key": "183e70a6b4de98",
+     "text": "Era justo lo que quería. ¡Gana el Mártir!",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "18412c5d92e322",
      "text": "¡Sí! El tren no es un juguete.",
      "games": [
@@ -17496,13 +17510,6 @@
       "connectPaths",
       "nativity",
       "seekFind"
-     ]
-    },
-    {
-     "key": "1843da3d3aedd9",
-     "text": "El Lobo Blanco abre los ojos y mira a su manada.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -17673,6 +17680,13 @@
      "text": "Un día apareció una cometa de colores.",
      "games": [
       "storyMaker"
+     ]
+    },
+    {
+     "key": "187dba7dbeab6b",
+     "text": "El Huérfano cierra los ojos.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -17942,13 +17956,6 @@
      ]
     },
     {
-     "key": "18e0abca8441a0",
-     "text": "La Niña Curiosa abre los ojos y decide si espía.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "18e14fb23e10f2",
      "text": "¿Y si encontraras un mapa del tesoro en el parque? ¿Qué habría en el cofre?",
      "games": [
@@ -18170,6 +18177,13 @@
      "text": "¡Medalla para la tabla del uno!",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "191e9210714af5",
+     "text": "La Rastreadora cierra los ojos.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -18574,13 +18588,6 @@
      ]
     },
     {
-     "key": "19bada38bdd0d4",
-     "text": "Toda la aldea baila al son de la flauta. ¡Gana el Flautista!",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "19c36281d679b4",
      "text": "Aquí el perro está detrás del árbol. ¡Inténtalo otra vez!",
      "games": [
@@ -18733,6 +18740,13 @@
      ]
     },
     {
+     "key": "1a05e82cc30fbd",
+     "text": "El Tahúr abre los ojos y mira las cartas que sobran.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "1a0c21f5755c85",
      "text": "Aquí el balón está a la izquierda de la silla. ¡Inténtalo otra vez!",
      "games": [
@@ -18772,13 +18786,6 @@
      "text": "¡Sí! El gato está encima de la mesa.",
      "games": [
       "positions"
-     ]
-    },
-    {
-     "key": "1a19e536f12ed4",
-     "text": "Cupido cierra los ojos.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -19080,6 +19087,13 @@
      "text": "¡Has conseguido 10 estrellas!",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "1aa744c188bf40",
+     "text": "Los Trillizos cierran los ojos.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -19625,6 +19639,13 @@
      ]
     },
     {
+     "key": "1b7a3b6d734d4b",
+     "text": "El Medio Lobo abre los ojos y decide de qué lado está.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "1b7c0094b81a21",
      "text": "Nueve por cinco, cuarenta y cinco.",
      "games": [
@@ -19858,13 +19879,6 @@
      "text": "Soy alta, no tengo ramas y doy dátiles. ¿Qué soy?",
      "games": [
       "nativity"
-     ]
-    },
-    {
-     "key": "1bd84056fb39be",
-     "text": "El Protector cierra los ojos.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -20818,13 +20832,6 @@
      ]
     },
     {
-     "key": "1d18ae60236c8f",
-     "text": "El Perro Lobo abre los ojos y decide qué quiere ser.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "1d196ab69cdd52",
      "text": "Busca el gato detrás de la caja.",
      "games": [
@@ -21040,6 +21047,13 @@
      ]
     },
     {
+     "key": "1d60ceaf494526",
+     "text": "El Lobo Alfa abre los ojos y decide si suma a la víctima a la manada.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "1d64cd7d14ab4f",
      "text": "el gallo",
      "games": [
@@ -21065,13 +21079,6 @@
      "text": "los vaqueros",
      "games": [
       "seekFind"
-     ]
-    },
-    {
-     "key": "1d6ee7d59d83fb",
-     "text": "El Flautista abre los ojos y toca su melodía.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -21257,13 +21264,6 @@
      ]
     },
     {
-     "key": "1d9fdf1ffb6990",
-     "text": "No queda nadie del otro grupo. ¡Gana el Sectario!",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "1da121586a6a7a",
      "text": "¡Busca el ábaco!",
      "games": [
@@ -21382,13 +21382,6 @@
      "text": "¡Es una montaña!",
      "games": [
       "dotToDot"
-     ]
-    },
-    {
-     "key": "1dd781cb0c037b",
-     "text": "El Cuervo cierra los ojos.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -21949,6 +21942,13 @@
      ]
     },
     {
+     "key": "1ead05b8c0f13a",
+     "text": "Toda la aldea baila al son del violín. ¡Gana el Violinista!",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "1ead26e4649846",
      "text": "¡Huevo!",
      "games": [
@@ -22251,13 +22251,6 @@
      ]
     },
     {
-     "key": "1effcc6479c486",
-     "text": "El oso gruñe. Hay un lobo muy cerca de su domador.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "1f003529f15144",
      "text": "¡Sí, es rosa, como el lazo!",
      "games": [
@@ -22504,6 +22497,13 @@
      "text": "¿Qué letra va después de la ka?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1f605a6d3f947b",
+     "text": "La Cotilla abre los ojos y elige sobre quién soltar un rumor.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -23359,13 +23359,6 @@
      ]
     },
     {
-     "key": "00e5bdc9e2a39a",
-     "text": "The Father Wolf closes their eyes.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "00e725afe81816",
      "text": "Yes! The cat is not a fruit.",
      "games": [
@@ -23450,6 +23443,13 @@
      "text": "E is for envelope",
      "games": [
       "vowels"
+     ]
+    },
+    {
+     "key": "00fcbeb10be7cd",
+     "text": "The Tracker opens their eyes and looks for footprints at three houses.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -23771,6 +23771,13 @@
      ]
     },
     {
+     "key": "0170afd87372bb",
+     "text": "The Triplets close their eyes.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "0171af6e248c5b",
      "text": "Find the flamingo!",
      "games": [
@@ -23972,6 +23979,13 @@
      "text": "A football",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "01b4c2fcb991af",
+     "text": "That was the plan all along. The Martyr wins!",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -24283,8 +24297,8 @@
      ]
     },
     {
-     "key": "023263da4bc7b2",
-     "text": "Cupid closes their eyes.",
+     "key": "0230542de09070",
+     "text": "The Half-Wolf opens their eyes and picks a side.",
      "games": [
       "wolfVillage"
      ]
@@ -24819,6 +24833,13 @@
      ]
     },
     {
+     "key": "0300595558fba2",
+     "text": "The Town Crier opens their eyes and decides whether to make an announcement tomorrow.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "0302fb67d5d9d7",
      "text": "Here the dog is next to the bed. Try again!",
      "games": [
@@ -24905,20 +24926,6 @@
      ]
     },
     {
-     "key": "031e80072d44f4",
-     "text": "The Piper opens their eyes and plays a tune.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
-     "key": "031e831a3a03cc",
-     "text": "The White Wolf closes their eyes.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "031ee70fd45405",
      "text": "Yes! The pig is not a fruit.",
      "games": [
@@ -24965,13 +24972,6 @@
      "text": "Which number comes after four?",
      "games": [
       "lettersNumbers"
-     ]
-    },
-    {
-     "key": "032fb4d4e30385",
-     "text": "The Fox opens their eyes and sniffs three neighbours.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -25051,6 +25051,13 @@
      "text": "Here the teddy bear is out of the basket. Try again!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "034ab787935b7a",
+     "text": "The Matchmaker opens their eyes and pairs up two people.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -25527,6 +25534,13 @@
      ]
     },
     {
+     "key": "03eb096e64a9b6",
+     "text": "The Night Watchman opens their eyes and decides whether to light the lantern.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "03eb0efff95e36",
      "text": "Find the broccoli!",
      "games": [
@@ -25880,13 +25894,6 @@
      ]
     },
     {
-     "key": "04674be1fa7a20",
-     "text": "The Sisters close their eyes.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "046d2550d2060f",
      "text": "Tell an adventure of your favourite toy.",
      "games": [
@@ -26052,6 +26059,13 @@
      "text": "It's quarter to five.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "04ad1529b1ef80",
+     "text": "The Puppeteer closes their eyes.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -26272,6 +26286,13 @@
      "text": "Find the planet!",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "04eff7f0e2f0e4",
+     "text": "The Orphan closes their eyes.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -27101,15 +27122,8 @@
      ]
     },
     {
-     "key": "060b9092d9d720",
-     "text": "The Judge opens their eyes and decides whether tomorrow has two votes.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
-     "key": "0611e2a709b966",
-     "text": "The village chooses its Sheriff. The Sheriff's vote counts double.",
+     "key": "060f67b3b1472a",
+     "text": "The Apothecary opens their eyes and checks the bottles.",
      "games": [
       "wolfVillage"
      ]
@@ -27154,13 +27168,6 @@
      "text": "the crocodile",
      "games": [
       "seekFind"
-     ]
-    },
-    {
-     "key": "061ef5cac28fc0",
-     "text": "The Sisters open their eyes and recognise each other.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -27239,13 +27246,6 @@
      "text": "A baker",
      "games": [
       "quizRocket"
-     ]
-    },
-    {
-     "key": "06384a38c57d18",
-     "text": "That was the plan all along. The Angel wins!",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -27347,13 +27347,6 @@
      ]
     },
     {
-     "key": "066aebbcb7c9a5",
-     "text": "The Fox closes their eyes.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "066ec7973e3fa5",
      "text": "Yes! It's the paintbrush. We paint with it.",
      "games": [
@@ -27442,6 +27435,13 @@
      "text": "the top hat",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "068032b717f4d1",
+     "text": "Hear ye! The Town Crier calls another vote today, with no debate.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -27611,13 +27611,6 @@
      "text": "The answer was: 7",
      "games": [
       "quizRocket"
-     ]
-    },
-    {
-     "key": "06ca6003d5ba2d",
-     "text": "The Piper closes their eyes.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -28057,13 +28050,6 @@
      ]
     },
     {
-     "key": "07597749c5072a",
-     "text": "The Actor closes their eyes.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "075dabec24a16d",
      "text": "ninety-four",
      "games": [
@@ -28473,6 +28459,13 @@
      ]
     },
     {
+     "key": "07dd358fc3a8b2",
+     "text": "The Apothecary closes their eyes.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "07de1dbde03581",
      "text": "I is for iguana",
      "games": [
@@ -28579,13 +28572,6 @@
      "text": "Five times six is thirty.",
      "games": [
       "timesTables"
-     ]
-    },
-    {
-     "key": "07fdfdc3a6b922",
-     "text": "The Curious Girl closes her eyes.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -28733,20 +28719,6 @@
      "text": "The answer was: 206",
      "games": [
       "quizRocket"
-     ]
-    },
-    {
-     "key": "083dae487ca02c",
-     "text": "The Wild Child closes their eyes.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
-     "key": "0845252fe83d82",
-     "text": "The Wolfdog opens their eyes and decides what to be.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -29238,13 +29210,6 @@
      "text": "Dog!",
      "games": [
       "wordTrain"
-     ]
-    },
-    {
-     "key": "08f9bd3e7e5939",
-     "text": "The Hungry Wolf closes their eyes.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -29948,17 +29913,17 @@
      ]
     },
     {
+     "key": "09d84dd323bb27",
+     "text": "The Greedy Wolf opens their eyes and looks for a second bite.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "09d9b0456cfc94",
      "text": "The shoe is something to wear. Try again!",
      "games": [
       "oddOneOut"
-     ]
-    },
-    {
-     "key": "09ddf75f3a7b1f",
-     "text": "The Witch closes her eyes.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -30295,20 +30260,6 @@
      ]
     },
     {
-     "key": "0a5d1b412baac8",
-     "text": "The Brothers close their eyes.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
-     "key": "0a5d8048a2ec70",
-     "text": "The Brothers open their eyes and recognise each other.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "0a5ef47021fcda",
      "text": "Yes! The ball is near the tree.",
      "games": [
@@ -30449,6 +30400,13 @@
      "text": "What is five times seven?",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "0a962390bcfb29",
+     "text": "The Matchmaker closes their eyes.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -30867,6 +30825,13 @@
      ]
     },
     {
+     "key": "0b46e694d90d16",
+     "text": "The Alpha Wolf closes their eyes.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "0b4cbb1f5dbe51",
      "text": "Yes! The pig is not a vehicle.",
      "games": [
@@ -30892,6 +30857,13 @@
      "text": "Here the teddy bear is in front of the box. Try again!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "0b50b53df17aa9",
+     "text": "The Twins open their eyes and greet each other.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -31517,8 +31489,8 @@
      ]
     },
     {
-     "key": "0c185fd6b12820",
-     "text": "The White Wolf opens their eyes and looks at the pack.",
+     "key": "0c1c1edd2285f4",
+     "text": "The Fiddler closes their eyes.",
      "games": [
       "wolfVillage"
      ]
@@ -31785,6 +31757,13 @@
      ]
     },
     {
+     "key": "0c91901bba95c1",
+     "text": "The Card Sharp opens their eyes and looks at the spare cards.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "0c94a0fad3690d",
      "text": "How do you spell duck?",
      "games": [
@@ -31883,6 +31862,13 @@
      "games": [
       "lettersNumbers",
       "wordTrain"
+     ]
+    },
+    {
+     "key": "0ca83a3cc62cff",
+     "text": "The whole village dances to the fiddle. The Fiddler wins!",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -32336,6 +32322,13 @@
      ]
     },
     {
+     "key": "0d20442fa3680f",
+     "text": "The Gossip closes their eyes.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "0d22df3643d626",
      "text": "What if you had a robot? What would you ask it to do?",
      "games": [
@@ -32441,13 +32434,6 @@
      ]
     },
     {
-     "key": "0d4a24043ea1e3",
-     "text": "The Curious Girl opens her eyes and decides whether to spy.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "0d4a353de731b1",
      "text": "Take out the trash! Well done!",
      "games": [
@@ -32505,6 +32491,13 @@
      ]
     },
     {
+     "key": "0d54e468c5365d",
+     "text": "The Orphan opens their eyes and chooses who to admire.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "0d5652887fbd7a",
      "text": "Yes! Forty-six!",
      "games": [
@@ -32540,8 +32533,8 @@
      ]
     },
     {
-     "key": "0d62f3d99c4845",
-     "text": "The Witch opens her eyes and looks at her potions.",
+     "key": "0d646531338b3d",
+     "text": "The Guardian closes their eyes.",
      "games": [
       "wolfVillage"
      ]
@@ -32927,6 +32920,13 @@
      ]
     },
     {
+     "key": "0e0e14dba8df47",
+     "text": "Nobody is left on the other bank. The Grudge-Holder wins!",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "0e10bc02a365de",
      "text": "What is three times three?",
      "games": [
@@ -33034,6 +33034,13 @@
      ]
     },
     {
+     "key": "0e2cd273a66bfd",
+     "text": "The Shepherd's dog barks. There is a wolf next door.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "0e2cf6bc7b9930",
      "text": "What is three times ten?",
      "games": [
@@ -33061,6 +33068,13 @@
       "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0e360046f43bbb",
+     "text": "The Half-Wolf closes their eyes.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -33550,6 +33564,13 @@
      ]
     },
     {
+     "key": "0ebef8748b4f06",
+     "text": "The Alpha Wolf opens their eyes and decides whether the victim joins the pack.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "0ec88a7db939d9",
      "text": "Where is the letter ee?",
      "games": [
@@ -33632,13 +33653,6 @@
      "text": "Yes! The train is not an animal.",
      "games": [
       "oddOneOut"
-     ]
-    },
-    {
-     "key": "0edf6d3375c38e",
-     "text": "The Thief opens their eyes and looks at the cards in the middle.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -34151,6 +34165,13 @@
      "text": "Where is number fifty?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0fe120d47e1422",
+     "text": "The Gossip opens their eyes and chooses who to spread a rumour about.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -34725,6 +34746,13 @@
      ]
     },
     {
+     "key": "1081b30fc997d1",
+     "text": "The Night Watchman closes their eyes.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "1084598fb087f7",
      "text": "Helium",
      "games": [
@@ -34817,13 +34845,6 @@
      ]
     },
     {
-     "key": "10b155f6fb9075",
-     "text": "The Wolfdog closes their eyes.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "10b429610a6403",
      "text": "Where is number sixteen?",
      "games": [
@@ -34895,13 +34916,6 @@
      ]
     },
     {
-     "key": "10d02dcb2b9060",
-     "text": "The whole village dances to the pipe. The Piper wins!",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "10d53770097e51",
      "text": "Robot!",
      "games": [
@@ -34913,13 +34927,6 @@
      "text": "the satellite",
      "games": [
       "seekFind"
-     ]
-    },
-    {
-     "key": "10dd9c5ceb230c",
-     "text": "The Protector closes their eyes.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -35053,13 +35060,6 @@
      "text": "Cat",
      "games": [
       "twinAnimals"
-     ]
-    },
-    {
-     "key": "1108a1f3a5ec97",
-     "text": "The Protector opens their eyes and chooses who to defend.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -35208,6 +35208,13 @@
      "games": [
       "lettersNumbers",
       "wordTrain"
+     ]
+    },
+    {
+     "key": "113ebf11a1afd7",
+     "text": "The Card Sharp closes their eyes.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -35377,6 +35384,13 @@
      "text": "sixty-nine",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1199c6eab9b3cb",
+     "text": "The Fiddler opens their eyes and plays the fiddle.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -36921,6 +36935,13 @@
      ]
     },
     {
+     "key": "13d5ddf10d10ac",
+     "text": "The Guardian opens their eyes and chooses where to stand guard.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "13d910d407565d",
      "text": "Once upon a time there was a robot.",
      "games": [
@@ -37347,6 +37368,13 @@
      ]
     },
     {
+     "key": "144367a56d0d49",
+     "text": "The Town Crier closes their eyes.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "1445852d4f5fe7",
      "text": "and a tiger: they're the same.",
      "games": [
@@ -37736,13 +37764,6 @@
      ]
     },
     {
-     "key": "14db9ce4e4e783",
-     "text": "The bear growls. There is a wolf very close to its tamer.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "14e08bac267f9d",
      "text": "Yes, they're the same!",
      "games": [
@@ -38076,6 +38097,13 @@
      ]
     },
     {
+     "key": "156eea13ffb5b3",
+     "text": "A single shadow under the moon. The Lone Wolf wins!",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "156f94b865019f",
      "text": "Bee",
      "games": [
@@ -38359,13 +38387,6 @@
      "text": "Yes! It's the notebook. We write and draw in it.",
      "games": [
       "schoolThings"
-     ]
-    },
-    {
-     "key": "15cb789d031b24",
-     "text": "Cupid opens their eyes and chooses two people.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -38912,13 +38933,6 @@
      ]
     },
     {
-     "key": "165e7ec6f4f6f0",
-     "text": "The Father Wolf opens their eyes and decides whether to infect the victim.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "1662104609153d",
      "text": "the whale",
      "games": [
@@ -39395,6 +39409,13 @@
      "text": "Yes! Eleven!",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "172a9ba859f7f2",
+     "text": "The Triplets open their eyes and greet each other.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -40607,6 +40628,13 @@
      ]
     },
     {
+     "key": "18e973f989dfa1",
+     "text": "The village chooses its Mayor. The Mayor's vote counts double.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "18efc35e4a6c5d",
      "text": "It's quarter past four.",
      "games": [
@@ -41075,6 +41103,13 @@
      ]
     },
     {
+     "key": "1993d166d8392f",
+     "text": "The Tracker closes their eyes.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "1993df4ae46b2f",
      "text": "A hat",
      "games": [
@@ -41535,6 +41570,13 @@
      ]
     },
     {
+     "key": "1a2cab35d76c33",
+     "text": "The Puppeteer opens their eyes and picks a puppet.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "1a2ed008e82681",
      "text": "the aeroplane",
      "games": [
@@ -41568,13 +41610,6 @@
      "text": "Yes, it's pink, like the flower!",
      "games": [
       "colors"
-     ]
-    },
-    {
-     "key": "1a37e217feb885",
-     "text": "The Judge closes their eyes.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -41898,13 +41933,6 @@
      ]
     },
     {
-     "key": "1aacc74d293bf4",
-     "text": "A single shadow under the moon. The White Wolf wins!",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "1aae62c55dabb8",
      "text": "nine thousand",
      "games": [
@@ -41971,13 +41999,6 @@
      "text": "Look closely!",
      "games": [
       "sameDifferent"
-     ]
-    },
-    {
-     "key": "1ac75b5b0eb0e3",
-     "text": "The Raven opens their eyes and chooses who to accuse.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -42303,13 +42324,6 @@
      ]
     },
     {
-     "key": "1b2f23edea12d8",
-     "text": "The Raven closes their eyes.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "1b30d43aea4710",
      "text": "Which gas do plants give off that we breathe?",
      "games": [
@@ -42356,6 +42370,13 @@
      "text": "Yes, it's brown, like the chocolate!",
      "games": [
       "colors"
+     ]
+    },
+    {
+     "key": "1b3a9b3caaeef2",
+     "text": "The Twins close their eyes.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -42505,13 +42526,6 @@
      "text": "Yes! The teddy bear is not an animal.",
      "games": [
       "oddOneOut"
-     ]
-    },
-    {
-     "key": "1b8e7c8fdcf904",
-     "text": "The Judge has spoken. Today there is another vote, with no debate.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -42927,6 +42941,13 @@
      ]
     },
     {
+     "key": "1c19a3cb095d53",
+     "text": "The Greedy Wolf closes their eyes.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "1c1bed38faf277",
      "text": "In the morning",
      "games": [
@@ -43069,13 +43090,6 @@
      ]
     },
     {
-     "key": "1c3f8030199d44",
-     "text": "Nobody is left from the other group. The Sectarian wins!",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "1c3f93a9cd3b9f",
      "text": "and an orange: they're the same.",
      "games": [
@@ -43157,13 +43171,6 @@
      "text": "The answer was: 4",
      "games": [
       "quizRocket"
-     ]
-    },
-    {
-     "key": "1c526730eff01b",
-     "text": "The Wild Child opens their eyes and chooses a role model.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -43382,6 +43389,13 @@
      "text": "and a panda.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "1c9ef64fc74787",
+     "text": "The Lone Wolf closes their eyes.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -44530,20 +44544,6 @@
      ]
     },
     {
-     "key": "1e2e997fc27c51",
-     "text": "The Actor opens their eyes and picks tonight's part.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
-     "key": "1e2eac6c4ecdc1",
-     "text": "The Hungry Wolf opens their eyes and looks for another victim.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "1e318836eb8b04",
      "text": "Eight times four is thirty-two.",
      "games": [
@@ -44952,13 +44952,6 @@
      ]
     },
     {
-     "key": "1ece0e01fed273",
-     "text": "The Thief closes their eyes.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "1ece9ebed35bb7",
      "text": "Yes, it's black, like the cat!",
      "games": [
@@ -45179,6 +45172,13 @@
      "text": "Yes! Twenty-three!",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1f0ffa2cbfb84b",
+     "text": "The Lone Wolf opens their eyes and glances at the pack.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -46204,13 +46204,6 @@
      ]
     },
     {
-     "key": "006b1fe2c65de8",
-     "text": "O Comediante abre os olhos e escolhe o papel desta noite.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "006c34bb0d03ae",
      "text": "sessenta e nove",
      "games": [
@@ -46582,6 +46575,13 @@
      ]
     },
     {
+     "key": "010f9095f7933e",
+     "text": "O Lobo Guloso fecha os olhos.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "0110c262cd5bcf",
      "text": "Era uma vez uma abelha.",
      "games": [
@@ -46694,13 +46694,6 @@
      ]
     },
     {
-     "key": "012d9f259e58d2",
-     "text": "O Ladrão fecha os olhos.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "013096b9d2a3f4",
      "text": "Um cachecol",
      "games": [
@@ -46733,13 +46726,6 @@
      "text": "São cinco e dez.",
      "games": [
       "clock"
-     ]
-    },
-    {
-     "key": "0145f6e53f7cc5",
-     "text": "O Juiz abre os olhos e decide se amanhã se vota duas vezes.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -46807,6 +46793,13 @@
       "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0168e82f948c3d",
+     "text": "Era mesmo o que queria. Ganha o Mártir!",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -46906,13 +46899,6 @@
      "text": "O pajem ilumina o caminho com a sua lanterna.",
      "games": [
       "nativity"
-     ]
-    },
-    {
-     "key": "01933f1ce9d4c4",
-     "text": "O Cupido fecha os olhos.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -47165,13 +47151,6 @@
      "text": "Era uma vez uma rã.",
      "games": [
       "storyMaker"
-     ]
-    },
-    {
-     "key": "01ecde7d5f8fbd",
-     "text": "Era mesmo o que queria. Ganha o Anjo!",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -47431,13 +47410,6 @@
      "text": "Pato!",
      "games": [
       "wordTrain"
-     ]
-    },
-    {
-     "key": "0250827cefbaf1",
-     "text": "A Bruxa abre os olhos e vê as suas poções.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -47839,6 +47811,13 @@
      "text": "Muito bem! O rato já tem o seu queijo!",
      "games": [
       "maze"
+     ]
+    },
+    {
+     "key": "02d7ea79667cf7",
+     "text": "O Lobo Guloso abre os olhos e procura uma segunda dentada.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -48268,6 +48247,13 @@
      ]
     },
     {
+     "key": "0388419c51f423",
+     "text": "Não resta ninguém na outra margem. Ganha o Rancoroso!",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "0388bcfd043a45",
      "text": "Conseguiste 45 pontos!",
      "games": [
@@ -48496,6 +48482,13 @@
      ]
     },
     {
+     "key": "03ce67f148f57a",
+     "text": "O Lobo Solitário abre os olhos e olha de lado para a alcateia.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "03cf0831b087c4",
      "text": "Encontra o ábaco!",
      "games": [
@@ -48570,6 +48563,13 @@
      "text": "Um vezes três, três.",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "03ed6fd34cd1f2",
+     "text": "Uma única sombra sob a lua. Ganha o Lobo Solitário!",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -49025,6 +49025,13 @@
      ]
     },
     {
+     "key": "04a8904a0eee4c",
+     "text": "A Casamenteira fecha os olhos.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "04ab4214b20434",
      "text": "São duas menos dez.",
      "games": [
@@ -49448,6 +49455,13 @@
      ]
     },
     {
+     "key": "054c07c9eceaf3",
+     "text": "O Guarda-Noturno fecha os olhos.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "0556854d975bd0",
      "text": "Com os olhos",
      "games": [
@@ -49809,6 +49823,13 @@
      "text": "Sim! O papagaio de papel não é um veículo.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "05d1af84bdf67e",
+     "text": "Os Trigémeos fecham os olhos.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -50469,6 +50490,13 @@
      ]
     },
     {
+     "key": "06aeb4a8c3cca9",
+     "text": "O Batoteiro abre os olhos e vê as cartas que sobram.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "06b0ab0f997178",
      "text": "Conseguiste 5 pontos!",
      "games": [
@@ -50709,20 +50737,6 @@
      "text": "Procura a lua!",
      "games": [
       "seekFind"
-     ]
-    },
-    {
-     "key": "06ef49d0724b80",
-     "text": "As Irmãs fecham os olhos.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
-     "key": "06efc4efd9f018",
-     "text": "O Corvo fecha os olhos.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -51090,6 +51104,13 @@
      ]
     },
     {
+     "key": "0772127149dbeb",
+     "text": "Anúncio do Pregoeiro! Hoje vota-se outra vez, sem debate.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "077482f382f0dd",
      "text": "A resposta era: 206",
      "games": [
@@ -51171,13 +51192,6 @@
      "text": "Um pintainho",
      "games": [
       "sameDifferent"
-     ]
-    },
-    {
-     "key": "0783c787207763",
-     "text": "O Menino Selvagem abre os olhos e escolhe o seu modelo.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -51445,13 +51459,6 @@
      ]
     },
     {
-     "key": "08017d1d089538",
-     "text": "As Irmãs abrem os olhos e reconhecem-se.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "080e9f3f30eaa3",
      "text": "Conseguiste 46 pontos!",
      "games": [
@@ -51691,6 +51698,13 @@
      ]
     },
     {
+     "key": "08776138b87e72",
+     "text": "O Guarda-Noturno abre os olhos e decide se acende a lanterna.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "087849ee20dbb2",
      "text": "Que número vem depois do trinta e sete?",
      "games": [
@@ -51793,6 +51807,13 @@
      "text": "Conta uma história e faz com o corpo tudo o que acontece.",
      "games": [
       "storyMaker"
+     ]
+    },
+    {
+     "key": "08926516156f9c",
+     "text": "A Boticária fecha os olhos.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -51992,6 +52013,13 @@
      ]
     },
     {
+     "key": "08e0f72264b20e",
+     "text": "A aldeia escolhe o seu Regedor. O voto dele vale a dobrar.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "08e11a723bea7a",
      "text": "Boa! É o livro. Lemos histórias nele.",
      "games": [
@@ -52024,13 +52052,6 @@
      "text": "Esse é o á.",
      "games": [
       "alphabet"
-     ]
-    },
-    {
-     "key": "08ee94d37761af",
-     "text": "O Cão-Lobo fecha os olhos.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -52074,6 +52095,13 @@
      "text": "Encontra a bola em cima de uma caixa.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "08ff2f467579be",
+     "text": "O Violinista abre os olhos e toca o seu violino.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -52155,13 +52183,6 @@
      "text": "Procura o guarda-chuva!",
      "games": [
       "seekFind"
-     ]
-    },
-    {
-     "key": "091c0f934874ca",
-     "text": "O Lobo Pai fecha os olhos.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -52316,6 +52337,13 @@
      "text": "306",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "096550b871e1f1",
+     "text": "O cão da Pastora ladra. Há um lobo na casa ao lado.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -53163,13 +53191,6 @@
      ]
     },
     {
-     "key": "0a93a6af32541a",
-     "text": "O Protetor abre os olhos e escolhe quem defender.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "0a968222fa7987",
      "text": "Sim! O robô não é roupa.",
      "games": [
@@ -53608,6 +53629,13 @@
      ]
     },
     {
+     "key": "0b1338bc5fdbc9",
+     "text": "O Marionetista fecha os olhos.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "0b14caf0fd6621",
      "text": "Quanto é dois vezes dois?",
      "games": [
@@ -53865,13 +53893,6 @@
      ]
     },
     {
-     "key": "0b68b009077c3e",
-     "text": "O Lobo Esfomeado fecha os olhos.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "0b69b89d114058",
      "text": "Onde está o número vinte e oito?",
      "games": [
@@ -53970,13 +53991,6 @@
       "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
-     ]
-    },
-    {
-     "key": "0b8de52162eaa2",
-     "text": "O Menino Selvagem fecha os olhos.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -54226,13 +54240,6 @@
      ]
     },
     {
-     "key": "0bf069b925a2ce",
-     "text": "O Protetor fecha os olhos.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "0bf0c05ea0059c",
      "text": "Procura a banana!",
      "games": [
@@ -54312,6 +54319,13 @@
      "text": "Que número vem antes do treze?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "0c0f8baab8b5e7",
+     "text": "As Gémeas fecham os olhos.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -56350,13 +56364,6 @@
      ]
     },
     {
-     "key": "0e6de9b766d99f",
-     "text": "O urso rosna. Há um lobo muito perto do seu domador.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "0e7286bce99026",
      "text": "Sim! O ursinho de peluche não é uma fruta.",
      "games": [
@@ -56463,13 +56470,6 @@
      ]
     },
     {
-     "key": "0e86106f82cd1e",
-     "text": "Os Irmãos abrem os olhos e reconhecem-se.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "0e8686d1d4e9ed",
      "text": "Sim! Quarenta e dois.",
      "games": [
@@ -56551,6 +56551,13 @@
      "text": "Conseguiste 32 pontos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "0ea67561ab1204",
+     "text": "O Meio-Lobo abre os olhos e decide de que lado está.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -56815,13 +56822,6 @@
      ]
     },
     {
-     "key": "0f028b40215498",
-     "text": "A Menina Curiosa abre os olhos e decide se espia.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "0f0c28b5247f3a",
      "text": "cinema",
      "games": [
@@ -56994,13 +56994,6 @@
      "text": "O pintainho faz piu piu. Tenta de novo!",
      "games": [
       "animalSounds"
-     ]
-    },
-    {
-     "key": "0f3eded242158e",
-     "text": "O Juiz falou. Hoje vota-se outra vez, sem debate.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -58116,17 +58109,17 @@
      ]
     },
     {
-     "key": "10aca0d89aa727",
-     "text": "O Cão-Lobo abre os olhos e decide o que quer ser.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "10aca62c2ea68d",
      "text": "São oito e vinte.",
      "games": [
       "clock"
+     ]
+    },
+    {
+     "key": "10ad1179fb9ea9",
+     "text": "O Guardião fecha os olhos.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -58162,13 +58155,6 @@
      "text": "Júpiter",
      "games": [
       "quizRocket"
-     ]
-    },
-    {
-     "key": "10bc8f5660cfbe",
-     "text": "O Lobo Branco abre os olhos e olha para a alcateia.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -58449,6 +58435,13 @@
      ]
     },
     {
+     "key": "1136459b749721",
+     "text": "O Violinista fecha os olhos.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "113aa63cf9b37f",
      "text": "Quanto é metade de 10?",
      "games": [
@@ -58625,13 +58618,6 @@
      ]
     },
     {
-     "key": "116dc4c73b9e4a",
-     "text": "A Raposa fecha os olhos.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "116e16e8eb0968",
      "text": "É uma menos vinte e cinco.",
      "games": [
@@ -58797,13 +58783,6 @@
      ]
     },
     {
-     "key": "119fa9382dff14",
-     "text": "Não resta ninguém do outro grupo. Ganha o Sectário!",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "11a02a8a3ad1d5",
      "text": "Conta uma aventura do teu brinquedo preferido.",
      "games": [
@@ -58843,13 +58822,6 @@
      "text": "Com os pés",
      "games": [
       "quizRocket"
-     ]
-    },
-    {
-     "key": "11b761f2837630",
-     "text": "O Juiz fecha os olhos.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -59486,13 +59458,6 @@
      ]
     },
     {
-     "key": "12874683963479",
-     "text": "A Bruxa fecha os olhos.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "128828740a3c04",
      "text": "Sim! A banana não é um animal.",
      "games": [
@@ -59581,6 +59546,13 @@
      "text": "Sim! O ursinho está à frente das caixas.",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "12bf48b76904ef",
+     "text": "O Lobo Alfa abre os olhos e decide se junta a vítima à alcateia.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -60275,6 +60247,13 @@
      ]
     },
     {
+     "key": "13d4fd434a2ab8",
+     "text": "O Guardião abre os olhos e escolhe onde ficar de guarda.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "13d66c79d61736",
      "text": "Tenta outra vez!",
      "games": [
@@ -60574,13 +60553,6 @@
      ]
     },
     {
-     "key": "145e9824bcadd5",
-     "text": "O Lobo Pai abre os olhos e decide se contagia a vítima.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "145ef04d9beadc",
      "text": "A temperatura",
      "games": [
@@ -60725,13 +60697,6 @@
      "text": "Sim! O autocarro não é uma fruta.",
      "games": [
       "oddOneOut"
-     ]
-    },
-    {
-     "key": "1490833059e8fb",
-     "text": "Uma única sombra sob a lua. Ganha o Lobo Branco!",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -61124,13 +61089,6 @@
      ]
     },
     {
-     "key": "15282ad1c53f86",
-     "text": "O Ladrão abre os olhos e vê as cartas do centro.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "152aef085bcdd6",
      "text": "Que letra vem depois do eme?",
      "games": [
@@ -61366,6 +61324,13 @@
      "text": "Conseguiste 52 pontos!",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "156d52cd8fbf95",
+     "text": "A Batedora abre os olhos e procura pegadas em três casas.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -61647,6 +61612,13 @@
      "text": "a nuvem",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "15d6feb44c9e58",
+     "text": "O Órfão fecha os olhos.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -61991,6 +61963,13 @@
      ]
     },
     {
+     "key": "1658f4271266eb",
+     "text": "O Batoteiro fecha os olhos.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "1659cd08012493",
      "text": "os olhos",
      "games": [
@@ -62023,13 +62002,6 @@
      "text": "e um sol.",
      "games": [
       "sameDifferent"
-     ]
-    },
-    {
-     "key": "166bd622240b23",
-     "text": "O Comediante fecha os olhos.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -62116,13 +62088,6 @@
      "text": "Conseguiste 13 pontos!",
      "games": [
       "tapTheFly"
-     ]
-    },
-    {
-     "key": "168e4e386f927a",
-     "text": "Os Irmãos fecham os olhos.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -62289,6 +62254,13 @@
      "text": "Aqui, a bola está atrás da árvore. Tenta outra vez!",
      "games": [
       "positions"
+     ]
+    },
+    {
+     "key": "16ba91cc6c6efc",
+     "text": "A Casamenteira abre os olhos e junta duas pessoas.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -62489,6 +62461,13 @@
      "text": "Quanto é três vezes quatro?",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "16f0e8be6746b3",
+     "text": "Toda a aldeia dança ao som do violino. Ganha o Violinista!",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -62953,13 +62932,6 @@
      "text": "Aqui, a bola está perto da árvore. Tenta outra vez!",
      "games": [
       "positions"
-     ]
-    },
-    {
-     "key": "1776e74070175f",
-     "text": "A aldeia escolhe o seu Xerife. O voto dele vale a dobrar.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -63428,6 +63400,13 @@
      "text": "Que animal faz «muu»?",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "1813daf257e5c9",
+     "text": "O Pregoeiro fecha os olhos.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -64164,6 +64143,13 @@
      ]
     },
     {
+     "key": "191b147cb82181",
+     "text": "O Pregoeiro abre os olhos e decide se amanhã há anúncio.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "191d4b92b6b664",
      "text": "Que número vem depois do sete?",
      "games": [
@@ -64431,6 +64417,13 @@
      ]
     },
     {
+     "key": "19604ab1553845",
+     "text": "Os Trigémeos abrem os olhos e cumprimentam-se.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "196634d5542ccf",
      "text": "O vestido é roupa. Tenta outra vez!",
      "games": [
@@ -64590,13 +64583,6 @@
      "text": "Sim, é preto, como a cartola!",
      "games": [
       "colors"
-     ]
-    },
-    {
-     "key": "19a8cf97046938",
-     "text": "O Lobo Branco fecha os olhos.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -65176,6 +65162,13 @@
      ]
     },
     {
+     "key": "1a68a7ad7b58b6",
+     "text": "A Coscuvilheira fecha os olhos.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "1a6a5a91f2b39b",
      "text": "Qual destes animais é um réptil?",
      "games": [
@@ -65391,6 +65384,13 @@
      "text": "Sim! O comboio não é roupa.",
      "games": [
       "oddOneOut"
+     ]
+    },
+    {
+     "key": "1ac024aff0a8f2",
+     "text": "O Lobo Alfa fecha os olhos.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -65638,13 +65638,6 @@
      "text": "sessenta e um",
      "games": [
       "tapTheFly"
-     ]
-    },
-    {
-     "key": "1b22cd29eadd92",
-     "text": "A Raposa abre os olhos e fareja três vizinhos.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -66086,13 +66079,6 @@
      ]
     },
     {
-     "key": "1ba439e80b959e",
-     "text": "Toda a aldeia dança ao som da flauta. Ganha o Flautista!",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "1ba50794ea8838",
      "text": "Sim, é verde, como o sapo!",
      "games": [
@@ -66492,6 +66478,13 @@
      ]
     },
     {
+     "key": "1c49ffcc8f4444",
+     "text": "O Marionetista abre os olhos e escolhe uma marioneta.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "1c4a6300fdff10",
      "text": "206",
      "games": [
@@ -66587,6 +66580,13 @@
      "text": "Sim! O pintainho faz piu piu!",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "1c75ffdb1e432a",
+     "text": "O Lobo Solitário fecha os olhos.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -66766,13 +66766,6 @@
      ]
     },
     {
-     "key": "1cbc04b88723dd",
-     "text": "O Corvo abre os olhos e escolhe quem acusar.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "1cbda1782c39e5",
      "text": "o gato",
      "games": [
@@ -66828,13 +66821,6 @@
      "text": "Encontra a bola à frente das caixas.",
      "games": [
       "positions"
-     ]
-    },
-    {
-     "key": "1cc7b9fc946284",
-     "text": "O Flautista fecha os olhos.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -66999,6 +66985,13 @@
      ]
     },
     {
+     "key": "1d0e5dfc00a5b6",
+     "text": "O Órfão abre os olhos e escolhe quem admira.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "1d0e99f3128af3",
      "text": "Conseguiste 200 estrelas!",
      "games": [
@@ -67045,13 +67038,6 @@
      "text": "Oval! Muito bem!",
      "games": [
       "shapeSorter"
-     ]
-    },
-    {
-     "key": "1d257d718de54f",
-     "text": "O Flautista abre os olhos e toca a sua melodia.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -67461,6 +67447,13 @@
      ]
     },
     {
+     "key": "1de6f14937e6f4",
+     "text": "A Batedora fecha os olhos.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "1de9856e2523bb",
      "text": "Qual é a montanha mais alta do mundo?",
      "games": [
@@ -67529,6 +67522,13 @@
      "text": "Numa minhoca",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "1e0153bfd239e4",
+     "text": "As Gémeas abrem os olhos e cumprimentam-se.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -67679,13 +67679,6 @@
      ]
     },
     {
-     "key": "1e45df86728615",
-     "text": "O Lobo Esfomeado abre os olhos e procura outra vítima.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "1e4ad3cc46f531",
      "text": "Insetívoro",
      "games": [
@@ -67768,6 +67761,13 @@
      "text": "Procura a ambulância!",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "1e6f5b2c07d376",
+     "text": "O Meio-Lobo fecha os olhos.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -68089,6 +68089,13 @@
      ]
     },
     {
+     "key": "1ed7b0f8f83c62",
+     "text": "A Boticária abre os olhos e vê os seus frascos.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "1ed866cdfd09e0",
      "text": "bê",
      "games": [
@@ -68157,13 +68164,6 @@
      "text": "Como se escreve bolo?",
      "games": [
       "wordTrain"
-     ]
-    },
-    {
-     "key": "1ef3ddbfedc472",
-     "text": "O Cupido abre os olhos e escolhe duas pessoas.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -68335,13 +68335,6 @@
      "text": "o papagaio de papel",
      "games": [
       "seekFind"
-     ]
-    },
-    {
-     "key": "1f2f2cf2bf9b23",
-     "text": "A Menina Curiosa fecha os olhos.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -68592,6 +68585,13 @@
      "text": "Que número vem depois do dezoito?",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1f88c3e239add7",
+     "text": "A Coscuvilheira abre os olhos e escolhe sobre quem espalhar um boato.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -68958,6 +68958,13 @@
      ]
     },
     {
+     "key": "0024652467f974",
+     "text": "Le Tricheur ouvre les yeux et regarde les cartes en trop.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "00273ad1fbbf58",
      "text": "Oui ! Le manteau, ce n'est pas un animal.",
      "games": [
@@ -68997,6 +69004,13 @@
      "text": "Sept fois huit, cinquante-six.",
      "games": [
       "timesTables"
+     ]
+    },
+    {
+     "key": "0041e924cabd8a",
+     "text": "Le Marionnettiste ferme les yeux.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -69042,13 +69056,6 @@
      "text": "Combien font dix fois cinq ?",
      "games": [
       "timesTables"
-     ]
-    },
-    {
-     "key": "00479ce19ca4f4",
-     "text": "Le Protecteur ouvre les yeux et choisit qui défendre.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -69179,6 +69186,13 @@
      ]
     },
     {
+     "key": "007a5ab0af310b",
+     "text": "Le Demi-Loup ferme les yeux.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "007c86b80a9957",
      "text": "Oui ! L'ourson est à côté de la table.",
      "games": [
@@ -69306,6 +69320,13 @@
      ]
     },
     {
+     "key": "00a66454dc9b0d",
+     "text": "Une seule ombre sous la lune. Le Loup Solitaire gagne !",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "00a696ec36739b",
      "text": "Huit fois dix, quatre-vingts.",
      "games": [
@@ -69338,20 +69359,6 @@
      "text": "Combien font trois fois deux ?",
      "games": [
       "timesTables"
-     ]
-    },
-    {
-     "key": "00b6e5f414f98b",
-     "text": "Le Juge ouvre les yeux et décide si l'on vote deux fois demain.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
-     "key": "00b745d70926e0",
-     "text": "La Fille Curieuse ferme les yeux.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -69503,13 +69510,6 @@
       "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
-     ]
-    },
-    {
-     "key": "00eebf673a12aa",
-     "text": "L'ours grogne. Il y a un loup tout près de son montreur.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -69770,13 +69770,6 @@
      ]
     },
     {
-     "key": "017090d03d338e",
-     "text": "Les Sœurs ferment les yeux.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "01740ce8b15bc2",
      "text": "Ici, le chien est à côté du lit. Essaie encore !",
      "games": [
@@ -69945,6 +69938,13 @@
      ]
     },
     {
+     "key": "01aca00e912de7",
+     "text": "Le Violoniste ferme les yeux.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "01ad87abb3c45a",
      "text": "Tout s'est passé dans une grotte.",
      "games": [
@@ -69966,17 +69966,17 @@
      ]
     },
     {
-     "key": "01afe7cf9ead56",
-     "text": "Le Renard ouvre les yeux et flaire trois voisins.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "01b1315a7e4d4e",
      "text": "Le crocodile",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "01b3749b021c39",
+     "text": "La Pisteuse ferme les yeux.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -70344,13 +70344,6 @@
      ]
     },
     {
-     "key": "02676f5c78d820",
-     "text": "Le Loup Blanc ouvre les yeux et regarde sa meute.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "026845c9cd137e",
      "text": "la pieuvre",
      "games": [
@@ -70544,13 +70537,6 @@
      "text": "C'est une maison !",
      "games": [
       "dotToDot"
-     ]
-    },
-    {
-     "key": "02ae89a8e0ef2c",
-     "text": "Tout le village danse au son de la flûte. Le Joueur de Flûte gagne !",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -71178,6 +71164,13 @@
      ]
     },
     {
+     "key": "03ac28ad2416d8",
+     "text": "Le chien de la Bergère aboie. Il y a un loup dans la maison d'à côté.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "03b053a1580eae",
      "text": "Il est midi moins vingt.",
      "games": [
@@ -71701,6 +71694,13 @@
      ]
     },
     {
+     "key": "0468f6ee7cd0b3",
+     "text": "Le village choisit son Maire. Sa voix comptera double.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "046b463f976bcb",
      "text": "Emmène le biberon au bon endroit !",
      "games": [
@@ -71951,13 +71951,6 @@
      "text": "Le Brésil",
      "games": [
       "quizRocket"
-     ]
-    },
-    {
-     "key": "04a1ca41537dea",
-     "text": "C'est exactement ce qu'il voulait. L'Ange gagne !",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -72236,6 +72229,13 @@
      ]
     },
     {
+     "key": "04fd2c24ebd0d3",
+     "text": "Il ne reste personne sur l'autre rive. Le Rancunier gagne !",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "04fd7ccee8ad9d",
      "text": "Tu as gagné 69 points !",
      "games": [
@@ -72247,13 +72247,6 @@
      "text": "Le Soleil",
      "games": [
       "quizRocket"
-     ]
-    },
-    {
-     "key": "05053f5169131c",
-     "text": "Le Juge a parlé. Aujourd'hui, on vote encore une fois, sans débat.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -72278,6 +72271,13 @@
      ]
     },
     {
+     "key": "050b7ef96e981d",
+     "text": "Les Jumelles ouvrent les yeux et se saluent.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "050e4fc3c490c1",
      "text": "Trouve le chien !",
      "games": [
@@ -72296,6 +72296,13 @@
      "text": "Ça, c'est le cahier. Essaie encore !",
      "games": [
       "schoolThings"
+     ]
+    },
+    {
+     "key": "051371e8b8e0ac",
+     "text": "Les Jumelles ferment les yeux.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -72394,6 +72401,13 @@
      "text": "Bravo ! La grille est complète !",
      "games": [
       "sudoku"
+     ]
+    },
+    {
+     "key": "052c26ee90c3de",
+     "text": "L'Orphelin ouvre les yeux et choisit qui il admire.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -72658,13 +72672,6 @@
      ]
     },
     {
-     "key": "057d1c9304b366",
-     "text": "Cupidon ferme les yeux.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "057db98db542d1",
      "text": "quarante-six",
      "games": [
@@ -72912,6 +72919,13 @@
      ]
     },
     {
+     "key": "05bff4a3abe863",
+     "text": "Tout le village danse au son du violon. Le Violoniste gagne !",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "05c1cece48227d",
      "text": "Combien font trois fois cinq ?",
      "games": [
@@ -73029,6 +73043,13 @@
      "text": "le palmier",
      "games": [
       "nativity"
+     ]
+    },
+    {
+     "key": "05e72a314ef391",
+     "text": "Le Tricheur ferme les yeux.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -73183,6 +73204,13 @@
      "text": "Le cochon fait groin groin. Essaie encore !",
      "games": [
       "animalSounds"
+     ]
+    },
+    {
+     "key": "062f7d67f17bf4",
+     "text": "Le Veilleur de Nuit ouvre les yeux et décide s'il allume sa lanterne.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -73718,13 +73746,6 @@
       "hungryMonster",
       "lettersNumbers",
       "tapTheFly"
-     ]
-    },
-    {
-     "key": "06f1c54fa2f8c0",
-     "text": "Le Corbeau ouvre les yeux et choisit qui accuser.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -74616,6 +74637,13 @@
      ]
     },
     {
+     "key": "082fb8f5d4a1ca",
+     "text": "Avis du Crieur Public ! Aujourd'hui, on vote encore une fois, sans débat.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "0832bc3372126a",
      "text": "points !",
      "games": [
@@ -74904,6 +74932,13 @@
      ]
     },
     {
+     "key": "088a830368e22b",
+     "text": "Le Gardien ferme les yeux.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "088abf05f2a854",
      "text": "Tu as gagné 91 points !",
      "games": [
@@ -75110,6 +75145,13 @@
      "text": "le champignon",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "08ddedd50ea9ff",
+     "text": "Le Violoniste ouvre les yeux et joue du violon.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -76637,13 +76679,6 @@
      ]
     },
     {
-     "key": "0b1fe6f356d735",
-     "text": "Le Juge ferme les yeux.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "0b2255a705ea54",
      "text": "Oui ! La vache, ce n'est pas un fruit.",
      "games": [
@@ -76919,13 +76954,6 @@
      ]
     },
     {
-     "key": "0b66fff059044f",
-     "text": "Il ne reste personne de l'autre groupe. Le Sectaire gagne !",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "0b678f19827929",
      "text": "Oui ! La chaussette, ce n'est pas un jouet.",
      "games": [
@@ -77049,6 +77077,13 @@
      "text": "la voiture de police",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "0b83751733db4d",
+     "text": "Le Loup Glouton ouvre les yeux et cherche une deuxième bouchée.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -77332,6 +77367,13 @@
      ]
     },
     {
+     "key": "0bf0631675ecf6",
+     "text": "Le Veilleur de Nuit ferme les yeux.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "0bf9468a3545dd",
      "text": "Comment s'écrit soleil ?",
      "games": [
@@ -77357,6 +77399,13 @@
      "text": "Hexagone !",
      "games": [
       "shapeSorter"
+     ]
+    },
+    {
+     "key": "0c0474a5b37c93",
+     "text": "Le Loup Alpha ferme les yeux.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -77459,6 +77508,13 @@
      ]
     },
     {
+     "key": "0c29afe6e973fa",
+     "text": "La Marieuse ouvre les yeux et unit deux personnes.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "0c2a6f70aa20f5",
      "text": "Il est deux heures cinq.",
      "games": [
@@ -77491,13 +77547,6 @@
      "text": "La réponse était : 25",
      "games": [
       "quizRocket"
-     ]
-    },
-    {
-     "key": "0c33737bdb88cf",
-     "text": "Le Renard ferme les yeux.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -77540,13 +77589,6 @@
      "text": "Combien font six fois un ?",
      "games": [
       "timesTables"
-     ]
-    },
-    {
-     "key": "0c48b421d6f126",
-     "text": "Le Corbeau ferme les yeux.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -77714,13 +77756,6 @@
      "text": "Combien font cinq fois dix ?",
      "games": [
       "timesTables"
-     ]
-    },
-    {
-     "key": "0c7d4dba7047c3",
-     "text": "Le Joueur de Flûte ferme les yeux.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -78345,6 +78380,13 @@
      ]
     },
     {
+     "key": "0d482a02a807af",
+     "text": "Le Loup Solitaire ouvre les yeux et observe la meute du coin de l'œil.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "0d48d9182fa0a1",
      "text": "Quelle lettre vient après ache ?",
      "games": [
@@ -78499,6 +78541,13 @@
      "text": "le chapeau haut-de-forme",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "0d7efb7be70d9a",
+     "text": "Le Gardien ouvre les yeux et choisit où monter la garde.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -79416,6 +79465,13 @@
      ]
     },
     {
+     "key": "0ecb70ff211712",
+     "text": "L'Apothicaire ferme les yeux.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "0ecd745a7685a3",
      "text": "quatre-vingt-deux",
      "games": [
@@ -79823,13 +79879,6 @@
      ]
     },
     {
-     "key": "0f5eb67480bc11",
-     "text": "Les Frères ouvrent les yeux et se reconnaissent.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "0f5fd70092a2df",
      "text": "Avec une fourchette",
      "games": [
@@ -80172,13 +80221,6 @@
      ]
     },
     {
-     "key": "0fd08164d4f447",
-     "text": "Les Sœurs ouvrent les yeux et se reconnaissent.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "0fd1c2291e3313",
      "text": "Le fer",
      "games": [
@@ -80346,13 +80388,6 @@
      "text": "En papillon",
      "games": [
       "quizRocket"
-     ]
-    },
-    {
-     "key": "1021c93dd457d2",
-     "text": "Le Voleur ouvre les yeux et regarde les cartes du centre.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -80769,13 +80804,6 @@
      ]
     },
     {
-     "key": "10cd4561ffc706",
-     "text": "Le Loup Blanc ferme les yeux.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "10d1226b7b3b0c",
      "text": "soixante-trois",
      "games": [
@@ -80909,13 +80937,6 @@
      ]
     },
     {
-     "key": "10fddbd1145c11",
-     "text": "Le Chien-Loup ferme les yeux.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "11000662e1f4e5",
      "text": "Croix ! Bravo !",
      "games": [
@@ -80984,13 +81005,6 @@
      "text": "Trouve la fourmi !",
      "games": [
       "seekFind"
-     ]
-    },
-    {
-     "key": "111282af3210b9",
-     "text": "Les Frères ferment les yeux.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -81618,6 +81632,13 @@
      ]
     },
     {
+     "key": "11d133ae968582",
+     "text": "La Commère ferme les yeux.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "11d144564efee3",
      "text": "Citron !",
      "games": [
@@ -81667,6 +81688,13 @@
      ]
     },
     {
+     "key": "11f8df283835c7",
+     "text": "L'Orphelin ferme les yeux.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "11f98a3361b167",
      "text": "Tu as fini tous les niveaux !",
      "games": [
@@ -81702,17 +81730,17 @@
      ]
     },
     {
-     "key": "12009bc964a272",
-     "text": "Le Protecteur ferme les yeux.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "120638351aae44",
      "text": "et une orange.",
      "games": [
       "sameDifferent"
+     ]
+    },
+    {
+     "key": "120a93f7753cf4",
+     "text": "Le Crieur Public ouvre les yeux et décide s'il fera une annonce demain.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -81958,13 +81986,6 @@
      "text": "Trouve le ballon près de l'arbre.",
      "games": [
       "positions"
-     ]
-    },
-    {
-     "key": "125281bf92411b",
-     "text": "Le Voleur ferme les yeux.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -82325,13 +82346,6 @@
      ]
     },
     {
-     "key": "12d1ec5327a3ee",
-     "text": "Cupidon ouvre les yeux et choisit deux personnes.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "12d273dd4a58e2",
      "text": "Oui ! La robe, ce n'est pas un véhicule.",
      "games": [
@@ -82463,6 +82477,13 @@
      ]
     },
     {
+     "key": "12f13620227dfa",
+     "text": "Le Loup Solitaire ferme les yeux.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "12fa869712c3cf",
      "text": "le patin à glace",
      "games": [
@@ -82509,6 +82530,13 @@
      "text": "Bravo ! Les lunettes aident les yeux à voir.",
      "games": [
       "connectPaths"
+     ]
+    },
+    {
+     "key": "130b7d585d63a6",
+     "text": "La Commère ouvre les yeux et choisit sur qui lancer une rumeur.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -83508,13 +83536,6 @@
      ]
     },
     {
-     "key": "145d03b42c8352",
-     "text": "Le Comédien ferme les yeux.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "14622590a89271",
      "text": "Oui ! C'est les ciseaux. On découpe le papier avec.",
      "games": [
@@ -83639,13 +83660,6 @@
      "text": "Neuf fois dix, quatre-vingt-dix.",
      "games": [
       "timesTables"
-     ]
-    },
-    {
-     "key": "148e502801b38e",
-     "text": "L'Enfant Sauvage ouvre les yeux et choisit son modèle.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -83897,6 +83911,13 @@
      ]
     },
     {
+     "key": "14ebd16d00c706",
+     "text": "La Pisteuse ouvre les yeux et cherche des empreintes devant trois maisons.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "14f41f9bf91946",
      "text": "Emmène le ballon au bon endroit !",
      "games": [
@@ -84014,13 +84035,6 @@
      "text": "soixante-huit",
      "games": [
       "tapTheFly"
-     ]
-    },
-    {
-     "key": "15303daab9b556",
-     "text": "La Sorcière ferme les yeux.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -85519,13 +85533,6 @@
      ]
     },
     {
-     "key": "171d81097f7d44",
-     "text": "Le village choisit son Capitaine. Sa voix comptera double.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "171dd892d9929d",
      "text": "Il est dix heures moins cinq.",
      "games": [
@@ -86060,13 +86067,6 @@
      "text": "Combien font dix fois trois ?",
      "games": [
       "timesTables"
-     ]
-    },
-    {
-     "key": "17dfd650a6e889",
-     "text": "La Fille Curieuse ouvre les yeux et décide si elle espionne.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -86795,13 +86795,6 @@
      ]
     },
     {
-     "key": "18ccec91701607",
-     "text": "Une seule ombre sous la lune. Le Loup Blanc gagne !",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "18d320c7d64b37",
      "text": "En ver de terre",
      "games": [
@@ -87167,13 +87160,6 @@
      ]
     },
     {
-     "key": "19533b5185b591",
-     "text": "Le Joueur de Flûte ouvre les yeux et joue sa mélodie.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "195567ae37107f",
      "text": "Trouve la souris !",
      "games": [
@@ -87506,6 +87492,13 @@
      ]
     },
     {
+     "key": "19b062674e3fb9",
+     "text": "Le Marionnettiste ouvre les yeux et choisit une marionnette.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "19b0d999640c4d",
      "text": "Combien font quatre fois deux ?",
      "games": [
@@ -87653,6 +87646,13 @@
      ]
     },
     {
+     "key": "19e02bd022c98c",
+     "text": "C'est exactement ce qu'il voulait. Le Martyr gagne !",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "19e34dd1582994",
      "text": "Trouve quelque chose de rose !",
      "games": [
@@ -87727,13 +87727,6 @@
      "text": "Tu as gagné 42 points !",
      "games": [
       "tapTheFly"
-     ]
-    },
-    {
-     "key": "1a00d6656fd924",
-     "text": "L'Enfant Sauvage ferme les yeux.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -87871,13 +87864,6 @@
      ]
     },
     {
-     "key": "1a3573ba3b6f54",
-     "text": "Le Loup Affamé ferme les yeux.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "1a3a419d912209",
      "text": "Oui ! Vingt-quatre !",
      "games": [
@@ -87917,6 +87903,13 @@
      "text": "Une forme est cachée dans les points de couleur. Tu arrives à la trouver ?",
      "games": [
       "senseCheck"
+     ]
+    },
+    {
+     "key": "1a4c904a6fbed3",
+     "text": "Le Demi-Loup ouvre les yeux et choisit son camp.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -87981,13 +87974,6 @@
      "text": "La guitare",
      "games": [
       "quizRocket"
-     ]
-    },
-    {
-     "key": "1a5e6c5a52677b",
-     "text": "La Sorcière ouvre les yeux et regarde ses potions.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -88172,6 +88158,13 @@
      "text": "cochon",
      "games": [
       "whatIsIt"
+     ]
+    },
+    {
+     "key": "1a9b8b4547844c",
+     "text": "Le Crieur Public ferme les yeux.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -88379,6 +88372,13 @@
      "text": "Oui ! Quarante-sept !",
      "games": [
       "lettersNumbers"
+     ]
+    },
+    {
+     "key": "1af63cd923436f",
+     "text": "Le Loup Alpha ouvre les yeux et décide si la victime rejoint la meute.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -88660,13 +88660,6 @@
      "text": "Il est onze heures moins vingt.",
      "games": [
       "clock"
-     ]
-    },
-    {
-     "key": "1b6f668891c12e",
-     "text": "Le Comédien ouvre les yeux et choisit son rôle de la nuit.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {
@@ -89418,13 +89411,6 @@
      ]
     },
     {
-     "key": "1c678c3cb0033b",
-     "text": "Le Loup Père ouvre les yeux et décide s'il infecte la victime.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "1c6af54b0df730",
      "text": "Oui ! Le ballon est sur la chaise.",
      "games": [
@@ -89488,13 +89474,6 @@
      ]
     },
     {
-     "key": "1c8b878a2bc2d7",
-     "text": "Le Loup Père ferme les yeux.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "1c9245e3adfd11",
      "text": "Tu as gagné 79 points !",
      "games": [
@@ -89527,6 +89506,13 @@
      "text": "L’oxygène",
      "games": [
       "quizRocket"
+     ]
+    },
+    {
+     "key": "1c986f96fb6b47",
+     "text": "La Marieuse ferme les yeux.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -89623,6 +89609,13 @@
      "text": "Cherche les choses qui sont bleues !",
      "games": [
       "seekFind"
+     ]
+    },
+    {
+     "key": "1cbca56cd026dd",
+     "text": "L'Apothicaire ouvre les yeux et regarde ses flacons.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -89878,13 +89871,6 @@
      ]
     },
     {
-     "key": "1d0124d90fff97",
-     "text": "Le Loup Affamé ouvre les yeux et cherche une autre victime.",
-     "games": [
-      "wolfVillage"
-     ]
-    },
-    {
      "key": "1d035fbd74445c",
      "text": "Et si les légumes pouvaient parler ? Que te dirait une carotte ?",
      "games": [
@@ -90113,6 +90099,13 @@
      "text": "Tu as gagné 38 points !",
      "games": [
       "tapTheFly"
+     ]
+    },
+    {
+     "key": "1d6214eacdf536",
+     "text": "Les Triplés ouvrent les yeux et se saluent.",
+     "games": [
+      "wolfVillage"
      ]
     },
     {
@@ -91089,6 +91082,13 @@
      ]
     },
     {
+     "key": "1ed2612772603e",
+     "text": "Le Loup Glouton ferme les yeux.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "1ed36152a5f861",
      "text": "Et que s'est-il passé ensuite ?",
      "games": [
@@ -91455,6 +91455,13 @@
      ]
     },
     {
+     "key": "1f48fdb04a1cdc",
+     "text": "Les Triplés ferment les yeux.",
+     "games": [
+      "wolfVillage"
+     ]
+    },
+    {
      "key": "1f49a42da5013f",
      "text": "Oups, pas la pluie ! Essaie un autre chemin.",
      "games": [
@@ -91684,13 +91691,6 @@
      "text": "Raconte une histoire et fais tous les bruits avec ta bouche.",
      "games": [
       "storyMaker"
-     ]
-    },
-    {
-     "key": "1faafea20e192b",
-     "text": "Le Chien-Loup ouvre les yeux et décide ce qu'il veut être.",
-     "games": [
-      "wolfVillage"
      ]
     },
     {

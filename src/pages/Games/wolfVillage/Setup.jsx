@@ -106,7 +106,7 @@ const Setup = ({ setup, setSetup, onStart }) => {
           {counts.map(([r, k]) => <li key={r} className={`wv-${ROLES[r].side}`}><span aria-hidden="true">{ROLES[r].emoji}</span> {t(`roles.${r}.name`)}{k > 1 ? ` ×${k}` : ''}</li>)}
         </ul>
         <p className={problem ? 'wv-problem' : 'wv-dim'} role="status">{t('count', { have: list.length, need: n })}{problem ? `. ${t(`problem.${problem}`)}` : ''}</p>
-        {list.includes('thief') && <p className="wv-dim">{t('thiefNote')}</p>}
+        {list.includes('gambler') && <p className="wv-dim">{t('gamblerNote')}</p>}
       </div>
 
       <div className="wv-actions">

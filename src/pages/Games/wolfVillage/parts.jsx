@@ -51,8 +51,8 @@ const hintFor = (s, me, i) => {
   if (!mine.alive) return ROLES[p.role].emoji;
   if (s.notes?.[i]) return ROLES[s.notes[i]].emoji;
   if (isWolf(mine) && isWolf(p)) return '🐺';
-  if (p.role === 'trustedVillager') return ROLES.trustedVillager.emoji;
-  if (['sisters', 'brothers'].includes(mine.role) && p.role === mine.role) return ROLES[p.role].emoji;
+  if (p.role === 'trusted') return ROLES.trusted.emoji;
+  if (['twins', 'triplets'].includes(mine.role) && p.role === mine.role) return ROLES[p.role].emoji;
   return null;
 };
 
@@ -76,8 +76,8 @@ export const Ring = ({ s, me = -1, can = [], marks = [], counts, onPick, childre
         const hint = hintFor(s, me, i);
         const loved = me >= 0 && s.players[me].lover === i;
         const badges = [
-          s.sheriff === i && ['⭐', t('badge.sheriff')],
-          s.ravenOn === i && p.alive && !secret && ['📜', t('badge.raven')],
+          s.mayor === i && ['⭐', t('badge.mayor')],
+          s.gossipOn === i && p.alive && !secret && ['💬', t('badge.gossip')],
           noVote && ['🚫', t('badge.noVote')],
           p.group === 1 && ['☀️', t('badge.sun')],
           p.group === 2 && ['🌙', t('badge.moon')],
@@ -126,11 +126,11 @@ export const SecretCard = ({ s, seat }) => {
   const name = (i) => s.players[i].name;
   const pack = s.mode === 'solo' && isWolf(s.players[seat]) ? alive(s).filter((i) => i !== seat && isWolf(s.players[i])) : [];
   const lines = [
-    x.infected && ['🦠', t('secret.infected')],
+    x.infected && ['🌑', t('secret.infected')],
     x.turned && ['🐺', t('secret.turned')],
     x.lover !== null && ['❤️', t('secret.lover', { name: name(x.lover) })],
-    x.model !== null && !x.turned && ['🌿', t('secret.model', { name: name(x.model) })],
-    x.charmed && ['🪈', x.charmed.length ? t('secret.charmed', { names: list(x.charmed.map(name)) }) : t('secret.charmedAlone')],
+    x.model !== null && !x.turned && ['🎒', t('secret.model', { name: name(x.model) })],
+    x.charmed && ['🎻', x.charmed.length ? t('secret.charmed', { names: list(x.charmed.map(name)) }) : t('secret.charmedAlone')],
     pack.length > 0 && ['🐺', t('secret.pack', { names: list(pack.map(name)) })],
   ].filter(Boolean);
   return (
@@ -169,7 +169,7 @@ export const PassAround = ({ s, title, onDone }) => {
   const all = alive(s);
   const see = (i) => setSeen((l) => (l.includes(i) ? l : [...l, i]));
   const name = open === null ? '' : s.players[open].name;
-  const trusted = s.players.filter((p) => p.role === 'trustedVillager').map((p) => p.name);
+  const trusted = s.players.filter((p) => p.role === 'trusted').map((p) => p.name);
   const deal = s.step.id === 'deal';
   return (
     <>
@@ -182,8 +182,8 @@ export const PassAround = ({ s, title, onDone }) => {
           <>
             <p className="wv-ask">{title}</p>
             {deal && trusted.map((n) => <p key={n} className="wv-note">🕊️ {t('deal.trusted', { name: n })}</p>)}
-            {deal && s.players[0].group > 0 && <p className="wv-note">👁️ {t('deal.groups')}</p>}
-            {deal && s.stage.length > 0 && <p className="wv-note">🎬 {t('deal.stage')} {s.stage.map((r) => `${ROLES[r].emoji} ${t(`roles.${r}.name`)}`).join(' · ')}</p>}
+            {deal && s.players[0].group > 0 && <p className="wv-note">🏞️ {t('deal.groups')}</p>}
+            {deal && s.stage.length > 0 && <p className="wv-note">🪆 {t('deal.stage')} {s.stage.map((r) => `${ROLES[r].emoji} ${t(`roles.${r}.name`)}`).join(' · ')}</p>}
             <button type="button" className="wv-go" disabled={seen.length < all.length} onClick={onDone}>{t('deal.all')}</button>
           </>
         ) : (

@@ -323,4 +323,4 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 - 2026-12-20: botón de borrar usuarios en el panel (`admin_delete_user()`).
 - 2026-12-25: pantallas «nivel superado» en móviles bajos: los trofeos y dibujos grandes de los juegos se encogen con la altura de la pantalla (`Modal.css`), para ver el botón de continuar sin scroll.
 - 2026-12-25: revisión responsive en móvil (320-390 px y horizontal): Laberintos (menú de niveles), abecedario y Contacto ya no se salen de la pantalla.
-- 2026-12-25: juego nuevo «La aldea de los lobos» (`wolfVillage`, Mayores, Arcade) y `verify:wolf-village` en CI; frases del narrador en el inventario, audios pendientes de grabar (mientras, voz del navegador).
+- 2026-12-25: juego nuevo «La aldea de los lobos» (`wolfVillage`, Mayores, Arcade) y `verify:wolf-village` en CI; frases del narrador en el inventario, audios pendientes de grabar (mientras, voz del navegador). Nombres, símbolos y textos de los personajes propios, sin parecidos con juegos comerciales.

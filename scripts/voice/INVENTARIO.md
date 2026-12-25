@@ -1203,61 +1203,61 @@ Cada idioma se graba con dos voces (femenina y masculina).
 
 <details><summary>wolfVillage (56)</summary>
 
+- ¡Bando del Pregonero! Hoy se vota otra vez, sin debate.
 - Amanece en la aldea. Esta noche ha caído alguien.
 - Amanece en la aldea. Esta noche ha caído más de una persona.
 - Amanece en la aldea. Esta noche no ha caído nadie.
 - Antes de hablar, mirad todos vuestra carta en secreto.
 - Cae la noche. Todo el mundo cierra los ojos.
-- Cupido abre los ojos y elige a dos personas.
-- Cupido cierra los ojos.
-- El Comediante abre los ojos y elige su papel de esta noche.
-- El Comediante cierra los ojos.
-- El Cuervo abre los ojos y elige a quién acusar.
-- El Cuervo cierra los ojos.
-- El Flautista abre los ojos y toca su melodía.
-- El Flautista cierra los ojos.
-- El Juez abre los ojos y decide si mañana se vota dos veces.
-- El Juez cierra los ojos.
-- El Juez ha hablado. Hoy se vota otra vez, sin debate.
-- El Ladrón abre los ojos y mira las cartas del centro.
-- El Ladrón cierra los ojos.
-- El Lobo Blanco abre los ojos y mira a su manada.
-- El Lobo Blanco cierra los ojos.
-- El Lobo Hambriento abre los ojos y busca otra víctima.
-- El Lobo Hambriento cierra los ojos.
-- El Lobo Padre abre los ojos y decide si contagia a la víctima.
-- El Lobo Padre cierra los ojos.
-- El Niño Salvaje abre los ojos y elige a su modelo.
-- El Niño Salvaje cierra los ojos.
-- El oso gruñe. Hay un lobo muy cerca de su domador.
-- El Perro Lobo abre los ojos y decide qué quiere ser.
-- El Perro Lobo cierra los ojos.
-- El Protector abre los ojos y elige a quién defender.
-- El Protector cierra los ojos.
-- El Zorro abre los ojos y olfatea a tres vecinos.
-- El Zorro cierra los ojos.
-- Era justo lo que quería. ¡Gana el Ángel!
+- El Guardián abre los ojos y elige dónde hacer guardia.
+- El Guardián cierra los ojos.
+- El Huérfano abre los ojos y elige a quién admira.
+- El Huérfano cierra los ojos.
+- El Lobo Alfa abre los ojos y decide si suma a la víctima a la manada.
+- El Lobo Alfa cierra los ojos.
+- El Lobo Glotón abre los ojos y busca un segundo bocado.
+- El Lobo Glotón cierra los ojos.
+- El Lobo Solitario abre los ojos y mira de reojo a la manada.
+- El Lobo Solitario cierra los ojos.
+- El Medio Lobo abre los ojos y decide de qué lado está.
+- El Medio Lobo cierra los ojos.
+- El perro de la Pastora ladra. Hay un lobo en la casa de al lado.
+- El Pregonero abre los ojos y decide si mañana hay bando.
+- El Pregonero cierra los ojos.
+- El Sereno abre los ojos y decide si enciende el farol.
+- El Sereno cierra los ojos.
+- El Tahúr abre los ojos y mira las cartas que sobran.
+- El Tahúr cierra los ojos.
+- El Titiritero abre los ojos y elige una marioneta.
+- El Titiritero cierra los ojos.
+- El Violinista abre los ojos y toca su violín.
+- El Violinista cierra los ojos.
+- Era justo lo que quería. ¡Gana el Mártir!
 - Es hora de hablar. ¿Quién esconde los colmillos?
 - Es hora de votar. Contad hasta tres y señalad a la vez.
-- La aldea elige a su Alguacil. Su voto valdrá doble.
+- La aldea elige a su Alcalde. Su voto valdrá doble.
 - La aldea ha echado al último lobo. ¡Gana la aldea!
 - La aldea ha quedado vacía. No gana nadie.
-- La Bruja abre los ojos y mira sus pociones.
-- La Bruja cierra los ojos.
+- La Boticaria abre los ojos y mira sus frascos.
+- La Boticaria cierra los ojos.
+- La Casamentera abre los ojos y empareja a dos personas.
+- La Casamentera cierra los ojos.
+- La Cotilla abre los ojos y elige sobre quién soltar un rumor.
+- La Cotilla cierra los ojos.
 - La manada abre los ojos y elige a su víctima.
 - La manada cierra los ojos.
-- La Niña Curiosa abre los ojos y decide si espía.
-- La Niña Curiosa cierra los ojos.
+- La Rastreadora abre los ojos y busca huellas en tres casas.
+- La Rastreadora cierra los ojos.
 - La Vidente abre los ojos y elige a quién quiere conocer.
 - La Vidente cierra los ojos.
-- Las Hermanas abren los ojos y se reconocen.
-- Las Hermanas cierran los ojos.
-- Los Hermanos abren los ojos y se reconocen.
-- Los Hermanos cierran los ojos.
-- No queda nadie del otro grupo. ¡Gana el Sectario!
+- Las Gemelas abren los ojos y se saludan.
+- Las Gemelas cierran los ojos.
+- Los Trillizos abren los ojos y se saludan.
+- Los Trillizos cierran los ojos.
+- No queda nadie en la otra orilla. ¡Gana el Rencoroso!
 - Solo queda el amor. ¡Ganan los enamorados!
-- Toda la aldea baila al son de la flauta. ¡Gana el Flautista!
-- Una sola sombra bajo la luna. ¡Gana el Lobo Blanco!
+- Toda la aldea baila al son del violín. ¡Gana el Violinista!
+- Una sola sombra bajo la luna. ¡Gana el Lobo Solitario!
 - Ya solo se oyen aullidos. ¡Gana la manada!
 
 </details>
@@ -4932,60 +4932,60 @@ Cada idioma se graba con dos voces (femenina y masculina).
 
 <details><summary>wolfVillage (56)</summary>
 
-- A single shadow under the moon. The White Wolf wins!
+- A single shadow under the moon. The Lone Wolf wins!
 - Before you talk, everyone look at your card in secret.
-- Cupid closes their eyes.
-- Cupid opens their eyes and chooses two people.
+- Hear ye! The Town Crier calls another vote today, with no debate.
 - Night falls. Everybody, close your eyes.
-- Nobody is left from the other group. The Sectarian wins!
+- Nobody is left on the other bank. The Grudge-Holder wins!
 - Only howls can be heard now. The pack wins!
 - Only love remains. The lovers win!
-- That was the plan all along. The Angel wins!
-- The Actor closes their eyes.
-- The Actor opens their eyes and picks tonight's part.
-- The bear growls. There is a wolf very close to its tamer.
-- The Brothers close their eyes.
-- The Brothers open their eyes and recognise each other.
-- The Curious Girl closes her eyes.
-- The Curious Girl opens her eyes and decides whether to spy.
-- The Father Wolf closes their eyes.
-- The Father Wolf opens their eyes and decides whether to infect the victim.
-- The Fox closes their eyes.
-- The Fox opens their eyes and sniffs three neighbours.
-- The Hungry Wolf closes their eyes.
-- The Hungry Wolf opens their eyes and looks for another victim.
-- The Judge closes their eyes.
-- The Judge has spoken. Today there is another vote, with no debate.
-- The Judge opens their eyes and decides whether tomorrow has two votes.
+- That was the plan all along. The Martyr wins!
+- The Alpha Wolf closes their eyes.
+- The Alpha Wolf opens their eyes and decides whether the victim joins the pack.
+- The Apothecary closes their eyes.
+- The Apothecary opens their eyes and checks the bottles.
+- The Card Sharp closes their eyes.
+- The Card Sharp opens their eyes and looks at the spare cards.
+- The Fiddler closes their eyes.
+- The Fiddler opens their eyes and plays the fiddle.
+- The Gossip closes their eyes.
+- The Gossip opens their eyes and chooses who to spread a rumour about.
+- The Greedy Wolf closes their eyes.
+- The Greedy Wolf opens their eyes and looks for a second bite.
+- The Guardian closes their eyes.
+- The Guardian opens their eyes and chooses where to stand guard.
+- The Half-Wolf closes their eyes.
+- The Half-Wolf opens their eyes and picks a side.
+- The Lone Wolf closes their eyes.
+- The Lone Wolf opens their eyes and glances at the pack.
+- The Matchmaker closes their eyes.
+- The Matchmaker opens their eyes and pairs up two people.
+- The Night Watchman closes their eyes.
+- The Night Watchman opens their eyes and decides whether to light the lantern.
+- The Orphan closes their eyes.
+- The Orphan opens their eyes and chooses who to admire.
 - The pack close their eyes.
 - The pack open their eyes and choose their victim.
-- The Piper closes their eyes.
-- The Piper opens their eyes and plays a tune.
-- The Protector closes their eyes.
-- The Protector opens their eyes and chooses who to defend.
-- The Raven closes their eyes.
-- The Raven opens their eyes and chooses who to accuse.
+- The Puppeteer closes their eyes.
+- The Puppeteer opens their eyes and picks a puppet.
 - The Seer closes their eyes.
 - The Seer opens their eyes and chooses who to look at.
-- The Sisters close their eyes.
-- The Sisters open their eyes and recognise each other.
+- The Shepherd's dog barks. There is a wolf next door.
 - The sun rises over the village. More than one person fell last night.
 - The sun rises over the village. Nobody fell last night.
 - The sun rises over the village. Someone fell last night.
-- The Thief closes their eyes.
-- The Thief opens their eyes and looks at the cards in the middle.
-- The village chooses its Sheriff. The Sheriff's vote counts double.
+- The Town Crier closes their eyes.
+- The Town Crier opens their eyes and decides whether to make an announcement tomorrow.
+- The Tracker closes their eyes.
+- The Tracker opens their eyes and looks for footprints at three houses.
+- The Triplets close their eyes.
+- The Triplets open their eyes and greet each other.
+- The Twins close their eyes.
+- The Twins open their eyes and greet each other.
+- The village chooses its Mayor. The Mayor's vote counts double.
 - The village has driven out the last wolf. The village wins!
 - The village is empty. Nobody wins.
-- The White Wolf closes their eyes.
-- The White Wolf opens their eyes and looks at the pack.
-- The whole village dances to the pipe. The Piper wins!
-- The Wild Child closes their eyes.
-- The Wild Child opens their eyes and chooses a role model.
-- The Witch closes her eyes.
-- The Witch opens her eyes and looks at her potions.
-- The Wolfdog closes their eyes.
-- The Wolfdog opens their eyes and decides what to be.
+- The whole village dances to the fiddle. The Fiddler wins!
 - Time to talk. Who is hiding their fangs?
 - Time to vote. Count to three and point at the same time.
 
@@ -8681,15 +8681,17 @@ Cada idioma se graba con dos voces (femenina y masculina).
 
 - A alcateia abre os olhos e escolhe a sua vítima.
 - A alcateia fecha os olhos.
-- A aldeia escolhe o seu Xerife. O voto dele vale a dobrar.
+- A aldeia escolhe o seu Regedor. O voto dele vale a dobrar.
 - A aldeia expulsou o último lobo. Ganha a aldeia!
 - A aldeia ficou vazia. Não ganha ninguém.
-- A Bruxa abre os olhos e vê as suas poções.
-- A Bruxa fecha os olhos.
-- A Menina Curiosa abre os olhos e decide se espia.
-- A Menina Curiosa fecha os olhos.
-- A Raposa abre os olhos e fareja três vizinhos.
-- A Raposa fecha os olhos.
+- A Batedora abre os olhos e procura pegadas em três casas.
+- A Batedora fecha os olhos.
+- A Boticária abre os olhos e vê os seus frascos.
+- A Boticária fecha os olhos.
+- A Casamenteira abre os olhos e junta duas pessoas.
+- A Casamenteira fecha os olhos.
+- A Coscuvilheira abre os olhos e escolhe sobre quem espalhar um boato.
+- A Coscuvilheira fecha os olhos.
 - A Vidente abre os olhos e escolhe quem quer conhecer.
 - A Vidente fecha os olhos.
 - Agora só se ouvem uivos. Ganha a alcateia!
@@ -8697,44 +8699,42 @@ Cada idioma se graba con dos voces (femenina y masculina).
 - Amanhece na aldeia. Esta noite caiu mais do que uma pessoa.
 - Amanhece na aldeia. Esta noite não caiu ninguém.
 - Antes de falar, vejam todos a vossa carta em segredo.
-- As Irmãs abrem os olhos e reconhecem-se.
-- As Irmãs fecham os olhos.
+- Anúncio do Pregoeiro! Hoje vota-se outra vez, sem debate.
+- As Gémeas abrem os olhos e cumprimentam-se.
+- As Gémeas fecham os olhos.
 - Cai a noite. Toda a gente fecha os olhos.
 - É hora de falar. Quem esconde os dentes?
 - É hora de votar. Contem até três e apontem ao mesmo tempo.
-- Era mesmo o que queria. Ganha o Anjo!
-- Não resta ninguém do outro grupo. Ganha o Sectário!
-- O Cão-Lobo abre os olhos e decide o que quer ser.
-- O Cão-Lobo fecha os olhos.
-- O Comediante abre os olhos e escolhe o papel desta noite.
-- O Comediante fecha os olhos.
-- O Corvo abre os olhos e escolhe quem acusar.
-- O Corvo fecha os olhos.
-- O Cupido abre os olhos e escolhe duas pessoas.
-- O Cupido fecha os olhos.
-- O Flautista abre os olhos e toca a sua melodia.
-- O Flautista fecha os olhos.
-- O Juiz abre os olhos e decide se amanhã se vota duas vezes.
-- O Juiz falou. Hoje vota-se outra vez, sem debate.
-- O Juiz fecha os olhos.
-- O Ladrão abre os olhos e vê as cartas do centro.
-- O Ladrão fecha os olhos.
-- O Lobo Branco abre os olhos e olha para a alcateia.
-- O Lobo Branco fecha os olhos.
-- O Lobo Esfomeado abre os olhos e procura outra vítima.
-- O Lobo Esfomeado fecha os olhos.
-- O Lobo Pai abre os olhos e decide se contagia a vítima.
-- O Lobo Pai fecha os olhos.
-- O Menino Selvagem abre os olhos e escolhe o seu modelo.
-- O Menino Selvagem fecha os olhos.
-- O Protetor abre os olhos e escolhe quem defender.
-- O Protetor fecha os olhos.
-- O urso rosna. Há um lobo muito perto do seu domador.
-- Os Irmãos abrem os olhos e reconhecem-se.
-- Os Irmãos fecham os olhos.
+- Era mesmo o que queria. Ganha o Mártir!
+- Não resta ninguém na outra margem. Ganha o Rancoroso!
+- O Batoteiro abre os olhos e vê as cartas que sobram.
+- O Batoteiro fecha os olhos.
+- O cão da Pastora ladra. Há um lobo na casa ao lado.
+- O Guarda-Noturno abre os olhos e decide se acende a lanterna.
+- O Guarda-Noturno fecha os olhos.
+- O Guardião abre os olhos e escolhe onde ficar de guarda.
+- O Guardião fecha os olhos.
+- O Lobo Alfa abre os olhos e decide se junta a vítima à alcateia.
+- O Lobo Alfa fecha os olhos.
+- O Lobo Guloso abre os olhos e procura uma segunda dentada.
+- O Lobo Guloso fecha os olhos.
+- O Lobo Solitário abre os olhos e olha de lado para a alcateia.
+- O Lobo Solitário fecha os olhos.
+- O Marionetista abre os olhos e escolhe uma marioneta.
+- O Marionetista fecha os olhos.
+- O Meio-Lobo abre os olhos e decide de que lado está.
+- O Meio-Lobo fecha os olhos.
+- O Órfão abre os olhos e escolhe quem admira.
+- O Órfão fecha os olhos.
+- O Pregoeiro abre os olhos e decide se amanhã há anúncio.
+- O Pregoeiro fecha os olhos.
+- O Violinista abre os olhos e toca o seu violino.
+- O Violinista fecha os olhos.
+- Os Trigémeos abrem os olhos e cumprimentam-se.
+- Os Trigémeos fecham os olhos.
 - Só resta o amor. Ganham os apaixonados!
-- Toda a aldeia dança ao som da flauta. Ganha o Flautista!
-- Uma única sombra sob a lua. Ganha o Lobo Branco!
+- Toda a aldeia dança ao som do violino. Ganha o Violinista!
+- Uma única sombra sob a lua. Ganha o Lobo Solitário!
 
 </details>
 
@@ -12413,61 +12413,61 @@ Cada idioma se graba con dos voces (femenina y masculina).
 <details><summary>wolfVillage (56)</summary>
 
 - Avant de parler, regardez tous votre carte en secret.
-- C'est exactement ce qu'il voulait. L'Ange gagne !
+- Avis du Crieur Public ! Aujourd'hui, on vote encore une fois, sans débat.
+- C'est exactement ce qu'il voulait. Le Martyr gagne !
 - C'est l'heure de parler. Qui cache ses crocs ?
 - C'est l'heure de voter. Comptez jusqu'à trois et pointez du doigt en même temps.
-- Cupidon ferme les yeux.
-- Cupidon ouvre les yeux et choisit deux personnes.
-- Il ne reste personne de l'autre groupe. Le Sectaire gagne !
+- Il ne reste personne sur l'autre rive. Le Rancunier gagne !
 - Il ne reste que l'amour. Les amoureux gagnent !
-- L'Enfant Sauvage ferme les yeux.
-- L'Enfant Sauvage ouvre les yeux et choisit son modèle.
-- L'ours grogne. Il y a un loup tout près de son montreur.
-- La Fille Curieuse ferme les yeux.
-- La Fille Curieuse ouvre les yeux et décide si elle espionne.
+- L'Apothicaire ferme les yeux.
+- L'Apothicaire ouvre les yeux et regarde ses flacons.
+- L'Orphelin ferme les yeux.
+- L'Orphelin ouvre les yeux et choisit qui il admire.
+- La Commère ferme les yeux.
+- La Commère ouvre les yeux et choisit sur qui lancer une rumeur.
+- La Marieuse ferme les yeux.
+- La Marieuse ouvre les yeux et unit deux personnes.
 - La meute ferme les yeux.
 - La meute ouvre les yeux et choisit sa victime.
 - La nuit tombe. Tout le monde ferme les yeux.
-- La Sorcière ferme les yeux.
-- La Sorcière ouvre les yeux et regarde ses potions.
+- La Pisteuse ferme les yeux.
+- La Pisteuse ouvre les yeux et cherche des empreintes devant trois maisons.
 - La Voyante ferme les yeux.
 - La Voyante ouvre les yeux et choisit qui elle veut connaître.
-- Le Chien-Loup ferme les yeux.
-- Le Chien-Loup ouvre les yeux et décide ce qu'il veut être.
-- Le Comédien ferme les yeux.
-- Le Comédien ouvre les yeux et choisit son rôle de la nuit.
-- Le Corbeau ferme les yeux.
-- Le Corbeau ouvre les yeux et choisit qui accuser.
-- Le Joueur de Flûte ferme les yeux.
-- Le Joueur de Flûte ouvre les yeux et joue sa mélodie.
+- Le chien de la Bergère aboie. Il y a un loup dans la maison d'à côté.
+- Le Crieur Public ferme les yeux.
+- Le Crieur Public ouvre les yeux et décide s'il fera une annonce demain.
+- Le Demi-Loup ferme les yeux.
+- Le Demi-Loup ouvre les yeux et choisit son camp.
+- Le Gardien ferme les yeux.
+- Le Gardien ouvre les yeux et choisit où monter la garde.
 - Le jour se lève sur le village. Cette nuit, personne n'est tombé.
 - Le jour se lève sur le village. Cette nuit, plusieurs personnes sont tombées.
 - Le jour se lève sur le village. Cette nuit, quelqu'un est tombé.
-- Le Juge a parlé. Aujourd'hui, on vote encore une fois, sans débat.
-- Le Juge ferme les yeux.
-- Le Juge ouvre les yeux et décide si l'on vote deux fois demain.
-- Le Loup Affamé ferme les yeux.
-- Le Loup Affamé ouvre les yeux et cherche une autre victime.
-- Le Loup Blanc ferme les yeux.
-- Le Loup Blanc ouvre les yeux et regarde sa meute.
-- Le Loup Père ferme les yeux.
-- Le Loup Père ouvre les yeux et décide s'il infecte la victime.
-- Le Protecteur ferme les yeux.
-- Le Protecteur ouvre les yeux et choisit qui défendre.
-- Le Renard ferme les yeux.
-- Le Renard ouvre les yeux et flaire trois voisins.
+- Le Loup Alpha ferme les yeux.
+- Le Loup Alpha ouvre les yeux et décide si la victime rejoint la meute.
+- Le Loup Glouton ferme les yeux.
+- Le Loup Glouton ouvre les yeux et cherche une deuxième bouchée.
+- Le Loup Solitaire ferme les yeux.
+- Le Loup Solitaire ouvre les yeux et observe la meute du coin de l'œil.
+- Le Marionnettiste ferme les yeux.
+- Le Marionnettiste ouvre les yeux et choisit une marionnette.
+- Le Tricheur ferme les yeux.
+- Le Tricheur ouvre les yeux et regarde les cartes en trop.
+- Le Veilleur de Nuit ferme les yeux.
+- Le Veilleur de Nuit ouvre les yeux et décide s'il allume sa lanterne.
 - Le village a chassé le dernier loup. Le village gagne !
-- Le village choisit son Capitaine. Sa voix comptera double.
+- Le village choisit son Maire. Sa voix comptera double.
 - Le village est vide. Personne ne gagne.
-- Le Voleur ferme les yeux.
-- Le Voleur ouvre les yeux et regarde les cartes du centre.
-- Les Frères ferment les yeux.
-- Les Frères ouvrent les yeux et se reconnaissent.
-- Les Sœurs ferment les yeux.
-- Les Sœurs ouvrent les yeux et se reconnaissent.
+- Le Violoniste ferme les yeux.
+- Le Violoniste ouvre les yeux et joue du violon.
+- Les Jumelles ferment les yeux.
+- Les Jumelles ouvrent les yeux et se saluent.
+- Les Triplés ferment les yeux.
+- Les Triplés ouvrent les yeux et se saluent.
 - On n'entend plus que des hurlements. La meute gagne !
-- Tout le village danse au son de la flûte. Le Joueur de Flûte gagne !
-- Une seule ombre sous la lune. Le Loup Blanc gagne !
+- Tout le village danse au son du violon. Le Violoniste gagne !
+- Une seule ombre sous la lune. Le Loup Solitaire gagne !
 
 </details>
 

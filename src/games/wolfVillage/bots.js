@@ -1,7 +1,7 @@
 // Vecinos del ordenador para jugar en solitario. Cada uno solo usa lo que sabe: lo que ha descubierto de
 // noche (`mind.know`), lo que se dice en el debate y lo que se vota (`mind.sus`: cuánto sospecha i de j).
 // Nunca miran las cartas de los demás; la manada sí conoce a la manada.
-import { act, alive, canVote, isWolf, needed, pick, rand, shuffle, targets, thiefMust, witchSees, neighbour } from './engine.js';
+import { act, alive, canVote, isWolf, needed, pick, rand, shuffle, targets, gamblerMust, apothecarySees, neighbour } from './engine.js';
 import { isPackRole } from './roles.js';
 
 export const VARIANTS = 3; // frases distintas por cada tipo de comentario
@@ -15,7 +15,7 @@ export const withBots = (state) => {
     claims: [], said: {}, heat: {}, seen: 0, voted: {},
   };
   s.players.forEach((p, i) => {
-    if (p.role === 'trustedVillager') s.players.forEach((_, j) => { if (j !== i) s.mind.know[j][i] = 'good'; });
+    if (p.role === 'trusted') s.players.forEach((_, j) => { if (j !== i) s.mind.know[j][i] = 'good'; });
   });
   return s;
 };
@@ -54,7 +54,7 @@ const learnFromDeaths = (s) => {
     if (!role) continue;
     const wolf = isPackRole(role);
     m.claims.forEach((c) => {
-      if (c.seat === seat && c.wolf !== wolf && !['wildChild', 'dogWolf'].includes(role)) s.players.forEach((_, i) => learn(s, i, c.by, 'wolf'));
+      if (c.seat === seat && c.wolf !== wolf && !['orphan', 'halfWolf'].includes(role)) s.players.forEach((_, i) => learn(s, i, c.by, 'wolf'));
       if (c.by === seat && role === 'seer') s.players.forEach((_, i) => learn(s, i, c.seat, c.wolf ? 'wolf' : 'good'));
       if (c.by !== seat && role === 'seer') s.players.forEach((_, i) => add(s, i, c.by, 5));
     });
@@ -131,10 +131,10 @@ const openDebate = (s) => {
   s.talk = [];
   s.mind.heat = {};
   s.spoke = false;
-  if (s.bear) {
-    alive(s).filter((i) => s.players[i].role === 'bearTamer' || s.players[i].acting === 'bearTamer').forEach((b) => [1, -1].forEach((d) => {
+  if (s.bark) {
+    alive(s).filter((i) => s.players[i].role === 'shepherd' || s.players[i].acting === 'shepherd').forEach((b) => [1, -1].forEach((d) => {
       const j = neighbour(s, b, d);
-      if (j !== null) s.players.forEach((_, i) => add(s, i, j, s.players[b].role === 'bearTamer' && i === b ? 2 : 0.3));
+      if (j !== null) s.players.forEach((_, i) => add(s, i, j, s.players[b].role === 'shepherd' && i === b ? 2 : 0.3));
     }));
   }
   const crowd = shuffle(s, alive(s).filter((i) => !s.players[i].human));
@@ -195,41 +195,41 @@ const decide = (s) => {
     if (q.human && s.night === 1) v -= 3; // que nadie se quede sin jugar la primera noche
     if (m.claims.some((c) => c.by === j)) v += 2.5;
     if (m.know[me][j] === 'good') v += 0.5;
-    if (s.sheriff === j) v += 0.6;
+    if (s.mayor === j) v += 0.6;
     if (seats.some((w) => s.players[w].lover === j)) v -= 50;
     return v - (m.heat[j] || 0) * 0.3;
   });
   switch (id) {
-    case 'thief': {
+    case 'gambler': {
       const i = s.extras.findIndex((r) => r !== 'villager');
-      return { card: i >= 0 ? i : thiefMust(s) ? 0 : null };
+      return { card: i >= 0 ? i : gamblerMust(s) ? 0 : null };
     }
-    case 'actor': return { role: pick(s, s.stage) };
-    case 'cupid': { const [a, b] = shuffle(s, ok); return { targets: [a, b] }; }
+    case 'puppeteer': return { role: pick(s, s.stage) };
+    case 'matchmaker': { const [a, b] = shuffle(s, ok); return { targets: [a, b] }; }
     case 'seer': return { target: hot(unknown.length ? unknown : ok) };
-    case 'fox': return { target: pick(s, ok) };
-    case 'judge': return { use: s.night > 1 && chance(s, 0.35) };
-    case 'wildChild': return { target: pick(s, ok) };
-    case 'dogWolf': return { wolf: chance(s, 0.5) };
-    case 'raven': return { target: hot(ok) };
-    case 'protector': return { target: best(s, ok, (j) => (m.claims.some((c) => c.by === j) ? 1.5 : 0) - suspicion(s, me, j) * 0.2 + rand(s) * 1.5) };
-    case 'wolves': case 'bigWolf': return { target: bite() };
-    case 'littleGirl': return { peek: chance(s, 0.35) };
-    case 'whiteWolf': return { target: chance(s, 0.6) ? pick(s, ok) : null };
-    case 'fatherWolf': return { infect: chance(s, 0.5) };
-    case 'witch': {
-      const seen = witchSees(s);
+    case 'tracker': return { target: pick(s, ok) };
+    case 'crier': return { use: s.night > 1 && chance(s, 0.35) };
+    case 'orphan': return { target: pick(s, ok) };
+    case 'halfWolf': return { wolf: chance(s, 0.5) };
+    case 'gossip': return { target: hot(ok) };
+    case 'guardian': return { target: best(s, ok, (j) => (m.claims.some((c) => c.by === j) ? 1.5 : 0) - suspicion(s, me, j) * 0.2 + rand(s) * 1.5) };
+    case 'wolves': case 'greedyWolf': return { target: bite() };
+    case 'watchman': return { peek: chance(s, 0.35) };
+    case 'loneWolf': return { target: chance(s, 0.6) ? pick(s, ok) : null };
+    case 'alphaWolf': return { infect: chance(s, 0.5) };
+    case 'apothecary': {
+      const seen = apothecarySees(s);
       const save = p.heal && seen.length ? (seen.includes(me) ? me : pick(s, seen)) : null;
       const heal = save !== null && (save === me || chance(s, 0.6)) ? save : null;
       const foe = hot(ok);
       const sure = foe !== null && suspicion(s, me, foe) > 4;
       return { heal, poison: p.poison && sure && chance(s, 0.7) ? foe : null };
     }
-    case 'piper': return { targets: shuffle(s, ok).slice(0, needed(s)) };
-    case 'servant': return { take: chance(s, 0.3) };
+    case 'fiddler': return { targets: shuffle(s, ok).slice(0, needed(s)) };
+    case 'heiress': return { take: chance(s, 0.3) };
     case 'hunter': return { target: isWolf(p) && ok.some((j) => !isWolf(s.players[j])) ? pick(s, ok.filter((j) => !isWolf(s.players[j]))) : hot(ok) };
     case 'heir': return { target: best(s, ok, (j) => (packmate(s, me, j) ? 3 : 0) - suspicion(s, me, j)) };
-    case 'scapegoat': { const calm = ok.filter((j) => suspicion(s, me, j) < 2); return { targets: calm.length ? calm : ok }; }
+    case 'unlucky': { const calm = ok.filter((j) => suspicion(s, me, j) < 2); return { targets: calm.length ? calm : ok }; }
     default: return {};
   }
 };
@@ -242,9 +242,9 @@ const remember = (s) => {
     learn(s, me, result.target, isPackRole(result.role) ? 'wolf' : 'good');
     (s.players[me].looked ||= []).push(result.target);
   }
-  if (id === 'fox' && result) result.group.forEach((j) => (result.yes ? add(s, me, j, 1.5) : learn(s, me, j, 'good')));
-  if (id === 'littleGirl' && result?.pair) result.pair.forEach((j) => add(s, me, j, 1.6));
-  if (id === 'sisters' || id === 'brothers') seats.forEach((i) => seats.forEach((j) => learn(s, i, j, 'good')));
+  if (id === 'tracker' && result) result.group.forEach((j) => (result.yes ? add(s, me, j, 1.5) : learn(s, me, j, 'good')));
+  if (id === 'watchman' && result?.pair) result.pair.forEach((j) => add(s, me, j, 1.6));
+  if (id === 'twins' || id === 'triplets') seats.forEach((i) => seats.forEach((j) => learn(s, i, j, 'good')));
 };
 
 const PAUSES = ['deal', 'nightfall', 'dawn', 'news', 'look', 'debate', 'voteResult', 'over'];
@@ -263,7 +263,7 @@ export const run = (state) => {
       s = cast(s);
     } else {
       const move = decide(s);
-      if (id === 'sisters' || id === 'brothers') remember(s);
+      if (id === 'twins' || id === 'triplets') remember(s);
       s = act(s, move);
       if (s.step.result) { remember(s); s = act(s); }
     }

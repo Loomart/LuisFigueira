@@ -74,30 +74,30 @@ const VoteNotes = ({ s }) => {
   const out = alive(s).filter((i) => !canVote(s).includes(i));
   return (
     <>
-      {s.sheriff !== null && s.players[s.sheriff].alive && canVote(s).includes(s.sheriff) && <p className="wv-note">⭐ {t('vote.sheriff', { name: name(s.sheriff) })}</p>}
-      {s.ravenOn !== null && s.players[s.ravenOn].alive && !s.secondVote && <p className="wv-note">📜 {t('vote.raven', { name: name(s.ravenOn) })}</p>}
-      {s.voters ? <p className="wv-note">🐐 {t('vote.only', { names: list(canVote(s).map(name)) })}</p>
+      {s.mayor !== null && s.players[s.mayor].alive && canVote(s).includes(s.mayor) && <p className="wv-note">⭐ {t('vote.mayor', { name: name(s.mayor) })}</p>}
+      {s.gossipOn !== null && s.players[s.gossipOn].alive && !s.secondVote && <p className="wv-note">💬 {t('vote.gossip', { name: name(s.gossipOn) })}</p>}
+      {s.voters ? <p className="wv-note">🌧️ {t('vote.only', { names: list(canVote(s).map(name)) })}</p>
         : out.length > 0 && <p className="wv-note">🚫 {t('vote.notVoting', { names: list(out.map(name)) })}</p>}
     </>
   );
 };
 
-/** Elegir a alguien en público: votación, Alguacil, flecha del Cazador, insignia o quién vota mañana. */
+/** Elegir a alguien en público: votación, Alcalde, flecha del Cazador, insignia o quién vota mañana. */
 const Choose = ({ s, me, act }) => {
   const { t, list } = useWv();
   const [marks, setMarks] = useState([]);
   const { id, seats, second } = s.step;
   const solo = s.mode === 'solo';
-  const many = id === 'scapegoat';
+  const many = id === 'unlucky';
   const can = targets(s).filter((i) => !(solo && id === 'vote' && i === me));
   const pick = (i) => setMarks((m) => (m.includes(i) ? m.filter((x) => x !== i) : many ? [...m, i] : [i]));
   const title = id === 'vote' ? t(second ? 'vote.second' : 'vote.title') : id === 'election' ? t('election.title') : t(`roles.${s.players[seats[0]].role}.name`);
-  const pic = { vote: '🗳️', election: '⭐', heir: '⭐', hunter: '🏹', scapegoat: '🐐' }[id];
+  const pic = { vote: '🗳️', election: '⭐', heir: '⭐', hunter: '🏹', unlucky: '🌧️' }[id];
   const ask = id === 'vote' || id === 'election' ? t(`${id}.${solo ? 'solo' : 'group'}`) : t(`ask.${id}`, { name: s.players[seats[0]].name });
   return (
     <>
       <Ring s={s} me={me} can={can} marks={marks} onPick={pick}>
-        <span className="wv-center-pic" aria-hidden="true">{pic}</span><span>{id === 'heir' ? t('badge.sheriff') : title}</span>
+        <span className="wv-center-pic" aria-hidden="true">{pic}</span><span>{id === 'heir' ? t('badge.mayor') : title}</span>
       </Ring>
       <div className="wv-panel">
         <p className="wv-ask">{ask}</p>
@@ -144,17 +144,17 @@ const Over = ({ s, me, onAgain, onMenu }) => {
 const DayStep = ({ s, me, act, setGame, onAgain, onMenu }) => {
   const { t } = useWv();
   const speak = useSpeech();
-  const { id, deaths = [], bear, second } = s.step;
+  const { id, deaths = [], bark, second } = s.step;
   const solo = s.mode === 'solo';
   const human = me >= 0 ? s.players[me] : null;
-  const bearHere = s.deck.includes('bearTamer') && s.players.some((p) => p.alive && p.role === 'bearTamer');
+  const dogHere = s.deck.includes('shepherd') && s.players.some((p) => p.alive && p.role === 'shepherd');
 
   useEffect(() => {
     if (id === 'over') { speak(t(`win.${s.winner}`), { full: true }); return; }
     if (solo) return; // en solitario no hace falta narrador para todo
     if (id === 'dawn') {
       const line = t(`say.${deaths.length > 1 ? 'dawnMany' : deaths.length ? 'dawnOne' : 'dawnNobody'}`);
-      speak(line, { onEnd: () => { if (bear) speak(t('say.bear')); } });
+      speak(line, { onEnd: () => { if (bark) speak(t('say.bark')); } });
     } else if (id === 'vote') speak(t(second ? 'say.secondVote' : 'say.vote'));
     else if (['nightfall', 'look', 'election', 'debate'].includes(id)) speak(t(`say.${id}`));
     // Cada paso se monta de nuevo: se dice una sola vez.
@@ -171,8 +171,8 @@ const DayStep = ({ s, me, act, setGame, onAgain, onMenu }) => {
           <div className="wv-panel">
             <p className="wv-ask">{t(`${id}.solo`, { name: human.name })}</p>
             <SecretCard s={s} seat={me} />
-            {id === 'deal' && s.players.map((p, i) => (p.role === 'trustedVillager' && i !== me ? <p key={i} className="wv-note">🕊️ {t('deal.trusted', { name: p.name })}</p> : null))}
-            {id === 'deal' && human.group > 0 && <p className="wv-note">👁️ {t('deal.groups')}</p>}
+            {id === 'deal' && s.players.map((p, i) => (p.role === 'trusted' && i !== me ? <p key={i} className="wv-note">🕊️ {t('deal.trusted', { name: p.name })}</p> : null))}
+            {id === 'deal' && human.group > 0 && <p className="wv-note">🏞️ {t('deal.groups')}</p>}
             {next}
           </div>
         </>
@@ -193,35 +193,35 @@ const DayStep = ({ s, me, act, setGame, onAgain, onMenu }) => {
           <div className="wv-panel" aria-live="polite">
             {id === 'dawn' && !deaths.length && <p className="wv-ask">{t('quietNight')}</p>}
             <Deaths s={s} deaths={deaths} />
-            {id === 'dawn' && (bear || bearHere) && <p className="wv-note">🐻 {t(bear ? 'bearGrowls' : 'bearQuiet')}</p>}
+            {id === 'dawn' && (bark || dogHere) && <p className="wv-note">🐑 {t(bark ? 'dogBarks' : 'dogSleeps')}</p>}
             {next}
           </div>
         </>
       );
     case 'debate': return <Debate s={s} me={me} act={act} setGame={setGame} />;
     case 'voteResult': {
-      const { seat, goat, votes, count } = s.result;
+      const { seat, jinx, votes, count } = s.result;
       const name = (i) => s.players[i].name;
       return (
         <>
-          <Ring s={s} me={me} counts={count} marks={seat !== null ? [seat] : goat !== null ? [goat] : []}><span className="wv-center-pic" aria-hidden="true">🗳️</span><span>{t('voteResult.title')}</span></Ring>
+          <Ring s={s} me={me} counts={count} marks={seat !== null ? [seat] : jinx !== null ? [jinx] : []}><span className="wv-center-pic" aria-hidden="true">🗳️</span><span>{t('voteResult.title')}</span></Ring>
           <div className="wv-panel">
-            <p className="wv-ask">{seat !== null ? t('voteResult.out', { name: name(seat) }) : goat !== null ? t('voteResult.goat', { name: name(goat) }) : t('voteResult.tie')}</p>
-            {votes && <ul className="wv-votes">{Object.entries(votes).map(([v, x]) => <li key={v}><strong>{name(v)}</strong> {x === null ? t('voteResult.blank') : t('voteResult.votedFor', { name: name(x) })}{s.sheriff === Number(v) ? ' ×2' : ''}</li>)}</ul>}
+            <p className="wv-ask">{seat !== null ? t('voteResult.out', { name: name(seat) }) : jinx !== null ? t('voteResult.jinx', { name: name(jinx) }) : t('voteResult.tie')}</p>
+            {votes && <ul className="wv-votes">{Object.entries(votes).map(([v, x]) => <li key={v}><strong>{name(v)}</strong> {x === null ? t('voteResult.blank') : t('voteResult.votedFor', { name: name(x) })}{s.mayor === Number(v) ? ' ×2' : ''}</li>)}</ul>}
             {next}
           </div>
         </>
       );
     }
-    case 'servant':
+    case 'heiress':
       return (
         <>
-          <Ring s={s} me={me} marks={[s.step.target]}><span className="wv-center-pic" aria-hidden="true">🧹</span><span>{t('roles.servant.name')}</span></Ring>
+          <Ring s={s} me={me} marks={[s.step.target]}><span className="wv-center-pic" aria-hidden="true">🗝️</span><span>{t('roles.heiress.name')}</span></Ring>
           <div className="wv-panel">
-            <p className="wv-ask">{t('ask.servant', { name: s.players[s.step.target].name })}</p>
+            <p className="wv-ask">{t('ask.heiress', { name: s.players[s.step.target].name })}</p>
             <div className="wv-actions">
-              <button type="button" className="wv-ghost" onClick={() => act({ take: true })}>{t('servantYes')}</button>
-              <button type="button" className="wv-go" onClick={() => act({})}>{t('servantNo')}</button>
+              <button type="button" className="wv-ghost" onClick={() => act({ take: true })}>{t('heiressYes')}</button>
+              <button type="button" className="wv-go" onClick={() => act({})}>{t('heiressNo')}</button>
             </div>
           </div>
         </>
