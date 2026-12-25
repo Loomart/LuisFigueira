@@ -165,3 +165,23 @@
 .modal-dialog--full .modal-main > .modal-body { padding: 3rem 0.75rem 0.75rem; }
 
 .modal-backdrop:has(.modal-dialog--full) { padding: 0; }
+
+/* Pantallas bajas (móviles con barras del navegador, horizontal): los trofeos y dibujos enormes de las
+   pantallas de «nivel superado» se encogen para que el botón de continuar se vea sin hacer scroll. */
+@media (max-height: 760px) {
+  .modal-body [class*="-trophy"] { font-size: 3.6rem; line-height: 1.05; }
+  .modal-body .lk-hero { font-size: 3rem; }
+  .modal-body .wii-emoji, .modal-body .vow-picture { font-size: 4.5rem; }
+  .modal-body .story-end-icon { font-size: 2.6rem; }
+  .modal-dialog:not(.modal-dialog--full) .modal-header { padding-top: 0.5rem; padding-bottom: 0.5rem; }
+  .modal-dialog:not(.modal-dialog--full) .modal-title { font-size: 1.1rem; }
+  .modal-dialog:not(.modal-dialog--full) .modal-body { padding-top: 0.75rem; padding-bottom: 0.75rem; }
+}
+
+@media (max-height: 520px) {
+  .modal-body [class*="-trophy"] { font-size: 2.4rem; }
+  .modal-body .lk-hero { font-size: 2.2rem; }
+  .modal-body .wii-emoji, .modal-body .vow-picture { font-size: 3rem; }
+  .modal-backdrop { padding: 0.25rem; }
+  .modal-dialog:not(.modal-dialog--full) { max-height: 98dvh; }
+}
