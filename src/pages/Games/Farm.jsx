@@ -36,6 +36,9 @@ const saveFarm = (farm, canPersist) => {
   try { localStorage.setItem(STORAGE_KEYS.FARM, JSON.stringify(farm)); } catch { /* no-op */ }
 };
 
+// Al arrastrar el dedo por el campo solo se avisa de esto: nada de ventanas ni «está creciendo» a medio gesto.
+const DRAG_MSGS = ['noCoins', 'seedLocked', 'pickSeed'];
+
 const SHOP_TABS = ['animals', 'trees', 'decor', 'land'];
 const KIND = { animals: 'animal', trees: 'tree', decor: 'decor' };
 // El pinito solo se vende en Navidad (si ya está plantado, se queda).
@@ -162,7 +165,8 @@ const Farm = () => {
   const farmRef = useRef(farm);
   const toastTimer = useRef(null);
   const live = useRef({});
-  live.current = { seed, speed, snowy, speak, t, removing };
+  const covered = !!(shop || barn || askPlot || askRemove || levelUp); // hay una ventana encima del campo
+  live.current = { seed, speed, snowy, speak, t, removing, covered };
 
   const level = levelOf(farm);
   // Clasificación: nivel de la granja (el 1 es el de partida, no cuenta).
@@ -200,8 +204,9 @@ const Farm = () => {
   useEffect(() => {
     const board = createFarm({
       parent: boxRef.current,
-      onTap: ({ type, index }) => {
-        const { seed: s, speed: sp, removing: rm, t: tr } = live.current;
+      onTap: ({ type, index, drag }) => {
+        const { seed: s, speed: sp, removing: rm, covered: cov, t: tr } = live.current;
+        if (drag && (rm || cov)) return; // quitar cosas es de una en una
         const now = Date.now();
         const farmNow = farmRef.current;
         if (rm) {
@@ -216,6 +221,10 @@ const Farm = () => {
               : type === 'decor' ? tapDecor(farmNow, index, now, sp)
                 : type === 'pond' ? tapPond(farmNow, now)
                   : tapHouse(farmNow, index);
+        if (drag && res.msg) {
+          if (DRAG_MSGS.includes(res.msg)) showToast(tr(`games.farm.msg.${res.msg}`));
+          return;
+        }
         onResult(res, type, index);
       },
     });

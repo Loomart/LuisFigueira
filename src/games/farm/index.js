@@ -3,7 +3,7 @@ import Field, { WIDTH, HEIGHT } from './Field';
 
 /**
  * Crea el dibujo de «Mi granja» dentro de `parent`.
- * `onTap({ type, index })` avisa a React de cada toque en un huerto o en el corral.
+ * `onTap({ type, index, drag })` avisa a React de cada toque en el campo (`drag`: el dedo pasa arrastrando).
  * Devuelve { setFarm(state, speed, snowy, season), effect(type, index, fx), shake(type, index), destroy() };
  * las órdenes que llegan antes de que la escena esté lista se guardan y se ejecutan al arrancar.
  */

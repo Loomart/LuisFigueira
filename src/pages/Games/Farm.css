@@ -18,7 +18,7 @@
   border-radius: 18px;
   box-shadow: 0 6px 20px var(--shadow-color, rgba(0, 0, 0, 0.2));
 }
-.farm-board { width: 100%; height: 100%; border-radius: 18px; overflow: hidden; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+.farm-board { width: 100%; height: 100%; border-radius: 18px; overflow: hidden; touch-action: none; user-select: none; -webkit-user-select: none; }
 .farm-board canvas { display: block; }
 
 .farm-toast {

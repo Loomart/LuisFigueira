@@ -6,7 +6,7 @@ Juego de granja para Peques (sección Descubrir): plantar, esperar, cosechar, ga
 
 - `catalog.js`: semillas, animales, adornos, precio de los huertos, niveles (XP) y regalo al subir de nivel.
 - `model.js`: reglas como funciones puras (`tapPlot`, `tapPen`, `buyPlot`, `buyItem`, `sanitize`…). Reciben el estado y `now`, y devuelven `{ state, fx, msg, levelUp }`.
-- `Field.js`: escena de Phaser (lienzo 1000 × 700). Solo dibuja el estado que le pasa React y avisa de los toques (`onTap({ type: 'plot'|'pen'|'tree'|'decor'|'pond'|'house', index })`). Casa y huertos a la izquierda; corral (una fila de 4), frutales (3) y lago a la derecha.
+- `Field.js`: escena de Phaser (lienzo 1000 × 700). Solo dibuja el estado que le pasa React y avisa de los toques (`onTap({ type: 'plot'|'pen'|'tree'|'decor'|'pond'|'house', index, drag })`). Casa y huertos a la izquierda; corral (una fila de 4), frutales (3) y lago a la derecha.
 - `index.js`: `createFarm({ parent, onTap })` → `{ setFarm, effect, shake, setRemoveMode, destroy }`.
 - `src/pages/Games/Farm.jsx` + `Farm.css`: barra de monedas, nivel y estación, semillas, tienda, avisos y cartel de subir de nivel (React).
 - `src/pages/Games/FarmBarn.jsx`: ventana del granero (pedidos, cocina y lo guardado).
@@ -15,6 +15,7 @@ Juego de granja para Peques (sección Descubrir): plantar, esperar, cosechar, ga
 
 - 16 huertos (4 × 4); se empieza con 6 y 50 monedas. El siguiente huerto cuesta 50, 100, 150…; solo se puede comprar el que sigue (el candado con precio).
 - Tocar tierra vacía planta la semilla elegida (cuesta monedas); una etiqueta redonda arriba a la izquierda del huerto muestra qué se plantó mientras aún es un brote. Mientras crece sale una gota 💧: regar hace que crezca el doble de rápido desde ese momento. Cuando brilla ✨, tocar cosecha: monedas y estrellas (XP).
+- **Arrastrar el dedo** (o el ratón apretado): cada sitio por el que pasa recibe un toque, una sola vez por arrastre, y hace lo que le toque (cosechar, plantar la semilla elegida, regar, arrancar hierbas; también animales, árboles, adornos y granero). Una pasada cosecha, otra planta y otra riega. Arrastrando no se abren ventanas (tienda, comprar huerto) ni sale «está creciendo»; solo avisa si faltan monedas o semilla. No vale para el lago (hay que tocar a tiempo) ni en el modo 🗑️ (de una en una). Moverse menos de `DRAG_START` px sigue siendo un toque (`listenDrag` en `Field.js`).
 - Corral con 4 sitios. Un animal tiene hambre (🌾): tocar le da de comer; pasado su tiempo da su producto (🥚 🥛 🧶 🍯) y tocar lo recoge. Un sitio vacío abre la tienda.
 - Adornos (6 sitios): dan un poco de XP al comprarlos y juntan moneditas (`coins` cada `every` segundos del catálogo: 🌷 1/2 min … ⛲ 8/6 min). Una barra amarilla muestra lo que falta; cuando salta 🪙, tocar el adorno las recoge (no se acumulan más). Un sitio vacío abre la tienda en «Enfeites». Partidas de antes empiezan con las monedas listas.
 - **Tirar** (botón 🗑️ de la barra): en ese modo cada cosa que se puede quitar (planta, animal, árbol o adorno) lleva una 🗑️; tocarla pregunta y, si se dice que sí, la quita y devuelve la mitad de lo que costó (`removeInfo`/`removeAt`), dejando el sitio libre para comprar otra cosa. Si la tienda no tiene sitio libre en una pestaña, lo dice y sugiere 🗑️.
@@ -41,7 +42,7 @@ Dice el objetivo al abrir y «¡Has subido de nivel!». Ambas frases están en `
 
 ## Ideas para siguientes versiones
 
-Sonidos, más semillas y animales, mover adornos de sitio, cosechar varias cosas con un gesto.
+Sonidos, más semillas y animales, mover adornos de sitio.
 
 ## Registro de cambios
 
@@ -52,3 +53,4 @@ Sonidos, más semillas y animales, mover adornos de sitio, cosechar varias cosas
 - 2026-12-20: arreglo: tocar un botón de la tienda o del granero ya no toca también el campo de debajo (Phaser escuchaba los toques de toda la ventana; ahora `input.windowEvents: false`).
 - 2026-12-20: etiqueta con el icono de lo plantado en cada huerto; botón 🗑️ Tirar para quitar plantas, animales, árboles y adornos (devuelve la mitad); los adornos juntan moneditas que se recogen tocándolos.
 - 2026-12-20: los árboles frutales llevan también la etiqueta con el fruto que darán (arriba a la izquierda, como los huertos) desde que se plantan; se quita cuando sale el fruto.
+- 2026-12-25: arrastrar el dedo por el campo para cosechar, plantar, regar y arrancar hierbas de una pasada (pedido por el dueño).
