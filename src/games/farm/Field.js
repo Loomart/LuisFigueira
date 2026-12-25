@@ -38,6 +38,13 @@ const HOUSE_SPOTS = {
 const EMOJI_FONT = '"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif';
 const DECOR_SPOTS = [[300, 132], [410, 132], [515, 132], [90, 650], [270, 655], [450, 650]];
 
+// Arrastrar el dedo: hasta moverse esto (en píxeles de pantalla) sigue siendo un toque normal.
+const DRAG_START = 10;
+// Al arrastrar, el borde de cada sitio no cuenta (rozar al vecino no lo toca) y se mira
+// el camino cada pocos píxeles para no saltarse ninguno si el dedo va rápido.
+const DRAG_INSET = 12;
+const DRAG_STEP = 12;
+
 export const plotRect = (i) => {
   const c = i % COLS;
   const r = Math.floor(i / COLS);
@@ -56,7 +63,8 @@ const FLOWER_SPOTS = [[-30, -14], [-10, -38], [14, -30], [32, -4], [-18, 8], [8,
 
 /**
  * Escena única: dibuja la granja a partir del estado que le da React y avisa de los toques.
- * Comunicación con React (registry `bridge`): onTap({ type: 'plot'|'pen'|'tree'|'pond'|'house', index }).
+ * Comunicación con React (registry `bridge`): onTap({ type: 'plot'|'pen'|'tree'|'decor'|'pond'|'house', index, drag }).
+ * `drag` es true cuando el dedo pasa por encima arrastrando (no en el primer toque).
  * Comandos desde React: setFarm(state, speed, season), effect(type, index, fx), shake(type, index).
  */
 export default class Field extends Phaser.Scene {
@@ -69,6 +77,8 @@ export default class Field extends Phaser.Scene {
     this.farm = null;
     this.speed = 1;
     this.snowy = false;
+    this.targets = []; // sitios que se pueden tocar, para el arrastre
+    this.stroke = null; // arrastre en curso: { id, x, y, active, done }
     this.drawScenery();
     this.makeHouse();
 
@@ -88,14 +98,53 @@ export default class Field extends Phaser.Scene {
     this.removeMode = false;
     this.marks = {};
 
+    this.listenDrag();
     this.time.addEvent({ delay: 200, loop: true, callback: () => this.refresh() });
     this.bridge.ready(this);
   }
 
   zone(x, y, w, h, type, index) {
     const z = this.add.zone(x, y, w, h).setInteractive({ useHandCursor: true });
-    z.on('pointerdown', () => this.bridge.onTap({ type, index }));
+    z.on('pointerdown', () => this.bridge.onTap({ type, index, drag: false }));
+    this.targets.push({ type, index, left: x - w / 2, right: x + w / 2, top: y - h / 2, bottom: y + h / 2 });
     return z;
+  }
+
+  // ---------- Arrastrar el dedo ----------
+  targetAt(x, y, inset = 0) {
+    return this.targets.find((a) => x >= a.left + inset && x <= a.right - inset && y >= a.top + inset && y <= a.bottom - inset);
+  }
+
+  /** Con el dedo apretado, cada sitio por el que pasa recibe un toque (uno solo por arrastre). */
+  listenDrag() {
+    const end = () => { this.stroke = null; };
+    this.input.on('pointerdown', (p) => {
+      // El primer sitio ya lo ha tocado su zona.
+      this.stroke = { id: p.id, x: p.worldX, y: p.worldY, active: false, done: new Set([this.targetAt(p.worldX, p.worldY)]) };
+    });
+    this.input.on('pointerup', end);
+    this.input.on('pointerupoutside', end);
+    this.input.on('pointermove', (p) => {
+      const s = this.stroke;
+      if (!s || s.id !== p.id) return;
+      // Ratón soltado fuera del lienzo: Phaser no se entera, pero el evento dice que no hay botón.
+      if (!p.isDown || p.event?.buttons === 0) { end(); return; }
+      const dist = Math.hypot(p.worldX - s.x, p.worldY - s.y);
+      if (!s.active && dist < DRAG_START * this.scale.displayScale.x) return;
+      s.active = true;
+      const steps = Math.max(1, Math.ceil(dist / DRAG_STEP));
+      const { x, y } = s;
+      s.x = p.worldX;
+      s.y = p.worldY;
+      for (let k = 1; k <= steps; k += 1) {
+        const a = this.targetAt(x + ((p.worldX - x) * k) / steps, y + ((p.worldY - y) * k) / steps, DRAG_INSET);
+        if (a && !s.done.has(a)) {
+          s.done.add(a);
+          // El lago va aparte: pescar es tocar en el momento justo.
+          if (a.type !== 'pond') this.bridge.onTap({ type: a.type, index: a.index, drag: true });
+        }
+      }
+    });
   }
 
   // ---------- Paisaje fijo ----------
