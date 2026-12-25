@@ -85,6 +85,11 @@
 @keyframes abc-shake { 25% { transform: translateX(-8px); } 75% { transform: translateX(8px); } }
 @keyframes abc-pop { 0% { transform: scale(0.6); } 60% { transform: scale(1.15); } 100% { transform: scale(1); } }
 
+@media (max-width: 340px) {
+  .abc-options .abc-option { width: 5.2rem; height: 5.2rem; }
+  .abc-options .abc-upper { font-size: 3rem; }
+}
+
 @media (max-width: 400px) {
   .abc-option { width: 6rem; height: 6rem; border-radius: 20px; }
   .abc-upper { font-size: 3.6rem; }

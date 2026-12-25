@@ -30,7 +30,7 @@
 .mz-tab.is-on { color: #fff; background: var(--shape-color); }
 .mz-tab:focus-visible { outline: 3px solid var(--shape-color); outline-offset: 2px; }
 
-.mz-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, 1fr); gap: 0.5rem; width: min(560px, 100%); }
+.mz-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 0.5rem; width: min(560px, 100%); }
 .mz-cell {
   width: 100%; aspect-ratio: 1 / 0.9; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.1rem;
   font: inherit; font-size: 1.3rem; font-weight: 800; cursor: pointer;

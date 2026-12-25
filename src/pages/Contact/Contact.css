@@ -164,7 +164,11 @@
         gap: 2rem;
     }
 
+    .contact-form-wrapper { min-width: 0; max-width: 100%; }
+
     .contact-info {
+        min-width: 0;
+        max-width: 100%;
         text-align: center;
         align-items: center;
     }
@@ -177,6 +181,7 @@
 @media (max-width: 480px) {
     .contact-page { padding: 5rem 1rem 3rem; }
     .contact-info h1 { font-size: 2rem; }
+    .contact-form-wrapper { box-sizing: border-box; }
     .contact-form-wrapper { padding: 1.25rem; }
     .social-links { justify-content: center; }
 }
