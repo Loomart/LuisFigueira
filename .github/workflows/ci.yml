@@ -57,6 +57,9 @@ jobs:
       - name: Quiz Rocket questions and rules
         run: npm run verify:quiz-rocket
 
+      - name: Village of Wolves rules, texts and simulated games
+        run: npm run verify:wolf-village
+
       - name: Casino rules and slot payouts
         run: npm run verify:casino
 

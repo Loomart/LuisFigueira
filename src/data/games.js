@@ -367,6 +367,14 @@ export const games = [
     cover: { colors: ['#d9f99d', '#f59e0b'], main: '🪰', extras: ['🐞', '⏱️', '⭐'] },
     component: lazy(() => import('../pages/Games/TapTheFly')),
   },
+  {
+    id: 'wolfVillage',
+    emoji: '🐺',
+    category: 'arcade',
+    audience: ['adult'],
+    cover: { colors: ['#1e2456', '#7c2d3a'], main: '🐺', extras: ['🌕', '🔮', '🏡'] },
+    component: lazy(() => import('../pages/Games/WolfVillage')),
+  },
 
   // Casino: monedas ficticias en un monedero común (src/games/casino/), nunca dinero real
   {

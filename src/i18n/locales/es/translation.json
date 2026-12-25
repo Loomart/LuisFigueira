@@ -548,6 +548,10 @@
       "nativity": {
         "title": "Monta el belén",
         "description": "Coloca cada figura en su sitio, resuelve adivinanzas y crea tu propio belén."
+      },
+      "wolfVillage": {
+        "title": "La aldea de los lobos",
+        "description": "De noche los lobos cazan; de día la aldea vota. Juega contra vecinos del ordenador o reúne a tu grupo: la pantalla hace de narrador."
       }
     },
     "ticTacToe": {
@@ -4344,6 +4348,462 @@
         "rock": "Piedra",
         "campfire": "Hoguera"
       }
+    },
+    "wolfVillage": {
+      "intro": "Hay lobos disfrazados entre los vecinos. De noche cazan. De día, la aldea habla y vota a quién echa.",
+      "solo": {
+        "name": "En solitario",
+        "text": "Tú y vecinos del ordenador que mienten, acusan y votan."
+      },
+      "group": {
+        "name": "En grupo",
+        "text": "Un solo aparato en el centro de la mesa. Él hace de narrador, con voz."
+      },
+      "players": "Jugadores",
+      "fewer": "Uno menos",
+      "more": "Uno más",
+      "names": "Nombres, en el orden en que estáis sentados",
+      "player": "Jugador {{n}}",
+      "deckTitle": "Cartas",
+      "cards": "Ver los personajes",
+      "start": "Empezar",
+      "back": "Volver",
+      "quit": "Dejar la partida",
+      "quitAsk": "¿Dejar esta partida y volver al menú?",
+      "yes": "Sí",
+      "no": "No",
+      "next": "Continuar",
+      "decks": {
+        "classic": {
+          "name": "Clásica",
+          "text": "Para aprender: los personajes de siempre."
+        },
+        "neighbours": {
+          "name": "Vecinos con secretos",
+          "text": "Más poderes en la aldea y un lobo que caza el doble."
+        },
+        "pact": {
+          "name": "Pacto de sangre",
+          "text": "Nadie es de fiar: bandos que cambian y quien juega solo para sí."
+        },
+        "custom": {
+          "name": "A tu gusto",
+          "text": "Elige tú las cartas, una a una."
+        }
+      },
+      "count": "{{have}} de {{need}} cartas",
+      "problem": {
+        "size": "Tiene que haber tantas cartas como jugadores.",
+        "wolves": "Hace falta al menos un lobo de la manada.",
+        "tooManyWolves": "Hay demasiados lobos: tienen que ser menos de la mitad.",
+        "copies": "Hay cartas repetidas que solo pueden salir una vez."
+      },
+      "thiefNote": "Con el Ladrón se añaden solas dos cartas de aldeano, que quedan en el centro.",
+      "sides": {
+        "wolves": {
+          "name": "Manada",
+          "goal": "Gana si solo quedan lobos."
+        },
+        "village": {
+          "name": "Aldea",
+          "goal": "Gana si no queda ningún lobo."
+        },
+        "unsure": {
+          "name": "Indecisos",
+          "goal": "Empiezan con la aldea, pero pueden cambiar."
+        },
+        "loner": {
+          "name": "Solitarios",
+          "goal": "Cada uno gana a su manera."
+        }
+      },
+      "roles": {
+        "wolf": {
+          "name": "Lobo",
+          "text": "Cada noche, la manada elige juntos a quién devorar. De día, disimula."
+        },
+        "bigWolf": {
+          "name": "Lobo Hambriento",
+          "text": "Caza con la manada y luego devora a alguien más él solo, hasta que caiga el primer lobo."
+        },
+        "fatherWolf": {
+          "name": "Lobo Padre",
+          "text": "Una vez por partida puede convertir en lobo a la víctima en lugar de devorarla."
+        },
+        "villager": {
+          "name": "Aldeano",
+          "text": "No tiene poderes: solo su palabra, su olfato y su voto."
+        },
+        "trustedVillager": {
+          "name": "Vecino de Confianza",
+          "text": "Todo el mundo sabe desde el principio que está con la aldea."
+        },
+        "seer": {
+          "name": "Vidente",
+          "text": "Cada noche mira la carta de otra persona."
+        },
+        "witch": {
+          "name": "Bruja",
+          "text": "Tiene dos pociones, una de cada: una salva a quien iban a devorar y la otra elimina a quien ella quiera."
+        },
+        "hunter": {
+          "name": "Cazador",
+          "text": "Cuando cae, dispara su última flecha y se lleva a alguien consigo. Si lo envenenan, no le da tiempo."
+        },
+        "cupid": {
+          "name": "Cupido",
+          "text": "La primera noche enamora a dos personas. Si una cae, la otra también. Si son de bandos distintos, solo ganan si quedan los dos solos."
+        },
+        "littleGirl": {
+          "name": "Niña Curiosa",
+          "text": "Puede espiar a la manada: ve a dos personas y una es lobo. Pero si la descubren, la devoran a ella."
+        },
+        "protector": {
+          "name": "Protector",
+          "text": "Cada noche defiende a alguien de los lobos. Puede ser él mismo, pero nunca la misma persona dos noches seguidas."
+        },
+        "elder": {
+          "name": "Anciano",
+          "text": "Aguanta el primer ataque de los lobos. Si es la propia aldea quien acaba con él, todos los aldeanos pierden sus poderes."
+        },
+        "scapegoat": {
+          "name": "Chivo Expiatorio",
+          "text": "Si la votación empata, paga él. A cambio decide quién podrá votar al día siguiente."
+        },
+        "fool": {
+          "name": "Bufón",
+          "text": "Si la aldea lo vota, enseña su carta y se queda, pero ya no vuelve a votar."
+        },
+        "sisters": {
+          "name": "Hermanas",
+          "text": "Son dos y se reconocen la primera noche: cada una sabe que puede fiarse de la otra."
+        },
+        "brothers": {
+          "name": "Hermanos",
+          "text": "Son tres y se reconocen la primera noche."
+        },
+        "fox": {
+          "name": "Zorro",
+          "text": "Olfatea a una persona y a sus dos vecinos. Si hay algún lobo, podrá repetir; si no hay, pierde el olfato."
+        },
+        "bearTamer": {
+          "name": "Domador del Oso",
+          "text": "Cada mañana, su oso gruñe si hay un lobo sentado justo a su lado."
+        },
+        "judge": {
+          "name": "Juez Itinerante",
+          "text": "Una vez por partida decide en secreto que al día siguiente se vote dos veces."
+        },
+        "knight": {
+          "name": "Caballero Oxidado",
+          "text": "Si lo devoran, su espada enferma al lobo más cercano por su izquierda, que cae a la noche siguiente."
+        },
+        "raven": {
+          "name": "Cuervo",
+          "text": "Cada noche puede dejar una nota contra alguien, que empezará la votación con dos votos en contra."
+        },
+        "thief": {
+          "name": "Ladrón",
+          "text": "La primera noche ve las dos cartas del centro y puede cambiar la suya por una. Si las dos son lobos, tiene que cambiar."
+        },
+        "servant": {
+          "name": "Sirvienta Leal",
+          "text": "Cuando la aldea echa a alguien, puede quedarse con su carta antes de que se vea y seguir jugando con ella."
+        },
+        "actor": {
+          "name": "Comediante",
+          "text": "Tiene hasta tres papeles a la vista de todos. Cada noche puede interpretar uno, y ya no lo repite."
+        },
+        "wildChild": {
+          "name": "Niño Salvaje",
+          "text": "Elige un modelo la primera noche. Si su modelo cae, se convierte en lobo."
+        },
+        "dogWolf": {
+          "name": "Perro Lobo",
+          "text": "La primera noche elige: perro fiel a la aldea o lobo de la manada."
+        },
+        "whiteWolf": {
+          "name": "Lobo Blanco",
+          "text": "Caza con la manada, pero una noche de cada dos puede eliminar a otro lobo. Gana si es el único que queda."
+        },
+        "piper": {
+          "name": "Flautista",
+          "text": "Cada noche encanta a dos personas. Gana cuando todos los demás están encantados."
+        },
+        "angel": {
+          "name": "Ángel",
+          "text": "Con él, la partida empieza votando. Gana si lo echan en esa votación o lo devoran la primera noche; después es un aldeano más."
+        },
+        "sectarian": {
+          "name": "Sectario",
+          "text": "La aldea se reparte en dos grupos, sol y luna. Gana si cae todo el grupo contrario y él sigue en pie."
+        }
+      },
+      "call": {
+        "thief": "El Ladrón abre los ojos y mira las cartas del centro.",
+        "actor": "El Comediante abre los ojos y elige su papel de esta noche.",
+        "cupid": "Cupido abre los ojos y elige a dos personas.",
+        "seer": "La Vidente abre los ojos y elige a quién quiere conocer.",
+        "fox": "El Zorro abre los ojos y olfatea a tres vecinos.",
+        "judge": "El Juez abre los ojos y decide si mañana se vota dos veces.",
+        "sisters": "Las Hermanas abren los ojos y se reconocen.",
+        "brothers": "Los Hermanos abren los ojos y se reconocen.",
+        "wildChild": "El Niño Salvaje abre los ojos y elige a su modelo.",
+        "dogWolf": "El Perro Lobo abre los ojos y decide qué quiere ser.",
+        "raven": "El Cuervo abre los ojos y elige a quién acusar.",
+        "protector": "El Protector abre los ojos y elige a quién defender.",
+        "wolves": "La manada abre los ojos y elige a su víctima.",
+        "littleGirl": "La Niña Curiosa abre los ojos y decide si espía.",
+        "whiteWolf": "El Lobo Blanco abre los ojos y mira a su manada.",
+        "fatherWolf": "El Lobo Padre abre los ojos y decide si contagia a la víctima.",
+        "bigWolf": "El Lobo Hambriento abre los ojos y busca otra víctima.",
+        "witch": "La Bruja abre los ojos y mira sus pociones.",
+        "piper": "El Flautista abre los ojos y toca su melodía."
+      },
+      "sleep": {
+        "thief": "El Ladrón cierra los ojos.",
+        "actor": "El Comediante cierra los ojos.",
+        "cupid": "Cupido cierra los ojos.",
+        "seer": "La Vidente cierra los ojos.",
+        "fox": "El Zorro cierra los ojos.",
+        "judge": "El Juez cierra los ojos.",
+        "sisters": "Las Hermanas cierran los ojos.",
+        "brothers": "Los Hermanos cierran los ojos.",
+        "wildChild": "El Niño Salvaje cierra los ojos.",
+        "dogWolf": "El Perro Lobo cierra los ojos.",
+        "raven": "El Cuervo cierra los ojos.",
+        "protector": "El Protector cierra los ojos.",
+        "wolves": "La manada cierra los ojos.",
+        "littleGirl": "La Niña Curiosa cierra los ojos.",
+        "whiteWolf": "El Lobo Blanco cierra los ojos.",
+        "fatherWolf": "El Lobo Padre cierra los ojos.",
+        "bigWolf": "El Lobo Hambriento cierra los ojos.",
+        "witch": "La Bruja cierra los ojos.",
+        "piper": "El Flautista cierra los ojos."
+      },
+      "say": {
+        "nightfall": "Cae la noche. Todo el mundo cierra los ojos.",
+        "dawnNobody": "Amanece en la aldea. Esta noche no ha caído nadie.",
+        "dawnOne": "Amanece en la aldea. Esta noche ha caído alguien.",
+        "dawnMany": "Amanece en la aldea. Esta noche ha caído más de una persona.",
+        "bear": "El oso gruñe. Hay un lobo muy cerca de su domador.",
+        "look": "Antes de hablar, mirad todos vuestra carta en secreto.",
+        "election": "La aldea elige a su Alguacil. Su voto valdrá doble.",
+        "debate": "Es hora de hablar. ¿Quién esconde los colmillos?",
+        "vote": "Es hora de votar. Contad hasta tres y señalad a la vez.",
+        "secondVote": "El Juez ha hablado. Hoy se vota otra vez, sin debate."
+      },
+      "win": {
+        "village": "La aldea ha echado al último lobo. ¡Gana la aldea!",
+        "wolves": "Ya solo se oyen aullidos. ¡Gana la manada!",
+        "lovers": "Solo queda el amor. ¡Ganan los enamorados!",
+        "piper": "Toda la aldea baila al son de la flauta. ¡Gana el Flautista!",
+        "sectarian": "No queda nadie del otro grupo. ¡Gana el Sectario!",
+        "whiteWolf": "Una sola sombra bajo la luna. ¡Gana el Lobo Blanco!",
+        "angel": "Era justo lo que quería. ¡Gana el Ángel!",
+        "nobody": "La aldea ha quedado vacía. No gana nadie."
+      },
+      "night": "Noche {{n}}",
+      "day": "Día {{n}}",
+      "opening": "Antes de la primera noche",
+      "deal": {
+        "group": "Pasad el aparato: cada persona toca su nombre y mira su carta sin que la vean.",
+        "solo": "{{name}}, esta es tu carta. Solo la ves tú.",
+        "all": "Ya la hemos visto todos",
+        "hold": "Mantén pulsado para ver tu carta",
+        "done": "Ya está",
+        "pass": "Que solo mire {{name}}.",
+        "trusted": "Todos saben que {{name}} es de confianza.",
+        "stage": "Papeles del Comediante:",
+        "groups": "Grupo del sol y grupo de la luna: mirad el símbolo junto a cada nombre."
+      },
+      "secret": {
+        "infected": "Te han contagiado: ahora también eres lobo y ganas con la manada.",
+        "turned": "Ahora eres lobo y ganas con la manada.",
+        "lover": "Amas a {{name}}. Si cae, caes también.",
+        "model": "Tu modelo es {{name}}.",
+        "charmed": "Te han encantado. También: {{names}}.",
+        "charmedAlone": "Te han encantado con una flauta.",
+        "pack": "Tu manada: {{names}}."
+      },
+      "awake": "Estoy despierto",
+      "openHint": "Que nadie más mire la pantalla.",
+      "sleepHint": "Deja el aparato en la mesa y cierra los ojos.",
+      "solosleep": "Duermes. En la aldea se oyen pasos.",
+      "ask": {
+        "thief": "¿Cambias tu carta por una de estas?",
+        "actor": "¿Qué papel interpretas esta noche?",
+        "cupid": "Elige a dos personas para que se enamoren.",
+        "seer": "¿De quién quieres ver la carta?",
+        "fox": "Elige a la persona del centro del grupo que vas a olfatear.",
+        "judge": "¿Mañana se vota dos veces?",
+        "sisters": "Estas son las hermanas:",
+        "brothers": "Estos son los hermanos:",
+        "wildChild": "¿Quién será tu modelo?",
+        "dogWolf": "¿Qué quieres ser?",
+        "raven": "¿Contra quién dejas la nota?",
+        "protector": "¿A quién defiendes esta noche?",
+        "wolves": "¿A quién devora la manada?",
+        "littleGirl": "¿Te atreves a espiar? Una de cada cuatro veces la descubren.",
+        "whiteWolf": "¿Eliminas a uno de tu manada?",
+        "fatherWolf": "La víctima es {{name}}. ¿La conviertes en lobo?",
+        "bigWolf": "¿A quién más devoras?",
+        "witch": "¿Usas alguna poción?",
+        "piper": "¿A quién encantas?",
+        "hunter": "{{name}} era el Cazador. ¿A quién dispara?",
+        "heir": "{{name}} era el Alguacil. ¿A quién deja la insignia?",
+        "scapegoat": "{{name}} paga por el empate. ¿Quién podrá votar mañana?",
+        "servant": "Van a echar a {{name}}. ¿La Sirvienta se queda con su carta?"
+      },
+      "pass": "Esta noche no",
+      "swap": "Cambiar",
+      "keep": "Quedarme con la mía",
+      "confirm": "Confirmar",
+      "healBtn": "Salvar a {{name}}",
+      "poisonBtn": "Envenenar a {{name}}",
+      "poisonPick": "Toca a alguien para envenenarlo",
+      "noVictim": "Esta noche no hay a quién salvar.",
+      "potions": "Pociones: {{heal}} de salvar, {{poison}} de veneno",
+      "peek": "Espiar",
+      "sleepOn": "Seguir durmiendo",
+      "dog": "Perro fiel",
+      "wolfChoice": "Lobo",
+      "ghost": "Nadie tiene esta carta. La noche sigue sola en unos segundos.",
+      "spent": "Esta noche no puedes hacer nada. Disimula un poco y continúa.",
+      "result": {
+        "seer": "La carta de {{name}} es: {{role}}",
+        "foxYes": "Huele a lobo: hay al menos uno entre {{names}}.",
+        "foxNo": "Ni rastro de lobo entre {{names}}. Has perdido el olfato.",
+        "girl": "Una de estas personas es lobo: {{names}}.",
+        "girlOne": "Has visto a {{names}} entre las sombras.",
+        "caught": "¡Te han descubierto! La manada viene a por ti."
+      },
+      "advice": "Tu manada propone: {{names}}",
+      "dawn": "Amanece",
+      "quietNight": "Esta noche no ha caído nadie.",
+      "news": "En la aldea",
+      "fell": "{{name}} ha caído.",
+      "was": "Su carta: {{role}}",
+      "hidden": "Su carta no se enseña: se la ha quedado la Sirvienta.",
+      "spared": "¡{{name}} es el Bufón! Se queda en la aldea, pero ya no vota.",
+      "bearGrowls": "El oso gruñe: hay un lobo al lado de su domador.",
+      "bearQuiet": "El oso está tranquilo.",
+      "powersLost": "La aldea ha acabado con su Anciano. Los aldeanos pierden sus poderes.",
+      "cause": {
+        "wolves": "Cayó de noche",
+        "vote": "Lo decidió la aldea",
+        "poison": "Cayó por veneno",
+        "hunter": "Por la flecha del Cazador",
+        "grief": "De pena, por amor",
+        "sick": "Por la espada oxidada",
+        "white": "Por el Lobo Blanco",
+        "scapegoat": "Pagó por el empate"
+      },
+      "look": {
+        "group": "Pasad el aparato: cada persona mira su carta en secreto. Puede que algo haya cambiado.",
+        "solo": "Algo ha cambiado para ti."
+      },
+      "election": {
+        "title": "Elección de Alguacil",
+        "group": "Votad y tocad a quien haya ganado.",
+        "solo": "¿A quién votas? El voto del Alguacil vale doble."
+      },
+      "debate": {
+        "title": "Debate",
+        "group": "Hablad, acusad, mentid. Cuando estéis listos, votad.",
+        "timer": "Tiempo de debate",
+        "speak": "Di algo a la aldea",
+        "accuse": "Sospecho de…",
+        "vouch": "Confío en…",
+        "seerWolf": "Soy la Vidente: es lobo…",
+        "seerGood": "Soy la Vidente: no es lobo…",
+        "quiet": "Prefiero callar",
+        "who": "¿De quién hablas?",
+        "toVote": "Ir a votar"
+      },
+      "vote": {
+        "title": "Votación",
+        "second": "Segunda votación",
+        "group": "Señalad a la vez y tocad a quien tenga más votos.",
+        "solo": "¿A quién quieres echar de la aldea?",
+        "abstain": "No votar",
+        "tie": "Hay empate",
+        "noVote": "Hoy no puedes votar.",
+        "raven": "El Cuervo ha dejado una nota: {{name}} empieza con 2 votos en contra.",
+        "sheriff": "El voto de {{name}} vale doble.",
+        "only": "Hoy solo votan: {{names}}.",
+        "notVoting": "No votan: {{names}}."
+      },
+      "voteResult": {
+        "title": "Recuento",
+        "out": "La aldea ha elegido a {{name}}.",
+        "tie": "Empate: hoy no se echa a nadie.",
+        "goat": "Empate: paga {{name}}, el Chivo Expiatorio.",
+        "votes": "{{n}} en contra",
+        "votedFor": "vota a {{name}}",
+        "blank": "no vota"
+      },
+      "servantYes": "Sí, me la quedo",
+      "servantNo": "No",
+      "ghostView": "Has caído. Ahora eres un fantasma y ves todas las cartas.",
+      "skipEnd": "Ver cómo acaba",
+      "over": {
+        "youWin": "¡Has ganado!",
+        "youLose": "Esta vez no ha podido ser.",
+        "who": "Quién era quién",
+        "won": "Gana",
+        "again": "Otra partida",
+        "menu": "Cambiar cartas o jugadores",
+        "alive": "Sigue en pie"
+      },
+      "badge": {
+        "sheriff": "Alguacil",
+        "raven": "Nota del Cuervo",
+        "noVote": "No vota",
+        "sun": "Grupo del sol",
+        "moon": "Grupo de la luna",
+        "dead": "Ha caído"
+      },
+      "circle": "La aldea",
+      "talk": {
+        "accuse": [
+          "Yo no le quitaría ojo a {{name}}.",
+          "{{name}} esconde algo, lo huelo.",
+          "Anoche oí ruidos cerca de la casa de {{name}}."
+        ],
+        "vouch": [
+          "Pongo la mano en el fuego por {{name}}.",
+          "{{name}} me parece de fiar.",
+          "Dejad en paz a {{name}}, no es lobo."
+        ],
+        "deny": [
+          "¿Yo? ¡Pero si duermo como un tronco!",
+          "Os equivocáis conmigo.",
+          "Quien me acusa quiere despistaros."
+        ],
+        "seerWolf": [
+          "Soy la Vidente: ¡{{name}} es lobo!",
+          "Lo he visto en mi bola: {{name}} tiene colmillos.",
+          "Escuchadme, soy la Vidente. {{name}} es de la manada."
+        ],
+        "seerGood": [
+          "Soy la Vidente y {{name}} no es lobo.",
+          "He mirado a {{name}}: está limpio de luna.",
+          "Mi bola dice que {{name}} no aúlla."
+        ],
+        "unsure": [
+          "No lo tengo nada claro.",
+          "Pensemos bien antes de votar.",
+          "Todos parecéis sospechosos hoy."
+        ],
+        "quiet": [
+          "…",
+          "Prefiero escuchar.",
+          "Hoy no digo nada."
+        ]
+      },
+      "short": "J{{n}}",
+      "soloName": "Tu nombre en la aldea"
     }
   },
   "stories": {

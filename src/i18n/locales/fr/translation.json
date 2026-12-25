@@ -548,6 +548,10 @@
       "nativity": {
         "title": "Monte la crèche",
         "description": "Mets chaque santon à sa place, résous des devinettes et crée ta propre crèche."
+      },
+      "wolfVillage": {
+        "title": "Le village des loups",
+        "description": "La nuit, les loups chassent ; le jour, le village vote. Joue contre des voisins de l'ordinateur ou réunis ton groupe : l'écran fait le narrateur."
       }
     },
     "ticTacToe": {
@@ -4334,6 +4338,462 @@
         "rock": "Pierre",
         "campfire": "Feu de camp"
       }
+    },
+    "wolfVillage": {
+      "intro": "Des loups déguisés vivent parmi les voisins. La nuit, ils chassent. Le jour, le village discute et vote pour chasser quelqu'un.",
+      "solo": {
+        "name": "En solo",
+        "text": "Toi et des voisins de l'ordinateur qui mentent, accusent et votent."
+      },
+      "group": {
+        "name": "En groupe",
+        "text": "Un seul appareil au centre de la table. C'est lui le narrateur, avec la voix."
+      },
+      "players": "Joueurs",
+      "fewer": "Un de moins",
+      "more": "Un de plus",
+      "names": "Prénoms, dans l'ordre où vous êtes assis",
+      "player": "Joueur {{n}}",
+      "deckTitle": "Cartes",
+      "cards": "Voir les personnages",
+      "start": "Commencer",
+      "back": "Retour",
+      "quit": "Quitter la partie",
+      "quitAsk": "Quitter cette partie et revenir au menu ?",
+      "yes": "Oui",
+      "no": "Non",
+      "next": "Continuer",
+      "decks": {
+        "classic": {
+          "name": "Classique",
+          "text": "Pour apprendre : les personnages de toujours."
+        },
+        "neighbours": {
+          "name": "Voisins à secrets",
+          "text": "Plus de pouvoirs au village et un loup qui chasse deux fois."
+        },
+        "pact": {
+          "name": "Pacte de sang",
+          "text": "Ne te fie à personne : des camps qui changent et des joueurs qui jouent pour eux seuls."
+        },
+        "custom": {
+          "name": "À ta façon",
+          "text": "Choisis toi-même les cartes, une par une."
+        }
+      },
+      "count": "{{have}} cartes sur {{need}}",
+      "problem": {
+        "size": "Il faut autant de cartes que de joueurs.",
+        "wolves": "Il faut au moins un loup de la meute.",
+        "tooManyWolves": "Trop de loups : ils doivent être moins de la moitié.",
+        "copies": "Des cartes sont répétées alors qu'elles ne sortent qu'une fois."
+      },
+      "thiefNote": "Avec le Voleur, deux cartes de villageois s'ajoutent toutes seules et restent au centre.",
+      "sides": {
+        "wolves": {
+          "name": "Meute",
+          "goal": "Gagne s'il ne reste que des loups."
+        },
+        "village": {
+          "name": "Village",
+          "goal": "Gagne s'il ne reste aucun loup."
+        },
+        "unsure": {
+          "name": "Indécis",
+          "goal": "Ils commencent avec le village, mais peuvent changer."
+        },
+        "loner": {
+          "name": "Solitaires",
+          "goal": "Chacun gagne à sa manière."
+        }
+      },
+      "roles": {
+        "wolf": {
+          "name": "Loup",
+          "text": "Chaque nuit, la meute choisit ensemble qui dévorer. Le jour, fais l'innocent."
+        },
+        "bigWolf": {
+          "name": "Loup Affamé",
+          "text": "Chasse avec la meute puis dévore quelqu'un d'autre tout seul, jusqu'à ce qu'un premier loup tombe."
+        },
+        "fatherWolf": {
+          "name": "Loup Père",
+          "text": "Une fois par partie, il peut transformer la victime en loup au lieu de la dévorer."
+        },
+        "villager": {
+          "name": "Villageois",
+          "text": "Aucun pouvoir : seulement sa parole, son flair et son vote."
+        },
+        "trustedVillager": {
+          "name": "Voisin de Confiance",
+          "text": "Tout le monde sait dès le début qu'il est avec le village."
+        },
+        "seer": {
+          "name": "Voyante",
+          "text": "Chaque nuit, elle regarde la carte d'une autre personne."
+        },
+        "witch": {
+          "name": "Sorcière",
+          "text": "Elle a deux potions, une de chaque : l'une sauve la personne qui allait être dévorée, l'autre élimine qui elle veut."
+        },
+        "hunter": {
+          "name": "Chasseur",
+          "text": "Quand il tombe, il tire sa dernière flèche et emporte quelqu'un avec lui. Empoisonné, il n'en a pas le temps."
+        },
+        "cupid": {
+          "name": "Cupidon",
+          "text": "La première nuit, il rend deux personnes amoureuses. Si l'une tombe, l'autre aussi. Dans des camps différents, elles ne gagnent que si elles restent seules."
+        },
+        "littleGirl": {
+          "name": "Fille Curieuse",
+          "text": "Elle peut espionner la meute : elle voit deux personnes, dont un loup. Mais si on la surprend, c'est elle qui est dévorée."
+        },
+        "protector": {
+          "name": "Protecteur",
+          "text": "Chaque nuit, il défend quelqu'un contre les loups. Lui-même s'il veut, mais jamais la même personne deux nuits de suite."
+        },
+        "elder": {
+          "name": "Doyen",
+          "text": "Il résiste à la première attaque des loups. Si c'est le village qui l'élimine, tous les villageois perdent leurs pouvoirs."
+        },
+        "scapegoat": {
+          "name": "Bouc Émissaire",
+          "text": "En cas d'égalité au vote, c'est lui qui paie. En échange, il décide qui pourra voter le lendemain."
+        },
+        "fool": {
+          "name": "Bouffon",
+          "text": "Si le village vote contre lui, il montre sa carte et reste, mais il ne vote plus jamais."
+        },
+        "sisters": {
+          "name": "Sœurs",
+          "text": "Elles sont deux et se reconnaissent la première nuit : chacune sait qu'elle peut faire confiance à l'autre."
+        },
+        "brothers": {
+          "name": "Frères",
+          "text": "Ils sont trois et se reconnaissent la première nuit."
+        },
+        "fox": {
+          "name": "Renard",
+          "text": "Il flaire une personne et ses deux voisins. S'il y a un loup, il pourra recommencer ; sinon, il perd son flair."
+        },
+        "bearTamer": {
+          "name": "Montreur d'Ours",
+          "text": "Chaque matin, son ours grogne si un loup est assis juste à côté de lui."
+        },
+        "judge": {
+          "name": "Juge Itinérant",
+          "text": "Une fois par partie, il décide en secret qu'on votera deux fois le lendemain."
+        },
+        "knight": {
+          "name": "Chevalier Rouillé",
+          "text": "S'il est dévoré, son épée rend malade le loup le plus proche à sa gauche, qui tombe la nuit suivante."
+        },
+        "raven": {
+          "name": "Corbeau",
+          "text": "Chaque nuit, il peut laisser un mot contre quelqu'un, qui commence le vote avec deux voix contre lui."
+        },
+        "thief": {
+          "name": "Voleur",
+          "text": "La première nuit, il voit les deux cartes du centre et peut échanger la sienne. Si ce sont deux loups, il doit échanger."
+        },
+        "servant": {
+          "name": "Servante Loyale",
+          "text": "Quand le village chasse quelqu'un, elle peut prendre sa carte avant qu'on la voie et continuer avec."
+        },
+        "actor": {
+          "name": "Comédien",
+          "text": "Il a jusqu'à trois rôles visibles de tous. Chaque nuit, il peut en jouer un, sans jamais le reprendre."
+        },
+        "wildChild": {
+          "name": "Enfant Sauvage",
+          "text": "Il choisit un modèle la première nuit. Si son modèle tombe, il devient loup."
+        },
+        "dogWolf": {
+          "name": "Chien-Loup",
+          "text": "La première nuit, il choisit : chien fidèle au village ou loup de la meute."
+        },
+        "whiteWolf": {
+          "name": "Loup Blanc",
+          "text": "Il chasse avec la meute, mais une nuit sur deux il peut éliminer un autre loup. Il gagne s'il reste seul."
+        },
+        "piper": {
+          "name": "Joueur de Flûte",
+          "text": "Chaque nuit, il envoûte deux personnes. Il gagne quand tous les autres sont envoûtés."
+        },
+        "angel": {
+          "name": "Ange",
+          "text": "Avec lui, la partie commence par un vote. Il gagne s'il est chassé à ce vote ou dévoré la première nuit ; ensuite, c'est un villageois comme les autres."
+        },
+        "sectarian": {
+          "name": "Sectaire",
+          "text": "Le village est partagé en deux groupes, soleil et lune. Il gagne si tout l'autre groupe tombe et qu'il est encore debout."
+        }
+      },
+      "call": {
+        "thief": "Le Voleur ouvre les yeux et regarde les cartes du centre.",
+        "actor": "Le Comédien ouvre les yeux et choisit son rôle de la nuit.",
+        "cupid": "Cupidon ouvre les yeux et choisit deux personnes.",
+        "seer": "La Voyante ouvre les yeux et choisit qui elle veut connaître.",
+        "fox": "Le Renard ouvre les yeux et flaire trois voisins.",
+        "judge": "Le Juge ouvre les yeux et décide si l'on vote deux fois demain.",
+        "sisters": "Les Sœurs ouvrent les yeux et se reconnaissent.",
+        "brothers": "Les Frères ouvrent les yeux et se reconnaissent.",
+        "wildChild": "L'Enfant Sauvage ouvre les yeux et choisit son modèle.",
+        "dogWolf": "Le Chien-Loup ouvre les yeux et décide ce qu'il veut être.",
+        "raven": "Le Corbeau ouvre les yeux et choisit qui accuser.",
+        "protector": "Le Protecteur ouvre les yeux et choisit qui défendre.",
+        "wolves": "La meute ouvre les yeux et choisit sa victime.",
+        "littleGirl": "La Fille Curieuse ouvre les yeux et décide si elle espionne.",
+        "whiteWolf": "Le Loup Blanc ouvre les yeux et regarde sa meute.",
+        "fatherWolf": "Le Loup Père ouvre les yeux et décide s'il infecte la victime.",
+        "bigWolf": "Le Loup Affamé ouvre les yeux et cherche une autre victime.",
+        "witch": "La Sorcière ouvre les yeux et regarde ses potions.",
+        "piper": "Le Joueur de Flûte ouvre les yeux et joue sa mélodie."
+      },
+      "sleep": {
+        "thief": "Le Voleur ferme les yeux.",
+        "actor": "Le Comédien ferme les yeux.",
+        "cupid": "Cupidon ferme les yeux.",
+        "seer": "La Voyante ferme les yeux.",
+        "fox": "Le Renard ferme les yeux.",
+        "judge": "Le Juge ferme les yeux.",
+        "sisters": "Les Sœurs ferment les yeux.",
+        "brothers": "Les Frères ferment les yeux.",
+        "wildChild": "L'Enfant Sauvage ferme les yeux.",
+        "dogWolf": "Le Chien-Loup ferme les yeux.",
+        "raven": "Le Corbeau ferme les yeux.",
+        "protector": "Le Protecteur ferme les yeux.",
+        "wolves": "La meute ferme les yeux.",
+        "littleGirl": "La Fille Curieuse ferme les yeux.",
+        "whiteWolf": "Le Loup Blanc ferme les yeux.",
+        "fatherWolf": "Le Loup Père ferme les yeux.",
+        "bigWolf": "Le Loup Affamé ferme les yeux.",
+        "witch": "La Sorcière ferme les yeux.",
+        "piper": "Le Joueur de Flûte ferme les yeux."
+      },
+      "say": {
+        "nightfall": "La nuit tombe. Tout le monde ferme les yeux.",
+        "dawnNobody": "Le jour se lève sur le village. Cette nuit, personne n'est tombé.",
+        "dawnOne": "Le jour se lève sur le village. Cette nuit, quelqu'un est tombé.",
+        "dawnMany": "Le jour se lève sur le village. Cette nuit, plusieurs personnes sont tombées.",
+        "bear": "L'ours grogne. Il y a un loup tout près de son montreur.",
+        "look": "Avant de parler, regardez tous votre carte en secret.",
+        "election": "Le village choisit son Capitaine. Sa voix comptera double.",
+        "debate": "C'est l'heure de parler. Qui cache ses crocs ?",
+        "vote": "C'est l'heure de voter. Comptez jusqu'à trois et pointez du doigt en même temps.",
+        "secondVote": "Le Juge a parlé. Aujourd'hui, on vote encore une fois, sans débat."
+      },
+      "win": {
+        "village": "Le village a chassé le dernier loup. Le village gagne !",
+        "wolves": "On n'entend plus que des hurlements. La meute gagne !",
+        "lovers": "Il ne reste que l'amour. Les amoureux gagnent !",
+        "piper": "Tout le village danse au son de la flûte. Le Joueur de Flûte gagne !",
+        "sectarian": "Il ne reste personne de l'autre groupe. Le Sectaire gagne !",
+        "whiteWolf": "Une seule ombre sous la lune. Le Loup Blanc gagne !",
+        "angel": "C'est exactement ce qu'il voulait. L'Ange gagne !",
+        "nobody": "Le village est vide. Personne ne gagne."
+      },
+      "night": "Nuit {{n}}",
+      "day": "Jour {{n}}",
+      "opening": "Avant la première nuit",
+      "deal": {
+        "group": "Faites passer l'appareil : chacun touche son prénom et regarde sa carte sans que les autres la voient.",
+        "solo": "{{name}}, voici ta carte. Toi seul la vois.",
+        "all": "Nous l'avons tous vue",
+        "hold": "Appuie sans relâcher pour voir ta carte",
+        "done": "C'est fait",
+        "pass": "Seul {{name}} doit regarder.",
+        "trusted": "Tout le monde sait que {{name}} est de confiance.",
+        "stage": "Rôles du Comédien :",
+        "groups": "Groupe du soleil et groupe de la lune : regardez le symbole à côté de chaque prénom."
+      },
+      "secret": {
+        "infected": "Tu as été infecté : tu es maintenant un loup et tu gagnes avec la meute.",
+        "turned": "Tu es maintenant un loup et tu gagnes avec la meute.",
+        "lover": "Tu aimes {{name}}. Si l'un tombe, l'autre aussi.",
+        "model": "Ton modèle est {{name}}.",
+        "charmed": "Tu es sous le charme. Aussi : {{names}}.",
+        "charmedAlone": "Une flûte t'a envoûté.",
+        "pack": "Ta meute : {{names}}."
+      },
+      "awake": "Je suis réveillé",
+      "openHint": "Personne d'autre ne doit regarder l'écran.",
+      "sleepHint": "Pose l'appareil sur la table et ferme les yeux.",
+      "solosleep": "Tu dors. On entend des pas dans le village.",
+      "ask": {
+        "thief": "Tu échanges ta carte contre l'une de celles-ci ?",
+        "actor": "Quel rôle joues-tu cette nuit ?",
+        "cupid": "Choisis deux personnes qui tomberont amoureuses.",
+        "seer": "De qui veux-tu voir la carte ?",
+        "fox": "Choisis la personne au centre du groupe que tu vas flairer.",
+        "judge": "Deux votes demain ?",
+        "sisters": "Voici les sœurs :",
+        "brothers": "Voici les frères :",
+        "wildChild": "Qui sera ton modèle ?",
+        "dogWolf": "Que veux-tu être ?",
+        "raven": "Contre qui laisses-tu le mot ?",
+        "protector": "Qui défends-tu cette nuit ?",
+        "wolves": "Qui la meute dévore-t-elle ?",
+        "littleGirl": "Oses-tu espionner ? Une fois sur quatre, on la surprend.",
+        "whiteWolf": "Tu élimines un membre de ta meute ?",
+        "fatherWolf": "La victime est {{name}}. Tu en fais un loup ?",
+        "bigWolf": "Qui d'autre dévores-tu ?",
+        "witch": "Tu utilises une potion ?",
+        "piper": "Qui envoûtes-tu ?",
+        "hunter": "{{name}} était le Chasseur. Sur qui tire-t-il ?",
+        "heir": "{{name}} était le Capitaine. À qui laisse-t-il l'insigne ?",
+        "scapegoat": "{{name}} paie pour l'égalité. Qui pourra voter demain ?",
+        "servant": "{{name}} va être chassé. La Servante prend-elle sa carte ?"
+      },
+      "pass": "Pas cette nuit",
+      "swap": "Échanger",
+      "keep": "Garder la mienne",
+      "confirm": "Confirmer",
+      "healBtn": "Sauver {{name}}",
+      "poisonBtn": "Empoisonner {{name}}",
+      "poisonPick": "Touche quelqu'un pour l'empoisonner",
+      "noVictim": "Cette nuit, il n'y a personne à sauver.",
+      "potions": "Potions : {{heal}} pour sauver, {{poison}} de poison",
+      "peek": "Espionner",
+      "sleepOn": "Continuer à dormir",
+      "dog": "Chien fidèle",
+      "wolfChoice": "Loup",
+      "ghost": "Personne n'a cette carte. La nuit continue toute seule dans quelques secondes.",
+      "spent": "Tu ne peux rien faire cette nuit. Fais semblant un instant et continue.",
+      "result": {
+        "seer": "La carte de {{name}} : {{role}}",
+        "foxYes": "Ça sent le loup : il y en a au moins un parmi {{names}}.",
+        "foxNo": "Aucune trace de loup parmi {{names}}. Tu as perdu ton flair.",
+        "girl": "L'une de ces personnes est un loup : {{names}}.",
+        "girlOne": "Tu as vu {{names}} dans l'ombre.",
+        "caught": "On t'a surprise ! La meute vient te chercher."
+      },
+      "advice": "Ta meute propose : {{names}}",
+      "dawn": "Le jour se lève",
+      "quietNight": "Cette nuit, personne n'est tombé.",
+      "news": "Au village",
+      "fell": "{{name}} est hors jeu.",
+      "was": "Sa carte : {{role}}",
+      "hidden": "Sa carte reste secrète : la Servante l'a prise.",
+      "spared": "{{name}} est le Bouffon ! Il reste au village, mais il ne vote plus.",
+      "bearGrowls": "L'ours grogne : il y a un loup à côté de son montreur.",
+      "bearQuiet": "L'ours est calme.",
+      "powersLost": "Le village a éliminé son Doyen. Les villageois perdent leurs pouvoirs.",
+      "cause": {
+        "wolves": "Pendant la nuit",
+        "vote": "Le village a décidé",
+        "poison": "Par le poison",
+        "hunter": "Par la flèche du Chasseur",
+        "grief": "De chagrin, par amour",
+        "sick": "Par l'épée rouillée",
+        "white": "Par le Loup Blanc",
+        "scapegoat": "A payé pour l'égalité"
+      },
+      "look": {
+        "group": "Faites passer l'appareil : chacun regarde sa carte en secret. Quelque chose a peut-être changé.",
+        "solo": "Quelque chose a changé pour toi."
+      },
+      "election": {
+        "title": "Élection du Capitaine",
+        "group": "Votez, puis touchez la personne élue.",
+        "solo": "Pour qui votes-tu ? La voix du Capitaine compte double."
+      },
+      "debate": {
+        "title": "Débat",
+        "group": "Parlez, accusez, mentez. Quand vous êtes prêts, votez.",
+        "timer": "Temps de débat",
+        "speak": "Dis quelque chose au village",
+        "accuse": "Je soupçonne…",
+        "vouch": "Je fais confiance à…",
+        "seerWolf": "Je suis la Voyante : loup…",
+        "seerGood": "Je suis la Voyante : pas loup…",
+        "quiet": "Je préfère me taire",
+        "who": "De qui parles-tu ?",
+        "toVote": "Aller voter"
+      },
+      "vote": {
+        "title": "Vote",
+        "second": "Deuxième vote",
+        "group": "Pointez du doigt en même temps et touchez la personne qui a le plus de voix.",
+        "solo": "Qui veux-tu chasser du village ?",
+        "abstain": "Ne pas voter",
+        "tie": "Il y a égalité",
+        "noVote": "Tu ne peux pas voter aujourd'hui.",
+        "raven": "Le Corbeau a laissé un mot : {{name}} commence avec 2 voix contre.",
+        "sheriff": "La voix de {{name}} compte double.",
+        "only": "Votent aujourd'hui : {{names}}.",
+        "notVoting": "Ne votent pas : {{names}}."
+      },
+      "voteResult": {
+        "title": "Dépouillement",
+        "out": "Le village a choisi {{name}}.",
+        "tie": "Égalité : personne n'est chassé aujourd'hui.",
+        "goat": "Égalité : {{name}}, le Bouc Émissaire, paie.",
+        "votes": "{{n}} contre",
+        "votedFor": "vote contre {{name}}",
+        "blank": "ne vote pas"
+      },
+      "servantYes": "Oui, je la prends",
+      "servantNo": "Non",
+      "ghostView": "Tu es hors jeu. Maintenant tu es un fantôme et tu vois toutes les cartes.",
+      "skipEnd": "Voir la fin",
+      "over": {
+        "youWin": "Tu as gagné !",
+        "youLose": "Ce n'est pas pour cette fois.",
+        "who": "Qui était qui",
+        "won": "Gagne",
+        "again": "Rejouer",
+        "menu": "Changer les cartes ou les joueurs",
+        "alive": "Toujours debout"
+      },
+      "badge": {
+        "sheriff": "Capitaine",
+        "raven": "Mot du Corbeau",
+        "noVote": "Ne vote pas",
+        "sun": "Groupe du soleil",
+        "moon": "Groupe de la lune",
+        "dead": "Hors jeu"
+      },
+      "circle": "Le village",
+      "talk": {
+        "accuse": [
+          "Je garderais un œil sur {{name}}.",
+          "{{name}} cache quelque chose, je le sens.",
+          "Hier soir, j'ai entendu du bruit près de chez {{name}}."
+        ],
+        "vouch": [
+          "Je mettrais ma main au feu pour {{name}}.",
+          "{{name}} me semble digne de confiance.",
+          "Laissez {{name}} tranquille, ce n'est pas un loup."
+        ],
+        "deny": [
+          "Moi ? Je dors comme une souche !",
+          "Vous vous trompez sur moi.",
+          "Ceux qui m'accusent veulent vous égarer."
+        ],
+        "seerWolf": [
+          "Je suis la Voyante : {{name}} est un loup !",
+          "Je l'ai vu dans ma boule : {{name}} a des crocs.",
+          "Écoutez-moi, je suis la Voyante. {{name}} est de la meute."
+        ],
+        "seerGood": [
+          "Je suis la Voyante et {{name}} n'est pas un loup.",
+          "J'ai regardé {{name}} : pas un poil de loup.",
+          "Ma boule dit que {{name}} ne hurle pas."
+        ],
+        "unsure": [
+          "Je ne suis sûr de rien.",
+          "Réfléchissons bien avant de voter.",
+          "Vous avez tous l'air suspects aujourd'hui."
+        ],
+        "quiet": [
+          "…",
+          "Je préfère écouter.",
+          "Je ne dis rien aujourd'hui."
+        ]
+      },
+      "short": "J{{n}}",
+      "soloName": "Ton prénom au village"
     }
   },
   "stories": {
