@@ -548,6 +548,10 @@
       "nativity": {
         "title": "Monta o presépio",
         "description": "Põe cada figura no seu lugar, resolve adivinhas e cria o teu próprio presépio."
+      },
+      "wolfVillage": {
+        "title": "A aldeia dos lobos",
+        "description": "À noite os lobos caçam; de dia a aldeia vota. Joga contra vizinhos do computador ou junta o teu grupo: o ecrã faz de narrador."
       }
     },
     "ticTacToe": {
@@ -4328,6 +4332,462 @@
         "rock": "Pedra",
         "campfire": "Fogueira"
       }
+    },
+    "wolfVillage": {
+      "intro": "Há lobos disfarçados entre os vizinhos. À noite caçam. De dia, a aldeia fala e vota em quem sai.",
+      "solo": {
+        "name": "A solo",
+        "text": "Tu e vizinhos do computador que mentem, acusam e votam."
+      },
+      "group": {
+        "name": "Em grupo",
+        "text": "Um só aparelho no centro da mesa. Ele faz de narrador, com voz."
+      },
+      "players": "Jogadores",
+      "fewer": "Menos um",
+      "more": "Mais um",
+      "names": "Nomes, pela ordem em que estão sentados",
+      "player": "Jogador {{n}}",
+      "deckTitle": "Cartas",
+      "cards": "Ver as personagens",
+      "start": "Começar",
+      "back": "Voltar",
+      "quit": "Sair da partida",
+      "quitAsk": "Sair desta partida e voltar ao menu?",
+      "yes": "Sim",
+      "no": "Não",
+      "next": "Continuar",
+      "decks": {
+        "classic": {
+          "name": "Clássica",
+          "text": "Para aprender: as personagens de sempre."
+        },
+        "neighbours": {
+          "name": "Vizinhos com segredos",
+          "text": "Mais poderes na aldeia e um lobo que caça a dobrar."
+        },
+        "redMoon": {
+          "name": "Lua vermelha",
+          "text": "Ninguém é de confiança: lados que mudam e quem joga só para si."
+        },
+        "custom": {
+          "name": "Ao teu gosto",
+          "text": "Escolhe tu as cartas, uma a uma."
+        }
+      },
+      "count": "{{have}} de {{need}} cartas",
+      "problem": {
+        "size": "Tem de haver tantas cartas como jogadores.",
+        "wolves": "É preciso pelo menos um lobo da alcateia.",
+        "tooManyWolves": "Há lobos a mais: têm de ser menos de metade.",
+        "copies": "Há cartas repetidas que só podem sair uma vez."
+      },
+      "gamblerNote": "Com o Batoteiro juntam-se sozinhas duas cartas de aldeão e sobram duas, que ficam no centro.",
+      "sides": {
+        "wolves": {
+          "name": "Alcateia",
+          "goal": "Ganha se só restarem lobos."
+        },
+        "village": {
+          "name": "Aldeia",
+          "goal": "Ganha se não restar nenhum lobo."
+        },
+        "unsure": {
+          "name": "Indecisos",
+          "goal": "Começam com a aldeia, mas podem mudar."
+        },
+        "loner": {
+          "name": "Solitários",
+          "goal": "Cada um ganha à sua maneira."
+        }
+      },
+      "roles": {
+        "wolf": {
+          "name": "Lobo",
+          "text": "Todas as noites, a alcateia escolhe em conjunto quem devorar. De dia, disfarça."
+        },
+        "greedyWolf": {
+          "name": "Lobo Guloso",
+          "text": "Caça com a alcateia e depois repete: escolhe sozinho outra vítima. Perde a fome quando cai o primeiro lobo."
+        },
+        "alphaWolf": {
+          "name": "Lobo Alfa",
+          "text": "Uma única vez pode poupar a vítima e juntá-la em segredo à alcateia."
+        },
+        "villager": {
+          "name": "Aldeão",
+          "text": "Não tem poderes: só a sua palavra, o seu faro e o seu voto."
+        },
+        "trusted": {
+          "name": "Vizinho de Confiança",
+          "text": "Apresenta-se com a carta à vista: está com a aldeia e ninguém duvida."
+        },
+        "seer": {
+          "name": "Vidente",
+          "text": "Todas as noites vê a carta de outra pessoa."
+        },
+        "apothecary": {
+          "name": "Boticária",
+          "text": "Guarda dois frascos de um só uso: com o remédio salva a vítima desta noite e com o veneno derruba quem quiser."
+        },
+        "hunter": {
+          "name": "Caçador",
+          "text": "Quando cai, dispara a última flecha e leva alguém consigo. Se o envenenarem, não tem tempo."
+        },
+        "matchmaker": {
+          "name": "Casamenteira",
+          "text": "Na primeira noite junta duas pessoas, que terão a mesma sorte: se uma cair, a outra também cai. De lados diferentes, só ganham se ficarem a sós."
+        },
+        "watchman": {
+          "name": "Guarda-Noturno",
+          "text": "Faz a ronda com a lanterna depois de os lobos caçarem: pode espreitar e ver duas pessoas, uma delas lobo. Se o apanharem, é ele que cai."
+        },
+        "guardian": {
+          "name": "Guardião",
+          "text": "Todas as noites fica de guarda a uma casa, até à sua, e ali os lobos não entram. Não pode repetir a casa duas noites seguidas."
+        },
+        "elder": {
+          "name": "Decana",
+          "text": "É rija: o primeiro ataque dos lobos não a derruba. Se for alguém da aldeia a fazê-lo, os aldeões ficam sem poderes."
+        },
+        "unlucky": {
+          "name": "Azarado",
+          "text": "O azar persegue-o: quando há empate, sai ele. Antes de sair escolhe quem vota no dia seguinte."
+        },
+        "jester": {
+          "name": "Bobo",
+          "text": "Se o escolherem na votação, todos se riem, ele fica e perde o voto para sempre."
+        },
+        "twins": {
+          "name": "Gémeas",
+          "text": "Duas cartas que andam juntas. Na primeira noite veem-se e já sabem em quem confiar."
+        },
+        "triplets": {
+          "name": "Trigémeos",
+          "text": "Três cartas que andam juntas. Na primeira noite veem-se."
+        },
+        "tracker": {
+          "name": "Batedora",
+          "text": "Procura pegadas em três casas seguidas. Enquanto houver rasto de lobo, pode continuar; quando não houver nada, perde a pista para sempre."
+        },
+        "shepherd": {
+          "name": "Pastora",
+          "text": "O seu cão dorme aos seus pés e ladra ao amanhecer se houver um lobo numa das duas casas ao lado."
+        },
+        "crier": {
+          "name": "Pregoeiro",
+          "text": "Uma vez por partida deixa preparado um anúncio: no dia seguinte haverá duas votações."
+        },
+        "blacksmith": {
+          "name": "Ferreiro",
+          "text": "Se o devorarem, o lobo mais próximo para a sua esquerda pica-se num ferro enferrujado e cai na noite seguinte."
+        },
+        "gossip": {
+          "name": "Coscuvilheira",
+          "text": "Todas as noites pode espalhar um boato sobre alguém, que começa a votação com dois votos contra."
+        },
+        "gambler": {
+          "name": "Batoteiro",
+          "text": "Na primeira noite vê as duas cartas que sobram e pode ficar com uma. Se as duas forem lobos, não tem escolha."
+        },
+        "heiress": {
+          "name": "Herdeira",
+          "text": "Quando a aldeia expulsa alguém, pode ficar com a carta antes de ser virada e viver com ela a partir daí."
+        },
+        "puppeteer": {
+          "name": "Marionetista",
+          "text": "Tem até três marionetas à vista de todos. Em cada noite pode usar o poder de uma, que não volta a atuar."
+        },
+        "orphan": {
+          "name": "Órfão",
+          "text": "Na primeira noite escolhe quem admira. Se essa pessoa cair, foge com os lobos."
+        },
+        "halfWolf": {
+          "name": "Meio-Lobo",
+          "text": "Tem sangue dos dois lados. Na primeira noite decide se fica com a aldeia ou com a alcateia."
+        },
+        "loneWolf": {
+          "name": "Lobo Solitário",
+          "text": "Finge caçar com os outros, mas nas noites pares pode livrar-se de outro lobo. Ganha se acabar sozinho."
+        },
+        "fiddler": {
+          "name": "Violinista",
+          "text": "Todas as noites a sua música enfeitiça duas pessoas. Ganha quando não restar ninguém por enfeitiçar."
+        },
+        "martyr": {
+          "name": "Mártir",
+          "text": "Quer ir-se embora quanto antes: vota-se antes da primeira noite e ganha se o expulsarem aí ou se os lobos o devorarem nessa mesma noite. Se não, é mais um aldeão."
+        },
+        "grudge": {
+          "name": "Rancoroso",
+          "text": "A aldeia vive nas duas margens do rio: sol e lua. Não suporta os da outra margem e ganha se caírem todos antes dele."
+        }
+      },
+      "call": {
+        "gambler": "O Batoteiro abre os olhos e vê as cartas que sobram.",
+        "puppeteer": "O Marionetista abre os olhos e escolhe uma marioneta.",
+        "matchmaker": "A Casamenteira abre os olhos e junta duas pessoas.",
+        "seer": "A Vidente abre os olhos e escolhe quem quer conhecer.",
+        "tracker": "A Batedora abre os olhos e procura pegadas em três casas.",
+        "crier": "O Pregoeiro abre os olhos e decide se amanhã há anúncio.",
+        "twins": "As Gémeas abrem os olhos e cumprimentam-se.",
+        "triplets": "Os Trigémeos abrem os olhos e cumprimentam-se.",
+        "orphan": "O Órfão abre os olhos e escolhe quem admira.",
+        "halfWolf": "O Meio-Lobo abre os olhos e decide de que lado está.",
+        "gossip": "A Coscuvilheira abre os olhos e escolhe sobre quem espalhar um boato.",
+        "guardian": "O Guardião abre os olhos e escolhe onde ficar de guarda.",
+        "wolves": "A alcateia abre os olhos e escolhe a sua vítima.",
+        "watchman": "O Guarda-Noturno abre os olhos e decide se acende a lanterna.",
+        "loneWolf": "O Lobo Solitário abre os olhos e olha de lado para a alcateia.",
+        "alphaWolf": "O Lobo Alfa abre os olhos e decide se junta a vítima à alcateia.",
+        "greedyWolf": "O Lobo Guloso abre os olhos e procura uma segunda dentada.",
+        "apothecary": "A Boticária abre os olhos e vê os seus frascos.",
+        "fiddler": "O Violinista abre os olhos e toca o seu violino."
+      },
+      "sleep": {
+        "gambler": "O Batoteiro fecha os olhos.",
+        "puppeteer": "O Marionetista fecha os olhos.",
+        "matchmaker": "A Casamenteira fecha os olhos.",
+        "seer": "A Vidente fecha os olhos.",
+        "tracker": "A Batedora fecha os olhos.",
+        "crier": "O Pregoeiro fecha os olhos.",
+        "twins": "As Gémeas fecham os olhos.",
+        "triplets": "Os Trigémeos fecham os olhos.",
+        "orphan": "O Órfão fecha os olhos.",
+        "halfWolf": "O Meio-Lobo fecha os olhos.",
+        "gossip": "A Coscuvilheira fecha os olhos.",
+        "guardian": "O Guardião fecha os olhos.",
+        "wolves": "A alcateia fecha os olhos.",
+        "watchman": "O Guarda-Noturno fecha os olhos.",
+        "loneWolf": "O Lobo Solitário fecha os olhos.",
+        "alphaWolf": "O Lobo Alfa fecha os olhos.",
+        "greedyWolf": "O Lobo Guloso fecha os olhos.",
+        "apothecary": "A Boticária fecha os olhos.",
+        "fiddler": "O Violinista fecha os olhos."
+      },
+      "say": {
+        "nightfall": "Cai a noite. Toda a gente fecha os olhos.",
+        "dawnNobody": "Amanhece na aldeia. Esta noite não caiu ninguém.",
+        "dawnOne": "Amanhece na aldeia. Esta noite caiu alguém.",
+        "dawnMany": "Amanhece na aldeia. Esta noite caiu mais do que uma pessoa.",
+        "bark": "O cão da Pastora ladra. Há um lobo na casa ao lado.",
+        "look": "Antes de falar, vejam todos a vossa carta em segredo.",
+        "election": "A aldeia escolhe o seu Regedor. O voto dele vale a dobrar.",
+        "debate": "É hora de falar. Quem esconde os dentes?",
+        "vote": "É hora de votar. Contem até três e apontem ao mesmo tempo.",
+        "secondVote": "Anúncio do Pregoeiro! Hoje vota-se outra vez, sem debate."
+      },
+      "win": {
+        "village": "A aldeia expulsou o último lobo. Ganha a aldeia!",
+        "wolves": "Agora só se ouvem uivos. Ganha a alcateia!",
+        "lovers": "Só resta o amor. Ganham os apaixonados!",
+        "fiddler": "Toda a aldeia dança ao som do violino. Ganha o Violinista!",
+        "grudge": "Não resta ninguém na outra margem. Ganha o Rancoroso!",
+        "loneWolf": "Uma única sombra sob a lua. Ganha o Lobo Solitário!",
+        "martyr": "Era mesmo o que queria. Ganha o Mártir!",
+        "nobody": "A aldeia ficou vazia. Não ganha ninguém."
+      },
+      "night": "Noite {{n}}",
+      "day": "Dia {{n}}",
+      "opening": "Antes da primeira noite",
+      "deal": {
+        "group": "Passem o aparelho: cada pessoa toca no seu nome e vê a sua carta sem que os outros a vejam.",
+        "solo": "{{name}}, esta é a tua carta. Só tu a vês.",
+        "all": "Já todos vimos",
+        "hold": "Mantém premido para ver a tua carta",
+        "done": "Já está",
+        "pass": "Só {{name}} deve olhar.",
+        "trusted": "Todos sabem que {{name}} é de confiança.",
+        "stage": "Marionetas do Marionetista:",
+        "groups": "Margem do sol e margem da lua: vejam o símbolo junto a cada nome."
+      },
+      "secret": {
+        "infected": "O Lobo Alfa juntou-te à alcateia: agora és lobo e ganhas com ela.",
+        "turned": "Agora és lobo e ganhas com a alcateia.",
+        "lover": "Juntaram-te com {{name}}. Se cair, tu também cais.",
+        "model": "Admiras {{name}}.",
+        "charmed": "A música enfeitiçou-te. Também: {{names}}.",
+        "charmedAlone": "A música de um violino enfeitiçou-te.",
+        "pack": "A tua alcateia: {{names}}."
+      },
+      "awake": "Estou acordado",
+      "openHint": "Mais ninguém deve olhar para o ecrã.",
+      "sleepHint": "Deixa o aparelho na mesa e fecha os olhos.",
+      "solosleep": "Estás a dormir. Na aldeia ouvem-se passos.",
+      "ask": {
+        "gambler": "Ficas com uma das cartas que sobram?",
+        "puppeteer": "Que marioneta usas esta noite?",
+        "matchmaker": "Escolhe duas pessoas para as juntares.",
+        "seer": "De quem queres ver a carta?",
+        "tracker": "Escolhe a casa do centro: vais procurar pegadas nela e nas duas ao lado.",
+        "crier": "Amanhã haverá duas votações?",
+        "twins": "Estas são as gémeas:",
+        "triplets": "Estes são os trigémeos:",
+        "orphan": "Quem admiras?",
+        "halfWolf": "De que lado estás?",
+        "gossip": "Sobre quem espalhas o boato?",
+        "guardian": "De que casa ficas de guarda?",
+        "wolves": "Quem é que a alcateia devora?",
+        "watchman": "Acendes a lanterna? Uma em cada quatro vezes é apanhado.",
+        "loneWolf": "Livras-te de alguém da alcateia?",
+        "alphaWolf": "A vítima é {{name}}. Juntas à alcateia?",
+        "greedyWolf": "Quem mais devoras?",
+        "apothecary": "Usas algum frasco?",
+        "fiddler": "Quem enfeitiças?",
+        "hunter": "{{name}} era o Caçador. Em quem dispara?",
+        "heir": "{{name}} era o Regedor. A quem deixa o cargo?",
+        "unlucky": "{{name}} paga pelo empate. Quem poderá votar amanhã?",
+        "heiress": "Vão expulsar {{name}}. A Herdeira fica com a carta?"
+      },
+      "pass": "Esta noite não",
+      "swap": "Trocar",
+      "keep": "Ficar com a minha",
+      "confirm": "Confirmar",
+      "healBtn": "Salvar {{name}}",
+      "poisonBtn": "Envenenar {{name}}",
+      "poisonPick": "Toca em alguém para envenenar",
+      "noVictim": "Esta noite não há ninguém para salvar.",
+      "potions": "Frascos: {{heal}} de remédio, {{poison}} de veneno",
+      "peek": "Acender a lanterna",
+      "sleepOn": "Continuar a dormir",
+      "dog": "Com a aldeia",
+      "wolfChoice": "Com a alcateia",
+      "ghost": "Ninguém tem esta carta. A noite continua sozinha dentro de segundos.",
+      "spent": "Esta noite não podes fazer nada. Disfarça um pouco e continua.",
+      "result": {
+        "seer": "A carta de {{name}} é: {{role}}",
+        "tracksYes": "Há pegadas de lobo numa destas casas: {{names}}.",
+        "tracksNo": "Nem uma pegada de lobo nestas casas: {{names}}. Perdeste a pista.",
+        "girl": "Uma destas pessoas é lobo: {{names}}.",
+        "girlOne": "Viste {{names}} entre as sombras.",
+        "caught": "Apanharam-te! A alcateia vem atrás de ti."
+      },
+      "advice": "A tua alcateia propõe: {{names}}",
+      "dawn": "Amanhece",
+      "quietNight": "Esta noite não caiu ninguém.",
+      "news": "Na aldeia",
+      "fell": "{{name}} caiu.",
+      "was": "A sua carta: {{role}}",
+      "hidden": "A carta não se mostra: a Herdeira ficou com ela.",
+      "spared": "{{name}} é o Bobo! Fica na aldeia, mas já não vota.",
+      "dogBarks": "O cão ladra: há um lobo numa casa ao lado da Pastora.",
+      "dogSleeps": "O cão da Pastora dorme tranquilo.",
+      "powersLost": "A aldeia acabou com a sua Decana. Os aldeões perdem os poderes.",
+      "cause": {
+        "wolves": "Caiu de noite",
+        "vote": "Decidiu a aldeia",
+        "poison": "Caiu pelo veneno",
+        "hunter": "Pela flecha do Caçador",
+        "grief": "De desgosto, por amor",
+        "sick": "Pelo ferro enferrujado",
+        "white": "Pelo Lobo Solitário",
+        "unlucky": "Saiu por causa do empate"
+      },
+      "look": {
+        "group": "Passem o aparelho: cada pessoa vê a sua carta em segredo. Pode haver mudanças.",
+        "solo": "Algo mudou para ti."
+      },
+      "election": {
+        "title": "Eleição do Regedor",
+        "group": "Votem e toquem em quem ganhou.",
+        "solo": "Em quem votas? O voto do Regedor vale a dobrar."
+      },
+      "debate": {
+        "title": "Debate",
+        "group": "Falem, acusem, mintam. Quando estiverem prontos, votem.",
+        "timer": "Tempo de debate",
+        "speak": "Diz algo à aldeia",
+        "accuse": "Suspeito de…",
+        "vouch": "Confio em…",
+        "seerWolf": "Sou a Vidente: é lobo…",
+        "seerGood": "Sou a Vidente: não é lobo…",
+        "quiet": "Prefiro calar-me",
+        "who": "De quem falas?",
+        "toVote": "Ir votar"
+      },
+      "vote": {
+        "title": "Votação",
+        "second": "Segunda votação",
+        "group": "Apontem ao mesmo tempo e toquem em quem tiver mais votos.",
+        "solo": "Quem queres expulsar da aldeia?",
+        "abstain": "Não votar",
+        "tie": "Há empate",
+        "noVote": "Hoje não podes votar.",
+        "gossip": "A Coscuvilheira espalhou um boato: {{name}} começa com 2 votos contra.",
+        "mayor": "O voto de {{name}} vale a dobrar.",
+        "only": "Hoje só votam: {{names}}.",
+        "notVoting": "Não votam: {{names}}."
+      },
+      "voteResult": {
+        "title": "Contagem",
+        "out": "A aldeia escolheu {{name}}.",
+        "tie": "Empate: hoje ninguém é expulso.",
+        "jinx": "Empate: sai {{name}}, o Azarado.",
+        "votes": "{{n}} contra",
+        "votedFor": "vota em {{name}}",
+        "blank": "não vota"
+      },
+      "heiressYes": "Sim, fico com ela",
+      "heiressNo": "Não",
+      "ghostView": "Caíste. Agora és um fantasma e vês todas as cartas.",
+      "skipEnd": "Ver como acaba",
+      "over": {
+        "youWin": "Ganhaste!",
+        "youLose": "Desta vez não deu.",
+        "who": "Quem era quem",
+        "won": "Ganha",
+        "again": "Outra partida",
+        "menu": "Mudar cartas ou jogadores",
+        "alive": "Continua de pé"
+      },
+      "badge": {
+        "mayor": "Regedor",
+        "gossip": "Boato da Coscuvilheira",
+        "noVote": "Não vota",
+        "sun": "Margem do sol",
+        "moon": "Margem da lua",
+        "dead": "Caiu"
+      },
+      "circle": "A aldeia",
+      "talk": {
+        "accuse": [
+          "Eu não tirava os olhos de {{name}}.",
+          "{{name}} esconde alguma coisa, cheira-me.",
+          "Ontem à noite ouvi barulhos perto da casa de {{name}}."
+        ],
+        "vouch": [
+          "Ponho as mãos no fogo por {{name}}.",
+          "{{name}} parece-me de confiança.",
+          "Deixem {{name}} em paz, não é lobo."
+        ],
+        "deny": [
+          "Eu? Mas se durmo como uma pedra!",
+          "Estão enganados comigo.",
+          "Quem me acusa quer despistar-vos."
+        ],
+        "seerWolf": [
+          "Sou a Vidente: {{name}} é lobo!",
+          "Vi na minha bola de cristal: {{name}} tem presas.",
+          "Ouçam-me, sou a Vidente. {{name}} é da alcateia."
+        ],
+        "seerGood": [
+          "Sou a Vidente e {{name}} não é lobo.",
+          "Olhei para {{name}}: não tem pelo de lobo.",
+          "A minha bola de cristal diz que {{name}} não uiva."
+        ],
+        "unsure": [
+          "Não tenho a certeza de nada.",
+          "Pensemos bem antes de votar.",
+          "Hoje todos parecem suspeitos."
+        ],
+        "quiet": [
+          "…",
+          "Prefiro ouvir.",
+          "Hoje não digo nada."
+        ]
+      },
+      "short": "J{{n}}",
+      "soloName": "O teu nome na aldeia"
     }
   },
   "stories": {

@@ -548,6 +548,10 @@
       "nativity": {
         "title": "Build the Nativity Scene",
         "description": "Put every figure in its place, solve riddles and create your own Nativity scene."
+      },
+      "wolfVillage": {
+        "title": "Village of Wolves",
+        "description": "At night the wolves hunt; by day the village votes. Play against computer neighbours or gather your group: the screen is the narrator."
       }
     },
     "ticTacToe": {
@@ -4323,6 +4327,462 @@
         "rock": "Rock",
         "campfire": "Campfire"
       }
+    },
+    "wolfVillage": {
+      "intro": "Wolves in disguise live among the neighbours. At night they hunt. By day, the village talks and votes someone out.",
+      "solo": {
+        "name": "On your own",
+        "text": "You and computer neighbours who lie, accuse and vote."
+      },
+      "group": {
+        "name": "As a group",
+        "text": "One device in the middle of the table. It is the narrator, voice included."
+      },
+      "players": "Players",
+      "fewer": "One fewer",
+      "more": "One more",
+      "names": "Names, in the order you are sitting",
+      "player": "Player {{n}}",
+      "deckTitle": "Cards",
+      "cards": "See the characters",
+      "start": "Start",
+      "back": "Back",
+      "quit": "Leave the game",
+      "quitAsk": "Leave this game and go back to the menu?",
+      "yes": "Yes",
+      "no": "No",
+      "next": "Continue",
+      "decks": {
+        "classic": {
+          "name": "Classic",
+          "text": "To learn with: the characters everyone knows."
+        },
+        "neighbours": {
+          "name": "Neighbours with secrets",
+          "text": "More powers in the village and a wolf that hunts twice."
+        },
+        "redMoon": {
+          "name": "Red moon",
+          "text": "Trust nobody: sides that change and people who play for themselves."
+        },
+        "custom": {
+          "name": "Your own mix",
+          "text": "Pick the cards yourself, one by one."
+        }
+      },
+      "count": "{{have}} of {{need}} cards",
+      "problem": {
+        "size": "There must be as many cards as players.",
+        "wolves": "You need at least one wolf from the pack.",
+        "tooManyWolves": "Too many wolves: they must be fewer than half.",
+        "copies": "Some cards are repeated but can only appear once."
+      },
+      "gamblerNote": "With the Card Sharp, two villager cards are added automatically and two are left over in the middle.",
+      "sides": {
+        "wolves": {
+          "name": "Pack",
+          "goal": "Wins if only wolves are left."
+        },
+        "village": {
+          "name": "Village",
+          "goal": "Wins if no wolf is left."
+        },
+        "unsure": {
+          "name": "Undecided",
+          "goal": "They start with the village, but may switch."
+        },
+        "loner": {
+          "name": "Loners",
+          "goal": "Each one wins in their own way."
+        }
+      },
+      "roles": {
+        "wolf": {
+          "name": "Wolf",
+          "text": "Every night the pack chooses together who to devour. By day, act innocent."
+        },
+        "greedyWolf": {
+          "name": "Greedy Wolf",
+          "text": "Hunts with the pack and then has seconds: picks another victim alone. The appetite goes once the first wolf falls."
+        },
+        "alphaWolf": {
+          "name": "Alpha Wolf",
+          "text": "Just once, can spare the victim and secretly bring them into the pack."
+        },
+        "villager": {
+          "name": "Villager",
+          "text": "No powers: only their word, their instinct and their vote."
+        },
+        "trusted": {
+          "name": "Trusted Neighbour",
+          "text": "Starts with their card face up: they are with the village and nobody doubts it."
+        },
+        "seer": {
+          "name": "Seer",
+          "text": "Every night, looks at another person's card."
+        },
+        "apothecary": {
+          "name": "Apothecary",
+          "text": "Keeps two single-use bottles: the remedy saves tonight's victim and the poison brings down anyone they like."
+        },
+        "hunter": {
+          "name": "Hunter",
+          "text": "On falling, shoots a last arrow and takes someone along. If poisoned, there is no time to shoot."
+        },
+        "matchmaker": {
+          "name": "Matchmaker",
+          "text": "On the first night, pairs up two people who will share their fate: if one falls, so does the other. From different sides, they only win by being left alone together."
+        },
+        "watchman": {
+          "name": "Night Watchman",
+          "text": "Does the rounds with a lantern after the wolves have hunted: can peek and see two people, one of them a wolf. If caught, the Watchman falls instead."
+        },
+        "guardian": {
+          "name": "Guardian",
+          "text": "Each night, stands guard at one house, their own included, and no wolf gets in. Never the same house two nights running."
+        },
+        "elder": {
+          "name": "Matriarch",
+          "text": "A tough one: the wolves' first attack does not bring her down. If someone from the village does, the villagers are left without powers."
+        },
+        "unlucky": {
+          "name": "Jinx",
+          "text": "Bad luck follows them around: when there is a tie, they are the one to go. Before leaving, they pick who votes the next day."
+        },
+        "jester": {
+          "name": "Jester",
+          "text": "If chosen in the vote, everyone laughs, the Jester stays and loses the vote for good."
+        },
+        "twins": {
+          "name": "Twins",
+          "text": "Two cards that go together. On the first night they see each other and know who to trust."
+        },
+        "triplets": {
+          "name": "Triplets",
+          "text": "Three cards that go together. On the first night they see each other."
+        },
+        "tracker": {
+          "name": "Tracker",
+          "text": "Looks for footprints at three houses in a row. While there are wolf tracks, the search can go on; the first time there are none, the trail is lost for good."
+        },
+        "shepherd": {
+          "name": "Shepherd",
+          "text": "Their dog sleeps at their feet and barks at dawn if a wolf lives in either house next door."
+        },
+        "crier": {
+          "name": "Town Crier",
+          "text": "Once per game, prepares an announcement: the next day there will be two votes."
+        },
+        "blacksmith": {
+          "name": "Blacksmith",
+          "text": "If devoured, the nearest wolf to the left steps on a rusty iron and falls the following night."
+        },
+        "gossip": {
+          "name": "Gossip",
+          "text": "Each night, can spread a rumour about someone, who starts the vote with two votes against them."
+        },
+        "gambler": {
+          "name": "Card Sharp",
+          "text": "On the first night, looks at the two spare cards and can keep one. If both are wolves, there is no choice."
+        },
+        "heiress": {
+          "name": "Heiress",
+          "text": "When the village sends someone away, she can keep their card before it is turned over and live with it from then on."
+        },
+        "puppeteer": {
+          "name": "Puppeteer",
+          "text": "Has up to three puppets in plain sight. Each night can use the power of one, and that one never performs again."
+        },
+        "orphan": {
+          "name": "Orphan",
+          "text": "On the first night, chooses someone to admire. If that person falls, the Orphan runs off with the wolves."
+        },
+        "halfWolf": {
+          "name": "Half-Wolf",
+          "text": "Has blood from both sides. On the first night, decides whether to stay with the village or the pack."
+        },
+        "loneWolf": {
+          "name": "Lone Wolf",
+          "text": "Pretends to hunt with the others, but on even nights can get rid of another wolf. Wins by ending up alone."
+        },
+        "fiddler": {
+          "name": "Fiddler",
+          "text": "Each night, the music bewitches two people. Wins when nobody is left unbewitched."
+        },
+        "martyr": {
+          "name": "Martyr",
+          "text": "Wants to leave as soon as possible: there is a vote before the first night, and the Martyr wins if sent away then or devoured that same night. Otherwise, just another villager."
+        },
+        "grudge": {
+          "name": "Grudge-Holder",
+          "text": "The village lives on both banks of the river: sun and moon. Cannot stand the other bank and wins if all of them fall first."
+        }
+      },
+      "call": {
+        "gambler": "The Card Sharp opens their eyes and looks at the spare cards.",
+        "puppeteer": "The Puppeteer opens their eyes and picks a puppet.",
+        "matchmaker": "The Matchmaker opens their eyes and pairs up two people.",
+        "seer": "The Seer opens their eyes and chooses who to look at.",
+        "tracker": "The Tracker opens their eyes and looks for footprints at three houses.",
+        "crier": "The Town Crier opens their eyes and decides whether to make an announcement tomorrow.",
+        "twins": "The Twins open their eyes and greet each other.",
+        "triplets": "The Triplets open their eyes and greet each other.",
+        "orphan": "The Orphan opens their eyes and chooses who to admire.",
+        "halfWolf": "The Half-Wolf opens their eyes and picks a side.",
+        "gossip": "The Gossip opens their eyes and chooses who to spread a rumour about.",
+        "guardian": "The Guardian opens their eyes and chooses where to stand guard.",
+        "wolves": "The pack open their eyes and choose their victim.",
+        "watchman": "The Night Watchman opens their eyes and decides whether to light the lantern.",
+        "loneWolf": "The Lone Wolf opens their eyes and glances at the pack.",
+        "alphaWolf": "The Alpha Wolf opens their eyes and decides whether the victim joins the pack.",
+        "greedyWolf": "The Greedy Wolf opens their eyes and looks for a second bite.",
+        "apothecary": "The Apothecary opens their eyes and checks the bottles.",
+        "fiddler": "The Fiddler opens their eyes and plays the fiddle."
+      },
+      "sleep": {
+        "gambler": "The Card Sharp closes their eyes.",
+        "puppeteer": "The Puppeteer closes their eyes.",
+        "matchmaker": "The Matchmaker closes their eyes.",
+        "seer": "The Seer closes their eyes.",
+        "tracker": "The Tracker closes their eyes.",
+        "crier": "The Town Crier closes their eyes.",
+        "twins": "The Twins close their eyes.",
+        "triplets": "The Triplets close their eyes.",
+        "orphan": "The Orphan closes their eyes.",
+        "halfWolf": "The Half-Wolf closes their eyes.",
+        "gossip": "The Gossip closes their eyes.",
+        "guardian": "The Guardian closes their eyes.",
+        "wolves": "The pack close their eyes.",
+        "watchman": "The Night Watchman closes their eyes.",
+        "loneWolf": "The Lone Wolf closes their eyes.",
+        "alphaWolf": "The Alpha Wolf closes their eyes.",
+        "greedyWolf": "The Greedy Wolf closes their eyes.",
+        "apothecary": "The Apothecary closes their eyes.",
+        "fiddler": "The Fiddler closes their eyes."
+      },
+      "say": {
+        "nightfall": "Night falls. Everybody, close your eyes.",
+        "dawnNobody": "The sun rises over the village. Nobody fell last night.",
+        "dawnOne": "The sun rises over the village. Someone fell last night.",
+        "dawnMany": "The sun rises over the village. More than one person fell last night.",
+        "bark": "The Shepherd's dog barks. There is a wolf next door.",
+        "look": "Before you talk, everyone look at your card in secret.",
+        "election": "The village chooses its Mayor. The Mayor's vote counts double.",
+        "debate": "Time to talk. Who is hiding their fangs?",
+        "vote": "Time to vote. Count to three and point at the same time.",
+        "secondVote": "Hear ye! The Town Crier calls another vote today, with no debate."
+      },
+      "win": {
+        "village": "The village has driven out the last wolf. The village wins!",
+        "wolves": "Only howls can be heard now. The pack wins!",
+        "lovers": "Only love remains. The lovers win!",
+        "fiddler": "The whole village dances to the fiddle. The Fiddler wins!",
+        "grudge": "Nobody is left on the other bank. The Grudge-Holder wins!",
+        "loneWolf": "A single shadow under the moon. The Lone Wolf wins!",
+        "martyr": "That was the plan all along. The Martyr wins!",
+        "nobody": "The village is empty. Nobody wins."
+      },
+      "night": "Night {{n}}",
+      "day": "Day {{n}}",
+      "opening": "Before the first night",
+      "deal": {
+        "group": "Pass the device around: each person taps their name and looks at their card without anyone else seeing it.",
+        "solo": "{{name}}, this is your card. Only you can see it.",
+        "all": "We have all seen ours",
+        "hold": "Press and hold to see your card",
+        "done": "Done",
+        "pass": "Only {{name}} should look.",
+        "trusted": "Everyone knows that {{name}} can be trusted.",
+        "stage": "The Puppeteer's puppets:",
+        "groups": "Sun bank and moon bank: check the symbol next to each name."
+      },
+      "secret": {
+        "infected": "The Alpha Wolf has brought you into the pack: you are now a wolf and win with them.",
+        "turned": "You are now a wolf and win with the pack.",
+        "lover": "You have been paired with {{name}}. If they fall, so do you.",
+        "model": "You admire {{name}}.",
+        "charmed": "The music has bewitched you. Also: {{names}}.",
+        "charmedAlone": "The music of a fiddle has bewitched you.",
+        "pack": "Your pack: {{names}}."
+      },
+      "awake": "I'm awake",
+      "openHint": "Nobody else should look at the screen.",
+      "sleepHint": "Leave the device on the table and close your eyes.",
+      "solosleep": "You are asleep. Footsteps can be heard in the village.",
+      "ask": {
+        "gambler": "Will you keep one of the spare cards?",
+        "puppeteer": "Which puppet will you use tonight?",
+        "matchmaker": "Choose two people to pair up.",
+        "seer": "Whose card do you want to see?",
+        "tracker": "Choose the middle house: you will search it and the two next door.",
+        "crier": "Two votes tomorrow?",
+        "twins": "These are the twins:",
+        "triplets": "These are the triplets:",
+        "orphan": "Who do you admire?",
+        "halfWolf": "Whose side are you on?",
+        "gossip": "Who is the rumour about?",
+        "guardian": "Which house do you guard?",
+        "wolves": "Who does the pack devour?",
+        "watchman": "Light the lantern? One time in four you get caught.",
+        "loneWolf": "Get rid of one of the pack?",
+        "alphaWolf": "The victim is {{name}}. Bring them into the pack?",
+        "greedyWolf": "Who else do you devour?",
+        "apothecary": "Will you use a bottle?",
+        "fiddler": "Who do you bewitch?",
+        "hunter": "{{name}} was the Hunter. Who gets the last arrow?",
+        "heir": "{{name}} was the Mayor. Who takes over?",
+        "unlucky": "{{name}} pays for the tie. Who may vote tomorrow?",
+        "heiress": "{{name}} is about to leave. Does the Heiress keep their card?"
+      },
+      "pass": "Not tonight",
+      "swap": "Swap",
+      "keep": "Keep mine",
+      "confirm": "Confirm",
+      "healBtn": "Save {{name}}",
+      "poisonBtn": "Poison {{name}}",
+      "poisonPick": "Tap someone to poison them",
+      "noVictim": "There is nobody to save tonight.",
+      "potions": "Bottles: {{heal}} of remedy, {{poison}} of poison",
+      "peek": "Light the lantern",
+      "sleepOn": "Stay asleep",
+      "dog": "With the village",
+      "wolfChoice": "With the pack",
+      "ghost": "Nobody has this card. The night goes on by itself in a few seconds.",
+      "spent": "There is nothing you can do tonight. Pretend for a moment and continue.",
+      "result": {
+        "seer": "{{name}}'s card is: {{role}}",
+        "tracksYes": "There are wolf tracks at one of these houses: {{names}}.",
+        "tracksNo": "Not a single wolf track at these houses: {{names}}. You have lost the trail.",
+        "girl": "One of these people is a wolf: {{names}}.",
+        "girlOne": "You saw {{names}} in the shadows.",
+        "caught": "They have caught you! The pack is coming for you."
+      },
+      "advice": "Your pack suggests: {{names}}",
+      "dawn": "Sunrise",
+      "quietNight": "Nobody fell last night.",
+      "news": "In the village",
+      "fell": "{{name}} has fallen.",
+      "was": "Their card: {{role}}",
+      "hidden": "Their card stays secret: the Heiress has kept it.",
+      "spared": "{{name}} is the Jester! They stay in the village, but no longer vote.",
+      "dogBarks": "The dog barks: a wolf lives next door to the Shepherd.",
+      "dogSleeps": "The Shepherd's dog sleeps peacefully.",
+      "powersLost": "The village has brought down its Matriarch. The villagers lose their powers.",
+      "cause": {
+        "wolves": "Fell at night",
+        "vote": "The village decided",
+        "poison": "Fell to poison",
+        "hunter": "By the Hunter's arrow",
+        "grief": "Of a broken heart",
+        "sick": "By the rusty iron",
+        "white": "By the Lone Wolf",
+        "unlucky": "Left because of the tie"
+      },
+      "look": {
+        "group": "Pass the device around: each person looks at their card in secret. Something may have changed.",
+        "solo": "Something has changed for you."
+      },
+      "election": {
+        "title": "Choosing the Mayor",
+        "group": "Vote, then tap the winner.",
+        "solo": "Who do you vote for? The Mayor's vote counts double."
+      },
+      "debate": {
+        "title": "Debate",
+        "group": "Talk, accuse, lie. When you are ready, vote.",
+        "timer": "Debate time",
+        "speak": "Say something to the village",
+        "accuse": "I suspect…",
+        "vouch": "I trust…",
+        "seerWolf": "I'm the Seer: a wolf is…",
+        "seerGood": "I'm the Seer: not a wolf is…",
+        "quiet": "I'd rather keep quiet",
+        "who": "Who are you talking about?",
+        "toVote": "Go to the vote"
+      },
+      "vote": {
+        "title": "Vote",
+        "second": "Second vote",
+        "group": "Point at the same time and tap whoever has the most votes.",
+        "solo": "Who do you want to send away from the village?",
+        "abstain": "Don't vote",
+        "tie": "It's a tie",
+        "noVote": "You can't vote today.",
+        "gossip": "The Gossip has spread a rumour: {{name}} starts with 2 votes against.",
+        "mayor": "{{name}}'s vote counts double.",
+        "only": "Voting today: {{names}}.",
+        "notVoting": "Not voting: {{names}}."
+      },
+      "voteResult": {
+        "title": "Count",
+        "out": "The village has chosen {{name}}.",
+        "tie": "A tie: nobody leaves today.",
+        "jinx": "A tie: {{name}}, the Jinx, has to go.",
+        "votes": "{{n}} against",
+        "votedFor": "votes for {{name}}",
+        "blank": "doesn't vote"
+      },
+      "heiressYes": "Yes, I'll take it",
+      "heiressNo": "No",
+      "ghostView": "You have fallen. Now you are a ghost and can see every card.",
+      "skipEnd": "See how it ends",
+      "over": {
+        "youWin": "You win!",
+        "youLose": "Not this time.",
+        "who": "Who was who",
+        "won": "Winner",
+        "again": "Play again",
+        "menu": "Change cards or players",
+        "alive": "Still standing"
+      },
+      "badge": {
+        "mayor": "Mayor",
+        "gossip": "The Gossip's rumour",
+        "noVote": "Doesn't vote",
+        "sun": "Sun bank",
+        "moon": "Moon bank",
+        "dead": "Has fallen"
+      },
+      "circle": "The village",
+      "talk": {
+        "accuse": [
+          "I'd keep an eye on {{name}}.",
+          "{{name}} is hiding something, I can smell it.",
+          "Last night I heard noises near {{name}}'s house."
+        ],
+        "vouch": [
+          "I'd vouch for {{name}} any day.",
+          "{{name}} seems trustworthy to me.",
+          "Leave {{name}} alone, that's no wolf."
+        ],
+        "deny": [
+          "Me? I sleep like a log!",
+          "You've got me all wrong.",
+          "Whoever accuses me is trying to fool you."
+        ],
+        "seerWolf": [
+          "I'm the Seer: {{name}} is a wolf!",
+          "I saw it in my crystal ball: {{name}} has fangs.",
+          "Listen, I'm the Seer. {{name}} is one of the pack."
+        ],
+        "seerGood": [
+          "I'm the Seer and {{name}} is not a wolf.",
+          "I looked at {{name}}: no fur there.",
+          "My crystal ball says {{name}} doesn't howl."
+        ],
+        "unsure": [
+          "I'm not sure at all.",
+          "Let's think before we vote.",
+          "You all look suspicious today."
+        ],
+        "quiet": [
+          "…",
+          "I'd rather listen.",
+          "I'm saying nothing today."
+        ]
+      },
+      "short": "P{{n}}",
+      "soloName": "Your name in the village"
     }
   },
   "stories": {

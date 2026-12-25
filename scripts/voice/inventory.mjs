@@ -30,6 +30,7 @@ import { ANIMALS as TWIN_ANIMALS } from '../../src/games/twinAnimals/deck.js';
 import { COLORS as TWIN_COLORS, MODES as TWIN_MODES } from '../../src/games/twinAnimals/engine.js';
 import { QUESTIONS as QUIZ_QUESTIONS } from '../../src/games/quizRocket/questions.js';
 import { COLORS as QUIZ_COLORS, LADDER as QUIZ_LADDER } from '../../src/games/quizRocket/engine.js';
+import { VOICE_KEYS as WOLF_VOICE_KEYS } from '../../src/games/wolfVillage/voice.js';
 import { PAGES as SEEK_FIND_PAGES } from '../../src/games/seekFind/engine.js';
 import { THINGS as SEEK_FIND_THINGS } from '../../src/games/seekFind/things.js';
 import { PIECES as NATIVITY_PIECES, RIDDLES as NATIVITY_RIDDLES } from '../../src/games/nativity/pieces.js';
@@ -227,6 +228,11 @@ const GAMES = {
     say(t('games.quizRocket.tie'));
     QUIZ_LADDER.forEach((count) => say(t('games.quizRocket.landed', { count })));
     [0, ...QUIZ_LADDER].forEach((count) => say(t('games.quizRocket.solo', { count })));
+  },
+  wolfVillage: (t, say) => {
+    // Como en src/pages/Games/wolfVillage/: el narrador llama y duerme a cada personaje, los avisos del día y quién gana.
+    // Nunca dice nombres de jugadores.
+    WOLF_VOICE_KEYS.forEach((key) => say(t(`games.wolfVillage.${key}`)));
   },
   storyMaker: (t, say) => {
     // Como en StoryMaker.jsx: la historia se lee entera y suena por oraciones (cada cara de
