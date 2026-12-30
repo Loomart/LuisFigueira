@@ -5434,7 +5434,8 @@
       "predictor": "Predictor",
       "visits": "Visitas",
       "raffle": "Sorteo",
-      "incidents": "Incidencias"
+      "incidents": "Incidencias",
+      "sponsors": "Patrocinios"
     },
     "predictor": {
       "title": "Predictor",
@@ -5604,6 +5605,18 @@
         "privacy": "Privacidad",
         "other": "Otras páginas"
       }
+    },
+    "sponsors": {
+      "title": "Patrocinios",
+      "subtitle": "Interruptores de lo que se muestra en la web por patrocinio o colaboración.",
+      "montimel": "Bote de miel de Montimel",
+      "on": "Visible para todos",
+      "off": "Escondido",
+      "show": "Mostrar el bote de miel",
+      "hide": "Esconder el bote de miel",
+      "saved": "Guardado.",
+      "saveError": "No se pudo guardar. ¿Ejecutaste supabase/site_flags.sql y eres admin?",
+      "note": "El cambio se nota al recargar la página."
     },
     "incidents": {
       "title": "Incidencias",

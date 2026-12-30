@@ -1,6 +1,7 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import Modal from '../Modal';
+import { fetchSiteFlag } from '../../lib/siteFlags';
 import './Montimel.css';
 
 // Sitio de la cooperativa Montimel: VITE_MONTIMEL_URL (p. ej. su despliegue en Vercel) o,
@@ -107,6 +108,16 @@ const HoneyJar = () => (
 export default function Montimel() {
   const { t } = useTranslation();
   const [open, setOpen] = useState(false);
+  const [visible, setVisible] = useState(false);
+
+  // Se muestra solo si el admin lo activó en Patrocinios (site_flags 'montimel').
+  useEffect(() => {
+    let off = false;
+    fetchSiteFlag('montimel').then((v) => { if (!off) setVisible(v); });
+    return () => { off = true; };
+  }, []);
+
+  if (!visible) return null;
 
   return (
     <>
