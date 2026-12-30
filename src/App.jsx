@@ -18,7 +18,7 @@ import NotFound from './pages/NotFound';
 import { useAuth } from './context/useAuth';
 import ConsentBanner from './components/ConsentBanner';
 import Christmas from './components/Christmas';
-import Montimel from './components/Montimel';
+// import Montimel from './components/Montimel'; // desactivado, ver más abajo
 import Donate from './components/Donate';
 import Tamagotchi from './components/Tamagotchi';
 import ReportBug from './components/ReportBug';
@@ -76,7 +76,8 @@ function App() {
         </Routes>
       </main>
       <Christmas />
-      <Montimel />
+      {/* Bote de miel de Montimel desactivado (2026-12-30): para volver a mostrarlo, descomentar. */}
+      {/* <Montimel /> */}
       <Donate />
       <Tamagotchi />
       <ReportBug />
