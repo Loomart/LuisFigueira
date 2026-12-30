@@ -5413,7 +5413,8 @@
       "predictor": "Predictor",
       "visits": "Visits",
       "raffle": "Raffle",
-      "incidents": "Issues"
+      "incidents": "Issues",
+      "sponsors": "Sponsorships"
     },
     "predictor": {
       "title": "Predictor",
@@ -5583,6 +5584,18 @@
         "privacy": "Privacy",
         "other": "Other pages"
       }
+    },
+    "sponsors": {
+      "title": "Sponsorships",
+      "subtitle": "Switches for what the site shows because of a sponsorship or partnership.",
+      "montimel": "Montimel honey jar",
+      "on": "Visible to everyone",
+      "off": "Hidden",
+      "show": "Show the honey jar",
+      "hide": "Hide the honey jar",
+      "saved": "Saved.",
+      "saveError": "Could not save. Did you run supabase/site_flags.sql, and are you an admin?",
+      "note": "The change shows after reloading the page."
     },
     "incidents": {
       "title": "Issues",

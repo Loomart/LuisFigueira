@@ -5418,7 +5418,8 @@
       "predictor": "Preditor",
       "visits": "Visitas",
       "raffle": "Sorteio",
-      "incidents": "Incidências"
+      "incidents": "Incidências",
+      "sponsors": "Patrocínios"
     },
     "predictor": {
       "title": "Preditor",
@@ -5588,6 +5589,18 @@
         "privacy": "Privacidade",
         "other": "Outras páginas"
       }
+    },
+    "sponsors": {
+      "title": "Patrocínios",
+      "subtitle": "Interruptores do que a web mostra por patrocínio ou colaboração.",
+      "montimel": "Pote de mel da Montimel",
+      "on": "Visível para todos",
+      "off": "Escondido",
+      "show": "Mostrar o pote de mel",
+      "hide": "Esconder o pote de mel",
+      "saved": "Guardado.",
+      "saveError": "Não foi possível guardar. Executaste supabase/site_flags.sql e és admin?",
+      "note": "A mudança vê-se ao recarregar a página."
     },
     "incidents": {
       "title": "Incidências",

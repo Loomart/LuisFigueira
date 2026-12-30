@@ -5424,7 +5424,8 @@
       "predictor": "Prédicteur",
       "visits": "Visites",
       "raffle": "Tirage",
-      "incidents": "Incidents"
+      "incidents": "Incidents",
+      "sponsors": "Parrainages"
     },
     "predictor": {
       "title": "Prédicteur",
@@ -5594,6 +5595,18 @@
         "privacy": "Confidentialité",
         "other": "Autres pages"
       }
+    },
+    "sponsors": {
+      "title": "Parrainages",
+      "subtitle": "Interrupteurs de ce que le site affiche pour un parrainage ou un partenariat.",
+      "montimel": "Pot de miel de Montimel",
+      "on": "Visible pour tous",
+      "off": "Caché",
+      "show": "Afficher le pot de miel",
+      "hide": "Cacher le pot de miel",
+      "saved": "Enregistré.",
+      "saveError": "Impossible d'enregistrer. As-tu exécuté supabase/site_flags.sql et es-tu admin ?",
+      "note": "Le changement se voit après rechargement de la page."
     },
     "incidents": {
       "title": "Incidents",
