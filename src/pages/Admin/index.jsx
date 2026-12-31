@@ -15,6 +15,7 @@ import PredictorPanel from './components/PredictorPanel';
 import VisitsPanel from './components/VisitsPanel';
 import RafflePanel from './components/RafflePanel';
 import SponsorsPanel from './components/SponsorsPanel';
+import ConstructionPanel from './components/ConstructionPanel';
 import IncidentsPanel from './components/IncidentsPanel';
 import { useAllGameSettings } from '../../hooks/useGameSettings';
 import { useAdminPermissions } from './hooks/useAdminPermissions';
@@ -121,6 +122,7 @@ const Admin = () => {
     can(PERMISSIONS.SYSTEM_SETTINGS) && { id: 'incidents', icon: '🐞' },
     // Solo admin: la política RLS de site_flags (is_admin) vuelve a comprobarlo.
     can(PERMISSIONS.SYSTEM_SETTINGS) && { id: 'sponsors', icon: '🍯' },
+    can(PERMISSIONS.SYSTEM_SETTINGS) && { id: 'construction', icon: '🚧' },
   ].filter(Boolean);
   const requested = params.get('s');
   const active = sections.some((x) => x.id === requested) ? requested : sections[0]?.id;
@@ -131,6 +133,7 @@ const Admin = () => {
   const showRaffle = Boolean(user) && hasAccess && active === 'raffle' && realCan(PERMISSIONS.SYSTEM_SETTINGS);
   const showIncidents = Boolean(user) && hasAccess && active === 'incidents' && realCan(PERMISSIONS.SYSTEM_SETTINGS);
   const showSponsors = Boolean(user) && hasAccess && active === 'sponsors' && realCan(PERMISSIONS.SYSTEM_SETTINGS);
+  const showConstruction = Boolean(user) && hasAccess && active === 'construction' && realCan(PERMISSIONS.SYSTEM_SETTINGS);
   const selectGame = (g) => setParams({ s: 'games', g }, { replace: true });
 
   return (
@@ -191,6 +194,7 @@ const Admin = () => {
             {showVisits && <VisitsSection />}
             {showRaffle && <RaffleSection />}
             {showSponsors && <SponsorsPanel onNotice={setNotice} />}
+            {showConstruction && <ConstructionPanel onNotice={setNotice} />}
             {showIncidents && <IncidentsSection />}
             {!active && <p className="admin-muted">{t('admin.noModules')}</p>}
           </main>

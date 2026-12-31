@@ -1,0 +1,13 @@
+/** Páginas que el admin puede poner en construcción (interruptor `build_<id>` de site_flags). */
+export const CONSTRUCTION_PAGES = [
+  { id: 'home', icon: '🏠', path: '/' },
+  { id: 'portfolio', icon: '💼', path: '/portfolio' },
+  { id: 'cv', icon: '📄', path: '/cv' },
+  { id: 'certs', icon: '🎓', path: '/certificaciones' },
+  { id: 'contact', icon: '✉️', path: '/contacto' },
+  { id: 'games', icon: '🎮', path: '/games' },
+  { id: 'stories', icon: '📚', path: '/cuentos' },
+  { id: 'crypto', icon: '📈', path: '/crypto' },
+  { id: 'genealogy', icon: '🌳', path: '/genealogia' },
+  { id: 'privacy', icon: '🔒', path: '/privacidad' },
+];
