@@ -190,3 +190,18 @@
   white-space: pre-wrap;
   overflow-wrap: anywhere;
 }
+
+.ai-profiles { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+.ai-profiles button {
+  min-height: 44px;
+  padding: 0.4rem 0.9rem;
+  border: 1px solid var(--border-color);
+  border-radius: 999px;
+  background: var(--card-bg);
+  color: inherit;
+  font: inherit;
+  font-size: 0.92rem;
+  cursor: pointer;
+}
+.ai-profiles button:hover { border-color: var(--primary-color); }
+.ai-profiles button[aria-pressed="true"] { border-color: var(--primary-color); background: var(--badge-bg); color: var(--primary-color); font-weight: 700; }
