@@ -5414,7 +5414,8 @@
       "visits": "Visits",
       "raffle": "Raffle",
       "incidents": "Issues",
-      "sponsors": "Sponsorships"
+      "sponsors": "Sponsorships",
+      "construction": "Construction"
     },
     "predictor": {
       "title": "Predictor",
@@ -5615,6 +5616,28 @@
         "adult": "Adults"
       },
       "where": "Where"
+    },
+    "construction": {
+      "title": "Pages under construction",
+      "subtitle": "Put a page «under construction» to test changes: the public sees a notice, you still see it as an admin.",
+      "on": "Under construction for the public",
+      "off": "Visible to everyone",
+      "put": "Put under construction",
+      "open": "Open to the public",
+      "saved": "Saved. It shows after reloading the page.",
+      "saveError": "Could not save. Did you run supabase/site_flags_construction.sql, and are you an admin?",
+      "pages": {
+        "home": "Home",
+        "portfolio": "Portfolio",
+        "cv": "CV",
+        "certs": "Certifications",
+        "contact": "Contact",
+        "games": "Games",
+        "stories": "Stories",
+        "crypto": "Crypto",
+        "genealogy": "Genealogy",
+        "privacy": "Privacy"
+      }
     }
   },
   "music": {
@@ -6410,5 +6433,10 @@
       "miss": "Missed!",
       "result": "What fun! Hits: {{wins}}/{{total}}"
     }
+  },
+  "construction": {
+    "title": "Under construction",
+    "text": "This page is being prepared. Come back soon!",
+    "adminBand": "This page is under construction: the public can't see it, you can because you're an admin."
   }
 }
