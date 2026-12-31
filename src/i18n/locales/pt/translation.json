@@ -5514,7 +5514,8 @@
       "visits": "Visitas",
       "raffle": "Sorteio",
       "incidents": "Incidências",
-      "sponsors": "Patrocínios"
+      "sponsors": "Patrocínios",
+      "construction": "Construção"
     },
     "predictor": {
       "title": "Preditor",
@@ -5716,6 +5717,29 @@
         "adult": "Adultos"
       },
       "where": "Onde"
+    },
+    "construction": {
+      "title": "Páginas em construção",
+      "subtitle": "Põe uma página «em construção» para testar alterações: o público vê um aviso e tu, como admin, continuas a vê-la.",
+      "on": "Em construção para o público",
+      "off": "Visível para todos",
+      "put": "Pôr em construção",
+      "open": "Abrir ao público",
+      "saved": "Guardado. Nota-se ao recarregar a página.",
+      "saveError": "Não foi possível guardar. Executaste supabase/site_flags_construction.sql e és admin?",
+      "pages": {
+        "home": "Início",
+        "portfolio": "Portfólio",
+        "cv": "CV",
+        "certs": "Certificações",
+        "ai": "Inteligência Artificial",
+        "contact": "Contacto",
+        "games": "Jogos",
+        "stories": "Histórias",
+        "crypto": "Crypto",
+        "genealogy": "Genealogia",
+        "privacy": "Privacidade"
+      }
     }
   },
   "music": {
@@ -6511,5 +6535,10 @@
       "miss": "Falhaste!",
       "result": "Que divertido! Acertos: {{wins}}/{{total}}"
     }
+  },
+  "construction": {
+    "title": "Em construção",
+    "text": "Esta página está a ser preparada. Volta em breve!",
+    "adminBand": "Esta página está em construção: o público não a vê, tu vês por seres admin."
   }
 }

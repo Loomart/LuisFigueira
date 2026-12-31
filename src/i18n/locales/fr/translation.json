@@ -5520,7 +5520,8 @@
       "visits": "Visites",
       "raffle": "Tirage",
       "incidents": "Incidents",
-      "sponsors": "Parrainages"
+      "sponsors": "Parrainages",
+      "construction": "Construction"
     },
     "predictor": {
       "title": "Prédicteur",
@@ -5722,6 +5723,29 @@
         "adult": "Adultes"
       },
       "where": "Où"
+    },
+    "construction": {
+      "title": "Pages en construction",
+      "subtitle": "Mets une page «en construction» pour tester des changements : le public voit un avis, toi, en tant qu'admin, tu la vois toujours.",
+      "on": "En construction pour le public",
+      "off": "Visible par tous",
+      "put": "Mettre en construction",
+      "open": "Ouvrir au public",
+      "saved": "Enregistré. Visible après rechargement de la page.",
+      "saveError": "Échec de l'enregistrement. As-tu exécuté supabase/site_flags_construction.sql et es-tu admin ?",
+      "pages": {
+        "home": "Accueil",
+        "portfolio": "Portfolio",
+        "cv": "CV",
+        "certs": "Certifications",
+        "ai": "Intelligence artificielle",
+        "contact": "Contact",
+        "games": "Jeux",
+        "stories": "Contes",
+        "crypto": "Crypto",
+        "genealogy": "Généalogie",
+        "privacy": "Confidentialité"
+      }
     }
   },
   "music": {
@@ -6517,5 +6541,10 @@
       "miss": "Raté !",
       "result": "Quel amusement ! Réussites : {{wins}}/{{total}}"
     }
+  },
+  "construction": {
+    "title": "En construction",
+    "text": "Cette page est en préparation. Reviens bientôt !",
+    "adminBand": "Cette page est en construction : le public ne la voit pas, toi si car tu es admin."
   }
 }

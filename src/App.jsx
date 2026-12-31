@@ -24,6 +24,7 @@ import Tamagotchi from './components/Tamagotchi';
 import ReportBug from './components/ReportBug';
 import SocialBar from './components/SocialBar';
 import InstallApp from './components/InstallApp';
+import UnderConstruction from './components/UnderConstruction';
 import RequireAccount from './components/Account/RequireAccount';
 import AnalyticsTracker from './components/AnalyticsTracker';
 import ActivityTracker from './components/ActivityTracker';
@@ -62,18 +63,18 @@ function App() {
 
       <main style={{ paddingTop: '100px' }}>
         <Routes>
-          <Route path="/" element={<About />} />
-          <Route path="/portfolio" element={<Portfolio />} />
-          <Route path="/cv" element={<Curriculum />} />
-          <Route path="/certificaciones" element={<Certifications />} />
-          <Route path="/contacto" element={<Contact />} />
+          <Route path="/" element={<UnderConstruction page="home"><About /></UnderConstruction>} />
+          <Route path="/portfolio" element={<UnderConstruction page="portfolio"><Portfolio /></UnderConstruction>} />
+          <Route path="/cv" element={<UnderConstruction page="cv"><Curriculum /></UnderConstruction>} />
+          <Route path="/certificaciones" element={<UnderConstruction page="certs"><Certifications /></UnderConstruction>} />
+          <Route path="/contacto" element={<UnderConstruction page="contact"><Contact /></UnderConstruction>} />
           <Route path="/panel-privado-8743" element={<ProtectedRoute><Admin /></ProtectedRoute>} />
-          <Route path="/games" element={<RequireAccount area="games" emoji="🎮"><Games /></RequireAccount>} />
-          <Route path="/cuentos" element={<RequireAccount area="stories" emoji="📚"><Suspense fallback={null}><Stories /></Suspense></RequireAccount>} />
-          <Route path="/crypto" element={<RequireAccount area="crypto" emoji="📈"><Crypto /></RequireAccount>} />
-          <Route path="/genealogia" element={<RequireAccount area="genealogy" emoji="🌳"><Genealogy /></RequireAccount>} />
-          <Route path="/ia" element={<Suspense fallback={null}><AI /></Suspense>} />
-          <Route path="/privacidad" element={<Privacy />} />
+          <Route path="/games" element={<UnderConstruction page="games"><RequireAccount area="games" emoji="🎮"><Games /></RequireAccount></UnderConstruction>} />
+          <Route path="/cuentos" element={<UnderConstruction page="stories"><RequireAccount area="stories" emoji="📚"><Suspense fallback={null}><Stories /></Suspense></RequireAccount></UnderConstruction>} />
+          <Route path="/crypto" element={<UnderConstruction page="crypto"><RequireAccount area="crypto" emoji="📈"><Crypto /></RequireAccount></UnderConstruction>} />
+          <Route path="/genealogia" element={<UnderConstruction page="genealogy"><RequireAccount area="genealogy" emoji="🌳"><Genealogy /></RequireAccount></UnderConstruction>} />
+          <Route path="/ia" element={<UnderConstruction page="ai"><Suspense fallback={null}><AI /></Suspense></UnderConstruction>} />
+          <Route path="/privacidad" element={<UnderConstruction page="privacy"><Privacy /></UnderConstruction>} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>

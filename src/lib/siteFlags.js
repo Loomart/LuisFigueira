@@ -8,8 +8,8 @@ import { logger } from './logger';
  */
 let cache = null;
 
-export const fetchSiteFlag = async (id) => {
-  if (!supabaseConfigured) return false;
+const load = async () => {
+  if (!supabaseConfigured) return {};
   if (!cache) {
     cache = Promise.resolve(supabase.from('site_flags').select('id, enabled')).then(({ data, error }) => {
       if (error) throw error;
@@ -20,8 +20,13 @@ export const fetchSiteFlag = async (id) => {
       return {};
     });
   }
-  return Boolean((await cache)[id]);
+  return cache;
 };
+
+export const fetchSiteFlag = async (id) => Boolean((await load())[id]);
+
+/** Todos los interruptores a la vez (una sola petición, en caché). */
+export const fetchSiteFlags = load;
 
 export const saveSiteFlag = async (id, enabled) => {
   try {
