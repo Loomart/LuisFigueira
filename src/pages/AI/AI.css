@@ -129,3 +129,64 @@
   .ai-page { padding: 1rem 1rem 6rem; }
   .ai-section { margin-top: 2.75rem; }
 }
+
+/* Mini proyectos */
+.ai-setup { max-width: 46rem; margin-bottom: 1.25rem; }
+.ai-setup h3 { font-size: 1.1rem; }
+.ai-setup ol { margin: 0.4rem 0 0 1.3rem; font-size: 0.95rem; }
+.ai-setup li { margin-bottom: 0.2rem; }
+
+.ai-project {
+  margin-bottom: 0.75rem;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+}
+.ai-project summary {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+  padding: 1rem 1.25rem;
+  cursor: pointer;
+  list-style: none;
+}
+.ai-project summary::-webkit-details-marker { display: none; }
+.ai-project summary::after {
+  content: "";
+  flex: none;
+  width: 0.55rem;
+  height: 0.55rem;
+  margin: 0.45rem 0.2rem 0 auto;
+  border: solid var(--text-muted);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  transition: transform 0.2s ease;
+}
+.ai-project[open] summary::after { transform: rotate(225deg); }
+.ai-project summary:hover strong { color: var(--primary-color); }
+.ai-project-icon { font-size: 1.5rem; line-height: 1.3; }
+.ai-project-head { display: flex; flex-direction: column; gap: 0.15rem; min-width: 0; }
+.ai-project-head > span { font-size: 0.95rem; line-height: 1.45; }
+.ai-project-head .ai-project-when { font-size: 0.85rem; color: var(--text-muted); }
+
+.ai-project-body {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap: 0.5rem 2rem;
+  padding: 0.5rem 1.25rem 1rem;
+}
+.ai-project-body > div { min-width: 0; }
+.ai-project-body h4 { margin: 0.6rem 0 0.4rem; font-size: 1rem; }
+.ai-project-body p { margin-bottom: 0.5rem; font-size: 0.92rem; }
+.ai-project-body .ai-path { margin-bottom: 0.25rem; font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-muted); overflow-wrap: anywhere; }
+.ai-project-body .ai-code pre { max-height: 22rem; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+.ai-result {
+  padding: 0.75rem 0.9rem;
+  border-left: 3px solid var(--primary-color);
+  background: var(--bg-alt);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}

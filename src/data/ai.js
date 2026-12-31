@@ -34,6 +34,8 @@ export const aiSections = [
       { id: 'documentSkills', name: 'docx · pdf · pptx · xlsx', by: 'Anthropic', url: SKILLS_REPO },
     ],
   },
+  // Mini proyectos: sus datos están en aiProjects.js y se pintan con Projects.jsx.
+  { id: 'projects', icon: '🏡', items: [] },
   {
     id: 'mcp',
     icon: '🔌',
