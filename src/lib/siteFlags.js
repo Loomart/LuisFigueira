@@ -4,8 +4,11 @@ import { logger } from './logger';
 /**
  * Interruptores públicos de la web (tabla `site_flags`, supabase/site_flags.sql).
  * Lectura pública; solo el admin escribe (pestaña Patrocinios del panel).
- * Sin fila, sin Supabase o con error = apagado.
+ * Sin fila o con error vale lo que diga DEFAULTS (si no está ahí, apagado). Sin Supabase, todo apagado.
  */
+// Páginas que nacen cerradas al público: siguen así hasta que el admin las abra en Construcción.
+const DEFAULTS = { build_ai: true };
+
 let cache = null;
 
 const load = async () => {
@@ -13,11 +16,11 @@ const load = async () => {
   if (!cache) {
     cache = Promise.resolve(supabase.from('site_flags').select('id, enabled')).then(({ data, error }) => {
       if (error) throw error;
-      return Object.fromEntries((data || []).map((r) => [r.id, Boolean(r.enabled)]));
+      return { ...DEFAULTS, ...Object.fromEntries((data || []).map((r) => [r.id, Boolean(r.enabled)])) };
     }).catch((err) => {
       logger.error('Error fetching site flags:', err);
       cache = null;
-      return {};
+      return { ...DEFAULTS };
     });
   }
   return cache;

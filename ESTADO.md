@@ -48,7 +48,7 @@ No hay tests unitarios. Mientras trabajas, lanza solo las comprobaciones que toc
 |---|---|---|
 | `/` | Sobre mí | pública |
 | `/portfolio`, `/cv`, `/certificaciones`, `/contacto`, `/privacidad` | páginas profesionales | públicas |
-| `/ia` | Inteligencia Artificial: catálogo de skills, MCP, agentes, librerías y lecturas (ver abajo) | pública |
+| `/ia` | Inteligencia Artificial: catálogo de skills, MCP, agentes, librerías y lecturas (ver abajo) | **en construcción**: el público ve el aviso, solo el admin ve la página |
 | `/games` | juegos | requiere cuenta (🔒) |
 | `/cuentos` | cuentos infantiles | requiere cuenta (🔒), como los juegos (ver abajo) |
 | `/crypto` | criptomonedas | requiere cuenta (🔒), `noindex`, fuera del sitemap; con análisis de compra/venta de la moneda elegida (ver abajo) |
@@ -60,7 +60,7 @@ La pestaña **Predictor** (`?s=predictor`, solo con el permiso `system_settings`
 
 ## Inteligencia Artificial
 
-`/ia` (`src/pages/AI/`, catálogo en `src/data/ai.js`, textos en `ai.*`): 5 secciones y 32 recursos (6 skills, 9 servidores MCP, 5 agentes, 6 para crear agentes, 6 lecturas), con enlace oficial y comando para copiar. Enlaza a cada sección con `/ia#skills`, `#mcp`, `#agents`, `#build`, `#learn`. Es «IA» en el menú principal. No guarda nada ni llama a servicios externos. Enlaces y comandos revisados el 2026-12-31 (al revisarlos otra vez, cambia también `ai.reviewed`). Visitas: **requiere ejecutar `supabase/page_time_ai.sql` una vez**; sin él, el tiempo en `/ia` no se cuenta y el resto sigue igual.
+`/ia` (`src/pages/AI/`, catálogo en `src/data/ai.js`, textos en `ai.*`): 5 secciones y 32 recursos (6 skills, 9 servidores MCP, 5 agentes, 6 para crear agentes, 6 lecturas), con enlace oficial y comando para copiar. Enlaza a cada sección con `/ia#skills`, `#mcp`, `#agents`, `#build`, `#learn`. Es «IA» en el menú principal. No guarda nada ni llama a servicios externos. **Nace cerrada al público** (`DEFAULTS` en `src/lib/siteFlags.js`, `build_ai`): se abre en el panel → Construcción (`?s=construction`), que requiere `supabase/site_flags_construction.sql`. Enlaces y comandos revisados el 2026-12-31 (al revisarlos otra vez, cambia también `ai.reviewed`). Visitas: **requiere ejecutar `supabase/page_time_ai.sql` una vez**; sin él, el tiempo en `/ia` no se cuenta y el resto sigue igual.
 
 ## Montimel
 
@@ -232,7 +232,7 @@ PRs abiertos el 2026-12-18 (puede haber cambiado; si importa para tu tarea, conf
 
 ## Registro de cambios
 
-- 2026-12-31: sección nueva «Inteligencia Artificial» (`/ia`, pública) en 4 idiomas; `ai` en las visitas (`supabase/page_time_ai.sql`, pendiente de ejecutar).
+- 2026-12-31: sección nueva «Inteligencia Artificial» (`/ia`, en construcción para el público) en 4 idiomas; `ai` en las visitas (`supabase/page_time_ai.sql`, pendiente de ejecutar).
 - 2026-12-25: «Mi granja»: arrastrar el dedo (o el ratón) por los huertos cosecha, planta, riega y arranca hierbas de una pasada; vale también para animales, árboles, adornos y granero, no para el lago ni el modo 🗑️.
 - 2026-12-24: juego nuevo «Monta el belén» (`nativity`, Descubre, Peques) y cuento «La ovejita del belén» (Navidad y Reyes), con dibujos propios compartidos; `npm run verify:nativity` en CI. Probado con Playwright en escritorio y móvil simulado (las 7 zonas, una ronda de adivinanzas, Mi belén, cerrar y volver, las 8 páginas del cuento); no en aparatos reales.
 - 2026-12-23: Cuentos, categoría nueva «Navidad y Reyes» con 12 cuentos (6 y 6), que se esconde sola el 7 de enero y vuelve el 1 de diciembre.
