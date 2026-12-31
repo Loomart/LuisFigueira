@@ -17,6 +17,7 @@ const PATHS = {
   '/cv': 'cv',
   '/certificaciones': 'certifications',
   '/ia': 'ai',
+  '/musica': 'music',
   '/contacto': 'contact',
   '/games': 'games',
   '/cuentos': 'stories',

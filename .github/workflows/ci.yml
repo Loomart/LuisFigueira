@@ -72,5 +72,8 @@ jobs:
       - name: Nativity scene game (figures, zones, riddles)
         run: npm run verify:nativity
 
+      - name: Beat maker (sounds, timeline, WAV, texts)
+        run: npm run verify:beat-maker
+
       - name: Voice phrase list is up to date
         run: npm run voice:check

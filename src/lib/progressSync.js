@@ -20,6 +20,7 @@ import { supabase, supabaseConfigured } from './supabase';
 import { logger } from './logger';
 import { STORAGE_KEYS } from '../config/constants';
 import { clearSaves as clearJigsawSaves } from '../games/jigsaw/storage';
+import { clearBeats } from '../music/beatMaker/storage';
 import { clearAllResume } from './gameResume';
 
 // Claves de localStorage que viajan con la cuenta, y cómo se mezclan los números de cada una.
@@ -143,7 +144,7 @@ const clearAccountData = () => {
   for (const key of ACCOUNT_KEYS()) removeKey(key);
   removeKey(STORAGE_KEYS.PROGRESS_OWNER);
   clearAllResume();
-  return clearJigsawSaves().catch(() => { /* sin IndexedDB */ });
+  return Promise.all([clearJigsawSaves(), clearBeats()]).catch(() => { /* sin IndexedDB */ });
 };
 
 /**
