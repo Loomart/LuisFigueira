@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next';
 import useDocumentTitle from '../../hooks/useDocumentTitle';
 import { aiSections } from '../../data/ai';
 import CodeBlock from './CodeBlock';
+import Projects from './Projects';
 import './AI.css';
 
 /**
@@ -41,7 +42,8 @@ const AI = () => {
           <h2 id={`ai-${s.id}`}><span aria-hidden="true">{s.icon}</span> {t(`ai.sections.${s.id}.title`)}</h2>
           <p className="ai-section-text">{t(`ai.sections.${s.id}.text`)}</p>
 
-          <ul className="ai-grid">
+          {s.id === 'projects' && <Projects />}
+          {s.items.length > 0 && <ul className="ai-grid">
             {s.items.map((item) => (
               <li key={item.id} className="ai-card">
                 <h3>{item.name}</h3>
@@ -59,7 +61,7 @@ const AI = () => {
                 </a>
               </li>
             ))}
-          </ul>
+          </ul>}
 
           {(s.commands || s.example) && (
             <div className="ai-howto">
