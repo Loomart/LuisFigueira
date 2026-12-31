@@ -40,8 +40,8 @@ declare
   det text := coalesce(p_detail, '');
 begin
   if p_session is null or secs = 0 then return; end if;
-  if p_section not in ('about', 'portfolio', 'cv', 'certifications', 'contact',
-                       'games', 'crypto', 'genealogy', 'privacy', 'other') then
+  if p_section not in ('about', 'portfolio', 'cv', 'certifications', 'ai', 'contact',
+                       'games', 'stories', 'crypto', 'genealogy', 'privacy', 'other') then
     return;
   end if;
   if det !~ '^[A-Za-z0-9_-]{0,40}$' then return; end if;
