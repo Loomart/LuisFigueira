@@ -11,7 +11,8 @@ import PlayTimeWarning from '../../components/PlayTime/PlayTimeWarning';
 import TimeUpScreen from '../../components/PlayTime/TimeUpScreen';
 import { COOKIE_KEYS } from '../../config/constants';
 import { useConsent } from '../../context/useConsent';
-import { gameCategories, games } from '../../data/games';
+import { gameCategories, games, HIDEABLE_GAMES } from '../../data/games';
+import { fetchSiteFlags } from '../../lib/siteFlags';
 import usePlayer from '../../hooks/usePlayer';
 import usePlayTime from '../../hooks/usePlayTime';
 import { ANIMALS, formatNickname } from '../../data/playerNames';
@@ -24,11 +25,11 @@ import useDocumentTitle from '../../hooks/useDocumentTitle';
 import './Games.css';
 
 // Sections with the games of one profile ('kid' | 'adult'); null = every game.
-const sectionsFor = (profile) =>
+const sectionsFor = (profile, hidden = new Set()) =>
   gameCategories
     .map((category) => ({
       ...category,
-      games: games.filter((g) => g.category === category.id && (!profile || g.audience?.includes(profile))),
+      games: games.filter((g) => g.category === category.id && !hidden.has(g.id) && (!profile || g.audience?.includes(profile))),
     }))
     .filter((section) => section.games.length > 0);
 
@@ -84,7 +85,17 @@ const Games = () => {
   const closeParents = useCallback(() => setParentsOpen(false), []);
   // Peques / Mayores: which games this device shows (picked by a grown-up).
   const profile = useSyncExternalStore(gameProfile.subscribe, gameProfile.get);
-  const visibleSections = useMemo(() => sectionsFor(profile), [profile]);
+  // Juegos que el admin tiene ocultos (site_flags build_<id>, ocultos por defecto).
+  const [hiddenGames, setHiddenGames] = useState(() => new Set(HIDEABLE_GAMES.flatMap((h) => h.games)));
+  useEffect(() => {
+    let off = false;
+    fetchSiteFlags().then((flags) => {
+      if (off) return;
+      setHiddenGames(new Set(HIDEABLE_GAMES.filter((h) => flags[`build_${h.id}`]).flatMap((h) => h.games)));
+    });
+    return () => { off = true; };
+  }, []);
+  const visibleSections = useMemo(() => sectionsFor(profile, hiddenGames), [profile, hiddenGames]);
   const [profileOpen, setProfileOpen] = useState(false);
   const closeProfile = useCallback(() => setProfileOpen(false), []);
 

@@ -426,3 +426,8 @@ export const games = [
     component: lazy(() => import('../pages/Games/casino/Slots').then((m) => ({ default: m.SlotCosmic }))),
   },
 ];
+
+/** Juegos que el admin puede ocultar al público (interruptor `build_<id>` de site_flags; ocultos por defecto, ver siteFlags.js). */
+export const HIDEABLE_GAMES = [
+  { id: 'penguins', icon: '🐧', games: ['polarGangstersAdventure', 'polarGangsters'] },
+];

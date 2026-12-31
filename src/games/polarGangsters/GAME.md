@@ -333,3 +333,5 @@ Añade una línea nueva arriba por cada cambio: `AAAA-MM-DD — qué cambió y p
 - 2026-12-14 — Música de fondo suave estilo cartoon en el menú, sintetizada con Web Audio, con botón para silenciar (`music.js`, `scenes/Boot.js`, `scenes/Menu.js`).
 - 2026-12-14 — Menú: los pingüinos se animan (respiran y se balancean en reposo, saltan al pasar el cursor, saltan al elegir antes de empezar); sin animación con `prefers-reduced-motion` (`scenes/Menu.js`).
 - 2026-12-14 — Versión inicial: Phaser 4, 3 niveles, 6 pingüinos, osos/sierras/cañones/orbes/llave/cofre, ajustes `lives`/`jumpPower`/`enemySpeed`, textos en en/es/pt.
+
+- 2026-12-31 — Oculto al público por defecto: el admin lo muestra desde panel → Construcción → «Juegos ocultos» (`HIDEABLE_GAMES`, flag `build_penguins`). Motivo: licencia de los sprites pendiente de confirmar.
