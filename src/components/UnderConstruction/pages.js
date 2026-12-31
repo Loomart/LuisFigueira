@@ -4,6 +4,7 @@ export const CONSTRUCTION_PAGES = [
   { id: 'portfolio', icon: '💼', path: '/portfolio' },
   { id: 'cv', icon: '📄', path: '/cv' },
   { id: 'certs', icon: '🎓', path: '/certificaciones' },
+  { id: 'ai', icon: '🤖', path: '/ia' },
   { id: 'contact', icon: '✉️', path: '/contacto' },
   { id: 'games', icon: '🎮', path: '/games' },
   { id: 'stories', icon: '📚', path: '/cuentos' },

@@ -286,6 +286,101 @@
       "theoryBehindProgramming": "Theory Behind Programming"
     }
   },
+  "ai": {
+    "nav": "AI",
+    "title": "Artificial Intelligence",
+    "intro": "Skills, MCP servers and agents: a selection of resources for working with AI agents, with the install command and the official link for each one.",
+    "navLabel": "Page sections",
+    "copy": "Copy",
+    "copied": "Copied",
+    "failed": "Could not copy",
+    "open": "Open official page",
+    "reviewed": "Links and commands checked in December 2026. These tools change quickly: if something does not work, follow the official documentation.",
+    "runs": {
+      "local": "Runs on your computer",
+      "remote": "Remote service"
+    },
+    "access": {
+      "none": "No account",
+      "account": "Asks you to sign in",
+      "key": "Needs a key"
+    },
+    "install": {
+      "title": "Install the example skills",
+      "text": "Type these commands inside a Claude Code session. The first adds Anthropic's catalogue; the other two install the example skills and the document skills."
+    },
+    "example": {
+      "title": "Create your own skill",
+      "text": "A skill is a folder with a SKILL.md file. To use it in a project with Claude Code, save it as .claude/skills/review-copy/SKILL.md.",
+      "code": "---\nname: review-copy\ndescription: Checks the spelling and tone of the website's text. Use it before publishing a page.\n---\n\n# Review copy\n\n1. Read the text that has changed.\n2. Fix mistakes and confusing sentences.\n3. Sum up the changes in a short list."
+    },
+    "warning": {
+      "title": "Before you connect a server:",
+      "text": "install only the ones you trust and give them the fewest permissions they need. A server that reads outside content can bring in hidden instructions for the agent. Never keep real keys in the repository."
+    },
+    "sections": {
+      "skills": {
+        "title": "Skills",
+        "short": "Teach an agent how to do a task",
+        "text": "A skill is a folder of instructions, sometimes with scripts and templates, that the agent loads only when the task calls for it. The format is open and works across several agents."
+      },
+      "mcp": {
+        "title": "MCP",
+        "short": "Connect the agent to data and tools",
+        "text": "The Model Context Protocol is an open standard that lets an agent use external tools: a browser, a database, a repository. The commands are for Claude Code; other agents use the same servers with their own configuration.",
+        "more": "Find more servers in the official MCP registry"
+      },
+      "agents": {
+        "title": "Agents",
+        "short": "Plan the work and carry it out",
+        "text": "An agent takes a goal, decides the steps and uses tools until it is done. These ones work with code from the terminal. The commands are for macOS and Linux."
+      },
+      "build": {
+        "title": "Build agents",
+        "short": "Libraries for coding your own",
+        "text": "Libraries for building an agent into your own application, with tools, memory and control over what it may do."
+      },
+      "learn": {
+        "title": "Learn",
+        "short": "Standards and further reading",
+        "text": "The open specifications these tools share, and two reads on designing agents that are useful and safe."
+      }
+    },
+    "items": {
+      "skillCreator": "Guides you through creating a skill from scratch, improving it and checking that it triggers when it should.",
+      "mcpBuilder": "A guide to coding an MCP server that connects an agent to an API or service.",
+      "webappTesting": "Tests local web apps with Playwright: opens the page, clicks around and checks what is on screen.",
+      "frontendDesign": "Gives the agent design judgement, so interfaces do not all come out with the same generic look.",
+      "webArtifacts": "Builds interactive pages for Claude with React, Tailwind CSS and shadcn/ui.",
+      "documentSkills": "Four skills for creating, reading and editing Word, PDF, PowerPoint and Excel documents.",
+      "playwright": "Gives the agent a browser that can open pages, click and read the result. Handy for testing a website.",
+      "github": "Repositories, issues and pull requests from the agent. Use a token with the fewest permissions.",
+      "supabase": "Looks up the tables and settings of a Supabase project. The command already limits it to one project and to read-only.",
+      "context7": "Brings the agent up-to-date library documentation, for the version you use.",
+      "sentry": "Looks up the errors your application reports, so the agent can help find the cause.",
+      "filesystem": "Reads and writes files only in the folders you name.",
+      "git": "Reads and searches a Git repository's history and prepares changes.",
+      "fetch": "Downloads a web page and turns it into text that is easy for the model to read.",
+      "memory": "Keeps facts between sessions in a local knowledge graph.",
+      "claudeCode": "Reads your project, edits files and runs commands. Works in the terminal, editor, desktop and web, with skills, MCP and subagents.",
+      "codex": "OpenAI's agent for the terminal: inspects, edits and runs code in your repository, from scripts too.",
+      "antigravity": "Google's terminal agent, which replaces Gemini CLI. It keeps skills and subagents.",
+      "opencode": "An open source agent with terminal, desktop and web versions.",
+      "subagents": "Specialised agents that Claude Code hands parts of a task to, each with its own context and permissions.",
+      "claudeAgentSdk": "The engine behind Claude Code as a Python and TypeScript library: tools, permissions, sessions, MCP and subagents.",
+      "openaiAgents": "A lightweight Python library with agents, handoffs between them, guardrails and tracing.",
+      "adk": "Google's kit for building and evaluating agents in several languages, including Python and Java.",
+      "langgraph": "Describes the agent as a graph of steps with state, made for long processes that can be paused and resumed.",
+      "ollama": "Runs open models on your own computer or server. Small ones are enough for agents with one specific task.",
+      "springAi": "Models, tools and MCP inside the Spring ecosystem. The natural choice for Java applications.",
+      "skillsSpec": "The SKILL.md format specification and the list of compatible agents.",
+      "mcpSpec": "The protocol's documentation: concepts, SDKs and how to build a server.",
+      "agentsMd": "A file at the root of a project with what an agent needs to know: how to build, how to test and which rules to follow.",
+      "a2a": "An open standard that lets agents from different vendors talk to each other.",
+      "effectiveAgents": "When a fixed workflow is enough, when you need an agent, and which patterns work.",
+      "mcpSecurity": "Common risks when connecting MCP servers and how to reduce them."
+    }
+  },
   "contact": {
     "title": "Contact",
     "subtitle": "Have a project in mind or want to chat? Contact me!",
@@ -5583,7 +5678,8 @@
         "crypto": "Crypto",
         "genealogy": "Genealogy",
         "privacy": "Privacy",
-        "other": "Other pages"
+        "other": "Other pages",
+        "ai": "Artificial Intelligence"
       }
     },
     "sponsors": {
@@ -5631,6 +5727,7 @@
         "portfolio": "Portfolio",
         "cv": "CV",
         "certs": "Certifications",
+        "ai": "Artificial Intelligence",
         "contact": "Contact",
         "games": "Games",
         "stories": "Stories",

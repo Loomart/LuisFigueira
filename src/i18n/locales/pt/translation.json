@@ -286,6 +286,101 @@
       "theoryBehindProgramming": "Teoria da Programação"
     }
   },
+  "ai": {
+    "nav": "IA",
+    "title": "Inteligência Artificial",
+    "intro": "Skills, servidores MCP e agentes: uma seleção de recursos para trabalhar com agentes de IA, com o comando para os instalar e a ligação oficial de cada um.",
+    "navLabel": "Secções da página",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "failed": "Não foi possível copiar",
+    "open": "Ver página oficial",
+    "reviewed": "Ligações e comandos revistos em dezembro de 2026. Estas ferramentas mudam depressa: se algo não funcionar, siga a documentação oficial.",
+    "runs": {
+      "local": "No seu computador",
+      "remote": "Serviço remoto"
+    },
+    "access": {
+      "none": "Sem conta",
+      "account": "Pede início de sessão",
+      "key": "Precisa de uma chave"
+    },
+    "install": {
+      "title": "Instalar as skills de exemplo",
+      "text": "Escreva estes comandos dentro de uma sessão do Claude Code. O primeiro adiciona o catálogo da Anthropic; os outros dois instalam as skills de exemplo e as de documentos."
+    },
+    "example": {
+      "title": "Criar a sua própria skill",
+      "text": "Uma skill é uma pasta com um ficheiro SKILL.md. Para a usar num projeto com o Claude Code, guarde-a em .claude/skills/rever-textos/SKILL.md.",
+      "code": "---\nname: rever-textos\ndescription: Revê a ortografia e o tom dos textos do site. Usar antes de publicar uma página.\n---\n\n# Rever textos\n\n1. Lê os textos que mudaram.\n2. Corrige erros e frases confusas.\n3. Resume as alterações numa lista curta."
+    },
+    "warning": {
+      "title": "Antes de ligar um servidor:",
+      "text": "instale apenas os que são de confiança e dê-lhes só as permissões necessárias. Um servidor que lê conteúdo externo pode trazer instruções escondidas para o agente. Não guarde chaves reais no repositório."
+    },
+    "sections": {
+      "skills": {
+        "title": "Skills",
+        "short": "Ensinam um agente a fazer uma tarefa",
+        "text": "Uma skill é uma pasta com instruções, e por vezes scripts e modelos, que o agente carrega apenas quando a tarefa o pede. O formato é aberto e funciona em vários agentes."
+      },
+      "mcp": {
+        "title": "MCP",
+        "short": "Ligam o agente a dados e ferramentas",
+        "text": "O Model Context Protocol é uma norma aberta para que um agente use ferramentas externas: um navegador, uma base de dados, um repositório. Os comandos são para o Claude Code; outros agentes usam os mesmos servidores com a sua própria configuração.",
+        "more": "Procurar mais servidores no registo oficial de MCP"
+      },
+      "agents": {
+        "title": "Agentes",
+        "short": "Planeiam e executam o trabalho",
+        "text": "Um agente recebe um objetivo, decide os passos e usa ferramentas até o concluir. Estes trabalham com código a partir do terminal. Os comandos são para macOS e Linux."
+      },
+      "build": {
+        "title": "Criar agentes",
+        "short": "Bibliotecas para programar os seus",
+        "text": "Bibliotecas para construir um agente dentro da sua própria aplicação, com ferramentas, memória e controlo sobre o que ele pode fazer."
+      },
+      "learn": {
+        "title": "Aprender",
+        "short": "Normas e leituras de referência",
+        "text": "As especificações abertas que estas ferramentas partilham e duas leituras para desenhar agentes úteis e seguros."
+      }
+    },
+    "items": {
+      "skillCreator": "Guia-o na criação de uma skill de raiz, a melhorá-la e a verificar que é ativada quando deve.",
+      "mcpBuilder": "Guia para programar um servidor MCP que ligue um agente a uma API ou a um serviço.",
+      "webappTesting": "Testa aplicações web locais com o Playwright: abre a página, clica e verifica o que aparece.",
+      "frontendDesign": "Dá critério de design ao agente, para que as interfaces não saiam todas com o mesmo aspeto genérico.",
+      "webArtifacts": "Constrói páginas interativas para o Claude com React, Tailwind CSS e shadcn/ui.",
+      "documentSkills": "Quatro skills para criar, ler e editar documentos Word, PDF, PowerPoint e Excel.",
+      "playwright": "Dá ao agente um navegador que pode abrir páginas, clicar e ler o resultado. Útil para testar um site.",
+      "github": "Repositórios, issues e pull requests a partir do agente. Use um token com as permissões mínimas.",
+      "supabase": "Consulta tabelas e configuração de um projeto Supabase. O comando já o limita a um projeto e a só leitura.",
+      "context7": "Traz ao agente documentação atualizada de bibliotecas, na versão que usa.",
+      "sentry": "Consulta os erros que a sua aplicação regista, para o agente ajudar a encontrar a causa.",
+      "filesystem": "Lê e escreve ficheiros apenas nas pastas que indicar.",
+      "git": "Lê o histórico de um repositório Git, pesquisa nele e prepara alterações.",
+      "fetch": "Descarrega uma página web e converte-a em texto fácil de ler para o modelo.",
+      "memory": "Guarda dados entre sessões num grafo de conhecimento local.",
+      "claudeCode": "Lê o seu projeto, edita ficheiros e executa comandos. Funciona no terminal, no editor, no computador e na web, com skills, MCP e subagentes.",
+      "codex": "O agente da OpenAI para o terminal: analisa, edita e executa código no seu repositório, também a partir de scripts.",
+      "antigravity": "O agente de terminal da Google que substitui o Gemini CLI. Mantém as skills e os subagentes.",
+      "opencode": "Agente de código aberto com versões para terminal, computador e web.",
+      "subagents": "Agentes especializados a quem o Claude Code delega partes de uma tarefa, cada um com o seu contexto e as suas permissões.",
+      "claudeAgentSdk": "O motor do Claude Code como biblioteca para Python e TypeScript: ferramentas, permissões, sessões, MCP e subagentes.",
+      "openaiAgents": "Biblioteca leve de Python com agentes, passagens entre eles, validações e rastreio.",
+      "adk": "O kit da Google para criar e avaliar agentes em várias linguagens, incluindo Python e Java.",
+      "langgraph": "Descreve o agente como um grafo de passos com estado, pensado para processos longos que se podem pausar e retomar.",
+      "ollama": "Executa modelos abertos no seu próprio computador ou servidor. Os pequenos chegam para agentes com uma tarefa concreta.",
+      "springAi": "Modelos, ferramentas e MCP dentro do ecossistema Spring. A escolha natural para aplicações Java.",
+      "skillsSpec": "Especificação do formato SKILL.md e lista de agentes compatíveis.",
+      "mcpSpec": "Documentação do protocolo: conceitos, SDK e como criar um servidor.",
+      "agentsMd": "Um ficheiro na raiz do projeto com o que um agente precisa de saber: como compilar, como testar e que regras seguir.",
+      "a2a": "Norma aberta para que agentes de diferentes fabricantes comuniquem entre si.",
+      "effectiveAgents": "Quando basta um fluxo fixo, quando é preciso um agente e que padrões funcionam. Em inglês.",
+      "mcpSecurity": "Riscos habituais ao ligar servidores MCP e como os reduzir. Em inglês."
+    }
+  },
   "contact": {
     "title": "Contactos",
     "subtitle": "Tem um projeto em mente ou quer conversar? Fale comigo!",
@@ -5588,7 +5683,8 @@
         "crypto": "Cripto",
         "genealogy": "Genealogia",
         "privacy": "Privacidade",
-        "other": "Outras páginas"
+        "other": "Outras páginas",
+        "ai": "Inteligência Artificial"
       }
     },
     "sponsors": {
@@ -5636,6 +5732,7 @@
         "portfolio": "Portfólio",
         "cv": "CV",
         "certs": "Certificações",
+        "ai": "Inteligência Artificial",
         "contact": "Contacto",
         "games": "Jogos",
         "stories": "Histórias",

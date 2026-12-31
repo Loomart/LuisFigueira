@@ -1,29 +1,10 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import { copyText } from '../../lib/copyText';
 import './ShareButton.css';
 
 /** Dirección limpia de la página actual (sin parámetros ni ancla). */
 const currentUrl = () => `${window.location.origin}${window.location.pathname}`;
-
-/** Copia al portapapeles; si el navegador no deja, usa un textarea temporal. */
-async function copyText(text) {
-  try {
-    await navigator.clipboard.writeText(text);
-    return true;
-  } catch {
-    const ta = document.createElement('textarea');
-    ta.value = text;
-    ta.setAttribute('readonly', '');
-    ta.style.position = 'fixed';
-    ta.style.opacity = '0';
-    document.body.appendChild(ta);
-    ta.select();
-    let ok = false;
-    try { ok = document.execCommand('copy'); } catch { ok = false; }
-    document.body.removeChild(ta);
-    return ok;
-  }
-}
 
 /**
  * Botón de compartir de la cabecera. En móviles abre la hoja de compartir del sistema

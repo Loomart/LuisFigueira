@@ -31,6 +31,7 @@ import ActivityTracker from './components/ActivityTracker';
 
 // Los dibujos de los cuentos solo se descargan al entrar en la sección.
 const Stories = lazy(() => import('./pages/Stories'));
+const AI = lazy(() => import('./pages/AI'));
 
 function App() {
   // Sin tocar nada durante unos segundos, los adornos animados se pausan (batería).
@@ -72,6 +73,7 @@ function App() {
           <Route path="/cuentos" element={<UnderConstruction page="stories"><RequireAccount area="stories" emoji="📚"><Suspense fallback={null}><Stories /></Suspense></RequireAccount></UnderConstruction>} />
           <Route path="/crypto" element={<UnderConstruction page="crypto"><RequireAccount area="crypto" emoji="📈"><Crypto /></RequireAccount></UnderConstruction>} />
           <Route path="/genealogia" element={<UnderConstruction page="genealogy"><RequireAccount area="genealogy" emoji="🌳"><Genealogy /></RequireAccount></UnderConstruction>} />
+          <Route path="/ia" element={<UnderConstruction page="ai"><Suspense fallback={null}><AI /></Suspense></UnderConstruction>} />
           <Route path="/privacidad" element={<UnderConstruction page="privacy"><Privacy /></UnderConstruction>} />
           <Route path="*" element={<NotFound />} />
         </Routes>
