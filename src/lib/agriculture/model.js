@@ -6,6 +6,7 @@ import {
   MONTH_DAYS, daily, effectiveRain, et0, monthOf, normalCdf, wrapDay, zoneById,
 } from './climate.js';
 import { cropById, withType } from './crops.js';
+import { marketFor } from './market.js';
 
 export const EFFICIENCY = { drip: 0.9, sprinkler: 0.75, furrow: 0.6 };
 const SOIL_WATER = { sandy: 70, loam: 140, clay: 170 }; // mm útiles por metro de suelo
@@ -239,11 +240,12 @@ const spread = (months, from, to, amount) => {
 /**
  * Plan completo para unas entradas. `runs` = campañas simuladas.
  * Dinero en € para toda la parcela; horas para toda la parcela.
+ * `local` = clima del pueblo (localClimate.js) en vez de la zona tipo; `market` = precios de la UE (market.js).
  */
-export const buildPlan = (raw, runs = 2000) => {
+export const buildPlan = (raw, runs = 2000, { local = null, market = null } = {}) => {
   const input = normalize(raw);
   const crop = withType(cropById(input.crop), input.type);
-  const zone = zoneById(input.zone);
+  const zone = local || zoneById(input.zone);
   const ha = input.area / 10000;
   const plan = schedule(crop, zone);
   const rainfed = input.water === 'rainfed';
@@ -257,7 +259,9 @@ export const buildPlan = (raw, runs = 2000) => {
 
   const plants = crop.spacing ? Math.max(1, Math.round(input.area / (crop.spacing[0] * crop.spacing[1]))) : null;
   const yieldHa = input.yield || crop.yields[input.water] * (crop.yieldK || 1);
-  const price = input.price || crop.price * (crop.priceK || 1) * (direct ? DIRECT.priceK : 1);
+  const estimate = crop.price * (crop.priceK || 1);
+  const quote = marketFor(market, crop, plan.harvest, estimate);
+  const price = input.price || (quote?.usable ? quote.price : estimate) * (direct ? DIRECT.priceK : 1);
   const waterPrice = input.waterPrice ?? zone.waterPrice;
   const waterM3 = sum(months.map((m) => m.m3));
   const inputsHa = crop.inputs * (crop.inputsK || 1) * (rainfed ? crop.rainInputsK || 0.8 : 1);
@@ -360,7 +364,7 @@ export const buildPlan = (raw, runs = 2000) => {
   const totalHours = careHours + harvestHours;
 
   return {
-    input, crop, zone, ha, plan, plants, months, climate, fit: suited, orchard, price, waterPrice, yieldHa,
+    input, crop, zone, ha, plan, plants, months, climate, fit: suited, orchard, price, quote, waterPrice, yieldHa,
     seedKg: crop.seed ? crop.seed * ha : null,
     water: { m3: waterM3, m3ha: waterM3 / ha },
     tonnes: { p10: quantile(sortedT, 0.1), p50: quantile(sortedT, 0.5), p90: quantile(sortedT, 0.9), mean: meanT },
