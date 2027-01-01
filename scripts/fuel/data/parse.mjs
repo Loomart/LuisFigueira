@@ -1,4 +1,4 @@
-/** Lectura del registro de puntos de recarga (DATEX II v3): funciones puras, comprobadas en scripts/fuel/verify.mjs. */
+/** Lectura de los registros de puntos de recarga (DATEX II v3): funciones puras, comprobadas en scripts/fuel/verify.mjs. */
 import { tileOf } from '../../../src/lib/fuel/geo.js';
 import { tidy } from '../../../src/lib/fuel/stations.js';
 
@@ -64,8 +64,8 @@ export const readSiteXml = (xml) => {
   const at = all(site, 'coordinatesForDisplay')[0] || all(site, 'pointCoordinates')[0];
   const lat = Number(textOf(kid(at, 'latitude')).replace(',', '.')); const lon = Number(textOf(kid(at, 'longitude')).replace(',', '.'));
   const id = site?.attrs.match(/(?:^|\s)id\s*=\s*["']([^"']+)/)?.[1];
-  if (!id || !(lat > 27 && lat < 44.5 && lon > -18.6 && lon < 4.7)) return null;
-  const address = { street: [], town: '' };
+  if (!id || !(lat > 27 && lat < 44.5 && lon > -31.5 && lon < 4.7)) return null;
+  const address = { street: [], town: textOf(kid(all(site, 'address')[0], 'city')) };
   for (const line of all(all(site, 'address')[0], 'addressLine')) {
     const text = textOf(kid(line, 'text') || line);
     const [, label, value] = text.match(/^(direcci[oó]n|municipio|provincia|comunidad aut[oó]noma)\s*:?\s*(.*)$/i) || [null, '', text];
@@ -80,8 +80,12 @@ export const readSiteXml = (xml) => {
   const list = Object.entries(plugs).map(([k, n]) => { const [type, kw] = k.split('|'); return [type, Number(kw), n]; }).sort((a, b) => b[1] - a[1]);
   if (!list.length) return null;
   const round = (v) => Math.round(v * 1e5) / 1e5;
-  return [id, tidy(textOf(kid(site, 'name'))), tidy(address.street.join(', ')), tidy(address.town), round(lat), round(lon),
-    tidy(textOf(kid(kid(site, 'operator'), 'name'))), readHours(textOf(kid(kid(site, 'operatingHours'), 'label'))), list];
+  const operator = tidy(textOf(kid(kid(site, 'operator'), 'name')));
+  const own = textOf(kid(site, 'name'));
+  const name = /^(?=.*\d{3})[A-Z\d_-]+$/i.test(own) && operator ? `${operator} (${own})` : tidy(own); // a veces solo hay un código
+  const hours = kid(site, 'operatingHours');
+  return [id, name, tidy(address.street.join(', ')), tidy(address.town), round(lat), round(lon),
+    operator, /OpenAllHours/.test(hours?.attrs) ? '24H' : readHours(textOf(kid(hours, 'label'))), list];
 };
 
 /** Trozos de texto (el fichero no cabe entero) → cada <energyInfrastructureSite>…</…>. */
