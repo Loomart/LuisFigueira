@@ -9,6 +9,7 @@ import { RADII } from './usePrefs';
 const PAGE = 15;
 const POWERS = [0, 11, 50, 150];
 const GEOPORTAL = 'https://geoportalgasolineras.es/';
+const DGEG = 'https://precoscombustiveis.dgeg.gov.pt/';
 const REVE = 'https://www.mapareve.es/';
 
 const Routes = ({ at, name }) => {
@@ -76,11 +77,13 @@ const Results = ({ kind, near, place, prefs, onChange, fuels, f, onUsePower }) =
           <p className="fu-alert is-bad">
             {a(ev ? 'results.errorEv' : 'results.error')}{' '}
             <a href={ev ? REVE : GEOPORTAL} target="_blank" rel="noopener noreferrer">{a(ev ? 'results.reve' : 'results.geoportal')}</a>{' '}
+            {!ev && <><a href={DGEG} target="_blank" rel="noopener noreferrer">{a('results.dgeg')}</a>{' '}</>}
             <button type="button" onClick={near.retry}>{a('results.retry')}</button>
           </p>
         )}
-        {near.partial && <p className="fu-alert is-bad">{a('results.partial')} <button type="button" onClick={near.retry}>{a('results.retry')}</button></p>}
-        {place && !near.loading && !near.error && !near.outside && list.length === 0 && <p className="fu-alert">{a('results.none', { km: radius })}</p>}
+        {near.noPortugal && <p className="fu-alert">{a('results.noPortugal', { fuel: a(`fuels.${fuel}`) })}</p>}
+        {near.partial && <p className="fu-alert is-bad">{a(ev ? 'results.partialEv' : 'results.partial')} <button type="button" onClick={near.retry}>{a('results.retry')}</button></p>}
+        {place && !near.loading && !near.error && !near.outside && !near.noPortugal && list.length === 0 && <p className="fu-alert">{a('results.none', { km: radius })}</p>}
         {list.length > 0 && (
           <p className="fu-summary">
             {a(ev ? 'results.countEv' : 'results.count', { count: list.length })}
@@ -98,7 +101,7 @@ const Results = ({ kind, near, place, prefs, onChange, fuels, f, onUsePower }) =
                 <h3>{name}</h3>
                 <p>{[s.address, s.town].filter(Boolean).join(', ')}</p>
                 <p className="fu-meta">
-                  {a('results.away', { km: f.km(s.km) })}{s.hours && ` · ${s.hours}`}{ev && s.operator && s.operator !== name && ` · ${s.operator}`}
+                  {a('results.away', { km: f.km(s.km) })}{s.hours && ` · ${s.hours}`}{s.date && ` · ${a('results.priced', { date: f.day(s.date) })}`}{ev && s.operator && !name.startsWith(s.operator) && ` · ${s.operator}`}
                 </p>
               </div>
               {ev ? (

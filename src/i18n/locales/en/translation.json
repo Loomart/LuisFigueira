@@ -264,7 +264,9 @@
         "SIGPAC (OGC API, farm plots as GeoJSON)",
         "Browser Geolocation API",
         "Spanish Ministry fuel price API (MITECO)",
-        "DATEX II (DGT charging points in XML)"
+        "DATEX II (DGT charging points in XML)",
+        "Portuguese DGEG fuel price API",
+        "MOBI.E charging points (DATEX II)"
       ]
     },
     "export": {
@@ -1492,7 +1494,7 @@
   },
   "fuel": {
     "title": "Fuel stations",
-    "intro": "Choose your vehicle and see where to refuel or charge nearby, with official prices for Spain and directions to get there.",
+    "intro": "Choose your vehicle and see where to refuel or charge nearby in Spain and Portugal, with official prices and directions to get there.",
     "vehicle": "Your vehicle",
     "vehicles": {
       "petrol": "Petrol",
@@ -1540,7 +1542,7 @@
       "searching": "Searching…",
       "denied": "Your location could not be read. Allow it in the browser or type a town.",
       "error": "That place could not be searched. Try again in a moment.",
-      "none": "There is no place in Spain with that name.",
+      "none": "There is no place in Spain or Portugal with that name.",
       "mine": "Searching around your location. It never leaves your browser.",
       "around": "Searching around {{place}}."
     },
@@ -1563,15 +1565,15 @@
       "fuel": "Refuel",
       "electric": "Charge the battery",
       "start": "Use your location or type a town to see the list.",
-      "outside": "There is only data for Spain, and this place is outside it.",
-      "loading": "Getting prices from the Ministry…",
+      "outside": "There are only prices for Spain and mainland Portugal, and this place is outside them.",
+      "loading": "Getting official prices…",
       "loadingEv": "Loading charging points…",
-      "error": "The Ministry is not responding. Its service only accepts connections from Spain and is sometimes down.",
+      "error": "The official price service is not responding. Spain’s only accepts connections from Spain and is sometimes down.",
       "errorEv": "The charging points could not be loaded.",
-      "geoportal": "Open the official Geoportal",
+      "geoportal": "Spain’s Geoportal",
       "reve": "Open the official REVE map",
       "retry": "Try again",
-      "partial": "Part of the area is missing: one of the downloads failed.",
+      "partial": "Part of the area is missing: one of the official services is not responding. Spain’s only accepts connections from Spain.",
       "none": "Nothing matches these filters within {{km}} km. Try a longer distance.",
       "count_one": "{{count}} station.",
       "count_other": "{{count}} stations.",
@@ -1584,8 +1586,12 @@
       "best": "Cheapest",
       "howLong": "How long?",
       "more": "Show more",
-      "updated": "Ministry prices as of {{date}} (Spanish time). Check the price at the pump.",
-      "updatedEv": "Official register copied on {{date}}. It does not include prices or whether a point is free."
+      "updated": "Prices in Spain as of {{date}} (Spanish time). Check the price at the pump.",
+      "updatedEv": "Official registers copied on {{date}}. They do not include the final price or whether a point is free.",
+      "noPortugal": "Portugal’s official list does not include “{{fuel}}”: near the border you will only see Spanish stations.",
+      "partialEv": "Part of the area is missing: one of the downloads failed.",
+      "dgeg": "Portugal’s prices",
+      "priced": "price from {{date}}"
     },
     "route": {
       "label": "Directions to {{name}}",
@@ -1631,6 +1637,10 @@
       "note": "This is an estimate: it counts 12% losses at home and 5% when fast charging, which slows down above 80%. Cold weather makes charging longer."
     },
     "sources": {
+      "dgeg": "Portuguese fuel prices (DGEG)",
+      "dgegText": "Prices each station in mainland Portugal declares, with their date, requested live.",
+      "mobie": "Portuguese charging points (MOBI.E, National Access Point)",
+      "mobieText": "Official register, copied once a day.",
       "title": "Where the data comes from",
       "ministry": "Ministry fuel station Geoportal (MITECO)",
       "ministryText": "Prices each station declares, requested live. Members-only stations are left out.",
@@ -8162,7 +8172,7 @@
       {
         "title": "Services we use",
         "paragraphs": [
-          "Supabase stores the contact messages, accounts and scores, and handles sign-in. The site is hosted on GitHub Pages, whose servers see your IP address when they deliver the pages. If you choose a sign-in service, its own privacy policy applies to that step. The Crypto page loads prices and news directly from CoinGecko and cryptocurrency.cv, which also see your IP address. The Genealogy page sends what you search for (first name, last name and place) to our search service, hosted on Render, which passes it to WikiTree; neither stores it on our behalf and both see the IP address of whoever makes the request. The Farming page only looks up a place if you ask: the place you typed and its approximate coordinates go to Open-Meteo and, if you look up a plot or use your location, that exact position or the reference goes to SIGPAC (FEGA). Those services see your IP address. Prices and official warnings load from GitHub, which sees it too. If you accept preference cookies or are signed in, the climate of your last places is kept in your browser. Plot details stay in the page address and are not saved. The Fuel stations page asks the Spanish Ministry for the Ecological Transition for prices and GitHub for charging points: only the province or area is sent, never your exact position. If you type a town, that text goes to Open-Meteo. Those services see your IP address. If you open directions, Google Maps, Apple Maps or Waze receive the destination. If you accept preference cookies or are signed in, your vehicle type, filters and battery details are kept in your browser; the place is not saved."
+          "Supabase stores the contact messages, accounts and scores, and handles sign-in. The site is hosted on GitHub Pages, whose servers see your IP address when they deliver the pages. If you choose a sign-in service, its own privacy policy applies to that step. The Crypto page loads prices and news directly from CoinGecko and cryptocurrency.cv, which also see your IP address. The Genealogy page sends what you search for (first name, last name and place) to our search service, hosted on Render, which passes it to WikiTree; neither stores it on our behalf and both see the IP address of whoever makes the request. The Farming page only looks up a place if you ask: the place you typed and its approximate coordinates go to Open-Meteo and, if you look up a plot or use your location, that exact position or the reference goes to SIGPAC (FEGA). Those services see your IP address. Prices and official warnings load from GitHub, which sees it too. If you accept preference cookies or are signed in, the climate of your last places is kept in your browser. Plot details stay in the page address and are not saved. The Fuel stations page asks the Spanish Ministry for the Ecological Transition and Portugal’s DGEG for prices, and GitHub for charging points: only the province, district or area is sent, never your exact position. If you type a town, that text goes to Open-Meteo. Those services see your IP address. If you open directions, Google Maps, Apple Maps or Waze receive the destination. If you accept preference cookies or are signed in, your vehicle type, filters and battery details are kept in your browser; the place is not saved."
         ]
       },
       {

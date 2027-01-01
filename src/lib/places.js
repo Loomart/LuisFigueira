@@ -19,6 +19,6 @@ export const searchPlaces = async (name, lang) => {
   const data = await getJson(`${GEO}?${q}`);
   return (data.results || []).map((r) => ({
     id: r.id, name: r.name, region: [r.admin1, r.country].filter(Boolean).join(', '),
-    lat: Math.round(r.latitude * 100) / 100, lon: Math.round(r.longitude * 100) / 100, spain: r.country_code === 'ES',
+    lat: Math.round(r.latitude * 100) / 100, lon: Math.round(r.longitude * 100) / 100, spain: r.country_code === 'ES', country: r.country_code,
   }));
 };
