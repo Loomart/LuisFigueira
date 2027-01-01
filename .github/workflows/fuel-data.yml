@@ -1,0 +1,42 @@
+name: Fuel data
+
+# Copia para /gasolineras el registro oficial de puntos de recarga (DGT, unos 80 MB) una vez al día en la
+# rama `fuel-data`, repartido en ficheros pequeños y con un solo commit que se sustituye cada vez.
+# Los precios de las gasolineras no pasan por aquí: los pide el navegador al Ministerio.
+# GitHub pausa los horarios si el repositorio pasa 60 días sin actividad: se reactiva en la pestaña Actions.
+on:
+  schedule:
+    - cron: '41 4 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/fuel/data/**', '.github/workflows/fuel-data.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fuel-data
+
+jobs:
+  data:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Fetch
+        run: node scripts/fuel/data/fetch.mjs /tmp/fuel-data
+      - name: Publish to the fuel-data branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd /tmp/fuel-data
+          git init -q -b fuel-data
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Puntos de recarga"
+          git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" fuel-data

@@ -262,7 +262,9 @@
         "API agroalimentaire de la Commission européenne (prix)",
         "Alertes CAP de l'AEMET (protocole d'alerte XML)",
         "SIGPAC (OGC API, parcelles agricoles en GeoJSON)",
-        "API de géolocalisation du navigateur"
+        "API de géolocalisation du navigateur",
+        "API des prix des carburants du ministère espagnol (MITECO)",
+        "DATEX II (bornes de recharge de la DGT en XML)"
       ]
     },
     "export": {
@@ -1298,6 +1300,154 @@
       "packed": "Le prix agriculteur est une estimation : seul le prix emballé départ station est publié, en général plus élevé.",
       "last": "Dernière donnée : {{price}}/kg (semaine du {{date}}). Source : Commission européenne.",
       "lastOil": "Calculé à partir de l'huile d'olive vierge : 19 % de rendement et 5 centimes par kilo de trituration. Dernier prix de l'huile : {{price}}/kg (semaine du {{date}}). Source : Commission européenne."
+    }
+  },
+  "fuel": {
+    "title": "Stations-service",
+    "intro": "Choisissez votre véhicule et trouvez où faire le plein ou recharger à proximité, avec les prix officiels en Espagne et l’itinéraire.",
+    "vehicle": "Votre véhicule",
+    "vehicles": {
+      "petrol": "Essence",
+      "diesel": "Diesel (gazole)",
+      "hybrid": "Hybride",
+      "phev": "Hybride rechargeable",
+      "electric": "Électrique",
+      "lpg": "GPL",
+      "gas": "Gaz naturel",
+      "hydrogen": "Hydrogène",
+      "farm": "Agricole"
+    },
+    "fuels": {
+      "g95": "Essence 95 (E5)",
+      "g95e10": "Essence 95 (E10)",
+      "g95plus": "Essence 95 premium",
+      "g98": "Essence 98",
+      "e85": "Bioéthanol (E85)",
+      "diesel": "Gazole",
+      "dieselPlus": "Gazole premium",
+      "dieselRenewable": "Diesel renouvelable",
+      "biodiesel": "Biodiesel",
+      "dieselB": "Gazole agricole (B)",
+      "adblue": "AdBlue",
+      "lpg": "GPL",
+      "cng": "Gaz naturel comprimé (GNC)",
+      "lng": "Gaz naturel liquéfié (GNL)",
+      "hydrogen": "Hydrogène"
+    },
+    "plugs": {
+      "all": "Tous",
+      "t2": "Type 2 (Mennekes)",
+      "ccs": "CCS Combo",
+      "chademo": "CHAdeMO",
+      "schuko": "Prise domestique",
+      "other": "Autre connecteur"
+    },
+    "place": {
+      "title": "Où chercher",
+      "locate": "Utiliser ma position",
+      "locating": "Recherche de votre position…",
+      "town": "Ou saisissez une ville",
+      "placeholder": "Tolède",
+      "search": "Chercher",
+      "searching": "Recherche…",
+      "denied": "Impossible de lire votre position. Autorisez-la dans le navigateur ou saisissez une ville.",
+      "error": "Impossible de chercher ce lieu. Réessayez dans un instant.",
+      "none": "Aucun lieu en Espagne ne porte ce nom.",
+      "mine": "Recherche autour de votre position. Elle ne quitte pas votre navigateur.",
+      "around": "Recherche autour de {{place}}."
+    },
+    "filters": {
+      "fuel": "Carburant",
+      "plug": "Connecteur",
+      "power": "Puissance",
+      "any": "Toutes",
+      "from": "À partir de {{kw}} kW",
+      "radius": "Distance maximale",
+      "sort": "Trier par",
+      "cheap": "Prix le plus bas",
+      "near": "Plus proche",
+      "fast": "Plus puissant"
+    },
+    "results": {
+      "title": "Stations à proximité",
+      "titleEv": "Bornes de recharge à proximité",
+      "view": "Que chercher",
+      "fuel": "Faire le plein",
+      "electric": "Recharger la batterie",
+      "start": "Utilisez votre position ou saisissez une ville pour voir la liste.",
+      "outside": "Les données ne couvrent que l’Espagne, et ce lieu est en dehors.",
+      "loading": "Récupération des prix auprès du ministère…",
+      "loadingEv": "Chargement des bornes de recharge…",
+      "error": "Le ministère ne répond pas. Son service n’accepte que les connexions depuis l’Espagne et tombe parfois en panne.",
+      "errorEv": "Impossible de charger les bornes de recharge.",
+      "geoportal": "Ouvrir le Géoportail officiel",
+      "reve": "Ouvrir la carte officielle REVE",
+      "retry": "Réessayer",
+      "partial": "Une partie de la zone manque : un des téléchargements a échoué.",
+      "none": "Rien ne correspond à ces filtres à moins de {{km}} km. Essayez une distance plus grande.",
+      "count_one": "{{count}} station.",
+      "count_other": "{{count}} stations.",
+      "countEv_one": "{{count}} borne de recharge.",
+      "countEv_other": "{{count}} bornes de recharge.",
+      "range": "La moins chère est à {{low}} €/{{unit}} ; le prix habituel dans la zone est de {{mid}}.",
+      "noName": "Sans nom",
+      "noPower": "Puissance non indiquée",
+      "away": "À {{km}} km à vol d’oiseau",
+      "best": "La moins chère",
+      "howLong": "Combien de temps ?",
+      "more": "Voir plus",
+      "updated": "Prix du ministère au {{date}} (heure d’Espagne). Vérifiez le prix à la pompe.",
+      "updatedEv": "Registre officiel copié le {{date}}. Il n’indique ni les prix ni si la borne est libre."
+    },
+    "route": {
+      "label": "Itinéraire vers {{name}}",
+      "go": "Itinéraire :",
+      "with": "Itinéraire vers {{name}} avec {{app}}"
+    },
+    "charging": {
+      "title": "Combien de temps pour recharger ?",
+      "text": "Choisissez la puissance de la borne, chez vous ou publique, et indiquez la batterie de votre voiture.",
+      "charger": "Puissance de la borne",
+      "presets": {
+        "2_3": "Prise domestique",
+        "3_7": "Maison, 16 A",
+        "7_4": "Maison, 32 A",
+        "11": "Triphasé, 16 A",
+        "22": "Triphasé, 32 A",
+        "50": "Publique rapide",
+        "150": "Publique ultra-rapide"
+      },
+      "kw": "Autre puissance",
+      "kwHint": "Elle est indiquée sur la borne ou sa facture.",
+      "battery": "Batterie de la voiture",
+      "batteryHint": "Capacité utile, dans la fiche de la voiture.",
+      "from": "Charge actuelle",
+      "to": "Charger jusqu’à",
+      "more": "Plus de détails sur la voiture et prix de l’électricité",
+      "carAc": "Maximum de la voiture à la maison",
+      "carAcHint": "Chargeur embarqué (courant alternatif) : souvent 7,4 ou 11 kW.",
+      "carDc": "Maximum en charge rapide",
+      "carDcHint": "Courant continu. Mettez 0 si votre voiture ne l’accepte pas.",
+      "price": "Prix de l’électricité",
+      "priceHint": "Celui de votre contrat ou de la borne.",
+      "use": "Consommation de la voiture",
+      "missing": "Vérifiez les données : la batterie et la puissance doivent dépasser 0, et « charger jusqu’à » la charge actuelle (100 % maximum).",
+      "noDc": "Votre voiture n’accepte pas la charge rapide. Choisissez une borne jusqu’à 22 kW ou modifiez son maximum dans « Plus de détails ».",
+      "result": "pour passer de {{from}} % à {{to}} %",
+      "ready": "Si vous la branchez maintenant, elle sera prête {{time}}.",
+      "grid": "Énergie du réseau",
+      "cost": "Coût approximatif",
+      "range": "Autonomie ajoutée",
+      "limitAc": "Ici, c’est la voiture qui limite : son chargeur embarqué plafonne à {{kw}} kW, même si la borne fournit plus.",
+      "limitDc": "Ici, c’est la voiture qui limite : le calcul utilise une moyenne de {{kw}} kW, car son maximum ne dure que quelques minutes.",
+      "note": "C’est une estimation : elle compte 12 % de pertes à la maison et 5 % en charge rapide, qui ralentit au-delà de 80 %. Le froid allonge la recharge."
+    },
+    "sources": {
+      "title": "D’où viennent les données",
+      "ministry": "Géoportail des stations du ministère (MITECO)",
+      "ministryText": "Prix déclarés par chaque station, demandés en direct. Les stations réservées aux membres sont exclues.",
+      "dgt": "Bornes du Point d’accès national (DGT)",
+      "dgtText": "Registre officiel, copié une fois par jour."
     }
   },
   "contact": {
@@ -6611,7 +6761,8 @@
         "privacy": "Confidentialité",
         "other": "Autres pages",
         "ai": "Intelligence artificielle",
-        "agriculture": "Agriculture"
+        "agriculture": "Agriculture",
+        "fuel": "Stations-service"
       }
     },
     "sponsors": {
@@ -6676,7 +6827,8 @@
         "crypto": "Crypto",
         "genealogy": "Généalogie",
         "privacy": "Confidentialité",
-        "agriculture": "Agriculture"
+        "agriculture": "Agriculture",
+        "fuel": "Stations-service"
       }
     }
   },
@@ -7152,7 +7304,7 @@
       {
         "title": "Services utilisés",
         "paragraphs": [
-          "Supabase stocke les messages de contact, les comptes et les scores, et gère la connexion. Le site est hébergé sur GitHub Pages, dont les serveurs voient ton adresse IP quand ils envoient les pages. Si tu choisis un service de connexion, sa propre politique de confidentialité s'applique à cette étape. La page Crypto charge les prix et les actualités directement depuis CoinGecko et cryptocurrency.cv, qui voient aussi ton adresse IP. La page Généalogie envoie ce que tu cherches (prénom, nom et lieu) à notre service de recherche, hébergé chez Render, qui le transmet à WikiTree ; aucun des deux ne l'enregistre pour notre compte et tous deux voient l'adresse IP de l'auteur de la requête. La page Agriculture ne cherche un lieu que si vous le demandez : le lieu saisi et ses coordonnées approximatives sont envoyés à Open-Meteo et, si vous cherchez une parcelle ou utilisez votre position, cette position exacte ou la référence au SIGPAC (FEGA). Ces services voient votre adresse IP. Les prix et alertes officielles sont chargés depuis GitHub, qui la voit aussi. Si vous acceptez les cookies de préférences ou êtes connecté, le climat de vos derniers lieux est conservé dans votre navigateur. Les données de la parcelle figurent dans l'adresse de la page et ne sont pas conservées."
+          "Supabase stocke les messages de contact, les comptes et les scores, et gère la connexion. Le site est hébergé sur GitHub Pages, dont les serveurs voient ton adresse IP quand ils envoient les pages. Si tu choisis un service de connexion, sa propre politique de confidentialité s'applique à cette étape. La page Crypto charge les prix et les actualités directement depuis CoinGecko et cryptocurrency.cv, qui voient aussi ton adresse IP. La page Généalogie envoie ce que tu cherches (prénom, nom et lieu) à notre service de recherche, hébergé chez Render, qui le transmet à WikiTree ; aucun des deux ne l'enregistre pour notre compte et tous deux voient l'adresse IP de l'auteur de la requête. La page Agriculture ne cherche un lieu que si vous le demandez : le lieu saisi et ses coordonnées approximatives sont envoyés à Open-Meteo et, si vous cherchez une parcelle ou utilisez votre position, cette position exacte ou la référence au SIGPAC (FEGA). Ces services voient votre adresse IP. Les prix et alertes officielles sont chargés depuis GitHub, qui la voit aussi. Si vous acceptez les cookies de préférences ou êtes connecté, le climat de vos derniers lieux est conservé dans votre navigateur. Les données de la parcelle figurent dans l'adresse de la page et ne sont pas conservées. La page Stations-service demande les prix au ministère espagnol de la Transition écologique et les bornes à GitHub : seule la province ou la zone est envoyée, jamais votre position exacte. Si vous saisissez une ville, ce texte est envoyé à Open-Meteo. Ces services voient votre adresse IP. Si vous ouvrez l’itinéraire, Google Maps, Apple Maps ou Waze reçoivent la destination. Si vous acceptez les cookies de préférences ou êtes connecté, le type de véhicule, les filtres et les données de la batterie sont conservés dans votre navigateur ; le lieu ne l’est pas."
         ]
       },
       {

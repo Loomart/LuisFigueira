@@ -34,6 +34,7 @@ const Stories = lazy(() => import('./pages/Stories'));
 const AI = lazy(() => import('./pages/AI'));
 const Music = lazy(() => import('./pages/Music'));
 const Agriculture = lazy(() => import('./pages/Agriculture'));
+const Fuel = lazy(() => import('./pages/Fuel'));
 
 function App() {
   // Sin tocar nada durante unos segundos, los adornos animados se pausan (batería).
@@ -78,6 +79,7 @@ function App() {
           <Route path="/ia" element={<UnderConstruction page="ai"><Suspense fallback={null}><AI /></Suspense></UnderConstruction>} />
           <Route path="/musica" element={<UnderConstruction page="music"><Suspense fallback={null}><Music /></Suspense></UnderConstruction>} />
           <Route path="/agricultura" element={<UnderConstruction page="agriculture"><Suspense fallback={null}><Agriculture /></Suspense></UnderConstruction>} />
+          <Route path="/gasolineras" element={<UnderConstruction page="fuel"><Suspense fallback={null}><Fuel /></Suspense></UnderConstruction>} />
           <Route path="/privacidad" element={<UnderConstruction page="privacy"><Privacy /></UnderConstruction>} />
           <Route path="*" element={<NotFound />} />
         </Routes>
