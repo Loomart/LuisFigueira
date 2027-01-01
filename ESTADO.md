@@ -91,7 +91,7 @@ La pestaña **Predictor** (`?s=predictor`, solo con el permiso `system_settings`
 - Precios de Portugal continental (sin Azores ni Madeira): lista de la DGEG, también desde el navegador, sin clave. Cada gasolinera lleva la fecha de su precio. No da horarios, ni E10, E85, AdBlue, diésel renovable ni hidrógeno.
 - Puntos de recarga: registros de la DGT y de MOBI.E, que `fuel-data.yml` copia cada día a la rama `fuel-data`. Si uno falla, se queda su copia anterior. Sin precio ni ocupación: el mapa REVE los tiene para España, pero pide una clave, y las tarifas de MOBI.E no incluyen la energía.
 - Comprobado el 2027-01-01 con datos reales: DGT (12 262 emplazamientos), MOBI.E (9105) y precios de la DGEG (2972 gasolineras con gasolina 95).
-- **Sin comprobar con datos reales:** los precios de España. El Ministerio cortó la conexión desde el entorno de trabajo; se probó con respuestas inventadas con los nombres de campo publicados.
+- Precios de España: comprobados por el dueño en la web publicada el 2027-01-01 (salen gasolina y diésel). Desde los entornos de trabajo de los agentes no se pueden comprobar: el Ministerio corta la conexión.
 
 ## Montimel
 
