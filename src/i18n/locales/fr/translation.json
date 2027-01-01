@@ -257,7 +257,8 @@
         "Web App Manifest (PWA installable)",
         "Claude Code (AI)",
         "Three.js (WebGL, 3D dans le navigateur)",
-        "Blender (scripts Python avec bpy) et modèles 3D glTF compressés avec meshopt"
+        "Blender (scripts Python avec bpy) et modèles 3D glTF compressés avec meshopt",
+        "Open-Meteo (prévisions météo, API ouverte)"
       ]
     },
     "export": {
@@ -565,6 +566,638 @@
       "chordBb": "Accord Si♭",
       "crash": "Cymbale",
       "riser": "Montée"
+    }
+  },
+  "agriculture": {
+    "title": "Agriculture",
+    "intro": "Choisissez une culture et la taille de votre parcelle. Vous verrez quand semer, arroser et tailler, le travail demandé, ce que vous pouvez gagner ou perdre et comment la protéger de la chaleur et du gel.",
+    "plotTitle": "Votre parcelle",
+    "groups": {
+      "veg": "Légumes",
+      "field": "Grandes cultures",
+      "tree": "Fruitiers, olivier et vigne"
+    },
+    "zones": {
+      "mediterranean": "Littoral méditerranéen",
+      "south": "Sud intérieur, été très chaud",
+      "plateau": "Plateau intérieur, hiver froid",
+      "mountain": "Hautes terres, fortes gelées",
+      "atlantic": "Côte atlantique, douce et humide",
+      "subtropical": "Côte subtropicale, presque sans gel"
+    },
+    "form": {
+      "crop": "Culture",
+      "type": "Type de plante",
+      "area": "Taille de la culture",
+      "areaUnit": "Unité",
+      "areaHelp": "1 hectare (ha) = 10 000 m².",
+      "zone": "Climat",
+      "zoneHelp": "Avec les données de {{place}}.",
+      "water": "Eau",
+      "waters": {
+        "irrigated": "Irrigué",
+        "rainfed": "Non irrigué, pluie seule"
+      },
+      "noRainfed": "Avec ces pluies, cette culture doit être irriguée.",
+      "system": "Système d'irrigation",
+      "systems": {
+        "drip": "Goutte-à-goutte",
+        "sprinkler": "Aspersion",
+        "furrow": "Raie ou submersion"
+      },
+      "soil": "Sol",
+      "soils": {
+        "sandy": "Sableux",
+        "loam": "Limoneux",
+        "clay": "Argileux"
+      },
+      "channel": "Mode de vente",
+      "channels": {
+        "wholesale": "À un grossiste ou une coopérative",
+        "direct": "Directement au consommateur"
+      },
+      "frostGuard": "La protéger du gel",
+      "frostGuardHelp": "Voile ou aspersion antigel. Gagne environ 2,5 °C, coût ajouté.",
+      "heatGuard": "La protéger de la chaleur",
+      "heatGuardHelp": "Filet d'ombrage ou kaolin. Retire environ 3 °C, coût ajouté.",
+      "ownLabour": "Je fais le travail moi-même",
+      "ownLabourHelp": "Ne compte pas de salaires et indique votre gain horaire.",
+      "adjust": "Ajuster prix, rendement et coûts",
+      "adjustHelp": "Si vous connaissez vos chiffres, saisissez-les : le résultat sera plus fiable qu'avec des moyennes.",
+      "price": "Prix de vente",
+      "yield": "Rendement attendu",
+      "wage": "Coût de l'heure de travail",
+      "waterPrice": "Prix de l'eau",
+      "rent": "Fermage annuel"
+    },
+    "fit": {
+      "good": "Adapté",
+      "fair": "Risqué",
+      "poor": "Déconseillé"
+    },
+    "fitText": {
+      "good": "sous ce climat : {{zone}}.",
+      "fair": "sous ce climat : {{zone}}.",
+      "poor": "sous ce climat : {{zone}}."
+    },
+    "reasons": {
+      "chill": "L'hiver manque de froid et la floraison sera faible.",
+      "cool": "L'été manque de chaleur pour bien mûrir.",
+      "frost": "Le gel emporte souvent une partie de la récolte.",
+      "heat": "La chaleur estivale réduit souvent la récolte."
+    },
+    "tiles": {
+      "plants": "Plants",
+      "spacing": "{{row}} m entre rangs × {{plant}} m",
+      "seed": "de semence",
+      "harvest": "Récolte par an",
+      "between": "8 années sur 10, entre {{a}} et {{b}}",
+      "margin": "Bénéfice d'une année normale",
+      "lossProb": "Probabilité de perdre de l'argent : {{p}}",
+      "hours": "Travail par an",
+      "workdays_one": "{{count}} journée de 8 h",
+      "workdays_other": "{{count}} journées de 8 h",
+      "water": "Irrigation par an",
+      "rainfed": "Pluie seule",
+      "first": "Jusqu'à la première récolte",
+      "full": "Pleine production en année {{n}}",
+      "last": "Se termine vers le jour {{n}}"
+    },
+    "days_one": "{{count}} jour",
+    "days_other": "{{count}} jours",
+    "years_one": "{{count}} an",
+    "years_other": "{{count}} ans",
+    "calendar": {
+      "title": "Calendrier de l'année",
+      "soil": "Préparer le sol",
+      "planting": "Plantation",
+      "sowing": "Semis",
+      "bloom": "Floraison",
+      "water": "Irrigation",
+      "harvest": "Récolte",
+      "frost": "Risque de gel",
+      "heat": "Risque de canicule",
+      "note": "La ligne verticale indique aujourd'hui. Les dates sont celles habituelles de la zone : décalez-les d'une ou deux semaines selon l'année."
+    },
+    "water": {
+      "title": "Irrigation mois par mois",
+      "rainfed": "En sec, la culture vit de la pluie. Gardez l'humidité : désherbez, travaillez peu le sol et couvrez-le de paille ou de broyat.",
+      "text": "Calculé d'après la consommation mensuelle de la plante et la pluie moyenne à {{rain}}. Chiffres pour plante adulte : s'il pleut, réduisez ; en canicule, arrosez plus souvent.",
+      "chart": "Mètres cubes par mois sur votre parcelle",
+      "month": "Mois",
+      "every": "Arroser tous les",
+      "dosePlant": "Par plante et arrosage",
+      "dose": "Par arrosage",
+      "plot": "Parcelle par mois",
+      "rain": "Pluie utile",
+      "none": "Inutile"
+    },
+    "pruning": {
+      "title": "Taille",
+      "none": "Cette culture ne se taille pas. Consacrez ce temps au désherbage, surtout les premières semaines."
+    },
+    "money": {
+      "title": "Rentabilité probable",
+      "text": "Nous avons simulé 2 000 campagnes avec des récoltes, prix, gelées et canicules différents. Vous gagnez de l'argent dans {{p}} d'entre elles.",
+      "textTree": "Nous avons simulé 2 000 années d'une plantation adulte avec des récoltes, prix, gelées et canicules différents. Vous gagnez de l'argent dans {{p}} d'entre elles, hors investissement initial.",
+      "chart": "Répartition du bénéfice des campagnes simulées",
+      "median": "Année normale",
+      "loss": "Vous perdez de l'argent",
+      "gain": "Vous gagnez de l'argent",
+      "bad": "Mauvaise année",
+      "badNote": "1 sur 10 est pire",
+      "normal": "Année normale",
+      "normalNote": "La moitié fait mieux, l'autre moins bien",
+      "great": "Bonne année",
+      "greatNote": "1 sur 10 est meilleure",
+      "breakEven": "Prix d'équilibre",
+      "breakEvenNote": "Nous utilisons {{price}}/kg en moyenne",
+      "perHour": "Votre gain horaire",
+      "perHourNote": "Bénéfice divisé par vos heures",
+      "costs": "Où va l'argent chaque année",
+      "cost": {
+        "labour": "Main-d'œuvre",
+        "inputs": "Plants, engrais et traitements",
+        "machine": "Machines",
+        "water": "Eau",
+        "protection": "Protection climatique",
+        "rent": "Fermage",
+        "overhead": "Assurances et frais généraux"
+      },
+      "total": "Total",
+      "orchard": "Quand récupérez-vous l'investissement ?",
+      "orchardText": "Planter et installer l'irrigation coûte environ {{invest}}. Une plantation dure environ {{life}} ans et s'amortit dans {{p}} des cas.",
+      "payback_one": "Il faut en général {{count}} an.",
+      "payback_other": "Il faut en général {{count}} ans.",
+      "noPayback": "En général, il n'est pas récupéré en {{life}} ans.",
+      "year": "Année",
+      "medianLine": "Cas normal, total cumulé",
+      "band": "8 cas sur 10",
+      "note": "Hors aides de la PAC, impôts et inflation. C'est une indication, pas un conseil en investissement : demandez des devis avant de dépenser."
+    },
+    "time": {
+      "title": "Temps de travail",
+      "text": "Environ {{total}} heures par an : {{care}} d'entretien et {{harvest}} de récolte et vente. Les petites parcelles demandent plus de temps au mètre, car presque tout se fait à la main.",
+      "chart": "Heures de travail par mois"
+    },
+    "climate": {
+      "title": "Canicules et gel",
+      "text": "Regardez d'abord la météo à venir. Plus bas, les mois les plus à risque et que faire à chaque moment.",
+      "before": "À l'avance",
+      "during": "Quand l'alerte tombe",
+      "after": "Après",
+      "loss": "En moyenne, {{p}} de la récolte perdue par an.",
+      "frost": {
+        "title": "Gel d'hiver et de printemps",
+        "limit": "Au stade le plus sensible, les dégâts sur cette culture commencent à {{temp}}.",
+        "none": "Dans cette zone et à ces dates, le risque de gel est presque nul.",
+        "months": "Probabilité d'un gel dommageable",
+        "before": {
+          "veg": [
+            "Ne plantez pas dans les creux : l'air froid y descend et y stagne.",
+            "Attendez la dernière gelée ou plantez sous tunnel ou voile.",
+            "Gardez des plants de réserve."
+          ],
+          "field": [
+            "Choisissez variété et date de semis pour éviter une floraison en période de gel.",
+            "Modérez l'azote en hiver : une plante tendre gèle plus vite.",
+            "Voyez l'assurance récolte : elle se souscrit souvent des mois avant."
+          ],
+          "tree": [
+            "Plantez en pente ou en hauteur, jamais en fond de vallée, et choisissez des variétés à floraison tardive.",
+            "Retardez la taille et n'apportez pas d'azote en fin d'été.",
+            "Protégez le tronc des jeunes arbres et voyez l'assurance récolte."
+          ]
+        },
+        "during": {
+          "veg": [
+            "Arrosez la veille : un sol humide retient mieux la chaleur.",
+            "Couvrez avant le coucher du soleil, jusqu'au sol, sans toucher les feuilles.",
+            "Découvrez le matin, au-dessus de 0 °C."
+          ],
+          "field": [
+            "Si possible, arrosez la veille pour que le sol garde la chaleur.",
+            "Ne travaillez pas le sol ces jours-là : meuble, il refroidit davantage."
+          ],
+          "tree": [
+            "Arrosez la veille et tondez l'herbe : un sol nu et humide restitue la chaleur la nuit.",
+            "Avec l'aspersion antigel, démarrez avant 0 °C et n'arrêtez pas avant la fonte. S'arrêter plus tôt est pire que ne rien faire.",
+            "Les tours à vent aident par temps calme, si l'air est plus doux en hauteur."
+          ]
+        },
+        "after": {
+          "veg": [
+            "Ne coupez pas tout de suite : attendez quelques jours de voir ce qui repart.",
+            "Remplacez les plants à tige noire ou molle."
+          ],
+          "field": [
+            "Attendez une semaine et comptez les plants vivants avant de ressemer.",
+            "Déclarez-le à l'assurance et prenez des photos."
+          ],
+          "tree": [
+            "Ouvrez des fleurs le lendemain : si le cœur est noir, pas de fruit.",
+            "N'éclaircissez pas avant de savoir combien de fruits restent.",
+            "Taillez le bois gelé au printemps, une fois l'étendue visible, et prévenez l'assurance."
+          ]
+        }
+      },
+      "heat": {
+        "title": "Canicules d'été",
+        "limit": "Au-delà de {{temp}}, cette culture commence à perdre du rendement.",
+        "none": "Dans cette zone, cette culture subit rarement des canicules au stade sensible.",
+        "months": "Probabilité de 3 jours ou plus au-dessus",
+        "before": {
+          "veg": [
+            "Paillez le sol : il perd moins d'eau et les racines souffrent moins.",
+            "Préparez un filet d'ombrage de 30 à 40 %.",
+            "Avancez la plantation pour que la nouaison évite le pire de l'été."
+          ],
+          "field": [
+            "Semez plus tôt ou en cycle plus court pour fleurir avant les fortes chaleurs.",
+            "Laissez les chaumes pour garder l'humidité."
+          ],
+          "tree": [
+            "Appliquez du kaolin avant la canicule, pas pendant : il réfléchit le soleil et évite les brûlures.",
+            "N'effeuillez pas et ne taillez pas fort en été : les feuilles ombrent les fruits.",
+            "Blanchissez les jeunes troncs et couvrez le sol de broyat."
+          ]
+        },
+        "during": {
+          "veg": [
+            "Arrosez avant son arrivée puis plus souvent, à l'aube ou au crépuscule.",
+            "Pas d'engrais, de repiquage ni de traitement en plein soleil.",
+            "Travaillez tôt, avec eau et ombre : le coup de chaleur vous guette aussi."
+          ],
+          "field": [
+            "S'il y a de l'eau, irriguez la nuit pour limiter l'évaporation.",
+            "Ne moissonnez pas aux heures chaudes : risque d'incendie et souvent interdit en cas d'alerte.",
+            "Travaillez tôt, avec eau et ombre."
+          ],
+          "tree": [
+            "Abordez-la avec un sol humide et fractionnez l'arrosage, la nuit.",
+            "Avancez la récolte des fruits prêts.",
+            "Pas de soufre ni d'huiles au-dessus de 30 °C : ils brûlent. Et travaillez tôt."
+          ]
+        },
+        "after": {
+          "veg": [
+            "Revenez peu à peu à l'arrosage normal : un excès fend les fruits.",
+            "Retirez les fruits brûlés et surveillez l'acarien rouge, qui explose avec la chaleur."
+          ],
+          "field": [
+            "Vérifiez que l'épi est bien fécondé avant de dépenser plus d'eau ou d'engrais.",
+            "Déclarez les dégâts à l'assurance."
+          ],
+          "tree": [
+            "Ne coupez pas tout de suite les branches brûlées : elles ombrent les autres.",
+            "Retirez les fruits abîmés et surveillez l'acarien rouge."
+          ]
+        }
+      }
+    },
+    "forecast": {
+      "title": "Prévisions à 16 jours pour votre culture",
+      "text": "Cherchez votre commune : nous vous dirons si un gel ou une canicule menace votre culture, et combien arroser cette semaine.",
+      "place": "Ville ou village",
+      "placeholder": "Par exemple, Nîmes",
+      "search": "Chercher",
+      "loading": "Recherche…",
+      "error": "Impossible de charger les prévisions. Réessayez dans un instant.",
+      "none": "Lieu introuvable. Essayez la commune la plus proche.",
+      "frostHigh": "Gel dommageable dès le {{date}} : minimum de {{temp}}, et la culture souffre actuellement à partir de {{limit}}. Protégez avant cette nuit-là.",
+      "frostWatch": "Proche du seuil le {{date}} : minimum de {{temp}}, dégâts dès {{limit}}. Les creux peuvent perdre 2 °C de plus.",
+      "wave": "Canicule du {{from}} au {{to}} : {{days}} jours de suite au-dessus de {{limit}}. Arrosez avant le début.",
+      "hot_one": "{{count}} jour au-dessus de {{limit}}, sans canicule.",
+      "hot_other": "{{count}} jours au-dessus de {{limit}}, sans canicule.",
+      "calm": "Aucun gel ni canicule menaçant la culture sur ces 16 jours.",
+      "resting": "Sur ces 16 jours, la culture est au repos ou absente du champ : rien à protéger.",
+      "water": "Arrosage des 7 prochains jours : {{m3}} m³ sur votre parcelle ({{mm}} L/m²), après {{rain}} mm de pluie prévue.",
+      "noWater": "Inutile d'arroser les 7 prochains jours : {{rain}} mm de pluie attendus et la culture consomme peu.",
+      "day": "Jour",
+      "min": "Min.",
+      "max": "Max.",
+      "rain": "Pluie",
+      "warning": "Alerte",
+      "tagFrost": "Gel",
+      "tagWatch": "Proche",
+      "tagHeat": "Chaleur",
+      "credit": "Prévisions de",
+      "privacy": "Seul le lieu recherché lui est envoyé ; rien n'est enregistré ici."
+    },
+    "compare": {
+      "title": "Ce qui rapporte le plus sur votre parcelle",
+      "text": "Les 20 cultures avec votre surface, climat et façon de travailler, chacune avec son meilleur type de plante. D'abord celles adaptées à votre climat. Pour les arbres et la vigne, le bénéfice est la moyenne annuelle, investissement déduit.",
+      "crop": "Culture",
+      "fit": "Dans votre climat",
+      "margin": "Bénéfice par an",
+      "risk": "Risque de perte",
+      "hours": "Travail",
+      "water": "Eau",
+      "first": "Première récolte"
+    },
+    "sources": {
+      "title": "D'où viennent les chiffres",
+      "text": "Les besoins en eau, seuils de gel, climats et rendements moyens partent de sources publiques :",
+      "fao56": "FAO 56 : besoins en eau des cultures",
+      "faoFrost": "FAO : protection contre le gel",
+      "aemet": "AEMET : climat moyen de six stations, surtout de 1981 à 2010",
+      "esyrce": "Ministère espagnol de l'Agriculture (ESYRCE) : rendements moyens",
+      "imida": "IMIDA, Murcie : investissement et densités des vergers",
+      "aemo": "AEMO 2026 : coûts de l'oliveraie",
+      "estimates": "Prix, heures, dépenses et seuils de chaleur sont des estimations. Le climat est celui des années passées et les étés sont déjà plus chauds : le risque réel peut être supérieur. Avant de décider, consultez un technicien ou une coopérative locale."
+    },
+    "crops": {
+      "tomato": {
+        "name": "Tomate",
+        "types": {
+          "salad": "À salade, tuteurée",
+          "cherry": "Cerise",
+          "industry": "D'industrie, non tuteurée"
+        },
+        "water": "Arrosez régulièrement : les à-coups d'humidité fendent les fruits et provoquent la nécrose apicale.",
+        "pruning": {
+          "suckers": {
+            "title": "Ébourgeonnage",
+            "text": "Chaque semaine, retirez les pousses entre tige et feuilles avant 5 cm. Gardez une ou deux tiges et attachez-les au tuteur."
+          },
+          "topping": {
+            "title": "Écimage",
+            "text": "Coupez la tête deux feuilles au-dessus du dernier bouquet pour faire mûrir les fruits en place."
+          }
+        }
+      },
+      "pepper": {
+        "name": "Poivron",
+        "types": {
+          "italian": "Italien",
+          "bell": "Carré (Californie)",
+          "padron": "De Padrón"
+        },
+        "water": "Ses racines sont superficielles : arrosages courts et fréquents, sans jamais détremper le sol.",
+        "pruning": {
+          "firstFlower": {
+            "title": "Supprimer la première fleur",
+            "text": "Ôtez la fleur de la première fourche et les pousses du dessous : la plante se renforce avant de nouer."
+          }
+        }
+      },
+      "zucchini": {
+        "name": "Courgette",
+        "types": {
+          "green": "Verte longue",
+          "round": "Ronde"
+        },
+        "water": "Elle boit beaucoup en pleine récolte. Mouillez le sol, pas les feuilles, pour éviter l'oïdium.",
+        "pruning": {
+          "oldLeaves": {
+            "title": "Ôter les vieilles feuilles",
+            "text": "Coupez les feuilles vieilles ou malades sous les fruits pour laisser entrer l'air et la lumière."
+          }
+        }
+      },
+      "melon": {
+        "name": "Melon",
+        "types": {
+          "toad": "Piel de sapo",
+          "galia": "Galia",
+          "cantaloupe": "Cantaloup"
+        },
+        "water": "Réduisez l'arrosage les 10 derniers jours : le fruit est plus sucré et se fend moins.",
+        "pruning": {
+          "pinching": {
+            "title": "Pincement des tiges",
+            "text": "Au jardin, coupez la tige principale au-dessus de la quatrième ou cinquième feuille pour favoriser les latérales, qui portent les fruits. On ne le fait pas en grande culture."
+          }
+        }
+      },
+      "potato": {
+        "name": "Pomme de terre",
+        "types": {
+          "mid": "De saison",
+          "early": "Primeur",
+          "late": "Tardive"
+        },
+        "water": "Elle ne doit pas manquer d'eau quand le tubercule grossit. Arrêtez l'arrosage deux semaines avant l'arrachage."
+      },
+      "onion": {
+        "name": "Oignon",
+        "types": {
+          "grano": "De garde",
+          "sweet": "Doux"
+        },
+        "water": "Cessez d'arroser quand les feuilles se couchent, deux ou trois semaines avant la récolte."
+      },
+      "garlic": {
+        "name": "Ail",
+        "types": {
+          "purple": "Violet",
+          "white": "Blanc"
+        },
+        "water": "Peu d'eau en hiver. Arrosez au printemps et arrêtez trois semaines avant l'arrachage.",
+        "pruning": {
+          "scapes": {
+            "title": "Couper les hampes florales",
+            "text": "Retirez les hampes de l'ail violet dès qu'elles pointent : la tête grossit davantage et elles se mangent."
+          }
+        }
+      },
+      "lettuce": {
+        "name": "Laitue",
+        "types": {
+          "spring": "De printemps",
+          "autumn": "D'automne"
+        },
+        "water": "Arrosages courts et fréquents. La soif ou la chaleur la font monter et la rendent amère."
+      },
+      "wheat": {
+        "name": "Blé",
+        "types": {
+          "soft": "Tendre",
+          "durum": "Dur"
+        },
+        "water": "Le calcul correspond à une irrigation d'appoint. Le moment clé va de l'épiaison au remplissage du grain."
+      },
+      "maize": {
+        "name": "Maïs",
+        "types": {
+          "long": "Cycle long, grain",
+          "short": "Cycle court, grain"
+        },
+        "water": "Le manque d'eau autour de la floraison, environ trois semaines, est ce qui coûte le plus de rendement."
+      },
+      "sunflower": {
+        "name": "Tournesol",
+        "types": {
+          "oleic": "Oléique",
+          "linoleic": "Classique"
+        },
+        "water": "Il supporte la sécheresse. S'il n'y a qu'un arrosage possible, donnez-le au début de la floraison."
+      },
+      "chickpea": {
+        "name": "Pois chiche",
+        "types": {
+          "castilian": "Castellano",
+          "pedrosillano": "Pedrosillano"
+        },
+        "water": "Culture sèche. L'excès d'eau favorise les champignons (anthracnose)."
+      },
+      "olive": {
+        "name": "Olivier",
+        "types": {
+          "traditional": "Traditionnel",
+          "intensive": "Intensif",
+          "hedge": "En haie"
+        },
+        "water": "Si l'eau manque, privilégiez la floraison et la fin d'été ; juillet supporte une réduction.",
+        "pruning": {
+          "main": {
+            "title": "Taille principale",
+            "text": "Après la récolte et une fois passées les fortes gelées. Aérez le centre et retirez le vieux bois, sans dépasser un quart de la couronne."
+          },
+          "suckers": {
+            "title": "Enlever les gourmands",
+            "text": "Coupez les rejets du pied et les pousses verticales intérieures : elles consomment de l'eau sans produire."
+          }
+        }
+      },
+      "almond": {
+        "name": "Amandier",
+        "types": {
+          "late": "Floraison tardive",
+          "extraLate": "Floraison très tardive",
+          "early": "Floraison précoce"
+        },
+        "water": "Ne coupez pas l'eau après la récolte : il prépare alors les fleurs de l'année suivante.",
+        "pruning": {
+          "main": {
+            "title": "Taille principale",
+            "text": "Feuilles tombées et temps sec. Gardez trois ou quatre charpentières et renouvelez le bois. En zone de gelées tardives, retardez-la au maximum."
+          },
+          "green": {
+            "title": "Taille en vert",
+            "text": "Ôtez les gourmands intérieurs et les pousses du tronc, surtout sur les jeunes arbres."
+          }
+        }
+      },
+      "vine": {
+        "name": "Vigne",
+        "types": {
+          "trellis": "Palissée, vin",
+          "bush": "En gobelet, vin"
+        },
+        "water": "Le calcul correspond à une irrigation déficitaire, habituelle pour le vin. Trop d'eau nuit à la qualité. Vérifiez si votre appellation autorise l'irrigation.",
+        "pruning": {
+          "main": {
+            "title": "Taille principale",
+            "text": "En repos hivernal, en laissant deux yeux par courson. Plus vous taillez tard, plus elle débourre tard et moins elle craint les gelées d'avril."
+          },
+          "green": {
+            "title": "Taille en vert",
+            "text": "Ôtez les pousses en trop et n'effeuillez que le côté du soleil levant, pour que la grappe ne brûle pas l'après-midi."
+          }
+        }
+      },
+      "orange": {
+        "name": "Oranger",
+        "types": {
+          "navelina": "Navelina, automne et hiver",
+          "valencia": "Valencia, printemps"
+        },
+        "water": "Soignez l'arrosage à la nouaison et en juin, quand l'arbre assoiffé laisse tomber ses fruits.",
+        "pruning": {
+          "main": {
+            "title": "Taille principale",
+            "text": "Après le froid et avant la floraison. Ouvrez pour laisser entrer la lumière, ôtez le bois sec et croisé. Pour Valencia, attendez la récolte."
+          },
+          "suckers": {
+            "title": "Enlever les gourmands",
+            "text": "Arrachez à la main les gourmands tendres. N'exposez pas brusquement les branches au soleil en pleine canicule."
+          }
+        }
+      },
+      "cherry": {
+        "name": "Cerisier",
+        "types": {
+          "mid": "De saison",
+          "early": "Précoce",
+          "late": "Tardif"
+        },
+        "water": "Évitez les gros arrosages près de la récolte, qui fendent les cerises. Continuez d'arroser ensuite.",
+        "pruning": {
+          "main": {
+            "title": "Taille principale",
+            "text": "Après la récolte, en été et par temps sec. En hiver, il cicatrise mal et laisse entrer champignons et gommose."
+          },
+          "green": {
+            "title": "Taille en vert",
+            "text": "Sur les jeunes arbres, pincez les pousses vigoureuses pour qu'elles se ramifient."
+          }
+        }
+      },
+      "peach": {
+        "name": "Pêcher",
+        "types": {
+          "mid": "De saison",
+          "early": "Précoce, peu de froid",
+          "late": "Tardif"
+        },
+        "water": "C'est le mois avant la récolte que le fruit grossit le plus : ne le laissez pas manquer d'eau.",
+        "pruning": {
+          "main": {
+            "title": "Taille principale",
+            "text": "En repos hivernal. Il ne fructifie que sur le bois de l'an passé : coupez les rameaux qui ont produit et gardez-en de nouveaux."
+          },
+          "thinning": {
+            "title": "Éclaircissage des fruits",
+            "text": "Une fois le risque de gel passé, laissez un fruit tous les 15 à 20 cm. Éclaircir plus tôt est un pari s'il gèle ensuite."
+          },
+          "green": {
+            "title": "Taille en vert",
+            "text": "Ôtez les gourmands du centre pour colorer les fruits."
+          }
+        }
+      },
+      "apple": {
+        "name": "Pommier",
+        "types": {
+          "golden": "Golden",
+          "gala": "Gala, précoce",
+          "fuji": "Fuji, tardive"
+        },
+        "water": "Au-dessus de 35 °C, les fruits brûlent. Une courte aspersion à midi les rafraîchit.",
+        "pruning": {
+          "main": {
+            "title": "Taille principale",
+            "text": "En repos hivernal, un jour sans forte gelée. Gardez les lambourdes courtes, qui portent les fruits, et retirez le bois vertical."
+          },
+          "thinning": {
+            "title": "Éclaircissage des fruits",
+            "text": "Laissez un ou deux fruits par bouquet, pour éviter l'alternance entre une année pleine et une année vide."
+          },
+          "green": {
+            "title": "Taille en vert",
+            "text": "Ôtez les pousses verticales de l'année. Gardez des feuilles pour ombrer les fruits."
+          }
+        }
+      },
+      "avocado": {
+        "name": "Avocatier",
+        "types": {
+          "hass": "Hass",
+          "bacon": "Bacon, plus rustique"
+        },
+        "water": "Racines très superficielles : arrosages courts et fréquents, sol drainant. L'eau salée brûle ses feuilles.",
+        "pruning": {
+          "main": {
+            "title": "Taille principale",
+            "text": "Après la récolte. Réduisez la hauteur et ouvrez à la lumière, sans exposer le tronc au soleil : il brûle."
+          },
+          "green": {
+            "title": "Taille en vert",
+            "text": "Pincez les pousses les plus fortes. Ne taillez pas en pleine canicule."
+          }
+        }
+      }
     }
   },
   "contact": {
@@ -5877,7 +6510,8 @@
         "genealogy": "Généalogie",
         "privacy": "Confidentialité",
         "other": "Autres pages",
-        "ai": "Intelligence artificielle"
+        "ai": "Intelligence artificielle",
+        "agriculture": "Agriculture"
       }
     },
     "sponsors": {
@@ -5932,7 +6566,8 @@
         "stories": "Contes",
         "crypto": "Crypto",
         "genealogy": "Généalogie",
-        "privacy": "Confidentialité"
+        "privacy": "Confidentialité",
+        "agriculture": "Agriculture"
       }
     }
   },
@@ -6339,7 +6974,7 @@
   },
   "privacy": {
     "title": "Politique de confidentialité",
-    "updated": "Dernière mise à jour : 31 décembre 2026",
+    "updated": "Dernière mise à jour : 1 janvier 2027",
     "intro": "Cette page explique quelles données personnelles luis-figueira.net collecte, pourquoi, et ce que tu peux faire. Le site est un portfolio personnel avec des jeux gratuits pour les enfants. Il n'a ni publicité ni pistage, seulement un compteur de visites et une mesure du temps par section, sans cookies, et ne vend jamais de données.",
     "contactText": "Des questions, ou envie de voir, corriger ou supprimer tes données ? Écris via le",
     "contactLink": "formulaire de contact",
@@ -6408,7 +7043,7 @@
       {
         "title": "Services utilisés",
         "paragraphs": [
-          "Supabase stocke les messages de contact, les comptes et les scores, et gère la connexion. Le site est hébergé sur GitHub Pages, dont les serveurs voient ton adresse IP quand ils envoient les pages. Si tu choisis un service de connexion, sa propre politique de confidentialité s'applique à cette étape. La page Crypto charge les prix et les actualités directement depuis CoinGecko et cryptocurrency.cv, qui voient aussi ton adresse IP. La page Généalogie envoie ce que tu cherches (prénom, nom et lieu) à notre service de recherche, hébergé chez Render, qui le transmet à WikiTree ; aucun des deux ne l'enregistre pour notre compte et tous deux voient l'adresse IP de l'auteur de la requête."
+          "Supabase stocke les messages de contact, les comptes et les scores, et gère la connexion. Le site est hébergé sur GitHub Pages, dont les serveurs voient ton adresse IP quand ils envoient les pages. Si tu choisis un service de connexion, sa propre politique de confidentialité s'applique à cette étape. La page Crypto charge les prix et les actualités directement depuis CoinGecko et cryptocurrency.cv, qui voient aussi ton adresse IP. La page Généalogie envoie ce que tu cherches (prénom, nom et lieu) à notre service de recherche, hébergé chez Render, qui le transmet à WikiTree ; aucun des deux ne l'enregistre pour notre compte et tous deux voient l'adresse IP de l'auteur de la requête. La page Agriculture ne demande les prévisions météo que si vous cherchez un lieu : le lieu saisi et ses coordonnées approximatives sont envoyés à Open-Meteo, qui voit votre adresse IP. Les données de la parcelle restent dans l'adresse de la page et ne sont pas enregistrées."
         ]
       },
       {

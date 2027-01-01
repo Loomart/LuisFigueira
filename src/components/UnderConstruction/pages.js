@@ -6,6 +6,7 @@ export const CONSTRUCTION_PAGES = [
   { id: 'certs', icon: '🎓', path: '/certificaciones' },
   { id: 'ai', icon: '🤖', path: '/ia' },
   { id: 'music', icon: '🎵', path: '/musica' },
+  { id: 'agriculture', icon: '🌱', path: '/agricultura' },
   { id: 'contact', icon: '✉️', path: '/contacto' },
   { id: 'games', icon: '🎮', path: '/games' },
   { id: 'stories', icon: '📚', path: '/cuentos' },

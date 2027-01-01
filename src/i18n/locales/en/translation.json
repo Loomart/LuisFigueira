@@ -257,7 +257,8 @@
         "Web App Manifest (installable PWA)",
         "Claude Code (AI)",
         "Three.js (WebGL, 3D in the browser)",
-        "Blender (Python scripting with bpy) and glTF 3D models compressed with meshopt"
+        "Blender (Python scripting with bpy) and glTF 3D models compressed with meshopt",
+        "Open-Meteo (open weather forecast API)"
       ]
     },
     "export": {
@@ -565,6 +566,638 @@
       "chordBb": "Chord B♭",
       "crash": "Crash",
       "riser": "Riser"
+    }
+  },
+  "agriculture": {
+    "title": "Farming",
+    "intro": "Choose a crop and the size of your plot. You'll see when to sow, water and prune, how much work it takes, what you could earn or lose, and how to protect it from heat and frost.",
+    "plotTitle": "Your plot",
+    "groups": {
+      "veg": "Vegetables",
+      "field": "Field crops",
+      "tree": "Fruit trees, olive and vine"
+    },
+    "zones": {
+      "mediterranean": "Mediterranean coast",
+      "south": "Inland south, very hot summers",
+      "plateau": "Inland plateau, cold winters",
+      "mountain": "High inland, hard frosts",
+      "atlantic": "Atlantic coast, mild and wet",
+      "subtropical": "Subtropical coast, almost frost-free"
+    },
+    "form": {
+      "crop": "Crop",
+      "type": "Plant type",
+      "area": "Plot size",
+      "areaUnit": "Unit",
+      "areaHelp": "1 hectare (ha) is 10,000 m².",
+      "zone": "Climate",
+      "zoneHelp": "Uses data from {{place}}.",
+      "water": "Water",
+      "waters": {
+        "irrigated": "Irrigated",
+        "rainfed": "Rainfed"
+      },
+      "noRainfed": "With this rainfall, this crop needs irrigation.",
+      "system": "Irrigation system",
+      "systems": {
+        "drip": "Drip",
+        "sprinkler": "Sprinkler",
+        "furrow": "Furrow or flood"
+      },
+      "soil": "Soil",
+      "soils": {
+        "sandy": "Sandy",
+        "loam": "Loam",
+        "clay": "Clay"
+      },
+      "channel": "How you sell",
+      "channels": {
+        "wholesale": "To a packer or co-op",
+        "direct": "Direct to consumers"
+      },
+      "frostGuard": "Protect it from frost",
+      "frostGuardHelp": "Fleece or anti-frost sprinklers. Adds about 2.5 °C, and its cost.",
+      "heatGuard": "Protect it from heat",
+      "heatGuardHelp": "Shade net or kaolin. Takes off about 3 °C, and adds its cost.",
+      "ownLabour": "I do the work myself",
+      "ownLabourHelp": "Leaves out wages and tells you what you make per hour.",
+      "adjust": "Adjust price, yield and costs",
+      "adjustHelp": "If you know your own figures, type them in: the result will be more reliable than with averages.",
+      "price": "Selling price",
+      "yield": "Expected yield",
+      "wage": "Labour cost per hour",
+      "waterPrice": "Water price",
+      "rent": "Land rent per year"
+    },
+    "fit": {
+      "good": "Good fit",
+      "fair": "Some risk",
+      "poor": "Not advised"
+    },
+    "fitText": {
+      "good": "in this climate: {{zone}}.",
+      "fair": "in this climate: {{zone}}.",
+      "poor": "in this climate: {{zone}}."
+    },
+    "reasons": {
+      "chill": "Winters are not cold enough, so it will flower poorly.",
+      "cool": "Summers are too cool for it to ripen well.",
+      "frost": "Frost often takes part of the crop.",
+      "heat": "Summer heat often cuts the yield."
+    },
+    "tiles": {
+      "plants": "Plants",
+      "spacing": "{{row}} m between rows × {{plant}} m",
+      "seed": "of seed",
+      "harvest": "Harvest per year",
+      "between": "8 years in 10, between {{a}} and {{b}}",
+      "margin": "Profit in a typical year",
+      "lossProb": "Chance of losing money: {{p}}",
+      "hours": "Work per year",
+      "workdays_one": "{{count}} 8-hour day",
+      "workdays_other": "{{count}} 8-hour days",
+      "water": "Irrigation per year",
+      "rainfed": "Rain only",
+      "first": "Until the first harvest",
+      "full": "Full production in year {{n}}",
+      "last": "Ends around day {{n}}"
+    },
+    "days_one": "{{count}} day",
+    "days_other": "{{count}} days",
+    "years_one": "{{count}} year",
+    "years_other": "{{count}} years",
+    "calendar": {
+      "title": "Calendar of the year",
+      "soil": "Prepare the soil",
+      "planting": "Planting",
+      "sowing": "Sowing",
+      "bloom": "Flowering",
+      "water": "Irrigation",
+      "harvest": "Harvest",
+      "frost": "Frost risk",
+      "heat": "Heatwave risk",
+      "note": "The vertical line is today. Dates are typical for the area: shift them a week or two depending on the year."
+    },
+    "water": {
+      "title": "Watering month by month",
+      "rainfed": "Rainfed crops live on rain. Keep moisture in: weed, till little and cover the soil with straw or prunings.",
+      "text": "Worked out from what the plant uses each month and average rain in {{rain}}. Figures are for mature plants: if it rains, water less; in a heatwave, water more often.",
+      "chart": "Cubic metres per month on your plot",
+      "month": "Month",
+      "every": "Water every",
+      "dosePlant": "Per plant each time",
+      "dose": "Each time",
+      "plot": "Plot per month",
+      "rain": "Useful rain",
+      "none": "Not needed"
+    },
+    "pruning": {
+      "title": "Pruning",
+      "none": "This crop isn't pruned. Spend that time weeding, above all in the first weeks."
+    },
+    "money": {
+      "title": "Likely profit",
+      "text": "We simulated 2,000 seasons with different yields, prices, frosts and heatwaves. You make money in {{p}} of them.",
+      "textTree": "We simulated 2,000 years of a mature orchard with different yields, prices, frosts and heatwaves. You make money in {{p}} of them, before the initial investment.",
+      "chart": "Spread of profit across simulated seasons",
+      "median": "Typical year",
+      "loss": "You lose money",
+      "gain": "You make money",
+      "bad": "Bad year",
+      "badNote": "1 in 10 is worse",
+      "normal": "Typical year",
+      "normalNote": "Half do better, half worse",
+      "great": "Good year",
+      "greatNote": "1 in 10 is better",
+      "breakEven": "Break-even price",
+      "breakEvenNote": "We use {{price}}/kg on average",
+      "perHour": "What you make per hour",
+      "perHourNote": "Profit divided by your hours",
+      "costs": "Where the money goes each year",
+      "cost": {
+        "labour": "Labour",
+        "inputs": "Plants, fertiliser and treatments",
+        "machine": "Machinery",
+        "water": "Water",
+        "protection": "Weather protection",
+        "rent": "Land rent",
+        "overhead": "Insurance and overheads"
+      },
+      "total": "Total",
+      "orchard": "When do you get your investment back?",
+      "orchardText": "Planting and setting up irrigation costs about {{invest}}. An orchard lasts about {{life}} years and pays for itself in {{p}} of cases.",
+      "payback_one": "It typically takes {{count}} year.",
+      "payback_other": "It typically takes {{count}} years.",
+      "noPayback": "Typically you don't get it back within those {{life}} years.",
+      "year": "Year",
+      "medianLine": "Typical case, running total",
+      "band": "8 in 10 cases",
+      "note": "Leaves out CAP subsidies, taxes and inflation. This is guidance, not investment advice: get quotes before you spend."
+    },
+    "time": {
+      "title": "Working time",
+      "text": "About {{total}} hours a year: {{care}} of care and {{harvest}} of harvesting and selling. Small plots take longer per metre, as nearly everything is done by hand.",
+      "chart": "Hours of work per month"
+    },
+    "climate": {
+      "title": "Heatwaves and frost",
+      "text": "First check the weather coming to your area. Below are the riskiest months and what to do at each point.",
+      "before": "Well ahead",
+      "during": "When it's forecast",
+      "after": "Afterwards",
+      "loss": "On average it takes {{p}} of the crop each year.",
+      "frost": {
+        "title": "Winter and spring frost",
+        "limit": "At its most delicate stage, damage to this crop starts at {{temp}}.",
+        "none": "In this area and with these dates, frost risk is close to zero.",
+        "months": "Chance of a damaging frost",
+        "before": {
+          "veg": [
+            "Don't plant in hollows: cold air sinks and stays there.",
+            "Wait for the last frost to pass, or plant under a tunnel or fleece.",
+            "Keep spare plants in case you have to replace some."
+          ],
+          "field": [
+            "Choose variety and sowing date so it doesn't flower in frost season.",
+            "Go easy on nitrogen in winter: soft growth freezes sooner.",
+            "Look into crop insurance: it often closes months ahead."
+          ],
+          "tree": [
+            "Plant on a slope or high ground, never on the valley floor, and choose late-flowering varieties.",
+            "Delay pruning and don't apply nitrogen in late summer.",
+            "Wrap the trunks of young trees and look into crop insurance."
+          ]
+        },
+        "during": {
+          "veg": [
+            "Water the day before: moist soil holds more heat than dry soil.",
+            "Cover before sunset, down to the ground, keeping the cloth off the leaves.",
+            "Uncover in the morning once it is above 0 °C."
+          ],
+          "field": [
+            "If you can, water the day before so the soil holds heat.",
+            "Don't till or stir the soil those days: loose soil gets colder."
+          ],
+          "tree": [
+            "Water the day before and keep grass mown: bare, moist soil gives off heat at night.",
+            "With anti-frost sprinklers, start before 0 °C and don't stop until the ice melts. Stopping early does more harm than not watering.",
+            "Wind machines help when it is calm and the air above is warmer."
+          ]
+        },
+        "after": {
+          "veg": [
+            "Don't cut right away: wait a few days to see what regrows.",
+            "Replace plants with black or soft stems."
+          ],
+          "field": [
+            "Wait a week and count living plants before deciding to resow.",
+            "Report it to your insurer and take photos."
+          ],
+          "tree": [
+            "Cut flowers open the next day: if the centre is black, they won't bear fruit.",
+            "Don't thin fruit until you know how many are left.",
+            "Prune frozen wood in spring, once you can see how far it went, and tell your insurer."
+          ]
+        }
+      },
+      "heat": {
+        "title": "Summer heatwaves",
+        "limit": "Once highs pass {{temp}}, this crop starts to lose yield.",
+        "none": "In this area, this crop hardly ever faces heatwaves at its delicate stage.",
+        "months": "Chance of 3 or more days above it",
+        "before": {
+          "veg": [
+            "Cover the soil with straw or mulch: it loses less water and roots suffer less.",
+            "Have a 30 to 40 % shade net ready.",
+            "Plant earlier so fruit set doesn't fall in the worst of summer."
+          ],
+          "field": [
+            "Sow earlier or use a shorter-season variety so it flowers before the worst heat.",
+            "Leave stubble on the ground to keep moisture."
+          ],
+          "tree": [
+            "Spray kaolin before the heatwave, not during it: it reflects the sun and prevents burns.",
+            "Don't strip leaves or prune hard in summer: leaves shade the fruit.",
+            "Whitewash young trunks and mulch the soil with prunings."
+          ]
+        },
+        "during": {
+          "veg": [
+            "Water before it arrives and then more often, at dawn or dusk.",
+            "Don't fertilise, transplant or spray in full sun.",
+            "Work early, with water and shade: heatstroke affects you too."
+          ],
+          "field": [
+            "If you have water, irrigate at night so less evaporates.",
+            "Don't harvest in the middle of the day: it is a fire risk and often banned under a warning.",
+            "Work early, with water and shade."
+          ],
+          "tree": [
+            "Go into it with moist soil and split watering into more turns, at night.",
+            "Pick early any fruit that is ready.",
+            "Don't spray sulphur or oils above 30 °C: they burn. And work early."
+          ]
+        },
+        "after": {
+          "veg": [
+            "Go back to normal watering gradually: too much cracks the fruit.",
+            "Remove burnt fruit and watch for spider mites, which surge with heat."
+          ],
+          "field": [
+            "Check whether the ear or cob has set before spending more water or fertiliser.",
+            "Report damage to your insurer."
+          ],
+          "tree": [
+            "Don't cut burnt branches right away: they shade the rest.",
+            "Remove damaged fruit and watch for spider mites."
+          ]
+        }
+      }
+    },
+    "forecast": {
+      "title": "16-day forecast for your crop",
+      "text": "Search for your town and we'll tell you if a frost or heatwave that affects your crop is coming, and how much to water this week.",
+      "place": "Town or city",
+      "placeholder": "For example, Lorca",
+      "search": "Search",
+      "loading": "Searching…",
+      "error": "We couldn't load the forecast. Try again in a moment.",
+      "none": "We couldn't find that place. Try the nearest town.",
+      "frostHigh": "Damaging frost from {{date}}: low of {{temp}}, and your crop is now harmed from {{limit}}. Protect it before that night.",
+      "frostWatch": "Close to the limit on {{date}}: low of {{temp}}, with damage from {{limit}}. Hollows can be 2 °C colder.",
+      "wave": "Heatwave from {{from}} to {{to}}: {{days}} days in a row above {{limit}}. Water before it starts.",
+      "hot_one": "{{count}} day above {{limit}}, not a full heatwave.",
+      "hot_other": "{{count}} days above {{limit}}, not a full heatwave.",
+      "calm": "No frost or heatwave affecting your crop in these 16 days.",
+      "resting": "Over these 16 days the crop is dormant or not in the ground, so there is nothing to protect.",
+      "water": "Watering for the next 7 days: {{m3}} m³ on your plot ({{mm}} L/m²), after {{rain}} mm of expected rain.",
+      "noWater": "No need to water for the next 7 days: {{rain}} mm of rain expected and the crop uses little.",
+      "day": "Day",
+      "min": "Low",
+      "max": "High",
+      "rain": "Rain",
+      "warning": "Warning",
+      "tagFrost": "Frost",
+      "tagWatch": "Close",
+      "tagHeat": "Heat",
+      "credit": "Forecast by",
+      "privacy": "Only the place you search for is sent to it, and nothing is saved here."
+    },
+    "compare": {
+      "title": "What pays best on your plot",
+      "text": "All 20 crops with your size, climate and way of working, each with its best plant type. Those that suit your climate come first. For trees and vines, profit is the yearly average after paying for the investment.",
+      "crop": "Crop",
+      "fit": "In your climate",
+      "margin": "Profit per year",
+      "risk": "Risk of loss",
+      "hours": "Work",
+      "water": "Water",
+      "first": "First harvest"
+    },
+    "sources": {
+      "title": "Where the numbers come from",
+      "text": "Water use, frost limits, climate and average yields start from public sources:",
+      "fao56": "FAO 56: water use of each crop (in English)",
+      "faoFrost": "FAO: frost protection",
+      "aemet": "AEMET: average climate at six stations, mostly 1981 to 2010",
+      "esyrce": "Spanish Ministry of Agriculture (ESYRCE): average yields in Spain",
+      "imida": "IMIDA, Murcia: orchard investment and spacing",
+      "aemo": "AEMO 2026: olive growing costs",
+      "estimates": "Prices, hours, expenses and heat limits are rough estimates. The climate data is from past years and summers are already hotter, so the real heat risk may be higher. Before deciding, check with a local adviser or co-op."
+    },
+    "crops": {
+      "tomato": {
+        "name": "Tomato",
+        "types": {
+          "salad": "Salad, staked",
+          "cherry": "Cherry",
+          "industry": "Processing, unstaked"
+        },
+        "water": "Keep watering even: sudden changes in moisture crack the fruit and cause blossom-end rot.",
+        "pruning": {
+          "suckers": {
+            "title": "Side-shooting",
+            "text": "Every week, remove the shoots between stem and leaves while they are under 5 cm. Keep one or two stems and tie them to the stake."
+          },
+          "topping": {
+            "title": "Topping",
+            "text": "Cut the tip two leaves above the last truss so the fruit already set can ripen."
+          }
+        }
+      },
+      "pepper": {
+        "name": "Pepper",
+        "types": {
+          "italian": "Italian long",
+          "bell": "Bell",
+          "padron": "Padrón"
+        },
+        "water": "It has shallow roots: short, frequent watering works best. Never let it get waterlogged.",
+        "pruning": {
+          "firstFlower": {
+            "title": "Remove the first flower",
+            "text": "Remove the flower at the first fork and the shoots below it, so the plant grows strong before it sets fruit."
+          }
+        }
+      },
+      "zucchini": {
+        "name": "Courgette",
+        "types": {
+          "green": "Long green",
+          "round": "Round"
+        },
+        "water": "It drinks a lot at peak harvest. Water the soil, not the leaves, to avoid powdery mildew.",
+        "pruning": {
+          "oldLeaves": {
+            "title": "Remove old leaves",
+            "text": "Cut old or diseased leaves below the fruit to let in more air and light."
+          }
+        }
+      },
+      "melon": {
+        "name": "Melon",
+        "types": {
+          "toad": "Piel de sapo",
+          "galia": "Galia",
+          "cantaloupe": "Cantaloupe"
+        },
+        "water": "Cut back watering in the last 10 days: the fruit is sweeter and cracks less.",
+        "pruning": {
+          "pinching": {
+            "title": "Pinching the vines",
+            "text": "In a garden, cut the main vine above the fourth or fifth leaf so side shoots grow, as they bear the fruit. It is not done on large fields."
+          }
+        }
+      },
+      "potato": {
+        "name": "Potato",
+        "types": {
+          "mid": "Maincrop",
+          "early": "Early",
+          "late": "Late"
+        },
+        "water": "It must not go thirsty while tubers swell. Stop watering two weeks before lifting."
+      },
+      "onion": {
+        "name": "Onion",
+        "types": {
+          "grano": "Storage type",
+          "sweet": "Sweet"
+        },
+        "water": "Stop watering when the leaves fold over, two or three weeks before harvest."
+      },
+      "garlic": {
+        "name": "Garlic",
+        "types": {
+          "purple": "Purple",
+          "white": "White"
+        },
+        "water": "It needs little water in winter. Water in spring and stop three weeks before lifting.",
+        "pruning": {
+          "scapes": {
+            "title": "Cut the scapes",
+            "text": "Pull the flower stems of purple garlic as soon as they show: the bulb grows bigger and you can eat them."
+          }
+        }
+      },
+      "lettuce": {
+        "name": "Lettuce",
+        "types": {
+          "spring": "Spring crop",
+          "autumn": "Autumn crop"
+        },
+        "water": "Short, frequent watering. Thirst or heat makes it bolt and turn bitter."
+      },
+      "wheat": {
+        "name": "Wheat",
+        "types": {
+          "soft": "Soft",
+          "durum": "Durum"
+        },
+        "water": "The figures are for support irrigation. The key moment is from heading to grain filling."
+      },
+      "maize": {
+        "name": "Maize",
+        "types": {
+          "long": "Long season, grain",
+          "short": "Short season, grain"
+        },
+        "water": "Lack of water during the three weeks around flowering costs the most yield."
+      },
+      "sunflower": {
+        "name": "Sunflower",
+        "types": {
+          "oleic": "High oleic",
+          "linoleic": "Conventional"
+        },
+        "water": "It stands drought. If you can water only once, do it as flowering starts."
+      },
+      "chickpea": {
+        "name": "Chickpea",
+        "types": {
+          "castilian": "Castellano",
+          "pedrosillano": "Pedrosillano"
+        },
+        "water": "A rainfed crop. Too much water brings fungal disease (ascochyta blight)."
+      },
+      "olive": {
+        "name": "Olive",
+        "types": {
+          "traditional": "Traditional",
+          "intensive": "High density",
+          "hedge": "Hedgerow"
+        },
+        "water": "If water is short, favour flowering and late summer; July can take a cut.",
+        "pruning": {
+          "main": {
+            "title": "Main pruning",
+            "text": "After harvest and once hard frosts are over. Open the centre to let light in and remove old wood, without cutting over a quarter of the canopy."
+          },
+          "suckers": {
+            "title": "Remove suckers",
+            "text": "Cut shoots at the base and upright ones inside: they use water and bear no olives."
+          }
+        }
+      },
+      "almond": {
+        "name": "Almond",
+        "types": {
+          "late": "Late flowering",
+          "extraLate": "Extra-late flowering",
+          "early": "Early flowering"
+        },
+        "water": "Don't stop watering after harvest: that is when it prepares next year's flowers.",
+        "pruning": {
+          "main": {
+            "title": "Main pruning",
+            "text": "Once leaves have fallen, in dry weather. Keep three or four main branches and renew wood. Where late frosts are common, delay it as long as you can."
+          },
+          "green": {
+            "title": "Summer pruning",
+            "text": "Remove inner suckers and trunk shoots, mostly on young trees."
+          }
+        }
+      },
+      "vine": {
+        "name": "Grapevine",
+        "types": {
+          "trellis": "Trellis, wine",
+          "bush": "Bush vine, wine"
+        },
+        "water": "The figures are for deficit irrigation, usual for wine. Too much water lowers quality. Check whether your appellation allows irrigation.",
+        "pruning": {
+          "main": {
+            "title": "Main pruning",
+            "text": "During winter rest, leaving two buds per spur. The later you prune, the later it sprouts and the less April frost catches it."
+          },
+          "green": {
+            "title": "Summer pruning",
+            "text": "Remove spare shoots and thin leaves only on the morning-sun side, so bunches don't burn in the afternoon."
+          }
+        }
+      },
+      "orange": {
+        "name": "Orange",
+        "types": {
+          "navelina": "Navelina, autumn and winter",
+          "valencia": "Valencia, spring"
+        },
+        "water": "Mind watering at fruit set and in June, when a thirsty tree drops fruit.",
+        "pruning": {
+          "main": {
+            "title": "Main pruning",
+            "text": "Once the cold ends and before flowering. Open gaps for light and remove dry and crossing branches. With Valencia, wait until you have picked the fruit."
+          },
+          "suckers": {
+            "title": "Remove suckers",
+            "text": "Pull off tender suckers by hand. Don't suddenly expose branches to the sun during a heatwave."
+          }
+        }
+      },
+      "cherry": {
+        "name": "Cherry",
+        "types": {
+          "mid": "Mid-season",
+          "early": "Early",
+          "late": "Late"
+        },
+        "water": "Avoid heavy watering near harvest, as it cracks cherries. Keep watering after picking.",
+        "pruning": {
+          "main": {
+            "title": "Main pruning",
+            "text": "After harvest, in summer and dry weather. In winter it heals badly and fungi and gummosis get in."
+          },
+          "green": {
+            "title": "Summer pruning",
+            "text": "On young trees, tip vigorous shoots so they branch."
+          }
+        }
+      },
+      "peach": {
+        "name": "Peach",
+        "types": {
+          "mid": "Mid-season",
+          "early": "Early, low chill",
+          "late": "Late"
+        },
+        "water": "Fruit grows most in the month before harvest: don't let it run dry.",
+        "pruning": {
+          "main": {
+            "title": "Main pruning",
+            "text": "During winter rest. It only fruits on last year's shoots, so renew them: cut those that have fruited and keep new ones."
+          },
+          "thinning": {
+            "title": "Fruit thinning",
+            "text": "Once frost risk is over, leave one fruit every 15 to 20 cm. Thinning earlier is a gamble if frost comes later."
+          },
+          "green": {
+            "title": "Summer pruning",
+            "text": "Remove suckers from the centre so fruit colours up."
+          }
+        }
+      },
+      "apple": {
+        "name": "Apple",
+        "types": {
+          "golden": "Golden",
+          "gala": "Gala, early",
+          "fuji": "Fuji, late"
+        },
+        "water": "Above 35 °C fruit gets sunburnt. A short overhead sprinkling at midday cools it.",
+        "pruning": {
+          "main": {
+            "title": "Main pruning",
+            "text": "During winter rest, on a day without hard frost. Keep the short spurs, which bear the fruit, and remove upright wood."
+          },
+          "thinning": {
+            "title": "Fruit thinning",
+            "text": "Leave one or two fruits per cluster. This avoids a heavy year followed by an empty one."
+          },
+          "green": {
+            "title": "Summer pruning",
+            "text": "Remove this year's upright shoots. Keep leaves that shade the fruit."
+          }
+        }
+      },
+      "avocado": {
+        "name": "Avocado",
+        "types": {
+          "hass": "Hass",
+          "bacon": "Bacon, hardier"
+        },
+        "water": "Very shallow roots: short, frequent watering and well-drained soil. Salty water burns its leaves.",
+        "pruning": {
+          "main": {
+            "title": "Main pruning",
+            "text": "After harvest. Lower the height and open light gaps, without exposing the trunk to the sun: it burns."
+          },
+          "green": {
+            "title": "Summer pruning",
+            "text": "Tip the strongest shoots. Don't prune during a heatwave."
+          }
+        }
+      }
     }
   },
   "contact": {
@@ -5866,7 +6499,8 @@
         "genealogy": "Genealogy",
         "privacy": "Privacy",
         "other": "Other pages",
-        "ai": "Artificial Intelligence"
+        "ai": "Artificial Intelligence",
+        "agriculture": "Farming"
       }
     },
     "sponsors": {
@@ -5921,7 +6555,8 @@
         "stories": "Stories",
         "crypto": "Crypto",
         "genealogy": "Genealogy",
-        "privacy": "Privacy"
+        "privacy": "Privacy",
+        "agriculture": "Farming"
       }
     }
   },
@@ -6328,7 +6963,7 @@
   },
   "privacy": {
     "title": "Privacy policy",
-    "updated": "Last updated: 31 December 2026",
+    "updated": "Last updated: 1 January 2027",
     "intro": "This page explains what personal data luis-figueira.net collects, why, and what you can do about it. The site is a personal portfolio with free games for children. It has no ads and no tracking, only a visit counter and a measure of time per section, both without cookies, and never sells data.",
     "contactText": "Questions, or want to see, fix or delete your data? Write through the",
     "contactLink": "contact form",
@@ -6397,7 +7032,7 @@
       {
         "title": "Services we use",
         "paragraphs": [
-          "Supabase stores the contact messages, accounts and scores, and handles sign-in. The site is hosted on GitHub Pages, whose servers see your IP address when they deliver the pages. If you choose a sign-in service, its own privacy policy applies to that step. The Crypto page loads prices and news directly from CoinGecko and cryptocurrency.cv, which also see your IP address. The Genealogy page sends what you search for (first name, last name and place) to our search service, hosted on Render, which passes it to WikiTree; neither stores it on our behalf and both see the IP address of whoever makes the request."
+          "Supabase stores the contact messages, accounts and scores, and handles sign-in. The site is hosted on GitHub Pages, whose servers see your IP address when they deliver the pages. If you choose a sign-in service, its own privacy policy applies to that step. The Crypto page loads prices and news directly from CoinGecko and cryptocurrency.cv, which also see your IP address. The Genealogy page sends what you search for (first name, last name and place) to our search service, hosted on Render, which passes it to WikiTree; neither stores it on our behalf and both see the IP address of whoever makes the request. The Farming page only asks for a weather forecast if you search for a place: the place you typed and its approximate coordinates go to Open-Meteo, which sees your IP address. Your plot details stay in the page address and are not saved."
         ]
       },
       {
