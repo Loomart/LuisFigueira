@@ -581,12 +581,13 @@
   },
   "agriculture": {
     "title": "Agricultura",
-    "intro": "Escolha uma cultura e o tamanho da parcela. Verá quando semear, regar e podar, quanto trabalho dá, o que pode ganhar ou perder e como a proteger do calor e das geadas.",
+    "intro": "Escolha uma cultura e o tamanho da horta. Verá quando semear, regar e podar, quanto trabalho dá, que colheita pode vir a ter em casa e como a proteger do calor e das geadas.",
     "plotTitle": "A sua parcela",
     "groups": {
       "veg": "Horta",
       "field": "Extensivas",
-      "tree": "Fruteiras, oliveira e vinha"
+      "tree": "Fruteiras, oliveira e vinha",
+      "berry": "Morangos e frutos vermelhos"
     },
     "zones": {
       "mediterranean": "Litoral mediterrânico",
@@ -622,26 +623,16 @@
         "loam": "Franco",
         "clay": "Argiloso"
       },
-      "channel": "Como vende",
-      "channels": {
-        "wholesale": "A armazém ou cooperativa",
-        "direct": "Direto ao consumidor"
-      },
       "frostGuard": "Protegê-la das geadas",
-      "frostGuardHelp": "Manta térmica ou rega antigeada. Sobe cerca de 2,5 °C e soma o custo.",
+      "frostGuardHelp": "Manta térmica ou rega antigeada. Sobe cerca de 2,5 °C e tira pontos pelo material.",
       "heatGuard": "Protegê-la do calor",
-      "heatGuardHelp": "Rede de sombra ou caulino. Baixa cerca de 3 °C e soma o custo.",
-      "ownLabour": "O trabalho faço-o eu",
-      "ownLabourHelp": "Não conta jornas e diz quanto ganha por hora.",
-      "adjust": "Ajustar preço, colheita e custos",
-      "adjustHelp": "Se conhece os seus números, escreva-os: o resultado será mais fiável do que com as médias.",
-      "price": "Preço de venda",
+      "heatGuardHelp": "Rede de sombra ou caulino. Baixa cerca de 3 °C e tira pontos pelo material.",
+      "ownLabour": "O trabalho é feito em família",
+      "ownLabourHelp": "As vossas horas não tiram pontos.",
+      "adjust": "Ajustar a colheita esperada",
+      "adjustHelp": "Se já sabe quanto dá a sua terra, escreva-o: será mais fiável do que a média.",
       "yield": "Colheita esperada",
-      "wage": "Custo da hora de trabalho",
-      "waterPrice": "Preço da água",
-      "rent": "Renda da terra por ano",
-      "zoneLocal": "Datas de sementeira segundo a zona mais parecida: {{zone}}.",
-      "priceMarket": "Preço real do mercado espanhol. Escreva o seu se o souber."
+      "zoneLocal": "Datas de sementeira segundo a zona mais parecida: {{zone}}."
     },
     "fit": {
       "good": "Dá-se bem",
@@ -665,8 +656,8 @@
       "seed": "de semente",
       "harvest": "Colheita por ano",
       "between": "8 em cada 10 anos, entre {{a}} e {{b}}",
-      "margin": "Lucro num ano normal",
-      "lossProb": "Probabilidade de perder dinheiro: {{p}}",
+      "margin": "Balanço de um ano normal",
+      "lossProb": "Probabilidade de não compensar: {{p}}",
       "hours": "Trabalho por ano",
       "workdays_one": "{{count}} jornada de 8 h",
       "workdays_other": "{{count}} jornadas de 8 h",
@@ -710,47 +701,43 @@
       "none": "Esta cultura não se poda. Dedique esse tempo a tirar ervas daninhas, sobretudo nas primeiras semanas."
     },
     "money": {
-      "title": "Rentabilidade provável",
-      "text": "Simulámos 2000 campanhas com colheitas, preços, geadas e ondas de calor diferentes. Ganha dinheiro em {{p}} delas.",
-      "textTree": "Simulámos 2000 anos de uma plantação adulta com colheitas, preços, geadas e ondas de calor diferentes. Ganha dinheiro em {{p}} deles, sem contar o investimento inicial.",
-      "chart": "Distribuição do lucro nas campanhas simuladas",
+      "title": "Compensa o esforço?",
+      "text": "Os pontos comparam o que a colheita dá com o que lá põe: plantas, adubo, água e material. Acima de zero, compensa. Acontece em {{p}} das 2000 campanhas simuladas.",
+      "textTree": "Os pontos comparam o que a colheita dá com o que lá põe: adubo, água e material. Acima de zero, compensa. Com plantas adultas acontece em {{p}} dos 2000 anos simulados, sem contar o esforço de plantar.",
+      "chart": "Distribuição do balanço nas campanhas simuladas",
       "median": "Ano normal",
-      "loss": "Perde dinheiro",
-      "gain": "Ganha dinheiro",
+      "loss": "Não compensa",
+      "gain": "Compensa",
       "bad": "Ano mau",
       "badNote": "1 em cada 10 é pior",
       "normal": "Ano normal",
       "normalNote": "Metade sai melhor e metade pior",
       "great": "Ano bom",
       "greatNote": "1 em cada 10 é melhor",
-      "breakEven": "Preço para não perder",
-      "breakEvenNote": "Usamos {{price}}/kg em média",
-      "perHour": "O que ganha por hora",
-      "perHourNote": "Lucro dividido pelas suas horas",
-      "costs": "Para onde vai o dinheiro em cada ano",
+      "costs": "O que lá põe em cada ano",
       "cost": {
-        "labour": "Mão de obra",
+        "labour": "Trabalho de outras pessoas",
         "inputs": "Plantas, adubo e tratamentos",
         "machine": "Maquinaria",
         "water": "Água",
         "protection": "Proteção contra o clima",
         "rent": "Renda da terra",
-        "overhead": "Seguros e despesas gerais"
+        "overhead": "Outros"
       },
       "total": "Total",
-      "orchard": "Quando recupera o investimento?",
-      "orchardText": "Plantar e montar a rega custa cerca de {{invest}}. Uma plantação dura uns {{life}} anos e em {{p}} dos casos acaba por se pagar.",
+      "orchard": "Quando compensa ter plantado?",
+      "orchardText": "Plantar e montar a rega são cerca de {{invest}}. Uma plantação dura uns {{life}} anos e em {{p}} dos casos acaba por compensar.",
       "payback_one": "O normal é consegui-lo em {{count}} ano.",
       "payback_other": "O normal é consegui-lo em {{count}} anos.",
-      "noPayback": "O normal é não o recuperar nesses {{life}} anos.",
+      "noPayback": "O normal é não compensar nesses {{life}} anos.",
       "year": "Ano",
-      "medianLine": "Caso normal, dinheiro acumulado",
+      "medianLine": "Caso normal, pontos acumulados",
       "band": "8 em cada 10 casos",
-      "note": "Não inclui ajudas da PAC, impostos nem inflação. É uma orientação, não um conselho de investimento: peça orçamentos antes de gastar."
+      "note": "Os pontos são uma medida própria desta página para comparar culturas e são indicativos."
     },
     "time": {
       "title": "Tempo de trabalho",
-      "text": "Cerca de {{total}} horas por ano: {{care}} de cuidados e {{harvest}} de colheita e venda. Em parcelas pequenas demora-se mais por metro, porque quase tudo é à mão.",
+      "text": "Cerca de {{total}} horas por ano: {{care}} de cuidados e {{harvest}} de colheita. Em hortas pequenas demora-se mais por metro, porque quase tudo é à mão.",
       "chart": "Horas de trabalho por mês"
     },
     "climate": {
@@ -780,6 +767,11 @@
             "Plante em encosta ou zona alta, nunca no fundo do vale, e escolha variedades de floração tardia.",
             "Atrase a poda e não adube com azoto no fim do verão.",
             "Envolva o tronco das árvores jovens e veja o seguro agrícola."
+          ],
+          "berry": [
+            "Tenha à mão manta térmica ou túnel baixo, e ponha-o na tarde anterior, não de noite.",
+            "Regue o solo no dia anterior: a terra húmida guarda mais calor.",
+            "Adie tirar a proteção de inverno se já houver flores abertas."
           ]
         },
         "during": {
@@ -796,6 +788,10 @@
             "Regue na véspera e tenha a erva cortada: o solo limpo e húmido liberta calor à noite.",
             "Com aspersão antigeada, comece antes dos 0 °C e não pare até o gelo derreter. Parar antes faz mais dano do que não regar.",
             "Os ventiladores ajudam se não houver vento e o ar for mais quente em cima."
+          ],
+          "berry": [
+            "Mantenha a manta bem fechada até subir a temperatura e sem tocar nas flores.",
+            "Se usar aspersão, comece antes de chegar a 0 °C e não pare até o gelo derreter."
           ]
         },
         "after": {
@@ -811,6 +807,10 @@
             "Abra flores no dia seguinte: se o centro estiver negro, não darão fruto.",
             "Não faça monda até saber quantos frutos restam.",
             "Pode a madeira gelada na primavera, quando se vir até onde chegou, e avise o seguro."
+          ],
+          "berry": [
+            "Veja o centro das flores: se estiver preto, essa flor não dará fruta.",
+            "Tire flores e frutos gelados para não entrar a botrytis."
           ]
         }
       },
@@ -833,6 +833,10 @@
             "Aplique caulino antes da onda, não durante: reflete o sol e evita queimaduras.",
             "Não desfolhe nem pode forte no verão: as folhas dão sombra à fruta.",
             "Pinte de branco os troncos jovens e cubra o solo com restos de poda."
+          ],
+          "berry": [
+            "Ponha rede de sombra de 30 % e cubra com palha, que mantém a raiz fresca.",
+            "Antecipe a colheita: a fruta madura é a primeira a estragar-se."
           ]
         },
         "during": {
@@ -850,6 +854,10 @@
             "Chegue com o solo húmido e divida a rega em mais vezes, à noite.",
             "Antecipe a colheita da fruta que já esteja pronta.",
             "Não trate com enxofre nem óleos acima de 30 °C: queimam. E trabalhe cedo."
+          ],
+          "berry": [
+            "Regue pouco e várias vezes ao dia, sem encharcar.",
+            "Colha só ao amanhecer e leve a fruta logo para o frio. Abra os túneis dos lados."
           ]
         },
         "after": {
@@ -864,6 +872,10 @@
           "tree": [
             "Não corte logo os ramos queimados: dão sombra aos outros.",
             "Tire a fruta danificada e vigie a aranha-vermelha."
+          ],
+          "berry": [
+            "Retire a fruta queimada ou mole, que atrai moscas e fungos.",
+            "Verifique o aranhiço-vermelho: dispara depois do calor seco."
           ]
         }
       }
@@ -908,15 +920,15 @@
       }
     },
     "compare": {
-      "title": "O que rende mais na sua parcela",
-      "text": "As 20 culturas com o seu tamanho, clima e forma de trabalhar, cada uma com o melhor tipo de planta. Primeiro as que se dão bem no seu clima. Em fruteiras, oliveira e vinha, o lucro é a média anual já com o investimento descontado.",
+      "title": "O que se dá melhor na sua horta",
+      "text": "As 34 culturas com o seu tamanho e clima, cada uma com o melhor tipo de planta. Primeiro as que se dão bem no seu clima. Em fruteiras, oliveira, vinha, framboesa e amora, a colheita é a de plantas adultas e o balanço é a média anual, já com o esforço de plantar.",
       "crop": "Cultura",
       "fit": "No seu clima",
-      "margin": "Lucro por ano",
-      "risk": "Risco de perder",
+      "margin": "Balanço por ano",
       "hours": "Trabalho",
       "water": "Rega",
-      "first": "Primeira colheita"
+      "first": "Primeira colheita",
+      "harvest": "Colheita por ano"
     },
     "sources": {
       "title": "De onde vêm os números",
@@ -925,13 +937,13 @@
       "faoFrost": "FAO: proteção contra as geadas",
       "aemet": "AEMET: clima médio de seis estações, sobretudo de 1981 a 2010",
       "esyrce": "Ministério da Agricultura de Espanha (ESYRCE): colheitas médias",
-      "imida": "IMIDA, Múrcia: investimento e compassos de fruteiras",
-      "aemo": "AEMO 2026: custos do olival",
-      "estimates": "Exceto os preços que indicamos como de mercado, os preços, as horas, as despesas e os limites de calor são estimativas. O clima é o de anos passados e os verões já são mais quentes, por isso o risco real de calor pode ser maior. Para decidir, confirme com um técnico ou cooperativa da sua zona. Também são estimativas os dias de viveiro, a quantidade de semente, a cura, a rotação e o que sai ao transformar a colheita. O clima da sua terra vem de um modelo, não de um termómetro: nas baixas pode gear mais.",
+      "imida": "IMIDA, Múrcia: plantação e compassos de fruteiras",
+      "aemo": "AEMO 2026: trabalho e gastos do olival",
+      "estimates": "Os pontos, as horas e os limites de calor são estimativas. O clima é o de anos passados e os verões já são mais quentes, por isso o risco real de calor pode ser maior. Para decidir, confirme com um técnico ou cooperativa da sua zona. Também são estimativas os dias de viveiro, a quantidade de semente, a cura, a rotação e o que sai ao transformar a colheita. O clima da sua terra vem de um modelo, não de um termómetro: nas baixas pode gear mais.",
       "germination": "Universidade da Califórnia: temperatura do solo para a semente nascer",
       "oilYield": "Junta de Andalucía: azeite que a azeitona dá, campanha 2025/26",
       "openMeteo": "Open-Meteo: previsão e dez anos de clima da sua terra (CC BY 4.0)",
-      "euPrices": "Comissão Europeia: preços agrícolas de Espanha, renovados todos os dias",
+      "euPrices": "Comissão Europeia: dados agrícolas de Espanha, renovados todos os dias",
       "aemetWarnings": "AEMET: avisos oficiais, renovados a cada hora",
       "sigpac": "SIGPAC, FEGA: parcelas agrícolas (CC BY 4.0)"
     },
@@ -1226,6 +1238,173 @@
             "text": "Desponte os rebentos mais fortes. Não pode em plena onda de calor."
           }
         }
+      },
+      "carrot": {
+        "name": "Cenoura",
+        "types": {
+          "long": "Comprida, de primavera",
+          "bunch": "Temporã, em molho",
+          "autumn": "Comprida, de outono"
+        },
+        "water": "Regue pouco e muitas vezes até nascer, sem deixar formar crosta. Depois, rega regular: as mudanças bruscas racham a raiz."
+      },
+      "greenBean": {
+        "name": "Feijão-verde",
+        "types": {
+          "bush": "Anão",
+          "climbing": "De trepar, com tutor"
+        },
+        "water": "Não lhe falte água a partir da flor: com sede, a flor cai e a vagem ganha fio. Sem encharcar, que apodrece a raiz."
+      },
+      "dryBean": {
+        "name": "Feijão seco",
+        "types": {
+          "pinto": "Catarino",
+          "white": "Branco"
+        },
+        "water": "Regue desde a flor até o grão encher e corte a água quando as vagens amarelecerem."
+      },
+      "pumpkin": {
+        "name": "Abóbora",
+        "types": {
+          "butternut": "Manteiga",
+          "giant": "Grande, de guardar",
+          "hokkaido": "Hokkaido, pequena"
+        },
+        "water": "Raiz funda: melhor regas espaçadas e abundantes. Corte a água duas semanas antes de colher para se guardar bem.",
+        "pruning": {
+          "pinching": {
+            "title": "Despontar as guias",
+            "text": "Corte a ponta das guias quando cada uma tiver um ou dois frutos vingados. Engrossam mais e amadurecem antes."
+          }
+        }
+      },
+      "strawberry": {
+        "name": "Morango",
+        "types": {
+          "tunnel": "De dia curto, sob túnel",
+          "open": "De dia curto, ao ar livre"
+        },
+        "water": "Raiz muito superficial: regas curtas e frequentes gota a gota, sem molhar flores nem frutos. Não aguenta água salgada.",
+        "pruning": {
+          "runners": {
+            "title": "Tirar estolhos e folhas velhas",
+            "text": "Corte os estolhos, os caules compridos que procuram onde enraizar, para a força ir para a fruta. Tire também as folhas secas."
+          }
+        }
+      },
+      "raspberry": {
+        "name": "Framboesa",
+        "types": {
+          "autumn": "Remontante, de outono",
+          "summer": "De verão, uma colheita"
+        },
+        "water": "Rega gota a gota frequente, sobretudo ao amadurecer. Não suporta solo encharcado nem calcário forte.",
+        "pruning": {
+          "main": {
+            "title": "Cortar as canas velhas",
+            "text": "Nas de verão, corte rente as canas que já deram fruta e deixe as verdes. Nas de outono, corte todas rente ao solo no fim do inverno."
+          },
+          "green": {
+            "title": "Desbastar rebentos",
+            "text": "Deixe 10 a 12 canas fortes por metro e tire as restantes e as que saiam na rua."
+          }
+        }
+      },
+      "blackberry": {
+        "name": "Amora-silvestre",
+        "types": {
+          "thornless": "Sem espinhos",
+          "thorny": "Com espinhos, mais rústica"
+        },
+        "water": "Aguenta melhor a seca do que a framboesa, mas sem água no verão a amora fica pequena e seca.",
+        "pruning": {
+          "main": {
+            "title": "Tirar as canas que deram fruta",
+            "text": "Depois da colheita, corte rente as canas que já deram amoras: não voltam a dar. Ate as novas no seu lugar."
+          },
+          "green": {
+            "title": "Despontar os rebentos novos",
+            "text": "Corte a ponta das canas novas ao chegarem a metro e meio, para deitarem ramos laterais: aí sairá a fruta do ano seguinte."
+          }
+        }
+      },
+      "cucumber": {
+        "name": "Pepino",
+        "types": {
+          "short": "Curto, espanhol",
+          "long": "Comprido, holandês",
+          "gherkin": "Cornichão"
+        },
+        "water": "Precisa de água todos os dias no verão: com sede, o pepino amarga e curva-se.",
+        "pruning": {
+          "sides": {
+            "title": "Tirar rebentos de baixo",
+            "text": "Em plantas com tutor, tire rebentos e frutos dos primeiros 50 cm e desponte os laterais depois do segundo fruto."
+          }
+        }
+      },
+      "eggplant": {
+        "name": "Beringela",
+        "types": {
+          "black": "Preta",
+          "striped": "Riscada",
+          "pickling": "Pequena, para conserva"
+        },
+        "water": "Rega constante desde a flor. Com falta de água, a pele perde brilho e a polpa amarga.",
+        "pruning": {
+          "arms": {
+            "title": "Deixar dois ou três braços",
+            "text": "Tire os rebentos abaixo da primeira flor e deixe dois ou três caules principais. Retire as folhas velhas de baixo."
+          }
+        }
+      },
+      "watermelon": {
+        "name": "Melancia",
+        "types": {
+          "seedless": "Sem pevides",
+          "seeded": "Com pevides"
+        },
+        "water": "Muita água enquanto engrossa e menos na última semana, para sair doce e não rachar."
+      },
+      "broccoli": {
+        "name": "Brócolos",
+        "types": {
+          "autumn": "De outono e inverno",
+          "spring": "De primavera"
+        },
+        "water": "Rega regular até cortar. Se passar sede em jovem, faz uma cabeça pequena antes do tempo."
+      },
+      "pea": {
+        "name": "Ervilha",
+        "types": {
+          "shelling": "De debulhar",
+          "snow": "Torta, come-se com vagem"
+        },
+        "water": "Pouca água até à flor e sem falta a partir daí. Não aguenta o encharcamento."
+      },
+      "broadBean": {
+        "name": "Fava",
+        "types": {
+          "long": "De vagem comprida",
+          "baby": "Pequena, para favinhas",
+          "spring": "De sementeira no fim do inverno, zonas frias"
+        },
+        "water": "No inverno costuma bastar a chuva. Regue na primavera, sobretudo com a flor e a vagem.",
+        "pruning": {
+          "topping": {
+            "title": "Despontar",
+            "text": "Corte a ponta da planta quando já tiver várias vagens em baixo. Enchem antes e vai-se o afídeo preto, que vive aí."
+          }
+        }
+      },
+      "spinach": {
+        "name": "Espinafre",
+        "types": {
+          "autumn": "De outono",
+          "spring": "De primavera"
+        },
+        "water": "Mantenha a terra sempre húmida, com regas curtas. A sede e o calor fazem-no espigar."
       }
     },
     "process": {
@@ -1267,7 +1446,8 @@
       "madeNote": "O que sai da colheita de um ano normal",
       "pestsNote": "Use só produtos autorizados para a sua cultura e respeite o intervalo de segurança antes de colher.",
       "register": "Registo oficial de Espanha",
-      "note": "A rentabilidade desta página é a de vender a colheita sem transformar. Fazer azeite, vinho ou farinha tem outros custos, licenças e preços."
+      "note": "O balanço em pontos desta página conta a colheita tal como sai do campo, sem fazer azeite, vinho ou farinha.",
+      "runnersNote": "Mais 3 % para o caso de falhar alguma. Encomende-as uns meses antes."
     },
     "place": {
       "town": "A sua terra ou cidade",
@@ -1298,13 +1478,16 @@
       "parcelName": "a sua parcela",
       "privacy": "O lugar é enviado ao Open-Meteo e, se procurar uma parcela, a sua posição ou referência ao SIGPAC. Se aceitou os cookies de preferências, o clima dos seus últimos lugares fica guardado neste navegador."
     },
-    "market": {
-      "used": "O preço é o que se paga ao agricultor em Espanha nos meses da sua colheita, média dos últimos três anos: {{price}}/kg.",
-      "usedYear": "O preço vem da média do mercado espanhol nos últimos doze meses: {{price}}/kg.",
-      "known": "Como referência, o mercado espanhol.",
-      "packed": "O preço do agricultor é uma estimativa: só se publica o de saída do armazém, já embalado, que costuma ser maior.",
-      "last": "Último dado: {{price}}/kg (semana de {{date}}). Fonte: Comissão Europeia.",
-      "lastOil": "Calcula-se a partir do azeite virgem: 19 % de rendimento e 5 cêntimos por quilo de moagem. Último dado do azeite: {{price}}/kg (semana de {{date}}). Fonte: Comissão Europeia."
+    "points": "{{n}} pts",
+    "harvest": {
+      "title": "O que pode vir a ter",
+      "text": "Colheita de {{name}} em 2000 anos simulados, com geadas, ondas de calor e anos melhores e piores.",
+      "textTree": "Colheita de {{name}} em 2000 anos simulados com plantas já adultas, com geadas, ondas de calor e anos melhores e piores.",
+      "week": "Por semana de colheita",
+      "weekNote": "Entre {{a}} e {{b}}, em média",
+      "plant": "Por planta",
+      "plantNote": "Num ano normal",
+      "tip": "Se for demasiado para comer fresco, veja nos passos como guardar ou transformar, ou cultive menos metros."
     }
   },
   "fuel": {
