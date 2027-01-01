@@ -1,0 +1,91 @@
+/* ---------- Proyectos para hacer tú mismo (dentro de /construccion) ---------- */
+.dy { --dy-h: 190px; --dy-line: var(--border-color); min-width: 0; }
+.dy h3 { margin: 0.75rem 0 0.25rem; font-size: clamp(1.4rem, 3vw, 1.8rem); line-height: 1.25; scroll-margin-top: 110px; outline: none; }
+.dy h4 { margin: 2.5rem 0 0.6rem; font-size: 1.2rem; line-height: 1.3; }
+.dy h5 { margin: 0 0 0.4rem; font-size: 1.05rem; line-height: 1.4; }
+.dy p { max-width: 46rem; line-height: 1.55; }
+.dy a { color: var(--primary-color); text-decoration: underline; }
+.dy-lead { color: var(--text-muted); font-size: 1.05rem; }
+.dy-note { margin-top: 0.7rem; font-size: 0.9rem; color: var(--text-muted); }
+
+/* Lista de proyectos */
+.dy-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: 1rem; margin: 1.5rem 0 0; padding: 0; list-style: none; }
+.dy-grid button {
+  display: flex; flex-direction: column; gap: 0.3rem; width: 100%; height: 100%; padding: 1rem; border: 1px solid var(--dy-line); border-radius: 12px;
+  background: var(--card-bg); color: var(--text-color); font: inherit; text-align: left; cursor: pointer;
+}
+.dy-grid button:hover { border-color: var(--primary-color); }
+.dy-grid .dy-scene { margin-bottom: 0.6rem; }
+.dy-grid button > strong { font-size: 1.05rem; line-height: 1.35; }
+.dy-grid button > span { font-size: 0.93rem; line-height: 1.45; }
+.dy-grid button > small { margin-top: auto; padding-top: 0.4rem; font-size: 0.87rem; color: var(--text-muted); }
+
+/* Dibujos */
+.dy-scene { position: relative; width: 100%; margin: 0 auto; }
+.dy-grid .dy-scene { margin-top: auto; }
+.dy-scene svg { display: block; width: 100%; height: 100%; }
+.dy-scene path { stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.dy-scene .dy-dim { stroke: var(--text-color); stroke-width: 1.2; fill: none; }
+.dy-scene > span { position: absolute; transform: translate(-50%, -50%); padding: 0 0.35rem; border-radius: 4px; background: var(--card-bg); font-size: 0.85rem; line-height: 1.5; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* Proyecto abierto */
+.dy-back { min-height: 44px; padding: 0.4rem 0; border: 0; background: none; color: var(--primary-color); font: inherit; cursor: pointer; }
+.dy-top { --dy-h: 400px; display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 2rem; align-items: start; margin-top: 1.25rem; }
+.dy-top h4 { margin-top: 0; }
+.dy-main { position: relative; padding: 1rem; border: 1px solid var(--dy-line); border-radius: 12px; background: var(--card-bg); }
+.dy-turn { display: flex; justify-content: center; gap: 0.5rem; margin-top: 0.75rem; }
+.dy-turn button, .dy-copy button { min-width: 44px; min-height: 44px; padding: 0.3rem 0.9rem; border: 1px solid var(--dy-line); border-radius: 10px; background: var(--card-bg); color: var(--text-color); font: inherit; cursor: pointer; }
+.dy-turn button { font-size: 1.25rem; line-height: 1; }
+.dy-turn button:hover, .dy-copy button:hover { border-color: var(--primary-color); }
+.dy-fields { display: grid; gap: 0.9rem; }
+.dy-fields span { display: block; margin-bottom: 0.25rem; font-size: 0.92rem; font-weight: 600; }
+.dy-fields select { width: 100%; min-height: 44px; padding: 0.45rem 0.7rem; border: 1px solid var(--dy-line); border-radius: 10px; background: var(--card-bg); color: var(--text-color); font: inherit; font-size: 1rem; }
+.dy-facts { display: flex; flex-wrap: wrap; gap: 0.75rem 2rem; margin: 1.25rem 0 0; }
+.dy-facts dt { font-size: 0.88rem; color: var(--text-muted); }
+.dy-facts dd { margin: 0; font-weight: 600; }
+.dy-safety { margin-top: 2rem; padding: 1rem 1.25rem; border: 1px solid #d97706; border-radius: 12px; background: var(--card-bg); }
+.dy-safety h4 { margin: 0 0 0.5rem; }
+.dy-safety ul, .dy-list { margin: 0; padding-left: 1.2rem; }
+.dy-safety li, .dy-list li { max-width: 46rem; margin: 0.35rem 0; line-height: 1.5; }
+.dy-two { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 0 2.5rem; align-items: start; }
+.dy-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; line-height: 1.45; }
+.dy-table th { text-align: left; font-size: 0.88rem; font-weight: 600; color: var(--text-muted); }
+.dy-table th, .dy-table td { padding: 0.5rem 0.75rem 0.5rem 0; border-bottom: 1px solid var(--dy-line); vertical-align: top; }
+.dy-table th:not(:first-child), .dy-table td:not(:first-child) { padding-right: 0; padding-left: 0.5rem; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.dy-copy { display: flex; align-items: center; gap: 0.75rem; margin-top: 0.9rem; }
+
+/* Cortes */
+.dy-letter { display: inline-block; min-width: 1.5rem; margin-right: 0.35rem; border-radius: 4px; background: #e6c38d; color: #2b2320; text-align: center; }
+.dy-cuts { display: grid; gap: 1.1rem; width: 100%; }
+.dy-stock > p { margin: 0 0 0.35rem; font-size: 0.88rem; line-height: 1.4; }
+.dy-bar-row { display: grid; grid-template-columns: minmax(0, 1fr) 2.2rem; gap: 0.5rem; align-items: center; margin-top: 0.3rem; font-size: 0.85rem; }
+.dy-bar, .dy-sheet { border: 1px solid #8a6a42; border-radius: 3px; background: repeating-linear-gradient(135deg, transparent 0 5px, rgba(138, 106, 66, 0.35) 5px 6px); overflow: hidden; }
+.dy-bar { display: flex; height: 24px; }
+.dy-bar span, .dy-sheet span { display: grid; place-items: center; border-right: 1.5px solid #5d4526; background: #e6c38d; color: #2b2320; font-size: 0.82rem; font-weight: 600; line-height: 1; overflow: hidden; }
+.dy-sheets { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.6rem; }
+.dy-sheet { position: relative; }
+.dy-sheet span { position: absolute; border: 1px solid #5d4526; }
+
+/* Pasos */
+.dy-steps { margin: 1.25rem 0 0; padding: 0; list-style: none; }
+.dy-steps > li { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 1.75rem; align-items: center; padding: 1.5rem 0; border-top: 1px solid var(--dy-line); }
+.dy-pic { --dy-h: 250px; }
+.dy-tip { margin-top: 0.7rem; color: var(--text-muted); }
+.dy-buckets { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; justify-content: center; text-align: center; font-size: 0.92rem; }
+.dy-buckets span { display: flex; justify-content: center; gap: 0.25rem; margin-bottom: 0.35rem; }
+.dy-total { text-align: center; }
+.dy-bucket { width: 42px; }
+.dy-handle { fill: none; stroke: var(--text-muted); stroke-width: 2; }
+.dy-pail { fill: #5b6b7d; }
+.dy-fill { fill: #b9bdc1; }
+.dy-mix-sand .dy-fill { fill: #e5cf9c; }
+.dy-mix-gravel .dy-fill { fill: #8f8a83; }
+.dy-mix-lime .dy-fill { fill: #f5f3ec; }
+
+@media (max-width: 760px) {
+  .dy-top, .dy-two { grid-template-columns: minmax(0, 1fr); }
+  .dy-two > * + * { margin-top: 1.5rem; }
+  .dy-two h4 { margin-top: 0; }
+  .dy-two { margin-top: 2.5rem; }
+  .dy-steps > li { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+}

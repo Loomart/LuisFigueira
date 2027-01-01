@@ -265,6 +265,8 @@
         "Browser Geolocation API",
         "Spanish Ministry fuel price API (MITECO)",
         "DATEX II (DGT charging points in XML)",
+        "Portuguese DGEG fuel price API",
+        "MOBI.E charging points (DATEX II)",
         "F1DB (open Formula 1 database in YAML)",
         "Wikimedia API (free photos and texts)",
         "RSS and Atom (headlines and videos)",
@@ -464,7 +466,9 @@
       "pause": "Pause",
       "stop": "Stop",
       "record": "Record",
-      "undo": "Undo"
+      "undo": "Undo",
+      "full": "Full screen",
+      "exitFull": "Exit full screen"
     },
     "pads": {
       "title": "Sound pads",
@@ -474,7 +478,8 @@
       "sound": "Pad sound",
       "upload": "Upload sounds",
       "add": "Add to timeline",
-      "uploadHint": "MP3, WAV, OGG or M4A up to 20 MB (the first minute is used). Several files fill this pad and the next ones. You can also drop them on a pad. They never leave your device."
+      "uploadHint": "MP3, WAV, OGG or M4A up to 20 MB (the first minute is used). Several files fill this pad and the next ones. You can also drop them on a pad. They never leave your device.",
+      "settings": "Settings"
     },
     "groups": {
       "own": "My sounds",
@@ -504,24 +509,25 @@
       "b0": "Free"
     },
     "timeline": {
-      "title": "Timeline",
       "duration": "Length",
       "tempo": "Tempo",
-      "zoom": "Zoom",
       "repeat": "Repeat the song",
       "metronome": "Metronome",
-      "hint": "Tap a track to place “{{name}}”. Drag a sound to move it, and stretch its right edge to make it repeat. With “Record”, what you play on the pads is written here.",
+      "hint": "Tap a track to place the chosen sound. Drag a sound to move it; with a finger, press and hold it first. Stretch its right edge to make it repeat. With “Record”, what you play on the pads is written on the timeline.",
       "example": "Load an example beat",
       "hidden_one": "{{count}} sound sits past the end. Make the song longer to see it.",
       "hidden_other": "{{count}} sounds sit past the end. Make the song longer to see them.",
       "position": "Position in seconds",
       "track": "Track {{n}}",
       "mute": "Mute track",
-      "solo": "Hear only this track"
+      "solo": "Hear only this track",
+      "settings": "Song",
+      "zoomIn": "Zoom in",
+      "zoomOut": "Zoom out",
+      "empty": "Tap a pad to choose a sound, then tap a track to place it."
     },
     "clip": {
       "label": "{{name}}, track {{track}}, second {{time}}",
-      "none": "Pick a sound on the timeline to change it.",
       "loop": "Repeat",
       "duplicate": "Duplicate",
       "delete": "Remove"
@@ -539,7 +545,8 @@
       "failed": "It couldn't be saved in this browser. Use “Save project” so you don't lose it.",
       "older": "You have a project saved from another day.",
       "olderOpen": "Open the saved one",
-      "olderDrop": "Keep this one"
+      "olderDrop": "Keep this one",
+      "button": "Save"
     },
     "notice": {
       "close": "Close",
@@ -580,12 +587,13 @@
   },
   "agriculture": {
     "title": "Farming",
-    "intro": "Choose a crop and the size of your plot. You'll see when to sow, water and prune, how much work it takes, what you could earn or lose, and how to protect it from heat and frost.",
+    "intro": "Choose a crop and the size of your garden. You'll see when to sow, water and prune, how much work it takes, what harvest your family could get, and how to protect it from heat and frost.",
     "plotTitle": "Your plot",
     "groups": {
       "veg": "Vegetables",
       "field": "Field crops",
-      "tree": "Fruit trees, olive and vine"
+      "tree": "Fruit trees, olive and vine",
+      "berry": "Strawberries and soft fruit"
     },
     "zones": {
       "mediterranean": "Mediterranean coast",
@@ -621,26 +629,16 @@
         "loam": "Loam",
         "clay": "Clay"
       },
-      "channel": "How you sell",
-      "channels": {
-        "wholesale": "To a packer or co-op",
-        "direct": "Direct to consumers"
-      },
       "frostGuard": "Protect it from frost",
-      "frostGuardHelp": "Fleece or anti-frost sprinklers. Adds about 2.5 °C, and its cost.",
+      "frostGuardHelp": "Fleece or anti-frost sprinklers. Adds about 2.5 °C and takes off points for the materials.",
       "heatGuard": "Protect it from heat",
-      "heatGuardHelp": "Shade net or kaolin. Takes off about 3 °C, and adds its cost.",
-      "ownLabour": "I do the work myself",
-      "ownLabourHelp": "Leaves out wages and tells you what you make per hour.",
-      "adjust": "Adjust price, yield and costs",
-      "adjustHelp": "If you know your own figures, type them in: the result will be more reliable than with averages.",
-      "price": "Selling price",
+      "heatGuardHelp": "Shade net or kaolin. Takes off about 3 °C, and points for the materials.",
+      "ownLabour": "The family does the work",
+      "ownLabourHelp": "Your hours don't take off points.",
+      "adjust": "Adjust the expected yield",
+      "adjustHelp": "If you know what your land gives, type it in: the result will be more reliable than the average.",
       "yield": "Expected yield",
-      "wage": "Labour cost per hour",
-      "waterPrice": "Water price",
-      "rent": "Land rent per year",
-      "zoneLocal": "Sowing dates follow the most similar area: {{zone}}.",
-      "priceMarket": "Actual Spanish market price. Enter your own if you know it."
+      "zoneLocal": "Sowing dates follow the most similar area: {{zone}}."
     },
     "fit": {
       "good": "Good fit",
@@ -664,8 +662,8 @@
       "seed": "of seed",
       "harvest": "Harvest per year",
       "between": "8 years in 10, between {{a}} and {{b}}",
-      "margin": "Profit in a typical year",
-      "lossProb": "Chance of losing money: {{p}}",
+      "margin": "Balance in a typical year",
+      "lossProb": "Chance it isn't worth it: {{p}}",
       "hours": "Work per year",
       "workdays_one": "{{count}} 8-hour day",
       "workdays_other": "{{count}} 8-hour days",
@@ -709,47 +707,43 @@
       "none": "This crop isn't pruned. Spend that time weeding, above all in the first weeks."
     },
     "money": {
-      "title": "Likely profit",
-      "text": "We simulated 2,000 seasons with different yields, prices, frosts and heatwaves. You make money in {{p}} of them.",
-      "textTree": "We simulated 2,000 years of a mature orchard with different yields, prices, frosts and heatwaves. You make money in {{p}} of them, before the initial investment.",
-      "chart": "Spread of profit across simulated seasons",
+      "title": "Is it worth the effort?",
+      "text": "Points compare what the harvest gives with what you put in: plants, fertiliser, water and materials. Above zero, it's worth it. That happens in {{p}} of 2,000 simulated seasons.",
+      "textTree": "Points compare what the harvest gives with what you put in: fertiliser, water and materials. Above zero, it's worth it. With mature plants that happens in {{p}} of 2,000 simulated years, not counting the effort of planting.",
+      "chart": "Spread of the balance across simulated seasons",
       "median": "Typical year",
-      "loss": "You lose money",
-      "gain": "You make money",
+      "loss": "Not worth it",
+      "gain": "Worth it",
       "bad": "Bad year",
       "badNote": "1 in 10 is worse",
       "normal": "Typical year",
       "normalNote": "Half do better, half worse",
       "great": "Good year",
       "greatNote": "1 in 10 is better",
-      "breakEven": "Break-even price",
-      "breakEvenNote": "We use {{price}}/kg on average",
-      "perHour": "What you make per hour",
-      "perHourNote": "Profit divided by your hours",
-      "costs": "Where the money goes each year",
+      "costs": "What you put in each year",
       "cost": {
-        "labour": "Labour",
+        "labour": "Other people's work",
         "inputs": "Plants, fertiliser and treatments",
         "machine": "Machinery",
         "water": "Water",
         "protection": "Weather protection",
         "rent": "Land rent",
-        "overhead": "Insurance and overheads"
+        "overhead": "Other"
       },
       "total": "Total",
-      "orchard": "When do you get your investment back?",
-      "orchardText": "Planting and setting up irrigation costs about {{invest}}. An orchard lasts about {{life}} years and pays for itself in {{p}} of cases.",
+      "orchard": "When does planting pay off?",
+      "orchardText": "Planting and setting up irrigation takes about {{invest}}. A plantation lasts about {{life}} years and ends up worth it in {{p}} of cases.",
       "payback_one": "It typically takes {{count}} year.",
       "payback_other": "It typically takes {{count}} years.",
-      "noPayback": "Typically you don't get it back within those {{life}} years.",
+      "noPayback": "Typically it isn't made up within those {{life}} years.",
       "year": "Year",
-      "medianLine": "Typical case, running total",
+      "medianLine": "Typical case, running total of points",
       "band": "8 in 10 cases",
-      "note": "Leaves out CAP subsidies, taxes and inflation. This is guidance, not investment advice: get quotes before you spend."
+      "note": "Points are this page's own measure for comparing crops, and are only a guide."
     },
     "time": {
       "title": "Working time",
-      "text": "About {{total}} hours a year: {{care}} of care and {{harvest}} of harvesting and selling. Small plots take longer per metre, as nearly everything is done by hand.",
+      "text": "About {{total}} hours a year: {{care}} of care and {{harvest}} of harvesting. Small gardens take longer per metre, as nearly everything is done by hand.",
       "chart": "Hours of work per month"
     },
     "climate": {
@@ -779,6 +773,11 @@
             "Plant on a slope or high ground, never on the valley floor, and choose late-flowering varieties.",
             "Delay pruning and don't apply nitrogen in late summer.",
             "Wrap the trunks of young trees and look into crop insurance."
+          ],
+          "berry": [
+            "Keep fleece or a low tunnel handy and put it on the afternoon before, not at night.",
+            "Water the soil the day before: moist soil holds more heat.",
+            "Delay removing winter protection if flowers are already open."
           ]
         },
         "during": {
@@ -795,6 +794,10 @@
             "Water the day before and keep grass mown: bare, moist soil gives off heat at night.",
             "With anti-frost sprinklers, start before 0 °C and don't stop until the ice melts. Stopping early does more harm than not watering.",
             "Wind machines help when it is calm and the air above is warmer."
+          ],
+          "berry": [
+            "Keep the fleece well closed until it warms up, without letting it touch the flowers.",
+            "If you use sprinklers, start before it reaches 0 °C and do not stop until the ice melts."
           ]
         },
         "after": {
@@ -810,6 +813,10 @@
             "Cut flowers open the next day: if the centre is black, they won't bear fruit.",
             "Don't thin fruit until you know how many are left.",
             "Prune frozen wood in spring, once you can see how far it went, and tell your insurer."
+          ],
+          "berry": [
+            "Check the centre of the flowers: if it is black, that flower will not fruit.",
+            "Remove frozen flowers and fruit to keep botrytis out."
           ]
         }
       },
@@ -832,6 +839,10 @@
             "Spray kaolin before the heatwave, not during it: it reflects the sun and prevents burns.",
             "Don't strip leaves or prune hard in summer: leaves shade the fruit.",
             "Whitewash young trunks and mulch the soil with prunings."
+          ],
+          "berry": [
+            "Put up 30 % shade netting and mulch with straw, which keeps roots cool.",
+            "Pick ahead: ripe fruit is the first to spoil."
           ]
         },
         "during": {
@@ -849,6 +860,10 @@
             "Go into it with moist soil and split watering into more turns, at night.",
             "Pick early any fruit that is ready.",
             "Don't spray sulphur or oils above 30 °C: they burn. And work early."
+          ],
+          "berry": [
+            "Water a little several times a day, without waterlogging.",
+            "Pick only at dawn and take fruit to the cold at once. Open tunnels at the sides."
           ]
         },
         "after": {
@@ -863,6 +878,10 @@
           "tree": [
             "Don't cut burnt branches right away: they shade the rest.",
             "Remove damaged fruit and watch for spider mites."
+          ],
+          "berry": [
+            "Remove scorched or soft fruit, which attracts flies and fungi.",
+            "Check for spider mite: it soars after dry heat."
           ]
         }
       }
@@ -907,15 +926,15 @@
       }
     },
     "compare": {
-      "title": "What pays best on your plot",
-      "text": "All 20 crops with your size, climate and way of working, each with its best plant type. Those that suit your climate come first. For trees and vines, profit is the yearly average after paying for the investment.",
+      "title": "What grows best in your garden",
+      "text": "All 34 crops with your size and climate, each with its best plant type. Those that suit your climate come first. For trees, vines, raspberries and blackberries, the harvest is from mature plants and the balance is the yearly average, planting effort included.",
       "crop": "Crop",
       "fit": "In your climate",
-      "margin": "Profit per year",
-      "risk": "Risk of loss",
+      "margin": "Balance per year",
       "hours": "Work",
       "water": "Water",
-      "first": "First harvest"
+      "first": "First harvest",
+      "harvest": "Harvest per year"
     },
     "sources": {
       "title": "Where the numbers come from",
@@ -924,13 +943,13 @@
       "faoFrost": "FAO: frost protection",
       "aemet": "AEMET: average climate at six stations, mostly 1981 to 2010",
       "esyrce": "Spanish Ministry of Agriculture (ESYRCE): average yields in Spain",
-      "imida": "IMIDA, Murcia: orchard investment and spacing",
-      "aemo": "AEMO 2026: olive growing costs",
-      "estimates": "Except for prices we mark as market prices, prices, hours, expenses and heat limits are rough estimates. The climate data is from past years and summers are already hotter, so the real heat risk may be higher. Before deciding, check with a local adviser or co-op. Nursery days, seed quantities, curing, rotation and processing yields are estimates too. Your town's climate comes from a model, not a thermometer: hollows can get more frost.",
+      "imida": "IMIDA, Murcia: orchard planting and spacing",
+      "aemo": "AEMO 2026: work and inputs in olive growing",
+      "estimates": "Points, hours and heat limits are rough estimates. The climate data is from past years and summers are already hotter, so the real heat risk may be higher. Before deciding, check with a local adviser or co-op. Nursery days, seed quantities, curing, rotation and processing yields are estimates too. Your town's climate comes from a model, not a thermometer: hollows can get more frost.",
       "germination": "University of California: soil temperature for seed germination",
       "oilYield": "Junta de Andalucía: oil yield of olives, 2025/26 season",
       "openMeteo": "Open-Meteo: forecast and ten years of climate for your town (CC BY 4.0)",
-      "euPrices": "European Commission: Spanish farm prices, refreshed daily",
+      "euPrices": "European Commission: Spanish farm data, refreshed daily",
       "aemetWarnings": "AEMET: official warnings, refreshed hourly",
       "sigpac": "SIGPAC, FEGA: farm plots (CC BY 4.0)"
     },
@@ -1225,6 +1244,173 @@
             "text": "Tip the strongest shoots. Don't prune during a heatwave."
           }
         }
+      },
+      "carrot": {
+        "name": "Carrot",
+        "types": {
+          "long": "Long, spring-sown",
+          "bunch": "Early, in bunches",
+          "autumn": "Long, autumn crop"
+        },
+        "water": "Water little and often until it comes up, without letting a crust form. Then water evenly: sudden changes split the root."
+      },
+      "greenBean": {
+        "name": "Green bean",
+        "types": {
+          "bush": "Bush",
+          "climbing": "Climbing, on supports"
+        },
+        "water": "Never let it go short of water from flowering: when thirsty it drops flowers and the pods turn stringy. Do not waterlog it, or the roots rot."
+      },
+      "dryBean": {
+        "name": "Dry bean",
+        "types": {
+          "pinto": "Pinto",
+          "white": "White"
+        },
+        "water": "Water from flowering until the beans fill, and stop when the pods turn yellow."
+      },
+      "pumpkin": {
+        "name": "Pumpkin",
+        "types": {
+          "butternut": "Butternut",
+          "giant": "Large, for storing",
+          "hokkaido": "Hokkaido, small"
+        },
+        "water": "Deep roots: water generously but less often. Stop two weeks before harvest so it stores well.",
+        "pruning": {
+          "pinching": {
+            "title": "Pinching the vines",
+            "text": "Cut the tip of each vine once it has one or two fruits set. They grow bigger and ripen sooner."
+          }
+        }
+      },
+      "strawberry": {
+        "name": "Strawberry",
+        "types": {
+          "tunnel": "Short-day, under tunnel",
+          "open": "Short-day, outdoors"
+        },
+        "water": "Very shallow roots: short, frequent drip watering without wetting flowers or fruit. It does not tolerate salty water.",
+        "pruning": {
+          "runners": {
+            "title": "Removing runners and old leaves",
+            "text": "Cut the runners, the long stems looking for somewhere to root, so the strength goes into the fruit. Remove dry leaves too."
+          }
+        }
+      },
+      "raspberry": {
+        "name": "Raspberry",
+        "types": {
+          "autumn": "Autumn-fruiting",
+          "summer": "Summer, single crop"
+        },
+        "water": "Frequent drip watering, above all while ripening. It cannot stand waterlogged or very limy soil.",
+        "pruning": {
+          "main": {
+            "title": "Cutting old canes",
+            "text": "On summer types, cut canes that have fruited to the ground and keep the green ones. On autumn types, cut every cane to the ground at the end of winter."
+          },
+          "green": {
+            "title": "Thinning shoots",
+            "text": "Keep 10 to 12 strong canes per metre and remove the rest, along with any coming up in the path."
+          }
+        }
+      },
+      "blackberry": {
+        "name": "Blackberry",
+        "types": {
+          "thornless": "Thornless",
+          "thorny": "Thorny, hardier"
+        },
+        "water": "It copes with drought better than raspberry, but without summer water the berries stay small and dry.",
+        "pruning": {
+          "main": {
+            "title": "Removing fruited canes",
+            "text": "After harvest, cut canes that have fruited to the ground: they will not fruit again. Tie in the new ones instead."
+          },
+          "green": {
+            "title": "Tipping new shoots",
+            "text": "Cut the tip of new canes at a metre and a half so they branch: next year's fruit will grow there."
+          }
+        }
+      },
+      "cucumber": {
+        "name": "Cucumber",
+        "types": {
+          "short": "Short, Spanish type",
+          "long": "Long, Dutch type",
+          "gherkin": "Gherkin"
+        },
+        "water": "It needs water daily in summer: when thirsty, cucumbers turn bitter and curved.",
+        "pruning": {
+          "sides": {
+            "title": "Removing lower side shoots",
+            "text": "On supported plants, remove shoots and fruit from the lowest 50 cm and tip side shoots after the second fruit."
+          }
+        }
+      },
+      "eggplant": {
+        "name": "Aubergine",
+        "types": {
+          "black": "Black",
+          "striped": "Striped",
+          "pickling": "Small, for pickling"
+        },
+        "water": "Steady watering from flowering. Short of water, the skin loses its shine and the flesh turns bitter.",
+        "pruning": {
+          "arms": {
+            "title": "Keeping two or three stems",
+            "text": "Remove shoots below the first flower and keep two or three main stems. Take off old lower leaves."
+          }
+        }
+      },
+      "watermelon": {
+        "name": "Watermelon",
+        "types": {
+          "seedless": "Seedless",
+          "seeded": "With seeds"
+        },
+        "water": "Plenty of water while it swells and less in the last week, so it is sweet and does not split."
+      },
+      "broccoli": {
+        "name": "Broccoli",
+        "types": {
+          "autumn": "Autumn and winter",
+          "spring": "Spring"
+        },
+        "water": "Water evenly until cutting. If thirsty when young, it makes a small head too early."
+      },
+      "pea": {
+        "name": "Pea",
+        "types": {
+          "shelling": "Shelling",
+          "snow": "Mangetout"
+        },
+        "water": "Little water until flowering and never short after that. It cannot stand waterlogging."
+      },
+      "broadBean": {
+        "name": "Broad bean",
+        "types": {
+          "long": "Long-podded",
+          "baby": "Small, for baby beans",
+          "spring": "Late-winter sowing, cold areas"
+        },
+        "water": "Rain is usually enough in winter. Water in spring, above all during flowering and podding.",
+        "pruning": {
+          "topping": {
+            "title": "Topping",
+            "text": "Cut off the plant's tip once it has several pods lower down. They fill sooner and it gets rid of black aphids, which live there."
+          }
+        }
+      },
+      "spinach": {
+        "name": "Spinach",
+        "types": {
+          "autumn": "Autumn",
+          "spring": "Spring"
+        },
+        "water": "Keep the soil always moist with short waterings. Thirst and heat make it bolt."
       }
     },
     "process": {
@@ -1266,7 +1452,8 @@
       "madeNote": "From a normal year's harvest",
       "pestsNote": "Use only products authorised for your crop and respect the waiting period before harvest.",
       "register": "Spain's official register",
-      "note": "The profit on this page is for selling the harvest unprocessed. Making oil, wine or flour has its own costs, permits and prices."
+      "note": "The points balance on this page counts the harvest as it leaves the field, before making oil, wine or flour.",
+      "runnersNote": "3 % extra in case some fail. Order them a few months ahead."
     },
     "place": {
       "town": "Your town or city",
@@ -1297,13 +1484,16 @@
       "parcelName": "your plot",
       "privacy": "The place is sent to Open-Meteo and, if you look up a plot, its position or reference to SIGPAC. If you accepted preference cookies, the climate of your last places is kept in this browser."
     },
-    "market": {
-      "used": "The price is what farmers are paid in Spain in your harvest months, averaged over the last three years: {{price}}/kg.",
-      "usedYear": "The price comes from the Spanish market average over the last twelve months: {{price}}/kg.",
-      "known": "For reference, the Spanish market.",
-      "packed": "The farmer's price is an estimate: only the packed price leaving the warehouse is published, which is usually higher.",
-      "last": "Latest figure: {{price}}/kg (week of {{date}}). Source: European Commission.",
-      "lastOil": "It is worked out from virgin olive oil: 19 % yield and 5 cents per kilo for milling. Latest oil price: {{price}}/kg (week of {{date}}). Source: European Commission."
+    "points": "{{n}} pts",
+    "harvest": {
+      "title": "What you could harvest",
+      "text": "Harvest of {{name}} over 2,000 simulated years, with frosts, heatwaves, and better and worse years.",
+      "textTree": "Harvest of {{name}} over 2,000 simulated years with mature plants, with frosts, heatwaves, and better and worse years.",
+      "week": "Per week of picking",
+      "weekNote": "From {{a}} to {{b}}, on average",
+      "plant": "Per plant",
+      "plantNote": "In a typical year",
+      "tip": "If it's too much to eat fresh, see the steps for storing or processing it, or grow a smaller area."
     }
   },
   "f1": {
@@ -1679,7 +1869,7 @@
   },
   "fuel": {
     "title": "Fuel stations",
-    "intro": "Choose your vehicle and see where to refuel or charge nearby, with official prices for Spain and directions to get there.",
+    "intro": "Choose your vehicle and see where to refuel or charge nearby in Spain and Portugal, with official prices and directions to get there.",
     "vehicle": "Your vehicle",
     "vehicles": {
       "petrol": "Petrol",
@@ -1727,7 +1917,7 @@
       "searching": "Searching…",
       "denied": "Your location could not be read. Allow it in the browser or type a town.",
       "error": "That place could not be searched. Try again in a moment.",
-      "none": "There is no place in Spain with that name.",
+      "none": "There is no place in Spain or Portugal with that name.",
       "mine": "Searching around your location. It never leaves your browser.",
       "around": "Searching around {{place}}."
     },
@@ -1750,15 +1940,15 @@
       "fuel": "Refuel",
       "electric": "Charge the battery",
       "start": "Use your location or type a town to see the list.",
-      "outside": "There is only data for Spain, and this place is outside it.",
-      "loading": "Getting prices from the Ministry…",
+      "outside": "There are only prices for Spain and mainland Portugal, and this place is outside them.",
+      "loading": "Getting official prices…",
       "loadingEv": "Loading charging points…",
-      "error": "The Ministry is not responding. Its service only accepts connections from Spain and is sometimes down.",
+      "error": "The official price service is not responding. Spain’s only accepts connections from Spain and is sometimes down.",
       "errorEv": "The charging points could not be loaded.",
-      "geoportal": "Open the official Geoportal",
+      "geoportal": "Spain’s Geoportal",
       "reve": "Open the official REVE map",
       "retry": "Try again",
-      "partial": "Part of the area is missing: one of the downloads failed.",
+      "partial": "Part of the area is missing: one of the official services is not responding. Spain’s only accepts connections from Spain.",
       "none": "Nothing matches these filters within {{km}} km. Try a longer distance.",
       "count_one": "{{count}} station.",
       "count_other": "{{count}} stations.",
@@ -1771,8 +1961,12 @@
       "best": "Cheapest",
       "howLong": "How long?",
       "more": "Show more",
-      "updated": "Ministry prices as of {{date}} (Spanish time). Check the price at the pump.",
-      "updatedEv": "Official register copied on {{date}}. It does not include prices or whether a point is free."
+      "updated": "Prices in Spain as of {{date}} (Spanish time). Check the price at the pump.",
+      "updatedEv": "Official registers copied on {{date}}. They do not include the final price or whether a point is free.",
+      "noPortugal": "Portugal’s official list does not include “{{fuel}}”: near the border you will only see Spanish stations.",
+      "partialEv": "Part of the area is missing: one of the downloads failed.",
+      "dgeg": "Portugal’s prices",
+      "priced": "price from {{date}}"
     },
     "route": {
       "label": "Directions to {{name}}",
@@ -1818,11 +2012,694 @@
       "note": "This is an estimate: it counts 12% losses at home and 5% when fast charging, which slows down above 80%. Cold weather makes charging longer."
     },
     "sources": {
+      "dgeg": "Portuguese fuel prices (DGEG)",
+      "dgegText": "Prices each station in mainland Portugal declares, with their date, requested live.",
+      "mobie": "Portuguese charging points (MOBI.E, National Access Point)",
+      "mobieText": "Official register, copied once a day.",
       "title": "Where the data comes from",
       "ministry": "Ministry fuel station Geoportal (MITECO)",
       "ministryText": "Prices each station declares, requested live. Members-only stations are left out.",
       "dgt": "Charging points from the National Access Point (DGT)",
       "dgtText": "Official register, copied once a day."
+    }
+  },
+  "building": {
+    "title": "Building work",
+    "intro": "Work out mixes and materials for small jobs and learn to do them step by step: mortar, concrete, walls, floors and welding.",
+    "missing": "Fill in the measurements with numbers above 0 to see the result.",
+    "waste10": "Includes 10% extra",
+    "calcs": {
+      "title": "Calculators",
+      "text": "Each one starts with an example. Change the numbers and the result updates straight away.",
+      "mix": "Mortar and concrete",
+      "wall": "Brick or block wall",
+      "concrete": "Slab, trench or posts",
+      "render": "Render",
+      "tiles": "Floor and wall tiles",
+      "stairs": "Stairs",
+      "weld": "Welding"
+    },
+    "materials": {
+      "cement": "Cement",
+      "lime": "Hydrated lime",
+      "sand": "Sand",
+      "gravel": "Gravel",
+      "water": "Water"
+    },
+    "units": {
+      "kg": "kg",
+      "l": "litres",
+      "bucket": "10 L buckets",
+      "bag": "25 kg bags"
+    },
+    "batch": {
+      "title": "Materials in the mix",
+      "material": "Material",
+      "weight": "Weight",
+      "buckets": "{{n}} L buckets",
+      "note": "Detail",
+      "left": "{{kg}} left over",
+      "exact": "All of it is used",
+      "bags_one": "{{count}} bag of {{n}} kg",
+      "bags_other": "{{count}} bags of {{n}} kg",
+      "water": "Add it a little at a time"
+    },
+    "mix": {
+      "mode": "What you want to work out",
+      "have": "I have materials: what do I get?",
+      "need": "I need a set amount",
+      "recipe": "Mix",
+      "sand": "Condition of the sand",
+      "sands": {
+        "dry": "Dry",
+        "damp": "Damp",
+        "wet": "Wet"
+      },
+      "sandHint": "Damp sand takes up more room and already holds water: the sums allow for it.",
+      "haveText": "Enter only what you have and leave the rest blank. If you fill in several, you will see which one runs out first and how much is left of the others.",
+      "unitOf": "Unit for {{name}}",
+      "amount": "Amount of mix",
+      "amountUnit": "Unit for the mix",
+      "empty": "Enter an amount to see the mix.",
+      "out": {
+        "mortar": "Mortar you get",
+        "concrete": "Concrete you get"
+      },
+      "outKg": "Weighs about {{kg}} when fresh",
+      "bricks": "Bricks you can lay",
+      "bricksNote": "Perforated, 24 × 11.5 × 5 cm, not counting waste",
+      "render": "Wall you can render",
+      "renderNote": "1 cm thick",
+      "slab": "Floor you can concrete",
+      "slabNote": "10 cm thick",
+      "limit": "The material that runs out first decides: {{name}}. Everything else is worked out from it.",
+      "note": "This is an estimate: the weight of sand and gravel varies from one quarry to another. Pour in 80% of the water first, then adjust by looking at the mix."
+    },
+    "mixes": {
+      "m3": {
+        "name": "Mortar 1:3, strong",
+        "use": "Fixings, steps, exposed joints and very wet places."
+      },
+      "m4": {
+        "name": "Mortar 1:4, hard-wearing",
+        "use": "Outdoor walls, inspection chambers and coats that take knocks."
+      },
+      "m6": {
+        "name": "Mortar 1:6, general",
+        "use": "Partition walls, garden walls and bedding bricks."
+      },
+      "lime": {
+        "name": "Cement and lime mortar 1:1:6",
+        "use": "Render: easier to work and less likely to crack."
+      },
+      "c3": {
+        "name": "Concrete 1:2:3, strong",
+        "use": "Slabs, garden wall footings and shed bases."
+      },
+      "c35": {
+        "name": "Concrete 1:2.5:3.5, standard",
+        "use": "Fence posts and light footings."
+      },
+      "c6": {
+        "name": "Concrete 1:3:6, blinding",
+        "use": "A thin layer to level the bottom of a trench. It carries no load."
+      }
+    },
+    "wall": {
+      "length": "Wall length",
+      "height": "Wall height",
+      "openings": "Doors and windows",
+      "openingsHint": "Area to take off. Leave blank if there are none.",
+      "brick": "Unit",
+      "bricks": {
+        "hollow": "Hollow brick, 7 cm partition",
+        "large": "Large hollow brick 50 × 20 × 7 cm",
+        "perforated": "Perforated brick, 11.5 cm wall",
+        "foot": "Perforated brick, 24 cm wall",
+        "block10": "10 cm concrete block",
+        "block15": "15 cm concrete block",
+        "block20": "20 cm concrete block",
+        "custom": "Another size"
+      },
+      "size": {
+        "l": "Unit length",
+        "h": "Unit height",
+        "t": "Wall thickness"
+      },
+      "joint": "Joint",
+      "waste": "Extra material",
+      "wasteHint": "For breakages and cuts.",
+      "mix": "Mortar",
+      "count": "Units",
+      "perM2": "{{n}} per m²",
+      "mortar": "Mortar",
+      "mortarM2": "{{n}} L per m²",
+      "area": "Area",
+      "courses_one": "{{count}} course",
+      "courses_other": "{{count}} courses",
+      "tall": "Above 1 m high, wind can knock over a free-standing wall. It needs a footing, piers or reinforcement designed for it: ask a professional."
+    },
+    "concrete": {
+      "shape": "What you are concreting",
+      "shapes": {
+        "slab": "Slab",
+        "trench": "Trench",
+        "posts": "Post holes"
+      },
+      "length": "Length",
+      "width": "Width",
+      "thick": "Thickness",
+      "thickHint": "10 cm to walk on; 15 cm for a car.",
+      "depth": "Depth",
+      "count": "Number of holes",
+      "diameter": "Hole diameter",
+      "base": "Gravel layer underneath",
+      "mix": "Concrete",
+      "total": "Concrete",
+      "net": "{{v}} plus 10% waste",
+      "dry": "Or bags of dry concrete",
+      "dryNote": "25 kg each; just add water",
+      "gravel": "Gravel for the base",
+      "gravelNote": "Allows for settling when compacted",
+      "truck": "That is more than 1 m³. By hand it takes many hours: ask a nearby concrete plant for a price.",
+      "note": "For holes, the space taken by the post is not deducted. Steel mesh is bought separately."
+    },
+    "render": {
+      "area": "Area",
+      "areaHint": "Length times height, without openings.",
+      "thick": "Total thickness",
+      "thickHint": "15 mm is usual.",
+      "mix": "Mortar",
+      "coats": "Coats",
+      "coatsNote": "10 mm each at most"
+    },
+    "tiles": {
+      "area": "Area",
+      "a": "Tile length",
+      "b": "Tile width",
+      "thick": "Tile thickness",
+      "joint": "Joint",
+      "pattern": "Layout",
+      "patterns": {
+        "straight": "Straight",
+        "diagonal": "Diagonal"
+      },
+      "buy": "Buy",
+      "pieces_one": "{{n}} tile, with cuts and breakages",
+      "pieces_other": "{{n}} tiles, with cuts and breakages",
+      "glue": "Tile adhesive",
+      "grout": "Grout",
+      "trowel": "Notched trowel",
+      "single": "Adhesive on the floor or wall only",
+      "double": "Adhesive on the back of the tile too",
+      "note": "Use varies with the brand and how flat the surface is: check it on the bag."
+    },
+    "stairs": {
+      "rise": "Total height",
+      "riseHint": "From finished floor to finished floor.",
+      "run": "Floor space available",
+      "runHint": "Leave blank to get the most comfortable tread.",
+      "steps": "Steps",
+      "riser": "Height of each step",
+      "tread": "Tread depth",
+      "length": "Length on the floor",
+      "lengthNote": "The last step is the upper floor itself",
+      "fit": {
+        "general": "Meets the Spanish code's measurements for general-use stairs.",
+        "private": "Acceptable as restricted-use stairs inside a home. Steeper than is comfortable.",
+        "bad": "In that space the stairs do not meet the code: too steep, or too little tread. Find more length."
+      },
+      "note": "Rule used: two risers plus one tread should add up to about 63 cm. This works out the shape only, not the structure."
+    },
+    "weld": {
+      "process": "What you weld with",
+      "processes": {
+        "stick": "Stick electrode",
+        "mag": "Wire (MIG/MAG)"
+      },
+      "processHint": {
+        "stick": "Cheap machine, works outdoors and forgives a little rust.",
+        "mag": "Easier on thin sheet. With gas, keep out of the wind."
+      },
+      "metal": "What you are joining",
+      "metals": {
+        "steel": "Iron or ordinary steel",
+        "stainless": "Stainless steel",
+        "mixed": "Stainless to ordinary steel",
+        "cast": "Cast iron"
+      },
+      "joint": "Type of joint",
+      "joints": {
+        "fillet": "Fillet (inside corner)",
+        "butt": "Butt (edge to edge)"
+      },
+      "thick": "Thickness of the thinnest part",
+      "thickHint": "For a tube, the thickness of its wall.",
+      "length": "Total weld length",
+      "filler": {
+        "stick": "Electrode",
+        "mag": "Wire"
+      },
+      "amps": "Current",
+      "ampsStick": "Start in the middle of the range",
+      "ampsMag": "Rule: about 40 A per mm of steel",
+      "rods": "Electrodes",
+      "rodsNote": "Allows for a 5 cm stub and 10% extra",
+      "wire": "Wire",
+      "speed": "Feed: about {{n}} m/min",
+      "shade": "Helmet lens",
+      "shadeNote": "Guide minimum shade number (DIN)",
+      "polarity": {
+        "stick": "Polarity: check the box. E6013 usually runs with the electrode holder on negative; stainless rods on positive.",
+        "mag": "Gas: argon with CO₂ for ordinary steel; for stainless, argon with 2% CO₂. Solid wire with the torch on positive."
+      },
+      "notes": {
+        "bevel": "Above 4 mm, bevel the edges of butt joints and make several passes, cleaning between them.",
+        "heavy": "Metal this thick is usually structural. Have a certified professional design and weld it.",
+        "thin": "Below 1 mm it burns through at once: weld in spots.",
+        "thinStick": "Below 1.5 mm a stick electrode burns through easily. Wire in short spots works better.",
+        "castMag": "Cast iron is best repaired with a nickel electrode. Choose “Stick electrode”."
+      },
+      "note": "These are starting values. Always test first on an offcut of the same thickness."
+    },
+    "recipes": {
+      "title": "Which mix to use",
+      "text": "Measure every part with the same bucket. “1:4” means one bucket of cement to four of sand.",
+      "mortar": "Mortar (for laying and coating)",
+      "concrete": "Concrete (with gravel)",
+      "strength": "About {{n}} N/mm² after 28 days.",
+      "try": "Calculate with this mix"
+    },
+    "metals": {
+      "title": "Which metal you have and how to weld it",
+      "text": "Before you switch the machine on, find out what it is. A magnet and the sparks from a grinder help a lot.",
+      "metal": "Metal",
+      "clue": "How to recognise it",
+      "how": "How to weld it",
+      "mild": {
+        "name": "Iron or ordinary steel",
+        "clue": "A magnet sticks. It rusts red. The grinder throws long yellow sparks.",
+        "how": "E6013 electrode or ER70S-6 wire. The easiest one to learn on."
+      },
+      "rebar": {
+        "name": "Reinforcing bar",
+        "clue": "Ribbed bars, usually B 500 S in Spain.",
+        "how": "For a grille or bracket, a dry E7018 electrode. Do not weld the reinforcement of a structure: it is tied with wire."
+      },
+      "galvanized": {
+        "name": "Galvanised steel",
+        "clue": "Grey with shiny patches, no rust. A magnet sticks.",
+        "how": "Remove the zinc for about 5 cm on each side. Its fumes cause fever: outdoors only, with a mask for metal fumes."
+      },
+      "stainless": {
+        "name": "Stainless steel",
+        "clue": "It does not rust. On the most common types (304 and 316) a magnet hardly sticks, if at all.",
+        "how": "E308L, or ER308L wire; to join it to ordinary steel, E309L. Low heat."
+      },
+      "cast": {
+        "name": "Cast iron",
+        "clue": "Heavy, grainy, no fine edges: radiators, covers, machine beds. Its filings crumble.",
+        "how": "Nickel electrode, 2.5 cm beads and very slow cooling. It cracks easily."
+      },
+      "aluminium": {
+        "name": "Aluminium",
+        "clue": "Very light and soft. A magnet does not stick.",
+        "how": "Nothing on this page works: it needs AC TIG or MIG with pure argon."
+      }
+    },
+    "guidesTitle": "Step-by-step tutorials",
+    "guidesText": "Pick one to see tools, materials, a drawing of each step and common mistakes.",
+    "groups": {
+      "masonry": "Masonry",
+      "welding": "Welding iron and steel"
+    },
+    "guide": {
+      "back": "All tutorials",
+      "levels": {
+        "1": "Easy",
+        "2": "Medium",
+        "3": "Hard"
+      },
+      "hours": "about {{n}} h of work",
+      "steps_one": "{{count}} step",
+      "steps_other": "{{count}} steps",
+      "loading": "Loading the tutorial…",
+      "error": "The tutorial could not be loaded. Reload the page.",
+      "tools": "Tools",
+      "materials": "Materials",
+      "safety": "Safety",
+      "calc": "Work out the materials",
+      "tip": "Tip:",
+      "mistakes": "Common mistakes"
+    },
+    "guides": {
+      "mortar": {
+        "title": "Mix mortar by hand",
+        "summary": "The cement and sand mix for laying bricks or rendering, made with a shovel."
+      },
+      "concrete": {
+        "title": "Mix concrete in a mixer",
+        "summary": "What goes in first and how to tell when it is ready."
+      },
+      "footing": {
+        "title": "Make the footing for a garden wall",
+        "summary": "A trench with concrete and steel so a low wall does not move."
+      },
+      "wall": {
+        "title": "Build a brick wall",
+        "summary": "From setting out to the joints, with the wall straight, level and plumb."
+      },
+      "render": {
+        "title": "Render a wall",
+        "summary": "Cover brickwork with smooth mortar, using guide strips and a straightedge."
+      },
+      "slab": {
+        "title": "Make a concrete slab",
+        "summary": "A firm floor for a shed, a patio or a parking space."
+      },
+      "tiles": {
+        "title": "Lay tiles",
+        "summary": "Setting out, adhesive with a notched trowel, levels and grout."
+      },
+      "repair": {
+        "title": "Repair cracks and holes",
+        "summary": "Open, clean, fill and smooth so it does not come back."
+      },
+      "weldPrep": {
+        "title": "Prepare the work area and the part",
+        "summary": "Protection, fire, fumes and how to get the metal ready before welding."
+      },
+      "weldStick": {
+        "title": "Weld iron and steel with an electrode",
+        "summary": "Set the machine, strike the arc and run an even bead."
+      },
+      "weldMag": {
+        "title": "Weld with wire (MIG/MAG)",
+        "summary": "Gas, wire and settings for sheet and thin tube without burning through."
+      },
+      "weldInox": {
+        "title": "Weld stainless steel",
+        "summary": "Which filler to use and how to avoid warping and rust."
+      },
+      "weldCast": {
+        "title": "Repair cast iron",
+        "summary": "Close a crack with a nickel electrode without opening another beside it."
+      }
+    },
+    "safety": {
+      "title": "Before you start",
+      "items": [
+        {
+          "title": "Building permission",
+          "text": "In Spain almost every small job has to be notified to the town council: prior notice, responsible declaration or licence. Ask before buying materials."
+        },
+        {
+          "title": "When to call a professional",
+          "text": "Load-bearing walls, columns, beams, floors, walls holding back soil and any weld that supports people. This page does not design structures."
+        },
+        {
+          "title": "Cement on your skin",
+          "text": "Wet cement burns. Wear rubber gloves, goggles and long sleeves, and rinse splashes off with water at once. With dust, wear an FFP2 mask or better."
+        },
+        {
+          "title": "Cold, heat and rain",
+          "text": "Work between 5 and 30 °C. Do not concrete or render if frost or rain is due. In hot weather, wet the surface and cover the finished work."
+        },
+        {
+          "title": "Fire when welding",
+          "text": "Move anything that burns 10 m away, keep an extinguisher at hand and watch the area for at least 30 minutes after the last weld."
+        },
+        {
+          "title": "Never weld these",
+          "text": "Drums, tanks or pipes that have held fuel or chemicals: they can explode even when they look empty."
+        },
+        {
+          "title": "Cables and pipes",
+          "text": "Before you chisel or dig, find the electricity, water and gas lines. Switch off the power where you are working."
+        }
+      ]
+    },
+    "sources": {
+      "title": "Where the numbers come from",
+      "text": "Proportions and limits come from these sources. Densities, water, in-between consumption figures and hours are estimates; the bag or data sheet of your product always comes first.",
+      "fl90": "NBE FL-90: mortars by volume (an old Spanish standard, for guidance)",
+      "utn": "UTN: lecture notes on mortar and concrete",
+      "ietcc": "Eduardo Torroja Institute (CSIC): laying bricks",
+      "sua": "CTE DB SUA 1: stair measurements",
+      "glue": "Holcim: tile adhesive data sheet",
+      "trowel": "Sika: trowel by tile size",
+      "render": "Weber: render data sheet",
+      "dry": "Holcim: dry concrete data sheet",
+      "safety": "Ibermutua: working with cement",
+      "rod": "Lincoln Electric: current for E6013 electrodes",
+      "inox": "Lincoln Electric: E308L stainless electrode",
+      "mag": "Miller Electric: wire welding settings",
+      "cast": "Inspenet: welding cast iron",
+      "arc": "INSST, NTP 494: safety in arc welding",
+      "fire": "OSHA 1910.252: fire and eye protection"
+    },
+    "diy": {
+      "title": "Do-it-yourself projects",
+      "intro": "Ten projects in wood and brick, from one afternoon to several weekends. Choose the size and you get a drawing of every step, the cuts and the shopping list.",
+      "back": "All projects",
+      "loading": "Loading the steps…",
+      "error": "The steps could not be loaded. Reload the page.",
+      "levels": {
+        "1": "Easy",
+        "2": "Medium",
+        "3": "Hard",
+        "4": "Very hard"
+      },
+      "facts": {
+        "level": "Difficulty",
+        "hours": "Work",
+        "people": "People",
+        "size": "Final size"
+      },
+      "hours": "{{a}} to {{b}} h",
+      "drawing": "Drawing of the finished project: {{name}}",
+      "stepDrawing": "Drawing of step {{n}}: {{title}}",
+      "rotateLeft": "Turn the drawing left",
+      "rotateRight": "Turn the drawing right",
+      "shownPart": "The drawing shows a {{m}} m stretch; the list covers the whole path.",
+      "size": "Choose the size",
+      "params": {
+        "length": "Length",
+        "width": "Width",
+        "depth": "Depth",
+        "rows": "Height",
+        "shelves": "Shelves",
+        "layers": "Stacked pallets",
+        "glass": "Top",
+        "hole": "Birds",
+        "dog": "Dog size",
+        "columns": "Width",
+        "bricks": "Width"
+      },
+      "options": {
+        "glass": {
+          "0": "No glass",
+          "1": "With glass"
+        },
+        "hole": {
+          "28": "Blue tit, coal tit (28 mm)",
+          "32": "Great tit, sparrow (32 mm)"
+        },
+        "dog": {
+          "s": "Small",
+          "m": "Medium",
+          "l": "Large"
+        },
+        "rows": "{{cm}} cm ({{n}} planks)",
+        "columns": "{{cm}} cm ({{n}} slabs)",
+        "bricks": "{{cm}} cm ({{n}} bricks)"
+      },
+      "inside": "Inside it measures {{a}} × {{b}} cm and the door is {{c}} × {{d}} cm.",
+      "grillSize": "Look for a grill and tray of about {{a}} × {{b}} cm at most.",
+      "shopping": "Shopping list",
+      "material": "Material",
+      "amount": "Amount",
+      "copy": "Copy the list",
+      "copied": "List copied",
+      "copyError": "Could not copy",
+      "shoppingNote": "The amounts already include a margin for cuts and breakages. Check the sizes against what your shop sells before you cut.",
+      "tools": "Tools",
+      "safety": "Before you start",
+      "cuts": "Cutting plan",
+      "cutsText": "Each strip is a length or a sheet as sold in the shop. The letter says which piece each part becomes; the hatched part is left over.",
+      "piece": "Piece",
+      "measure": "Size",
+      "count": "How many",
+      "barTitle": "{{name}}, {{len}} m long",
+      "times": "{{n}} the same",
+      "steps": "Step by step",
+      "newParts": "In each drawing, new parts have an orange edge.",
+      "newBricks": "New bricks look brighter.",
+      "tip": "Tip",
+      "buckets": "Parts of the mix, measured with the same bucket",
+      "mixTotal": "About {{n}} litres of mix in total.",
+      "parts": {
+        "cement": "Cement",
+        "sand": "Sand",
+        "gravel": "Gravel",
+        "lime": "Lime"
+      },
+      "sources": "Where the data comes from",
+      "sourcesText": "Sizes and times are a guide.",
+      "mats": {
+        "post": "Square post 90 × 90 mm",
+        "plank": "Plank 45 × 140 mm",
+        "batten": "Batten 45 × 70 mm",
+        "board": "Untreated board 20 × 150 mm",
+        "sheet": "18 mm plywood sheet, 250 × 125 cm"
+      },
+      "units": {
+        "u": "{{n}}",
+        "bag": "{{n}} bags of 25 kg",
+        "box": "{{n}}",
+        "L": "{{n}} L",
+        "kg": "{{n}} kg",
+        "m": "{{n}} m",
+        "cm": "{{n}} cm",
+        "m2": "{{n}} m²",
+        "m3": "{{n}} m³"
+      },
+      "materials": {
+        "cement": "Cement",
+        "sandMix": "Washed sand for the mix",
+        "gravelMix": "Gravel up to 20 mm for the concrete",
+        "screws40": "Stainless screws 4 × 40 mm",
+        "screws80": "Stainless screws 5 × 80 mm to hang it",
+        "rubberStrip": "Rubber strip for the hinge",
+        "lasur": "Exterior water-based wood stain",
+        "palletEur": "Euro pallets 120 × 80 cm (HT mark)",
+        "casters": "Swivel casters about 10 cm high, two with brakes",
+        "screws5x40": "Screws 5 × 40 mm",
+        "plates": "Perforated steel plates",
+        "screws4x35": "Screws 4 × 35 mm",
+        "screws4x45": "Stainless screws 4 × 45 mm",
+        "sandpaper": "Sandpaper sheets (80 and 120 grit)",
+        "varnish": "Water-based varnish or stain",
+        "glassTop": "8 mm tempered glass, 120 × 80 cm",
+        "pads": "Clear silicone pads",
+        "screws6x140": "Structural screws 6 × 140 mm",
+        "screws6x100": "Exterior screws 6 × 100 mm",
+        "screws6x80": "Screws 6 × 80 mm",
+        "rubberFeet": "Rubber feet for the legs",
+        "geotextile": "Geotextile",
+        "staples": "Box of galvanised staples",
+        "gravel": "Gravel",
+        "soilMix": "Mix of topsoil and compost",
+        "angles": "Metal brackets",
+        "plugs": "Plugs and screws for your type of wall",
+        "battenSmall": "Battens 40 × 40 mm, 2.4 m long, for the corners",
+        "felt": "Roofing felt",
+        "feltNails": "15 mm clout nails",
+        "hinges": "Stainless hinges",
+        "slabs40": "Slabs 40 × 40 × 4 cm",
+        "kerbs": "Garden kerbs, 1 m long",
+        "gravelSub": "Gravel or crushed stone for the base",
+        "sandBed": "Washed sand for bedding",
+        "jointSand": "Fine dry jointing sand",
+        "skip": "Soil you will have to take away",
+        "brickSolid": "Solid clay bricks 24 × 11.5 × 7 cm",
+        "brickPerf": "Perforated bricks 24 × 11.5 × 7 cm",
+        "mesh": "Steel mesh 15 × 15 cm, 6 mm",
+        "formwork": "Formwork board",
+        "tray": "Steel charcoal tray",
+        "grill": "Stainless steel grill",
+        "blocks20": "Solid concrete blocks 20 × 20 cm",
+        "claddingBoard": "Tongue-and-groove boards, 20 mm, 11.5 cm cover, 2.4 m",
+        "shingles": "Asphalt shingles",
+        "paintToy": "Exterior water-based paint, safe for toys",
+        "dpm": "Thick polyethylene sheet",
+        "spacers": "Mesh spacers",
+        "lintelDoor": "Concrete lintel, 120 cm",
+        "lintelWindow": "Concrete lintel, 90 cm",
+        "doorSet": "Exterior door and frame for an 80 × 200 cm opening",
+        "windowSet": "Window for a 60 × 64 cm opening",
+        "roofPanel": "30 mm insulated roof panel",
+        "roofScrews": "Roof screws with rubber washers",
+        "anchors": "Metal anchors for brick"
+      },
+      "pieces": {
+        "back": "Back",
+        "side": "Side",
+        "floor": "Floor",
+        "front": "Front",
+        "frontDoor": "Front with the doorway",
+        "roof": "Roof",
+        "leg": "Leg",
+        "crossbar": "Crossbar",
+        "brace": "Brace",
+        "seat": "Seat",
+        "post": "Post",
+        "sideLong": "Long side",
+        "sideShort": "Short side",
+        "upright": "Upright",
+        "sideRail": "Side rail",
+        "beam": "Beam",
+        "shelf": "Shelf",
+        "frameLong": "Frame, long side",
+        "frameShort": "Frame, crosspiece",
+        "joist": "Floor joist",
+        "stud": "Wall stud",
+        "plate": "Long wall plate",
+        "plateSide": "Short wall plate",
+        "header": "Door or window header",
+        "ridge": "Ridge board",
+        "rafter": "Rafter",
+        "blocking": "Block between rafters"
+      },
+      "items": {
+        "birdHouse": {
+          "title": "Bird nest box",
+          "summary": "From a single board. A good first project to do with children."
+        },
+        "palletTable": {
+          "title": "Pallet table",
+          "summary": "Low table on wheels for the living room or terrace."
+        },
+        "raisedBed": {
+          "title": "Raised vegetable bed",
+          "summary": "A wooden box for growing food without bending so much."
+        },
+        "bench": {
+          "title": "Garden bench",
+          "summary": "Solid backless bench at chair height."
+        },
+        "shelf": {
+          "title": "Workshop shelving",
+          "summary": "Sturdy batten and plywood shelving for a garage or storeroom."
+        },
+        "dogHouse": {
+          "title": "Dog kennel",
+          "summary": "Kennel raised off the ground, with a roof that opens for cleaning."
+        },
+        "path": {
+          "title": "Slab path",
+          "summary": "Firm path on gravel and sand, with no cement under the slabs."
+        },
+        "barbecue": {
+          "title": "Brick barbecue",
+          "summary": "A way to learn bricklaying: three low walls, a grill and a tray."
+        },
+        "woodHouse": {
+          "title": "Wooden playhouse",
+          "summary": "Garden playhouse with a floor, a window and a pitched roof."
+        },
+        "brickHouse": {
+          "title": "Small brick shed",
+          "summary": "Tool shed with a concrete slab, door, window and sloping roof."
+        }
+      },
+      "source": {
+        "ispm": "Pallet marks: ISPM 15 standard (Spanish Ministry of Agriculture, in Spanish)",
+        "nest": "Nest box sizes (Consumer, Fundación Eroski, in Spanish)",
+        "nestPlace": "Nest box height, direction and cleaning (Madrid City Council, in Spanish)",
+        "slab": "Slab thickness and curing (Heidelberg Materials)",
+        "bbq": "Barbecue courses (Homebuilding)"
+      }
     }
   },
   "contact": {
@@ -7127,6 +8004,7 @@
         "ai": "Artificial Intelligence",
         "agriculture": "Farming",
         "fuel": "Fuel stations",
+        "building": "Building work",
         "f1": "Formula 1"
       }
     },
@@ -7194,6 +8072,7 @@
         "privacy": "Privacy",
         "agriculture": "Farming",
         "fuel": "Fuel stations",
+        "building": "Building work",
         "f1": "Formula 1"
       }
     }
@@ -7670,7 +8549,7 @@
       {
         "title": "Services we use",
         "paragraphs": [
-          "Supabase stores the contact messages, accounts and scores, and handles sign-in. The site is hosted on GitHub Pages, whose servers see your IP address when they deliver the pages. If you choose a sign-in service, its own privacy policy applies to that step. The Crypto page loads prices and news directly from CoinGecko and cryptocurrency.cv, which also see your IP address. The Genealogy page sends what you search for (first name, last name and place) to our search service, hosted on Render, which passes it to WikiTree; neither stores it on our behalf and both see the IP address of whoever makes the request. The Farming page only looks up a place if you ask: the place you typed and its approximate coordinates go to Open-Meteo and, if you look up a plot or use your location, that exact position or the reference goes to SIGPAC (FEGA). Those services see your IP address. Prices and official warnings load from GitHub, which sees it too. If you accept preference cookies or are signed in, the climate of your last places is kept in your browser. Plot details stay in the page address and are not saved. The Fuel stations page asks the Spanish Ministry for the Ecological Transition for prices and GitHub for charging points: only the province or area is sent, never your exact position. If you type a town, that text goes to Open-Meteo. Those services see your IP address. If you open directions, Google Maps, Apple Maps or Waze receive the destination. If you accept preference cookies or are signed in, your vehicle type, filters and battery details are kept in your browser; the place is not saved. The Formula 1 page loads its data from GitHub, photos from Wikimedia Commons and video thumbnails from YouTube (Google): those services see your IP address. It stores nothing in your browser."
+          "Supabase stores the contact messages, accounts and scores, and handles sign-in. The site is hosted on GitHub Pages, whose servers see your IP address when they deliver the pages. If you choose a sign-in service, its own privacy policy applies to that step. The Crypto page loads prices and news directly from CoinGecko and cryptocurrency.cv, which also see your IP address. The Genealogy page sends what you search for (first name, last name and place) to our search service, hosted on Render, which passes it to WikiTree; neither stores it on our behalf and both see the IP address of whoever makes the request. The Farming page only looks up a place if you ask: the place you typed and its approximate coordinates go to Open-Meteo and, if you look up a plot or use your location, that exact position or the reference goes to SIGPAC (FEGA). Those services see your IP address. Prices and official warnings load from GitHub, which sees it too. If you accept preference cookies or are signed in, the climate of your last places is kept in your browser. Plot details stay in the page address and are not saved. The Fuel stations page asks the Spanish Ministry for the Ecological Transition and Portugal’s DGEG for prices, and GitHub for charging points: only the province, district or area is sent, never your exact position. If you type a town, that text goes to Open-Meteo. Those services see your IP address. If you open directions, Google Maps, Apple Maps or Waze receive the destination. If you accept preference cookies or are signed in, your vehicle type, filters and battery details are kept in your browser; the place is not saved. The Formula 1 page loads its data from GitHub, photos from Wikimedia Commons and video thumbnails from YouTube (Google): those services see your IP address. It stores nothing in your browser."
         ]
       },
       {

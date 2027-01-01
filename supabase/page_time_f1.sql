@@ -1,5 +1,5 @@
 -- Añade la sección «Fórmula 1» (/formula1, 'f1') a las visitas del panel.
--- Incluye lo de page_time_ai.sql, page_time_music.sql, page_time_agriculture.sql y page_time_fuel.sql.
+-- Incluye lo de page_time_ai.sql, page_time_music.sql, page_time_agriculture.sql, page_time_fuel.sql y page_time_building.sql.
 -- Solo reemplaza track_time() (la misma de security_hardening.sql, con su tope global). Se puede repetir.
 
 create or replace function public.track_time(
@@ -18,7 +18,7 @@ declare
   det text := coalesce(p_detail, '');
 begin
   if p_session is null or secs = 0 then return; end if;
-  if p_section not in ('about', 'portfolio', 'cv', 'certifications', 'ai', 'music', 'agriculture', 'fuel', 'f1', 'contact',
+  if p_section not in ('about', 'portfolio', 'cv', 'certifications', 'ai', 'music', 'agriculture', 'fuel', 'building', 'f1', 'contact',
                        'games', 'stories', 'crypto', 'genealogy', 'privacy', 'other') then
     return;
   end if;

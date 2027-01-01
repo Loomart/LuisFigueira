@@ -7,7 +7,7 @@ import { logger } from './logger';
  * Sin fila o con error vale lo que diga DEFAULTS (si no está ahí, apagado). Sin Supabase, todo apagado.
  */
 // Páginas y juegos que nacen cerrados al público: siguen así hasta que el admin los abra en Construcción.
-const DEFAULTS = { build_ai: true, build_music: true, build_agriculture: true, build_fuel: true, build_f1: true, build_penguins: true };
+const DEFAULTS = { build_ai: true, build_music: true, build_agriculture: true, build_fuel: true, build_building: true, build_f1: true, build_penguins: true };
 
 let cache = null;
 

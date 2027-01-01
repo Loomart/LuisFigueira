@@ -1,0 +1,50 @@
+{
+ "es": {
+  "tools": ["Cincel y maza pequeña", "Cepillo y brocha", "Paleta pequeña o espátula", "Fratás o esponja"],
+  "materials": ["Mortero de reparación, o mortero 1:3 para huecos pequeños", "Agua", "Malla de fibra si la grieta es larga"],
+  "safety": ["Gafas y guantes", "Comprueba que no pasan cables ni tubos por detrás"],
+  "steps": [
+   { "title": "Abre la grieta", "text": "Pica hasta dejarla de 1 o 2 cm de ancho y de hondo, más ancha por dentro que por fuera. Quita todo lo que suene hueco.", "tip": "Antes pega un testigo de yeso con la fecha. Si se rompe en unas semanas, la grieta está viva: llama a un técnico." },
+   { "title": "Limpia y moja", "text": "Cepilla el polvo y moja el hueco. Espera a que absorba el agua: debe quedar oscuro, sin charquitos." },
+   { "title": "Rellena a presión", "text": "Mete el mortero apretando desde el fondo. Si el hueco tiene más de 2 cm, hazlo en capas y deja endurecer cada una." },
+   { "title": "Alisa y espera", "text": "Cuando empiece a endurecer, alisa con el fratás húmedo a ras de la pared. Mójalo un par de veces el primer día. Pinta cuando esté seco del todo." }
+  ],
+  "mistakes": ["Tapar por encima sin abrir: vuelve a salir", "Rellenar en seco", "Reparar una grieta en diagonal o que crece sin saber la causa"]
+ },
+ "en": {
+  "tools": ["Chisel and small hammer", "Stiff brush and paintbrush", "Small trowel or filling knife", "Float or sponge"],
+  "materials": ["Repair mortar, or 1:3 mortar for small holes", "Water", "Fibre mesh if the crack is long"],
+  "safety": ["Goggles and gloves", "Check that no cables or pipes run behind it"],
+  "steps": [
+   { "title": "Open the crack", "text": "Chisel it to 1 or 2 cm wide and deep, wider inside than outside. Remove everything that sounds hollow.", "tip": "First stick a dab of plaster across it with the date. If it breaks within weeks the crack is moving: call a professional." },
+   { "title": "Clean and wet", "text": "Brush out the dust and wet the gap. Wait until the water soaks in: it should be dark, with no puddles." },
+   { "title": "Pack it in", "text": "Press the mortar in from the bottom of the gap. If it is over 2 cm deep, work in layers and let each one harden." },
+   { "title": "Smooth and wait", "text": "When it starts to harden, smooth it flush with a damp float. Wet it a couple of times on the first day. Paint when it is fully dry." }
+  ],
+  "mistakes": ["Covering it without opening it: it comes back", "Filling it dry", "Repairing a diagonal or growing crack without knowing the cause"]
+ },
+ "pt": {
+  "tools": ["Escopro e maceta", "Escova e pincel", "Colher pequena ou espátula", "Talocha ou esponja"],
+  "materials": ["Argamassa de reparação, ou argamassa 1:3 para buracos pequenos", "Água", "Rede de fibra se a fissura for comprida"],
+  "safety": ["Óculos e luvas", "Veja se não passam cabos nem canos por trás"],
+  "steps": [
+   { "title": "Abra a fissura", "text": "Pique até ficar com 1 ou 2 cm de largura e de fundo, mais larga por dentro do que por fora. Tire tudo o que soe a oco.", "tip": "Antes cole uma marca de gesso com a data. Se partir em poucas semanas, a fissura está viva: chame um técnico." },
+   { "title": "Limpe e molhe", "text": "Escove o pó e molhe o buraco. Espere que absorva a água: deve ficar escuro, sem pocinhas." },
+   { "title": "Encha com pressão", "text": "Meta a argamassa apertando desde o fundo. Se tiver mais de 2 cm, faça por camadas e deixe endurecer cada uma." },
+   { "title": "Alise e espere", "text": "Quando começar a endurecer, alise com a talocha húmida à face da parede. Molhe umas duas vezes no primeiro dia. Pinte quando estiver totalmente seco." }
+  ],
+  "mistakes": ["Tapar por cima sem abrir: volta a aparecer", "Encher a seco", "Reparar uma fissura na diagonal ou que cresce sem saber a causa"]
+ },
+ "fr": {
+  "tools": ["Burin et massette", "Brosse et pinceau", "Petite truelle ou spatule", "Taloche ou éponge"],
+  "materials": ["Mortier de réparation, ou mortier 1:3 pour les petits trous", "Eau", "Treillis en fibre si la fissure est longue"],
+  "safety": ["Lunettes et gants", "Vérifiez qu’aucun câble ni tuyau ne passe derrière"],
+  "steps": [
+   { "title": "Ouvrez la fissure", "text": "Piquez jusqu’à 1 ou 2 cm de large et de profondeur, plus large au fond qu’en surface. Enlevez tout ce qui sonne creux.", "tip": "Posez d’abord un témoin en plâtre avec la date. S’il casse en quelques semaines, la fissure bouge : appelez un professionnel." },
+   { "title": "Nettoyez et mouillez", "text": "Brossez la poussière et mouillez le creux. Attendez que l’eau soit absorbée : il doit être foncé, sans flaques." },
+   { "title": "Remplissez en pressant", "text": "Faites entrer le mortier en appuyant depuis le fond. Au-delà de 2 cm, procédez par couches et laissez durcir chacune." },
+   { "title": "Lissez et attendez", "text": "Quand cela commence à durcir, lissez à ras du mur avec la taloche humide. Mouillez une ou deux fois le premier jour. Peignez quand tout est bien sec." }
+  ],
+  "mistakes": ["Recouvrir sans ouvrir : elle revient", "Remplir à sec", "Réparer une fissure en diagonale ou qui grandit sans connaître la cause"]
+ }
+}

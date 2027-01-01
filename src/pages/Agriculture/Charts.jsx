@@ -99,7 +99,7 @@ export function MonthBars({ values, months, fmt, label, className = 'ag-blue' })
   );
 }
 
-/** Dinero acumulado de una plantación, año a año: mediana y franja del 80 % de los casos. */
+/** Puntos acumulados de una plantación, año a año: mediana y franja del 80 % de los casos. */
 export function PathChart({ path, invest, fmt, label, yearLabel, describe }) {
   const [ref, width] = useWidth();
   const [hover, setHover] = useState(null);

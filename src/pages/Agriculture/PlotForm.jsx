@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { ZONES } from '../../lib/agriculture/climate';
-import { CROPS, GROUPS, cropById, withType } from '../../lib/agriculture/crops';
+import { CROPS, GROUPS, cropById, shelfOf } from '../../lib/agriculture/crops';
 import { canRainfed } from '../../lib/agriculture/model';
 import { AREA } from './params';
 
@@ -52,7 +52,7 @@ const PlotForm = ({ input, result, areaKey, onChange, f }) => {
   const opts = (group, ids) => ids.map((id) => ({ id, label: a(`${group}.${id}`) }));
   const rain = canRainfed(crop, input.zone);
 
-  const pickCrop = (id) => onChange({ crop: id, type: cropById(id).types[0].id, price: null, yield: null });
+  const pickCrop = (id) => onChange({ crop: id, type: cropById(id).types[0].id, yield: null });
 
   return (
     <div className="ag-form">
@@ -61,7 +61,7 @@ const PlotForm = ({ input, result, areaKey, onChange, f }) => {
           <div key={g} className="ag-crop-group">
             <h3>{t(`agriculture.groups.${g}`)}</h3>
             <div>
-              {CROPS.filter((c) => c.group === g).map((c) => (
+              {CROPS.filter((c) => shelfOf(c) === g).map((c) => (
                 <button key={c.id} type="button" role="radio" aria-checked={c.id === crop.id} className={c.id === crop.id ? 'is-on' : ''} onClick={() => pickCrop(c.id)}>
                   <span aria-hidden="true">{c.icon}</span>{t(`agriculture.crops.${c.id}.name`)}
                 </button>
@@ -72,7 +72,7 @@ const PlotForm = ({ input, result, areaKey, onChange, f }) => {
       </div>
 
       <div className="ag-fields">
-        <Choice label={a('type')} value={input.type} options={crop.types.map((x) => ({ id: x.id, label: t(`agriculture.crops.${crop.id}.types.${x.id}`) }))} onChange={(type) => onChange({ type, price: null, yield: null })} />
+        <Choice label={a('type')} value={input.type} options={crop.types.map((x) => ({ id: x.id, label: t(`agriculture.crops.${crop.id}.types.${x.id}`) }))} onChange={(type) => onChange({ type, yield: null })} />
         <div className="ag-field">
           <label htmlFor="ag-area">{a('area')}</label>
           <span className="ag-unit">
@@ -92,7 +92,6 @@ const PlotForm = ({ input, result, areaKey, onChange, f }) => {
         />
         {input.water === 'irrigated' && <Choice label={a('system')} value={input.system} options={opts('systems', ['drip', 'sprinkler', 'furrow'])} onChange={(system) => onChange({ system })} />}
         <Choice label={a('soil')} value={input.soil} options={opts('soils', ['sandy', 'loam', 'clay'])} onChange={(soil) => onChange({ soil })} />
-        {withType(crop, input.type).direct && <Choice label={a('channel')} value={input.channel} options={opts('channels', ['wholesale', 'direct'])} onChange={(channel) => onChange({ channel, price: null })} />}
       </div>
 
       <div className="ag-checks">
@@ -106,11 +105,7 @@ const PlotForm = ({ input, result, areaKey, onChange, f }) => {
         <summary>{a('adjust')}</summary>
         <p className="ag-note">{a('adjustHelp')}</p>
         <div className="ag-fields">
-          <NumberField label={a('price')} unit="€/kg" value={input.price} placeholder={f.num(result.price)} onChange={(price) => onChange({ price })} help={result.quote?.usable && !input.price ? a('priceMarket') : null} />
-          <NumberField label={a('yield')} unit="kg/ha" value={input.yield} placeholder={f.int(result.yieldHa)} onChange={(v) => onChange({ yield: v })} />
-          <NumberField label={a('wage')} unit="€/h" value={input.wage} placeholder="12" onChange={(v) => onChange({ wage: v ?? 12 })} />
-          <NumberField label={a('waterPrice')} unit="€/m³" value={input.waterPrice} placeholder={f.num(result.zone.waterPrice)} onChange={(v) => onChange({ waterPrice: v })} />
-          <NumberField label={a('rent')} unit="€/ha" value={input.rent} placeholder="0" onChange={(v) => onChange({ rent: v ?? 0 })} />
+          <NumberField label={a('yield')} unit="kg/m²" value={input.yield && input.yield / 10000} placeholder={f.num(result.yieldHa / 10000)} onChange={(v) => onChange({ yield: v && Math.round(v * 10000) })} />
         </div>
       </details>
     </div>

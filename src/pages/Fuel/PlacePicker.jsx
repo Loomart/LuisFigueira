@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { searchPlaces } from '../../lib/places';
 
-/** Dónde buscar: la ubicación del aparato (no se envía a nadie) o un pueblo o ciudad. */
+/** Dónde buscar: la ubicación del aparato (no se envía a nadie) o un pueblo o ciudad de España o Portugal. */
 const PlacePicker = ({ place, onPlace }) => {
   const { t, i18n } = useTranslation();
   const a = (key, o) => t(`fuel.place.${key}`, o);
@@ -16,7 +16,7 @@ const PlacePicker = ({ place, onPlace }) => {
     navigator.geolocation.getCurrentPosition(
       ({ coords }) => pick({ mine: true, lat: coords.latitude, lon: coords.longitude }),
       () => setStatus('denied'),
-      { enableHighAccuracy: true, timeout: 15000, maximumAge: 60000 },
+      { enableHighAccuracy: true, timeout: 15000 },
     );
   };
   const search = async (e) => {
@@ -24,7 +24,7 @@ const PlacePicker = ({ place, onPlace }) => {
     if (query.trim().length < 2) return;
     setStatus('searching'); setPlaces(null);
     try {
-      const list = (await searchPlaces(query, i18n.language.slice(0, 2))).filter((p) => p.spain);
+      const list = (await searchPlaces(query, i18n.language.slice(0, 2))).filter((p) => p.country === 'ES' || p.country === 'PT');
       if (list.length === 1) pick(list[0]); else { setPlaces(list); setStatus('idle'); }
     } catch { setStatus('error'); }
   };

@@ -1,0 +1,158 @@
+{
+ "es": {
+  "tools": [
+   "Sierra circular o ingletadora",
+   "Taladro con percutor y broca de pared",
+   "Atornillador",
+   "Nivel",
+   "Escuadra y metro",
+   "Lijadora"
+  ],
+  "safety": [
+   "Fíjala siempre a la pared: una estantería alta y cargada se vuelca, sobre todo si un niño trepa.",
+   "Pon lo más pesado en la balda de abajo.",
+   "Antes de taladrar la pared, comprueba que no pasen cables ni tuberías."
+  ],
+  "steps": [
+   {
+    "title": "Corta listones y tableros",
+    "text": "Corta los montantes, los laterales, los largueros y las baldas según los planos. En muchas tiendas te cortan el tablero; lleva la lista de medidas."
+   },
+   {
+    "title": "Monta los dos laterales",
+    "text": "Tumba en el suelo dos montantes y une los travesaños con dos tornillos por unión. Haz el segundo lateral encima del primero para que queden iguales.",
+    "tip": "Marca las alturas en los cuatro montantes a la vez, puestos uno junto a otro."
+   },
+   {
+    "title": "Une los laterales con los largueros",
+    "text": "Pon de pie los dos laterales con ayuda. Atornilla primero los largueros de abajo y los de arriba, mide las diagonales y, cuando esté a escuadra, pon el resto."
+   },
+   {
+    "title": "Coloca las baldas",
+    "text": "Apoya cada balda sobre sus largueros y atorníllala cada 30 cm. El tablero atornillado es lo que da rigidez al conjunto.",
+    "tip": "Lija los cantos del tablero: es donde uno se clava astillas al coger cosas."
+   },
+   {
+    "title": "Ancla a la pared",
+    "text": "Lleva la estantería a su sitio, calza las patas hasta que el nivel quede centrado y fija las dos escuadras de arriba con el taco que pida tu pared: no es el mismo para ladrillo hueco, hormigón o cartón yeso."
+   }
+  ]
+ },
+ "en": {
+  "tools": [
+   "Circular or mitre saw",
+   "Hammer drill with a masonry bit",
+   "Screwdriver",
+   "Spirit level",
+   "Square and tape measure",
+   "Sander"
+  ],
+  "safety": [
+   "Always fix it to the wall: a tall loaded shelf can tip over, above all if a child climbs it.",
+   "Keep the heaviest things on the bottom shelf.",
+   "Before drilling the wall, check there are no cables or pipes behind it."
+  ],
+  "steps": [
+   {
+    "title": "Cut the battens and sheets",
+    "text": "Cut the uprights, side rails, beams and shelves following the plans. Many shops will cut the sheet for you; take the list of sizes along."
+   },
+   {
+    "title": "Build the two side frames",
+    "text": "Lay two uprights on the floor and join the side rails with two screws per joint. Build the second frame on top of the first so they match.",
+    "tip": "Mark the heights on all four uprights at once, side by side."
+   },
+   {
+    "title": "Join the frames with the beams",
+    "text": "Stand both frames up with a helper. Screw the bottom and top beams first, measure the diagonals and, once it is square, fit the rest."
+   },
+   {
+    "title": "Fit the shelves",
+    "text": "Rest each shelf on its beams and screw it every 30 cm. The screwed-down sheet is what makes the whole thing rigid.",
+    "tip": "Sand the edges of the sheet: that is where you pick up splinters when grabbing things."
+   },
+   {
+    "title": "Anchor it to the wall",
+    "text": "Move the shelf into place, shim the legs until it is level and fix the two top brackets with the right plug for your wall: hollow brick, concrete and plasterboard each need a different one."
+   }
+  ]
+ },
+ "pt": {
+  "tools": [
+   "Serra circular ou de esquadria",
+   "Berbequim com percussão e broca de parede",
+   "Aparafusadora",
+   "Nível",
+   "Esquadro e fita métrica",
+   "Lixadora"
+  ],
+  "safety": [
+   "Fixa-a sempre à parede: uma estante alta e carregada pode tombar, sobretudo se uma criança trepar.",
+   "Põe o mais pesado na prateleira de baixo.",
+   "Antes de furar a parede, confirma que não passam cabos nem canos."
+  ],
+  "steps": [
+   {
+    "title": "Corta os barrotes e as placas",
+    "text": "Corta os prumos, as travessas laterais, as longarinas e as prateleiras segundo os planos. Em muitas lojas cortam-te a placa; leva a lista de medidas."
+   },
+   {
+    "title": "Monta as duas laterais",
+    "text": "Deita dois prumos no chão e une as travessas com dois parafusos por união. Faz a segunda lateral em cima da primeira para ficarem iguais.",
+    "tip": "Marca as alturas nos quatro prumos ao mesmo tempo, lado a lado."
+   },
+   {
+    "title": "Une as laterais com as longarinas",
+    "text": "Põe as duas laterais de pé com ajuda. Aparafusa primeiro as longarinas de baixo e de cima, mede as diagonais e, quando estiver em esquadria, coloca as restantes."
+   },
+   {
+    "title": "Coloca as prateleiras",
+    "text": "Apoia cada prateleira nas longarinas e aparafusa-a a cada 30 cm. A placa aparafusada é o que dá rigidez ao conjunto.",
+    "tip": "Lixa as arestas da placa: é aí que se apanham farpas ao pegar nas coisas."
+   },
+   {
+    "title": "Fixa à parede",
+    "text": "Leva a estante para o sítio, calça os pés até ficar nivelada e fixa os dois esquadros de cima com a bucha certa para a tua parede: não é a mesma para tijolo furado, betão ou gesso cartonado."
+   }
+  ]
+ },
+ "fr": {
+  "tools": [
+   "Scie circulaire ou à onglet",
+   "Perceuse à percussion avec mèche à béton",
+   "Visseuse",
+   "Niveau",
+   "Équerre et mètre",
+   "Ponceuse"
+  ],
+  "safety": [
+   "Fixe-la toujours au mur : une étagère haute et chargée peut basculer, surtout si un enfant grimpe.",
+   "Mets le plus lourd sur la tablette du bas.",
+   "Avant de percer le mur, vérifie qu’aucun câble ni tuyau ne passe derrière."
+  ],
+  "steps": [
+   {
+    "title": "Coupe les tasseaux et les panneaux",
+    "text": "Coupe les montants, les traverses latérales, les longerons et les tablettes selon les plans. Beaucoup de magasins découpent le panneau ; apporte la liste des mesures."
+   },
+   {
+    "title": "Monte les deux côtés",
+    "text": "Pose deux montants au sol et fixe les traverses avec deux vis par assemblage. Monte le second côté sur le premier pour qu’ils soient identiques.",
+    "tip": "Trace les hauteurs sur les quatre montants en même temps, côte à côte."
+   },
+   {
+    "title": "Relie les côtés avec les longerons",
+    "text": "Mets les deux côtés debout avec de l’aide. Visse d’abord les longerons du bas et du haut, mesure les diagonales et, une fois d’équerre, pose les autres."
+   },
+   {
+    "title": "Pose les tablettes",
+    "text": "Pose chaque tablette sur ses longerons et visse-la tous les 30 cm. C’est le panneau vissé qui rigidifie l’ensemble.",
+    "tip": "Ponce les chants du panneau : c’est là qu’on attrape des échardes."
+   },
+   {
+    "title": "Fixe au mur",
+    "text": "Mets l’étagère en place, cale les pieds jusqu’au niveau et fixe les deux équerres du haut avec la cheville adaptée à ton mur : ce n’est pas la même pour la brique creuse, le béton ou la plaque de plâtre."
+   }
+  ]
+ }
+}

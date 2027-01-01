@@ -1,0 +1,58 @@
+{
+ "es": {
+  "tools": ["Paleta y llana", "Regla de aluminio de 2 m", "Fratás de madera o plástico", "Nivel", "Cepillo y pulverizador de agua"],
+  "materials": ["Mortero mixto 1:1:6", "Mortero 1:3 bastante líquido para la primera capa", "Malla de fibra para las uniones entre materiales distintos"],
+  "safety": ["Gafas y guantes: el mortero con cal irrita mucho", "Andamio firme, nunca una escalera apoyada", "No trabajes a pleno sol ni con viento fuerte"],
+  "steps": [
+   { "title": "Limpia y moja", "text": "Quita polvo, pintura suelta y restos. Moja la pared y espera a que no brille: debe estar húmeda, sin agua que escurra." },
+   { "title": "Salpica la primera capa", "text": "Lanza con la paleta mortero 1:3 líquido hasta cubrir la pared de grumos. Queda áspera a propósito, para que agarre la capa siguiente. Espera un día." },
+   { "title": "Haz las maestras", "text": "Forma tiras verticales de mortero cada metro, del grueso final, y ponlas a plomo con el nivel. Son las guías de la regla." },
+   { "title": "Rellena y pasa la regla", "text": "Llena entre dos maestras lanzando el mortero con fuerza. Apoya la regla en ellas y súbela en zigzag. Rellena los huecos y repite.", "tip": "Más de 1 cm de grueso se hace en dos capas: una sola se descuelga." },
+   { "title": "Pasa el fratás", "text": "Cuando al apretar con el dedo apenas se marque, alisa con el fratás haciendo círculos. Salpica un poco de agua si se queda seco." },
+   { "title": "Cúralo", "text": "Pulveriza agua dos o tres días y protégelo del sol. Espera unas 4 semanas antes de pintar." }
+  ],
+  "mistakes": ["Enfoscar sobre yeso o pintura: se cae", "Fratasar demasiado pronto: salen grietas finas", "Olvidar la malla entre ladrillo y hormigón"]
+ },
+ "en": {
+  "tools": ["Trowel and plastering trowel", "2 m aluminium straightedge", "Wooden or plastic float", "Spirit level", "Brush and water sprayer"],
+  "materials": ["1:1:6 cement and lime mortar", "Fairly runny 1:3 mortar for the first coat", "Fibre mesh for joins between different materials"],
+  "safety": ["Goggles and gloves: lime mortar is very irritating", "A steady scaffold, never a leaning ladder", "Do not work in full sun or strong wind"],
+  "steps": [
+   { "title": "Clean and wet", "text": "Remove dust, loose paint and debris. Wet the wall and wait until it stops shining: it should be damp, with no water running." },
+   { "title": "Throw on the first coat", "text": "Flick runny 1:3 mortar with the trowel until the wall is covered in lumps. It is rough on purpose, so the next coat grips. Wait a day." },
+   { "title": "Make the guide strips", "text": "Form vertical strips of mortar every metre, as thick as the finished coat, and plumb them with the level. They guide the straightedge." },
+   { "title": "Fill and screed", "text": "Fill between two strips by throwing the mortar hard. Rest the straightedge on them and move it up in a zigzag. Fill the hollows and repeat.", "tip": "Anything over 1 cm thick needs two coats: a single one sags." },
+   { "title": "Use the float", "text": "When your finger hardly leaves a mark, smooth with the float in circles. Flick on a little water if it gets dry." },
+   { "title": "Cure it", "text": "Mist it with water for two or three days and keep the sun off. Wait about 4 weeks before painting." }
+  ],
+  "mistakes": ["Rendering over plaster or paint: it falls off", "Floating too early: fine cracks appear", "Forgetting the mesh between brick and concrete"]
+ },
+ "pt": {
+  "tools": ["Colher e talocha", "Régua de alumínio de 2 m", "Talocha de madeira ou plástico para esponjar", "Nível", "Escova e pulverizador de água"],
+  "materials": ["Argamassa de cimento e cal 1:1:6", "Argamassa 1:3 bastante líquida para a primeira camada", "Rede de fibra para as uniões entre materiais diferentes"],
+  "safety": ["Óculos e luvas: a argamassa com cal irrita muito", "Andaime firme, nunca uma escada encostada", "Não trabalhe ao sol forte nem com muito vento"],
+  "steps": [
+   { "title": "Limpe e molhe", "text": "Tire pó, tinta solta e restos. Molhe a parede e espere que deixe de brilhar: deve estar húmida, sem água a escorrer." },
+   { "title": "Chapisque a primeira camada", "text": "Atire com a colher argamassa 1:3 líquida até cobrir a parede de grumos. Fica áspera de propósito, para agarrar a camada seguinte. Espere um dia." },
+   { "title": "Faça as mestras", "text": "Forme faixas verticais de argamassa a cada metro, com a espessura final, e ponha-as a prumo com o nível. São as guias da régua." },
+   { "title": "Encha e passe a régua", "text": "Encha entre duas mestras atirando a argamassa com força. Apoie a régua nelas e suba em ziguezague. Encha as covas e repita.", "tip": "Mais de 1 cm faz-se em duas camadas: uma só descai." },
+   { "title": "Passe a talocha", "text": "Quando o dedo quase não deixar marca, alise com a talocha em círculos. Salpique um pouco de água se ficar seco." },
+   { "title": "Cure-o", "text": "Pulverize água dois ou três dias e proteja do sol. Espere cerca de 4 semanas antes de pintar." }
+  ],
+  "mistakes": ["Rebocar sobre gesso ou tinta: cai", "Talochar cedo demais: aparecem fissuras finas", "Esquecer a rede entre tijolo e betão"]
+ },
+ "fr": {
+  "tools": ["Truelle et lisseuse", "Règle en aluminium de 2 m", "Taloche en bois ou en plastique", "Niveau", "Brosse et pulvérisateur d’eau"],
+  "materials": ["Mortier bâtard 1:1:6", "Mortier 1:3 assez liquide pour la première couche", "Treillis en fibre pour les jonctions entre matériaux"],
+  "safety": ["Lunettes et gants : le mortier à la chaux irrite beaucoup", "Échafaudage stable, jamais une échelle appuyée", "Ne travaillez ni en plein soleil ni par grand vent"],
+  "steps": [
+   { "title": "Nettoyez et mouillez", "text": "Enlevez poussière, peinture écaillée et débris. Mouillez le mur et attendez qu’il ne brille plus : il doit être humide, sans eau qui coule." },
+   { "title": "Projetez la première couche", "text": "Lancez à la truelle du mortier 1:3 liquide jusqu’à couvrir le mur de grains. La surface reste rugueuse exprès, pour accrocher la couche suivante. Attendez un jour." },
+   { "title": "Faites les guides", "text": "Formez des bandes verticales de mortier tous les mètres, à l’épaisseur finale, et mettez-les d’aplomb au niveau. Elles guident la règle." },
+   { "title": "Remplissez et tirez à la règle", "text": "Remplissez entre deux guides en lançant le mortier avec force. Appuyez la règle dessus et remontez-la en zigzag. Comblez les creux et recommencez.", "tip": "Au-delà de 1 cm, faites deux couches : une seule s’affaisse." },
+   { "title": "Passez la taloche", "text": "Quand le doigt marque à peine, lissez à la taloche en faisant des cercles. Projetez un peu d’eau si c’est sec." },
+   { "title": "Faites la cure", "text": "Pulvérisez de l’eau pendant deux ou trois jours et protégez du soleil. Attendez environ 4 semaines avant de peindre." }
+  ],
+  "mistakes": ["Enduire sur du plâtre ou de la peinture : cela tombe", "Talocher trop tôt : de fines fissures apparaissent", "Oublier le treillis entre brique et béton"]
+ }
+}

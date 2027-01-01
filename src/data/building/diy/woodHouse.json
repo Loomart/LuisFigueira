@@ -1,0 +1,226 @@
+{
+ "es": {
+  "tools": [
+   "Sierra circular o ingletadora",
+   "Taladro atornillador (mejor dos)",
+   "Nivel largo",
+   "Escuadra y metro",
+   "Martillo y cúter",
+   "Lijadora",
+   "Escalera estable",
+   "Sargentos"
+  ],
+  "safety": [
+   "Los niños no deben estar cerca mientras cortas o montas el tejado.",
+   "No dejes huecos de entre 9 y 23 cm: un niño puede meter el cuerpo y quedarse atrapado por la cabeza.",
+   "Redondea los cantos, hunde las cabezas de los tornillos y revisa que no asomen puntas.",
+   "Elige suelo blando alrededor, como césped o corteza, y ancla la casita al terreno si sopla viento."
+  ],
+  "steps": [
+   {
+    "title": "Prepara el terreno y los apoyos",
+    "text": "Quita la hierba, extiende el geotextil y hunde cada bloque en un poco de grava. Todos los bloques tienen que quedar al mismo nivel: compruébalo con una tabla recta y el nivel encima.",
+    "tip": "Dedica a esto el tiempo que haga falta: si la base está torcida, nada encajará después."
+   },
+   {
+    "title": "Corta la estructura",
+    "text": "Corta los listones según el plano y marca cada pieza con su nombre. Los cabios del tejado llevan el corte de arriba inclinado para apoyar en la cumbrera: haz uno, pruébalo y úsalo de plantilla."
+   },
+   {
+    "title": "Monta el bastidor del suelo",
+    "text": "Une el marco y las viguetas con dos tornillos por unión y apóyalo sobre los bloques. Mide las dos diagonales: tienen que ser iguales.",
+    "tip": "Pon un trozo de tela asfáltica entre la madera y cada bloque para que no suba la humedad."
+   },
+   {
+    "title": "Pon la tarima",
+    "text": "Atornilla las tablas a las viguetas, empezando por un borde recto. Lija la superficie: los niños jugarán descalzos."
+   },
+   {
+    "title": "Levanta las paredes",
+    "text": "Monta cada pared tumbada en el suelo: canto de abajo, montantes y canto de arriba. Levántalas entre dos, aplómalas, únelas en las esquinas y atorníllalas al bastidor del suelo.",
+    "tip": "Sujeta cada pared con un listón en diagonal hasta que estén las cuatro."
+   },
+   {
+    "title": "Reviste por fuera",
+    "text": "Atornilla las tablas en horizontal empezando por abajo, con la lengüeta hacia arriba para que el agua no entre. Recorta la puerta y la ventana al terminar y remata los bordes. La ventana va sin cristal."
+   },
+   {
+    "title": "Haz el tejado",
+    "text": "Coloca la cumbrera a lo largo, atornilla los cabios por parejas con escuadras metálicas y cúbrelos con tablas, desde el alero hacia arriba.",
+    "tip": "Trabaja desde la escalera, no subido al tejado: no está pensado para aguantar a un adulto."
+   },
+   {
+    "title": "Impermeabiliza y pinta",
+    "text": "Clava la teja asfáltica empezando por el alero y solapando cada fila. Da dos manos de pintura al agua de exterior apta para juguetes (norma EN 71-3) y deja secar varios días. Revisa tornillos y astillas cada primavera."
+   }
+  ]
+ },
+ "en": {
+  "tools": [
+   "Circular or mitre saw",
+   "Cordless drill driver (two is better)",
+   "Long spirit level",
+   "Square and tape measure",
+   "Hammer and utility knife",
+   "Sander",
+   "Stable ladder",
+   "Clamps"
+  ],
+  "safety": [
+   "Keep children away while you cut or work on the roof.",
+   "Leave no gaps between 9 and 23 cm: a child can get their body through and trap their head.",
+   "Round the edges, sink the screw heads and check that no tips stick out.",
+   "Choose soft ground around it, such as grass or bark, and anchor the house to the ground if the site is windy."
+  ],
+  "steps": [
+   {
+    "title": "Prepare the ground and supports",
+    "text": "Clear the grass, lay the geotextile and bed each block in a little gravel. All the blocks must be at the same height: check with a straight board and the level on top.",
+    "tip": "Take all the time you need here: if the base is off, nothing will fit later."
+   },
+   {
+    "title": "Cut the structure",
+    "text": "Cut the battens following the plan and label every piece. The top end of each rafter is cut at an angle to meet the ridge: make one, test it and use it as a template."
+   },
+   {
+    "title": "Build the floor frame",
+    "text": "Join the frame and joists with two screws per joint and rest it on the blocks. Measure both diagonals: they must match.",
+    "tip": "Put a piece of roofing felt between the wood and each block to keep damp out."
+   },
+   {
+    "title": "Lay the floor",
+    "text": "Screw the boards to the joists, starting from a straight edge. Sand the surface: children will play barefoot."
+   },
+   {
+    "title": "Put up the walls",
+    "text": "Build each wall flat on the ground: bottom plate, studs and top plate. Lift them with a helper, get them plumb, join them at the corners and screw them to the floor frame.",
+    "tip": "Hold each wall with a diagonal batten until all four are up."
+   },
+   {
+    "title": "Clad the outside",
+    "text": "Screw the boards on horizontally from the bottom up, tongue upwards so water cannot get in. Trim the door and window openings when you finish and cover the edges. The window has no glass."
+   },
+   {
+    "title": "Build the roof",
+    "text": "Set the ridge board lengthways, fix the rafters in pairs with metal brackets and cover them with boards from the eaves up.",
+    "tip": "Work from the ladder, not on the roof: it is not meant to hold an adult."
+   },
+   {
+    "title": "Waterproof and paint",
+    "text": "Nail on the shingles starting at the eaves and overlapping each row. Apply two coats of exterior water-based paint that is safe for toys (EN 71-3) and let it dry for several days. Check screws and splinters every spring."
+   }
+  ]
+ },
+ "pt": {
+  "tools": [
+   "Serra circular ou de esquadria",
+   "Aparafusadora (de preferência duas)",
+   "Nível comprido",
+   "Esquadro e fita métrica",
+   "Martelo e x-ato",
+   "Lixadora",
+   "Escadote estável",
+   "Grampos"
+  ],
+  "safety": [
+   "As crianças não devem estar por perto enquanto cortas ou montas o telhado.",
+   "Não deixes aberturas entre 9 e 23 cm: uma criança pode passar o corpo e ficar com a cabeça presa.",
+   "Arredonda as arestas, enterra as cabeças dos parafusos e confirma que não há pontas de fora.",
+   "Escolhe chão macio à volta, como relva ou casca de pinheiro, e fixa a casinha ao terreno se houver vento."
+  ],
+  "steps": [
+   {
+    "title": "Prepara o terreno e os apoios",
+    "text": "Tira a erva, estende o geotêxtil e assenta cada bloco num pouco de gravilha. Todos os blocos têm de ficar ao mesmo nível: confirma com uma tábua direita e o nível por cima.",
+    "tip": "Dedica a isto o tempo que for preciso: se a base ficar torta, nada vai encaixar depois."
+   },
+   {
+    "title": "Corta a estrutura",
+    "text": "Corta os barrotes segundo o plano e marca cada peça com o nome. Os caibros do telhado têm o corte de cima inclinado para encostar à cumeeira: faz um, experimenta-o e usa-o como molde."
+   },
+   {
+    "title": "Monta a estrutura do chão",
+    "text": "Une o caixilho e as vigotas com dois parafusos por união e apoia-o nos blocos. Mede as duas diagonais: têm de ser iguais.",
+    "tip": "Põe um pedaço de tela asfáltica entre a madeira e cada bloco para a humidade não subir."
+   },
+   {
+    "title": "Coloca o soalho",
+    "text": "Aparafusa as tábuas às vigotas, começando por uma borda direita. Lixa a superfície: as crianças vão brincar descalças."
+   },
+   {
+    "title": "Levanta as paredes",
+    "text": "Monta cada parede deitada no chão: travessa de baixo, prumos e travessa de cima. Levanta-as a dois, põe-nas a prumo, une-as nos cantos e aparafusa-as à estrutura do chão.",
+    "tip": "Segura cada parede com um barrote na diagonal até estarem as quatro."
+   },
+   {
+    "title": "Reveste por fora",
+    "text": "Aparafusa as tábuas na horizontal a começar por baixo, com a lingueta para cima para a água não entrar. Recorta a porta e a janela no fim e remata as bordas. A janela não leva vidro."
+   },
+   {
+    "title": "Faz o telhado",
+    "text": "Coloca a cumeeira ao comprido, aparafusa os caibros aos pares com esquadros metálicos e cobre-os com tábuas, do beiral para cima.",
+    "tip": "Trabalha a partir do escadote, não em cima do telhado: não foi pensado para aguentar um adulto."
+   },
+   {
+    "title": "Impermeabiliza e pinta",
+    "text": "Prega a telha asfáltica a começar pelo beiral e sobrepondo cada fila. Dá duas demãos de tinta de exterior à base de água própria para brinquedos (norma EN 71-3) e deixa secar vários dias. Verifica parafusos e farpas todas as primaveras."
+   }
+  ]
+ },
+ "fr": {
+  "tools": [
+   "Scie circulaire ou à onglet",
+   "Visseuse (deux, c’est mieux)",
+   "Grand niveau",
+   "Équerre et mètre",
+   "Marteau et cutter",
+   "Ponceuse",
+   "Échelle stable",
+   "Serre-joints"
+  ],
+  "safety": [
+   "Éloigne les enfants pendant la coupe et le montage du toit.",
+   "Ne laisse aucun espace entre 9 et 23 cm : un enfant peut y passer le corps et se coincer la tête.",
+   "Arrondis les arêtes, noie les têtes de vis et vérifie qu’aucune pointe ne dépasse.",
+   "Choisis un sol souple autour, comme du gazon ou des écorces, et ancre la cabane au sol si l’endroit est venteux."
+  ],
+  "steps": [
+   {
+    "title": "Prépare le terrain et les appuis",
+    "text": "Enlève l’herbe, étale le géotextile et cale chaque bloc dans un peu de gravier. Tous les blocs doivent être à la même hauteur : vérifie avec une planche droite et le niveau posé dessus.",
+    "tip": "Prends le temps qu’il faut : si la base est de travers, rien ne s’ajustera ensuite."
+   },
+   {
+    "title": "Coupe la structure",
+    "text": "Coupe les tasseaux selon le plan et note le nom sur chaque pièce. Le haut des chevrons est coupé en biais pour s’appuyer sur la faîtière : fais-en un, essaie-le et sers-t’en de gabarit."
+   },
+   {
+    "title": "Monte le châssis du plancher",
+    "text": "Assemble le cadre et les solives avec deux vis par assemblage et pose-le sur les blocs. Mesure les deux diagonales : elles doivent être égales.",
+    "tip": "Mets un morceau de feutre bitumé entre le bois et chaque bloc pour éviter les remontées d’humidité."
+   },
+   {
+    "title": "Pose le plancher",
+    "text": "Visse les planches sur les solives en partant d’un bord droit. Ponce la surface : les enfants joueront pieds nus."
+   },
+   {
+    "title": "Monte les murs",
+    "text": "Assemble chaque mur à plat au sol : lisse basse, montants et lisse haute. Relève-les à deux, mets-les d’aplomb, relie-les aux angles et visse-les au châssis du plancher.",
+    "tip": "Maintiens chaque mur avec un tasseau en diagonale jusqu’à ce que les quatre soient debout."
+   },
+   {
+    "title": "Pose le bardage",
+    "text": "Visse les planches à l’horizontale en partant du bas, languette vers le haut pour que l’eau n’entre pas. Recoupe la porte et la fenêtre à la fin et habille les bords. La fenêtre n’a pas de vitre."
+   },
+   {
+    "title": "Fais le toit",
+    "text": "Place la faîtière dans la longueur, fixe les chevrons par paires avec des équerres métalliques et couvre-les de planches, de l’égout vers le haut.",
+    "tip": "Travaille depuis l’échelle, pas sur le toit : il n’est pas prévu pour porter un adulte."
+   },
+   {
+    "title": "Étanchéité et peinture",
+    "text": "Cloue les bardeaux en partant de l’égout et en faisant chevaucher chaque rang. Passe deux couches de peinture d’extérieur à l’eau adaptée aux jouets (norme EN 71-3) et laisse sécher plusieurs jours. Vérifie les vis et les échardes chaque printemps."
+   }
+  ]
+ }
+}

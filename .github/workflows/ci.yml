@@ -81,8 +81,14 @@ jobs:
       - name: Agriculture planner (climate, water, profit, texts)
         run: npm run verify:agriculture
 
+      - name: DIY projects (drawings, cuts, materials, texts)
+        run: npm run verify:diy
+
       - name: Fuel stations (prices, charging points, charging time, texts)
         run: npm run verify:fuel
+
+      - name: Building work (mixes, materials, welding, tutorials, texts)
+        run: npm run verify:building
 
       - name: Formula 1 (F1DB reader, feeds, calculations, texts)
         run: npm run verify:f1

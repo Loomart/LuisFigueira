@@ -265,6 +265,8 @@
         "API de géolocalisation du navigateur",
         "API des prix des carburants du ministère espagnol (MITECO)",
         "DATEX II (bornes de recharge de la DGT en XML)",
+        "API des prix de la DGEG du Portugal",
+        "Bornes de recharge de MOBI.E (DATEX II)",
         "F1DB (base de données ouverte de Formule 1 en YAML)",
         "API de Wikimedia (photos et textes libres)",
         "RSS et Atom (titres et vidéos)",
@@ -464,7 +466,9 @@
       "pause": "Pause",
       "stop": "Arrêter",
       "record": "Enregistrer",
-      "undo": "Annuler"
+      "undo": "Annuler",
+      "full": "Plein écran",
+      "exitFull": "Quitter le plein écran"
     },
     "pads": {
       "title": "Pavé de sons",
@@ -474,7 +478,8 @@
       "sound": "Son de la touche",
       "upload": "Ajouter des sons",
       "add": "Mettre sur la ligne de temps",
-      "uploadHint": "MP3, WAV, OGG ou M4A jusqu'à 20 Mo (seule la première minute est utilisée). Plusieurs fichiers remplissent cette touche et les suivantes. Tu peux aussi les déposer sur une touche. Ils ne quittent pas ton appareil."
+      "uploadHint": "MP3, WAV, OGG ou M4A jusqu'à 20 Mo (seule la première minute est utilisée). Plusieurs fichiers remplissent cette touche et les suivantes. Tu peux aussi les déposer sur une touche. Ils ne quittent pas ton appareil.",
+      "settings": "Réglages"
     },
     "groups": {
       "own": "Mes sons",
@@ -504,24 +509,25 @@
       "b0": "Libre"
     },
     "timeline": {
-      "title": "Ligne de temps",
       "duration": "Durée",
       "tempo": "Tempo",
-      "zoom": "Zoom",
       "repeat": "Répéter le morceau",
       "metronome": "Métronome",
-      "hint": "Touche une piste pour placer « {{name}} ». Fais glisser un son pour le déplacer et étire son bord droit pour qu'il se répète. Avec « Enregistrer », ce que tu joues sur le pavé s'écrit ici.",
+      "hint": "Appuie sur une piste pour placer le son choisi. Pour déplacer un son, fais-le glisser ; avec le doigt, maintiens-le d'abord appuyé. Étire son bord droit pour qu'il se répète. Avec « Enregistrer », ce que tu joues sur le pavé s'écrit sur la ligne.",
       "example": "Charger un rythme d'exemple",
       "hidden_one": "{{count}} son se trouve après la fin. Allonge la durée pour le voir.",
       "hidden_other": "{{count}} sons se trouvent après la fin. Allonge la durée pour les voir.",
       "position": "Position en secondes",
       "track": "Piste {{n}}",
       "mute": "Couper la piste",
-      "solo": "Écouter seulement cette piste"
+      "solo": "Écouter seulement cette piste",
+      "settings": "Morceau",
+      "zoomIn": "Agrandir",
+      "zoomOut": "Réduire",
+      "empty": "Appuie sur une touche pour choisir un son, puis sur une piste pour le placer."
     },
     "clip": {
       "label": "{{name}}, piste {{track}}, seconde {{time}}",
-      "none": "Choisis un son sur la ligne de temps pour le modifier.",
       "loop": "Répéter",
       "duplicate": "Dupliquer",
       "delete": "Retirer"
@@ -539,7 +545,8 @@
       "failed": "Impossible de sauvegarder dans ce navigateur. Utilise « Sauvegarder le projet » pour ne pas le perdre.",
       "older": "Tu as un projet sauvegardé d'un autre jour.",
       "olderOpen": "Ouvrir le projet sauvegardé",
-      "olderDrop": "Garder celui-ci"
+      "olderDrop": "Garder celui-ci",
+      "button": "Sauver"
     },
     "notice": {
       "close": "Fermer",
@@ -580,12 +587,13 @@
   },
   "agriculture": {
     "title": "Agriculture",
-    "intro": "Choisissez une culture et la taille de votre parcelle. Vous verrez quand semer, arroser et tailler, le travail demandé, ce que vous pouvez gagner ou perdre et comment la protéger de la chaleur et du gel.",
+    "intro": "Choisissez une culture et la taille de votre potager. Vous verrez quand semer, arroser et tailler, le travail demandé, la récolte possible pour la famille et comment la protéger de la chaleur et du gel.",
     "plotTitle": "Votre parcelle",
     "groups": {
       "veg": "Légumes",
       "field": "Grandes cultures",
-      "tree": "Fruitiers, olivier et vigne"
+      "tree": "Fruitiers, olivier et vigne",
+      "berry": "Fraises et fruits rouges"
     },
     "zones": {
       "mediterranean": "Littoral méditerranéen",
@@ -621,26 +629,16 @@
         "loam": "Limoneux",
         "clay": "Argileux"
       },
-      "channel": "Mode de vente",
-      "channels": {
-        "wholesale": "À un grossiste ou une coopérative",
-        "direct": "Directement au consommateur"
-      },
       "frostGuard": "La protéger du gel",
-      "frostGuardHelp": "Voile ou aspersion antigel. Gagne environ 2,5 °C, coût ajouté.",
+      "frostGuardHelp": "Voile ou aspersion antigel. Gagne environ 2,5 °C et retire des points pour le matériel.",
       "heatGuard": "La protéger de la chaleur",
-      "heatGuardHelp": "Filet d'ombrage ou kaolin. Retire environ 3 °C, coût ajouté.",
-      "ownLabour": "Je fais le travail moi-même",
-      "ownLabourHelp": "Ne compte pas de salaires et indique votre gain horaire.",
-      "adjust": "Ajuster prix, rendement et coûts",
-      "adjustHelp": "Si vous connaissez vos chiffres, saisissez-les : le résultat sera plus fiable qu'avec des moyennes.",
-      "price": "Prix de vente",
+      "heatGuardHelp": "Filet d'ombrage ou kaolin. Retire environ 3 °C, et des points pour le matériel.",
+      "ownLabour": "Le travail se fait en famille",
+      "ownLabourHelp": "Vos heures ne retirent pas de points.",
+      "adjust": "Ajuster la récolte attendue",
+      "adjustHelp": "Si vous savez ce que donne votre terre, saisissez-le : ce sera plus fiable que la moyenne.",
       "yield": "Rendement attendu",
-      "wage": "Coût de l'heure de travail",
-      "waterPrice": "Prix de l'eau",
-      "rent": "Fermage annuel",
-      "zoneLocal": "Dates de semis selon la zone la plus proche : {{zone}}.",
-      "priceMarket": "Prix réel du marché espagnol. Saisissez le vôtre si vous le connaissez."
+      "zoneLocal": "Dates de semis selon la zone la plus proche : {{zone}}."
     },
     "fit": {
       "good": "Adapté",
@@ -664,8 +662,8 @@
       "seed": "de semence",
       "harvest": "Récolte par an",
       "between": "8 années sur 10, entre {{a}} et {{b}}",
-      "margin": "Bénéfice d'une année normale",
-      "lossProb": "Probabilité de perdre de l'argent : {{p}}",
+      "margin": "Bilan d'une année normale",
+      "lossProb": "Risque que l'effort ne paie pas : {{p}}",
       "hours": "Travail par an",
       "workdays_one": "{{count}} journée de 8 h",
       "workdays_other": "{{count}} journées de 8 h",
@@ -709,47 +707,43 @@
       "none": "Cette culture ne se taille pas. Consacrez ce temps au désherbage, surtout les premières semaines."
     },
     "money": {
-      "title": "Rentabilité probable",
-      "text": "Nous avons simulé 2 000 campagnes avec des récoltes, prix, gelées et canicules différents. Vous gagnez de l'argent dans {{p}} d'entre elles.",
-      "textTree": "Nous avons simulé 2 000 années d'une plantation adulte avec des récoltes, prix, gelées et canicules différents. Vous gagnez de l'argent dans {{p}} d'entre elles, hors investissement initial.",
-      "chart": "Répartition du bénéfice des campagnes simulées",
+      "title": "L'effort en vaut-il la peine ?",
+      "text": "Les points comparent ce que donne la récolte à ce que vous y mettez : plants, engrais, eau et matériel. Au-dessus de zéro, ça vaut la peine. C'est le cas dans {{p}} des 2 000 campagnes simulées.",
+      "textTree": "Les points comparent ce que donne la récolte à ce que vous y mettez : engrais, eau et matériel. Au-dessus de zéro, ça vaut la peine. Avec des plantes adultes, c'est le cas dans {{p}} des 2 000 années simulées, hors effort de plantation.",
+      "chart": "Répartition du bilan des campagnes simulées",
       "median": "Année normale",
-      "loss": "Vous perdez de l'argent",
-      "gain": "Vous gagnez de l'argent",
+      "loss": "Ne vaut pas la peine",
+      "gain": "Vaut la peine",
       "bad": "Mauvaise année",
       "badNote": "1 sur 10 est pire",
       "normal": "Année normale",
       "normalNote": "La moitié fait mieux, l'autre moins bien",
       "great": "Bonne année",
       "greatNote": "1 sur 10 est meilleure",
-      "breakEven": "Prix d'équilibre",
-      "breakEvenNote": "Nous utilisons {{price}}/kg en moyenne",
-      "perHour": "Votre gain horaire",
-      "perHourNote": "Bénéfice divisé par vos heures",
-      "costs": "Où va l'argent chaque année",
+      "costs": "Ce que vous y mettez chaque année",
       "cost": {
-        "labour": "Main-d'œuvre",
+        "labour": "Travail d'autres personnes",
         "inputs": "Plants, engrais et traitements",
         "machine": "Machines",
         "water": "Eau",
         "protection": "Protection climatique",
         "rent": "Fermage",
-        "overhead": "Assurances et frais généraux"
+        "overhead": "Divers"
       },
       "total": "Total",
-      "orchard": "Quand récupérez-vous l'investissement ?",
-      "orchardText": "Planter et installer l'irrigation coûte environ {{invest}}. Une plantation dure environ {{life}} ans et s'amortit dans {{p}} des cas.",
+      "orchard": "Au bout de combien d'années la plantation vaut-elle la peine ?",
+      "orchardText": "Planter et installer l'arrosage représente environ {{invest}}. Une plantation dure environ {{life}} ans et finit par valoir la peine dans {{p}} des cas.",
       "payback_one": "Il faut en général {{count}} an.",
       "payback_other": "Il faut en général {{count}} ans.",
-      "noPayback": "En général, il n'est pas récupéré en {{life}} ans.",
+      "noPayback": "En général, ce n'est pas compensé en {{life}} ans.",
       "year": "Année",
-      "medianLine": "Cas normal, total cumulé",
+      "medianLine": "Cas normal, points cumulés",
       "band": "8 cas sur 10",
-      "note": "Hors aides de la PAC, impôts et inflation. C'est une indication, pas un conseil en investissement : demandez des devis avant de dépenser."
+      "note": "Les points sont une mesure propre à cette page pour comparer les cultures, à titre indicatif."
     },
     "time": {
       "title": "Temps de travail",
-      "text": "Environ {{total}} heures par an : {{care}} d'entretien et {{harvest}} de récolte et vente. Les petites parcelles demandent plus de temps au mètre, car presque tout se fait à la main.",
+      "text": "Environ {{total}} heures par an : {{care}} d'entretien et {{harvest}} de récolte. Les petits potagers demandent plus de temps au mètre, car presque tout se fait à la main.",
       "chart": "Heures de travail par mois"
     },
     "climate": {
@@ -779,6 +773,11 @@
             "Plantez en pente ou en hauteur, jamais en fond de vallée, et choisissez des variétés à floraison tardive.",
             "Retardez la taille et n'apportez pas d'azote en fin d'été.",
             "Protégez le tronc des jeunes arbres et voyez l'assurance récolte."
+          ],
+          "berry": [
+            "Gardez un voile ou un tunnel bas à portée et posez-le l'après-midi d'avant, pas la nuit.",
+            "Arrosez le sol la veille : une terre humide garde mieux la chaleur.",
+            "Retardez le retrait de la protection d'hiver si des fleurs sont ouvertes."
           ]
         },
         "during": {
@@ -795,6 +794,10 @@
             "Arrosez la veille et tondez l'herbe : un sol nu et humide restitue la chaleur la nuit.",
             "Avec l'aspersion antigel, démarrez avant 0 °C et n'arrêtez pas avant la fonte. S'arrêter plus tôt est pire que ne rien faire.",
             "Les tours à vent aident par temps calme, si l'air est plus doux en hauteur."
+          ],
+          "berry": [
+            "Gardez le voile bien fermé jusqu'au réchauffement, sans qu'il touche les fleurs.",
+            "En aspersion, commencez avant 0 °C et n'arrêtez qu'à la fonte de la glace."
           ]
         },
         "after": {
@@ -810,6 +813,10 @@
             "Ouvrez des fleurs le lendemain : si le cœur est noir, pas de fruit.",
             "N'éclaircissez pas avant de savoir combien de fruits restent.",
             "Taillez le bois gelé au printemps, une fois l'étendue visible, et prévenez l'assurance."
+          ],
+          "berry": [
+            "Regardez le cœur des fleurs : noir, il ne donnera pas de fruit.",
+            "Ôtez fleurs et fruits gelés pour éviter le botrytis."
           ]
         }
       },
@@ -832,6 +839,10 @@
             "Appliquez du kaolin avant la canicule, pas pendant : il réfléchit le soleil et évite les brûlures.",
             "N'effeuillez pas et ne taillez pas fort en été : les feuilles ombrent les fruits.",
             "Blanchissez les jeunes troncs et couvrez le sol de broyat."
+          ],
+          "berry": [
+            "Posez un ombrage de 30 % et paillez, ce qui garde les racines au frais.",
+            "Avancez la cueillette : les fruits mûrs s'abîment les premiers."
           ]
         },
         "during": {
@@ -849,6 +860,10 @@
             "Abordez-la avec un sol humide et fractionnez l'arrosage, la nuit.",
             "Avancez la récolte des fruits prêts.",
             "Pas de soufre ni d'huiles au-dessus de 30 °C : ils brûlent. Et travaillez tôt."
+          ],
+          "berry": [
+            "Arrosez peu et plusieurs fois par jour, sans détremper.",
+            "Cueillez seulement à l'aube et mettez aussitôt les fruits au froid. Ouvrez les tunnels sur les côtés."
           ]
         },
         "after": {
@@ -863,6 +878,10 @@
           "tree": [
             "Ne coupez pas tout de suite les branches brûlées : elles ombrent les autres.",
             "Retirez les fruits abîmés et surveillez l'acarien rouge."
+          ],
+          "berry": [
+            "Retirez les fruits brûlés ou mous, qui attirent mouches et champignons.",
+            "Vérifiez les acariens : ils explosent après une chaleur sèche."
           ]
         }
       }
@@ -907,15 +926,15 @@
       }
     },
     "compare": {
-      "title": "Ce qui rapporte le plus sur votre parcelle",
-      "text": "Les 20 cultures avec votre surface, climat et façon de travailler, chacune avec son meilleur type de plante. D'abord celles adaptées à votre climat. Pour les arbres et la vigne, le bénéfice est la moyenne annuelle, investissement déduit.",
+      "title": "Ce qui réussit le mieux dans votre potager",
+      "text": "Les 34 cultures avec votre surface et votre climat, chacune avec son meilleur type de plante. D'abord celles adaptées à votre climat. Pour les arbres, la vigne, les framboises et les mûres, la récolte est celle de plantes adultes et le bilan est la moyenne annuelle, plantation comprise.",
       "crop": "Culture",
       "fit": "Dans votre climat",
-      "margin": "Bénéfice par an",
-      "risk": "Risque de perte",
+      "margin": "Bilan par an",
       "hours": "Travail",
       "water": "Eau",
-      "first": "Première récolte"
+      "first": "Première récolte",
+      "harvest": "Récolte par an"
     },
     "sources": {
       "title": "D'où viennent les chiffres",
@@ -924,13 +943,13 @@
       "faoFrost": "FAO : protection contre le gel",
       "aemet": "AEMET : climat moyen de six stations, surtout de 1981 à 2010",
       "esyrce": "Ministère espagnol de l'Agriculture (ESYRCE) : rendements moyens",
-      "imida": "IMIDA, Murcie : investissement et densités des vergers",
-      "aemo": "AEMO 2026 : coûts de l'oliveraie",
-      "estimates": "Sauf les prix indiqués comme prix de marché, prix, heures, dépenses et seuils de chaleur sont des estimations. Le climat est celui des années passées et les étés sont déjà plus chauds : le risque réel peut être supérieur. Avant de décider, consultez un technicien ou une coopérative locale. Les jours de pépinière, les quantités de semence, le séchage, la rotation et les rendements de transformation sont aussi des estimations. Le climat de votre commune vient d'un modèle, pas d'un thermomètre : il peut geler davantage dans les creux.",
+      "imida": "IMIDA, Murcie : plantation et densités des vergers",
+      "aemo": "AEMO 2026 : travail et intrants de l'oliveraie",
+      "estimates": "Points, heures et seuils de chaleur sont des estimations. Le climat est celui des années passées et les étés sont déjà plus chauds : le risque réel peut être supérieur. Avant de décider, consultez un technicien ou une coopérative locale. Les jours de pépinière, les quantités de semence, le séchage, la rotation et les rendements de transformation sont aussi des estimations. Le climat de votre commune vient d'un modèle, pas d'un thermomètre : il peut geler davantage dans les creux.",
       "germination": "Université de Californie : température du sol pour la levée",
       "oilYield": "Junta de Andalucía : rendement en huile des olives, campagne 2025/26",
       "openMeteo": "Open-Meteo : prévisions et dix ans de climat local (CC BY 4.0)",
-      "euPrices": "Commission européenne : prix agricoles espagnols, actualisés chaque jour",
+      "euPrices": "Commission européenne : données agricoles espagnoles, actualisées chaque jour",
       "aemetWarnings": "AEMET : alertes officielles, actualisées toutes les heures",
       "sigpac": "SIGPAC, FEGA : parcelles agricoles (CC BY 4.0)"
     },
@@ -1225,6 +1244,173 @@
             "text": "Pincez les pousses les plus fortes. Ne taillez pas en pleine canicule."
           }
         }
+      },
+      "carrot": {
+        "name": "Carotte",
+        "types": {
+          "long": "Longue, de printemps",
+          "bunch": "Précoce, en botte",
+          "autumn": "Longue, d'automne"
+        },
+        "water": "Arrosez peu et souvent jusqu'à la levée, sans laisser de croûte. Ensuite, arrosage régulier : les à-coups font éclater la racine."
+      },
+      "greenBean": {
+        "name": "Haricot vert",
+        "types": {
+          "bush": "Nain",
+          "climbing": "À rames"
+        },
+        "water": "Ne manquez jamais d'eau dès la floraison : assoiffé, il perd ses fleurs et fait des fils. Sans excès, sinon les racines pourrissent."
+      },
+      "dryBean": {
+        "name": "Haricot sec",
+        "types": {
+          "pinto": "Pinto",
+          "white": "Blanc"
+        },
+        "water": "Irriguez de la floraison au remplissage du grain, puis arrêtez quand les gousses jaunissent."
+      },
+      "pumpkin": {
+        "name": "Courge",
+        "types": {
+          "butternut": "Butternut",
+          "giant": "Grosse, de garde",
+          "hokkaido": "Potimarron"
+        },
+        "water": "Racines profondes : arrosages copieux et espacés. Arrêtez deux semaines avant la récolte pour une bonne conservation.",
+        "pruning": {
+          "pinching": {
+            "title": "Pincer les tiges",
+            "text": "Coupez l'extrémité de chaque tige dès qu'elle porte un ou deux fruits noués. Ils grossissent plus et mûrissent plus tôt."
+          }
+        }
+      },
+      "strawberry": {
+        "name": "Fraise",
+        "types": {
+          "tunnel": "De jours courts, sous tunnel",
+          "open": "De jours courts, en plein air"
+        },
+        "water": "Racines très superficielles : arrosages courts et fréquents au goutte-à-goutte, sans mouiller fleurs ni fruits. Elle craint l'eau salée.",
+        "pruning": {
+          "runners": {
+            "title": "Ôter stolons et vieilles feuilles",
+            "text": "Coupez les stolons, ces longues tiges qui cherchent à s'enraciner, pour que la vigueur aille aux fruits. Ôtez aussi les feuilles sèches."
+          }
+        }
+      },
+      "raspberry": {
+        "name": "Framboise",
+        "types": {
+          "autumn": "Remontante, d'automne",
+          "summer": "D'été, une récolte"
+        },
+        "water": "Goutte-à-goutte fréquent, surtout à maturité. Il ne supporte ni l'eau stagnante ni le calcaire marqué.",
+        "pruning": {
+          "main": {
+            "title": "Couper les vieilles cannes",
+            "text": "Variétés d'été : rabattez au sol les cannes ayant fructifié, gardez les vertes. Variétés d'automne : rabattez tout au ras du sol en fin d'hiver."
+          },
+          "green": {
+            "title": "Éclaircir les pousses",
+            "text": "Gardez 10 à 12 cannes fortes par mètre ; ôtez les autres et celles qui sortent dans l'allée."
+          }
+        }
+      },
+      "blackberry": {
+        "name": "Mûre (ronce)",
+        "types": {
+          "thornless": "Sans épines",
+          "thorny": "Épineuse, plus rustique"
+        },
+        "water": "Elle résiste mieux à la sécheresse que le framboisier, mais sans eau en été les mûres restent petites et sèches.",
+        "pruning": {
+          "main": {
+            "title": "Ôter les cannes ayant fructifié",
+            "text": "Après la récolte, rabattez au sol les cannes ayant produit : elles ne redonneront pas. Attachez les nouvelles à leur place."
+          },
+          "green": {
+            "title": "Pincer les nouvelles pousses",
+            "text": "Coupez la pointe des nouvelles cannes à un mètre et demi pour qu'elles se ramifient : les fruits de l'an prochain y pousseront."
+          }
+        }
+      },
+      "cucumber": {
+        "name": "Concombre",
+        "types": {
+          "short": "Court, type espagnol",
+          "long": "Long, type hollandais",
+          "gherkin": "Cornichon"
+        },
+        "water": "Il lui faut de l'eau chaque jour en été : assoiffé, il devient amer et se courbe.",
+        "pruning": {
+          "sides": {
+            "title": "Ôter les pousses du bas",
+            "text": "Sur plants tuteurés, ôtez pousses et fruits des 50 premiers cm et pincez les latérales après le deuxième fruit."
+          }
+        }
+      },
+      "eggplant": {
+        "name": "Aubergine",
+        "types": {
+          "black": "Noire",
+          "striped": "Zébrée",
+          "pickling": "Petite, à confire au vinaigre"
+        },
+        "water": "Arrosage constant dès la floraison. En manque d'eau, la peau se ternit et la chair devient amère.",
+        "pruning": {
+          "arms": {
+            "title": "Garder deux ou trois bras",
+            "text": "Ôtez les pousses sous la première fleur et gardez deux ou trois tiges principales. Retirez les vieilles feuilles du bas."
+          }
+        }
+      },
+      "watermelon": {
+        "name": "Pastèque",
+        "types": {
+          "seedless": "Sans pépins",
+          "seeded": "Avec pépins"
+        },
+        "water": "Beaucoup d'eau pendant le grossissement, moins la dernière semaine, pour qu'elle soit sucrée et n'éclate pas."
+      },
+      "broccoli": {
+        "name": "Brocoli",
+        "types": {
+          "autumn": "D'automne et d'hiver",
+          "spring": "De printemps"
+        },
+        "water": "Arrosage régulier jusqu'à la coupe. Assoiffé jeune, il forme trop tôt une petite tête."
+      },
+      "pea": {
+        "name": "Petit pois",
+        "types": {
+          "shelling": "À écosser",
+          "snow": "Mangetout"
+        },
+        "water": "Peu d'eau jusqu'à la floraison, puis sans manquer. Il ne supporte pas l'eau stagnante."
+      },
+      "broadBean": {
+        "name": "Fève",
+        "types": {
+          "long": "À longue gousse",
+          "baby": "Petite, pour févettes",
+          "spring": "Semis de fin d'hiver, zones froides"
+        },
+        "water": "En hiver, la pluie suffit souvent. Arrosez au printemps, surtout à la floraison et à la formation des gousses.",
+        "pruning": {
+          "topping": {
+            "title": "Pincer",
+            "text": "Coupez la tête de la plante dès que plusieurs gousses sont formées en bas. Elles grossissent plus vite et le puceron noir, qui y vit, disparaît."
+          }
+        }
+      },
+      "spinach": {
+        "name": "Épinard",
+        "types": {
+          "autumn": "D'automne",
+          "spring": "De printemps"
+        },
+        "water": "Gardez la terre toujours humide par de courts arrosages. Soif et chaleur le font monter en graine."
       }
     },
     "process": {
@@ -1266,7 +1452,8 @@
       "madeNote": "Issu de la récolte d'une année normale",
       "pestsNote": "N'utilisez que des produits autorisés pour votre culture et respectez le délai avant récolte.",
       "register": "Registre officiel espagnol",
-      "note": "La rentabilité de cette page correspond à la vente de la récolte brute. Faire de l'huile, du vin ou de la farine a d'autres coûts, permis et prix."
+      "note": "Le bilan en points de cette page compte la récolte telle qu'elle sort du champ, sans en faire d'huile, de vin ou de farine.",
+      "runnersNote": "3 % de plus en cas de perte. Commandez-les quelques mois à l'avance."
     },
     "place": {
       "town": "Votre village ou ville",
@@ -1297,13 +1484,16 @@
       "parcelName": "votre parcelle",
       "privacy": "Le lieu est envoyé à Open-Meteo et, si vous cherchez une parcelle, sa position ou sa référence au SIGPAC. Si vous avez accepté les cookies de préférences, le climat de vos derniers lieux est conservé dans ce navigateur."
     },
-    "market": {
-      "used": "Le prix est celui payé à l'agriculteur en Espagne pendant vos mois de récolte, en moyenne sur trois ans : {{price}}/kg.",
-      "usedYear": "Le prix vient de la moyenne du marché espagnol sur douze mois : {{price}}/kg.",
-      "known": "Pour référence, le marché espagnol.",
-      "packed": "Le prix agriculteur est une estimation : seul le prix emballé départ station est publié, en général plus élevé.",
-      "last": "Dernière donnée : {{price}}/kg (semaine du {{date}}). Source : Commission européenne.",
-      "lastOil": "Calculé à partir de l'huile d'olive vierge : 19 % de rendement et 5 centimes par kilo de trituration. Dernier prix de l'huile : {{price}}/kg (semaine du {{date}}). Source : Commission européenne."
+    "points": "{{n}} pts",
+    "harvest": {
+      "title": "Ce que vous pouvez récolter",
+      "text": "Récolte de {{name}} sur 2 000 années simulées, avec gel, canicules et années plus ou moins bonnes.",
+      "textTree": "Récolte de {{name}} sur 2 000 années simulées avec des plantes adultes, avec gel, canicules et années plus ou moins bonnes.",
+      "week": "Par semaine de cueillette",
+      "weekNote": "Du {{a}} au {{b}}, en moyenne",
+      "plant": "Par plante",
+      "plantNote": "En année normale",
+      "tip": "Si c'est trop à manger frais, voyez dans les étapes comment conserver ou transformer, ou cultivez moins de surface."
     }
   },
   "f1": {
@@ -1679,7 +1869,7 @@
   },
   "fuel": {
     "title": "Stations-service",
-    "intro": "Choisissez votre véhicule et trouvez où faire le plein ou recharger à proximité, avec les prix officiels en Espagne et l’itinéraire.",
+    "intro": "Choisissez votre véhicule et trouvez où faire le plein ou recharger à proximité en Espagne et au Portugal, avec les prix officiels et l’itinéraire.",
     "vehicle": "Votre véhicule",
     "vehicles": {
       "petrol": "Essence",
@@ -1727,7 +1917,7 @@
       "searching": "Recherche…",
       "denied": "Impossible de lire votre position. Autorisez-la dans le navigateur ou saisissez une ville.",
       "error": "Impossible de chercher ce lieu. Réessayez dans un instant.",
-      "none": "Aucun lieu en Espagne ne porte ce nom.",
+      "none": "Aucun lieu en Espagne ou au Portugal ne porte ce nom.",
       "mine": "Recherche autour de votre position. Elle ne quitte pas votre navigateur.",
       "around": "Recherche autour de {{place}}."
     },
@@ -1750,15 +1940,15 @@
       "fuel": "Faire le plein",
       "electric": "Recharger la batterie",
       "start": "Utilisez votre position ou saisissez une ville pour voir la liste.",
-      "outside": "Les données ne couvrent que l’Espagne, et ce lieu est en dehors.",
-      "loading": "Récupération des prix auprès du ministère…",
+      "outside": "Les prix ne couvrent que l’Espagne et le Portugal continental, et ce lieu est en dehors.",
+      "loading": "Récupération des prix officiels…",
       "loadingEv": "Chargement des bornes de recharge…",
-      "error": "Le ministère ne répond pas. Son service n’accepte que les connexions depuis l’Espagne et tombe parfois en panne.",
+      "error": "Le service officiel des prix ne répond pas. Celui de l’Espagne n’accepte que les connexions depuis l’Espagne et tombe parfois en panne.",
       "errorEv": "Impossible de charger les bornes de recharge.",
-      "geoportal": "Ouvrir le Géoportail officiel",
+      "geoportal": "Géoportail d’Espagne",
       "reve": "Ouvrir la carte officielle REVE",
       "retry": "Réessayer",
-      "partial": "Une partie de la zone manque : un des téléchargements a échoué.",
+      "partial": "Une partie de la zone manque : un des services officiels ne répond pas. Celui de l’Espagne n’accepte que les connexions depuis l’Espagne.",
       "none": "Rien ne correspond à ces filtres à moins de {{km}} km. Essayez une distance plus grande.",
       "count_one": "{{count}} station.",
       "count_other": "{{count}} stations.",
@@ -1771,8 +1961,12 @@
       "best": "La moins chère",
       "howLong": "Combien de temps ?",
       "more": "Voir plus",
-      "updated": "Prix du ministère au {{date}} (heure d’Espagne). Vérifiez le prix à la pompe.",
-      "updatedEv": "Registre officiel copié le {{date}}. Il n’indique ni les prix ni si la borne est libre."
+      "updated": "Prix en Espagne au {{date}} (heure espagnole). Vérifiez le prix à la pompe.",
+      "updatedEv": "Registres officiels copiés le {{date}}. Ils n’indiquent ni le prix final ni si la borne est libre.",
+      "noPortugal": "La liste officielle du Portugal n’inclut pas « {{fuel}} » : près de la frontière, vous ne verrez que des stations espagnoles.",
+      "partialEv": "Une partie de la zone manque : un des téléchargements a échoué.",
+      "dgeg": "Prix du Portugal",
+      "priced": "prix du {{date}}"
     },
     "route": {
       "label": "Itinéraire vers {{name}}",
@@ -1818,11 +2012,694 @@
       "note": "C’est une estimation : elle compte 12 % de pertes à la maison et 5 % en charge rapide, qui ralentit au-delà de 80 %. Le froid allonge la recharge."
     },
     "sources": {
+      "dgeg": "Prix des carburants au Portugal (DGEG)",
+      "dgegText": "Prix déclarés par chaque station du Portugal continental, avec leur date, demandés en direct.",
+      "mobie": "Bornes de recharge du Portugal (MOBI.E, Point d’accès national)",
+      "mobieText": "Registre officiel, copié une fois par jour.",
       "title": "D’où viennent les données",
       "ministry": "Géoportail des stations du ministère (MITECO)",
       "ministryText": "Prix déclarés par chaque station, demandés en direct. Les stations réservées aux membres sont exclues.",
       "dgt": "Bornes du Point d’accès national (DGT)",
       "dgtText": "Registre officiel, copié une fois par jour."
+    }
+  },
+  "building": {
+    "title": "Construction",
+    "intro": "Calculez les mélanges et les matériaux de petits travaux et apprenez à les faire pas à pas : mortier, béton, murs, sols et soudure.",
+    "missing": "Remplissez les mesures avec des nombres supérieurs à 0 pour voir le résultat.",
+    "waste10": "Comprend 10 % de plus",
+    "calcs": {
+      "title": "Calculatrices",
+      "text": "Chacune commence par un exemple. Changez les nombres et le résultat se met à jour aussitôt.",
+      "mix": "Mortier et béton",
+      "wall": "Mur de briques ou de blocs",
+      "concrete": "Dalle, tranchée ou poteaux",
+      "render": "Enduit",
+      "tiles": "Carrelage et faïence",
+      "stairs": "Escalier",
+      "weld": "Soudure"
+    },
+    "materials": {
+      "cement": "Ciment",
+      "lime": "Chaux hydratée",
+      "sand": "Sable",
+      "gravel": "Gravier",
+      "water": "Eau"
+    },
+    "units": {
+      "kg": "kg",
+      "l": "litres",
+      "bucket": "seaux de 10 L",
+      "bag": "sacs de 25 kg"
+    },
+    "batch": {
+      "title": "Matériaux du mélange",
+      "material": "Matériau",
+      "weight": "Poids",
+      "buckets": "Seaux de {{n}} L",
+      "note": "Détail",
+      "left": "Il reste {{kg}}",
+      "exact": "Tout est utilisé",
+      "bags_one": "{{count}} sac de {{n}} kg",
+      "bags_other": "{{count}} sacs de {{n}} kg",
+      "water": "Ajoutez-la petit à petit"
+    },
+    "mix": {
+      "mode": "Ce que vous voulez calculer",
+      "have": "J’ai des matériaux : combien j’obtiens ?",
+      "need": "Il me faut une quantité",
+      "recipe": "Mélange",
+      "sand": "État du sable",
+      "sands": {
+        "dry": "Sec",
+        "damp": "Humide",
+        "wet": "Mouillé"
+      },
+      "sandHint": "Le sable humide prend plus de place et contient déjà de l’eau : le calcul en tient compte.",
+      "haveText": "Écrivez seulement ce que vous avez et laissez le reste vide. Si vous en remplissez plusieurs, le calcul indique lequel s’épuise en premier et ce qui reste des autres.",
+      "unitOf": "Unité : {{name}}",
+      "amount": "Quantité de mélange",
+      "amountUnit": "Unité du mélange",
+      "empty": "Écrivez une quantité pour voir le mélange.",
+      "out": {
+        "mortar": "Mortier obtenu",
+        "concrete": "Béton obtenu"
+      },
+      "outKg": "Pèse environ {{kg}} à l’état frais",
+      "bricks": "Briques que vous pouvez poser",
+      "bricksNote": "Perforées, 24 × 11,5 × 5 cm, sans compter les pertes",
+      "render": "Mur que vous pouvez enduire",
+      "renderNote": "Sur 1 cm d’épaisseur",
+      "slab": "Sol que vous pouvez bétonner",
+      "slabNote": "Sur 10 cm d’épaisseur",
+      "limit": "Le matériau qui s’épuise en premier décide : {{name}}. Le reste se calcule à partir de lui.",
+      "note": "C’est une estimation : le poids du sable et du gravier change selon la carrière. Versez d’abord 80 % de l’eau, puis ajustez en regardant le mélange."
+    },
+    "mixes": {
+      "m3": {
+        "name": "Mortier 1:3, fort",
+        "use": "Scellements, marches, joints apparents et endroits très humides."
+      },
+      "m4": {
+        "name": "Mortier 1:4, résistant",
+        "use": "Murs extérieurs, regards et couches exposées aux chocs."
+      },
+      "m6": {
+        "name": "Mortier 1:6, courant",
+        "use": "Cloisons, murets de jardin et pose de briques."
+      },
+      "lime": {
+        "name": "Mortier bâtard à la chaux 1:1:6",
+        "use": "Enduits : plus facile à travailler et moins de fissures."
+      },
+      "c3": {
+        "name": "Béton 1:2:3, résistant",
+        "use": "Dalles, fondations de murets et bases d’abri."
+      },
+      "c35": {
+        "name": "Béton 1:2,5:3,5, courant",
+        "use": "Poteaux de clôture et fondations légères."
+      },
+      "c6": {
+        "name": "Béton 1:3:6, de propreté",
+        "use": "Couche mince pour égaliser le fond d’une tranchée. Il ne porte aucune charge."
+      }
+    },
+    "wall": {
+      "length": "Longueur du mur",
+      "height": "Hauteur du mur",
+      "openings": "Portes et fenêtres",
+      "openingsHint": "Surface à déduire. Laissez vide s’il n’y en a pas.",
+      "brick": "Élément",
+      "bricks": {
+        "hollow": "Brique creuse, cloison de 7 cm",
+        "large": "Grande brique creuse 50 × 20 × 7 cm",
+        "perforated": "Brique perforée, mur de 11,5 cm",
+        "foot": "Brique perforée, mur de 24 cm",
+        "block10": "Bloc de béton de 10 cm",
+        "block15": "Bloc de béton de 15 cm",
+        "block20": "Bloc de béton de 20 cm",
+        "custom": "Autre taille"
+      },
+      "size": {
+        "l": "Longueur de l’élément",
+        "h": "Hauteur de l’élément",
+        "t": "Épaisseur du mur"
+      },
+      "joint": "Joint",
+      "waste": "Matériau en plus",
+      "wasteHint": "Pour la casse et les coupes.",
+      "mix": "Mortier",
+      "count": "Éléments",
+      "perM2": "{{n}} par m²",
+      "mortar": "Mortier",
+      "mortarM2": "{{n}} L par m²",
+      "area": "Surface",
+      "courses_one": "{{count}} rang",
+      "courses_other": "{{count}} rangs",
+      "tall": "Au-delà de 1 m de haut, le vent peut renverser un mur isolé. Il faut une fondation, des piliers ou une armature calculés : consultez un professionnel."
+    },
+    "concrete": {
+      "shape": "Ce que vous allez bétonner",
+      "shapes": {
+        "slab": "Dalle",
+        "trench": "Tranchée",
+        "posts": "Trous de poteaux"
+      },
+      "length": "Longueur",
+      "width": "Largeur",
+      "thick": "Épaisseur",
+      "thickHint": "10 cm pour marcher ; 15 cm pour une voiture.",
+      "depth": "Profondeur",
+      "count": "Nombre de trous",
+      "diameter": "Diamètre du trou",
+      "base": "Couche de gravier dessous",
+      "mix": "Béton",
+      "total": "Béton",
+      "net": "{{v}} plus 10 % de pertes",
+      "dry": "Ou sacs de béton prêt à gâcher",
+      "dryNote": "De 25 kg ; il suffit d’ajouter de l’eau",
+      "gravel": "Gravier pour la base",
+      "gravelNote": "Tassement déjà compté",
+      "truck": "C’est plus de 1 m³. À la main, cela prend de longues heures : demandez un prix à une centrale à béton proche.",
+      "note": "Pour les trous, la place du poteau n’est pas déduite. Le treillis s’achète à part."
+    },
+    "render": {
+      "area": "Surface",
+      "areaHint": "Longueur par hauteur, sans les ouvertures.",
+      "thick": "Épaisseur totale",
+      "thickHint": "En général 15 mm.",
+      "mix": "Mortier",
+      "coats": "Couches",
+      "coatsNote": "De 10 mm au maximum chacune"
+    },
+    "tiles": {
+      "area": "Surface",
+      "a": "Longueur du carreau",
+      "b": "Largeur du carreau",
+      "thick": "Épaisseur du carreau",
+      "joint": "Joint",
+      "pattern": "Pose",
+      "patterns": {
+        "straight": "Droite",
+        "diagonal": "En diagonale"
+      },
+      "buy": "À acheter",
+      "pieces_one": "{{n}} carreau, avec coupes et casse",
+      "pieces_other": "{{n}} carreaux, avec coupes et casse",
+      "glue": "Mortier-colle",
+      "grout": "Mortier à joints",
+      "trowel": "Peigne cranté",
+      "single": "Colle seulement sur le sol ou le mur",
+      "double": "Colle aussi au dos du carreau",
+      "note": "La consommation change selon la marque et la planéité du support : vérifiez sur le sac."
+    },
+    "stairs": {
+      "rise": "Hauteur totale",
+      "riseHint": "De sol fini à sol fini.",
+      "run": "Place disponible au sol",
+      "runHint": "Laissez vide pour obtenir le giron le plus confortable.",
+      "steps": "Marches",
+      "riser": "Hauteur de chaque marche",
+      "tread": "Giron",
+      "length": "Longueur au sol",
+      "lengthNote": "La dernière marche est déjà le sol d’en haut",
+      "fit": {
+        "general": "Respecte les mesures de la norme espagnole pour les escaliers d’usage général.",
+        "private": "Convient comme escalier d’usage restreint, dans un logement. Plus raide que confortable.",
+        "bad": "Dans cette place, l’escalier ne respecte pas la norme : trop raide ou giron trop court. Trouvez plus de longueur."
+      },
+      "note": "Règle utilisée : deux hauteurs plus un giron font environ 63 cm. Le calcul donne seulement la forme, pas la structure."
+    },
+    "weld": {
+      "process": "Avec quoi vous soudez",
+      "processes": {
+        "stick": "Électrode",
+        "mag": "Fil (MIG/MAG)"
+      },
+      "processHint": {
+        "stick": "Poste bon marché, marche dehors et tolère un peu de rouille.",
+        "mag": "Plus facile sur tôle fine. Avec gaz, à l’abri du vent."
+      },
+      "metal": "Ce que vous assemblez",
+      "metals": {
+        "steel": "Fer ou acier courant",
+        "stainless": "Acier inoxydable",
+        "mixed": "Inox avec acier courant",
+        "cast": "Fonte"
+      },
+      "joint": "Type d’assemblage",
+      "joints": {
+        "fillet": "En angle",
+        "butt": "Bout à bout"
+      },
+      "thick": "Épaisseur de la pièce la plus fine",
+      "thickHint": "Pour un tube, celle de sa paroi.",
+      "length": "Longueur totale du cordon",
+      "filler": {
+        "stick": "Électrode",
+        "mag": "Fil"
+      },
+      "amps": "Intensité",
+      "ampsStick": "Commencez au milieu de la plage",
+      "ampsMag": "Règle : environ 40 A par mm d’acier",
+      "rods": "Électrodes",
+      "rodsNote": "Compte un mégot de 5 cm et 10 % de plus",
+      "wire": "Fil",
+      "speed": "Vitesse : environ {{n}} m/min",
+      "shade": "Verre du masque",
+      "shadeNote": "Numéro minimal indicatif (DIN)",
+      "polarity": {
+        "stick": "Polarité : regardez la boîte. L’E6013 se soude en général avec le porte-électrode au négatif ; les électrodes inox, au positif.",
+        "mag": "Gaz : argon avec CO₂ pour l’acier courant ; pour l’inox, argon avec 2 % de CO₂. Fil plein avec la torche au positif."
+      },
+      "notes": {
+        "bevel": "Au-delà de 4 mm, chanfreinez les bords bout à bout et faites plusieurs passes, en nettoyant entre chacune.",
+        "heavy": "Une telle épaisseur est souvent une structure. Faites-la calculer et souder par un professionnel qualifié.",
+        "thin": "Sous 1 mm, la tôle se perce tout de suite : soudez par points.",
+        "thinStick": "Sous 1,5 mm, l’électrode perce facilement la tôle. Mieux vaut le fil, par points.",
+        "castMag": "La fonte se répare mieux avec une électrode au nickel. Choisissez « Électrode »."
+      },
+      "note": "Ce sont des valeurs de départ. Essayez toujours d’abord sur une chute de même épaisseur."
+    },
+    "recipes": {
+      "title": "Quel mélange utiliser",
+      "text": "Mesurez toutes les parts avec le même seau. « 1:4 » veut dire un seau de ciment pour quatre de sable.",
+      "mortar": "Mortier (pour poser et enduire)",
+      "concrete": "Béton (avec gravier)",
+      "strength": "Environ {{n}} N/mm² à 28 jours.",
+      "try": "Calculer avec ce mélange"
+    },
+    "metals": {
+      "title": "Quel métal vous avez et comment le souder",
+      "text": "Avant d’allumer le poste, trouvez ce que c’est. L’aimant et les étincelles de la meuleuse aident beaucoup.",
+      "metal": "Métal",
+      "clue": "Comment le reconnaître",
+      "how": "Comment le souder",
+      "mild": {
+        "name": "Fer ou acier courant",
+        "clue": "L’aimant colle. Il rouille en rouge. La meuleuse fait de longues étincelles jaunes.",
+        "how": "Électrode E6013 ou fil ER70S-6. Le plus facile pour apprendre."
+      },
+      "rebar": {
+        "name": "Fer à béton",
+        "clue": "Barres à nervures, en Espagne presque toujours B 500 S.",
+        "how": "Pour une grille ou un support, électrode E7018 sèche. Ne soudez pas l’armature d’une structure : elle se ligature au fil."
+      },
+      "galvanized": {
+        "name": "Galvanisé",
+        "clue": "Gris avec des taches brillantes, sans rouille. L’aimant colle.",
+        "how": "Enlevez le zinc sur environ 5 cm de chaque côté. Ses fumées donnent de la fièvre : dehors seulement, avec un masque pour fumées métalliques."
+      },
+      "stainless": {
+        "name": "Acier inoxydable",
+        "clue": "Il ne rouille pas. Sur les plus courants (304 et 316), l’aimant ne colle pas ou à peine.",
+        "how": "E308L ou fil ER308L ; pour l’assembler à l’acier courant, E309L. Peu de chaleur."
+      },
+      "cast": {
+        "name": "Fonte",
+        "clue": "Lourde, à grain visible, sans arêtes fines : radiateurs, plaques, bâtis. La limaille s’effrite.",
+        "how": "Électrode au nickel, cordons de 2,5 cm et refroidissement très lent. Elle se fissure facilement."
+      },
+      "aluminium": {
+        "name": "Aluminium",
+        "clue": "Très léger et mou. L’aimant ne colle pas.",
+        "how": "Rien sur cette page ne convient : il faut du TIG en courant alternatif ou du MIG à l’argon pur."
+      }
+    },
+    "guidesTitle": "Tutoriels pas à pas",
+    "guidesText": "Choisissez-en un pour voir les outils, les matériaux, un dessin de chaque étape et les erreurs courantes.",
+    "groups": {
+      "masonry": "Maçonnerie",
+      "welding": "Soudure du fer et de l’acier"
+    },
+    "guide": {
+      "back": "Tous les tutoriels",
+      "levels": {
+        "1": "Facile",
+        "2": "Moyen",
+        "3": "Difficile"
+      },
+      "hours": "environ {{n}} h de travail",
+      "steps_one": "{{count}} étape",
+      "steps_other": "{{count}} étapes",
+      "loading": "Chargement du tutoriel…",
+      "error": "Impossible de charger le tutoriel. Rechargez la page.",
+      "tools": "Outils",
+      "materials": "Matériaux",
+      "safety": "Sécurité",
+      "calc": "Calculer les matériaux",
+      "tip": "Conseil :",
+      "mistakes": "Erreurs courantes"
+    },
+    "guides": {
+      "mortar": {
+        "title": "Faire du mortier à la main",
+        "summary": "Le mélange de ciment et de sable pour poser des briques ou enduire, fait à la pelle."
+      },
+      "concrete": {
+        "title": "Faire du béton à la bétonnière",
+        "summary": "Dans quel ordre tout verser et comment savoir qu’il est prêt."
+      },
+      "footing": {
+        "title": "Faire la fondation d’un muret",
+        "summary": "Une tranchée avec béton et acier pour qu’un mur bas ne bouge pas."
+      },
+      "wall": {
+        "title": "Monter un mur de briques",
+        "summary": "De l’implantation aux joints, avec un mur droit, de niveau et d’aplomb."
+      },
+      "render": {
+        "title": "Enduire un mur",
+        "summary": "Couvrir la brique d’un mortier lisse, avec des guides et une règle."
+      },
+      "slab": {
+        "title": "Faire une dalle de béton",
+        "summary": "Un sol ferme pour un abri, une terrasse ou une place de parking."
+      },
+      "tiles": {
+        "title": "Poser du carrelage",
+        "summary": "Implantation, colle au peigne cranté, niveaux et joints."
+      },
+      "repair": {
+        "title": "Réparer fissures et trous",
+        "summary": "Ouvrir, nettoyer, remplir et lisser pour que cela ne revienne pas."
+      },
+      "weldPrep": {
+        "title": "Préparer le poste et la pièce",
+        "summary": "Protection, feu, fumées et préparation du métal avant de souder."
+      },
+      "weldStick": {
+        "title": "Souder le fer et l’acier à l’électrode",
+        "summary": "Régler le poste, amorcer l’arc et faire un cordon régulier."
+      },
+      "weldMag": {
+        "title": "Souder au fil (MIG/MAG)",
+        "summary": "Gaz, fil et réglages pour tôle et tube fin sans les percer."
+      },
+      "weldInox": {
+        "title": "Souder l’acier inoxydable",
+        "summary": "Quel métal d’apport utiliser et comment éviter déformation et rouille."
+      },
+      "weldCast": {
+        "title": "Réparer la fonte",
+        "summary": "Fermer une fissure à l’électrode au nickel sans en ouvrir une autre à côté."
+      }
+    },
+    "safety": {
+      "title": "Avant de commencer",
+      "items": [
+        {
+          "title": "Autorisation de travaux",
+          "text": "En Espagne, presque tous les petits travaux se déclarent à la mairie : communication préalable, déclaration responsable ou permis. Demandez avant d’acheter."
+        },
+        {
+          "title": "Quand appeler un professionnel",
+          "text": "Murs porteurs, piliers, poutres, planchers, murs qui retiennent la terre et toute soudure qui porte des personnes. Cette page ne calcule pas les structures."
+        },
+        {
+          "title": "Ciment sur la peau",
+          "text": "Le ciment mouillé brûle. Portez gants en caoutchouc, lunettes et manches longues, et rincez aussitôt les éclaboussures. Avec de la poussière, masque FFP2 ou mieux."
+        },
+        {
+          "title": "Froid, chaleur et pluie",
+          "text": "Travaillez entre 5 et 30 °C. Ne bétonnez pas et n’enduisez pas s’il va geler ou pleuvoir. Par temps chaud, mouillez le support et couvrez l’ouvrage."
+        },
+        {
+          "title": "Feu pendant la soudure",
+          "text": "Éloignez de 10 m tout ce qui brûle, gardez un extincteur à portée de main et surveillez la zone au moins 30 minutes après le dernier cordon."
+        },
+        {
+          "title": "Ne soudez jamais ceci",
+          "text": "Bidons, réservoirs ou tuyaux ayant contenu du carburant ou des produits chimiques : ils peuvent exploser même s’ils semblent vides."
+        },
+        {
+          "title": "Câbles et tuyaux",
+          "text": "Avant de piquer ou de creuser, repérez électricité, eau et gaz. Coupez le courant là où vous travaillez."
+        }
+      ]
+    },
+    "sources": {
+      "title": "D’où viennent les chiffres",
+      "text": "Les proportions et les limites viennent de ces sources. Les densités, l’eau, les consommations intermédiaires et les heures sont des estimations ; le sac ou la fiche de votre produit passe toujours avant.",
+      "fl90": "NBE FL-90 : mortiers par parts en volume (ancienne norme espagnole, indicative)",
+      "utn": "UTN : notes de cours sur mortiers et bétons",
+      "ietcc": "Institut Eduardo Torroja (CSIC) : pose de la brique",
+      "sua": "CTE DB SUA 1 : mesures des escaliers",
+      "glue": "Holcim : fiche de mortier-colle",
+      "trowel": "Sika : peigne selon le format du carreau",
+      "render": "Weber : fiche de mortier d’enduit",
+      "dry": "Holcim : fiche de béton prêt à gâcher",
+      "safety": "Ibermutua : travailler avec le ciment",
+      "rod": "Lincoln Electric : intensité de l’électrode E6013",
+      "inox": "Lincoln Electric : électrode inox E308L",
+      "mag": "Miller Electric : réglages de soudure au fil",
+      "cast": "Inspenet : souder la fonte",
+      "arc": "INSST, NTP 494 : sécurité en soudure à l’arc",
+      "fire": "OSHA 1910.252 : feu et protection des yeux"
+    },
+    "diy": {
+      "title": "Projets à faire soi-même",
+      "intro": "Dix projets en bois et en brique, d’un après-midi à plusieurs week-ends. Choisis les dimensions et tu obtiens le dessin de chaque étape, les coupes et la liste d’achats.",
+      "back": "Tous les projets",
+      "loading": "Chargement des étapes…",
+      "error": "Impossible de charger les étapes. Recharge la page.",
+      "levels": {
+        "1": "Facile",
+        "2": "Moyen",
+        "3": "Difficile",
+        "4": "Très difficile"
+      },
+      "facts": {
+        "level": "Difficulté",
+        "hours": "Travail",
+        "people": "Personnes",
+        "size": "Dimensions finales"
+      },
+      "hours": "{{a}} à {{b}} h",
+      "drawing": "Dessin du projet terminé : {{name}}",
+      "stepDrawing": "Dessin de l’étape {{n}} : {{title}}",
+      "rotateLeft": "Tourner le dessin vers la gauche",
+      "rotateRight": "Tourner le dessin vers la droite",
+      "shownPart": "Le dessin montre un tronçon de {{m}} m ; la liste compte toute l’allée.",
+      "size": "Choisis les dimensions",
+      "params": {
+        "length": "Longueur",
+        "width": "Largeur",
+        "depth": "Profondeur",
+        "rows": "Hauteur",
+        "shelves": "Tablettes",
+        "layers": "Palettes empilées",
+        "glass": "Dessus",
+        "hole": "Oiseaux",
+        "dog": "Taille du chien",
+        "columns": "Largeur",
+        "bricks": "Largeur"
+      },
+      "options": {
+        "glass": {
+          "0": "Sans verre",
+          "1": "Avec verre"
+        },
+        "hole": {
+          "28": "Mésange bleue, mésange noire (28 mm)",
+          "32": "Mésange charbonnière, moineau (32 mm)"
+        },
+        "dog": {
+          "s": "Petit",
+          "m": "Moyen",
+          "l": "Grand"
+        },
+        "rows": "{{cm}} cm ({{n}} madriers)",
+        "columns": "{{cm}} cm ({{n}} dalles)",
+        "bricks": "{{cm}} cm ({{n}} briques)"
+      },
+      "inside": "L’intérieur mesure {{a}} × {{b}} cm et la porte {{c}} × {{d}} cm.",
+      "grillSize": "Cherche une grille et un bac d’environ {{a}} × {{b}} cm au maximum.",
+      "shopping": "Liste d’achats",
+      "material": "Matériau",
+      "amount": "Quantité",
+      "copy": "Copier la liste",
+      "copied": "Liste copiée",
+      "copyError": "Copie impossible",
+      "shoppingNote": "Les quantités comprennent déjà une marge pour les coupes et la casse. Compare les dimensions avec celles de ton magasin avant de couper.",
+      "tools": "Outils",
+      "safety": "Avant de commencer",
+      "cuts": "Plan de coupe",
+      "cutsText": "Chaque bande est une barre ou un panneau tel qu’on l’achète. La lettre indique la pièce ; la partie hachurée est la chute.",
+      "piece": "Pièce",
+      "measure": "Dimension",
+      "count": "Combien",
+      "barTitle": "{{name}} de {{len}} m",
+      "times": "{{n}} identiques",
+      "steps": "Étape par étape",
+      "newParts": "Sur chaque dessin, les nouvelles pièces ont un bord orange.",
+      "newBricks": "Les briques neuves sont plus vives.",
+      "tip": "Astuce",
+      "buckets": "Parts du mélange, mesurées avec le même seau",
+      "mixTotal": "Environ {{n}} litres de mélange au total.",
+      "parts": {
+        "cement": "Ciment",
+        "sand": "Sable",
+        "gravel": "Gravier",
+        "lime": "Chaux"
+      },
+      "sources": "D’où viennent les données",
+      "sourcesText": "Les dimensions et les durées sont indicatives.",
+      "mats": {
+        "post": "Poteau carré 90 × 90 mm",
+        "plank": "Madrier 45 × 140 mm",
+        "batten": "Tasseau 45 × 70 mm",
+        "board": "Planche non traitée 20 × 150 mm",
+        "sheet": "Panneau de contreplaqué 18 mm, 250 × 125 cm"
+      },
+      "units": {
+        "u": "{{n}}",
+        "bag": "{{n}} sacs de 25 kg",
+        "box": "{{n}}",
+        "L": "{{n}} L",
+        "kg": "{{n}} kg",
+        "m": "{{n}} m",
+        "cm": "{{n}} cm",
+        "m2": "{{n}} m²",
+        "m3": "{{n}} m³"
+      },
+      "materials": {
+        "cement": "Ciment",
+        "sandMix": "Sable lavé pour le mélange",
+        "gravelMix": "Gravier jusqu’à 20 mm pour le béton",
+        "screws40": "Vis inox 4 × 40 mm",
+        "screws80": "Vis inox 5 × 80 mm pour l’accrocher",
+        "rubberStrip": "Bande de caoutchouc pour la charnière",
+        "lasur": "Lasure d’extérieur à l’eau",
+        "palletEur": "Palettes Europe 120 × 80 cm (marque HT)",
+        "casters": "Roulettes pivotantes d’environ 10 cm de haut, deux à frein",
+        "screws5x40": "Vis 5 × 40 mm",
+        "plates": "Plaques d’acier perforées",
+        "screws4x35": "Vis 4 × 35 mm",
+        "screws4x45": "Vis inox 4 × 45 mm",
+        "sandpaper": "Feuilles abrasives (grains 80 et 120)",
+        "varnish": "Vernis à l’eau ou lasure",
+        "glassTop": "Verre trempé de 8 mm, 120 × 80 cm",
+        "pads": "Patins transparents en silicone",
+        "screws6x140": "Vis de charpente 6 × 140 mm",
+        "screws6x100": "Vis d’extérieur 6 × 100 mm",
+        "screws6x80": "Vis 6 × 80 mm",
+        "rubberFeet": "Patins en caoutchouc pour les pieds",
+        "geotextile": "Géotextile",
+        "staples": "Boîte d’agrafes galvanisées",
+        "gravel": "Gravier",
+        "soilMix": "Mélange de terre végétale et de compost",
+        "angles": "Équerres métalliques",
+        "plugs": "Chevilles et vis adaptées à ton mur",
+        "battenSmall": "Tasseaux 40 × 40 mm de 2,4 m pour les angles",
+        "felt": "Feutre bitumé",
+        "feltNails": "Clous à tête large de 15 mm",
+        "hinges": "Charnières inox",
+        "slabs40": "Dalles de 40 × 40 × 4 cm",
+        "kerbs": "Bordures de jardin de 1 m",
+        "gravelSub": "Gravier ou grave pour la base",
+        "sandBed": "Sable lavé pour le lit de pose",
+        "jointSand": "Sable fin et sec pour joints",
+        "skip": "Terre à évacuer",
+        "brickSolid": "Briques pleines en terre cuite 24 × 11,5 × 7 cm",
+        "brickPerf": "Briques perforées 24 × 11,5 × 7 cm",
+        "mesh": "Treillis soudé 15 × 15 cm, 6 mm",
+        "formwork": "Planche de coffrage",
+        "tray": "Bac en acier pour le charbon",
+        "grill": "Grille en acier inoxydable",
+        "blocks20": "Blocs de béton pleins 20 × 20 cm",
+        "claddingBoard": "Planches à rainure et languette 20 mm, 11,5 cm utiles, 2,4 m",
+        "shingles": "Bardeaux bitumés",
+        "paintToy": "Peinture d’extérieur à l’eau, adaptée aux jouets",
+        "dpm": "Film polyéthylène épais",
+        "spacers": "Cales pour le treillis",
+        "lintelDoor": "Linteau en béton de 120 cm",
+        "lintelWindow": "Linteau en béton de 90 cm",
+        "doorSet": "Porte extérieure avec cadre pour ouverture de 80 × 200 cm",
+        "windowSet": "Fenêtre pour ouverture de 60 × 64 cm",
+        "roofPanel": "Panneau sandwich de toiture de 30 mm",
+        "roofScrews": "Vis de toiture à rondelle caoutchouc",
+        "anchors": "Chevilles métalliques pour brique"
+      },
+      "pieces": {
+        "back": "Dos",
+        "side": "Côté",
+        "floor": "Fond",
+        "front": "Façade",
+        "frontDoor": "Façade avec la porte",
+        "roof": "Toit",
+        "leg": "Pied",
+        "crossbar": "Traverse",
+        "brace": "Renfort",
+        "seat": "Assise",
+        "post": "Poteau",
+        "sideLong": "Grand côté",
+        "sideShort": "Petit côté",
+        "upright": "Montant",
+        "sideRail": "Traverse latérale",
+        "beam": "Longeron",
+        "shelf": "Tablette",
+        "frameLong": "Cadre, grand côté",
+        "frameShort": "Cadre, traverse",
+        "joist": "Solive",
+        "stud": "Montant de mur",
+        "plate": "Lisse du grand mur",
+        "plateSide": "Lisse du petit mur",
+        "header": "Linteau de porte ou fenêtre",
+        "ridge": "Faîtière",
+        "rafter": "Chevron",
+        "blocking": "Cale entre chevrons"
+      },
+      "items": {
+        "birdHouse": {
+          "title": "Nichoir à oiseaux",
+          "summary": "Avec une seule planche. Un bon premier projet à faire avec des enfants."
+        },
+        "palletTable": {
+          "title": "Table en palettes",
+          "summary": "Table basse à roulettes pour le salon ou la terrasse."
+        },
+        "raisedBed": {
+          "title": "Bac potager surélevé",
+          "summary": "Un bac en bois pour cultiver sans trop se baisser."
+        },
+        "bench": {
+          "title": "Banc de jardin",
+          "summary": "Banc massif sans dossier, à hauteur de chaise."
+        },
+        "shelf": {
+          "title": "Étagère d’atelier",
+          "summary": "Étagère robuste en tasseaux et contreplaqué pour garage ou débarras."
+        },
+        "dogHouse": {
+          "title": "Niche pour chien",
+          "summary": "Niche surélevée, avec un toit qui s’ouvre pour le nettoyage."
+        },
+        "path": {
+          "title": "Allée en dalles",
+          "summary": "Allée solide sur gravier et sable, sans ciment sous les dalles."
+        },
+        "barbecue": {
+          "title": "Barbecue en brique",
+          "summary": "Pour apprendre à maçonner : trois murets, une grille et un bac."
+        },
+        "woodHouse": {
+          "title": "Cabane en bois",
+          "summary": "Cabane de jeu pour le jardin, avec plancher, fenêtre et toit à deux pans."
+        },
+        "brickHouse": {
+          "title": "Petit abri en brique",
+          "summary": "Abri à outils avec dalle, porte, fenêtre et toit en pente."
+        }
+      },
+      "source": {
+        "ispm": "Marques des palettes : norme NIMP 15 (ministère espagnol de l’Agriculture, en espagnol)",
+        "nest": "Dimensions du nichoir (Consumer, Fundación Eroski, en espagnol)",
+        "nestPlace": "Hauteur, orientation et nettoyage du nichoir (Ville de Madrid, en espagnol)",
+        "slab": "Épaisseur et cure de la dalle (Heidelberg Materials, en anglais)",
+        "bbq": "Rangs du barbecue (Homebuilding, en anglais)"
+      }
     }
   },
   "contact": {
@@ -7138,6 +8015,7 @@
         "ai": "Intelligence artificielle",
         "agriculture": "Agriculture",
         "fuel": "Stations-service",
+        "building": "Construction",
         "f1": "Formule 1"
       }
     },
@@ -7205,6 +8083,7 @@
         "privacy": "Confidentialité",
         "agriculture": "Agriculture",
         "fuel": "Stations-service",
+        "building": "Construction",
         "f1": "Formule 1"
       }
     }
@@ -7681,7 +8560,7 @@
       {
         "title": "Services utilisés",
         "paragraphs": [
-          "Supabase stocke les messages de contact, les comptes et les scores, et gère la connexion. Le site est hébergé sur GitHub Pages, dont les serveurs voient ton adresse IP quand ils envoient les pages. Si tu choisis un service de connexion, sa propre politique de confidentialité s'applique à cette étape. La page Crypto charge les prix et les actualités directement depuis CoinGecko et cryptocurrency.cv, qui voient aussi ton adresse IP. La page Généalogie envoie ce que tu cherches (prénom, nom et lieu) à notre service de recherche, hébergé chez Render, qui le transmet à WikiTree ; aucun des deux ne l'enregistre pour notre compte et tous deux voient l'adresse IP de l'auteur de la requête. La page Agriculture ne cherche un lieu que si vous le demandez : le lieu saisi et ses coordonnées approximatives sont envoyés à Open-Meteo et, si vous cherchez une parcelle ou utilisez votre position, cette position exacte ou la référence au SIGPAC (FEGA). Ces services voient votre adresse IP. Les prix et alertes officielles sont chargés depuis GitHub, qui la voit aussi. Si vous acceptez les cookies de préférences ou êtes connecté, le climat de vos derniers lieux est conservé dans votre navigateur. Les données de la parcelle figurent dans l'adresse de la page et ne sont pas conservées. La page Stations-service demande les prix au ministère espagnol de la Transition écologique et les bornes à GitHub : seule la province ou la zone est envoyée, jamais votre position exacte. Si vous saisissez une ville, ce texte est envoyé à Open-Meteo. Ces services voient votre adresse IP. Si vous ouvrez l’itinéraire, Google Maps, Apple Maps ou Waze reçoivent la destination. Si vous acceptez les cookies de préférences ou êtes connecté, le type de véhicule, les filtres et les données de la batterie sont conservés dans votre navigateur ; le lieu ne l’est pas. La page Formule 1 charge ses données depuis GitHub, les photos depuis Wikimedia Commons et les miniatures des vidéos depuis YouTube (Google) : ces services voient votre adresse IP. Elle n’enregistre rien dans votre navigateur."
+          "Supabase stocke les messages de contact, les comptes et les scores, et gère la connexion. Le site est hébergé sur GitHub Pages, dont les serveurs voient ton adresse IP quand ils envoient les pages. Si tu choisis un service de connexion, sa propre politique de confidentialité s'applique à cette étape. La page Crypto charge les prix et les actualités directement depuis CoinGecko et cryptocurrency.cv, qui voient aussi ton adresse IP. La page Généalogie envoie ce que tu cherches (prénom, nom et lieu) à notre service de recherche, hébergé chez Render, qui le transmet à WikiTree ; aucun des deux ne l'enregistre pour notre compte et tous deux voient l'adresse IP de l'auteur de la requête. La page Agriculture ne cherche un lieu que si vous le demandez : le lieu saisi et ses coordonnées approximatives sont envoyés à Open-Meteo et, si vous cherchez une parcelle ou utilisez votre position, cette position exacte ou la référence au SIGPAC (FEGA). Ces services voient votre adresse IP. Les prix et alertes officielles sont chargés depuis GitHub, qui la voit aussi. Si vous acceptez les cookies de préférences ou êtes connecté, le climat de vos derniers lieux est conservé dans votre navigateur. Les données de la parcelle figurent dans l'adresse de la page et ne sont pas conservées. La page Stations-service demande les prix au ministère espagnol de la Transition écologique et à la DGEG portugaise, et les bornes à GitHub : seuls la province, le district ou la zone sont envoyés, jamais votre position exacte. Si vous saisissez une ville, ce texte est envoyé à Open-Meteo. Ces services voient votre adresse IP. Si vous ouvrez l’itinéraire, Google Maps, Apple Maps ou Waze reçoivent la destination. Si vous acceptez les cookies de préférences ou êtes connecté, le type de véhicule, les filtres et les données de la batterie sont conservés dans votre navigateur ; le lieu ne l’est pas. La page Formule 1 charge ses données depuis GitHub, les photos depuis Wikimedia Commons et les miniatures des vidéos depuis YouTube (Google) : ces services voient votre adresse IP. Elle n’enregistre rien dans votre navigateur."
         ]
       },
       {

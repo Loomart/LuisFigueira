@@ -1,0 +1,62 @@
+{
+ "es": {
+  "tools": ["Llana dentada (el tamaño te lo da la calculadora)", "Nivel y regla de 2 m", "Cortadora de azulejos", "Maza de goma y crucetas o cuñas", "Batidor para taladro", "Llana de goma y esponja"],
+  "materials": ["Baldosas, con un 10 % de más", "Cemento cola C2 para suelos, gres porcelánico o exterior", "Mortero de juntas", "Silicona para los rincones"],
+  "safety": ["Rodilleras, guantes y gafas", "Corta con agua o con mascarilla FFP3", "Ventila si usas imprimación"],
+  "steps": [
+   { "title": "Comprueba el soporte", "text": "Pasa una regla de 2 m: no debe haber huecos de más de 3 mm. Tiene que estar firme, seco y sin polvo. Un recrecido de mortero nuevo necesita al menos una semana.", "tip": "Si hay huecos mayores, usa antes mortero autonivelante. La cola no sirve para rellenar." },
+   { "title": "Reparte en seco", "text": "Marca los dos ejes de la habitación y coloca una fila sin cola, con sus juntas. Mueve el centro si en los bordes quedan trozos de menos de media pieza." },
+   { "title": "Bate la cola", "text": "Pon primero el agua que dice el saco y luego el polvo. Bate despacio, deja reposar 5 minutos y vuelve a batir. No añadas agua después." },
+   { "title": "Peina la cola", "text": "Extiende cerca de 1 m² con el lado liso y pasa el dentado en una sola dirección. Si al tocarla no mancha el dedo, ya no pega: quítala. Con piezas de 45 cm o más, pon también una capa fina en el dorso." },
+   { "title": "Coloca la baldosa", "text": "Ponla algo separada y deslízala a su sitio para aplastar los surcos. Golpea con la maza y pon crucetas. Levanta alguna de vez en cuando: el dorso debe salir casi todo cubierto." },
+   { "title": "Nivel y borde libre", "text": "Comprueba el nivel cada dos o tres piezas. Deja 5 mm libres junto a las paredes: el suelo se dilata. Después lo tapa el rodapié." },
+   { "title": "Rellena las juntas", "text": "Espera al menos 24 horas sin pisar. Mete el mortero de juntas en diagonal con la llana de goma y limpia con esponja húmeda. En los rincones, silicona." }
+  ],
+  "mistakes": ["Poner la cola a pegotes: la baldosa suena hueca y se rompe", "Pegar las piezas a la pared sin dejar hueco", "Lavar las juntas con demasiada agua: pierden color"]
+ },
+ "en": {
+  "tools": ["Notched trowel (the calculator gives the size)", "Level and 2 m straightedge", "Tile cutter", "Rubber mallet and spacers or wedges", "Mixing paddle for a drill", "Rubber float and sponge"],
+  "materials": ["Tiles, plus 10% extra", "C2 tile adhesive for floors, porcelain or outdoors", "Grout", "Silicone for the corners"],
+  "safety": ["Knee pads, gloves and goggles", "Cut with water or wear an FFP3 mask", "Ventilate if you use primer"],
+  "steps": [
+   { "title": "Check the surface", "text": "Lay a 2 m straightedge on it: there should be no gaps over 3 mm. It must be firm, dry and dust-free. A new mortar screed needs at least a week.", "tip": "For bigger gaps, use self-levelling compound first. Adhesive is not a filler." },
+   { "title": "Lay them out dry", "text": "Mark the two centre lines of the room and set a row without adhesive, with its joints. Shift the centre if the edges end up with less than half a tile." },
+   { "title": "Mix the adhesive", "text": "Put in the water stated on the bag first, then the powder. Mix slowly, let it stand for 5 minutes and mix again. Do not add water later." },
+   { "title": "Comb the adhesive", "text": "Spread about 1 m² with the smooth side and comb it in one direction. If it no longer marks your finger it will not stick: scrape it off. For tiles of 45 cm or more, add a thin layer on the back too." },
+   { "title": "Place the tile", "text": "Set it slightly away and slide it into place to flatten the ridges. Tap with the mallet and fit the spacers. Lift one now and then: the back should come up almost fully covered." },
+   { "title": "Level and edge gap", "text": "Check the level every two or three tiles. Leave 5 mm free along the walls: floors expand. The skirting hides it." },
+   { "title": "Fill the joints", "text": "Wait at least 24 hours without walking on it. Press the grout in diagonally with the rubber float and clean with a damp sponge. Use silicone in the corners." }
+  ],
+  "mistakes": ["Adhesive in dabs: the tile sounds hollow and breaks", "Butting tiles against the wall with no gap", "Washing the joints with too much water: they lose colour"]
+ },
+ "pt": {
+  "tools": ["Talocha dentada (a calculadora diz o tamanho)", "Nível e régua de 2 m", "Cortador de azulejos", "Maço de borracha e cruzetas ou cunhas", "Misturador para berbequim", "Talocha de borracha e esponja"],
+  "materials": ["Ladrilhos, com 10 % a mais", "Cimento-cola C2 para chão, grés porcelânico ou exterior", "Argamassa de juntas", "Silicone para os cantos"],
+  "safety": ["Joelheiras, luvas e óculos", "Corte com água ou com máscara FFP3", "Ventile se usar primário"],
+  "steps": [
+   { "title": "Veja o suporte", "text": "Passe uma régua de 2 m: não deve haver folgas com mais de 3 mm. Tem de estar firme, seco e sem pó. Uma betonilha nova precisa de pelo menos uma semana.", "tip": "Se houver folgas maiores, use antes argamassa autonivelante. A cola não serve para encher." },
+   { "title": "Distribua a seco", "text": "Marque os dois eixos da divisão e coloque uma fila sem cola, com as juntas. Mova o centro se nas bordas ficarem pedaços com menos de meia peça." },
+   { "title": "Bata a cola", "text": "Ponha primeiro a água que diz o saco e depois o pó. Bata devagar, deixe repousar 5 minutos e volte a bater. Não junte água depois." },
+   { "title": "Penteie a cola", "text": "Espalhe cerca de 1 m² com o lado liso e passe o dentado numa só direção. Se ao tocar já não suja o dedo, não cola: retire-a. Com peças de 45 cm ou mais, ponha também uma camada fina no verso." },
+   { "title": "Coloque o ladrilho", "text": "Pouse-o um pouco afastado e deslize-o para o lugar, para esmagar os sulcos. Bata com o maço e ponha as cruzetas. Levante um de vez em quando: o verso deve sair quase todo coberto." },
+   { "title": "Nível e borda livre", "text": "Veja o nível a cada duas ou três peças. Deixe 5 mm livres junto às paredes: o chão dilata. Depois o rodapé tapa." },
+   { "title": "Encha as juntas", "text": "Espere pelo menos 24 horas sem pisar. Meta a argamassa de juntas na diagonal com a talocha de borracha e limpe com esponja húmida. Nos cantos, silicone." }
+  ],
+  "mistakes": ["Pôr a cola aos montinhos: o ladrilho soa a oco e parte", "Encostar as peças à parede sem folga", "Lavar as juntas com água a mais: perdem cor"]
+ },
+ "fr": {
+  "tools": ["Peigne cranté (la calculatrice donne la taille)", "Niveau et règle de 2 m", "Coupe-carreaux", "Maillet en caoutchouc et croisillons ou cales", "Mélangeur pour perceuse", "Taloche en caoutchouc et éponge"],
+  "materials": ["Carreaux, avec 10 % de plus", "Mortier-colle C2 pour sol, grès cérame ou extérieur", "Mortier à joints", "Silicone pour les angles"],
+  "safety": ["Genouillères, gants et lunettes", "Coupez à l’eau ou avec un masque FFP3", "Aérez si vous utilisez un primaire"],
+  "steps": [
+   { "title": "Vérifiez le support", "text": "Posez une règle de 2 m : aucun creux ne doit dépasser 3 mm. Il doit être ferme, sec et sans poussière. Une chape de mortier neuve demande au moins une semaine.", "tip": "Si les creux sont plus grands, utilisez d’abord un ragréage. La colle ne sert pas à remplir." },
+   { "title": "Répartissez à sec", "text": "Tracez les deux axes de la pièce et posez une rangée sans colle, avec ses joints. Décalez le centre s’il reste au bord moins d’un demi-carreau." },
+   { "title": "Gâchez la colle", "text": "Mettez d’abord l’eau indiquée sur le sac, puis la poudre. Mélangez lentement, laissez reposer 5 minutes et mélangez encore. N’ajoutez plus d’eau ensuite." },
+   { "title": "Peignez la colle", "text": "Étalez environ 1 m² avec le côté lisse, puis passez les dents dans un seul sens. Si elle ne tache plus le doigt, elle ne colle plus : enlevez-la. Pour des carreaux de 45 cm ou plus, mettez aussi une couche fine au dos." },
+   { "title": "Posez le carreau", "text": "Posez-le un peu à côté et faites-le glisser en place pour écraser les sillons. Tapez au maillet et mettez les croisillons. Soulevez-en un de temps en temps : le dos doit être presque entièrement couvert." },
+   { "title": "Niveau et bord libre", "text": "Vérifiez le niveau tous les deux ou trois carreaux. Laissez 5 mm le long des murs : le sol se dilate. La plinthe le cachera." },
+   { "title": "Remplissez les joints", "text": "Attendez au moins 24 heures sans marcher. Faites entrer le mortier à joints en diagonale avec la taloche en caoutchouc et nettoyez à l’éponge humide. Dans les angles, du silicone." }
+  ],
+  "mistakes": ["Mettre la colle par plots : le carreau sonne creux et casse", "Coller les carreaux contre le mur sans espace", "Laver les joints avec trop d’eau : ils perdent leur couleur"]
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "es": {
+  "tools": ["Estacas, cuerda y cinta métrica", "Pico y pala", "Nivel", "Pisón", "Alambre de atar y tenazas"],
+  "materials": ["Hormigón 1:2:3 y un poco de 1:3:6 para el fondo", "Armadura de zanja ya montada", "Separadores de plástico o mortero", "Plástico para tapar"],
+  "safety": ["Averigua antes por dónde pasan luz, agua y gas", "No entres en zanjas de más de 1 m sin sujetar las paredes", "Tapa las puntas de las barras"],
+  "steps": [
+   { "title": "Marca con cuerdas", "text": "Clava estacas fuera de la zona de trabajo y tensa dos cuerdas separadas 40 cm. Marca el suelo con yeso o cal siguiendo las cuerdas." },
+   { "title": "Cava la zanja", "text": "Cava unos 40 cm de ancho y otros 40 de hondo, hasta encontrar tierra firme. Deja la tierra a más de medio metro del borde.", "tip": "En zonas donde hiela fuerte o con suelo blando hay que bajar más. Pregunta a un técnico de la zona." },
+   { "title": "Iguala el fondo", "text": "Quita la tierra suelta, apisona y echa 5 cm de hormigón pobre. Comprueba que queda a nivel y espera al día siguiente." },
+   { "title": "Coloca el hierro", "text": "Pon la armadura sobre separadores, a 5 cm del fondo y de las paredes. Si el hierro toca la tierra, se oxida y revienta el hormigón." },
+   { "title": "Echa el hormigón", "text": "Moja la zanja, sin charcos, y vierte desde poca altura en capas de 30 cm. Pincha cada capa con una barra o un vibrador para sacar el aire." },
+   { "title": "Nivela y cura", "text": "Alisa arriba con una tabla y el nivel. Tápalo con plástico y mójalo 7 días. Espera al menos ese tiempo antes de levantar el muro." }
+  ],
+  "mistakes": ["Apoyar el cimiento en tierra removida", "Dejar el hierro pegado al suelo", "Cargar el cimiento al día siguiente"]
+ },
+ "en": {
+  "tools": ["Stakes, string and tape measure", "Pick and shovel", "Spirit level", "Tamper", "Tying wire and pincers"],
+  "materials": ["1:2:3 concrete and a little 1:3:6 for the bottom", "Ready-made trench reinforcement cage", "Plastic or mortar spacers", "Plastic sheet for covering"],
+  "safety": ["Find out first where electricity, water and gas run", "Do not go into trenches deeper than 1 m without supporting the sides", "Cap the ends of the bars"],
+  "steps": [
+   { "title": "Mark out with string", "text": "Drive stakes outside the work area and stretch two strings 40 cm apart. Mark the ground with plaster or lime along them." },
+   { "title": "Dig the trench", "text": "Dig about 40 cm wide and 40 cm deep, until you reach firm ground. Keep the soil more than half a metre from the edge.", "tip": "Where there is hard frost or soft ground you need to go deeper. Ask a local professional." },
+   { "title": "Level the bottom", "text": "Remove loose soil, tamp it down and pour 5 cm of lean concrete. Check that it is level and wait until the next day." },
+   { "title": "Place the steel", "text": "Set the cage on spacers, 5 cm from the bottom and sides. If the steel touches the soil it rusts and bursts the concrete." },
+   { "title": "Pour the concrete", "text": "Wet the trench without leaving puddles and pour from a low height in 30 cm layers. Poke each layer with a bar or vibrator to let the air out." },
+   { "title": "Level and cure", "text": "Smooth the top with a board and the level. Cover it with plastic and keep it wet for 7 days. Wait at least that long before building the wall." }
+  ],
+  "mistakes": ["Resting the footing on loosened soil", "Leaving the steel on the ground", "Loading the footing the next day"]
+ },
+ "pt": {
+  "tools": ["Estacas, fio e fita métrica", "Picareta e pá", "Nível", "Maço de compactar", "Arame de atar e turquês"],
+  "materials": ["Betão 1:2:3 e um pouco de 1:3:6 para o fundo", "Armadura de vala já montada", "Espaçadores de plástico ou argamassa", "Plástico para tapar"],
+  "safety": ["Saiba antes por onde passam luz, água e gás", "Não entre em valas com mais de 1 m sem escorar as paredes", "Tape as pontas dos varões"],
+  "steps": [
+   { "title": "Marque com fios", "text": "Crave estacas fora da zona de trabalho e estique dois fios a 40 cm um do outro. Marque o chão com gesso ou cal ao longo deles." },
+   { "title": "Abra a vala", "text": "Cave cerca de 40 cm de largura e 40 de fundo, até encontrar terra firme. Deixe a terra a mais de meio metro da borda.", "tip": "Onde há geada forte ou solo mole é preciso ir mais fundo. Pergunte a um técnico da zona." },
+   { "title": "Regularize o fundo", "text": "Tire a terra solta, compacte e deite 5 cm de betão pobre. Veja se fica de nível e espere pelo dia seguinte." },
+   { "title": "Coloque o ferro", "text": "Ponha a armadura sobre espaçadores, a 5 cm do fundo e das paredes. Se o ferro toca na terra, enferruja e rebenta o betão." },
+   { "title": "Deite o betão", "text": "Molhe a vala, sem poças, e deite de pouca altura em camadas de 30 cm. Pique cada camada com um varão ou um vibrador para tirar o ar." },
+   { "title": "Nivele e cure", "text": "Alise por cima com uma tábua e o nível. Tape com plástico e molhe durante 7 dias. Espere pelo menos esse tempo antes de levantar o muro." }
+  ],
+  "mistakes": ["Assentar a fundação em terra remexida", "Deixar o ferro encostado ao chão", "Carregar a fundação no dia seguinte"]
+ },
+ "fr": {
+  "tools": ["Piquets, cordeau et mètre", "Pioche et pelle", "Niveau", "Dame à tasser", "Fil à ligaturer et tenailles"],
+  "materials": ["Béton 1:2:3 et un peu de 1:3:6 pour le fond", "Armature de tranchée prête à poser", "Cales en plastique ou en mortier", "Bâche plastique"],
+  "safety": ["Repérez d’abord électricité, eau et gaz", "N’entrez pas dans une tranchée de plus de 1 m sans étayer les parois", "Protégez les bouts des barres"],
+  "steps": [
+   { "title": "Tracez au cordeau", "text": "Plantez des piquets hors de la zone de travail et tendez deux cordeaux à 40 cm l’un de l’autre. Marquez le sol au plâtre ou à la chaux." },
+   { "title": "Creusez la tranchée", "text": "Creusez environ 40 cm de large et 40 de profondeur, jusqu’à la terre ferme. Laissez la terre à plus d’un demi-mètre du bord.", "tip": "En cas de fort gel ou de sol mou, il faut descendre davantage. Demandez à un professionnel de la région." },
+   { "title": "Égalisez le fond", "text": "Enlevez la terre meuble, tassez et coulez 5 cm de béton maigre. Vérifiez le niveau et attendez le lendemain." },
+   { "title": "Placez l’acier", "text": "Posez l’armature sur des cales, à 5 cm du fond et des parois. Si l’acier touche la terre, il rouille et fait éclater le béton." },
+   { "title": "Coulez le béton", "text": "Mouillez la tranchée, sans flaques, et versez de faible hauteur par couches de 30 cm. Piquez chaque couche avec une barre ou un vibreur pour chasser l’air." },
+   { "title": "Nivelez et curez", "text": "Lissez le dessus avec une planche et le niveau. Couvrez de plastique et mouillez pendant 7 jours. Attendez au moins ce délai avant de monter le mur." }
+  ],
+  "mistakes": ["Poser la fondation sur de la terre remuée", "Laisser l’acier contre le sol", "Charger la fondation dès le lendemain"]
+ }
+}
