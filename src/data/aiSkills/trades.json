@@ -1,0 +1,669 @@
+[
+ {
+  "skill": "job-quote",
+  "icon": "🧮",
+  "front": [
+   "allowed-tools: Bash(python3 \"${CLAUDE_SKILL_DIR}/scripts/quote.py\" *)"
+  ],
+  "files": [
+   "scripts/quote.py",
+   "data/visit.md",
+   "data/prices.csv",
+   "data/job.csv"
+  ],
+  "es": {
+   "title": "Presupuestos",
+   "text": "Convierte las notas de la visita en un presupuesto con partidas, impuestos y condiciones.",
+   "use": "Úsala cuando se pida un presupuesto.",
+   "steps": [
+    "Lee las notas de data/visit.md y escribe las partidas en data/job.csv con los códigos de data/prices.csv.",
+    "Enseña las cantidades y espera confirmación.",
+    "Ejecuta: python3 \"${CLAUDE_SKILL_DIR}/scripts/quote.py\" data/job.csv data/prices.csv 21. El último número es el impuesto en %.",
+    "Usa los importes del script. Si algo no tiene precio, dilo: no lo inventes.",
+    "Redacta el presupuesto: partidas, total, qué no incluye y validez de 30 días."
+   ],
+   "result": "4 enchufes      74,00\n6 focos led    144,00\n5 horas        175,00\nBase           393,00\nIVA 21 %        82,53\nTotal          475,53 €\n\nNo incluye: pintura ni albañilería",
+   "data": {
+    "visit.md": "- Cocina: 4 enchufes nuevos\n- Pasillo: 6 focos led\n- Unas 5 horas de trabajo",
+    "prices.csv": "code,what,unit,price\nSOCKET,Enchufe,ud,18.50\nLED,Foco led,ud,24.00\nHOUR,Mano de obra,h,35.00",
+    "job.csv": "code,quantity\nSOCKET,4\nLED,6\nHOUR,5"
+   }
+  },
+  "en": {
+   "title": "Quotes",
+   "text": "Turns your site-visit notes into a quote with items, tax and conditions.",
+   "use": "Use it when asked for a quote.",
+   "steps": [
+    "Read the notes in data/visit.md and write the items in data/job.csv using the codes in data/prices.csv.",
+    "Show the quantities and wait for confirmation.",
+    "Run: python3 \"${CLAUDE_SKILL_DIR}/scripts/quote.py\" data/job.csv data/prices.csv 20. The last number is the tax in %.",
+    "Use the script's amounts. If something has no price, say so: do not make one up.",
+    "Write the quote: items, total, what is not included and 30-day validity."
+   ],
+   "result": "4 sockets        74.00\n6 LED spots     144.00\n5 hours         175.00\nSubtotal        393.00\nVAT 20%          78.60\nTotal          €471.60\n\nNot included: painting or masonry",
+   "data": {
+    "visit.md": "- Kitchen: 4 new sockets\n- Hallway: 6 LED spotlights\n- About 5 hours of work",
+    "prices.csv": "code,what,unit,price\nSOCKET,Socket,unit,18.50\nLED,LED spotlight,unit,24.00\nHOUR,Labour,h,35.00",
+    "job.csv": "code,quantity\nSOCKET,4\nLED,6\nHOUR,5"
+   }
+  },
+  "pt": {
+   "title": "Orçamentos",
+   "text": "Transforma as notas da visita num orçamento com artigos, impostos e condições.",
+   "use": "Usar quando se pedir um orçamento.",
+   "steps": [
+    "Lê as notas de data/visit.md e escreve os artigos em data/job.csv com os códigos de data/prices.csv.",
+    "Mostra as quantidades e espera confirmação.",
+    "Executa: python3 \"${CLAUDE_SKILL_DIR}/scripts/quote.py\" data/job.csv data/prices.csv 23. O último número é o imposto em %.",
+    "Usa os valores do script. Se algo não tiver preço, diz: não o inventes.",
+    "Redige o orçamento: artigos, total, o que não inclui e validade de 30 dias."
+   ],
+   "result": "4 tomadas        74,00\n6 focos led     144,00\n5 horas         175,00\nBase            393,00\nIVA 23%          90,39\nTotal           483,39 €\n\nNão inclui: pintura nem alvenaria",
+   "data": {
+    "visit.md": "- Cozinha: 4 tomadas novas\n- Corredor: 6 focos led\n- Cerca de 5 horas de trabalho",
+    "prices.csv": "code,what,unit,price\nSOCKET,Tomada,un,18.50\nLED,Foco led,un,24.00\nHOUR,Mão de obra,h,35.00",
+    "job.csv": "code,quantity\nSOCKET,4\nLED,6\nHOUR,5"
+   }
+  },
+  "fr": {
+   "title": "Devis",
+   "text": "Transforme vos notes de visite en devis avec les postes, la taxe et les conditions.",
+   "use": "À utiliser quand on demande un devis.",
+   "steps": [
+    "Lis les notes de data/visit.md et écris les postes dans data/job.csv avec les codes de data/prices.csv.",
+    "Montre les quantités et attends la confirmation.",
+    "Exécute : python3 \"${CLAUDE_SKILL_DIR}/scripts/quote.py\" data/job.csv data/prices.csv 20. Le dernier nombre est la taxe en %.",
+    "Utilise les montants du script. Si un poste n’a pas de prix, dis-le : n’en invente pas.",
+    "Rédige le devis : postes, total, ce qui n’est pas inclus et validité de 30 jours."
+   ],
+   "result": "4 prises         74,00\n6 spots LED     144,00\n5 heures        175,00\nTotal HT        393,00\nTVA 20 %         78,60\nTotal TTC       471,60 €\n\nNon inclus : peinture et maçonnerie",
+   "data": {
+    "visit.md": "- Cuisine : 4 prises neuves\n- Couloir : 6 spots LED\n- Environ 5 heures de travail",
+    "prices.csv": "code,what,unit,price\nSOCKET,Prise,u,18.50\nLED,Spot LED,u,24.00\nHOUR,Main-d’œuvre,h,35.00",
+    "job.csv": "code,quantity\nSOCKET,4\nLED,6\nHOUR,5"
+   }
+  }
+ },
+ {
+  "skill": "job-report",
+  "icon": "🔧",
+  "args": "sink-repair",
+  "front": [
+   "argument-hint: \"[folder]\""
+  ],
+  "files": [],
+  "es": {
+   "title": "Parte de trabajo",
+   "text": "Con tus notas y fotos, redacta el parte para el cliente y la lista de material gastado.",
+   "use": "Úsala al terminar una visita o reparación.",
+   "steps": [
+    "Lee las notas y fotos de jobs/$ARGUMENTS/.",
+    "Redacta el parte sin tecnicismos: problema, qué se ha hecho, estado final y recomendaciones.",
+    "Lista aparte el material usado y las horas, tal como están en las notas.",
+    "Si una foto muestra algo que no está en las notas, pregúntalo. No lo afirmes.",
+    "No incluyas la dirección ni el nombre del cliente: déjalos en blanco para rellenar."
+   ],
+   "result": "Problema: goteo bajo el fregadero\nTrabajo: cambio del sifón y de dos juntas\nEstado: sin fugas tras 15 minutos de prueba\nConsejo: revisar la llave de paso este año\n\nMaterial: 1 sifón, 2 juntas. Tiempo: 1,5 h"
+  },
+  "en": {
+   "title": "Job report",
+   "text": "From your notes and photos, writes the report for the customer and the list of materials used.",
+   "use": "Use it after finishing a visit or repair.",
+   "steps": [
+    "Read the notes and photos in jobs/$ARGUMENTS/.",
+    "Write the report without jargon: problem, what was done, final state and advice.",
+    "List the materials used and the hours separately, as they are in the notes.",
+    "If a photo shows something that is not in the notes, ask about it. Do not state it as fact.",
+    "Leave out the customer's address and name: leave blanks to fill in."
+   ],
+   "result": "Problem: drip under the sink\nWork: replaced the trap and two seals\nState: no leaks after a 15-minute test\nAdvice: check the stopcock this year\n\nMaterials: 1 trap, 2 seals. Time: 1.5 h"
+  },
+  "pt": {
+   "title": "Relatório de trabalho",
+   "text": "Com as suas notas e fotos, redige o relatório para o cliente e a lista de material gasto.",
+   "use": "Usar ao terminar uma visita ou reparação.",
+   "steps": [
+    "Lê as notas e fotos de jobs/$ARGUMENTS/.",
+    "Redige o relatório sem termos técnicos: problema, o que se fez, estado final e recomendações.",
+    "Lista à parte o material usado e as horas, tal como estão nas notas.",
+    "Se uma foto mostrar algo que não está nas notas, pergunta. Não o afirmes.",
+    "Não incluas a morada nem o nome do cliente: deixa-os em branco para preencher."
+   ],
+   "result": "Problema: pinga debaixo do lava-loiça\nTrabalho: troca do sifão e de duas juntas\nEstado: sem fugas após 15 minutos de teste\nConselho: rever a torneira de corte este ano\n\nMaterial: 1 sifão, 2 juntas. Tempo: 1,5 h"
+  },
+  "fr": {
+   "title": "Rapport d’intervention",
+   "text": "À partir de vos notes et photos, rédige le rapport pour le client et la liste du matériel utilisé.",
+   "use": "À utiliser après une visite ou une réparation.",
+   "steps": [
+    "Lis les notes et les photos de jobs/$ARGUMENTS/.",
+    "Rédige le rapport sans jargon : problème, travail effectué, état final et conseils.",
+    "Liste à part le matériel utilisé et les heures, tels qu’ils sont dans les notes.",
+    "Si une photo montre quelque chose qui n’est pas dans les notes, pose la question. Ne l’affirme pas.",
+    "N’indique ni l’adresse ni le nom du client : laisse-les en blanc à remplir."
+   ],
+   "result": "Problème : fuite sous l’évier\nTravail : remplacement du siphon et de deux joints\nÉtat : aucune fuite après 15 minutes d’essai\nConseil : contrôler le robinet d’arrêt cette année\n\nMatériel : 1 siphon, 2 joints. Durée : 1,5 h"
+  }
+ },
+ {
+  "skill": "materials-list",
+  "icon": "🔩",
+  "files": [],
+  "es": {
+   "title": "Lista de material",
+   "text": "Convierte las notas de la obra en una lista de compra con cantidades y margen de merma.",
+   "use": "Úsala cuando haya que preparar el material de un trabajo.",
+   "steps": [
+    "Trabajo: $ARGUMENTS, más las notas de data/visit.md si existen.",
+    "Lista el material por fases: proteger, desmontar, instalar y rematar.",
+    "Añade un 10 % de merma en lo que se corta y dilo.",
+    "Separa lo que suele haber en la furgoneta. Las medidas las confirma la persona."
+   ],
+   "result": "Instalar: 4,4 m² de azulejo (4 + 10 %), 1 grifo, 2 latiguillos\nRematar: silicona, lechada\nYa en furgoneta: teflón, tacos",
+   "args": "baño, 4 m2 de azulejos, grifo nuevo"
+  },
+  "en": {
+   "title": "Materials list",
+   "text": "Turns your job notes into a shopping list with quantities and an allowance for waste.",
+   "use": "Use it when preparing the materials for a job.",
+   "steps": [
+    "Job: $ARGUMENTS, plus the notes in data/visit.md if they exist.",
+    "List the materials by stage: protect, remove, install and finish.",
+    "Add 10% waste to anything that is cut and say so.",
+    "Separate what is usually in the van. A person confirms the measurements."
+   ],
+   "result": "Install: 4.4 m² of tiles (4 + 10%), 1 tap, 2 hoses\nFinish: silicone, grout\nAlready in the van: thread tape, plugs",
+   "args": "bathroom, 4 m2 of tiles, new tap"
+  },
+  "pt": {
+   "title": "Lista de material",
+   "text": "Transforma as notas da obra numa lista de compras com quantidades e margem de desperdício.",
+   "use": "Usar quando for preciso preparar o material de um trabalho.",
+   "steps": [
+    "Trabalho: $ARGUMENTS, mais as notas de data/visit.md se existirem.",
+    "Lista o material por fases: proteger, desmontar, instalar e rematar.",
+    "Acrescenta 10% de desperdício no que se corta e diz.",
+    "Separa o que costuma haver na carrinha. As medidas são confirmadas pela pessoa."
+   ],
+   "result": "Instalar: 4,4 m² de azulejo (4 + 10%), 1 torneira, 2 tubos flexíveis\nRematar: silicone, betume\nJá na carrinha: teflon, buchas",
+   "args": "casa de banho, 4 m2 de azulejos, torneira nova"
+  },
+  "fr": {
+   "title": "Liste de matériel",
+   "text": "Transforme vos notes de chantier en liste d’achats avec quantités et marge de perte.",
+   "use": "À utiliser quand il faut préparer le matériel d’un chantier.",
+   "steps": [
+    "Chantier : $ARGUMENTS, plus les notes de data/visit.md si elles existent.",
+    "Liste le matériel par étape : protéger, démonter, installer et finir.",
+    "Ajoute 10 % de perte sur ce qui se découpe et dis-le.",
+    "Sépare ce qu’il y a d’habitude dans le fourgon. Les mesures sont confirmées par la personne."
+   ],
+   "result": "Installer : 4,4 m² de carrelage (4 + 10 %), 1 robinet, 2 flexibles\nFinir : silicone, joint\nDéjà dans le fourgon : téflon, chevilles",
+   "args": "salle de bain, 4 m2 de carrelage, robinet neuf"
+  }
+ },
+ {
+  "skill": "day-route",
+  "icon": "🗺️",
+  "cron": "0 7 * * 1-5",
+  "files": [
+   "data/visits.csv"
+  ],
+  "es": {
+   "title": "Orden de las visitas",
+   "text": "Ordena las visitas del día por zona y hora, y dice qué herramientas cargar.",
+   "use": "Úsala cuando se pregunte por las visitas de hoy.",
+   "steps": [
+    "Lee data/visits.csv y quédate con las de hoy.",
+    "Respeta las horas fijas y agrupa el resto por zona.",
+    "Deja 20 minutos entre visitas y avisa si no caben todas.",
+    "Lista las herramientas y el material para cargar antes de salir."
+   ],
+   "result": "9:00 Norte, caldera (hora fija)\n10:30 Norte, grifo\n12:30 Centro, enchufes\n\nCargar: purgador, llave grifa, tester",
+   "data": {
+    "visits.csv": "date,time,area,job,minutes\n2027-01-08,9:00,Norte,caldera,60\n2027-01-08,,Centro,enchufes,90\n2027-01-08,,Norte,grifo,45"
+   }
+  },
+  "en": {
+   "title": "Order of visits",
+   "text": "Sorts the day's visits by area and time and says which tools to load.",
+   "use": "Use it when asked about today's visits.",
+   "steps": [
+    "Read data/visits.csv and keep today's.",
+    "Respect fixed times and group the rest by area.",
+    "Leave 20 minutes between visits and warn if they do not all fit.",
+    "List the tools and materials to load before leaving."
+   ],
+   "result": "9:00 North, boiler (fixed time)\n10:30 North, tap\n12:30 Centre, sockets\n\nLoad: bleed key, pipe wrench, tester",
+   "data": {
+    "visits.csv": "date,time,area,job,minutes\n2027-01-08,9:00,North,boiler,60\n2027-01-08,,Centre,sockets,90\n2027-01-08,,North,tap,45"
+   }
+  },
+  "pt": {
+   "title": "Ordem das visitas",
+   "text": "Ordena as visitas do dia por zona e hora, e diz que ferramentas carregar.",
+   "use": "Usar quando se perguntar pelas visitas de hoje.",
+   "steps": [
+    "Lê data/visits.csv e fica com as de hoje.",
+    "Respeita as horas fixas e agrupa o resto por zona.",
+    "Deixa 20 minutos entre visitas e avisa se não couberem todas.",
+    "Lista as ferramentas e o material a carregar antes de sair."
+   ],
+   "result": "9:00 Norte, caldeira (hora fixa)\n10:30 Norte, torneira\n12:30 Centro, tomadas\n\nCarregar: purgador, chave de tubos, multímetro",
+   "data": {
+    "visits.csv": "date,time,area,job,minutes\n2027-01-08,9:00,Norte,caldeira,60\n2027-01-08,,Centro,tomadas,90\n2027-01-08,,Norte,torneira,45"
+   }
+  },
+  "fr": {
+   "title": "Ordre des visites",
+   "text": "Classe les visites du jour par secteur et par heure, et dit quels outils charger.",
+   "use": "À utiliser quand on demande les visites du jour.",
+   "steps": [
+    "Lis data/visits.csv et garde celles du jour.",
+    "Respecte les heures fixes et regroupe le reste par secteur.",
+    "Laisse 20 minutes entre deux visites et préviens si tout ne tient pas.",
+    "Liste les outils et le matériel à charger avant de partir."
+   ],
+   "result": "9 h Nord, chaudière (heure fixe)\n10 h 30 Nord, robinet\n12 h 30 Centre, prises\n\nCharger : clé de purge, clé serre-tube, testeur",
+   "data": {
+    "visits.csv": "date,time,area,job,minutes\n2027-01-08,9:00,Nord,chaudière,60\n2027-01-08,,Centre,prises,90\n2027-01-08,,Nord,robinet,45"
+   }
+  }
+ },
+ {
+  "skill": "van-stock",
+  "icon": "🚐",
+  "cron": "0 17 * * 5",
+  "front": [
+   "allowed-tools: Bash(python3 \"${CLAUDE_SKILL_DIR}/scripts/stock.py\" *)"
+  ],
+  "files": [
+   "scripts/stock.py",
+   "data/van.csv"
+  ],
+  "es": {
+   "title": "Repuestos de la furgoneta",
+   "text": "Avisa de los repuestos que se acaban para no quedarte a medias en una visita.",
+   "use": "Úsala cuando se pregunte qué falta en la furgoneta.",
+   "steps": [
+    "Ejecuta: python3 \"${CLAUDE_SKILL_DIR}/scripts/stock.py\" data/van.csv 14",
+    "Usa las cifras y fechas del script tal cual. No calcules nada por tu cuenta.",
+    "Ordena por urgencia y agrupa por almacén.",
+    "Prepara la lista de compra para el lunes. No hagas el pedido."
+   ],
+   "result": "Latiguillo: quedan 6 días, comprar 5\nSilicona: quedan 10 días, comprar 6\n\nTacos: hay de sobra",
+   "data": {
+    "van.csv": "product,units,sold_30_days,delivery_days\nLatiguillo,3,15,1\nSilicona,4,12,10\nTacos,200,60,2"
+   }
+  },
+  "en": {
+   "title": "Van spares",
+   "text": "Warns about spares running out so you are not caught short on a visit.",
+   "use": "Use it when asked what is missing from the van.",
+   "steps": [
+    "Run: python3 \"${CLAUDE_SKILL_DIR}/scripts/stock.py\" data/van.csv 14",
+    "Use the script's figures and dates as they are. Do not work anything out yourself.",
+    "Sort by urgency and group by warehouse.",
+    "Prepare the shopping list for Monday. Do not place the order."
+   ],
+   "result": "Hose: 6 days left, buy 5\nSilicone: 10 days left, buy 6\n\nPlugs: plenty",
+   "data": {
+    "van.csv": "product,units,sold_30_days,delivery_days\nHose,3,15,1\nSilicone,4,12,10\nPlugs,200,60,2"
+   }
+  },
+  "pt": {
+   "title": "Peças da carrinha",
+   "text": "Avisa das peças que estão a acabar para não ficar a meio numa visita.",
+   "use": "Usar quando se perguntar o que falta na carrinha.",
+   "steps": [
+    "Executa: python3 \"${CLAUDE_SKILL_DIR}/scripts/stock.py\" data/van.csv 14",
+    "Usa os números e as datas do script tal como estão. Não calcules nada por ti.",
+    "Ordena por urgência e agrupa por armazém.",
+    "Prepara a lista de compras para segunda. Não faças a encomenda."
+   ],
+   "result": "Tubo flexível: restam 6 dias, comprar 5\nSilicone: restam 10 dias, comprar 6\n\nBuchas: há de sobra",
+   "data": {
+    "van.csv": "product,units,sold_30_days,delivery_days\nTubo flexível,3,15,1\nSilicone,4,12,10\nBuchas,200,60,2"
+   }
+  },
+  "fr": {
+   "title": "Pièces du fourgon",
+   "text": "Prévient quand des pièces vont manquer pour ne pas être bloqué en visite.",
+   "use": "À utiliser quand on demande ce qui manque dans le fourgon.",
+   "steps": [
+    "Exécute : python3 \"${CLAUDE_SKILL_DIR}/scripts/stock.py\" data/van.csv 14",
+    "Utilise les chiffres et les dates du script tels quels. Ne calcule rien toi-même.",
+    "Trie par urgence et regroupe par magasin.",
+    "Prépare la liste d’achats pour lundi. Ne passe pas la commande."
+   ],
+   "result": "Flexible : 6 jours restants, acheter 5\nSilicone : 10 jours restants, acheter 6\n\nChevilles : largement assez",
+   "data": {
+    "van.csv": "product,units,sold_30_days,delivery_days\nFlexible,3,15,1\nSilicone,4,12,10\nChevilles,200,60,2"
+   }
+  }
+ },
+ {
+  "skill": "hours-by-job",
+  "icon": "⏱️",
+  "cron": "30 17 * * 5",
+  "front": [
+   "allowed-tools: Bash(python3 \"${CLAUDE_SKILL_DIR}/scripts/total.py\" *)"
+  ],
+  "files": [
+   "scripts/total.py",
+   "data/work.csv"
+  ],
+  "es": {
+   "title": "Horas por obra",
+   "text": "Suma las horas de cada obra y las compara con las presupuestadas.",
+   "use": "Úsala cuando se pregunte cuántas horas lleva una obra.",
+   "steps": [
+    "Ejecuta: python3 \"${CLAUDE_SKILL_DIR}/scripts/total.py\" data/work.csv job hours",
+    "Usa las cifras y fechas del script tal cual. No calcules nada por tu cuenta.",
+    "Compara con las horas presupuestadas de data/work.csv.",
+    "Señala las obras por encima del 80 % y pregunta qué falta por hacer."
+   ],
+   "result": "Baño: 21,00 de 24 h (88 %): vigilar\nCocina: 8,50 de 40 h",
+   "data": {
+    "work.csv": "date,job,person,hours,budget\n2026-12-28,Baño,A,8,24\n2026-12-29,Baño,A,8,24\n2026-12-30,Baño,B,5,24\n2026-12-31,Cocina,A,8.5,40"
+   }
+  },
+  "en": {
+   "title": "Hours per job",
+   "text": "Adds up the hours on each job and compares them with the quote.",
+   "use": "Use it when asked how many hours a job has taken.",
+   "steps": [
+    "Run: python3 \"${CLAUDE_SKILL_DIR}/scripts/total.py\" data/work.csv job hours",
+    "Use the script's figures and dates as they are. Do not work anything out yourself.",
+    "Compare with the quoted hours in data/work.csv.",
+    "Point out jobs above 80% and ask what is left to do."
+   ],
+   "result": "Bathroom: 21.00 of 24 h (88%): watch\nKitchen: 8.50 of 40 h",
+   "data": {
+    "work.csv": "date,job,person,hours,budget\n2026-12-28,Bathroom,A,8,24\n2026-12-29,Bathroom,A,8,24\n2026-12-30,Bathroom,B,5,24\n2026-12-31,Kitchen,A,8.5,40"
+   }
+  },
+  "pt": {
+   "title": "Horas por obra",
+   "text": "Soma as horas de cada obra e compara-as com as orçamentadas.",
+   "use": "Usar quando se perguntar quantas horas leva uma obra.",
+   "steps": [
+    "Executa: python3 \"${CLAUDE_SKILL_DIR}/scripts/total.py\" data/work.csv job hours",
+    "Usa os números e as datas do script tal como estão. Não calcules nada por ti.",
+    "Compara com as horas orçamentadas de data/work.csv.",
+    "Assinala as obras acima de 80% e pergunta o que falta fazer."
+   ],
+   "result": "Casa de banho: 21,00 de 24 h (88%): vigiar\nCozinha: 8,50 de 40 h",
+   "data": {
+    "work.csv": "date,job,person,hours,budget\n2026-12-28,Casa de banho,A,8,24\n2026-12-29,Casa de banho,A,8,24\n2026-12-30,Casa de banho,B,5,24\n2026-12-31,Cozinha,A,8.5,40"
+   }
+  },
+  "fr": {
+   "title": "Heures par chantier",
+   "text": "Additionne les heures de chaque chantier et les compare au devis.",
+   "use": "À utiliser quand on demande combien d’heures a pris un chantier.",
+   "steps": [
+    "Exécute : python3 \"${CLAUDE_SKILL_DIR}/scripts/total.py\" data/work.csv job hours",
+    "Utilise les chiffres et les dates du script tels quels. Ne calcule rien toi-même.",
+    "Compare aux heures prévues dans data/work.csv.",
+    "Signale les chantiers au-dessus de 80 % et demande ce qui reste à faire."
+   ],
+   "result": "Salle de bain : 21,00 h sur 24 (88 %) : à surveiller\nCuisine : 8,50 h sur 40",
+   "data": {
+    "work.csv": "date,job,person,hours,budget\n2026-12-28,Salle de bain,A,8,24\n2026-12-29,Salle de bain,A,8,24\n2026-12-30,Salle de bain,B,5,24\n2026-12-31,Cuisine,A,8.5,40"
+   }
+  }
+ },
+ {
+  "skill": "tool-checks",
+  "icon": "🧰",
+  "cron": "0 8 * * 1",
+  "front": [
+   "allowed-tools: Bash(python3 \"${CLAUDE_SKILL_DIR}/scripts/due.py\" *)"
+  ],
+  "files": [
+   "scripts/due.py",
+   "data/tools.csv"
+  ],
+  "es": {
+   "title": "Revisión de herramientas",
+   "text": "Recuerda calibraciones, ITV de la furgoneta, extintores y arneses que hay que revisar.",
+   "use": "Úsala cuando se pregunte qué revisiones tocan.",
+   "steps": [
+    "Ejecuta: python3 \"${CLAUDE_SKILL_DIR}/scripts/due.py\" data/tools.csv 30",
+    "Usa las cifras y fechas del script tal cual. No calcules nada por tu cuenta.",
+    "Pon primero lo que afecta a la seguridad.",
+    "Di qué no se debe usar si la revisión ya ha vencido y a quién hay que llamar."
+   ],
+   "result": "11 de enero: arnés. No usarlo si pasa la fecha.\n25 de enero: ITV de la furgoneta. Pedir cita ya.",
+   "data": {
+    "tools.csv": "date,what,repeat\n2026-01-11,Arnés,year\n2026-01-25,ITV de la furgoneta,year\n2026-05-02,Extintor,year"
+   }
+  },
+  "en": {
+   "title": "Tool checks",
+   "text": "Reminds you of calibrations, the van's inspection, extinguishers and harnesses to check.",
+   "use": "Use it when asked which checks are due.",
+   "steps": [
+    "Run: python3 \"${CLAUDE_SKILL_DIR}/scripts/due.py\" data/tools.csv 30",
+    "Use the script's figures and dates as they are. Do not work anything out yourself.",
+    "Put first whatever affects safety.",
+    "Say what must not be used if the check is overdue and who to call."
+   ],
+   "result": "11 January: harness. Do not use it after that date.\n25 January: van inspection. Book now.",
+   "data": {
+    "tools.csv": "date,what,repeat\n2026-01-11,Harness,year\n2026-01-25,Van inspection,year\n2026-05-02,Fire extinguisher,year"
+   }
+  },
+  "pt": {
+   "title": "Revisão de ferramentas",
+   "text": "Lembra calibrações, inspeção da carrinha, extintores e arneses a rever.",
+   "use": "Usar quando se perguntar que revisões estão na altura.",
+   "steps": [
+    "Executa: python3 \"${CLAUDE_SKILL_DIR}/scripts/due.py\" data/tools.csv 30",
+    "Usa os números e as datas do script tal como estão. Não calcules nada por ti.",
+    "Põe primeiro o que afeta a segurança.",
+    "Diz o que não se deve usar se a revisão já passou e a quem ligar."
+   ],
+   "result": "11 de janeiro: arnês. Não usar depois dessa data.\n25 de janeiro: inspeção da carrinha. Marcar já.",
+   "data": {
+    "tools.csv": "date,what,repeat\n2026-01-11,Arnês,year\n2026-01-25,Inspeção da carrinha,year\n2026-05-02,Extintor,year"
+   }
+  },
+  "fr": {
+   "title": "Contrôle des outils",
+   "text": "Rappelle étalonnages, contrôle technique, extincteurs et harnais à vérifier.",
+   "use": "À utiliser quand on demande quels contrôles sont à faire.",
+   "steps": [
+    "Exécute : python3 \"${CLAUDE_SKILL_DIR}/scripts/due.py\" data/tools.csv 30",
+    "Utilise les chiffres et les dates du script tels quels. Ne calcule rien toi-même.",
+    "Mets d’abord ce qui touche à la sécurité.",
+    "Dis ce qu’il ne faut plus utiliser si la date est dépassée et qui appeler."
+   ],
+   "result": "11 janvier : harnais. Ne plus l’utiliser après cette date.\n25 janvier : contrôle technique. Prendre rendez-vous.",
+   "data": {
+    "tools.csv": "date,what,repeat\n2026-01-11,Harnais,year\n2026-01-25,Contrôle technique du fourgon,year\n2026-05-02,Extincteur,year"
+   }
+  }
+ },
+ {
+  "skill": "job-questions",
+  "icon": "📞",
+  "files": [],
+  "es": {
+   "title": "Preguntas antes de ir",
+   "text": "Prepara las preguntas y fotos que pedir al cliente para llegar con lo necesario.",
+   "use": "Úsala cuando entre un aviso o una avería nueva.",
+   "steps": [
+    "Aviso: $ARGUMENTS.",
+    "Escribe cinco preguntas cortas y las tres fotos que más ayudan.",
+    "Di qué tres causas son las más probables y qué repuesto llevar para cada una.",
+    "Si huele a gas o hay agua cerca de la electricidad, pon primero: cortar y llamar a emergencias.",
+    "No envíes ni publiques nada: deja el texto listo para revisar."
+   ],
+   "result": "Fotos: caldera, llave de paso, grifo\nPregunta 1: ¿pasa también en el baño?\nProbable: llave cerrada, cartucho del grifo o caldera",
+   "args": "no sale agua caliente en la cocina"
+  },
+  "en": {
+   "title": "Questions before the visit",
+   "text": "Prepares the questions and photos to ask the customer for, so you arrive with what you need.",
+   "use": "Use it when a new call-out or fault comes in.",
+   "steps": [
+    "Call-out: $ARGUMENTS.",
+    "Write five short questions and the three most useful photos.",
+    "Name the three most likely causes and which spare to take for each.",
+    "If there is a smell of gas or water near electricity, put first: cut it off and call emergencies.",
+    "Do not send or publish anything: leave the text ready to review."
+   ],
+   "result": "Photos: boiler, stopcock, tap\nQuestion 1: does it happen in the bathroom too?\nLikely: closed valve, tap cartridge or boiler",
+   "args": "no hot water in the kitchen"
+  },
+  "pt": {
+   "title": "Perguntas antes da visita",
+   "text": "Prepara as perguntas e fotos a pedir ao cliente para chegar com o necessário.",
+   "use": "Usar quando entrar um pedido ou uma avaria nova.",
+   "steps": [
+    "Pedido: $ARGUMENTS.",
+    "Escreve cinco perguntas curtas e as três fotos que mais ajudam.",
+    "Diz as três causas mais prováveis e que peça levar para cada uma.",
+    "Se cheirar a gás ou houver água perto da eletricidade, põe primeiro: cortar e ligar para as emergências.",
+    "Não envies nem publiques nada: deixa o texto pronto para rever."
+   ],
+   "result": "Fotos: caldeira, torneira de corte, torneira\nPergunta 1: acontece também na casa de banho?\nProvável: válvula fechada, cartucho da torneira ou caldeira",
+   "args": "não há água quente na cozinha"
+  },
+  "fr": {
+   "title": "Questions avant la visite",
+   "text": "Prépare les questions et photos à demander au client pour arriver avec le nécessaire.",
+   "use": "À utiliser quand arrive un nouvel appel ou une panne.",
+   "steps": [
+    "Appel : $ARGUMENTS.",
+    "Écris cinq questions courtes et les trois photos les plus utiles.",
+    "Donne les trois causes les plus probables et la pièce à emporter pour chacune.",
+    "En cas d’odeur de gaz ou d’eau près de l’électricité, mets d’abord : couper et appeler les secours.",
+    "N’envoie et ne publie rien : laisse le texte prêt à relire."
+   ],
+   "result": "Photos : chaudière, robinet d’arrêt, robinet\nQuestion 1 : est-ce pareil dans la salle de bain ?\nProbable : vanne fermée, cartouche du robinet ou chaudière",
+   "args": "pas d’eau chaude à la cuisine"
+  }
+ },
+ {
+  "skill": "safety-sheet",
+  "icon": "🦺",
+  "files": [],
+  "es": {
+   "title": "Hoja de seguridad",
+   "text": "Prepara la lista de riesgos y protecciones de un trabajo para repasarla antes de empezar.",
+   "use": "Úsala cuando empiece un trabajo con riesgos.",
+   "steps": [
+    "Trabajo: $ARGUMENTS.",
+    "Lista los riesgos por orden de gravedad y la protección de cada uno.",
+    "Haz diez casillas para marcar en obra, con espacio para fecha y firma.",
+    "Di cuándo hay que parar el trabajo.",
+    "Recuerda que no sustituye el plan de prevención oficial."
+   ],
+   "result": "Riesgo: caída en altura → línea de vida y arnés\n[ ] Zona de abajo acordonada\n[ ] Viento por debajo del límite\n\nParar si: llueve o falta una protección",
+   "args": "cambiar tejas, 2 personas"
+  },
+  "en": {
+   "title": "Safety sheet",
+   "text": "Prepares the list of risks and protections for a job to go over before starting.",
+   "use": "Use it when a job with risks is about to start.",
+   "steps": [
+    "Job: $ARGUMENTS.",
+    "List the risks by severity and the protection for each.",
+    "Make ten boxes to tick on site, with room for date and signature.",
+    "Say when work must stop.",
+    "Remind me that it does not replace the official safety plan."
+   ],
+   "result": "Risk: fall from height → lifeline and harness\n[ ] Area below cordoned off\n[ ] Wind below the limit\n\nStop if: it rains or a protection is missing",
+   "args": "changing roof tiles, 2 people"
+  },
+  "pt": {
+   "title": "Folha de segurança",
+   "text": "Prepara a lista de riscos e proteções de um trabalho para rever antes de começar.",
+   "use": "Usar quando começar um trabalho com riscos.",
+   "steps": [
+    "Trabalho: $ARGUMENTS.",
+    "Lista os riscos por ordem de gravidade e a proteção de cada um.",
+    "Faz dez quadrados para marcar na obra, com espaço para data e assinatura.",
+    "Diz quando é preciso parar o trabalho.",
+    "Lembra que não substitui o plano de segurança oficial."
+   ],
+   "result": "Risco: queda em altura → linha de vida e arnês\n[ ] Zona de baixo vedada\n[ ] Vento abaixo do limite\n\nParar se: chover ou faltar uma proteção",
+   "args": "trocar telhas, 2 pessoas"
+  },
+  "fr": {
+   "title": "Fiche de sécurité",
+   "text": "Prépare la liste des risques et protections d’un chantier à revoir avant de commencer.",
+   "use": "À utiliser quand débute un chantier à risques.",
+   "steps": [
+    "Chantier : $ARGUMENTS.",
+    "Liste les risques par gravité et la protection de chacun.",
+    "Fais dix cases à cocher sur place, avec date et signature.",
+    "Dis quand il faut arrêter le travail.",
+    "Rappelle que cela ne remplace pas le plan de prévention officiel."
+   ],
+   "result": "Risque : chute de hauteur → ligne de vie et harnais\n[ ] Zone en bas balisée\n[ ] Vent sous la limite\n\nArrêter si : il pleut ou s’il manque une protection",
+   "args": "changer des tuiles, 2 personnes"
+  }
+ },
+ {
+  "skill": "progress-update",
+  "icon": "📸",
+  "args": "jobs/bathroom",
+  "files": [],
+  "es": {
+   "title": "Parte semanal para el cliente",
+   "text": "Resume el avance de la obra con fotos, lo que sigue y las decisiones que esperas.",
+   "use": "Úsala cuando haya que informar al cliente del avance.",
+   "steps": [
+    "Lee las notas y fotos de $ARGUMENTS de esta semana.",
+    "Escribe: hecho, siguiente semana, decisiones que necesitas y cambios de plazo.",
+    "Elige tres fotos y ponles un pie corto. Descarta las que muestren personas o datos.",
+    "Si hay retraso, dilo al principio con el motivo y la nueva fecha.",
+    "No envíes ni publiques nada: deja el texto listo para revisar."
+   ],
+   "result": "Hecho: fontanería y nivelado del suelo\nPróxima semana: azulejos\nDecidir antes del miércoles: color de la junta\nPlazo: sin cambios"
+  },
+  "en": {
+   "title": "Weekly update for the customer",
+   "text": "Sums up progress with photos, what comes next and the decisions you are waiting for.",
+   "use": "Use it when the customer needs a progress update.",
+   "steps": [
+    "Read this week's notes and photos in $ARGUMENTS.",
+    "Write: done, next week, decisions needed and changes to the deadline.",
+    "Choose three photos with a short caption. Leave out any showing people or details.",
+    "If there is a delay, say so first with the reason and the new date.",
+    "Do not send or publish anything: leave the text ready to review."
+   ],
+   "result": "Done: plumbing and floor levelling\nNext week: tiles\nDecide by Wednesday: grout colour\nDeadline: unchanged"
+  },
+  "pt": {
+   "title": "Ponto semanal para o cliente",
+   "text": "Resume o avanço da obra com fotos, o que se segue e as decisões que espera.",
+   "use": "Usar quando for preciso informar o cliente do avanço.",
+   "steps": [
+    "Lê as notas e fotos de $ARGUMENTS desta semana.",
+    "Escreve: feito, próxima semana, decisões necessárias e alterações de prazo.",
+    "Escolhe três fotos com uma legenda curta. Descarta as que mostrem pessoas ou dados.",
+    "Se houver atraso, diz logo no início com o motivo e a nova data.",
+    "Não envies nem publiques nada: deixa o texto pronto para rever."
+   ],
+   "result": "Feito: canalização e nivelamento do chão\nPróxima semana: azulejos\nDecidir até quarta: cor da junta\nPrazo: sem alterações"
+  },
+  "fr": {
+   "title": "Point hebdomadaire au client",
+   "text": "Résume l’avancement avec photos, la suite et les décisions attendues.",
+   "use": "À utiliser quand il faut informer le client de l’avancement.",
+   "steps": [
+    "Lis les notes et photos de la semaine dans $ARGUMENTS.",
+    "Écris : fait, semaine prochaine, décisions à prendre et changements de délai.",
+    "Choisis trois photos avec une légende courte. Écarte celles qui montrent des personnes ou des données.",
+    "En cas de retard, dis-le d’abord avec la raison et la nouvelle date.",
+    "N’envoie et ne publie rien : laisse le texte prêt à relire."
+   ],
+   "result": "Fait : plomberie et ragréage du sol\nSemaine prochaine : carrelage\nÀ décider avant mercredi : couleur des joints\nDélai : inchangé"
+  }
+ }
+]

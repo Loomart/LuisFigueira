@@ -1,0 +1,667 @@
+[
+ {
+  "skill": "school-bag",
+  "icon": "🎒",
+  "cron": "0 19 * * 0-4",
+  "files": [
+   "data/week.md"
+  ],
+  "es": {
+   "title": "Mochila y ropa de mañana",
+   "text": "Mira el horario de la semana y te dice qué preparar esta noche: deporte, libros, disfraz o autorización.",
+   "use": "Úsala por la noche o cuando se pregunte qué toca mañana.",
+   "steps": [
+    "Mira qué día es mañana. Si no hay cole, dilo y termina.",
+    "Lee data/week.md: horario fijo y avisos con fecha.",
+    "Haz una lista corta: mochila, ropa, comida y papeles por firmar.",
+    "Añade los avisos de los próximos tres días que necesiten compra o preparación.",
+    "No inventes nada que no esté en el fichero."
+   ],
+   "result": "Mañana, viernes\nMochila: flauta y cuaderno de música\nRopa: chándal\nPapeles: firmar la autorización del museo\n\nEl lunes: llevar una caja de cartón",
+   "data": {
+    "week.md": "# Cada semana\n- Lunes: biblioteca, devolver el libro\n- Miércoles: piscina, bañador y toalla\n- Viernes: música (flauta) y deporte (chándal)\n\n# Avisos\n- 2027-01-15: autorización firmada para el museo\n- 2027-01-18: caja de cartón para plástica"
+   }
+  },
+  "en": {
+   "title": "Bag and clothes for tomorrow",
+   "text": "Checks the weekly timetable and tells you what to get ready tonight: sports kit, books, costume or forms.",
+   "use": "Use it in the evening or when asked what is on tomorrow.",
+   "steps": [
+    "Check what day tomorrow is. If there is no school, say so and stop.",
+    "Read data/week.md: fixed timetable and dated notices.",
+    "Make a short list: bag, clothes, food and papers to sign.",
+    "Add notices for the next three days that need shopping or preparation.",
+    "Do not make up anything that is not in the file."
+   ],
+   "result": "Tomorrow, Friday\nBag: recorder and music notebook\nClothes: tracksuit\nPapers: sign the museum form\n\nOn Monday: bring a cardboard box",
+   "data": {
+    "week.md": "# Every week\n- Monday: library, return the book\n- Wednesday: swimming, swimsuit and towel\n- Friday: music (recorder) and sports (tracksuit)\n\n# Notices\n- 2027-01-15: signed form for the museum\n- 2027-01-18: cardboard box for art class"
+   }
+  },
+  "pt": {
+   "title": "Mochila e roupa de amanhã",
+   "text": "Vê o horário da semana e diz o que preparar esta noite: desporto, livros, disfarce ou autorização.",
+   "use": "Usar à noite ou quando se perguntar o que há amanhã.",
+   "steps": [
+    "Vê que dia é amanhã. Se não houver escola, diz isso e termina.",
+    "Lê data/week.md: horário fixo e avisos com data.",
+    "Faz uma lista curta: mochila, roupa, comida e papéis para assinar.",
+    "Acrescenta os avisos dos próximos três dias que precisem de compras ou preparação.",
+    "Não inventes nada que não esteja no ficheiro."
+   ],
+   "result": "Amanhã, sexta-feira\nMochila: flauta e caderno de música\nRoupa: fato de treino\nPapéis: assinar a autorização do museu\n\nNa segunda: levar uma caixa de cartão",
+   "data": {
+    "week.md": "# Todas as semanas\n- Segunda: biblioteca, devolver o livro\n- Quarta: piscina, fato de banho e toalha\n- Sexta: música (flauta) e desporto (fato de treino)\n\n# Avisos\n- 2027-01-15: autorização assinada para o museu\n- 2027-01-18: caixa de cartão para artes plásticas"
+   }
+  },
+  "fr": {
+   "title": "Cartable et vêtements de demain",
+   "text": "Regarde l’emploi du temps et vous dit quoi préparer ce soir : sport, livres, déguisement ou autorisation.",
+   "use": "À utiliser le soir ou quand on demande ce qu’il y a demain.",
+   "steps": [
+    "Regarde quel jour on sera demain. S’il n’y a pas école, dis-le et arrête-toi.",
+    "Lis data/week.md : emploi du temps fixe et avis datés.",
+    "Fais une courte liste : cartable, vêtements, repas et papiers à signer.",
+    "Ajoute les avis des trois prochains jours qui demandent un achat ou une préparation.",
+    "N’invente rien qui ne soit pas dans le fichier."
+   ],
+   "result": "Demain, vendredi\nCartable : flûte et cahier de musique\nVêtements : survêtement\nPapiers : signer l’autorisation du musée\n\nLundi : apporter une boîte en carton",
+   "data": {
+    "week.md": "# Chaque semaine\n- Lundi : bibliothèque, rendre le livre\n- Mercredi : piscine, maillot et serviette\n- Vendredi : musique (flûte) et sport (survêtement)\n\n# Avis\n- 2027-01-15 : autorisation signée pour le musée\n- 2027-01-18 : boîte en carton pour les arts plastiques"
+   }
+  }
+ },
+ {
+  "skill": "kids-plans",
+  "icon": "🧩",
+  "files": [
+   "data/kids.md"
+  ],
+  "es": {
+   "title": "Planes con peques",
+   "text": "Propone tres juegos o manualidades para hoy según la edad, el tiempo libre y lo que tienes en casa.",
+   "use": "Úsala cuando se pregunte qué hacer con los peques.",
+   "steps": [
+    "Lee data/kids.md: edades, gustos y materiales. No uses nombres.",
+    "Ten en cuenta lo que se pida ahora: $ARGUMENTS",
+    "Propón tres planes: uno tranquilo, uno con movimiento y uno de menos de 10 minutos.",
+    "De cada uno, di materiales, pasos y cuánto recoger después.",
+    "Avisa de piezas pequeñas, tijeras o agua, y de cuándo hace falta estar delante."
+   ],
+   "result": "Tranquilo: ciudad de cartón (40 min)\nCon movimiento: circuito de cojines (20 min)\nRápido: adivina el sonido (5 min)\n\nCiudad de cartón: las ventanas las corta una persona adulta.",
+   "data": {
+    "kids.md": "- Edades: 3 y 6 años\n- Les gusta: animales, trenes, pintar\n- En casa hay: cartón, ceras, cinta, cojines\n- Evitar: piezas pequeñas"
+   },
+   "args": "tarde de lluvia, 30 minutos"
+  },
+  "en": {
+   "title": "Things to do with kids",
+   "text": "Suggests three games or crafts for today based on age, free time and what you have at home.",
+   "use": "Use it when asked what to do with the kids.",
+   "steps": [
+    "Read data/kids.md: ages, tastes and materials. Do not use names.",
+    "Take into account what is asked for now: $ARGUMENTS",
+    "Suggest three plans: a quiet one, an active one and one of under 10 minutes.",
+    "For each one, give materials, steps and how much there is to tidy afterwards.",
+    "Point out small parts, scissors or water, and when an adult must be there."
+   ],
+   "result": "Quiet: cardboard city (40 min)\nActive: cushion course (20 min)\nQuick: guess the sound (5 min)\n\nCardboard city: an adult cuts the windows.",
+   "data": {
+    "kids.md": "- Ages: 3 and 6\n- They like: animals, trains, painting\n- At home: cardboard, crayons, tape, cushions\n- Avoid: small parts"
+   },
+   "args": "rainy afternoon, 30 minutes"
+  },
+  "pt": {
+   "title": "Planos com crianças",
+   "text": "Propõe três jogos ou trabalhos manuais para hoje, conforme a idade, o tempo livre e o que há em casa.",
+   "use": "Usar quando se perguntar o que fazer com os miúdos.",
+   "steps": [
+    "Lê data/kids.md: idades, gostos e materiais. Não uses nomes.",
+    "Tem em conta o que se pede agora: $ARGUMENTS",
+    "Propõe três planos: um calmo, um com movimento e um de menos de 10 minutos.",
+    "De cada um, diz materiais, passos e quanto há para arrumar depois.",
+    "Avisa de peças pequenas, tesouras ou água, e de quando é preciso um adulto presente."
+   ],
+   "result": "Calmo: cidade de cartão (40 min)\nCom movimento: circuito de almofadas (20 min)\nRápido: adivinha o som (5 min)\n\nCidade de cartão: as janelas são cortadas por um adulto.",
+   "data": {
+    "kids.md": "- Idades: 3 e 6 anos\n- Gostam de: animais, comboios, pintar\n- Em casa há: cartão, lápis de cera, fita-cola, almofadas\n- Evitar: peças pequenas"
+   },
+   "args": "tarde de chuva, 30 minutos"
+  },
+  "fr": {
+   "title": "Idées avec les enfants",
+   "text": "Propose trois jeux ou bricolages pour aujourd’hui selon l’âge, le temps libre et ce que vous avez à la maison.",
+   "use": "À utiliser quand on demande quoi faire avec les enfants.",
+   "steps": [
+    "Lis data/kids.md : âges, goûts et matériel. N’utilise pas de noms.",
+    "Tiens compte de la demande du moment : $ARGUMENTS",
+    "Propose trois idées : une calme, une qui bouge et une de moins de 10 minutes.",
+    "Pour chacune, donne le matériel, les étapes et ce qu’il faudra ranger.",
+    "Signale les petites pièces, les ciseaux ou l’eau, et quand un adulte doit être présent."
+   ],
+   "result": "Calme : ville en carton (40 min)\nQui bouge : parcours de coussins (20 min)\nRapide : devine le son (5 min)\n\nVille en carton : un adulte découpe les fenêtres.",
+   "data": {
+    "kids.md": "- Âges : 3 et 6 ans\n- Ils aiment : les animaux, les trains, la peinture\n- À la maison : carton, crayons de cire, ruban adhésif, coussins\n- Éviter : les petites pièces"
+   },
+   "args": "après-midi de pluie, 30 minutes"
+  }
+ },
+ {
+  "skill": "homework-helper",
+  "icon": "📚",
+  "files": [],
+  "es": {
+   "title": "Ayuda con los deberes",
+   "text": "Explica el ejercicio paso a paso con pistas, sin dar la respuesta.",
+   "use": "Úsala cuando un niño necesite ayuda con los deberes.",
+   "steps": [
+    "Tema y edad: $ARGUMENTS.",
+    "Explica la idea con un ejemplo parecido, nunca con el ejercicio que tiene delante.",
+    "Da tres pistas, de menos a más ayuda.",
+    "Si pide la respuesta, pregunta primero qué ha probado.",
+    "Acaba con un ejercicio nuevo para practicar."
+   ],
+   "result": "Ejemplo: 42 − 17\nPista 1: ¿puedes quitar 7 de 2?\nPista 2: cambia una decena por diez unidades\nPractica: 53 − 28",
+   "args": "restas con llevadas, 8 años"
+  },
+  "en": {
+   "title": "Homework help",
+   "text": "Explains the exercise step by step with hints, without giving the answer.",
+   "use": "Use it when a child needs help with homework.",
+   "steps": [
+    "Topic and age: $ARGUMENTS.",
+    "Explain the idea with a similar example, never with the exercise in front of them.",
+    "Give three hints, from less to more help.",
+    "If they ask for the answer, first ask what they have tried.",
+    "End with a new exercise to practise."
+   ],
+   "result": "Example: 42 − 17\nHint 1: can you take 7 from 2?\nHint 2: swap one ten for ten units\nPractise: 53 − 28",
+   "args": "subtraction with borrowing, 8 years"
+  },
+  "pt": {
+   "title": "Ajuda com os trabalhos de casa",
+   "text": "Explica o exercício passo a passo com pistas, sem dar a resposta.",
+   "use": "Usar quando uma criança precisar de ajuda com os trabalhos de casa.",
+   "steps": [
+    "Tema e idade: $ARGUMENTS.",
+    "Explica a ideia com um exemplo parecido, nunca com o exercício que tem à frente.",
+    "Dá três pistas, da menor para a maior ajuda.",
+    "Se pedir a resposta, pergunta primeiro o que já tentou.",
+    "Termina com um exercício novo para praticar."
+   ],
+   "result": "Exemplo: 42 − 17\nPista 1: consegues tirar 7 de 2?\nPista 2: troca uma dezena por dez unidades\nPratica: 53 − 28",
+   "args": "subtrações com empréstimo, 8 anos"
+  },
+  "fr": {
+   "title": "Aide aux devoirs",
+   "text": "Explique l’exercice pas à pas avec des indices, sans donner la réponse.",
+   "use": "À utiliser quand un enfant a besoin d’aide pour ses devoirs.",
+   "steps": [
+    "Thème et âge : $ARGUMENTS.",
+    "Explique l’idée avec un exemple proche, jamais avec l’exercice à faire.",
+    "Donne trois indices, du plus léger au plus précis.",
+    "S’il demande la réponse, demande d’abord ce qu’il a essayé.",
+    "Termine par un nouvel exercice pour s’entraîner."
+   ],
+   "result": "Exemple : 42 − 17\nIndice 1 : peux-tu enlever 7 à 2 ?\nIndice 2 : échange une dizaine contre dix unités\nEntraîne-toi : 53 − 28",
+   "args": "soustractions avec retenue, 8 ans"
+  }
+ },
+ {
+  "skill": "bedtime-story",
+  "icon": "🌙",
+  "files": [],
+  "es": {
+   "title": "Cuento para dormir",
+   "text": "Inventa un cuento tranquilo con los personajes que pida, de la duración que quieras.",
+   "use": "Úsala cuando se pida un cuento para dormir.",
+   "steps": [
+    "Personaje, edad y minutos: $ARGUMENTS. Calcula unas 120 palabras por minuto.",
+    "Cuenta una historia con un problema pequeño y un final tranquilo.",
+    "Nada de miedo, peleas ni marcas. No uses el nombre real del niño.",
+    "Baja el ritmo al final y deja una pregunta suave para hablar."
+   ],
+   "result": "«El dragón que susurraba»\n5 minutos, unas 600 palabras\nPregunta final: ¿a quién le contarías tú un secreto?",
+   "args": "un dragón tímido, 5 años, 5 minutos"
+  },
+  "en": {
+   "title": "Bedtime story",
+   "text": "Makes up a calm story with the characters they ask for, as long as you like.",
+   "use": "Use it when asked for a bedtime story.",
+   "steps": [
+    "Character, age and minutes: $ARGUMENTS. Allow about 120 words per minute.",
+    "Tell a story with a small problem and a calm ending.",
+    "No scares, fights or brands. Do not use the child's real name.",
+    "Slow down at the end and leave a gentle question to talk about."
+   ],
+   "result": "“The dragon who whispered”\n5 minutes, about 600 words\nLast question: who would you tell a secret to?",
+   "args": "a shy dragon, 5 years, 5 minutes"
+  },
+  "pt": {
+   "title": "História para dormir",
+   "text": "Inventa uma história calma com as personagens que pedirem, com a duração que quiser.",
+   "use": "Usar quando se pedir uma história para dormir.",
+   "steps": [
+    "Personagem, idade e minutos: $ARGUMENTS. Conta cerca de 120 palavras por minuto.",
+    "Conta uma história com um problema pequeno e um final calmo.",
+    "Nada de medo, lutas nem marcas. Não uses o nome real da criança.",
+    "Abranda no fim e deixa uma pergunta suave para conversar."
+   ],
+   "result": "«O dragão que sussurrava»\n5 minutos, cerca de 600 palavras\nPergunta final: a quem contavas um segredo?",
+   "args": "um dragão tímido, 5 anos, 5 minutos"
+  },
+  "fr": {
+   "title": "Histoire du soir",
+   "text": "Invente une histoire calme avec les personnages demandés, de la durée voulue.",
+   "use": "À utiliser quand on demande une histoire du soir.",
+   "steps": [
+    "Personnage, âge et minutes : $ARGUMENTS. Compte environ 120 mots par minute.",
+    "Raconte une histoire avec un petit problème et une fin paisible.",
+    "Ni peur, ni bagarre, ni marques. N’utilise pas le vrai prénom de l’enfant.",
+    "Ralentis à la fin et laisse une question douce pour discuter."
+   ],
+   "result": "« Le dragon qui chuchotait »\n5 minutes, environ 600 mots\nQuestion finale : à qui dirais-tu un secret ?",
+   "args": "un dragon timide, 5 ans, 5 minutes"
+  }
+ },
+ {
+  "skill": "birthday-party",
+  "icon": "🎈",
+  "files": [],
+  "es": {
+   "title": "Fiesta de cumpleaños",
+   "text": "Organiza la fiesta: horario, juegos, comida, lista de la compra y plan B si llueve.",
+   "use": "Úsala cuando se prepare una fiesta infantil.",
+   "steps": [
+    "Datos: $ARGUMENTS. Pregunta por alergias antes de proponer comida.",
+    "Haz un horario de dos horas con juegos cortos y uno tranquilo al final.",
+    "Prepara la compra con cantidades y un reparto del presupuesto.",
+    "Añade un plan B dentro de casa y qué dejar listo la víspera."
+   ],
+   "result": "17:00 llegada y pegatinas\n17:20 búsqueda del tesoro\n18:00 merienda y tarta\n18:30 cuento y despedida\n\nVíspera: pistas del tesoro y globos",
+   "args": "12 niños, 6 años, 80 euros, en casa"
+  },
+  "en": {
+   "title": "Birthday party",
+   "text": "Organises the party: timetable, games, food, shopping list and a plan B for rain.",
+   "use": "Use it when preparing a children's party.",
+   "steps": [
+    "Details: $ARGUMENTS. Ask about allergies before suggesting food.",
+    "Make a two-hour timetable with short games and a quiet one at the end.",
+    "Prepare the shopping with quantities and how to split the budget.",
+    "Add an indoor plan B and what to leave ready the day before."
+   ],
+   "result": "17:00 arrival and stickers\n17:20 treasure hunt\n18:00 tea and cake\n18:30 story and goodbye\n\nDay before: treasure clues and balloons",
+   "args": "12 children, 6 years, 80 euros, at home"
+  },
+  "pt": {
+   "title": "Festa de aniversário",
+   "text": "Organiza a festa: horário, jogos, comida, lista de compras e plano B se chover.",
+   "use": "Usar quando se preparar uma festa infantil.",
+   "steps": [
+    "Dados: $ARGUMENTS. Pergunta por alergias antes de propor comida.",
+    "Faz um horário de duas horas com jogos curtos e um calmo no fim.",
+    "Prepara as compras com quantidades e a divisão do orçamento.",
+    "Acrescenta um plano B dentro de casa e o que deixar pronto na véspera."
+   ],
+   "result": "17:00 chegada e autocolantes\n17:20 caça ao tesouro\n18:00 lanche e bolo\n18:30 história e despedida\n\nVéspera: pistas do tesouro e balões",
+   "args": "12 crianças, 6 anos, 80 euros, em casa"
+  },
+  "fr": {
+   "title": "Fête d’anniversaire",
+   "text": "Organise la fête : horaires, jeux, goûter, courses et plan B en cas de pluie.",
+   "use": "À utiliser quand on prépare une fête d’enfants.",
+   "steps": [
+    "Données : $ARGUMENTS. Demande les allergies avant de proposer le goûter.",
+    "Fais un programme de deux heures avec des jeux courts et un moment calme à la fin.",
+    "Prépare les courses avec les quantités et la répartition du budget.",
+    "Ajoute un plan B à l’intérieur et ce qu’il faut préparer la veille."
+   ],
+   "result": "17 h arrivée et autocollants\n17 h 20 chasse au trésor\n18 h goûter et gâteau\n18 h 30 histoire et au revoir\n\nLa veille : indices du trésor et ballons",
+   "args": "12 enfants, 6 ans, 80 euros, à la maison"
+  }
+ },
+ {
+  "skill": "lunch-box",
+  "icon": "🥪",
+  "cron": "0 18 * * 0",
+  "files": [
+   "data/lunch.md"
+  ],
+  "es": {
+   "title": "Almuerzos de la semana",
+   "text": "Planea cinco almuerzos para el cole sin repetir y con lo que hay en casa.",
+   "use": "Úsala cuando se pregunte qué poner de almuerzo.",
+   "steps": [
+    "Lee data/lunch.md: alergias, gustos y lo que no se puede llevar.",
+    "Propón cinco almuerzos: algo de pan o cereal, fruta y agua.",
+    "Marca lo que se deja hecho la noche anterior y lo que se puede congelar.",
+    "Nunca incluyas un alimento de la lista de alergias. Parte las uvas y los frutos redondos."
+   ],
+   "result": "Lunes: bocadillo de tortilla y mandarina\nMartes: yogur, avena y plátano\n…\n\nNoche anterior: tortilla y avena",
+   "data": {
+    "lunch.md": "- Alergias: frutos secos\n- Le gusta: plátano, queso\n- El cole no deja: bollería"
+   }
+  },
+  "en": {
+   "title": "The week's packed lunches",
+   "text": "Plans five school lunches without repeating and using what is at home.",
+   "use": "Use it when asked what to pack for lunch.",
+   "steps": [
+    "Read data/lunch.md: allergies, tastes and what is not allowed.",
+    "Suggest five lunches: some bread or cereal, fruit and water.",
+    "Mark what can be made the night before and what can be frozen.",
+    "Never include a food from the allergy list. Cut grapes and round fruit in half."
+   ],
+   "result": "Monday: omelette sandwich and mandarin\nTuesday: yoghurt, oats and banana\n…\n\nNight before: omelette and oats",
+   "data": {
+    "lunch.md": "- Allergies: nuts\n- Likes: banana, cheese\n- Not allowed at school: pastries"
+   }
+  },
+  "pt": {
+   "title": "Lanches da semana",
+   "text": "Planeia cinco lanches para a escola sem repetir e com o que há em casa.",
+   "use": "Usar quando se perguntar o que pôr no lanche.",
+   "steps": [
+    "Lê data/lunch.md: alergias, gostos e o que não se pode levar.",
+    "Propõe cinco lanches: algo de pão ou cereal, fruta e água.",
+    "Assinala o que se deixa feito na véspera e o que se pode congelar.",
+    "Nunca incluas um alimento da lista de alergias. Corta as uvas e os frutos redondos."
+   ],
+   "result": "Segunda: sandes de omelete e tangerina\nTerça: iogurte, aveia e banana\n…\n\nVéspera: omelete e aveia",
+   "data": {
+    "lunch.md": "- Alergias: frutos secos\n- Gosta de: banana, queijo\n- A escola não deixa: bolos"
+   }
+  },
+  "fr": {
+   "title": "Goûters de la semaine",
+   "text": "Prévoit cinq goûters pour l’école sans se répéter, avec ce qu’il y a à la maison.",
+   "use": "À utiliser quand on demande quoi mettre au goûter.",
+   "steps": [
+    "Lis data/lunch.md : allergies, goûts et ce qui est interdit.",
+    "Propose cinq goûters : du pain ou des céréales, un fruit et de l’eau.",
+    "Marque ce qui se prépare la veille et ce qui se congèle.",
+    "N’inclus jamais un aliment de la liste des allergies. Coupe les raisins et les fruits ronds."
+   ],
+   "result": "Lundi : sandwich à l’omelette et mandarine\nMardi : yaourt, avoine et banane\n…\n\nLa veille : omelette et avoine",
+   "data": {
+    "lunch.md": "- Allergies : fruits à coque\n- Aime : banane, fromage\n- Interdit à l’école : viennoiseries"
+   }
+  }
+ },
+ {
+  "skill": "chores-rota",
+  "icon": "🧹",
+  "cron": "0 20 * * 0",
+  "files": [
+   "data/chores.md"
+  ],
+  "es": {
+   "title": "Reparto de tareas en casa",
+   "text": "Reparte las tareas de la semana de forma justa y adaptada a cada edad.",
+   "use": "Úsala cuando se pida repartir las tareas de casa.",
+   "steps": [
+    "Lee data/chores.md: quién hay en casa, por edad, y las tareas.",
+    "Reparte de forma parecida en minutos y rota respecto a la semana anterior.",
+    "A los menores, solo tareas seguras: nada de cocina caliente ni productos de limpieza.",
+    "Haz una tabla para la nevera, con casillas."
+   ],
+   "result": "Adulto 1: cenas, baño (90 min)\nAdulto 2: lavadoras, compra (95 min)\n8 años: poner la mesa (25 min)\n4 años: guardar juguetes",
+   "data": {
+    "chores.md": "- En casa: 2 adultos, 8 años, 4 años\n- Tareas: cenas, lavadoras, compra, baño, mesa, juguetes\n- Semana pasada: adulto 1 hizo la compra"
+   }
+  },
+  "en": {
+   "title": "Sharing out the chores",
+   "text": "Shares the week's chores fairly and to suit each age.",
+   "use": "Use it when asked to share out the housework.",
+   "steps": [
+    "Read data/chores.md: who is at home, by age, and the chores.",
+    "Share them so the minutes are similar, and rotate from last week.",
+    "For children, only safe chores: no hot cooking or cleaning products.",
+    "Make a table for the fridge, with boxes to tick."
+   ],
+   "result": "Adult 1: dinners, bathroom (90 min)\nAdult 2: laundry, shopping (95 min)\nAge 8: set the table (25 min)\nAge 4: put toys away",
+   "data": {
+    "chores.md": "- At home: 2 adults, age 8, age 4\n- Chores: dinners, laundry, shopping, bathroom, table, toys\n- Last week: adult 1 did the shopping"
+   }
+  },
+  "pt": {
+   "title": "Divisão das tarefas em casa",
+   "text": "Reparte as tarefas da semana de forma justa e adaptada a cada idade.",
+   "use": "Usar quando se pedir para dividir as tarefas de casa.",
+   "steps": [
+    "Lê data/chores.md: quem há em casa, por idade, e as tarefas.",
+    "Reparte de forma parecida em minutos e roda em relação à semana anterior.",
+    "Aos menores, só tarefas seguras: nada de cozinha quente nem produtos de limpeza.",
+    "Faz uma tabela para o frigorífico, com quadrados para marcar."
+   ],
+   "result": "Adulto 1: jantares, casa de banho (90 min)\nAdulto 2: máquinas de roupa, compras (95 min)\n8 anos: pôr a mesa (25 min)\n4 anos: arrumar brinquedos",
+   "data": {
+    "chores.md": "- Em casa: 2 adultos, 8 anos, 4 anos\n- Tarefas: jantares, roupa, compras, casa de banho, mesa, brinquedos\n- Semana passada: adulto 1 fez as compras"
+   }
+  },
+  "fr": {
+   "title": "Partage des tâches",
+   "text": "Répartit les tâches de la semaine de façon juste et adaptée à chaque âge.",
+   "use": "À utiliser quand on demande de répartir les tâches ménagères.",
+   "steps": [
+    "Lis data/chores.md : qui vit à la maison, par âge, et les tâches.",
+    "Répartis un temps équivalent et fais tourner par rapport à la semaine passée.",
+    "Pour les enfants, seulement des tâches sûres : pas de cuisson ni de produits ménagers.",
+    "Fais un tableau pour le frigo, avec des cases à cocher."
+   ],
+   "result": "Adulte 1 : dîners, salle de bain (90 min)\nAdulte 2 : lessives, courses (95 min)\n8 ans : mettre la table (25 min)\n4 ans : ranger les jouets",
+   "data": {
+    "chores.md": "- À la maison : 2 adultes, 8 ans, 4 ans\n- Tâches : dîners, lessives, courses, salle de bain, table, jouets\n- Semaine passée : l’adulte 1 a fait les courses"
+   }
+  }
+ },
+ {
+  "skill": "family-dates",
+  "icon": "📆",
+  "cron": "0 8 * * 1",
+  "front": [
+   "allowed-tools: Bash(python3 \"${CLAUDE_SKILL_DIR}/scripts/due.py\" *)"
+  ],
+  "files": [
+   "scripts/due.py",
+   "data/family.csv"
+  ],
+  "es": {
+   "title": "Fechas de la familia",
+   "text": "Recuerda matrículas, revisiones, excursiones y pagos del cole con un mes de margen.",
+   "use": "Úsala cuando se pregunte qué fechas de los niños se acercan.",
+   "steps": [
+    "Ejecuta: python3 \"${CLAUDE_SKILL_DIR}/scripts/due.py\" data/family.csv 30",
+    "Usa las cifras y fechas del script tal cual. No calcules nada por tu cuenta.",
+    "Para cada fecha, di qué documento, compra o llamada hace falta.",
+    "Para temas de salud, recuerda solo la cita: no des consejos médicos."
+   ],
+   "result": "12 de enero: pago del comedor\n20 de enero: revisión pediátrica. Llevar la cartilla.",
+   "data": {
+    "family.csv": "date,what,repeat\n2026-01-12,Pago del comedor,month\n2027-01-20,Revisión pediátrica,\n2027-04-01,Matrícula del campamento,"
+   }
+  },
+  "en": {
+   "title": "Family dates",
+   "text": "Reminds you of enrolments, check-ups, trips and school payments a month ahead.",
+   "use": "Use it when asked which of the children's dates are coming up.",
+   "steps": [
+    "Run: python3 \"${CLAUDE_SKILL_DIR}/scripts/due.py\" data/family.csv 30",
+    "Use the script's figures and dates as they are. Do not work anything out yourself.",
+    "For each date, say which document, purchase or call is needed.",
+    "For health matters, only remind me of the appointment: do not give medical advice."
+   ],
+   "result": "12 January: school lunch payment\n20 January: child check-up. Bring the health record.",
+   "data": {
+    "family.csv": "date,what,repeat\n2026-01-12,School lunch payment,month\n2027-01-20,Child check-up,\n2027-04-01,Summer camp enrolment,"
+   }
+  },
+  "pt": {
+   "title": "Datas da família",
+   "text": "Lembra matrículas, consultas, visitas de estudo e pagamentos da escola com um mês de margem.",
+   "use": "Usar quando se perguntar que datas das crianças se aproximam.",
+   "steps": [
+    "Executa: python3 \"${CLAUDE_SKILL_DIR}/scripts/due.py\" data/family.csv 30",
+    "Usa os números e as datas do script tal como estão. Não calcules nada por ti.",
+    "Para cada data, diz que documento, compra ou chamada é preciso.",
+    "Em temas de saúde, lembra só a consulta: não dês conselhos médicos."
+   ],
+   "result": "12 de janeiro: pagamento da cantina\n20 de janeiro: consulta de pediatria. Levar o boletim.",
+   "data": {
+    "family.csv": "date,what,repeat\n2026-01-12,Pagamento da cantina,month\n2027-01-20,Consulta de pediatria,\n2027-04-01,Inscrição no campo de férias,"
+   }
+  },
+  "fr": {
+   "title": "Dates de la famille",
+   "text": "Rappelle inscriptions, visites médicales, sorties et paiements de l’école un mois à l’avance.",
+   "use": "À utiliser quand on demande quelles dates des enfants approchent.",
+   "steps": [
+    "Exécute : python3 \"${CLAUDE_SKILL_DIR}/scripts/due.py\" data/family.csv 30",
+    "Utilise les chiffres et les dates du script tels quels. Ne calcule rien toi-même.",
+    "Pour chaque date, dis quel document, achat ou appel est nécessaire.",
+    "Pour la santé, rappelle seulement le rendez-vous : ne donne pas de conseils médicaux."
+   ],
+   "result": "12 janvier : paiement de la cantine\n20 janvier : visite chez le pédiatre. Apporter le carnet.",
+   "data": {
+    "family.csv": "date,what,repeat\n2026-01-12,Paiement de la cantine,month\n2027-01-20,Visite chez le pédiatre,\n2027-04-01,Inscription au centre de vacances,"
+   }
+  }
+ },
+ {
+  "skill": "babysitter-notes",
+  "icon": "🧸",
+  "files": [
+   "data/routine.md"
+  ],
+  "es": {
+   "title": "Hoja para quien cuida",
+   "text": "Prepara una hoja clara con horarios, comidas, trucos para dormir y qué hacer si pasa algo.",
+   "use": "Úsala cuando se queden los niños con un familiar o canguro.",
+   "steps": [
+    "Lee data/routine.md.",
+    "Escribe una sola página: horarios, comidas, sueño, normas de pantalla y emergencias.",
+    "Pon arriba y en grande las alergias y el 112.",
+    "Deja en blanco los teléfonos para escribirlos a mano. No uses nombres."
+   ],
+   "result": "ALERGIAS: frutos secos · EMERGENCIAS: 112\nTeléfono 1: ________\n\n20:00 cena · 20:45 dientes · 21:00 cuento\nSi no se duerme: luz pequeña y música",
+   "data": {
+    "routine.md": "- Cena 20:00, dormir 21:00\n- Alergias: frutos secos\n- Pantallas: 20 minutos antes de cenar\n- Truco: luz pequeña encendida"
+   }
+  },
+  "en": {
+   "title": "Sheet for the babysitter",
+   "text": "Prepares a clear sheet with times, meals, sleep tricks and what to do if something happens.",
+   "use": "Use it when the children stay with a relative or babysitter.",
+   "steps": [
+    "Read data/routine.md.",
+    "Write a single page: times, meals, sleep, screen rules and emergencies.",
+    "Put allergies and the emergency number at the top in large letters.",
+    "Leave phone numbers blank to fill in by hand. Do not use names."
+   ],
+   "result": "ALLERGIES: nuts · EMERGENCIES: 112\nPhone 1: ________\n\n20:00 dinner · 20:45 teeth · 21:00 story\nIf awake: small light and music",
+   "data": {
+    "routine.md": "- Dinner 20:00, bed 21:00\n- Allergies: nuts\n- Emergency number: 112\n- Screens: 20 minutes before dinner\n- Trick: leave the small light on"
+   }
+  },
+  "pt": {
+   "title": "Folha para quem cuida",
+   "text": "Prepara uma folha clara com horários, refeições, truques para dormir e o que fazer se algo acontecer.",
+   "use": "Usar quando as crianças ficarem com um familiar ou babysitter.",
+   "steps": [
+    "Lê data/routine.md.",
+    "Escreve uma só página: horários, refeições, sono, regras de ecrã e emergências.",
+    "Põe em cima e em grande as alergias e o 112.",
+    "Deixa os telefones em branco para escrever à mão. Não uses nomes."
+   ],
+   "result": "ALERGIAS: frutos secos · EMERGÊNCIAS: 112\nTelefone 1: ________\n\n20:00 jantar · 20:45 dentes · 21:00 história\nSe não adormecer: luz pequena e música",
+   "data": {
+    "routine.md": "- Jantar 20:00, dormir 21:00\n- Alergias: frutos secos\n- Ecrãs: 20 minutos antes do jantar\n- Truque: luz pequena acesa"
+   }
+  },
+  "fr": {
+   "title": "Fiche pour la garde",
+   "text": "Prépare une fiche claire avec horaires, repas, astuces pour dormir et que faire en cas de problème.",
+   "use": "À utiliser quand les enfants restent avec un proche ou une garde.",
+   "steps": [
+    "Lis data/routine.md.",
+    "Rédige une seule page : horaires, repas, sommeil, règles d’écran et urgences.",
+    "Mets en haut et en grand les allergies et le 112.",
+    "Laisse les téléphones en blanc à remplir à la main. N’utilise pas de noms."
+   ],
+   "result": "ALLERGIES : fruits à coque · URGENCES : 112\nTéléphone 1 : ________\n\n20 h dîner · 20 h 45 dents · 21 h histoire\nS’il ne dort pas : veilleuse et musique",
+   "data": {
+    "routine.md": "- Dîner 20 h, coucher 21 h\n- Allergies : fruits à coque\n- Écrans : 20 minutes avant le dîner\n- Astuce : veilleuse allumée"
+   }
+  }
+ },
+ {
+  "skill": "outgrown-clothes",
+  "icon": "👕",
+  "cron": "0 10 1 * *",
+  "files": [
+   "data/clothes.md"
+  ],
+  "es": {
+   "title": "Ropa por tallas",
+   "text": "Mira la ropa guardada y dice qué se pasa al pequeño, qué se dona y qué hay que comprar.",
+   "use": "Úsala cuando cambie la temporada o la talla.",
+   "steps": [
+    "Lee data/clothes.md: tallas actuales y ropa guardada.",
+    "Separa en tres listas: pasar, donar y comprar.",
+    "Para comprar, pon solo lo que falta para la temporada que viene, con cantidades.",
+    "No tires ni dones nada: es una propuesta."
+   ],
+   "result": "Pasar: 3 camisetas talla 4\nDonar: abrigo talla 3\nComprar: 2 pantalones talla 6, 1 par de botas",
+   "data": {
+    "clothes.md": "- Mayor: talla 6. Pequeño: talla 4\n- Guardado: 3 camisetas talla 4, abrigo talla 3\n- Mayor necesita: pantalones, botas"
+   }
+  },
+  "en": {
+   "title": "Clothes by size",
+   "text": "Looks at the stored clothes and says what to pass down, donate or buy.",
+   "use": "Use it when the season or the size changes.",
+   "steps": [
+    "Read data/clothes.md: current sizes and stored clothes.",
+    "Sort into three lists: pass down, donate and buy.",
+    "For buying, include only what is missing for next season, with quantities.",
+    "Do not throw away or donate anything: this is a suggestion."
+   ],
+   "result": "Pass down: 3 T-shirts age 4\nDonate: coat age 3\nBuy: 2 trousers age 6, 1 pair of boots",
+   "data": {
+    "clothes.md": "- Older child: age 6. Younger: age 4\n- Stored: 3 T-shirts age 4, coat age 3\n- Older child needs: trousers, boots"
+   }
+  },
+  "pt": {
+   "title": "Roupa por tamanhos",
+   "text": "Vê a roupa guardada e diz o que passa para o mais novo, o que se doa e o que é preciso comprar.",
+   "use": "Usar quando mudar a estação ou o tamanho.",
+   "steps": [
+    "Lê data/clothes.md: tamanhos atuais e roupa guardada.",
+    "Separa em três listas: passar, doar e comprar.",
+    "Para comprar, põe só o que falta para a próxima estação, com quantidades.",
+    "Não deites fora nem does nada: é uma proposta."
+   ],
+   "result": "Passar: 3 t-shirts tamanho 4\nDoar: casaco tamanho 3\nComprar: 2 calças tamanho 6, 1 par de botas",
+   "data": {
+    "clothes.md": "- Mais velho: tamanho 6. Mais novo: tamanho 4\n- Guardado: 3 t-shirts tamanho 4, casaco tamanho 3\n- O mais velho precisa de: calças, botas"
+   }
+  },
+  "fr": {
+   "title": "Vêtements par taille",
+   "text": "Regarde les vêtements rangés et dit quoi transmettre, donner ou acheter.",
+   "use": "À utiliser quand la saison ou la taille change.",
+   "steps": [
+    "Lis data/clothes.md : tailles actuelles et vêtements rangés.",
+    "Trie en trois listes : transmettre, donner et acheter.",
+    "Pour les achats, mets seulement ce qui manque pour la saison suivante, avec les quantités.",
+    "Ne jette et ne donne rien : c’est une proposition."
+   ],
+   "result": "Transmettre : 3 t-shirts 4 ans\nDonner : manteau 3 ans\nAcheter : 2 pantalons 6 ans, 1 paire de bottes",
+   "data": {
+    "clothes.md": "- Aîné : 6 ans. Cadet : 4 ans\n- Rangé : 3 t-shirts 4 ans, manteau 3 ans\n- L’aîné a besoin de : pantalons, bottes"
+   }
+  }
+ }
+]
