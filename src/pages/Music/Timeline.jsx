@@ -1,9 +1,12 @@
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { clipLen, floorBeat, resizeClip, snapBeat, songBeats, stepBeats, toBeats, TRACK_COUNT } from '../../music/beatMaker/model';
+import Icon from './Icon';
 import { groupOf, nameOf, secsOf, waveImage } from './soundInfo';
 
 const DRAG_START = 4; // px antes de considerar que se arrastra
+const HOLD_MS = 260; // con el dedo, mantener pulsado un sonido lo coge para moverlo
+const HOLD_SLIP = 8; // px que puede bailar el dedo mientras tanto
 
 const clock = (secs) => `${Math.floor(secs / 60)}:${String(Math.round(secs % 60)).padStart(2, '0')}`;
 
@@ -11,19 +14,47 @@ const Clip = ({ clip, bpm, px, end, snap, selected, laneHeight, onSelect, onChan
   const { t } = useTranslation();
   const [draft, setDraft] = useState(null); // clip mientras se arrastra
   const drag = useRef(null);
+  const hold = useRef(null);
+  const el = useRef(null);
+  // Mientras se arrastra con el dedo la línea no se desplaza; y en un clip ya elegido no nace la pulsación
+  // larga del sistema (menús de copiar, pegar o imagen del iPad).
+  useEffect(() => {
+    const node = el.current;
+    const block = (e) => { if (drag.current && e.cancelable) e.preventDefault(); };
+    node.addEventListener('touchstart', block, { passive: false });
+    node.addEventListener('touchmove', block, { passive: false });
+    return () => {
+      clearTimeout(hold.current?.timer);
+      node.removeEventListener('touchstart', block);
+      node.removeEventListener('touchmove', block);
+    };
+  }, []);
   const shown = draft || clip;
   const secs = secsOf(shown.sound);
   const len = Math.min(clipLen(shown, secs, bpm), end - shown.start);
   const natural = toBeats(secs, bpm);
   const step = shown.loop ? stepBeats(shown.every, secs, bpm) : natural;
 
+  const grab = (x, y, id, resize) => {
+    try { el.current.setPointerCapture(id); } catch { /* el dedo ya se levantó */ }
+    drag.current = { x, y, resize, moved: false, next: clip };
+  };
+  const drop = () => { clearTimeout(hold.current?.timer); hold.current = null; };
   const down = (e) => {
-    // Con el dedo, un clip sin elegir deja pasar el gesto para desplazar la línea; tocarlo lo elige.
-    if (e.button !== 0 || (e.pointerType === 'touch' && !selected)) return;
-    e.currentTarget.setPointerCapture(e.pointerId);
-    drag.current = { x: e.clientX, y: e.clientY, resize: !!e.target.closest('.bm-clip-edge'), moved: false, next: clip };
+    if (e.button !== 0) return;
+    const { clientX: x, clientY: y, pointerId: id } = e;
+    // Con el dedo, un clip sin elegir deja pasar el gesto para desplazar la línea; tocarlo lo elige y
+    // mantenerlo pulsado lo coge.
+    if (e.pointerType === 'touch' && !selected) {
+      drop();
+      hold.current = { x, y, timer: setTimeout(() => { hold.current = null; onSelect(); grab(x, y, id, false); }, HOLD_MS) };
+      return;
+    }
+    grab(x, y, id, !!e.target.closest('.bm-clip-edge'));
   };
   const move = (e) => {
+    const h = hold.current;
+    if (h && Math.hypot(e.clientX - h.x, e.clientY - h.y) > HOLD_SLIP) drop();
     const d = drag.current;
     if (!d) return;
     const dx = e.clientX - d.x;
@@ -41,12 +72,13 @@ const Clip = ({ clip, bpm, px, end, snap, selected, laneHeight, onSelect, onChan
     setDraft(d.next);
   };
   const up = () => {
+    drop();
     const d = drag.current;
     drag.current = null;
     setDraft(null);
     if (d?.moved) onChange(d.next);
   };
-  const cancel = () => { drag.current = null; setDraft(null); };
+  const cancel = () => { drop(); drag.current = null; setDraft(null); };
 
   const key = (e) => {
     const by = snap || 0.25;
@@ -72,6 +104,8 @@ const Clip = ({ clip, bpm, px, end, snap, selected, laneHeight, onSelect, onChan
   return (
     <button
       type="button"
+      ref={el}
+      draggable={false}
       className={`bm-clip bm-${groupOf(shown.sound)} ${selected ? 'is-selected' : ''} ${shown.loop ? 'is-loop' : ''}`}
       style={{
         left: shown.start * px,
@@ -98,7 +132,7 @@ const Clip = ({ clip, bpm, px, end, snap, selected, laneHeight, onSelect, onChan
 
 /** Línea de tiempo: regla, 8 pistas con volumen, y los sonidos colocados. */
 const Timeline = ({
-  project, pxPerSec, snap, selected, onSelect, onPlace, onSeek, onClipChange, onClipDelete, onTrack, scrollRef, headRef, getPosition,
+  project, pxPerSec, snap, selected, onSelect, onPlace, onSeek, onZoom, onTrackOpen, onClipChange, onClipDelete, onTrack, scrollRef, headRef, getPosition,
 }) => {
   const { t } = useTranslation();
   const lanes = useRef(null);
@@ -108,11 +142,14 @@ const Timeline = ({
   const total = (end * 60) / bpm;
   const every = [1, 2, 5, 10, 15].find((n) => n * pxPerSec >= 44) || 30;
   const beatAt = (e) => Math.max(0, (e.clientX - e.currentTarget.getBoundingClientRect().left) / px);
-  const laneHeight = () => (lanes.current?.clientHeight || TRACK_COUNT * 44) / TRACK_COUNT;
+  const laneHeight = () => (lanes.current?.clientHeight || TRACK_COUNT * 36) / TRACK_COUNT;
 
   return (
     <div className="bm-timeline" ref={scrollRef} style={{ '--width': `${end * px}px`, '--beat': `${px}px`, '--bar': `${px * 4}px` }}>
-      <div className="bm-corner" />
+      <div className="bm-corner">
+        <button type="button" onClick={() => onZoom(-1)} title={t('musicPage.timeline.zoomOut')} aria-label={t('musicPage.timeline.zoomOut')}><Icon name="minus" /></button>
+        <button type="button" onClick={() => onZoom(1)} title={t('musicPage.timeline.zoomIn')} aria-label={t('musicPage.timeline.zoomIn')}><Icon name="plus" /></button>
+      </div>
       <div
         className="bm-ruler"
         role="slider"
@@ -136,7 +173,7 @@ const Timeline = ({
       <div className="bm-heads">
         {project.tracks.map((track, i) => (
           <div key={i} className="bm-head" role="group" aria-label={t('musicPage.timeline.track', { n: i + 1 })}>
-            <span aria-hidden="true">{i + 1}</span>
+            <button type="button" className={`bm-head-n ${track.mute ? 'is-mute' : ''} ${track.solo ? 'is-solo' : ''}`} aria-label={t('musicPage.timeline.track', { n: i + 1 })} onClick={() => onTrackOpen(i)}>{i + 1}</button>
             <button type="button" aria-pressed={track.mute} title={t('musicPage.timeline.mute')} aria-label={t('musicPage.timeline.mute')} onClick={() => onTrack(i, { mute: !track.mute })}>M</button>
             <button type="button" aria-pressed={track.solo} title={t('musicPage.timeline.solo')} aria-label={t('musicPage.timeline.solo')} onClick={() => onTrack(i, { solo: !track.solo })}>S</button>
             <input type="range" min="0" max="1" step="0.05" value={track.vol} aria-label={t('musicPage.volume')} onChange={(e) => onTrack(i, { vol: Number(e.target.value) }, 'vol')} />

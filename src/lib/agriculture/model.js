@@ -18,8 +18,8 @@ const DIRECT = { priceK: 1.7, sold: 0.85, hoursPerTonne: 12 };
 const BLOCK = 10; // días: una ola de calor o una entrada de aire frío se decide por bloques
 
 export const DEFAULTS = {
-  crop: 'tomato', type: 'salad', area: 1000, zone: 'mediterranean', water: 'irrigated', system: 'drip', soil: 'loam',
-  channel: 'wholesale', ownLabour: false, frostGuard: false, heatGuard: false, wage: 12, rent: 0,
+  crop: 'tomato', type: 'salad', area: 100, zone: 'mediterranean', water: 'irrigated', system: 'drip', soil: 'loam',
+  channel: 'wholesale', ownLabour: true, frostGuard: false, heatGuard: false, wage: 12, rent: 0,
   price: null, yield: null, waterPrice: null,
 };
 export const AREA = { min: 10, max: 5000000 };
@@ -68,8 +68,8 @@ export const normalize = (input) => {
   };
 };
 
-/** Parón del invierno en los cultivos de otoño de ciclo largo (cereal, ajo). */
-const winterWait = (crop, zone) => (crop.season === 'autumn' && sum(crop.stages) > 150 ? zone.winter || 0 : 0);
+/** Parón del invierno en los cultivos de otoño de ciclo largo (cereal, ajo, haba, fresa). */
+const winterWait = (crop, zone) => (crop.season === 'autumn' && sum(crop.stages) > 150 ? (zone.winter || 0) * (crop.winterK || 1) : 0);
 
 /** Fechas (día del año, pueden pasar de 365) del cultivo en la zona. */
 export const schedule = (crop, zone) => {
@@ -175,10 +175,11 @@ export const simulateClimate = (crop, plan, zone, { frostGuard, heatGuard }, yea
   const rng = mulberry(seed);
   const shift = frostGuard ? PROTECT_FROST.degrees : 0;
   const cool = heatGuard ? PROTECT_HEAT.degrees : 0;
-  // En los anuales, lo ya recogido no se pierde.
+  // Lo ya recogido no se pierde en los anuales ni en los frutos rojos, que se cogen durante semanas.
+  const allAtOnce = crop.group === 'tree' && crop.shelf !== 'berry';
   const [hFrom, hTo] = plan.harvest;
   const pending = (d) => clamp((hTo - d) / (hTo - hFrom), 0, 1);
-  const frostBlocks = plan.frost.flatMap((f) => blocksOf(f.from, f.to).map((b) => ({ ...b, t10: f.t10, t90: f.t90, tm: daily(zone.Tm, b.mid), m: monthOf(b.mid), left: crop.group === 'tree' ? 1 : pending(b.mid) })));
+  const frostBlocks = plan.frost.flatMap((f) => blocksOf(f.from, f.to).map((b) => ({ ...b, t10: f.t10, t90: f.t90, tm: daily(zone.Tm, b.mid), m: monthOf(b.mid), left: allAtOnce ? 1 : pending(b.mid) })));
   const heatBlocks = blocksOf(plan.heat.from, plan.heat.to).map((b) => ({ ...b, tx: daily(zone.TM, b.mid), m: monthOf(b.mid) }));
   const frostMonths = Array(12).fill(0);
   const heatMonths = Array(12).fill(0);
@@ -239,7 +240,7 @@ const spread = (months, from, to, amount) => {
 
 /**
  * Plan completo para unas entradas. `runs` = campañas simuladas.
- * Dinero en € para toda la parcela; horas para toda la parcela.
+ * Balance y gastos en € para toda la parcela (la página los enseña como puntos, sin moneda); horas para toda la parcela.
  * `local` = clima del pueblo (localClimate.js) en vez de la zona tipo; `market` = precios de la UE (market.js).
  */
 export const buildPlan = (raw, runs = 2000, { local = null, market = null } = {}) => {
@@ -367,7 +368,7 @@ export const buildPlan = (raw, runs = 2000, { local = null, market = null } = {}
     input, crop, zone, ha, plan, plants, months, climate, fit: suited, orchard, price, quote, waterPrice, yieldHa,
     seedKg: crop.seed ? crop.seed * ha : null,
     water: { m3: waterM3, m3ha: waterM3 / ha },
-    tonnes: { p10: quantile(sortedT, 0.1), p50: quantile(sortedT, 0.5), p90: quantile(sortedT, 0.9), mean: meanT },
+    tonnes: { sorted: sortedT, p10: quantile(sortedT, 0.1), p50: quantile(sortedT, 0.5), p90: quantile(sortedT, 0.9), mean: meanT },
     costs: yearCosts, costTotal,
     breakEven: meanT > 0 ? costTotal / (meanT * 1000 * sold) : null,
     margin: {

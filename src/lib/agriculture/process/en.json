@@ -32,7 +32,12 @@
   "harvest": "Harvest at the right time",
   "store": "Cure, cool or store",
   "product": "The final product",
-  "next": "Close the cycle"
+  "next": "Close the cycle",
+  "runner": "Choosing nursery plants",
+  "root": "The root swells",
+  "leaves": "The leaves grow",
+  "flowerHead": "The head forms",
+  "rooting": "The plants take root"
  },
  "shared": {
   "harden": "Ten days before planting, put the plants outdoors a little longer each day and water slightly less. They will not scorch or stall when moved.",
@@ -49,7 +54,12 @@
   "saveSelf": "You can save seed from the best plants: it self-pollinates and comes nearly true. Not if it is a hybrid (F1).",
   "saveCross": "Saving seed is hard because it crosses with nearby plants of the same species. If it is a hybrid (F1), buy it every year.",
   "saveClone": "You can keep part of the crop for planting, but viruses build up, so renew with certified stock every few years.",
-  "renew": "After harvest the tree stores reserves for next year, so keep caring for it. A plantation lasts about {{life}} years. When you remove it, shred healthy wood and rest the land before replanting."
+  "renew": "After harvest the tree stores reserves for next year, so keep caring for it. A plantation lasts about {{life}} years. When you remove it, shred healthy wood and rest the land before replanting.",
+  "rooting": "Water several times a day in the first week, a little each time. New leaves appear in {{a}} to {{b}} days: a sign it has taken. Replace any that dry out.",
+  "soilBerry": "Test the soil and water: these plants want loose, slightly acid, salt-free soil. Add compost, remove perennial weeds, raise ridges and lay the drip lines.",
+  "trainBerry": "In the first year the plant builds roots and canes. Tie them to the wires as they grow and never miss summer watering.",
+  "renewBerry": "Remove dry canes and fallen fruit. A planting lasts about {{life}} years; then plant elsewhere, because fungi and viruses stay in the soil.",
+  "saveRunner": "It lasts two or three years, but yields less each year. You can raise plants from the runners, but they build up viruses: renew with certified plants."
  },
  "crops": {
   "tomato": {
@@ -70,7 +80,7 @@
    "pests": "Watch for thrips, aphids and spider mites; the first two spread viruses. If the base turns black and the plant wilts, it is a soil fungus caused by too much water.",
    "harvest": "Cut with scissors and leave the stalk on. Picked green you harvest sooner and the plant yields more; red ones are heavier and sweeter. Padrón peppers, at 3 to 5 cm.",
    "store": "It keeps two to five weeks at about 7 °C in very humid air. Colder than that, sunken spots appear.",
-   "product": "Graded fresh peppers. Red ones are also sold roasted in jars, or dried and ground as paprika."
+   "product": "Graded fresh peppers. Red ones are also roasted in jars, or dried and ground as paprika."
   },
   "zucchini": {
    "seed": "Sow one seed per pot, flat or on its edge. It grows very fast, so do not start early or it will outgrow the pot.",
@@ -80,7 +90,7 @@
    "pests": "White powder on the leaves is powdery mildew. Whitefly and aphids carry viruses that deform the fruit: pull up any sick plant.",
    "harvest": "Pick every day or two, at 14 to 20 cm. If you let one grow big, the plant stops producing.",
    "store": "The skin marks very easily: wear gloves and do not stack it. It keeps one to two weeks at 5 to 10 °C.",
-   "product": "Fresh courgettes graded by size and boxed. The flowers sell too, picked first thing in the morning."
+   "product": "Fresh courgettes graded by size and boxed. The flowers are edible too, picked first thing in the morning."
   },
   "melon": {
    "seed": "Sow one seed per pot in steady warmth. Many growers buy plants grafted onto squash, which stands up better to soil fungi.",
@@ -90,7 +100,7 @@
    "pests": "Watch for aphids, spider mites and powdery mildew. If the plant collapses suddenly with full-size fruit, the cause is in the soil: do not grow melon there again.",
    "harvest": "Galia and cantaloupe come away almost by themselves. Piel de sapo does not: cut it when the nearest leaf dries and the underside turns yellow.",
    "store": "Shade it and cool it. Cantaloupe keeps about two weeks; piel de sapo one or two months somewhere cool and dry, at about 10 °C.",
-   "product": "Fresh whole melons graded by weight and sweetness. At 12 degrees Brix or more they sell as sweet."
+   "product": "Fresh whole melons graded by weight and sweetness. At 12 degrees Brix or more they count as sweet."
   },
   "potato": {
    "seed": "You plant certified, virus-free tubers, not true seed. Keep them cool and in the light for a month so they grow short, strong shoots. Cut large ones with two eyes per piece and let the cut dry.",
@@ -120,7 +130,7 @@
    "pests": "Orange spots on the leaves are rust, common in damp springs. If the base rots with white mould, keep garlic and onions off that plot for many years.",
    "harvest": "Lift when half the leaves have dried. If you wait longer, the heads split open.",
    "store": "Dry for two to three weeks in airy shade, hung in bunches. It keeps about 6 months dry at 0 °C; at home, several months somewhere airy.",
-   "product": "Dry, clean garlic in nets, boxes or plaits. Also sold green, peeled, powdered or as black garlic."
+   "product": "Dry, clean garlic in nets, boxes or plaits. Also green, peeled, powdered or as black garlic."
   },
   "lettuce": {
    "seed": "Sow almost on the surface: it needs light to sprout. Above 27 °C it goes dormant, so in summer sow in the evening somewhere cool.",
@@ -140,7 +150,7 @@
    "pests": "Check the top two leaves in April and May for yellow or brown rust and septoria. Those leaves fill the grain.",
    "harvest": "Combine when the grain is hard and below 13 to 14 % moisture. Beware of fire: carry an extinguisher and avoid the hottest hours.",
    "store": "Clean the grain and store it dry, cool and ventilated, in a barn free of last year's residue. Watch for weevils and the heap's temperature.",
-   "product": "Soft wheat is milled into flour for bread; durum gives semolina for pasta. Bran and straw sell too."
+   "product": "Soft wheat is milled into flour for bread; durum gives semolina for pasta. Bran and straw are used too."
   },
   "maize": {
    "seed": "Buy hybrid seed every year and match the maturity to your area: long-season types yield more but need more warm days.",
@@ -160,7 +170,7 @@
    "pests": "Birds eat both the seedlings and the ripe seed. Pull up broomrape before it seeds: it lasts for years in the soil.",
    "harvest": "Harvest when the back of the head is brown and the seed is near 9 % moisture.",
    "store": "Clean out the debris and store it dry and ventilated: damp seed heats up and the oil turns acid.",
-   "product": "The mill extracts the oil and the remaining cake feeds animals. High-oleic oil stands up better to frying and pays more."
+   "product": "The mill extracts the oil and the remaining cake feeds animals. High-oleic oil stands up better to frying."
   },
   "chickpea": {
    "seed": "Use sound, whole seed: ascochyta blight travels in the grain. If chickpeas were never grown there, coat it with its bacteria (inoculant) so it can fix nitrogen.",
@@ -170,7 +180,7 @@
    "pests": "Ascochyta blight withers stems and pods after spring rain. The pod borer is a caterpillar that drills into the pods.",
    "harvest": "Harvest when the plant is yellow and dry, early in the day so pods do not open and seed does not crack.",
    "store": "Clean it, sieve it by size and keep it dry. For household amounts, a few days in the freezer kill weevils.",
-   "product": "Dry chickpeas in sacks or packs, priced by size and how tender they cook. Also sold cooked in jars or as flour."
+   "product": "Dry chickpeas in sacks or packs. Also cooked in jars or as flour."
   },
   "olive": {
    "seed": "Olives are not sown but grown from cuttings. The nursery roots twigs of the chosen variety in warmth and humidity, then grows them in pots until the trunk is straight. No grafting is needed.",
@@ -190,7 +200,7 @@
    "pests": "Spring rain brings blossom blight, shot hole and red leaf blotch. Almond wasp leaves dried nuts on the tree: remove and destroy them in winter.",
    "harvest": "Shake when the green hulls have split, even in the middle of the tree. An umbrella catcher keeps the nuts off the ground.",
    "store": "Hull it at once and dry it in the sun or with air until the kernel is at about 6 % moisture. In the shell and kept dry, it lasts over a year.",
-   "product": "The sheller cracks the shell and sorts kernels by size. They sell raw, blanched, roasted, ground or for nougat. Shells are burned as fuel."
+   "product": "The sheller cracks the shell and sorts kernels by size. Eat them raw, blanched, roasted, ground or for nougat. Shells are burned as fuel."
   },
   "vine": {
    "seed": "It is not sown. The nursery joins a cutting of American vine, which resists phylloxera, to a bud of the grape variety. That graft roots for a year before sale.",
@@ -220,7 +230,7 @@
    "pests": "Spotted wing drosophila lays eggs in ripening fruit: pick everything and leave no fallen cherries. Rain brings brown rot. Netting stops birds.",
    "harvest": "Pick by hand, with stalks, by colour, in two or three rounds. It does not ripen after picking.",
    "store": "Cool it within four hours. It keeps two to four weeks at 0 °C; out of the fridge, a couple of days.",
-   "product": "Fresh cherries by size: the bigger, the better paid. The rest goes to jam, liqueur, syrup or the freezer."
+   "product": "Fresh cherries by size. The rest goes to jam, liqueur, syrup or the freezer."
   },
   "peach": {
    "seed": "The root comes from peach seed or from cuttings of a peach-almond hybrid, which copes better with lime and replanting.",
@@ -250,7 +260,147 @@
    "pests": "The worst enemy is root rot, a fungus of waterlogged soil. Persea mite also spots the leaves and makes them drop.",
    "harvest": "It does not soften on the tree: the sign is dry matter, from 21 to 23 % in Hass. Cut with clippers and leave a short stub of stalk.",
    "store": "Freshly cut it keeps two to four weeks at 5 to 7 °C. At room temperature it ripens in one to two weeks, sooner next to apples or bananas.",
-   "product": "Fresh avocados by size, sold hard or ripened in chambers and ready to eat. Marked ones go to guacamole or oil."
+   "product": "Fresh avocados by size, hard or ripened in chambers and ready to eat. Marked ones go to guacamole or oil."
+  },
+  "carrot": {
+   "seed": "Use this year's seed and always sow in place: transplanted carrots grow crooked. Pelleted seed is easier to space.",
+   "plant": "Sow in rows, 1 cm deep, in loose stone-free soil. Do not add fresh manure: the root forks.",
+   "care": "Thin at 3 or 4 leaves, leaving one plant every 4 to 5 cm. Weed early, because it grows slowly, and cover the shoulders with soil so they do not turn green.",
+   "form": "The root first grows long, then thickens and colours. Above 30 °C it stays short and pale.",
+   "pests": "Carrot fly tunnels into the root: cover with fine mesh from sowing. Leaf blight or powdery mildew may appear on the leaves.",
+   "harvest": "Pull it from slightly damp soil when the shoulder is 2 to 3 cm wide. Leave it too long and it splits and toughens.",
+   "store": "Cut off the leaves, which draw water from it. Topped, it keeps for months at 0 °C and high humidity; in bunches, about ten days.",
+   "product": "Washed carrots in bags, bunches or loose. Crooked or broken ones go to juice, freezing or animal feed."
+  },
+  "greenBean": {
+   "seed": "Choose healthy, unmarked seed to avoid blight and viruses. Do not soak it for hours: it rots.",
+   "plant": "Sow 3 to 4 cm deep once frosts are over. Bush types, one seed every 10 to 12 cm; climbers, next to each cane or net.",
+   "care": "It needs hardly any nitrogen, because its roots make it. Draw soil up around the stems and train climbers in the first weeks.",
+   "form": "It pollinates itself. Above 32 °C or in very dry air the flowers drop without setting pods.",
+   "pests": "Spider mite in dry heat, thrips and whitefly. In damp weather, rust and anthracnose: do not pick while leaves are wet.",
+   "harvest": "Pick every two or three days, while pods are tender and before the beans show. Old pods left on make the plant stop.",
+   "store": "Cool it soon, to between 5 and 7 °C: colder than that it marks. It keeps for one to two weeks.",
+   "product": "Fresh beans in boxes or trays, flat or round. Also frozen or canned."
+  },
+  "dryBean": {
+   "seed": "Buy certified seed: blight and mosaic virus travel in the grain. If beans were never grown there, mix it with its bacteria (inoculant).",
+   "plant": "Sow 4 to 5 cm deep in rows half a metre apart, in warm moist soil. Bush plants need no support; climbers do.",
+   "care": "Weed during the first month, by machine or hand. Feed with phosphorus and potassium, and very little nitrogen.",
+   "form": "It flowers for about two weeks. Strong heat or thirst at that point leaves empty pods.",
+   "pests": "Spider mite and aphids in summer. Blight and rust arrive with storms. Bean weevil lays eggs in the field and emerges in storage.",
+   "harvest": "Pull the plants when most pods are dry, leave them in the sun for a few days and thresh. Do it early in the day so pods do not open.",
+   "store": "Clean it and remove broken beans. Keep it dry and cool; a few days in the freezer kill weevils in household amounts.",
+   "product": "Dry beans in packs or sacks. Also cooked in jars."
+  },
+  "pumpkin": {
+   "seed": "Sow one seed per large pot, pointed end down. It grows fast: three weeks in the nursery are enough.",
+   "plant": "Plant out after frosts, at 2 or 3 leaves and with plenty of room: the vines spread several metres. You can also sow in place.",
+   "care": "It loves plenty of compost. Weed before the vines cover the ground and put straw under the fruits.",
+   "form": "It has male and female flowers and depends on bees. The first flowers are usually male: it is normal that they do not set.",
+   "pests": "Powdery mildew coats the leaves in white at the end of summer. Watch for aphids, which bring viruses, and slugs on young plants.",
+   "harvest": "Harvest when a fingernail does not mark the skin and the stalk is dry. Cut leaving a few centimetres of stalk, before the first frost.",
+   "store": "Cure it for about ten days somewhere warm and airy. It then keeps for two to six months at 10 to 13 °C, not stacked.",
+   "product": "Whole, in pieces or peeled. Also soup, jam or sweets depending on the type, and roasted seeds."
+  },
+  "strawberry": {
+   "seed": "It is not grown from seed, which does not come true. Buy certified nursery plants, fresh with leaves or cold-stored, raised in high areas. They come from another plant's runners.",
+   "plant": "Make raised beds with drip lines and cover them with plastic or straw. Plant every 25 cm with the crown level with the soil: buried it rots, too high it dries out.",
+   "care": "Remove the first flowers if the plant is still small. Feed little and often, with more potassium from flowering. In tunnels, open the sides on sunny days.",
+   "form": "It flowers in waves. Bees and bumblebees give well-shaped fruit. Frost turns the centre of the flower black, and that flower gives no berry.",
+   "pests": "Botrytis is the grey mould that rots fruit in damp weather: ventilate and remove affected berries. Watch for spider mite, thrips and slugs.",
+   "harvest": "Pick every two or three days, early, with the stalk and fully red: it does not ripen afterwards. Put it straight into the punnet.",
+   "store": "Cool it within an hour or two and do not wash it until you eat it. It keeps five to seven days at 0 to 2 °C.",
+   "product": "Strawberries in punnets. Ripe or small ones go to jam, freezing or smoothies."
+  },
+  "raspberry": {
+   "seed": "It is not grown from seed but from root suckers. Buy certified virus-free plants and choose the type: autumn ones fruit in their first year and are easy to prune.",
+   "plant": "Plant while dormant, every 50 cm, on a ridge and in slightly acid soil. Set posts and two wires on each side to hold the canes.",
+   "care": "Mulch the row to keep moisture in and weeds down. Feed in spring with compost and a little potassium. In hot areas, use shade netting.",
+   "form": "Bees pollinate it and it flowers for several weeks. Above 30 °C the fruit is small, soft or has white drupelets.",
+   "pests": "Spotted-wing drosophila lays eggs in ripe fruit: pick often and leave nothing behind. Also spider mite, botrytis and root rot.",
+   "harvest": "Pick every two days, by hand and without squeezing. It is ready when it slips off its white core.",
+   "store": "It is the most delicate fruit: cool it within an hour and do not wash it. It keeps two to five days at 0 °C.",
+   "product": "Raspberries in 125 g punnets. Those that will not travel go to freezing, jam, sauces or liqueur."
+  },
+  "blackberry": {
+   "seed": "Buy nursery plants, raised from a rooted cane tip or a cutting. Thornless ones are much easier to pick.",
+   "plant": "Plant while dormant, every metre, and set wires at 60, 100 and 150 cm. Avoid spots that waterlog.",
+   "care": "Tie the canes in a fan, keeping new ones apart from fruiting ones. Feed in spring and pull shoots that come up away from the row: it spreads a lot.",
+   "form": "It flowers late, so it dodges many frosts. Fruit grows on last year's canes.",
+   "pests": "Spotted-wing drosophila attacks ripe fruit. Very strong sun causes white drupelets. Watch too for rust and the mite that leaves red, unripe drupelets.",
+   "harvest": "Pick every two or three days, when black, slightly dull and easy to pull. While shiny it is still sour.",
+   "store": "Into the shade at once and to 0 °C as soon as possible. It keeps three to seven days; frozen loose, a year.",
+   "product": "Blackberries in punnets. Also jam, yoghurt, juice or frozen for baking."
+  },
+  "cucumber": {
+   "seed": "Sow one seed per cell, under cover and warm. It is ready in three or four weeks.",
+   "plant": "Plant out at 3 leaves without breaking the root ball, once nights stay above 12 °C. Give it a net to climb: fruit will be straighter and cleaner.",
+   "care": "Train the plant upwards and mulch the soil. Feed little and often from the first fruits.",
+   "form": "Many modern varieties set without bees; field types do need them. A cucumber that narrows at one end usually means thirst or poor pollination.",
+   "pests": "Powdery and downy mildew on the leaves. Whitefly, aphids and thrips bring viruses: set coloured traps and remove sick plants.",
+   "harvest": "Pick every day or two, firm and green. A yellowing one is overripe and slows the plant down.",
+   "store": "Keep it at 10 to 12 °C: colder than that it goes soft. It lasts one to two weeks, away from tomatoes and apples.",
+   "product": "Fresh cucumbers by size. Gherkins are picked very small and pickled in vinegar."
+  },
+  "eggplant": {
+   "seed": "Sow under cover and warm: it is slow and needs seven to nine weeks. Nurseries also have grafted plants, which resist soil fungi.",
+   "plant": "Plant it out last of all, once the soil is above 16 °C. Leave half a metre between plants and stake them.",
+   "care": "Feed every few weeks: it crops for months. Tie the stems, because the weight of the fruit breaks them.",
+   "form": "Wind and bumblebees pollinate it. Below 15 °C at night or above 35 °C, flowers drop.",
+   "pests": "Colorado beetle eats the leaves: pick it off by hand along with its eggs. Spider mite and whitefly in hot weather.",
+   "harvest": "Cut it with secateurs, shiny and firm, every three to five days. Dull means the seeds are already hard.",
+   "store": "It keeps one to two weeks at 10 to 12 °C. Colder than that it gets brown patches.",
+   "product": "Fresh aubergines in boxes. Small ones are pickled; also roasted, jarred or frozen."
+  },
+  "watermelon": {
+   "seed": "Sow under cover, above 20 °C. Nearly all commercial plants are grafted onto squash, which resists soil fungi.",
+   "plant": "Plant out at 3 or 4 leaves with soil above 16 °C. Seedless types need one seeded plant in every three to pollinate them.",
+   "care": "Mulch the soil and cover with fleece until flowering. Guide the vines so you can walk through, then leave them still.",
+   "form": "Take the fleece off at flowering and bring in hives. Leave two or three fruits per plant.",
+   "pests": "Aphids hide under the leaves and curl them. Watch for spider mite and mildew, and do not reuse the plot: fusarium stays in the soil.",
+   "harvest": "It is ready when the tendril next to the fruit dries and the ground spot turns from white to yellow. Cut with some stalk.",
+   "store": "It does not ripen after cutting. It keeps two or three weeks at 10 to 15 °C, free of knocks.",
+   "product": "Whole watermelons by weight, or cut and wrapped. Also juice and cut fruit."
+  },
+  "broccoli": {
+   "seed": "Sow one seed per cell and keep the tray cool and airy: in heat seedlings stretch and flop.",
+   "plant": "Plant out at 4 or 5 leaves, 40 cm apart, in firm soil. Water straight away and avoid the sunny hours.",
+   "care": "It needs nitrogen and a little boron: without it, the stem is hollow. Weed and draw soil up around the stem.",
+   "form": "The head forms in cool weather, between 12 and 20 °C. In heat it opens and flowers suddenly.",
+   "pests": "Cabbage caterpillars and diamondback moth eat leaves and get into the head: use netting or Bacillus. Also aphids and whitefly.",
+   "harvest": "Cut the head while tight and before any yellow flowers show, with 10 to 15 cm of stem. Many varieties then give small side shoots.",
+   "store": "Cool it at once, with ice or cold storage: at room temperature it yellows in two days. At 0 °C it keeps two to three weeks.",
+   "product": "Broccoli as whole heads or florets, and a large share frozen."
+  },
+  "pea": {
+   "seed": "Use healthy seed. Smooth seed stands more cold; wrinkled seed is sweeter.",
+   "plant": "Sow 4 cm deep, in rows and fairly close. Put up netting or twigs from the start, except for dwarf varieties.",
+   "care": "Do not give it nitrogen: it takes it from the air. Weed while it is young and protect seedlings from birds.",
+   "form": "It pollinates itself. Flowers and tender pods freeze before the plant does, and above 27 °C it stops setting.",
+   "pests": "Powdery mildew when the heat comes and aphids on the tips. Pea moth puts caterpillars in the pods.",
+   "harvest": "Pick every two days, with pods full but shiny. Mangetout, before the peas swell.",
+   "store": "Its sugar turns to starch within hours: cool it to 0 °C or freeze it the same day.",
+   "product": "Fresh peas in the pod or shelled. Most are frozen or canned."
+  },
+  "broadBean": {
+   "seed": "Use large beans without weevil holes. In soil new to broad beans, add their bacteria.",
+   "plant": "Sow in autumn, 5 to 6 cm deep, one bean every 25 cm. In very cold areas, wait until the end of winter.",
+   "care": "Draw soil up to the stems so the wind does not flatten it. It makes its own nitrogen and leaves the soil better for the next crop.",
+   "form": "The first flowers are lost to cold. Bees improve the crop a lot.",
+   "pests": "Black aphids cover the tips in spring. In rain, chocolate spot and rust. Broomrape is a parasitic plant on the roots: if it appears, do not replant there.",
+   "harvest": "Pick from the bottom up, with pods full and beans tender. For baby beans, much earlier.",
+   "store": "In the pod it keeps one to two weeks in the cold. Once shelled, freeze it the same day.",
+   "product": "Fresh broad beans in the pod, baby beans in oil or frozen. Dried, they are used for cooking and animal feed."
+  },
+  "spinach": {
+   "seed": "Use seed less than two years old. For spring, choose varieties that are slow to bolt.",
+   "plant": "Sow in place 2 cm deep, in rows, in cool soil: above 25 °C hardly any comes up.",
+   "care": "Thin to one plant every 5 to 10 cm and weed early. Do not overdo nitrogen: nitrates build up in the leaves.",
+   "form": "It quickly forms a rosette in short, cool days. As days lengthen it sends up a stem and flowers, and the leaves turn bitter.",
+   "pests": "Downy mildew leaves yellow patches above and grey mould below: use resistant varieties and do not wet leaves at night. Also aphids and leaf miners.",
+   "harvest": "Cut single leaves from six weeks, or the whole plant at soil level. Leave the centre and it grows back.",
+   "store": "Cool it to 0 °C at once: it wilts within hours. It keeps about ten days.",
+   "product": "Spinach in bunches, washed in bags or frozen in portions."
   }
  }
 }
