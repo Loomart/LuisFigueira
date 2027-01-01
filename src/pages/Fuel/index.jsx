@@ -13,7 +13,9 @@ import './Fuel.css';
 
 const SOURCES = [
   ['ministry', 'https://geoportalgasolineras.es/'],
+  ['dgeg', 'https://precoscombustiveis.dgeg.gov.pt/'],
   ['dgt', 'https://nap.dgt.es/en/dataset/puntos-de-recarga-electrica-para-vehiculos'],
+  ['mobie', 'https://nap-portugal.imt-ip.pt/'],
 ];
 
 /** Gasolineras (/gasolineras): dónde repostar o cargar según el vehículo, con precios oficiales y la ruta. */
@@ -30,7 +32,7 @@ const Fuel = () => {
   const vehicle = vehicleOf(prefs.vehicle);
   const both = vehicle.electric && vehicle.fuels.length > 0;
   const kind = both ? view : vehicle.electric ? 'electric' : 'fuel';
-  const near = useNearby(kind, place, prefs.radius);
+  const near = useNearby(kind, place, prefs.radius, prefs.fuel);
   const changeCar = (patch) => change({ cars: { ...prefs.cars, [vehicle.id]: { ...prefs.cars[vehicle.id], ...patch } } });
   const pickPower = ({ kw, type }) => { changeCar({ kw: String(kw), dc: isDc(type) }); calc.current?.scrollIntoView({ block: 'start' }); calc.current?.focus({ preventScroll: true }); };
 

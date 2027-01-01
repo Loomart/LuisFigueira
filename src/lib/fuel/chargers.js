@@ -1,7 +1,8 @@
 /**
- * Puntos de recarga del registro oficial (Punto de Acceso Nacional de la DGT). El fichero pesa unos 80 MB:
- * .github/workflows/fuel-data.yml lo reparte cada día en casillas de 1° en la rama `fuel-data`.
- * El registro no incluye precios ni si el punto está libre.
+ * Puntos de recarga de los registros oficiales (puntos de acceso nacional: DGT en España, MOBI.E en
+ * Portugal). Pesan unos 80 y 190 MB: .github/workflows/fuel-data.yml los reparte cada día en casillas de
+ * 1° en la rama `fuel-data` (las portuguesas empiezan por `pt_`). Sin precios ni si el punto está libre:
+ * las tarifas de MOBI.E son solo la parte del operador, sin la energía, y darían un precio falso.
  */
 import { getJson } from '../places.js';
 import { distance } from './geo.js';
@@ -30,8 +31,9 @@ export const readSite = ([id, name, address, town, lat, lon, operator, hours, pl
   id, name, address, town, lat, lon, operator, hours, plugs: plugs.map(([type, kw, count]) => ({ type, kw, count })),
 });
 export const fetchChargers = async (key) => {
-  const { updated, tiles: known } = await fetchIndex();
-  return { rows: known[key] ? (await fetchTile(key)).map(readSite) : [], updated };
+  const { updated, tiles: known, pt } = await fetchIndex();
+  const files = [known?.[key] && key, pt?.tiles[key] && `pt_${key}`].filter(Boolean);
+  return { rows: (await Promise.all(files.map(fetchTile))).flat().map(readSite), updated: updated || pt?.updated || '' };
 };
 
 export const nearbyChargers = (rows, point, { radius, plug, minKw, sort }) => {

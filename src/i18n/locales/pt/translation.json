@@ -264,7 +264,9 @@
         "SIGPAC (OGC API, parcelas agrícolas em GeoJSON)",
         "API de geolocalização do navegador",
         "API de preços de combustíveis do Ministério espanhol (MITECO)",
-        "DATEX II (postos de carregamento da DGT em XML)"
+        "DATEX II (postos de carregamento da DGT em XML)",
+        "API de preços da DGEG de Portugal",
+        "Postos de carregamento da MOBI.E (DATEX II)"
       ]
     },
     "export": {
@@ -1492,7 +1494,7 @@
   },
   "fuel": {
     "title": "Postos de combustível",
-    "intro": "Escolha o seu veículo e veja onde abastecer ou carregar por perto, com os preços oficiais de Espanha e o caminho para lá chegar.",
+    "intro": "Escolha o seu veículo e veja onde abastecer ou carregar por perto em Espanha e Portugal, com os preços oficiais e o caminho para lá chegar.",
     "vehicle": "O seu veículo",
     "vehicles": {
       "petrol": "Gasolina",
@@ -1540,7 +1542,7 @@
       "searching": "A procurar…",
       "denied": "Não foi possível obter a sua localização. Autorize no navegador ou escreva uma localidade.",
       "error": "Não foi possível procurar esse lugar. Tente novamente dentro de momentos.",
-      "none": "Não há nenhum lugar em Espanha com esse nome.",
+      "none": "Não há nenhum lugar em Espanha ou Portugal com esse nome.",
       "mine": "A procurar à volta da sua localização. Ela não sai do seu navegador.",
       "around": "A procurar à volta de {{place}}."
     },
@@ -1563,15 +1565,15 @@
       "fuel": "Abastecer",
       "electric": "Carregar a bateria",
       "start": "Use a sua localização ou escreva uma localidade para ver a lista.",
-      "outside": "Só há dados de Espanha, e este lugar fica fora.",
-      "loading": "A pedir os preços ao Ministério…",
+      "outside": "Só há preços de Espanha e de Portugal continental, e este lugar fica fora.",
+      "loading": "A pedir os preços oficiais…",
       "loadingEv": "A carregar os postos de carregamento…",
-      "error": "O Ministério não responde. O serviço só aceita ligações a partir de Espanha e por vezes está em baixo.",
+      "error": "O serviço oficial de preços não responde. O de Espanha só aceita ligações a partir de Espanha e por vezes está em baixo.",
       "errorEv": "Não foi possível carregar os postos de carregamento.",
-      "geoportal": "Abrir o Geoportal oficial",
+      "geoportal": "Geoportal de Espanha",
       "reve": "Abrir o mapa oficial REVE",
       "retry": "Tentar novamente",
-      "partial": "Falta uma parte da zona: uma das transferências falhou.",
+      "partial": "Falta uma parte da zona: um dos serviços oficiais não responde. O de Espanha só aceita ligações a partir de Espanha.",
       "none": "Não há nada com estes filtros a menos de {{km}} km. Experimente uma distância maior.",
       "count_one": "{{count}} posto.",
       "count_other": "{{count}} postos.",
@@ -1584,8 +1586,12 @@
       "best": "O mais barato",
       "howLong": "Quanto demora?",
       "more": "Ver mais",
-      "updated": "Preços do Ministério em {{date}} (hora de Espanha). Confirme o preço na bomba.",
-      "updatedEv": "Registo oficial copiado a {{date}}. Não inclui preços nem se o posto está livre."
+      "updated": "Preços de Espanha em {{date}} (hora espanhola). Confirme o preço na bomba.",
+      "updatedEv": "Registos oficiais copiados a {{date}}. Não incluem o preço final nem se o posto está livre.",
+      "noPortugal": "A lista oficial de Portugal não inclui «{{fuel}}»: perto da fronteira só verá postos espanhóis.",
+      "partialEv": "Falta uma parte da zona: uma das transferências falhou.",
+      "dgeg": "Preços de Portugal",
+      "priced": "preço de {{date}}"
     },
     "route": {
       "label": "Caminho para {{name}}",
@@ -1631,6 +1637,10 @@
       "note": "É uma estimativa: conta 12 % de perdas em casa e 5 % na carga rápida, que abranda a partir dos 80 %. O frio prolonga a carga."
     },
     "sources": {
+      "dgeg": "Preços dos combustíveis em Portugal (DGEG)",
+      "dgegText": "Preços declarados por cada posto de Portugal continental, com a data, pedidos no momento.",
+      "mobie": "Postos de carregamento de Portugal (MOBI.E, Ponto de Acesso Nacional)",
+      "mobieText": "Registo oficial, copiado uma vez por dia.",
       "title": "De onde vêm os dados",
       "ministry": "Geoportal de postos do Ministério (MITECO)",
       "ministryText": "Preços declarados por cada posto, pedidos no momento. Ficam de fora os que só vendem a sócios.",
@@ -7486,7 +7496,7 @@
       {
         "title": "Serviços que usamos",
         "paragraphs": [
-          "O Supabase guarda as mensagens de contacto, as contas e as pontuações, e gere o início de sessão. O site está alojado no GitHub Pages, cujos servidores veem o teu endereço IP ao entregar as páginas. Se escolheres um serviço para iniciar sessão, nesse passo aplica-se a política de privacidade dele. A página Crypto carrega preços e notícias diretamente do CoinGecko e do cryptocurrency.cv, que também veem o teu endereço IP. A página Genealogia envia o que procuras (nome, apelido e local) ao nosso serviço de pesquisa, alojado no Render, e este ao WikiTree; nenhum dos dois o guarda em nosso nome e ambos veem o endereço IP de quem faz o pedido. A página Agricultura só procura um lugar se o pedir: são enviados ao Open-Meteo o lugar escrito e as coordenadas aproximadas e, se procurar uma parcela ou usar a sua localização, essa posição exata ou a referência ao SIGPAC (FEGA). Esses serviços veem o seu endereço IP. Os preços e avisos oficiais são carregados do GitHub, que também o vê. Se aceitar os cookies de preferências ou tiver sessão iniciada, o clima dos seus últimos lugares fica guardado no seu navegador. Os dados da parcela vão no endereço da página, não são guardados. A página Postos de combustível pede os preços ao Ministério para a Transição Ecológica de Espanha e os postos de carregamento ao GitHub: só é enviada a província ou a zona, nunca a sua posição exata. Se escrever uma localidade, esse texto é enviado ao Open-Meteo. Esses serviços veem o seu endereço IP. Se abrir o caminho, o Google Maps, o Apple Maps ou o Waze recebem o destino. Se aceitar os cookies de preferências ou tiver sessão iniciada, o tipo de veículo, os filtros e os dados da bateria ficam guardados no seu navegador; o lugar não é guardado."
+          "O Supabase guarda as mensagens de contacto, as contas e as pontuações, e gere o início de sessão. O site está alojado no GitHub Pages, cujos servidores veem o teu endereço IP ao entregar as páginas. Se escolheres um serviço para iniciar sessão, nesse passo aplica-se a política de privacidade dele. A página Crypto carrega preços e notícias diretamente do CoinGecko e do cryptocurrency.cv, que também veem o teu endereço IP. A página Genealogia envia o que procuras (nome, apelido e local) ao nosso serviço de pesquisa, alojado no Render, e este ao WikiTree; nenhum dos dois o guarda em nosso nome e ambos veem o endereço IP de quem faz o pedido. A página Agricultura só procura um lugar se o pedir: são enviados ao Open-Meteo o lugar escrito e as coordenadas aproximadas e, se procurar uma parcela ou usar a sua localização, essa posição exata ou a referência ao SIGPAC (FEGA). Esses serviços veem o seu endereço IP. Os preços e avisos oficiais são carregados do GitHub, que também o vê. Se aceitar os cookies de preferências ou tiver sessão iniciada, o clima dos seus últimos lugares fica guardado no seu navegador. Os dados da parcela vão no endereço da página, não são guardados. A página Postos de combustível pede os preços ao Ministério para a Transição Ecológica (Espanha) e à DGEG (Portugal), e os postos de carregamento ao GitHub: só é enviada a província, o distrito ou a zona, nunca a sua posição exata. Se escrever uma localidade, esse texto é enviado ao Open-Meteo. Esses serviços veem o seu endereço IP. Se abrir o caminho, o Google Maps, o Apple Maps ou o Waze recebem o destino. Se aceitar os cookies de preferências ou tiver sessão iniciada, o tipo de veículo, os filtros e os dados da bateria ficam guardados no seu navegador; o lugar não é guardado."
         ]
       },
       {
