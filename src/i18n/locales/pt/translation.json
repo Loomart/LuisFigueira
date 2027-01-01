@@ -637,6 +637,136 @@
       }
     }
   },
+  "musicPage": {
+    "nav": "Música",
+    "title": "Música",
+    "intro": "Um cantinho para criar música no navegador, sem instalar nada.",
+    "file": "ritmo",
+    "volume": "Volume",
+    "beat": {
+      "title": "Criador de ritmos",
+      "text": "Toca nos 25 botões, carrega os teus próprios sons e coloca-os numa linha do tempo de até um minuto. No fim, descarrega o áudio."
+    },
+    "transport": {
+      "label": "Reprodução",
+      "play": "Reproduzir",
+      "pause": "Pausar",
+      "stop": "Parar",
+      "record": "Gravar",
+      "undo": "Desfazer"
+    },
+    "pads": {
+      "title": "Tabuleiro de sons",
+      "mode": "Ao tocar no botão",
+      "shot": "Toca uma vez",
+      "loop": "Em ciclo",
+      "sound": "Som do botão",
+      "upload": "Carregar sons",
+      "add": "Pôr na linha do tempo",
+      "uploadHint": "MP3, WAV, OGG ou M4A até 20 MB (usa-se o primeiro minuto). Se carregares vários, ocupam este botão e os seguintes. Também os podes largar em cima de um botão. Não saem do teu dispositivo."
+    },
+    "groups": {
+      "own": "Os meus sons",
+      "drums": "Bateria",
+      "perc": "Percussão",
+      "bass": "Baixo",
+      "keys": "Teclas",
+      "fx": "Acordes e efeitos"
+    },
+    "every": {
+      "label": "Repete a cada",
+      "auto": "Automático",
+      "b0_25": "¼ de tempo",
+      "b0_5": "½ tempo",
+      "b1": "1 tempo",
+      "b2": "2 tempos",
+      "b4": "4 tempos (1 compasso)",
+      "b8": "8 tempos (2 compassos)",
+      "own": "A duração do som"
+    },
+    "snap": {
+      "label": "Ajustar a",
+      "b4": "Compasso",
+      "b1": "Tempo",
+      "b0_5": "½ tempo",
+      "b0_25": "¼ de tempo",
+      "b0": "Livre"
+    },
+    "timeline": {
+      "title": "Linha do tempo",
+      "duration": "Duração",
+      "tempo": "Andamento",
+      "zoom": "Zoom",
+      "repeat": "Repetir a música",
+      "metronome": "Metrónomo",
+      "hint": "Toca numa pista para pôr «{{name}}». Arrasta um som para o mover e estica a borda direita para que se repita. Com «Gravar», o que tocares no tabuleiro fica aqui.",
+      "example": "Carregar um ritmo de exemplo",
+      "hidden_one": "Há {{count}} som depois do fim. Aumenta a duração para o ver.",
+      "hidden_other": "Há {{count}} sons depois do fim. Aumenta a duração para os ver.",
+      "position": "Posição em segundos",
+      "track": "Pista {{n}}",
+      "mute": "Silenciar pista",
+      "solo": "Ouvir só esta pista"
+    },
+    "clip": {
+      "label": "{{name}}, pista {{track}}, segundo {{time}}",
+      "none": "Escolhe um som da linha do tempo para o mudar.",
+      "loop": "Repetir",
+      "duplicate": "Duplicar",
+      "delete": "Tirar"
+    },
+    "save": {
+      "title": "Guardar e exportar",
+      "export": "Descarregar áudio (WAV)",
+      "exporting": "A preparar o áudio…",
+      "project": "Guardar projeto",
+      "open": "Abrir projeto",
+      "clear": "Esvaziar a linha do tempo",
+      "auto": "Guardado neste navegador. Para o levar para outro dispositivo, usa «Guardar projeto».",
+      "ready": "O projeto guarda-se sozinho neste navegador. Para o levar para outro dispositivo, usa «Guardar projeto».",
+      "memory": "Este projeto perde-se ao fechar a página, porque não aceitaste os cookies de preferências. Usa «Guardar projeto» para continuar noutro dia.",
+      "failed": "Não foi possível guardar neste navegador. Usa «Guardar projeto» para não o perderes.",
+      "older": "Tens um projeto guardado de outro dia.",
+      "olderOpen": "Abrir o guardado",
+      "olderDrop": "Continuar com este"
+    },
+    "notice": {
+      "close": "Fechar",
+      "badSound": "Não foi possível ler: {{files}}. Experimenta MP3 ou WAV com menos de 20 MB.",
+      "badProject": "Esse ficheiro não é um projeto do criador de ritmos.",
+      "exported": "Áudio descarregado.",
+      "exportError": "Não foi possível criar o ficheiro. Tenta outra vez.",
+      "full": "A linha do tempo está cheia. Tira algum som para pôr mais.",
+      "noRoom": "Não cabe outra cópia antes do fim. Aumenta a duração."
+    },
+    "sounds": {
+      "kick": "Bombo",
+      "snare": "Tarola",
+      "clap": "Palma",
+      "hatClosed": "Prato fechado",
+      "hatOpen": "Prato aberto",
+      "tomLow": "Tom grave",
+      "tomHigh": "Tom agudo",
+      "rim": "Aro",
+      "cowbell": "Chocalho",
+      "shaker": "Shaker",
+      "bassC": "Baixo Dó",
+      "bassEb": "Baixo Mi♭",
+      "bassF": "Baixo Fá",
+      "bassG": "Baixo Sol",
+      "bassBb": "Baixo Si♭",
+      "keyC": "Tecla Dó",
+      "keyEb": "Tecla Mi♭",
+      "keyF": "Tecla Fá",
+      "keyG": "Tecla Sol",
+      "keyBb": "Tecla Si♭",
+      "chordCm": "Acorde Dó m",
+      "chordAb": "Acorde Lá♭",
+      "chordBb": "Acorde Si♭",
+      "crash": "Prato",
+      "riser": "Subida"
+    }
+  },
   "contact": {
     "title": "Contactos",
     "subtitle": "Tem um projeto em mente ou quer conversar? Fale comigo!",
@@ -5933,6 +6063,7 @@
         "portfolio": "Portefólio",
         "cv": "Currículo",
         "certifications": "Certificações",
+        "music": "Música",
         "contact": "Contacto",
         "games": "Jogos",
         "stories": "Contos",
@@ -5996,6 +6127,7 @@
         "cv": "CV",
         "certs": "Certificações",
         "ai": "Inteligência Artificial",
+        "music": "Música",
         "contact": "Contacto",
         "games": "Jogos",
         "stories": "Histórias",
@@ -6408,7 +6540,7 @@
   },
   "privacy": {
     "title": "Política de privacidade",
-    "updated": "Última atualização: 19 de dezembro de 2026",
+    "updated": "Última atualização: 31 de dezembro de 2026",
     "intro": "Esta página explica que dados pessoais o luis-figueira.net recolhe, para quê e o que podes fazer com eles. O site é um portefólio pessoal com jogos gratuitos para crianças. Não tem anúncios nem rastreio, apenas um contador de visitas e uma medição do tempo por secção, ambos sem cookies, e nunca vende dados.",
     "contactText": "Tens dúvidas ou queres ver, corrigir ou apagar os teus dados? Escreve através do",
     "contactLink": "formulário de contacto",
@@ -6452,7 +6584,8 @@
         "paragraphs": [
           "Se aceitares os cookies de preferências, o site guarda definições no teu dispositivo, como o tema, o idioma, a música, a voz, a neve de Natal, se já viste o aviso de «adicionar ao ecrã inicial», o progresso nos jogos, os contos lidos, o modo de jogo (Pequenos ou Crescidos) e o limite de tempo de jogo. Sem consentimento, só se mantêm enquanto a página está aberta. Se iniciares sessão, a sessão também fica guardada no dispositivo para não teres de voltar a entrar. Nada disto é usado para te seguir.",
           "As fotos que carregas no jogo de puzzles nunca saem do teu dispositivo: são recortadas e cortadas em peças no teu navegador. Se aceitares os cookies de preferências ou jogares com uma conta iniciada, os puzzles a meio (com a sua foto) guardam-se no armazenamento do teu navegador (nunca são enviados para a conta) para os continuares noutro dia, e apagam-se ao terminar o puzzle ou ao apagá-lo. Sem consentimento só se mantêm enquanto a página está aberta.",
-          "O jogo «Inventa histórias» pode gravar com o microfone a história que a criança conta, só se carregares em «Gravar» e o navegador der autorização. A gravação fica na memória da página para a ouvires: nunca é enviada nem guardada, e apaga-se ao mudar de história ou ao fechar o jogo."
+          "O jogo «Inventa histórias» pode gravar com o microfone a história que a criança conta, só se carregares em «Gravar» e o navegador der autorização. A gravação fica na memória da página para a ouvires: nunca é enviada nem guardada, e apaga-se ao mudar de história ou ao fechar o jogo.",
+          "O criador de ritmos da página Música funciona todo no teu navegador: os sons que carregas nunca são enviados para nenhum servidor. Se aceitares os cookies de preferências ou tiveres a sessão iniciada, o projeto e os sons que usa ficam no armazenamento do teu navegador para continuares noutro dia. Sem consentimento, só se mantêm enquanto a página está aberta."
         ]
       },
       {

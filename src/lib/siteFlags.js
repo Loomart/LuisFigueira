@@ -6,8 +6,13 @@ import { logger } from './logger';
  * Lectura pública; solo el admin escribe (pestaña Patrocinios del panel).
  * Sin fila o con error vale lo que diga DEFAULTS (si no está ahí, apagado). Sin Supabase, todo apagado.
  */
+<<<<<<< HEAD
 // Páginas y juegos que nacen cerrados al público: siguen así hasta que el admin los abra en Construcción.
 const DEFAULTS = { build_ai: true, build_penguins: true };
+=======
+// Páginas que nacen cerradas al público: siguen así hasta que el admin las abra en Construcción.
+const DEFAULTS = { build_ai: true, build_music: true };
+>>>>>>> origin/main
 
 let cache = null;
 
