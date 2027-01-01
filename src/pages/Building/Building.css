@@ -111,6 +111,14 @@
   .bd-page { padding: 1.25rem 1rem 7rem; }
   .bd-page section { margin-top: 2.75rem; }
   .bd-panel { padding: 1rem; }
+  /* Tablas sin desplazamiento lateral: el detalle (lo que sobra, los sacos) baja a su propia línea */
+  .bd-table:not(.bd-metals) tr { display: grid; grid-template-columns: 1.15fr 1.25fr 0.8fr; align-items: end; padding: 0.5rem 0; border-bottom: 1px solid var(--border-color); }
+  .bd-table:not(.bd-metals) :is(th, td) { padding: 0 0.6rem 0 0; border: 0; white-space: normal; }
+  .bd-table:not(.bd-metals) td:last-child { grid-column: 2 / -1; font-size: 0.88rem; color: var(--text-muted); }
+  .bd-table:not(.bd-metals) thead th:last-child, .bd-table td:empty, .bd-metals thead { display: none; }
+  .bd-table.bd-metals :is(tbody, tr, th, td) { display: block; }
+  .bd-metals tr { padding: 0.7rem 0; border-bottom: 1px solid var(--border-color); }
+  .bd-table.bd-metals tbody :is(th, td) { min-width: 0; padding: 0.1rem 0; border: 0; }
   .bd-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.9rem 1rem; }
   .bd-tile strong { font-size: 1.3rem; }
   .bd-steps li { grid-template-columns: minmax(0, 1fr); gap: 0.8rem; }

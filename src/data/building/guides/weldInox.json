@@ -1,0 +1,54 @@
+{
+ "es": {
+  "tools": ["Cepillo y discos solo para inoxidable", "Máquina de electrodo o de hilo", "Sargentos y una pletina de cobre para llevarse el calor"],
+  "materials": ["E308L para unir inoxidable 304", "E316L si la pieza es 316 (cerca del mar)", "E309L para unirlo a acero normal", "Gel decapante para inoxidable"],
+  "safety": ["El humo lleva cromo hexavalente, que puede causar cáncer: extracción o mascarilla para humos metálicos, también al aire libre", "El gel decapante es ácido muy peligroso: guantes y gafas químicos y la ficha leída", "Lee antes el tutorial de preparación"],
+  "steps": [
+   { "title": "Elige el aporte", "text": "Inoxidable con inoxidable, 308L. Inoxidable con acero normal, 309L. Con un electrodo corriente la unión se agrieta y se oxida." },
+   { "title": "Separa las herramientas", "text": "Usa cepillo de inoxidable y discos nuevos. Los que han tocado acero normal dejan partículas que se oxidan en la superficie." },
+   { "title": "Poco calor, tramos cortos", "text": "Baja los amperios: con electrodo de 2,5 mm, entre 50 y 75. Puntea cada 3 o 4 cm y suelda a tramos salteados. El inoxidable se deforma mucho más que el acero." },
+   { "title": "Deja enfriar", "text": "Espera entre pasadas a que baje de unos 150 °C. Si salen colores azul oscuro o negro alrededor, estás calentando de más.", "tip": "La escoria del inoxidable salta sola al enfriar: no te quites las gafas." },
+   { "title": "Limpia los colores", "text": "Quita los colores con cepillo de inoxidable o gel decapante y aclara con mucha agua. Si los dejas, por ahí empezará el óxido." }
+  ],
+  "mistakes": ["Repasar con la radial de siempre", "Un cordón largo de una vez", "Dejar la zona azulada sin limpiar"]
+ },
+ "en": {
+  "tools": ["Brush and discs used only for stainless", "Stick or wire welder", "Clamps and a copper bar to draw heat away"],
+  "materials": ["E308L to join 304 stainless", "E316L if the part is 316 (near the sea)", "E309L to join it to ordinary steel", "Pickling gel for stainless"],
+  "safety": ["The fumes contain hexavalent chromium, which can cause cancer: use extraction or a metal-fume mask, outdoors too", "Pickling gel is a very dangerous acid: chemical gloves and goggles, and read the data sheet", "Read the preparation tutorial first"],
+  "steps": [
+   { "title": "Choose the filler", "text": "Stainless to stainless, 308L. Stainless to ordinary steel, 309L. With a common electrode the joint cracks and rusts." },
+   { "title": "Keep tools separate", "text": "Use a stainless brush and new discs. Those that have touched ordinary steel leave particles that rust on the surface." },
+   { "title": "Low heat, short runs", "text": "Lower the amps: with a 2.5 mm electrode, between 50 and 75. Tack every 3 or 4 cm and weld in spaced runs. Stainless warps much more than steel." },
+   { "title": "Let it cool", "text": "Between passes, wait until it drops below about 150 °C. If dark blue or black colours appear around it, you are overheating it.", "tip": "Stainless slag flies off by itself as it cools: keep your goggles on." },
+   { "title": "Clean off the colours", "text": "Remove the colours with a stainless brush or pickling gel and rinse with plenty of water. If you leave them, rust will start there." }
+  ],
+  "mistakes": ["Going over it with your usual grinding disc", "One long bead in a single go", "Leaving the blue area uncleaned"]
+ },
+ "pt": {
+  "tools": ["Escova e discos só para inoxidável", "Máquina de elétrodo ou de fio", "Grampos e uma barra de cobre para levar o calor"],
+  "materials": ["E308L para unir inoxidável 304", "E316L se a peça for 316 (perto do mar)", "E309L para o unir a aço normal", "Gel decapante para inoxidável"],
+  "safety": ["O fumo tem crómio hexavalente, que pode causar cancro: extração ou máscara para fumos metálicos, também ao ar livre", "O gel decapante é um ácido muito perigoso: luvas e óculos químicos e a ficha lida", "Leia antes o tutorial de preparação"],
+  "steps": [
+   { "title": "Escolha o metal de adição", "text": "Inoxidável com inoxidável, 308L. Inoxidável com aço normal, 309L. Com um elétrodo corrente a união fissura e enferruja." },
+   { "title": "Separe as ferramentas", "text": "Use escova de inoxidável e discos novos. Os que tocaram em aço normal deixam partículas que enferrujam à superfície." },
+   { "title": "Pouco calor, troços curtos", "text": "Baixe os amperes: com elétrodo de 2,5 mm, entre 50 e 75. Dê pontos a cada 3 ou 4 cm e solde por troços alternados. O inoxidável deforma muito mais do que o aço." },
+   { "title": "Deixe arrefecer", "text": "Entre passagens espere que desça abaixo de cerca de 150 °C. Se aparecerem cores azul-escuras ou pretas à volta, está a aquecer demais.", "tip": "A escória do inoxidável salta sozinha ao arrefecer: não tire os óculos." },
+   { "title": "Limpe as cores", "text": "Tire as cores com escova de inoxidável ou gel decapante e enxague com muita água. Se as deixar, é por aí que começa a ferrugem." }
+  ],
+  "mistakes": ["Passar a rebarbadora do costume", "Um cordão comprido de uma vez", "Deixar a zona azulada por limpar"]
+ },
+ "fr": {
+  "tools": ["Brosse et disques réservés à l’inox", "Poste à électrode ou à fil", "Serre-joints et une barre de cuivre pour évacuer la chaleur"],
+  "materials": ["E308L pour assembler l’inox 304", "E316L si la pièce est en 316 (près de la mer)", "E309L pour l’assembler à l’acier courant", "Gel décapant pour inox"],
+  "safety": ["Les fumées contiennent du chrome hexavalent, qui peut causer le cancer : aspiration ou masque pour fumées métalliques, même dehors", "Le gel décapant est un acide très dangereux : gants et lunettes chimiques, fiche lue", "Lisez d’abord le tutoriel de préparation"],
+  "steps": [
+   { "title": "Choisissez le métal d’apport", "text": "Inox avec inox, 308L. Inox avec acier courant, 309L. Avec une électrode ordinaire, le joint se fissure et rouille." },
+   { "title": "Séparez les outils", "text": "Utilisez une brosse inox et des disques neufs. Ceux qui ont touché de l’acier courant laissent des particules qui rouillent en surface." },
+   { "title": "Peu de chaleur, tronçons courts", "text": "Baissez les ampères : avec une électrode de 2,5 mm, entre 50 et 75. Pointez tous les 3 ou 4 cm et soudez par tronçons espacés. L’inox se déforme bien plus que l’acier." },
+   { "title": "Laissez refroidir", "text": "Entre deux passes, attendez de descendre sous 150 °C environ. Si des couleurs bleu foncé ou noires apparaissent autour, vous chauffez trop.", "tip": "Le laitier de l’inox saute tout seul en refroidissant : gardez vos lunettes." },
+   { "title": "Nettoyez les couleurs", "text": "Enlevez les couleurs à la brosse inox ou au gel décapant et rincez à grande eau. Si vous les laissez, la rouille commencera là." }
+  ],
+  "mistakes": ["Repasser avec le disque habituel", "Un long cordon d’un seul coup", "Laisser la zone bleutée sans la nettoyer"]
+ }
+}

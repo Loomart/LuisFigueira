@@ -1,0 +1,66 @@
+{
+ "es": {
+  "tools": ["Máquina inverter de 160 A o más", "Pinza portaelectrodo y pinza de masa", "Piqueta y cepillo de alambre", "Careta, guantes de cuero y gafas"],
+  "materials": ["Electrodos de rutilo E6013 de 2,5 mm, secos", "Imprimación antióxido y esmalte"],
+  "safety": ["Lee antes el tutorial de preparación", "Gafas puestas al picar la escoria: salta caliente", "La pieza sigue quemando minutos después"],
+  "steps": [
+   { "title": "Regula la máquina", "text": "Para chapa de 3 mm, electrodo de 2,5 mm y unos 75 A. El margen está en la caja de electrodos. Mira también si pide el portaelectrodo al positivo o al negativo." },
+   { "title": "Conecta la masa", "text": "Pon la pinza de masa sobre metal limpio, cerca de donde vas a soldar. Con óxido o pintura por medio, el arco falla." },
+   { "title": "Puntea primero", "text": "Da un punto en un extremo, otro en el contrario y luego uno en el centro. Comprueba la escuadra antes de seguir: con puntos aún se corrige." },
+   { "title": "Ceba el arco", "text": "Baja la careta y rasca la punta como si encendieras una cerilla. Al saltar el arco, levanta 2 o 3 mm.", "tip": "Si se queda pegado, gira la muñeca de golpe. Si no suelta, abre la pinza y apaga la máquina." },
+   { "title": "Avanza parejo", "text": "Inclina el electrodo 70 u 80° hacia donde avanzas y mantén el arco corto. Mira el charco de metal, no la luz: debe tener unas dos veces el ancho del electrodo." },
+   { "title": "Quita la escoria", "text": "Deja enfriar hasta que ennegrezca, pícala y cepilla. Si vas a dar otra pasada, limpia del todo: la escoria atrapada debilita la unión." },
+   { "title": "Mira el cordón", "text": "Bueno: ancho igual y ondas juntas. Alto y estrecho: faltan amperios o vas rápido. Mordido en los bordes o con agujeros: sobran amperios, arco largo o suciedad." },
+   { "title": "Protege del óxido", "text": "Repasa con el disco de láminas, desengrasa y da una mano de imprimación el mismo día. Luego, dos de esmalte." }
+  ],
+  "mistakes": ["Arco demasiado largo: salpica y deja poros", "Cordón seguido en chapa fina: se deforma. Mejor tramos cortos salteados", "Usar electrodos húmedos"]
+ },
+ "en": {
+  "tools": ["Inverter welder, 160 A or more", "Electrode holder and earth clamp", "Chipping hammer and wire brush", "Helmet, leather gloves and goggles"],
+  "materials": ["Dry 2.5 mm E6013 rutile electrodes", "Rust-proof primer and enamel"],
+  "safety": ["Read the preparation tutorial first", "Keep goggles on when chipping slag: it flies off hot", "The part stays burning hot for minutes"],
+  "steps": [
+   { "title": "Set the machine", "text": "For 3 mm sheet, a 2.5 mm electrode and about 75 A. The range is on the electrode box. Check too whether it wants the holder on positive or negative." },
+   { "title": "Connect the earth", "text": "Put the earth clamp on clean metal, close to where you will weld. With rust or paint in between, the arc fails." },
+   { "title": "Tack it first", "text": "Put one tack at one end, another at the opposite end, then one in the middle. Check it is square before going on: with tacks you can still correct it." },
+   { "title": "Strike the arc", "text": "Lower the helmet and scratch the tip as if lighting a match. When the arc jumps, lift 2 or 3 mm.", "tip": "If it sticks, twist your wrist sharply. If it will not let go, open the holder and switch the machine off." },
+   { "title": "Move steadily", "text": "Tilt the electrode 70 to 80° towards the direction of travel and keep the arc short. Watch the pool of metal, not the light: it should be about twice the width of the electrode." },
+   { "title": "Remove the slag", "text": "Let it cool until it turns black, chip it and brush. If you are making another pass, clean it completely: trapped slag weakens the joint." },
+   { "title": "Look at the bead", "text": "Good: even width and close ripples. Tall and narrow: too few amps or too fast. Undercut edges or holes: too many amps, a long arc or dirt." },
+   { "title": "Protect it from rust", "text": "Go over it with the flap disc, degrease and apply primer the same day. Then two coats of enamel." }
+  ],
+  "mistakes": ["Arc too long: it spatters and leaves holes", "One long bead on thin sheet: it warps. Short, spaced runs are better", "Using damp electrodes"]
+ },
+ "pt": {
+  "tools": ["Máquina inverter de 160 A ou mais", "Porta-elétrodo e grampo de massa", "Picadeira e escova de arame", "Máscara, luvas de couro e óculos"],
+  "materials": ["Elétrodos de rutilo E6013 de 2,5 mm, secos", "Primário antiferrugem e esmalte"],
+  "safety": ["Leia antes o tutorial de preparação", "Óculos postos ao picar a escória: salta quente", "A peça continua a queimar minutos depois"],
+  "steps": [
+   { "title": "Regule a máquina", "text": "Para chapa de 3 mm, elétrodo de 2,5 mm e cerca de 75 A. O intervalo está na caixa dos elétrodos. Veja também se pede o porta-elétrodo no positivo ou no negativo." },
+   { "title": "Ligue a massa", "text": "Ponha o grampo de massa em metal limpo, perto de onde vai soldar. Com ferrugem ou tinta pelo meio, o arco falha." },
+   { "title": "Pingue primeiro", "text": "Dê um ponto numa ponta, outro na oposta e depois um no centro. Veja a esquadria antes de seguir: com pontos ainda se corrige." },
+   { "title": "Abra o arco", "text": "Baixe a máscara e risque a ponta como se acendesse um fósforo. Quando o arco saltar, levante 2 ou 3 mm.", "tip": "Se ficar colado, rode o pulso de repente. Se não soltar, abra o porta-elétrodo e desligue a máquina." },
+   { "title": "Avance por igual", "text": "Incline o elétrodo 70 a 80° para o lado do avanço e mantenha o arco curto. Olhe para a poça de metal, não para a luz: deve ter cerca do dobro da largura do elétrodo." },
+   { "title": "Tire a escória", "text": "Deixe arrefecer até escurecer, pique e escove. Se for dar outra passagem, limpe tudo: a escória presa enfraquece a união." },
+   { "title": "Olhe para o cordão", "text": "Bom: largura igual e ondas juntas. Alto e estreito: faltam amperes ou vai depressa. Mordido nas bordas ou com buracos: amperes a mais, arco comprido ou sujidade." },
+   { "title": "Proteja da ferrugem", "text": "Passe o disco de lamelas, desengordure e dê uma demão de primário no mesmo dia. Depois, duas de esmalte." }
+  ],
+  "mistakes": ["Arco demasiado comprido: salpica e deixa poros", "Cordão seguido em chapa fina: deforma. Melhor troços curtos e alternados", "Usar elétrodos húmidos"]
+ },
+ "fr": {
+  "tools": ["Poste inverter de 160 A ou plus", "Porte-électrode et pince de masse", "Marteau à piquer et brosse métallique", "Masque, gants en cuir et lunettes"],
+  "materials": ["Électrodes rutiles E6013 de 2,5 mm, sèches", "Primaire antirouille et laque"],
+  "safety": ["Lisez d’abord le tutoriel de préparation", "Gardez les lunettes pour piquer le laitier : il saute, brûlant", "La pièce brûle encore plusieurs minutes après"],
+  "steps": [
+   { "title": "Réglez le poste", "text": "Pour une tôle de 3 mm, électrode de 2,5 mm et environ 75 A. La plage est sur la boîte d’électrodes. Regardez aussi si le porte-électrode va au positif ou au négatif." },
+   { "title": "Branchez la masse", "text": "Mettez la pince de masse sur du métal propre, près de la soudure. Avec de la rouille ou de la peinture entre les deux, l’arc marche mal." },
+   { "title": "Pointez d’abord", "text": "Faites un point à un bout, un autre à l’opposé, puis un au milieu. Vérifiez l’équerre avant de continuer : avec des points, on peut encore corriger." },
+   { "title": "Amorcez l’arc", "text": "Baissez le masque et grattez la pointe comme une allumette. Quand l’arc jaillit, relevez de 2 ou 3 mm.", "tip": "Si l’électrode colle, tournez le poignet d’un coup sec. Si elle ne se détache pas, ouvrez la pince et éteignez le poste." },
+   { "title": "Avancez régulièrement", "text": "Inclinez l’électrode de 70 à 80° vers le sens d’avance et gardez un arc court. Regardez le bain de métal, pas la lumière : il fait environ deux fois la largeur de l’électrode." },
+   { "title": "Enlevez le laitier", "text": "Laissez refroidir jusqu’à ce qu’il noircisse, piquez et brossez. Avant une autre passe, nettoyez complètement : le laitier enfermé affaiblit le joint." },
+   { "title": "Regardez le cordon", "text": "Bon : largeur égale et vagues serrées. Haut et étroit : pas assez d’ampères ou trop vite. Bords creusés ou trous : trop d’ampères, arc long ou saleté." },
+   { "title": "Protégez de la rouille", "text": "Passez le disque à lamelles, dégraissez et appliquez un primaire le jour même. Ensuite, deux couches de laque." }
+  ],
+  "mistakes": ["Arc trop long : projections et trous", "Un seul long cordon sur tôle fine : elle se déforme. Mieux vaut des tronçons courts et espacés", "Utiliser des électrodes humides"]
+ }
+}

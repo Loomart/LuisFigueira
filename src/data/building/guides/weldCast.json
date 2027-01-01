@@ -1,0 +1,54 @@
+{
+ "es": {
+  "tools": ["Taladro con broca de 3 a 5 mm", "Radial o fresa", "Martillo de bola", "Máquina de electrodo"],
+  "materials": ["Electrodo de níquel ENi-CI de 2,5 mm", "Manta ignífuga, arena seca o ceniza para enfriar despacio"],
+  "safety": ["No repares así piezas que aguanten presión, frenos o dirección", "Las piezas viejas de motor llevan grasa dentro: humea mucho", "Lee antes el tutorial de preparación"],
+  "steps": [
+   { "title": "Encuentra el final de la grieta", "text": "Limpia la pieza y taladra un agujero de 3 a 5 mm en cada punta de la grieta. Así no sigue avanzando con el calor." },
+   { "title": "Abre en forma de U", "text": "Vacía la grieta con radial o fresa, con el fondo redondo y sin esquinas. Llega hasta metal sano y quita la grasa." },
+   { "title": "Decide: templada o entera caliente", "text": "En casa, lo más fácil es trabajar en frío: pieza apenas templada, a unos 40 °C, y que nunca queme la mano. Calentarla toda a más de 260 °C es para quien tiene horno o soplete grande." },
+   { "title": "Cordones de 2,5 cm y martillo", "text": "Suelda 2,5 cm con pocos amperios, para y golpea suave el cordón mientras está caliente. Espera a poder tocar la pieza y sigue en otro punto lejos del anterior." },
+   { "title": "Enfría muy despacio", "text": "Envuelve la pieza en la manta o entiérrala en arena seca hasta el día siguiente. Nunca la mojes." }
+  ],
+  "mistakes": ["Usar un electrodo normal: queda duro y se agrieta al lado", "Hacer el cordón de una vez", "Enfriar con agua o al aire frío"]
+ },
+ "en": {
+  "tools": ["Drill with a 3 to 5 mm bit", "Grinder or burr", "Ball-peen hammer", "Stick welder"],
+  "materials": ["2.5 mm ENi-CI nickel electrode", "Fire blanket, dry sand or ash for slow cooling"],
+  "safety": ["Do not repair pressure parts, brakes or steering this way", "Old engine parts hold grease inside: they smoke a lot", "Read the preparation tutorial first"],
+  "steps": [
+   { "title": "Find the end of the crack", "text": "Clean the part and drill a 3 to 5 mm hole at each end of the crack. That stops it running further with the heat." },
+   { "title": "Open it in a U shape", "text": "Grind out the crack with a rounded bottom and no corners. Go down to sound metal and remove the grease." },
+   { "title": "Choose: warm or fully heated", "text": "At home the easiest way is to work cold: the part just warm, about 40 °C, never too hot to touch. Heating all of it above 260 °C is for people with a furnace or a large torch." },
+   { "title": "2.5 cm beads and a hammer", "text": "Weld 2.5 cm with low amps, stop and tap the bead gently while it is hot. Wait until you can touch the part and carry on at another spot, away from the last one." },
+   { "title": "Cool it very slowly", "text": "Wrap the part in the blanket or bury it in dry sand until the next day. Never wet it." }
+  ],
+  "mistakes": ["Using an ordinary electrode: it goes hard and cracks beside the weld", "Running the bead in one go", "Cooling it with water or cold air"]
+ },
+ "pt": {
+  "tools": ["Berbequim com broca de 3 a 5 mm", "Rebarbadora ou fresa", "Martelo de bola", "Máquina de elétrodo"],
+  "materials": ["Elétrodo de níquel ENi-CI de 2,5 mm", "Manta ignífuga, areia seca ou cinza para arrefecer devagar"],
+  "safety": ["Não repare assim peças sob pressão, travões ou direção", "As peças velhas de motor têm gordura por dentro: fazem muito fumo", "Leia antes o tutorial de preparação"],
+  "steps": [
+   { "title": "Encontre o fim da fissura", "text": "Limpe a peça e faça um furo de 3 a 5 mm em cada ponta da fissura. Assim não continua a avançar com o calor." },
+   { "title": "Abra em forma de U", "text": "Esvazie a fissura com rebarbadora ou fresa, com o fundo redondo e sem cantos. Chegue a metal são e tire a gordura." },
+   { "title": "Decida: morna ou toda quente", "text": "Em casa, o mais fácil é trabalhar a frio: peça apenas morna, a cerca de 40 °C, e que nunca queime a mão. Aquecê-la toda acima de 260 °C é para quem tem forno ou maçarico grande." },
+   { "title": "Cordões de 2,5 cm e martelo", "text": "Solde 2,5 cm com poucos amperes, pare e bata de leve no cordão enquanto está quente. Espere até poder tocar na peça e siga noutro ponto, longe do anterior." },
+   { "title": "Arrefeça muito devagar", "text": "Embrulhe a peça na manta ou enterre-a em areia seca até ao dia seguinte. Nunca a molhe." }
+  ],
+  "mistakes": ["Usar um elétrodo normal: fica duro e fissura ao lado", "Fazer o cordão de uma vez", "Arrefecer com água ou ao ar frio"]
+ },
+ "fr": {
+  "tools": ["Perceuse avec foret de 3 à 5 mm", "Meuleuse ou fraise", "Marteau à bille", "Poste à électrode"],
+  "materials": ["Électrode au nickel ENi-CI de 2,5 mm", "Couverture ignifuge, sable sec ou cendre pour refroidir lentement"],
+  "safety": ["Ne réparez pas ainsi des pièces sous pression, des freins ou une direction", "Les vieilles pièces de moteur contiennent de la graisse : elles fument beaucoup", "Lisez d’abord le tutoriel de préparation"],
+  "steps": [
+   { "title": "Trouvez le bout de la fissure", "text": "Nettoyez la pièce et percez un trou de 3 à 5 mm à chaque bout de la fissure. Elle n’avancera plus avec la chaleur." },
+   { "title": "Ouvrez en forme de U", "text": "Creusez la fissure à la meuleuse ou à la fraise, avec un fond arrondi et sans angles. Allez jusqu’au métal sain et enlevez la graisse." },
+   { "title": "Choisissez : tiède ou toute chaude", "text": "À la maison, le plus simple est de travailler à froid : pièce juste tiède, à environ 40 °C, jamais brûlante sous la main. La chauffer entière à plus de 260 °C demande un four ou un gros chalumeau." },
+   { "title": "Cordons de 2,5 cm et marteau", "text": "Soudez 2,5 cm avec peu d’ampères, arrêtez et tapez doucement le cordon tant qu’il est chaud. Attendez de pouvoir toucher la pièce, puis continuez ailleurs, loin du précédent." },
+   { "title": "Refroidissez très lentement", "text": "Enveloppez la pièce dans la couverture ou enterrez-la dans du sable sec jusqu’au lendemain. Ne la mouillez jamais." }
+  ],
+  "mistakes": ["Utiliser une électrode ordinaire : elle durcit et fissure à côté", "Faire le cordon d’une seule traite", "Refroidir à l’eau ou à l’air froid"]
+ }
+}

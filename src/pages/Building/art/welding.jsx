@@ -1,4 +1,5 @@
-import { Arrow, Box, C, Clock, Dim, Line, Mark, Scene, Tag } from './kit';
+import { C } from './colors';
+import { Arrow, Box, Clock, Dim, Line, Mark, Scene, Tag } from './kit';
 
 const STEEL = '#8796a5'; const STEEL_DARK = '#6b7a89'; const RUST = '#a65a33';
 const Shop = ({ children, sky = '#dfe5ea' }) => <Scene ground={150} sky={sky} floor="#9aa0a6">{children}</Scene>;
@@ -42,7 +43,7 @@ const Grinder = ({ x, y, rot = 0 }) => <g transform={`translate(${x} ${y}) rotat
 const Hammer = ({ x, y, rot = 0 }) => <g transform={`translate(${x} ${y}) rotate(${rot})`}><path d="M-30 4L-4 -7H16V7H-4Z" fill={C.steel} /><rect x="2" y="7" width="7" height="58" rx="3" fill={C.wood} /></g>;
 const Seam = ({ children, fill, fill2, beads = true, w = 120 }) => <Shop><Table /><Plates fill={fill} fill2={fill2} x={40} w={240} y={104} h={30} gap={0} />{beads && <Bead x={100} y={104} w={w} />}{children}</Shop>;
 
-export const WELDING = {
+const SCENES = {
   // Antes de soldar
   prepGear: () => <Shop><Helmet x={74} y={78} s={1.25} /><Glove x={160} y={84} /><path d="M224 40h48l10 84h-68Z" fill={C.wood} /><path d="M232 40Q248 14 264 40" fill="none" stroke={C.woodDark} strokeWidth="5" /><Tag x={74} y={136} label="10-12" /></Shop>,
   prepArea: () => <Shop><Table /><Plates /><Extinguisher x={27} /><Dim x1={200} y1={44} x2={300} y2={44} label="10 m" dy={-17} /><Box x={268} y={82} w={34} h={34} fill={C.wood} /><path d="M268 82l34 34m0 -34l-34 34" stroke={C.woodDark} strokeWidth="3" /><Mark x={302} y={80} ok={false} /><path d="M70 90q14 -14 0 -28t4 -26" fill="none" stroke={C.cement} strokeWidth="6" strokeLinecap="round" /><Arrow d="M96 46H140" head="M130 38l10 8l-10 8" /></Shop>,
@@ -82,3 +83,7 @@ export const WELDING = {
   castBeads: () => <Shop><Box x={40} y={74} w={240} h={66} r={6} fill="#4f5860" /><Bead x={70} y={106} w={36} n={4} /><Bead x={190} y={106} w={36} n={4} /><Dim x1={70} y1={90} x2={106} y2={90} label="2,5 cm" dy={-18} /><g transform="translate(208 62)"><circle cx="0" cy="22" r="8" fill={C.steel} /><Box x={-8} y={-6} w={16} h={24} fill={C.steel} /><Box x={8} y={0} w={54} h={8} r={3} fill={C.wood} /></g></Shop>,
   castCool: () => <Shop><Box x={70} y={70} w={180} h={72} r={6} fill="#4f5860" /><path d="M54 144Q50 56 90 58Q160 44 230 58Q270 56 266 144Z" fill="#d9cdb8" fillOpacity=".92" stroke={C.wood} strokeWidth="2.5" /><Clock x={160} y={96} label="24 h" /></Shop>,
 };
+
+/** Dibujo de un paso de soldadura. */
+const WeldingDrawing = ({ id }) => { const S = SCENES[id]; return S ? <S /> : null; };
+export default WeldingDrawing;
