@@ -581,12 +581,13 @@
   },
   "agriculture": {
     "title": "Farming",
-    "intro": "Choose a crop and the size of your plot. You'll see when to sow, water and prune, how much work it takes, what you could earn or lose, and how to protect it from heat and frost.",
+    "intro": "Choose a crop and the size of your garden. You'll see when to sow, water and prune, how much work it takes, what harvest your family could get, and how to protect it from heat and frost.",
     "plotTitle": "Your plot",
     "groups": {
       "veg": "Vegetables",
       "field": "Field crops",
-      "tree": "Fruit trees, olive and vine"
+      "tree": "Fruit trees, olive and vine",
+      "berry": "Strawberries and soft fruit"
     },
     "zones": {
       "mediterranean": "Mediterranean coast",
@@ -622,26 +623,16 @@
         "loam": "Loam",
         "clay": "Clay"
       },
-      "channel": "How you sell",
-      "channels": {
-        "wholesale": "To a packer or co-op",
-        "direct": "Direct to consumers"
-      },
       "frostGuard": "Protect it from frost",
-      "frostGuardHelp": "Fleece or anti-frost sprinklers. Adds about 2.5 °C, and its cost.",
+      "frostGuardHelp": "Fleece or anti-frost sprinklers. Adds about 2.5 °C and takes off points for the materials.",
       "heatGuard": "Protect it from heat",
-      "heatGuardHelp": "Shade net or kaolin. Takes off about 3 °C, and adds its cost.",
-      "ownLabour": "I do the work myself",
-      "ownLabourHelp": "Leaves out wages and tells you what you make per hour.",
-      "adjust": "Adjust price, yield and costs",
-      "adjustHelp": "If you know your own figures, type them in: the result will be more reliable than with averages.",
-      "price": "Selling price",
+      "heatGuardHelp": "Shade net or kaolin. Takes off about 3 °C, and points for the materials.",
+      "ownLabour": "The family does the work",
+      "ownLabourHelp": "Your hours don't take off points.",
+      "adjust": "Adjust the expected yield",
+      "adjustHelp": "If you know what your land gives, type it in: the result will be more reliable than the average.",
       "yield": "Expected yield",
-      "wage": "Labour cost per hour",
-      "waterPrice": "Water price",
-      "rent": "Land rent per year",
-      "zoneLocal": "Sowing dates follow the most similar area: {{zone}}.",
-      "priceMarket": "Actual Spanish market price. Enter your own if you know it."
+      "zoneLocal": "Sowing dates follow the most similar area: {{zone}}."
     },
     "fit": {
       "good": "Good fit",
@@ -665,8 +656,8 @@
       "seed": "of seed",
       "harvest": "Harvest per year",
       "between": "8 years in 10, between {{a}} and {{b}}",
-      "margin": "Profit in a typical year",
-      "lossProb": "Chance of losing money: {{p}}",
+      "margin": "Balance in a typical year",
+      "lossProb": "Chance it isn't worth it: {{p}}",
       "hours": "Work per year",
       "workdays_one": "{{count}} 8-hour day",
       "workdays_other": "{{count}} 8-hour days",
@@ -710,47 +701,43 @@
       "none": "This crop isn't pruned. Spend that time weeding, above all in the first weeks."
     },
     "money": {
-      "title": "Likely profit",
-      "text": "We simulated 2,000 seasons with different yields, prices, frosts and heatwaves. You make money in {{p}} of them.",
-      "textTree": "We simulated 2,000 years of a mature orchard with different yields, prices, frosts and heatwaves. You make money in {{p}} of them, before the initial investment.",
-      "chart": "Spread of profit across simulated seasons",
+      "title": "Is it worth the effort?",
+      "text": "Points compare what the harvest gives with what you put in: plants, fertiliser, water and materials. Above zero, it's worth it. That happens in {{p}} of 2,000 simulated seasons.",
+      "textTree": "Points compare what the harvest gives with what you put in: fertiliser, water and materials. Above zero, it's worth it. With mature plants that happens in {{p}} of 2,000 simulated years, not counting the effort of planting.",
+      "chart": "Spread of the balance across simulated seasons",
       "median": "Typical year",
-      "loss": "You lose money",
-      "gain": "You make money",
+      "loss": "Not worth it",
+      "gain": "Worth it",
       "bad": "Bad year",
       "badNote": "1 in 10 is worse",
       "normal": "Typical year",
       "normalNote": "Half do better, half worse",
       "great": "Good year",
       "greatNote": "1 in 10 is better",
-      "breakEven": "Break-even price",
-      "breakEvenNote": "We use {{price}}/kg on average",
-      "perHour": "What you make per hour",
-      "perHourNote": "Profit divided by your hours",
-      "costs": "Where the money goes each year",
+      "costs": "What you put in each year",
       "cost": {
-        "labour": "Labour",
+        "labour": "Other people's work",
         "inputs": "Plants, fertiliser and treatments",
         "machine": "Machinery",
         "water": "Water",
         "protection": "Weather protection",
         "rent": "Land rent",
-        "overhead": "Insurance and overheads"
+        "overhead": "Other"
       },
       "total": "Total",
-      "orchard": "When do you get your investment back?",
-      "orchardText": "Planting and setting up irrigation costs about {{invest}}. An orchard lasts about {{life}} years and pays for itself in {{p}} of cases.",
+      "orchard": "When does planting pay off?",
+      "orchardText": "Planting and setting up irrigation takes about {{invest}}. A plantation lasts about {{life}} years and ends up worth it in {{p}} of cases.",
       "payback_one": "It typically takes {{count}} year.",
       "payback_other": "It typically takes {{count}} years.",
-      "noPayback": "Typically you don't get it back within those {{life}} years.",
+      "noPayback": "Typically it isn't made up within those {{life}} years.",
       "year": "Year",
-      "medianLine": "Typical case, running total",
+      "medianLine": "Typical case, running total of points",
       "band": "8 in 10 cases",
-      "note": "Leaves out CAP subsidies, taxes and inflation. This is guidance, not investment advice: get quotes before you spend."
+      "note": "Points are this page's own measure for comparing crops, and are only a guide."
     },
     "time": {
       "title": "Working time",
-      "text": "About {{total}} hours a year: {{care}} of care and {{harvest}} of harvesting and selling. Small plots take longer per metre, as nearly everything is done by hand.",
+      "text": "About {{total}} hours a year: {{care}} of care and {{harvest}} of harvesting. Small gardens take longer per metre, as nearly everything is done by hand.",
       "chart": "Hours of work per month"
     },
     "climate": {
@@ -780,6 +767,11 @@
             "Plant on a slope or high ground, never on the valley floor, and choose late-flowering varieties.",
             "Delay pruning and don't apply nitrogen in late summer.",
             "Wrap the trunks of young trees and look into crop insurance."
+          ],
+          "berry": [
+            "Keep fleece or a low tunnel handy and put it on the afternoon before, not at night.",
+            "Water the soil the day before: moist soil holds more heat.",
+            "Delay removing winter protection if flowers are already open."
           ]
         },
         "during": {
@@ -796,6 +788,10 @@
             "Water the day before and keep grass mown: bare, moist soil gives off heat at night.",
             "With anti-frost sprinklers, start before 0 °C and don't stop until the ice melts. Stopping early does more harm than not watering.",
             "Wind machines help when it is calm and the air above is warmer."
+          ],
+          "berry": [
+            "Keep the fleece well closed until it warms up, without letting it touch the flowers.",
+            "If you use sprinklers, start before it reaches 0 °C and do not stop until the ice melts."
           ]
         },
         "after": {
@@ -811,6 +807,10 @@
             "Cut flowers open the next day: if the centre is black, they won't bear fruit.",
             "Don't thin fruit until you know how many are left.",
             "Prune frozen wood in spring, once you can see how far it went, and tell your insurer."
+          ],
+          "berry": [
+            "Check the centre of the flowers: if it is black, that flower will not fruit.",
+            "Remove frozen flowers and fruit to keep botrytis out."
           ]
         }
       },
@@ -833,6 +833,10 @@
             "Spray kaolin before the heatwave, not during it: it reflects the sun and prevents burns.",
             "Don't strip leaves or prune hard in summer: leaves shade the fruit.",
             "Whitewash young trunks and mulch the soil with prunings."
+          ],
+          "berry": [
+            "Put up 30 % shade netting and mulch with straw, which keeps roots cool.",
+            "Pick ahead: ripe fruit is the first to spoil."
           ]
         },
         "during": {
@@ -850,6 +854,10 @@
             "Go into it with moist soil and split watering into more turns, at night.",
             "Pick early any fruit that is ready.",
             "Don't spray sulphur or oils above 30 °C: they burn. And work early."
+          ],
+          "berry": [
+            "Water a little several times a day, without waterlogging.",
+            "Pick only at dawn and take fruit to the cold at once. Open tunnels at the sides."
           ]
         },
         "after": {
@@ -864,6 +872,10 @@
           "tree": [
             "Don't cut burnt branches right away: they shade the rest.",
             "Remove damaged fruit and watch for spider mites."
+          ],
+          "berry": [
+            "Remove scorched or soft fruit, which attracts flies and fungi.",
+            "Check for spider mite: it soars after dry heat."
           ]
         }
       }
@@ -908,15 +920,15 @@
       }
     },
     "compare": {
-      "title": "What pays best on your plot",
-      "text": "All 20 crops with your size, climate and way of working, each with its best plant type. Those that suit your climate come first. For trees and vines, profit is the yearly average after paying for the investment.",
+      "title": "What grows best in your garden",
+      "text": "All 34 crops with your size and climate, each with its best plant type. Those that suit your climate come first. For trees, vines, raspberries and blackberries, the harvest is from mature plants and the balance is the yearly average, planting effort included.",
       "crop": "Crop",
       "fit": "In your climate",
-      "margin": "Profit per year",
-      "risk": "Risk of loss",
+      "margin": "Balance per year",
       "hours": "Work",
       "water": "Water",
-      "first": "First harvest"
+      "first": "First harvest",
+      "harvest": "Harvest per year"
     },
     "sources": {
       "title": "Where the numbers come from",
@@ -925,13 +937,13 @@
       "faoFrost": "FAO: frost protection",
       "aemet": "AEMET: average climate at six stations, mostly 1981 to 2010",
       "esyrce": "Spanish Ministry of Agriculture (ESYRCE): average yields in Spain",
-      "imida": "IMIDA, Murcia: orchard investment and spacing",
-      "aemo": "AEMO 2026: olive growing costs",
-      "estimates": "Except for prices we mark as market prices, prices, hours, expenses and heat limits are rough estimates. The climate data is from past years and summers are already hotter, so the real heat risk may be higher. Before deciding, check with a local adviser or co-op. Nursery days, seed quantities, curing, rotation and processing yields are estimates too. Your town's climate comes from a model, not a thermometer: hollows can get more frost.",
+      "imida": "IMIDA, Murcia: orchard planting and spacing",
+      "aemo": "AEMO 2026: work and inputs in olive growing",
+      "estimates": "Points, hours and heat limits are rough estimates. The climate data is from past years and summers are already hotter, so the real heat risk may be higher. Before deciding, check with a local adviser or co-op. Nursery days, seed quantities, curing, rotation and processing yields are estimates too. Your town's climate comes from a model, not a thermometer: hollows can get more frost.",
       "germination": "University of California: soil temperature for seed germination",
       "oilYield": "Junta de Andalucía: oil yield of olives, 2025/26 season",
       "openMeteo": "Open-Meteo: forecast and ten years of climate for your town (CC BY 4.0)",
-      "euPrices": "European Commission: Spanish farm prices, refreshed daily",
+      "euPrices": "European Commission: Spanish farm data, refreshed daily",
       "aemetWarnings": "AEMET: official warnings, refreshed hourly",
       "sigpac": "SIGPAC, FEGA: farm plots (CC BY 4.0)"
     },
@@ -1226,6 +1238,173 @@
             "text": "Tip the strongest shoots. Don't prune during a heatwave."
           }
         }
+      },
+      "carrot": {
+        "name": "Carrot",
+        "types": {
+          "long": "Long, spring-sown",
+          "bunch": "Early, in bunches",
+          "autumn": "Long, autumn crop"
+        },
+        "water": "Water little and often until it comes up, without letting a crust form. Then water evenly: sudden changes split the root."
+      },
+      "greenBean": {
+        "name": "Green bean",
+        "types": {
+          "bush": "Bush",
+          "climbing": "Climbing, on supports"
+        },
+        "water": "Never let it go short of water from flowering: when thirsty it drops flowers and the pods turn stringy. Do not waterlog it, or the roots rot."
+      },
+      "dryBean": {
+        "name": "Dry bean",
+        "types": {
+          "pinto": "Pinto",
+          "white": "White"
+        },
+        "water": "Water from flowering until the beans fill, and stop when the pods turn yellow."
+      },
+      "pumpkin": {
+        "name": "Pumpkin",
+        "types": {
+          "butternut": "Butternut",
+          "giant": "Large, for storing",
+          "hokkaido": "Hokkaido, small"
+        },
+        "water": "Deep roots: water generously but less often. Stop two weeks before harvest so it stores well.",
+        "pruning": {
+          "pinching": {
+            "title": "Pinching the vines",
+            "text": "Cut the tip of each vine once it has one or two fruits set. They grow bigger and ripen sooner."
+          }
+        }
+      },
+      "strawberry": {
+        "name": "Strawberry",
+        "types": {
+          "tunnel": "Short-day, under tunnel",
+          "open": "Short-day, outdoors"
+        },
+        "water": "Very shallow roots: short, frequent drip watering without wetting flowers or fruit. It does not tolerate salty water.",
+        "pruning": {
+          "runners": {
+            "title": "Removing runners and old leaves",
+            "text": "Cut the runners, the long stems looking for somewhere to root, so the strength goes into the fruit. Remove dry leaves too."
+          }
+        }
+      },
+      "raspberry": {
+        "name": "Raspberry",
+        "types": {
+          "autumn": "Autumn-fruiting",
+          "summer": "Summer, single crop"
+        },
+        "water": "Frequent drip watering, above all while ripening. It cannot stand waterlogged or very limy soil.",
+        "pruning": {
+          "main": {
+            "title": "Cutting old canes",
+            "text": "On summer types, cut canes that have fruited to the ground and keep the green ones. On autumn types, cut every cane to the ground at the end of winter."
+          },
+          "green": {
+            "title": "Thinning shoots",
+            "text": "Keep 10 to 12 strong canes per metre and remove the rest, along with any coming up in the path."
+          }
+        }
+      },
+      "blackberry": {
+        "name": "Blackberry",
+        "types": {
+          "thornless": "Thornless",
+          "thorny": "Thorny, hardier"
+        },
+        "water": "It copes with drought better than raspberry, but without summer water the berries stay small and dry.",
+        "pruning": {
+          "main": {
+            "title": "Removing fruited canes",
+            "text": "After harvest, cut canes that have fruited to the ground: they will not fruit again. Tie in the new ones instead."
+          },
+          "green": {
+            "title": "Tipping new shoots",
+            "text": "Cut the tip of new canes at a metre and a half so they branch: next year's fruit will grow there."
+          }
+        }
+      },
+      "cucumber": {
+        "name": "Cucumber",
+        "types": {
+          "short": "Short, Spanish type",
+          "long": "Long, Dutch type",
+          "gherkin": "Gherkin"
+        },
+        "water": "It needs water daily in summer: when thirsty, cucumbers turn bitter and curved.",
+        "pruning": {
+          "sides": {
+            "title": "Removing lower side shoots",
+            "text": "On supported plants, remove shoots and fruit from the lowest 50 cm and tip side shoots after the second fruit."
+          }
+        }
+      },
+      "eggplant": {
+        "name": "Aubergine",
+        "types": {
+          "black": "Black",
+          "striped": "Striped",
+          "pickling": "Small, for pickling"
+        },
+        "water": "Steady watering from flowering. Short of water, the skin loses its shine and the flesh turns bitter.",
+        "pruning": {
+          "arms": {
+            "title": "Keeping two or three stems",
+            "text": "Remove shoots below the first flower and keep two or three main stems. Take off old lower leaves."
+          }
+        }
+      },
+      "watermelon": {
+        "name": "Watermelon",
+        "types": {
+          "seedless": "Seedless",
+          "seeded": "With seeds"
+        },
+        "water": "Plenty of water while it swells and less in the last week, so it is sweet and does not split."
+      },
+      "broccoli": {
+        "name": "Broccoli",
+        "types": {
+          "autumn": "Autumn and winter",
+          "spring": "Spring"
+        },
+        "water": "Water evenly until cutting. If thirsty when young, it makes a small head too early."
+      },
+      "pea": {
+        "name": "Pea",
+        "types": {
+          "shelling": "Shelling",
+          "snow": "Mangetout"
+        },
+        "water": "Little water until flowering and never short after that. It cannot stand waterlogging."
+      },
+      "broadBean": {
+        "name": "Broad bean",
+        "types": {
+          "long": "Long-podded",
+          "baby": "Small, for baby beans",
+          "spring": "Late-winter sowing, cold areas"
+        },
+        "water": "Rain is usually enough in winter. Water in spring, above all during flowering and podding.",
+        "pruning": {
+          "topping": {
+            "title": "Topping",
+            "text": "Cut off the plant's tip once it has several pods lower down. They fill sooner and it gets rid of black aphids, which live there."
+          }
+        }
+      },
+      "spinach": {
+        "name": "Spinach",
+        "types": {
+          "autumn": "Autumn",
+          "spring": "Spring"
+        },
+        "water": "Keep the soil always moist with short waterings. Thirst and heat make it bolt."
       }
     },
     "process": {
@@ -1267,7 +1446,8 @@
       "madeNote": "From a normal year's harvest",
       "pestsNote": "Use only products authorised for your crop and respect the waiting period before harvest.",
       "register": "Spain's official register",
-      "note": "The profit on this page is for selling the harvest unprocessed. Making oil, wine or flour has its own costs, permits and prices."
+      "note": "The points balance on this page counts the harvest as it leaves the field, before making oil, wine or flour.",
+      "runnersNote": "3 % extra in case some fail. Order them a few months ahead."
     },
     "place": {
       "town": "Your town or city",
@@ -1298,13 +1478,16 @@
       "parcelName": "your plot",
       "privacy": "The place is sent to Open-Meteo and, if you look up a plot, its position or reference to SIGPAC. If you accepted preference cookies, the climate of your last places is kept in this browser."
     },
-    "market": {
-      "used": "The price is what farmers are paid in Spain in your harvest months, averaged over the last three years: {{price}}/kg.",
-      "usedYear": "The price comes from the Spanish market average over the last twelve months: {{price}}/kg.",
-      "known": "For reference, the Spanish market.",
-      "packed": "The farmer's price is an estimate: only the packed price leaving the warehouse is published, which is usually higher.",
-      "last": "Latest figure: {{price}}/kg (week of {{date}}). Source: European Commission.",
-      "lastOil": "It is worked out from virgin olive oil: 19 % yield and 5 cents per kilo for milling. Latest oil price: {{price}}/kg (week of {{date}}). Source: European Commission."
+    "points": "{{n}} pts",
+    "harvest": {
+      "title": "What you could harvest",
+      "text": "Harvest of {{name}} over 2,000 simulated years, with frosts, heatwaves, and better and worse years.",
+      "textTree": "Harvest of {{name}} over 2,000 simulated years with mature plants, with frosts, heatwaves, and better and worse years.",
+      "week": "Per week of picking",
+      "weekNote": "From {{a}} to {{b}}, on average",
+      "plant": "Per plant",
+      "plantNote": "In a typical year",
+      "tip": "If it's too much to eat fresh, see the steps for storing or processing it, or grow a smaller area."
     }
   },
   "fuel": {

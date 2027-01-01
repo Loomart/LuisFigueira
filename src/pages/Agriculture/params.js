@@ -2,8 +2,8 @@ import { AREA, DEFAULTS, normalize } from '../../lib/agriculture/model';
 
 /** Los datos de la parcela viajan en la dirección de la página: se puede compartir y no se guarda nada. */
 const KEYS = {
-  crop: 'cultivo', type: 'tipo', area: 'm2', zone: 'zona', water: 'agua', system: 'riego', soil: 'suelo', channel: 'venta',
-  ownLabour: 'propia', frostGuard: 'heladas', heatGuard: 'calor', wage: 'jornal', rent: 'renta', price: 'precio', yield: 'kg', waterPrice: 'm3',
+  crop: 'cultivo', type: 'tipo', area: 'm2', zone: 'zona', water: 'agua', system: 'riego', soil: 'suelo',
+  ownLabour: 'propia', frostGuard: 'heladas', heatGuard: 'calor', yield: 'kg',
 };
 const BOOLS = ['ownLabour', 'frostGuard', 'heatGuard'];
 

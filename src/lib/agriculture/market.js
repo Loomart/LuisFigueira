@@ -19,6 +19,8 @@ export const SERIES = {
   orange: farm('Oranges - National weighted average'), peach: farm('Peaches - National weighted average'),
   pepper: packed('Peppers - All'), zucchini: packed('Courgettes - All'), melon: packed('Melons - All'), potato: packed('Ware potatoes'),
   onion: packed('Onions - All'), garlic: packed('Garlic - All'), lettuce: packed('Lettuces - All'), cherry: packed('Cherries - All types'), avocado: packed('Avocados - All'),
+  carrot: packed('Carrots - All'), greenBean: packed('Beans - All'), cucumber: packed('Cucumbers - All'), eggplant: packed('Egg Plants - All'),
+  watermelon: packed('Water Melons - All'), strawberry: packed('Strawberries - All'),
   wheatSoft: { source: 'cereal', product: 'Milling wheat', price: true }, wheatDurum: { source: 'cereal', product: 'Durum wheat', price: true },
   maize: { source: 'cereal', product: 'Feed maize', price: true },
   sunflowerOleic: { source: 'oilseed', product: 'Sunflower', oleic: true, price: true }, sunflower: { source: 'oilseed', product: 'Sunflower', oleic: false, price: true },
@@ -27,7 +29,7 @@ export const SERIES = {
 const BY_CROP = {
   tomato: { salad: 'tomatoRound', cherry: 'tomatoCherry' }, apple: { golden: 'appleGolden', gala: 'appleGala', fuji: 'appleFuji' },
   orange: 'orange', peach: 'peach', pepper: 'pepper', zucchini: 'zucchini', melon: 'melon', potato: 'potato', onion: 'onion', garlic: 'garlic',
-  lettuce: 'lettuce', cherry: 'cherry', avocado: 'avocado', wheat: { soft: 'wheatSoft', durum: 'wheatDurum' }, maize: 'maize',
+  lettuce: 'lettuce', cherry: 'cherry', avocado: 'avocado', wheat: { soft: 'wheatSoft', durum: 'wheatDurum' }, maize: 'maize', carrot: 'carrot', greenBean: 'greenBean', cucumber: 'cucumber', eggplant: 'eggplant', watermelon: 'watermelon', strawberry: 'strawberry',
   sunflower: { oleic: 'sunflowerOleic', linoleic: 'sunflower' }, olive: 'virginOil',
 };
 export const seriesOf = (cropId, typeId) => { const s = BY_CROP[cropId]; return (typeof s === 'object' ? s[typeId] : s) || null; };
