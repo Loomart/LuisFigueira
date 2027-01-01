@@ -21,6 +21,7 @@ const PATHS = {
   '/agricultura': 'agriculture',
   '/gasolineras': 'fuel',
   '/construccion': 'building',
+  '/formula1': 'f1',
   '/contacto': 'contact',
   '/games': 'games',
   '/cuentos': 'stories',

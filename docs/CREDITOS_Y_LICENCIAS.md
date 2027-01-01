@@ -11,6 +11,9 @@ Revisión de derechos de autor (2026-12-30). Resumen de lo que no es creación p
 | Sprites de Polar Gangsters | `src/assets/images/polarGangsters/` | Pack «Polar Gangsters» de GameDev Market (<https://gamedevmarket.net/asset/polar-gangsters-2667>) | **Falta confirmar licencia** |
 | Sprites del Scout | `src/assets/images/scoutBoy/` | «Indonesian Boy-scout Game Sprites» (hamdirizal), GameDev Market (<https://gamedevmarket.net/asset/indonesian-boyscout-game-sprites-5209>) | **Falta confirmar licencia** |
 | Atlas del desierto del Scout | `src/assets/images/scoutBoyWorld/` | «Free Ancient Titan Remains 2D Platformer Tileset»; origen sin identificar | **Falta confirmar origen y licencia** |
+| Datos y trazados de Fórmula 1 | rama `f1-data` | F1DB, CC BY 4.0; citado en la guía de `/formula1` | OK |
+| Fotos y textos de Fórmula 1 | rama `f1-data` (enlaces, no copias de las fotos) | Wikimedia Commons (autor y licencia en cada ficha y en la guía) y Wikipedia (CC BY-SA 4.0) | OK |
+| Noticias y vídeos de Fórmula 1 | rama `f1-data` | Solo titular, fecha y enlace al medio o a YouTube; miniaturas servidas por YouTube | OK |
 | Música y efectos de sonido | `src/lib/`, `src/games/*` | Sintetizados por código (Web Audio), sin archivos | OK |
 | Voces | `public/voice/` | Generadas con Kokoro (Apache 2.0) | OK |
 | Fuentes | — | Solo fuentes del sistema, sin archivos de fuente | OK |

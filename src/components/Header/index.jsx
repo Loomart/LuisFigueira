@@ -35,7 +35,7 @@ const Header = () => {
   const [moreOpen, setMoreOpen] = useState(false);
   const moreRef = useRef(null);
   const { pathname } = useLocation();
-  const moreActive = ['/games', '/cuentos', '/agricultura', '/construccion', '/gasolineras'].some((p) => pathname.startsWith(p)) || pathname.startsWith('/crypto') || pathname.startsWith('/genealogia');
+  const moreActive = ['/games', '/cuentos', '/agricultura', '/construccion', '/gasolineras', '/formula1'].some((p) => pathname.startsWith(p)) || pathname.startsWith('/crypto') || pathname.startsWith('/genealogia');
 
   useEffect(() => {
     if (!moreOpen) return undefined;
@@ -95,6 +95,7 @@ const Header = () => {
                   <li><NavLink to="/agricultura" onClick={handleClose}>{t('agriculture.title')}</NavLink></li>
                   <li><NavLink to="/construccion" onClick={handleClose}>{t('building.title')}</NavLink></li>
                   <li><NavLink to="/gasolineras" onClick={handleClose}>{t('fuel.title')}</NavLink></li>
+                  <li><NavLink to="/formula1" onClick={handleClose}>{t('f1.title')}</NavLink></li>
                   <li><NavLink to="/games" onClick={handleClose}>{t('games.title')}{lock}</NavLink></li>
                   <li><NavLink to="/cuentos" onClick={handleClose}>{t('stories.title')}{lock}</NavLink></li>
                   <li><NavLink to="/crypto" onClick={handleClose}>{t('crypto.title')}{lock}</NavLink></li>
