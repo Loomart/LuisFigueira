@@ -90,5 +90,8 @@ jobs:
       - name: Building work (mixes, materials, welding, tutorials, texts)
         run: npm run verify:building
 
+      - name: Formula 1 (F1DB reader, feeds, calculations, texts)
+        run: npm run verify:f1
+
       - name: Voice phrase list is up to date
         run: npm run voice:check

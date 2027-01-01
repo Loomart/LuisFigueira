@@ -24,6 +24,7 @@
     "verify:diy": "node scripts/building/verify-diy.mjs",
     "verify:fuel": "node scripts/fuel/verify.mjs",
     "verify:building": "node scripts/building/verify.mjs",
+    "verify:f1": "node scripts/f1/verify.mjs",
     "verify:agriculture": "node scripts/agriculture/verify.mjs",
     "voice:inventory": "node scripts/voice/inventory.mjs",
     "voice:check": "node scripts/voice/inventory.mjs --check",
@@ -48,6 +49,7 @@
     "eslint-plugin-react-hooks": "^5.2.0",
     "eslint-plugin-react-refresh": "^0.4.19",
     "globals": "^16.0.0",
+    "js-yaml": "^4.3.3",
     "vite": "^6.4.3"
   }
 }
