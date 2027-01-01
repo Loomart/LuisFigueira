@@ -1,0 +1,154 @@
+{
+ "es": {
+  "tools": [
+   "Sierra circular o ingletadora",
+   "Taladro atornillador con brocas de 4 y 6 mm",
+   "Lijadora",
+   "Escuadra, metro y lápiz",
+   "Dos sargentos"
+  ],
+  "safety": [
+   "Usa gafas, mascarilla y protección de oídos al cortar y lijar.",
+   "Antes de estrenarlo, siéntate despacio y balancea el banco: no debe moverse ni crujir."
+  ],
+  "steps": [
+   {
+    "title": "Corta las piezas",
+    "text": "Corta las patas, los travesaños, el refuerzo y los tres tablones del asiento según el plano. Las patas tienen que medir exactamente lo mismo, o el banco cojeará.",
+    "tip": "Corta juntas las patas, sujetas con un sargento, y saldrán iguales."
+   },
+   {
+    "title": "Monta las patas",
+    "text": "Apoya cada travesaño sobre dos patas y atorníllalo desde arriba con dos tornillos largos por pata. Haz antes el agujero guía y comprueba la escuadra.",
+    "tip": "Avellana los agujeros para que la cabeza quede hundida y no toque el asiento."
+   },
+   {
+    "title": "Une las patas con el refuerzo",
+    "text": "Coloca el refuerzo entre los travesaños, en el centro, y atorníllalo por los dos lados. Es lo que evita que el banco se balancee a lo largo."
+   },
+   {
+    "title": "Atornilla el asiento",
+    "text": "Reparte los tres tablones dejando 1 cm entre ellos para que corra el agua. Pon dos tornillos por tablón en cada travesaño, en línea.",
+    "tip": "Usa un listón de 1 cm como separador y todas las ranuras quedarán iguales."
+   },
+   {
+    "title": "Lija y protege",
+    "text": "Redondea los cantos del asiento, lija con grano 120 y da dos manos de lasur de exterior. Insiste en la base de las patas, que es por donde la madera chupa agua, y clava ahí los tacos de goma."
+   }
+  ]
+ },
+ "en": {
+  "tools": [
+   "Circular or mitre saw",
+   "Cordless drill driver with 4 and 6 mm bits",
+   "Sander",
+   "Square, tape measure and pencil",
+   "Two clamps"
+  ],
+  "safety": [
+   "Wear goggles, a mask and ear protection when cutting and sanding.",
+   "Before using it, sit down slowly and rock the bench: it should not move or creak."
+  ],
+  "steps": [
+   {
+    "title": "Cut the pieces",
+    "text": "Cut the legs, crossbars, brace and the three seat planks following the plan. The legs must be exactly the same length, or the bench will wobble.",
+    "tip": "Clamp the legs together and cut them in one go so they match."
+   },
+   {
+    "title": "Assemble the legs",
+    "text": "Rest each crossbar on two legs and screw it from above with two long screws per leg. Drill a pilot hole first and check it is square.",
+    "tip": "Countersink the holes so the heads sit below the surface and do not touch the seat."
+   },
+   {
+    "title": "Join the legs with the brace",
+    "text": "Place the brace between the crossbars, in the centre, and screw it from both sides. It is what stops the bench rocking lengthways."
+   },
+   {
+    "title": "Screw on the seat",
+    "text": "Space the three planks 1 cm apart so water runs off. Use two screws per plank on each crossbar, in line.",
+    "tip": "Use a 1 cm strip of wood as a spacer and every gap will match."
+   },
+   {
+    "title": "Sand and protect",
+    "text": "Round the edges of the seat, sand with 120 grit and apply two coats of exterior wood stain. Take extra care with the bottom of the legs, where wood soaks up water, and nail the rubber feet there."
+   }
+  ]
+ },
+ "pt": {
+  "tools": [
+   "Serra circular ou de esquadria",
+   "Aparafusadora com brocas de 4 e 6 mm",
+   "Lixadora",
+   "Esquadro, fita métrica e lápis",
+   "Dois grampos"
+  ],
+  "safety": [
+   "Usa óculos, máscara e proteção para os ouvidos ao cortar e lixar.",
+   "Antes de o estrear, senta-te devagar e balança o banco: não deve mexer nem ranger."
+  ],
+  "steps": [
+   {
+    "title": "Corta as peças",
+    "text": "Corta as pernas, as travessas, o reforço e as três pranchas do assento segundo o plano. As pernas têm de medir exatamente o mesmo, ou o banco fica a abanar.",
+    "tip": "Corta as pernas juntas, presas com um grampo, e saem iguais."
+   },
+   {
+    "title": "Monta as pernas",
+    "text": "Apoia cada travessa em duas pernas e aparafusa-a por cima com dois parafusos compridos por perna. Faz antes o furo-guia e confirma a esquadria.",
+    "tip": "Escareia os furos para a cabeça ficar enterrada e não tocar no assento."
+   },
+   {
+    "title": "Une as pernas com o reforço",
+    "text": "Coloca o reforço entre as travessas, ao centro, e aparafusa-o dos dois lados. É o que impede o banco de balançar no sentido do comprimento."
+   },
+   {
+    "title": "Aparafusa o assento",
+    "text": "Distribui as três pranchas com 1 cm entre elas para a água escorrer. Põe dois parafusos por prancha em cada travessa, alinhados.",
+    "tip": "Usa uma ripa de 1 cm como espaçador e todas as folgas ficam iguais."
+   },
+   {
+    "title": "Lixa e protege",
+    "text": "Arredonda as arestas do assento, lixa com grão 120 e dá duas demãos de velatura de exterior. Insiste na base das pernas, que é por onde a madeira absorve água, e prega aí os pés de borracha."
+   }
+  ]
+ },
+ "fr": {
+  "tools": [
+   "Scie circulaire ou à onglet",
+   "Visseuse avec mèches de 4 et 6 mm",
+   "Ponceuse",
+   "Équerre, mètre et crayon",
+   "Deux serre-joints"
+  ],
+  "safety": [
+   "Porte des lunettes, un masque et une protection auditive pour couper et poncer.",
+   "Avant de l’utiliser, assieds-toi doucement et balance le banc : il ne doit ni bouger ni craquer."
+  ],
+  "steps": [
+   {
+    "title": "Coupe les pièces",
+    "text": "Coupe les pieds, les traverses, le renfort et les trois madriers de l’assise selon le plan. Les pieds doivent avoir exactement la même longueur, sinon le banc boitera.",
+    "tip": "Serre les pieds ensemble et coupe-les en une fois : ils seront identiques."
+   },
+   {
+    "title": "Monte les pieds",
+    "text": "Pose chaque traverse sur deux pieds et visse-la par le dessus avec deux longues vis par pied. Perce d’abord un avant-trou et vérifie l’équerre.",
+    "tip": "Fraise les trous pour que les têtes soient noyées et ne touchent pas l’assise."
+   },
+   {
+    "title": "Relie les pieds avec le renfort",
+    "text": "Place le renfort entre les traverses, au centre, et visse-le des deux côtés. C’est lui qui empêche le banc de se balancer dans la longueur."
+   },
+   {
+    "title": "Visse l’assise",
+    "text": "Répartis les trois madriers avec 1 cm d’écart pour que l’eau s’écoule. Mets deux vis par madrier sur chaque traverse, bien alignées.",
+    "tip": "Une latte de 1 cm comme cale te donnera des écarts tous égaux."
+   },
+   {
+    "title": "Ponce et protège",
+    "text": "Arrondis les bords de l’assise, ponce au grain 120 et passe deux couches de lasure d’extérieur. Insiste sur le bas des pieds, par où le bois boit l’eau, et cloue-y les patins en caoutchouc."
+   }
+  ]
+ }
+}

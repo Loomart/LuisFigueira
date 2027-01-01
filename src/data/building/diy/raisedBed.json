@@ -1,0 +1,194 @@
+{
+ "es": {
+  "tools": [
+   "Sierra circular o de mano",
+   "Taladro atornillador",
+   "Nivel",
+   "Pala y rastrillo",
+   "Grapadora",
+   "Metro y escuadra"
+  ],
+  "safety": [
+   "No uses traviesas de tren ni madera vieja con creosota: suelta sustancias tóxicas a la tierra donde vas a cultivar.",
+   "Ponte gafas y protección de oídos al cortar, y guantes para mover los tablones."
+  ],
+  "steps": [
+   {
+    "title": "Corta tablones y postes",
+    "text": "Corta los tablones largos, los cortos y los postes según el plano. Mejor una madera que aguante fuera por sí sola, como alerce o castaño, o pino tratado en autoclave apto para huerto.",
+    "tip": "Si puedes, pide los cortes en la tienda: la escuadra sale perfecta."
+   },
+   {
+    "title": "Monta la primera hilera",
+    "text": "Nivela el terreno y quita la hierba. Atornilla la primera hilera a los postes de las esquinas, con dos tornillos en cada unión. Mide las dos diagonales: si son iguales, está a escuadra.",
+    "tip": "Si el bancal pasa de 1,5 m, lleva un poste en medio de cada lado largo para que la tierra no lo abombe."
+   },
+   {
+    "title": "Sube las demás hileras",
+    "text": "Añade tablones hasta la altura elegida, bien pegados al de abajo. Comprueba el nivel en cada hilera, porque corregir arriba es mucho más difícil."
+   },
+   {
+    "title": "Protege la madera",
+    "text": "Da lasur al agua por fuera y en los cantos de arriba, que es donde se queda el agua. Por dentro, grapa el geotextil a las paredes: separa la tierra húmeda de la madera."
+   },
+   {
+    "title": "Pon el drenaje",
+    "text": "Cubre el fondo con geotextil y echa unos 5 cm de grava. El agua sobrante sale y las malas hierbas no suben.",
+    "tip": "No pongas plástico en el fondo: el agua se quedaría dentro."
+   },
+   {
+    "title": "Llena de tierra",
+    "text": "Mezcla tierra vegetal con compost, más o menos dos partes por una, y llena hasta 3 cm del borde. Riega y espera unos días: la tierra baja y tendrás que añadir un poco."
+   },
+   {
+    "title": "Planta",
+    "text": "Pon las plantas altas en el lado norte para que no den sombra a las demás. Cubre la tierra con paja o corteza y regarás bastante menos.",
+    "tip": "Un ancho de hasta 120 cm deja llegar al centro desde los dos lados sin pisar la tierra."
+   }
+  ]
+ },
+ "en": {
+  "tools": [
+   "Circular saw or hand saw",
+   "Cordless drill driver",
+   "Spirit level",
+   "Spade and rake",
+   "Staple gun",
+   "Tape measure and square"
+  ],
+  "safety": [
+   "Never use railway sleepers or old creosoted timber: it leaches toxic substances into the soil you will grow food in.",
+   "Wear goggles and ear protection when cutting, and gloves to move the planks."
+  ],
+  "steps": [
+   {
+    "title": "Cut the planks and posts",
+    "text": "Cut the long planks, the short ones and the posts following the plan. Choose a timber that lasts outdoors by itself, such as larch or chestnut, or pressure-treated pine suitable for vegetable beds.",
+    "tip": "If you can, have it cut at the shop: the ends come out perfectly square."
+   },
+   {
+    "title": "Assemble the first row",
+    "text": "Level the ground and clear the grass. Screw the first row to the corner posts with two screws per joint. Measure both diagonals: if they match, it is square.",
+    "tip": "Beds longer than 1.5 m get a post in the middle of each long side so the soil does not push it out."
+   },
+   {
+    "title": "Add the other rows",
+    "text": "Add planks up to the height you chose, tight against the one below. Check the level at every row, because it is much harder to correct at the top."
+   },
+   {
+    "title": "Protect the wood",
+    "text": "Apply water-based stain to the outside and the top edges, where water sits. On the inside, staple the geotextile to the walls: it keeps damp soil off the wood."
+   },
+   {
+    "title": "Lay the drainage",
+    "text": "Cover the bottom with geotextile and spread about 5 cm of gravel. Extra water drains away and weeds stay out.",
+    "tip": "Do not put plastic on the bottom: the water would be trapped."
+   },
+   {
+    "title": "Fill with soil",
+    "text": "Mix topsoil with compost, roughly two parts to one, and fill to 3 cm below the edge. Water it and wait a few days: the soil settles and you will need to top it up."
+   },
+   {
+    "title": "Plant",
+    "text": "Put tall plants on the north side so they do not shade the rest. Cover the soil with straw or bark and you will water far less.",
+    "tip": "A width of up to 120 cm lets you reach the middle from both sides without stepping on the soil."
+   }
+  ]
+ },
+ "pt": {
+  "tools": [
+   "Serra circular ou serrote",
+   "Aparafusadora",
+   "Nível",
+   "Pá e ancinho",
+   "Agrafador",
+   "Fita métrica e esquadro"
+  ],
+  "safety": [
+   "Não uses travessas de comboio nem madeira velha com creosoto: liberta substâncias tóxicas para a terra onde vais cultivar.",
+   "Usa óculos e proteção para os ouvidos ao cortar, e luvas para mover as pranchas."
+  ],
+  "steps": [
+   {
+    "title": "Corta as pranchas e os postes",
+    "text": "Corta as pranchas compridas, as curtas e os postes segundo o plano. Prefere uma madeira que aguente na rua por si só, como lariço ou castanho, ou pinho tratado em autoclave próprio para hortas.",
+    "tip": "Se puderes, pede os cortes na loja: os topos ficam mesmo em esquadria."
+   },
+   {
+    "title": "Monta a primeira fiada",
+    "text": "Nivela o terreno e tira a erva. Aparafusa a primeira fiada aos postes dos cantos, com dois parafusos em cada união. Mede as duas diagonais: se forem iguais, está em esquadria.",
+    "tip": "Se o canteiro passar de 1,5 m, leva um poste a meio de cada lado comprido para a terra não o abaular."
+   },
+   {
+    "title": "Sobe as outras fiadas",
+    "text": "Junta pranchas até à altura escolhida, bem encostadas à de baixo. Verifica o nível em cada fiada, porque corrigir em cima é muito mais difícil."
+   },
+   {
+    "title": "Protege a madeira",
+    "text": "Aplica velatura à base de água por fora e nos topos de cima, onde a água fica parada. Por dentro, agrafa o geotêxtil às paredes: separa a terra húmida da madeira."
+   },
+   {
+    "title": "Faz a drenagem",
+    "text": "Cobre o fundo com geotêxtil e deita cerca de 5 cm de gravilha. A água a mais sai e as ervas daninhas não sobem.",
+    "tip": "Não ponhas plástico no fundo: a água ficava presa."
+   },
+   {
+    "title": "Enche com terra",
+    "text": "Mistura terra vegetal com composto, mais ou menos duas partes para uma, e enche até 3 cm da borda. Rega e espera uns dias: a terra assenta e terás de juntar um pouco."
+   },
+   {
+    "title": "Planta",
+    "text": "Põe as plantas altas do lado norte para não fazerem sombra às outras. Cobre a terra com palha ou casca de pinheiro e vais regar muito menos.",
+    "tip": "Uma largura até 120 cm deixa chegar ao centro pelos dois lados sem pisar a terra."
+   }
+  ]
+ },
+ "fr": {
+  "tools": [
+   "Scie circulaire ou scie à main",
+   "Visseuse",
+   "Niveau",
+   "Pelle et râteau",
+   "Agrafeuse",
+   "Mètre et équerre"
+  ],
+  "safety": [
+   "N’utilise pas de traverses de chemin de fer ni de vieux bois créosoté : il libère des substances toxiques dans la terre où tu vas cultiver.",
+   "Porte des lunettes et une protection auditive pour couper, et des gants pour déplacer les madriers."
+  ],
+  "steps": [
+   {
+    "title": "Coupe les madriers et les poteaux",
+    "text": "Coupe les madriers longs, les courts et les poteaux selon le plan. Préfère un bois qui tient dehors tout seul, comme le mélèze ou le châtaignier, ou du pin traité en autoclave adapté au potager.",
+    "tip": "Si possible, fais couper au magasin : les bouts sont parfaitement d’équerre."
+   },
+   {
+    "title": "Monte le premier rang",
+    "text": "Nivelle le terrain et enlève l’herbe. Visse le premier rang aux poteaux d’angle, avec deux vis par assemblage. Mesure les deux diagonales : si elles sont égales, c’est d’équerre.",
+    "tip": "Au-delà de 1,5 m, le bac reçoit un poteau au milieu de chaque grand côté pour que la terre ne le fasse pas bomber."
+   },
+   {
+    "title": "Monte les autres rangs",
+    "text": "Ajoute des madriers jusqu’à la hauteur choisie, bien serrés sur celui du dessous. Vérifie le niveau à chaque rang, car corriger en haut est bien plus difficile."
+   },
+   {
+    "title": "Protège le bois",
+    "text": "Passe une lasure à l’eau à l’extérieur et sur les chants du haut, là où l’eau stagne. À l’intérieur, agrafe le géotextile aux parois : il sépare la terre humide du bois."
+   },
+   {
+    "title": "Pose le drainage",
+    "text": "Couvre le fond de géotextile et étale environ 5 cm de gravier. L’eau en trop s’évacue et les mauvaises herbes ne montent pas.",
+    "tip": "Ne mets pas de plastique au fond : l’eau resterait bloquée."
+   },
+   {
+    "title": "Remplis de terre",
+    "text": "Mélange de la terre végétale avec du compost, environ deux parts pour une, et remplis jusqu’à 3 cm du bord. Arrose et attends quelques jours : la terre se tasse et il faudra en rajouter un peu."
+   },
+   {
+    "title": "Plante",
+    "text": "Place les plantes hautes côté nord pour qu’elles ne fassent pas d’ombre aux autres. Couvre la terre de paille ou d’écorces et tu arroseras bien moins.",
+    "tip": "Une largeur de 120 cm maximum permet d’atteindre le milieu des deux côtés sans marcher sur la terre."
+   }
+  ]
+ }
+}

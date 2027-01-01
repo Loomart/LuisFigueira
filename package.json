@@ -21,6 +21,7 @@
     "verify:stories": "node scripts/stories/verify.mjs",
     "verify:beat-maker": "node scripts/music/verify.mjs",
     "verify:ai-projects": "node scripts/ai/verify.mjs",
+    "verify:diy": "node scripts/building/verify-diy.mjs",
     "verify:fuel": "node scripts/fuel/verify.mjs",
     "verify:building": "node scripts/building/verify.mjs",
     "verify:agriculture": "node scripts/agriculture/verify.mjs",

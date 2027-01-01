@@ -2082,6 +2082,249 @@
       "cast": "Inspenet: welding cast iron",
       "arc": "INSST, NTP 494: safety in arc welding",
       "fire": "OSHA 1910.252: fire and eye protection"
+    },
+    "diy": {
+      "title": "Do-it-yourself projects",
+      "intro": "Ten projects in wood and brick, from one afternoon to several weekends. Choose the size and you get a drawing of every step, the cuts and the shopping list.",
+      "back": "All projects",
+      "loading": "Loading the steps…",
+      "error": "The steps could not be loaded. Reload the page.",
+      "levels": {
+        "1": "Easy",
+        "2": "Medium",
+        "3": "Hard",
+        "4": "Very hard"
+      },
+      "facts": {
+        "level": "Difficulty",
+        "hours": "Work",
+        "people": "People",
+        "size": "Final size"
+      },
+      "hours": "{{a}} to {{b}} h",
+      "drawing": "Drawing of the finished project: {{name}}",
+      "stepDrawing": "Drawing of step {{n}}: {{title}}",
+      "rotateLeft": "Turn the drawing left",
+      "rotateRight": "Turn the drawing right",
+      "shownPart": "The drawing shows a {{m}} m stretch; the list covers the whole path.",
+      "size": "Choose the size",
+      "params": {
+        "length": "Length",
+        "width": "Width",
+        "depth": "Depth",
+        "rows": "Height",
+        "shelves": "Shelves",
+        "layers": "Stacked pallets",
+        "glass": "Top",
+        "hole": "Birds",
+        "dog": "Dog size",
+        "columns": "Width",
+        "bricks": "Width"
+      },
+      "options": {
+        "glass": {
+          "0": "No glass",
+          "1": "With glass"
+        },
+        "hole": {
+          "28": "Blue tit, coal tit (28 mm)",
+          "32": "Great tit, sparrow (32 mm)"
+        },
+        "dog": {
+          "s": "Small",
+          "m": "Medium",
+          "l": "Large"
+        },
+        "rows": "{{cm}} cm ({{n}} planks)",
+        "columns": "{{cm}} cm ({{n}} slabs)",
+        "bricks": "{{cm}} cm ({{n}} bricks)"
+      },
+      "inside": "Inside it measures {{a}} × {{b}} cm and the door is {{c}} × {{d}} cm.",
+      "grillSize": "Look for a grill and tray of about {{a}} × {{b}} cm at most.",
+      "shopping": "Shopping list",
+      "material": "Material",
+      "amount": "Amount",
+      "copy": "Copy the list",
+      "copied": "List copied",
+      "copyError": "Could not copy",
+      "shoppingNote": "The amounts already include a margin for cuts and breakages. Check the sizes against what your shop sells before you cut.",
+      "tools": "Tools",
+      "safety": "Before you start",
+      "cuts": "Cutting plan",
+      "cutsText": "Each strip is a length or a sheet as sold in the shop. The letter says which piece each part becomes; the hatched part is left over.",
+      "piece": "Piece",
+      "measure": "Size",
+      "count": "How many",
+      "barTitle": "{{name}}, {{len}} m long",
+      "times": "{{n}} the same",
+      "steps": "Step by step",
+      "newParts": "In each drawing, new parts have an orange edge.",
+      "newBricks": "New bricks look brighter.",
+      "tip": "Tip",
+      "buckets": "Parts of the mix, measured with the same bucket",
+      "mixTotal": "About {{n}} litres of mix in total.",
+      "parts": {
+        "cement": "Cement",
+        "sand": "Sand",
+        "gravel": "Gravel",
+        "lime": "Lime"
+      },
+      "sources": "Where the data comes from",
+      "sourcesText": "Sizes and times are a guide.",
+      "mats": {
+        "post": "Square post 90 × 90 mm",
+        "plank": "Plank 45 × 140 mm",
+        "batten": "Batten 45 × 70 mm",
+        "board": "Untreated board 20 × 150 mm",
+        "sheet": "18 mm plywood sheet, 250 × 125 cm"
+      },
+      "units": {
+        "u": "{{n}}",
+        "bag": "{{n}} bags of 25 kg",
+        "box": "{{n}}",
+        "L": "{{n}} L",
+        "kg": "{{n}} kg",
+        "m": "{{n}} m",
+        "cm": "{{n}} cm",
+        "m2": "{{n}} m²",
+        "m3": "{{n}} m³"
+      },
+      "materials": {
+        "cement": "Cement",
+        "sandMix": "Washed sand for the mix",
+        "gravelMix": "Gravel up to 20 mm for the concrete",
+        "screws40": "Stainless screws 4 × 40 mm",
+        "screws80": "Stainless screws 5 × 80 mm to hang it",
+        "rubberStrip": "Rubber strip for the hinge",
+        "lasur": "Exterior water-based wood stain",
+        "palletEur": "Euro pallets 120 × 80 cm (HT mark)",
+        "casters": "Swivel casters about 10 cm high, two with brakes",
+        "screws5x40": "Screws 5 × 40 mm",
+        "plates": "Perforated steel plates",
+        "screws4x35": "Screws 4 × 35 mm",
+        "screws4x45": "Stainless screws 4 × 45 mm",
+        "sandpaper": "Sandpaper sheets (80 and 120 grit)",
+        "varnish": "Water-based varnish or stain",
+        "glassTop": "8 mm tempered glass, 120 × 80 cm",
+        "pads": "Clear silicone pads",
+        "screws6x140": "Structural screws 6 × 140 mm",
+        "screws6x100": "Exterior screws 6 × 100 mm",
+        "screws6x80": "Screws 6 × 80 mm",
+        "rubberFeet": "Rubber feet for the legs",
+        "geotextile": "Geotextile",
+        "staples": "Box of galvanised staples",
+        "gravel": "Gravel",
+        "soilMix": "Mix of topsoil and compost",
+        "angles": "Metal brackets",
+        "plugs": "Plugs and screws for your type of wall",
+        "battenSmall": "Battens 40 × 40 mm, 2.4 m long, for the corners",
+        "felt": "Roofing felt",
+        "feltNails": "15 mm clout nails",
+        "hinges": "Stainless hinges",
+        "slabs40": "Slabs 40 × 40 × 4 cm",
+        "kerbs": "Garden kerbs, 1 m long",
+        "gravelSub": "Gravel or crushed stone for the base",
+        "sandBed": "Washed sand for bedding",
+        "jointSand": "Fine dry jointing sand",
+        "skip": "Soil you will have to take away",
+        "brickSolid": "Solid clay bricks 24 × 11.5 × 7 cm",
+        "brickPerf": "Perforated bricks 24 × 11.5 × 7 cm",
+        "mesh": "Steel mesh 15 × 15 cm, 6 mm",
+        "formwork": "Formwork board",
+        "tray": "Steel charcoal tray",
+        "grill": "Stainless steel grill",
+        "blocks20": "Solid concrete blocks 20 × 20 cm",
+        "claddingBoard": "Tongue-and-groove boards, 20 mm, 11.5 cm cover, 2.4 m",
+        "shingles": "Asphalt shingles",
+        "paintToy": "Exterior water-based paint, safe for toys",
+        "dpm": "Thick polyethylene sheet",
+        "spacers": "Mesh spacers",
+        "lintelDoor": "Concrete lintel, 120 cm",
+        "lintelWindow": "Concrete lintel, 90 cm",
+        "doorSet": "Exterior door and frame for an 80 × 200 cm opening",
+        "windowSet": "Window for a 60 × 64 cm opening",
+        "roofPanel": "30 mm insulated roof panel",
+        "roofScrews": "Roof screws with rubber washers",
+        "anchors": "Metal anchors for brick"
+      },
+      "pieces": {
+        "back": "Back",
+        "side": "Side",
+        "floor": "Floor",
+        "front": "Front",
+        "frontDoor": "Front with the doorway",
+        "roof": "Roof",
+        "leg": "Leg",
+        "crossbar": "Crossbar",
+        "brace": "Brace",
+        "seat": "Seat",
+        "post": "Post",
+        "sideLong": "Long side",
+        "sideShort": "Short side",
+        "upright": "Upright",
+        "sideRail": "Side rail",
+        "beam": "Beam",
+        "shelf": "Shelf",
+        "frameLong": "Frame, long side",
+        "frameShort": "Frame, crosspiece",
+        "joist": "Floor joist",
+        "stud": "Wall stud",
+        "plate": "Long wall plate",
+        "plateSide": "Short wall plate",
+        "header": "Door or window header",
+        "ridge": "Ridge board",
+        "rafter": "Rafter",
+        "blocking": "Block between rafters"
+      },
+      "items": {
+        "birdHouse": {
+          "title": "Bird nest box",
+          "summary": "From a single board. A good first project to do with children."
+        },
+        "palletTable": {
+          "title": "Pallet table",
+          "summary": "Low table on wheels for the living room or terrace."
+        },
+        "raisedBed": {
+          "title": "Raised vegetable bed",
+          "summary": "A wooden box for growing food without bending so much."
+        },
+        "bench": {
+          "title": "Garden bench",
+          "summary": "Solid backless bench at chair height."
+        },
+        "shelf": {
+          "title": "Workshop shelving",
+          "summary": "Sturdy batten and plywood shelving for a garage or storeroom."
+        },
+        "dogHouse": {
+          "title": "Dog kennel",
+          "summary": "Kennel raised off the ground, with a roof that opens for cleaning."
+        },
+        "path": {
+          "title": "Slab path",
+          "summary": "Firm path on gravel and sand, with no cement under the slabs."
+        },
+        "barbecue": {
+          "title": "Brick barbecue",
+          "summary": "A way to learn bricklaying: three low walls, a grill and a tray."
+        },
+        "woodHouse": {
+          "title": "Wooden playhouse",
+          "summary": "Garden playhouse with a floor, a window and a pitched roof."
+        },
+        "brickHouse": {
+          "title": "Small brick shed",
+          "summary": "Tool shed with a concrete slab, door, window and sloping roof."
+        }
+      },
+      "source": {
+        "ispm": "Pallet marks: ISPM 15 standard (Spanish Ministry of Agriculture, in Spanish)",
+        "nest": "Nest box sizes (Consumer, Fundación Eroski, in Spanish)",
+        "nestPlace": "Nest box height, direction and cleaning (Madrid City Council, in Spanish)",
+        "slab": "Slab thickness and curing (Heidelberg Materials)",
+        "bbq": "Barbecue courses (Homebuilding)"
+      }
     }
   },
   "contact": {
