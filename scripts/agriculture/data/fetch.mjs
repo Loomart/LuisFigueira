@@ -12,10 +12,11 @@ const dir = process.argv[2] || 'agro-data';
 mkdirSync(dir, { recursive: true });
 const EU = 'https://api.tech.ec.europa.eu/agrifood/api';
 const AEMET = 'https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAE_RSS.xml';
-const get = async (url) => {
+const get = async (url, none = false) => {
   for (let i = 0; ; i++) {
     try {
       const res = await fetch(url, { headers: { Accept: '*/*' }, signal: AbortSignal.timeout(90000) });
+      if (none && res.status === 404) return null;
       if (!res.ok) throw new Error(`${new URL(url).hostname}: ${res.status}`);
       return res;
     } catch (e) {
@@ -34,9 +35,11 @@ const prices = async () => {
   const rows = async (path) => {
     const out = [];
     for (const y of years) {
-      const data = await (await get(`${EU}/${path}?memberStateCodes=ES&beginDate=01/01/${y}&endDate=31/12/${y}`)).json();
+      const res = await get(`${EU}/${path}?memberStateCodes=ES&beginDate=01/01/${y}&endDate=31/12/${y}`, true);
+      const data = res && await res.json(); // 404 = todavía no hay datos de ese año
       if (Array.isArray(data)) out.push(...data);
     }
+    if (!out.length) throw new Error('sin datos');
     return out;
   };
   const sources = { fruit: 'fruitAndVegetable/pricesSupplyChain', cereal: 'cereal/prices', olive: 'oliveOil/prices', oilseed: 'oilseeds/prices' };
