@@ -1,0 +1,54 @@
+{
+ "es": {
+  "tools": ["Careta de soldar (mejor automática)", "Radial con disco de desbaste o de láminas", "Cepillo de alambre", "Sargentos o mordazas", "Extintor"],
+  "materials": ["Desengrasante sin cloro", "Un recorte del mismo metal para probar"],
+  "safety": ["Guantes largos de cuero, delantal y ropa de algodón cerrada; nada de fibra sintética", "No dejes piel al aire: el arco quema como el sol", "Nunca con las manos, los guantes o el suelo mojados"],
+  "steps": [
+   { "title": "Protégete", "text": "Ponte careta con cristal del 10 al 12, guantes de cuero, manga larga y botas. Avisa a quien esté cerca: mirar el arco sin careta quema los ojos, aunque duela horas después." },
+   { "title": "Despeja la zona", "text": "Aparta 10 m lo que pueda arder y deja el extintor al lado. Trabaja con aire que se lleve el humo lejos de tu cara. Al acabar, vigila la zona al menos 30 minutos." },
+   { "title": "Averigua qué metal es", "text": "Acerca un imán. Si se pega y hay óxido rojo, es acero normal. Si no se pega y no hay óxido, suele ser inoxidable o aluminio." },
+   { "title": "Limpia hasta ver metal", "text": "Quita óxido, pintura, grasa y zinc unos 2 o 3 cm a cada lado, y 5 cm si es galvanizado. La suciedad deja poros en la soldadura.", "tip": "No limpies con productos con cloro (limpiafrenos de algunos tipos): con el arco sueltan un gas muy tóxico." },
+   { "title": "Bisela y sujeta", "text": "Con más de 4 mm, haz un bisel en cada canto para que quede una V de unos 60° y separa 2 mm. Sujeta las piezas con sargentos y comprueba la escuadra." }
+  ],
+  "mistakes": ["Soldar en chanclas o con camiseta", "Limpiar por encima y confiar en el calor", "Soldar depósitos o bidones usados: pueden explotar"]
+ },
+ "en": {
+  "tools": ["Welding helmet (auto-darkening is best)", "Angle grinder with grinding or flap disc", "Wire brush", "Clamps", "Fire extinguisher"],
+  "materials": ["Chlorine-free degreaser", "An offcut of the same metal for testing"],
+  "safety": ["Long leather gloves, apron and closed cotton clothing; no synthetic fabrics", "Leave no bare skin: the arc burns like the sun", "Never with wet hands, gloves or floor"],
+  "steps": [
+   { "title": "Protect yourself", "text": "Wear a helmet with a shade 10 to 12 lens, leather gloves, long sleeves and boots. Warn anyone nearby: looking at the arc without a helmet burns the eyes, even if it only hurts hours later." },
+   { "title": "Clear the area", "text": "Move anything that burns 10 m away and keep the extinguisher beside you. Work where the air carries the fumes away from your face. When you finish, watch the area for at least 30 minutes." },
+   { "title": "Find out which metal it is", "text": "Hold a magnet to it. If it sticks and there is red rust, it is ordinary steel. If it does not stick and there is no rust, it is usually stainless or aluminium." },
+   { "title": "Clean to bare metal", "text": "Remove rust, paint, grease and zinc 2 or 3 cm on each side, 5 cm if galvanised. Dirt leaves holes in the weld.", "tip": "Do not use chlorinated cleaners (some brake cleaners): under the arc they give off a very toxic gas." },
+   { "title": "Bevel and clamp", "text": "Above 4 mm, bevel each edge to form a V of about 60° and leave a 2 mm gap. Clamp the parts and check they are square." }
+  ],
+  "mistakes": ["Welding in sandals or a T-shirt", "A quick clean, trusting the heat to do the rest", "Welding used tanks or drums: they can explode"]
+ },
+ "pt": {
+  "tools": ["Máscara de soldar (melhor automática)", "Rebarbadora com disco de desbaste ou de lamelas", "Escova de arame", "Grampos", "Extintor"],
+  "materials": ["Desengordurante sem cloro", "Um retalho do mesmo metal para experimentar"],
+  "safety": ["Luvas compridas de couro, avental e roupa de algodão fechada; nada de fibra sintética", "Não deixe pele à vista: o arco queima como o sol", "Nunca com as mãos, as luvas ou o chão molhados"],
+  "steps": [
+   { "title": "Proteja-se", "text": "Use máscara com vidro do 10 ao 12, luvas de couro, manga comprida e botas. Avise quem estiver perto: olhar para o arco sem máscara queima os olhos, mesmo que só doa horas depois." },
+   { "title": "Desimpeça a zona", "text": "Afaste 10 m o que possa arder e deixe o extintor ao lado. Trabalhe onde o ar leve o fumo para longe da cara. No fim, vigie a zona pelo menos 30 minutos." },
+   { "title": "Descubra que metal é", "text": "Chegue-lhe um íman. Se pega e há ferrugem vermelha, é aço normal. Se não pega e não há ferrugem, costuma ser inoxidável ou alumínio." },
+   { "title": "Limpe até ver metal", "text": "Tire ferrugem, tinta, gordura e zinco 2 ou 3 cm de cada lado, e 5 cm se for galvanizado. A sujidade deixa poros na soldadura.", "tip": "Não limpe com produtos com cloro (alguns limpa-travões): com o arco libertam um gás muito tóxico." },
+   { "title": "Chanfre e prenda", "text": "Com mais de 4 mm, faça um chanfro em cada borda para ficar um V de cerca de 60° e afaste 2 mm. Prenda as peças com grampos e veja a esquadria." }
+  ],
+  "mistakes": ["Soldar de chinelos ou de t-shirt", "Limpar por alto e confiar no calor", "Soldar depósitos ou bidões usados: podem explodir"]
+ },
+ "fr": {
+  "tools": ["Masque de soudage (automatique de préférence)", "Meuleuse avec disque à ébarber ou à lamelles", "Brosse métallique", "Serre-joints", "Extincteur"],
+  "materials": ["Dégraissant sans chlore", "Une chute du même métal pour essayer"],
+  "safety": ["Gants longs en cuir, tablier et vêtements en coton fermés ; pas de synthétique", "Ne laissez pas de peau nue : l’arc brûle comme le soleil", "Jamais avec les mains, les gants ou le sol mouillés"],
+  "steps": [
+   { "title": "Protégez-vous", "text": "Portez un masque à verre de 10 à 12, des gants en cuir, des manches longues et des bottes. Prévenez les personnes proches : regarder l’arc sans masque brûle les yeux, même si la douleur vient des heures après." },
+   { "title": "Dégagez la zone", "text": "Éloignez de 10 m ce qui peut brûler et gardez l’extincteur à côté. Travaillez là où l’air emporte la fumée loin de votre visage. À la fin, surveillez la zone au moins 30 minutes." },
+   { "title": "Trouvez de quel métal il s’agit", "text": "Approchez un aimant. S’il colle et qu’il y a de la rouille rouge, c’est de l’acier courant. S’il ne colle pas et qu’il n’y a pas de rouille, c’est souvent de l’inox ou de l’aluminium." },
+   { "title": "Nettoyez jusqu’au métal nu", "text": "Enlevez rouille, peinture, graisse et zinc sur 2 ou 3 cm de chaque côté, et 5 cm si c’est galvanisé. La saleté laisse des trous dans la soudure.", "tip": "N’utilisez pas de produits chlorés (certains nettoyants pour freins) : sous l’arc, ils dégagent un gaz très toxique." },
+   { "title": "Chanfreinez et serrez", "text": "Au-delà de 4 mm, chanfreinez chaque bord pour former un V d’environ 60° et laissez 2 mm d’écart. Serrez les pièces et vérifiez l’équerre." }
+  ],
+  "mistakes": ["Souder en sandales ou en t-shirt", "Nettoyer à peine et compter sur la chaleur", "Souder des réservoirs ou bidons usagés : ils peuvent exploser"]
+ }
+}

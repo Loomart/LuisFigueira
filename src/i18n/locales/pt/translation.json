@@ -1648,6 +1648,442 @@
       "dgtText": "Registo oficial, copiado uma vez por dia."
     }
   },
+  "building": {
+    "title": "Construção civil",
+    "intro": "Calcule misturas e materiais para pequenas obras e aprenda a fazê-las passo a passo: argamassa, betão, muros, pavimentos e soldadura.",
+    "missing": "Preencha as medidas com números maiores do que 0 para ver o resultado.",
+    "waste10": "Inclui 10 % a mais",
+    "calcs": {
+      "title": "Calculadoras",
+      "text": "Cada uma começa com um exemplo. Mude os números e o resultado atualiza-se na hora.",
+      "mix": "Argamassa e betão",
+      "wall": "Muro de tijolo ou bloco",
+      "concrete": "Laje de piso, vala ou postes",
+      "render": "Reboco",
+      "tiles": "Ladrilhos e azulejos",
+      "stairs": "Escada",
+      "weld": "Soldadura"
+    },
+    "materials": {
+      "cement": "Cimento",
+      "lime": "Cal hidratada",
+      "sand": "Areia",
+      "gravel": "Brita",
+      "water": "Água"
+    },
+    "units": {
+      "kg": "kg",
+      "l": "litros",
+      "bucket": "baldes de 10 L",
+      "bag": "sacos de 25 kg"
+    },
+    "batch": {
+      "title": "Materiais da mistura",
+      "material": "Material",
+      "weight": "Peso",
+      "buckets": "Baldes de {{n}} L",
+      "note": "Detalhe",
+      "left": "Sobram {{kg}}",
+      "exact": "Gasta-se tudo",
+      "bags_one": "{{count}} saco de {{n}} kg",
+      "bags_other": "{{count}} sacos de {{n}} kg",
+      "water": "Junte-a aos poucos"
+    },
+    "mix": {
+      "mode": "O que quer calcular",
+      "have": "Tenho material: o que sai?",
+      "need": "Preciso de uma quantidade",
+      "recipe": "Mistura",
+      "sand": "Como está a areia",
+      "sands": {
+        "dry": "Seca",
+        "damp": "Húmida",
+        "wet": "Molhada"
+      },
+      "sandHint": "A areia húmida ocupa mais espaço e já traz água: a conta corrige isso.",
+      "haveText": "Escreva só o que tem e deixe o resto em branco. Se preencher vários, a conta diz qual acaba primeiro e quanto sobra dos outros.",
+      "unitOf": "Unidade de {{name}}",
+      "amount": "Quantidade de massa",
+      "amountUnit": "Unidade da massa",
+      "empty": "Escreva uma quantidade para ver a mistura.",
+      "out": {
+        "mortar": "Argamassa que sai",
+        "concrete": "Betão que sai"
+      },
+      "outKg": "Pesa cerca de {{kg}} em fresco",
+      "bricks": "Tijolos que pode assentar",
+      "bricksNote": "Perfurado de 24 × 11,5 × 5 cm, sem contar perdas",
+      "render": "Parede que pode rebocar",
+      "renderNote": "Com 1 cm de espessura",
+      "slab": "Chão que pode betonar",
+      "slabNote": "Com 10 cm de espessura",
+      "limit": "Manda o material que acaba primeiro: {{name}}. O resto calcula-se a partir dele.",
+      "note": "É uma estimativa: o peso da areia e da brita muda com a pedreira. Deite primeiro 80 % da água e acerte olhando para a massa."
+    },
+    "mixes": {
+      "m3": {
+        "name": "Argamassa 1:3, forte",
+        "use": "Fixações, degraus, juntas à vista e zonas com muita água."
+      },
+      "m4": {
+        "name": "Argamassa 1:4, resistente",
+        "use": "Muros exteriores, caixas de visita e camadas sujeitas a pancadas."
+      },
+      "m6": {
+        "name": "Argamassa 1:6, geral",
+        "use": "Paredes divisórias, muros de jardim e assentamento de tijolo."
+      },
+      "lime": {
+        "name": "Argamassa de cimento e cal 1:1:6",
+        "use": "Rebocos: trabalha-se melhor e fissura menos."
+      },
+      "c3": {
+        "name": "Betão 1:2:3, resistente",
+        "use": "Lajes de piso, fundações de muros de jardim e bases de arrumos."
+      },
+      "c35": {
+        "name": "Betão 1:2,5:3,5, normal",
+        "use": "Postes de vedação e fundações ligeiras."
+      },
+      "c6": {
+        "name": "Betão 1:3:6, de limpeza",
+        "use": "Camada fina para nivelar o fundo de uma vala. Não aguenta cargas."
+      }
+    },
+    "wall": {
+      "length": "Comprimento do muro",
+      "height": "Altura do muro",
+      "openings": "Portas e janelas",
+      "openingsHint": "Área a descontar. Em branco se não houver.",
+      "brick": "Peça",
+      "bricks": {
+        "hollow": "Tijolo furado, divisória de 7 cm",
+        "large": "Tijolo de grande formato 50 × 20 × 7 cm",
+        "perforated": "Tijolo perfurado, muro de 11,5 cm",
+        "foot": "Tijolo perfurado, muro de 24 cm",
+        "block10": "Bloco de betão de 10 cm",
+        "block15": "Bloco de betão de 15 cm",
+        "block20": "Bloco de betão de 20 cm",
+        "custom": "Outra medida"
+      },
+      "size": {
+        "l": "Comprimento da peça",
+        "h": "Altura da peça",
+        "t": "Espessura do muro"
+      },
+      "joint": "Junta",
+      "waste": "Material a mais",
+      "wasteHint": "Para quebras e cortes.",
+      "mix": "Argamassa",
+      "count": "Peças",
+      "perM2": "{{n}} por m²",
+      "mortar": "Argamassa",
+      "mortarM2": "{{n}} L por m²",
+      "area": "Área",
+      "courses_one": "{{count}} fiada",
+      "courses_other": "{{count}} fiadas",
+      "tall": "Com mais de 1 m de altura, o vento pode derrubar um muro solto. Precisa de fundação, pilares ou armadura calculados: consulte um técnico."
+    },
+    "concrete": {
+      "shape": "O que vai betonar",
+      "shapes": {
+        "slab": "Laje de piso",
+        "trench": "Vala",
+        "posts": "Buracos para postes"
+      },
+      "length": "Comprimento",
+      "width": "Largura",
+      "thick": "Espessura",
+      "thickHint": "10 cm para andar; 15 cm se entrar um carro.",
+      "depth": "Profundidade",
+      "count": "Número de buracos",
+      "diameter": "Diâmetro do buraco",
+      "base": "Camada de brita por baixo",
+      "mix": "Betão",
+      "total": "Betão",
+      "net": "{{v}} mais 10 % de perdas",
+      "dry": "Ou sacos de betão seco",
+      "dryNote": "De 25 kg; só falta juntar água",
+      "gravel": "Brita para a base",
+      "gravelNote": "Já conta o que baixa ao compactar",
+      "truck": "É mais de 1 m³. À mão são muitas horas: peça preço a uma central de betão próxima.",
+      "note": "Nos buracos não se desconta o espaço do poste. A malha de aço compra-se à parte."
+    },
+    "render": {
+      "area": "Área",
+      "areaHint": "Comprimento vezes altura, sem os vãos.",
+      "thick": "Espessura total",
+      "thickHint": "O normal é 15 mm.",
+      "mix": "Argamassa",
+      "coats": "Camadas",
+      "coatsNote": "De 10 mm no máximo cada uma"
+    },
+    "tiles": {
+      "area": "Área",
+      "a": "Comprimento do ladrilho",
+      "b": "Largura do ladrilho",
+      "thick": "Espessura do ladrilho",
+      "joint": "Junta",
+      "pattern": "Colocação",
+      "patterns": {
+        "straight": "Direita",
+        "diagonal": "Na diagonal"
+      },
+      "buy": "Compre",
+      "pieces_one": "{{n}} ladrilho, com cortes e quebras",
+      "pieces_other": "{{n}} ladrilhos, com cortes e quebras",
+      "glue": "Cimento-cola",
+      "grout": "Argamassa de juntas",
+      "trowel": "Talocha dentada",
+      "single": "Cola só no chão ou na parede",
+      "double": "Cola também no verso da peça",
+      "note": "O consumo muda com a marca e com a regularidade do suporte: confirme no saco."
+    },
+    "stairs": {
+      "rise": "Altura total",
+      "riseHint": "De piso acabado a piso acabado.",
+      "run": "Espaço em planta",
+      "runHint": "Em branco para calcular o cobertor mais cómodo.",
+      "steps": "Degraus",
+      "riser": "Altura de cada degrau",
+      "tread": "Cobertor",
+      "length": "Comprimento em planta",
+      "lengthNote": "O último degrau já é o piso de cima",
+      "fit": {
+        "general": "Cumpre as medidas da norma espanhola para escadas de uso geral.",
+        "private": "Serve como escada de uso restrito, dentro de uma casa. É mais íngreme do que o cómodo.",
+        "bad": "Nesse espaço a escada não cumpre a norma: fica demasiado íngreme ou com pouco cobertor. Procure mais comprimento."
+      },
+      "note": "Regra usada: duas alturas mais um cobertor devem somar cerca de 63 cm. Calcula só a forma, não a estrutura."
+    },
+    "weld": {
+      "process": "Com que solda",
+      "processes": {
+        "stick": "Elétrodo",
+        "mag": "Fio (MIG/MAG)"
+      },
+      "processHint": {
+        "stick": "Máquina barata, serve na rua e perdoa alguma ferrugem.",
+        "mag": "Mais fácil em chapa fina. Com gás, sem vento."
+      },
+      "metal": "O que vai unir",
+      "metals": {
+        "steel": "Ferro ou aço normal",
+        "stainless": "Aço inoxidável",
+        "mixed": "Inoxidável com aço normal",
+        "cast": "Ferro fundido"
+      },
+      "joint": "Tipo de união",
+      "joints": {
+        "fillet": "Em ângulo (canto)",
+        "butt": "Topo a topo"
+      },
+      "thick": "Espessura da peça mais fina",
+      "thickHint": "Num tubo, a da parede.",
+      "length": "Comprimento total do cordão",
+      "filler": {
+        "stick": "Elétrodo",
+        "mag": "Fio"
+      },
+      "amps": "Intensidade",
+      "ampsStick": "Comece pelo meio do intervalo",
+      "ampsMag": "Regra: cerca de 40 A por mm de aço",
+      "rods": "Elétrodos",
+      "rodsNote": "Conta a ponta de 5 cm e 10 % a mais",
+      "wire": "Fio",
+      "speed": "Velocidade: cerca de {{n}} m/min",
+      "shade": "Vidro da máscara",
+      "shadeNote": "Número mínimo orientativo (DIN)",
+      "polarity": {
+        "stick": "Polaridade: veja a caixa. O E6013 costuma ir com o porta-elétrodo no negativo; os de inoxidável, no positivo.",
+        "mag": "Gás: árgon com CO₂ para aço normal; para inoxidável, árgon com 2 % de CO₂. Fio maciço com a tocha no positivo."
+      },
+      "notes": {
+        "bevel": "Com mais de 4 mm, chanfre as bordas nas uniões topo a topo e faça várias passagens, limpando entre elas.",
+        "heavy": "Uma espessura assim costuma ser estrutura. Deve ser calculada e soldada por um profissional certificado.",
+        "thin": "Abaixo de 1 mm fura logo: solde por pontos.",
+        "thinStick": "Abaixo de 1,5 mm o elétrodo fura a chapa com facilidade. Melhor fio e por pontos.",
+        "castMag": "O ferro fundido repara-se melhor com elétrodo de níquel. Escolha «Elétrodo»."
+      },
+      "note": "São valores para começar. Experimente sempre antes num retalho da mesma espessura."
+    },
+    "recipes": {
+      "title": "Que mistura usar",
+      "text": "As partes medem-se sempre com o mesmo balde. «1:4» é um balde de cimento para quatro de areia.",
+      "mortar": "Argamassa (a massa de assentar e revestir)",
+      "concrete": "Betão (com brita)",
+      "strength": "Cerca de {{n}} N/mm² aos 28 dias.",
+      "try": "Calcular com esta mistura"
+    },
+    "metals": {
+      "title": "Que metal tem e como se solda",
+      "text": "Antes de ligar a máquina, descubra o que é. O íman e a faísca da rebarbadora ajudam muito.",
+      "metal": "Metal",
+      "clue": "Como reconhecê-lo",
+      "how": "Como soldá-lo",
+      "mild": {
+        "name": "Ferro ou aço normal",
+        "clue": "O íman pega. Enferruja em vermelho. A rebarbadora solta faíscas longas e amarelas.",
+        "how": "Elétrodo E6013 ou fio ER70S-6. É o mais fácil para aprender."
+      },
+      "rebar": {
+        "name": "Varão nervurado de obra",
+        "clue": "Varões com nervuras, em Espanha quase sempre B 500 S.",
+        "how": "Para uma grade ou um suporte, elétrodo E7018 seco. Na armadura de uma estrutura não solde: ata-se com arame."
+      },
+      "galvanized": {
+        "name": "Galvanizado",
+        "clue": "Cinzento com manchas brilhantes, sem ferrugem. O íman pega.",
+        "how": "Retire o zinco cerca de 5 cm de cada lado. O fumo dá febre: só ao ar livre e com máscara para fumos metálicos."
+      },
+      "stainless": {
+        "name": "Aço inoxidável",
+        "clue": "Não enferruja. Nos mais comuns (304 e 316) o íman não pega ou quase não pega.",
+        "how": "E308L ou fio ER308L; para o unir a aço normal, E309L. Pouco calor."
+      },
+      "cast": {
+        "name": "Ferro fundido",
+        "clue": "Pesado, com grão e sem arestas finas: radiadores, tampas, bases de máquinas. A limalha desfaz-se.",
+        "how": "Elétrodo de níquel, cordões de 2,5 cm e arrefecimento muito lento. Fissura com facilidade."
+      },
+      "aluminium": {
+        "name": "Alumínio",
+        "clue": "Muito leve e macio. O íman não pega.",
+        "how": "Nada desta página serve: precisa de TIG em corrente alternada ou MIG com árgon puro."
+      }
+    },
+    "guidesTitle": "Tutoriais passo a passo",
+    "guidesText": "Escolha um para ver ferramentas, materiais, um desenho de cada passo e os erros típicos.",
+    "groups": {
+      "masonry": "Alvenaria",
+      "welding": "Soldadura de ferro e aço"
+    },
+    "guide": {
+      "back": "Todos os tutoriais",
+      "levels": {
+        "1": "Fácil",
+        "2": "Média",
+        "3": "Difícil"
+      },
+      "hours": "cerca de {{n}} h de trabalho",
+      "steps_one": "{{count}} passo",
+      "steps_other": "{{count}} passos",
+      "loading": "A carregar o tutorial…",
+      "error": "Não foi possível carregar o tutorial. Recarregue a página.",
+      "tools": "Ferramentas",
+      "materials": "Materiais",
+      "safety": "Segurança",
+      "calc": "Calcular os materiais",
+      "tip": "Dica:",
+      "mistakes": "Erros típicos"
+    },
+    "guides": {
+      "mortar": {
+        "title": "Fazer argamassa à mão",
+        "summary": "A massa de cimento e areia para assentar tijolos ou rebocar, misturada com a pá."
+      },
+      "concrete": {
+        "title": "Fazer betão na betoneira",
+        "summary": "Por que ordem entra cada coisa e como saber que está no ponto."
+      },
+      "footing": {
+        "title": "Fazer a fundação de um muro de jardim",
+        "summary": "Uma vala com betão e ferro para que um muro baixo não se mexa."
+      },
+      "wall": {
+        "title": "Levantar um muro de tijolo",
+        "summary": "Da marcação às juntas, com o muro direito, de nível e a prumo."
+      },
+      "render": {
+        "title": "Rebocar uma parede",
+        "summary": "Cobrir o tijolo com argamassa lisa, com mestras e régua."
+      },
+      "slab": {
+        "title": "Fazer uma laje de piso em betão",
+        "summary": "Um chão firme para uma arrecadação, um pátio ou um estacionamento."
+      },
+      "tiles": {
+        "title": "Assentar ladrilhos",
+        "summary": "Marcação, cola com talocha dentada, níveis e juntas."
+      },
+      "repair": {
+        "title": "Reparar fissuras e buracos",
+        "summary": "Abrir, limpar, encher e alisar para que não volte a aparecer."
+      },
+      "weldPrep": {
+        "title": "Preparar o posto e a peça",
+        "summary": "Proteção, fogo, fumos e como deixar o metal pronto antes de soldar."
+      },
+      "weldStick": {
+        "title": "Soldar ferro e aço com elétrodo",
+        "summary": "Regular a máquina, abrir o arco e fazer um cordão regular."
+      },
+      "weldMag": {
+        "title": "Soldar com fio (MIG/MAG)",
+        "summary": "Gás, fio e ajustes para chapa e tubo fino sem os furar."
+      },
+      "weldInox": {
+        "title": "Soldar aço inoxidável",
+        "summary": "Que metal de adição usar e como evitar que deforme ou enferruje."
+      },
+      "weldCast": {
+        "title": "Reparar ferro fundido",
+        "summary": "Fechar uma fissura com elétrodo de níquel sem abrir outra ao lado."
+      }
+    },
+    "safety": {
+      "title": "Antes de começar",
+      "items": [
+        {
+          "title": "Licença de obra",
+          "text": "Em Espanha, quase todas as pequenas obras têm de ser comunicadas à câmara: comunicação prévia, declaração responsável ou licença. Pergunte antes de comprar material."
+        },
+        {
+          "title": "Quando chamar um técnico",
+          "text": "Paredes resistentes, pilares, vigas, lajes, muros que seguram terra e qualquer soldadura que aguente pessoas. Esta página não calcula estruturas."
+        },
+        {
+          "title": "Cimento na pele",
+          "text": "O cimento molhado queima. Use luvas de borracha, óculos e manga comprida, e lave logo com água se salpicar. Com pó, máscara FFP2 ou melhor."
+        },
+        {
+          "title": "Frio, calor e chuva",
+          "text": "Trabalhe entre 5 e 30 °C. Não betone nem reboque se vai gear ou chover. Com calor, molhe o suporte e tape o que fez."
+        },
+        {
+          "title": "Fogo ao soldar",
+          "text": "Afaste 10 m tudo o que arda, tenha um extintor à mão e vigie a zona pelo menos 30 minutos depois do último cordão."
+        },
+        {
+          "title": "Nunca solde isto",
+          "text": "Bidões, depósitos ou tubos que tenham levado combustível ou químicos: podem explodir mesmo que pareçam vazios."
+        },
+        {
+          "title": "Cabos e canos",
+          "text": "Antes de picar ou escavar, localize luz, água e gás. Corte a corrente na zona onde trabalha."
+        }
+      ]
+    },
+    "sources": {
+      "title": "De onde vêm os números",
+      "text": "As proporções e os limites vêm destas fontes. As densidades, a água, os consumos intermédios e as horas são estimativas; manda sempre o que diz o saco ou a ficha do seu produto.",
+      "fl90": "NBE FL-90: argamassas por partes em volume (norma espanhola antiga, orientativa)",
+      "utn": "UTN: apontamentos de argamassas e betões",
+      "ietcc": "Instituto Eduardo Torroja (CSIC): assentamento do tijolo",
+      "sua": "CTE DB SUA 1: medidas de escadas",
+      "glue": "Holcim: ficha de cimento-cola",
+      "trowel": "Sika: talocha segundo o formato do ladrilho",
+      "render": "Weber: ficha de argamassa de reboco",
+      "dry": "Holcim: ficha de betão seco",
+      "safety": "Ibermutua: trabalhar com cimento",
+      "rod": "Lincoln Electric: intensidade do elétrodo E6013",
+      "inox": "Lincoln Electric: elétrodo de inoxidável E308L",
+      "mag": "Miller Electric: ajustes de soldadura com fio",
+      "cast": "Inspenet: soldar ferro fundido",
+      "arc": "INSST, NTP 494: segurança na soldadura por arco",
+      "fire": "OSHA 1910.252: fogo e proteção da vista"
+    }
+  },
   "contact": {
     "title": "Contactos",
     "subtitle": "Tem um projeto em mente ou quer conversar? Fale comigo!",
@@ -6954,7 +7390,8 @@
         "other": "Outras páginas",
         "ai": "Inteligência Artificial",
         "agriculture": "Agricultura",
-        "fuel": "Postos de combustível"
+        "fuel": "Postos de combustível",
+        "building": "Construção civil"
       }
     },
     "sponsors": {
@@ -7020,7 +7457,8 @@
         "genealogy": "Genealogia",
         "privacy": "Privacidade",
         "agriculture": "Agricultura",
-        "fuel": "Postos de combustível"
+        "fuel": "Postos de combustível",
+        "building": "Construção civil"
       }
     }
   },

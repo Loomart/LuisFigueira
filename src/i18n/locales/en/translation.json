@@ -1648,6 +1648,442 @@
       "dgtText": "Official register, copied once a day."
     }
   },
+  "building": {
+    "title": "Building work",
+    "intro": "Work out mixes and materials for small jobs and learn to do them step by step: mortar, concrete, walls, floors and welding.",
+    "missing": "Fill in the measurements with numbers above 0 to see the result.",
+    "waste10": "Includes 10% extra",
+    "calcs": {
+      "title": "Calculators",
+      "text": "Each one starts with an example. Change the numbers and the result updates straight away.",
+      "mix": "Mortar and concrete",
+      "wall": "Brick or block wall",
+      "concrete": "Slab, trench or posts",
+      "render": "Render",
+      "tiles": "Floor and wall tiles",
+      "stairs": "Stairs",
+      "weld": "Welding"
+    },
+    "materials": {
+      "cement": "Cement",
+      "lime": "Hydrated lime",
+      "sand": "Sand",
+      "gravel": "Gravel",
+      "water": "Water"
+    },
+    "units": {
+      "kg": "kg",
+      "l": "litres",
+      "bucket": "10 L buckets",
+      "bag": "25 kg bags"
+    },
+    "batch": {
+      "title": "Materials in the mix",
+      "material": "Material",
+      "weight": "Weight",
+      "buckets": "{{n}} L buckets",
+      "note": "Detail",
+      "left": "{{kg}} left over",
+      "exact": "All of it is used",
+      "bags_one": "{{count}} bag of {{n}} kg",
+      "bags_other": "{{count}} bags of {{n}} kg",
+      "water": "Add it a little at a time"
+    },
+    "mix": {
+      "mode": "What you want to work out",
+      "have": "I have materials: what do I get?",
+      "need": "I need a set amount",
+      "recipe": "Mix",
+      "sand": "Condition of the sand",
+      "sands": {
+        "dry": "Dry",
+        "damp": "Damp",
+        "wet": "Wet"
+      },
+      "sandHint": "Damp sand takes up more room and already holds water: the sums allow for it.",
+      "haveText": "Enter only what you have and leave the rest blank. If you fill in several, you will see which one runs out first and how much is left of the others.",
+      "unitOf": "Unit for {{name}}",
+      "amount": "Amount of mix",
+      "amountUnit": "Unit for the mix",
+      "empty": "Enter an amount to see the mix.",
+      "out": {
+        "mortar": "Mortar you get",
+        "concrete": "Concrete you get"
+      },
+      "outKg": "Weighs about {{kg}} when fresh",
+      "bricks": "Bricks you can lay",
+      "bricksNote": "Perforated, 24 × 11.5 × 5 cm, not counting waste",
+      "render": "Wall you can render",
+      "renderNote": "1 cm thick",
+      "slab": "Floor you can concrete",
+      "slabNote": "10 cm thick",
+      "limit": "The material that runs out first decides: {{name}}. Everything else is worked out from it.",
+      "note": "This is an estimate: the weight of sand and gravel varies from one quarry to another. Pour in 80% of the water first, then adjust by looking at the mix."
+    },
+    "mixes": {
+      "m3": {
+        "name": "Mortar 1:3, strong",
+        "use": "Fixings, steps, exposed joints and very wet places."
+      },
+      "m4": {
+        "name": "Mortar 1:4, hard-wearing",
+        "use": "Outdoor walls, inspection chambers and coats that take knocks."
+      },
+      "m6": {
+        "name": "Mortar 1:6, general",
+        "use": "Partition walls, garden walls and bedding bricks."
+      },
+      "lime": {
+        "name": "Cement and lime mortar 1:1:6",
+        "use": "Render: easier to work and less likely to crack."
+      },
+      "c3": {
+        "name": "Concrete 1:2:3, strong",
+        "use": "Slabs, garden wall footings and shed bases."
+      },
+      "c35": {
+        "name": "Concrete 1:2.5:3.5, standard",
+        "use": "Fence posts and light footings."
+      },
+      "c6": {
+        "name": "Concrete 1:3:6, blinding",
+        "use": "A thin layer to level the bottom of a trench. It carries no load."
+      }
+    },
+    "wall": {
+      "length": "Wall length",
+      "height": "Wall height",
+      "openings": "Doors and windows",
+      "openingsHint": "Area to take off. Leave blank if there are none.",
+      "brick": "Unit",
+      "bricks": {
+        "hollow": "Hollow brick, 7 cm partition",
+        "large": "Large hollow brick 50 × 20 × 7 cm",
+        "perforated": "Perforated brick, 11.5 cm wall",
+        "foot": "Perforated brick, 24 cm wall",
+        "block10": "10 cm concrete block",
+        "block15": "15 cm concrete block",
+        "block20": "20 cm concrete block",
+        "custom": "Another size"
+      },
+      "size": {
+        "l": "Unit length",
+        "h": "Unit height",
+        "t": "Wall thickness"
+      },
+      "joint": "Joint",
+      "waste": "Extra material",
+      "wasteHint": "For breakages and cuts.",
+      "mix": "Mortar",
+      "count": "Units",
+      "perM2": "{{n}} per m²",
+      "mortar": "Mortar",
+      "mortarM2": "{{n}} L per m²",
+      "area": "Area",
+      "courses_one": "{{count}} course",
+      "courses_other": "{{count}} courses",
+      "tall": "Above 1 m high, wind can knock over a free-standing wall. It needs a footing, piers or reinforcement designed for it: ask a professional."
+    },
+    "concrete": {
+      "shape": "What you are concreting",
+      "shapes": {
+        "slab": "Slab",
+        "trench": "Trench",
+        "posts": "Post holes"
+      },
+      "length": "Length",
+      "width": "Width",
+      "thick": "Thickness",
+      "thickHint": "10 cm to walk on; 15 cm for a car.",
+      "depth": "Depth",
+      "count": "Number of holes",
+      "diameter": "Hole diameter",
+      "base": "Gravel layer underneath",
+      "mix": "Concrete",
+      "total": "Concrete",
+      "net": "{{v}} plus 10% waste",
+      "dry": "Or bags of dry concrete",
+      "dryNote": "25 kg each; just add water",
+      "gravel": "Gravel for the base",
+      "gravelNote": "Allows for settling when compacted",
+      "truck": "That is more than 1 m³. By hand it takes many hours: ask a nearby concrete plant for a price.",
+      "note": "For holes, the space taken by the post is not deducted. Steel mesh is bought separately."
+    },
+    "render": {
+      "area": "Area",
+      "areaHint": "Length times height, without openings.",
+      "thick": "Total thickness",
+      "thickHint": "15 mm is usual.",
+      "mix": "Mortar",
+      "coats": "Coats",
+      "coatsNote": "10 mm each at most"
+    },
+    "tiles": {
+      "area": "Area",
+      "a": "Tile length",
+      "b": "Tile width",
+      "thick": "Tile thickness",
+      "joint": "Joint",
+      "pattern": "Layout",
+      "patterns": {
+        "straight": "Straight",
+        "diagonal": "Diagonal"
+      },
+      "buy": "Buy",
+      "pieces_one": "{{n}} tile, with cuts and breakages",
+      "pieces_other": "{{n}} tiles, with cuts and breakages",
+      "glue": "Tile adhesive",
+      "grout": "Grout",
+      "trowel": "Notched trowel",
+      "single": "Adhesive on the floor or wall only",
+      "double": "Adhesive on the back of the tile too",
+      "note": "Use varies with the brand and how flat the surface is: check it on the bag."
+    },
+    "stairs": {
+      "rise": "Total height",
+      "riseHint": "From finished floor to finished floor.",
+      "run": "Floor space available",
+      "runHint": "Leave blank to get the most comfortable tread.",
+      "steps": "Steps",
+      "riser": "Height of each step",
+      "tread": "Tread depth",
+      "length": "Length on the floor",
+      "lengthNote": "The last step is the upper floor itself",
+      "fit": {
+        "general": "Meets the Spanish code's measurements for general-use stairs.",
+        "private": "Acceptable as restricted-use stairs inside a home. Steeper than is comfortable.",
+        "bad": "In that space the stairs do not meet the code: too steep, or too little tread. Find more length."
+      },
+      "note": "Rule used: two risers plus one tread should add up to about 63 cm. This works out the shape only, not the structure."
+    },
+    "weld": {
+      "process": "What you weld with",
+      "processes": {
+        "stick": "Stick electrode",
+        "mag": "Wire (MIG/MAG)"
+      },
+      "processHint": {
+        "stick": "Cheap machine, works outdoors and forgives a little rust.",
+        "mag": "Easier on thin sheet. With gas, keep out of the wind."
+      },
+      "metal": "What you are joining",
+      "metals": {
+        "steel": "Iron or ordinary steel",
+        "stainless": "Stainless steel",
+        "mixed": "Stainless to ordinary steel",
+        "cast": "Cast iron"
+      },
+      "joint": "Type of joint",
+      "joints": {
+        "fillet": "Fillet (inside corner)",
+        "butt": "Butt (edge to edge)"
+      },
+      "thick": "Thickness of the thinnest part",
+      "thickHint": "For a tube, the thickness of its wall.",
+      "length": "Total weld length",
+      "filler": {
+        "stick": "Electrode",
+        "mag": "Wire"
+      },
+      "amps": "Current",
+      "ampsStick": "Start in the middle of the range",
+      "ampsMag": "Rule: about 40 A per mm of steel",
+      "rods": "Electrodes",
+      "rodsNote": "Allows for a 5 cm stub and 10% extra",
+      "wire": "Wire",
+      "speed": "Feed: about {{n}} m/min",
+      "shade": "Helmet lens",
+      "shadeNote": "Guide minimum shade number (DIN)",
+      "polarity": {
+        "stick": "Polarity: check the box. E6013 usually runs with the electrode holder on negative; stainless rods on positive.",
+        "mag": "Gas: argon with CO₂ for ordinary steel; for stainless, argon with 2% CO₂. Solid wire with the torch on positive."
+      },
+      "notes": {
+        "bevel": "Above 4 mm, bevel the edges of butt joints and make several passes, cleaning between them.",
+        "heavy": "Metal this thick is usually structural. Have a certified professional design and weld it.",
+        "thin": "Below 1 mm it burns through at once: weld in spots.",
+        "thinStick": "Below 1.5 mm a stick electrode burns through easily. Wire in short spots works better.",
+        "castMag": "Cast iron is best repaired with a nickel electrode. Choose “Stick electrode”."
+      },
+      "note": "These are starting values. Always test first on an offcut of the same thickness."
+    },
+    "recipes": {
+      "title": "Which mix to use",
+      "text": "Measure every part with the same bucket. “1:4” means one bucket of cement to four of sand.",
+      "mortar": "Mortar (for laying and coating)",
+      "concrete": "Concrete (with gravel)",
+      "strength": "About {{n}} N/mm² after 28 days.",
+      "try": "Calculate with this mix"
+    },
+    "metals": {
+      "title": "Which metal you have and how to weld it",
+      "text": "Before you switch the machine on, find out what it is. A magnet and the sparks from a grinder help a lot.",
+      "metal": "Metal",
+      "clue": "How to recognise it",
+      "how": "How to weld it",
+      "mild": {
+        "name": "Iron or ordinary steel",
+        "clue": "A magnet sticks. It rusts red. The grinder throws long yellow sparks.",
+        "how": "E6013 electrode or ER70S-6 wire. The easiest one to learn on."
+      },
+      "rebar": {
+        "name": "Reinforcing bar",
+        "clue": "Ribbed bars, usually B 500 S in Spain.",
+        "how": "For a grille or bracket, a dry E7018 electrode. Do not weld the reinforcement of a structure: it is tied with wire."
+      },
+      "galvanized": {
+        "name": "Galvanised steel",
+        "clue": "Grey with shiny patches, no rust. A magnet sticks.",
+        "how": "Remove the zinc for about 5 cm on each side. Its fumes cause fever: outdoors only, with a mask for metal fumes."
+      },
+      "stainless": {
+        "name": "Stainless steel",
+        "clue": "It does not rust. On the most common types (304 and 316) a magnet hardly sticks, if at all.",
+        "how": "E308L, or ER308L wire; to join it to ordinary steel, E309L. Low heat."
+      },
+      "cast": {
+        "name": "Cast iron",
+        "clue": "Heavy, grainy, no fine edges: radiators, covers, machine beds. Its filings crumble.",
+        "how": "Nickel electrode, 2.5 cm beads and very slow cooling. It cracks easily."
+      },
+      "aluminium": {
+        "name": "Aluminium",
+        "clue": "Very light and soft. A magnet does not stick.",
+        "how": "Nothing on this page works: it needs AC TIG or MIG with pure argon."
+      }
+    },
+    "guidesTitle": "Step-by-step tutorials",
+    "guidesText": "Pick one to see tools, materials, a drawing of each step and common mistakes.",
+    "groups": {
+      "masonry": "Masonry",
+      "welding": "Welding iron and steel"
+    },
+    "guide": {
+      "back": "All tutorials",
+      "levels": {
+        "1": "Easy",
+        "2": "Medium",
+        "3": "Hard"
+      },
+      "hours": "about {{n}} h of work",
+      "steps_one": "{{count}} step",
+      "steps_other": "{{count}} steps",
+      "loading": "Loading the tutorial…",
+      "error": "The tutorial could not be loaded. Reload the page.",
+      "tools": "Tools",
+      "materials": "Materials",
+      "safety": "Safety",
+      "calc": "Work out the materials",
+      "tip": "Tip:",
+      "mistakes": "Common mistakes"
+    },
+    "guides": {
+      "mortar": {
+        "title": "Mix mortar by hand",
+        "summary": "The cement and sand mix for laying bricks or rendering, made with a shovel."
+      },
+      "concrete": {
+        "title": "Mix concrete in a mixer",
+        "summary": "What goes in first and how to tell when it is ready."
+      },
+      "footing": {
+        "title": "Make the footing for a garden wall",
+        "summary": "A trench with concrete and steel so a low wall does not move."
+      },
+      "wall": {
+        "title": "Build a brick wall",
+        "summary": "From setting out to the joints, with the wall straight, level and plumb."
+      },
+      "render": {
+        "title": "Render a wall",
+        "summary": "Cover brickwork with smooth mortar, using guide strips and a straightedge."
+      },
+      "slab": {
+        "title": "Make a concrete slab",
+        "summary": "A firm floor for a shed, a patio or a parking space."
+      },
+      "tiles": {
+        "title": "Lay tiles",
+        "summary": "Setting out, adhesive with a notched trowel, levels and grout."
+      },
+      "repair": {
+        "title": "Repair cracks and holes",
+        "summary": "Open, clean, fill and smooth so it does not come back."
+      },
+      "weldPrep": {
+        "title": "Prepare the work area and the part",
+        "summary": "Protection, fire, fumes and how to get the metal ready before welding."
+      },
+      "weldStick": {
+        "title": "Weld iron and steel with an electrode",
+        "summary": "Set the machine, strike the arc and run an even bead."
+      },
+      "weldMag": {
+        "title": "Weld with wire (MIG/MAG)",
+        "summary": "Gas, wire and settings for sheet and thin tube without burning through."
+      },
+      "weldInox": {
+        "title": "Weld stainless steel",
+        "summary": "Which filler to use and how to avoid warping and rust."
+      },
+      "weldCast": {
+        "title": "Repair cast iron",
+        "summary": "Close a crack with a nickel electrode without opening another beside it."
+      }
+    },
+    "safety": {
+      "title": "Before you start",
+      "items": [
+        {
+          "title": "Building permission",
+          "text": "In Spain almost every small job has to be notified to the town council: prior notice, responsible declaration or licence. Ask before buying materials."
+        },
+        {
+          "title": "When to call a professional",
+          "text": "Load-bearing walls, columns, beams, floors, walls holding back soil and any weld that supports people. This page does not design structures."
+        },
+        {
+          "title": "Cement on your skin",
+          "text": "Wet cement burns. Wear rubber gloves, goggles and long sleeves, and rinse splashes off with water at once. With dust, wear an FFP2 mask or better."
+        },
+        {
+          "title": "Cold, heat and rain",
+          "text": "Work between 5 and 30 °C. Do not concrete or render if frost or rain is due. In hot weather, wet the surface and cover the finished work."
+        },
+        {
+          "title": "Fire when welding",
+          "text": "Move anything that burns 10 m away, keep an extinguisher at hand and watch the area for at least 30 minutes after the last weld."
+        },
+        {
+          "title": "Never weld these",
+          "text": "Drums, tanks or pipes that have held fuel or chemicals: they can explode even when they look empty."
+        },
+        {
+          "title": "Cables and pipes",
+          "text": "Before you chisel or dig, find the electricity, water and gas lines. Switch off the power where you are working."
+        }
+      ]
+    },
+    "sources": {
+      "title": "Where the numbers come from",
+      "text": "Proportions and limits come from these sources. Densities, water, in-between consumption figures and hours are estimates; the bag or data sheet of your product always comes first.",
+      "fl90": "NBE FL-90: mortars by volume (an old Spanish standard, for guidance)",
+      "utn": "UTN: lecture notes on mortar and concrete",
+      "ietcc": "Eduardo Torroja Institute (CSIC): laying bricks",
+      "sua": "CTE DB SUA 1: stair measurements",
+      "glue": "Holcim: tile adhesive data sheet",
+      "trowel": "Sika: trowel by tile size",
+      "render": "Weber: render data sheet",
+      "dry": "Holcim: dry concrete data sheet",
+      "safety": "Ibermutua: working with cement",
+      "rod": "Lincoln Electric: current for E6013 electrodes",
+      "inox": "Lincoln Electric: E308L stainless electrode",
+      "mag": "Miller Electric: wire welding settings",
+      "cast": "Inspenet: welding cast iron",
+      "arc": "INSST, NTP 494: safety in arc welding",
+      "fire": "OSHA 1910.252: fire and eye protection"
+    }
+  },
   "contact": {
     "title": "Contact",
     "subtitle": "Have a project in mind or want to chat? Contact me!",
@@ -6949,7 +7385,8 @@
         "other": "Other pages",
         "ai": "Artificial Intelligence",
         "agriculture": "Farming",
-        "fuel": "Fuel stations"
+        "fuel": "Fuel stations",
+        "building": "Building work"
       }
     },
     "sponsors": {
@@ -7015,7 +7452,8 @@
         "genealogy": "Genealogy",
         "privacy": "Privacy",
         "agriculture": "Farming",
-        "fuel": "Fuel stations"
+        "fuel": "Fuel stations",
+        "building": "Building work"
       }
     }
   },

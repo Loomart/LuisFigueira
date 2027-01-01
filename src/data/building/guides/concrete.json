@@ -1,0 +1,58 @@
+{
+ "es": {
+  "tools": ["Hormigonera (se alquila por días)", "Pala y cubos iguales", "Carretilla", "Manguera y cepillo"],
+  "materials": ["Cemento", "Arena lavada", "Grava de hasta 20 mm", "Agua"],
+  "safety": ["Guantes, gafas y protección de oídos", "No metas la mano ni la pala con el bombo girando", "Enchufe con diferencial y cable lejos del agua"],
+  "steps": [
+   { "title": "Deja todo medido al lado", "text": "Para el hormigón 1:2:3 prepara 1 cubo de cemento, 2 de arena y 3 de grava. Calza la hormigonera para que no se mueva." },
+   { "title": "Empieza con agua", "text": "Con el bombo girando, echa más o menos la mitad del agua. Así la mezcla no se pega a las paredes." },
+   { "title": "Carga por orden", "text": "Echa la grava, luego el cemento y al final la arena. Acerca los cubos o la pala a la boca, sin meterlos dentro.", "tip": "No llenes el bombo más de lo que indica el fabricante: si rebosa, no mezcla." },
+   { "title": "Deja girar 3 minutos", "text": "Añade el resto del agua poco a poco. Está listo cuando toda la grava sale cubierta de pasta gris y la masa cae en bloques, no a chorro." },
+   { "title": "Vuelca y usa", "text": "Vacía en la carretilla y coloca el hormigón antes de una hora. Con calor, antes todavía." },
+   { "title": "Limpia enseguida", "text": "Echa agua y unas paladas de grava, deja girar 5 minutos y vacía. Desenchufa antes de cepillar por dentro. No tires esa agua al desagüe." }
+  ],
+  "mistakes": ["Hacerlo muy líquido para que corra: pierde resistencia y se agrieta", "Dejar secar hormigón dentro del bombo", "Cambiar las proporciones de una amasada a otra"]
+ },
+ "en": {
+  "tools": ["Concrete mixer (can be hired by the day)", "Shovel and identical buckets", "Wheelbarrow", "Hose and brush"],
+  "materials": ["Cement", "Washed sand", "Gravel up to 20 mm", "Water"],
+  "safety": ["Gloves, goggles and ear protection", "Never put your hand or the shovel in while the drum turns", "Use a socket with an RCD and keep the cable away from water"],
+  "steps": [
+   { "title": "Measure everything first", "text": "For 1:2:3 concrete, set out 1 bucket of cement, 2 of sand and 3 of gravel. Wedge the mixer so it cannot move." },
+   { "title": "Start with water", "text": "With the drum turning, pour in about half the water. That keeps the mix from sticking to the sides." },
+   { "title": "Load in order", "text": "Add the gravel, then the cement, and the sand last. Bring the bucket or shovel up to the mouth without putting it inside.", "tip": "Do not fill the drum past the maker's limit: if it overflows, it does not mix." },
+   { "title": "Let it turn for 3 minutes", "text": "Add the rest of the water bit by bit. It is ready when all the gravel is coated in grey paste and the mix drops in lumps, not in a stream." },
+   { "title": "Tip it out and use it", "text": "Empty it into the wheelbarrow and place the concrete within an hour. Sooner in hot weather." },
+   { "title": "Clean up at once", "text": "Add water and a few shovels of gravel, let it turn for 5 minutes and empty it. Unplug it before brushing inside. Do not pour that water down the drain." }
+  ],
+  "mistakes": ["Making it runny so it flows: it loses strength and cracks", "Letting concrete dry inside the drum", "Changing the proportions from one batch to the next"]
+ },
+ "pt": {
+  "tools": ["Betoneira (aluga-se ao dia)", "Pá e baldes iguais", "Carrinho de mão", "Mangueira e escova"],
+  "materials": ["Cimento", "Areia lavada", "Brita até 20 mm", "Água"],
+  "safety": ["Luvas, óculos e proteção dos ouvidos", "Não meta a mão nem a pá com o tambor a rodar", "Tomada com diferencial e cabo longe da água"],
+  "steps": [
+   { "title": "Deixe tudo medido ao lado", "text": "Para o betão 1:2:3 prepare 1 balde de cimento, 2 de areia e 3 de brita. Calce a betoneira para não se mexer." },
+   { "title": "Comece com água", "text": "Com o tambor a rodar, deite cerca de metade da água. Assim a mistura não se agarra às paredes." },
+   { "title": "Carregue por ordem", "text": "Deite a brita, depois o cimento e no fim a areia. Chegue os baldes ou a pá à boca, sem os meter lá dentro.", "tip": "Não encha o tambor além do que indica o fabricante: se transborda, não mistura." },
+   { "title": "Deixe rodar 3 minutos", "text": "Junte o resto da água aos poucos. Está pronto quando toda a brita sai coberta de pasta cinzenta e a massa cai em blocos, não em fio." },
+   { "title": "Despeje e use", "text": "Despeje no carrinho e aplique o betão em menos de uma hora. Com calor, ainda antes." },
+   { "title": "Limpe logo", "text": "Deite água e umas pazadas de brita, deixe rodar 5 minutos e despeje. Desligue da tomada antes de escovar por dentro. Não deite essa água no esgoto." }
+  ],
+  "mistakes": ["Fazê-lo muito líquido para correr: perde resistência e fissura", "Deixar secar betão dentro do tambor", "Mudar as proporções de uma amassadura para outra"]
+ },
+ "fr": {
+  "tools": ["Bétonnière (se loue à la journée)", "Pelle et seaux identiques", "Brouette", "Tuyau d’arrosage et brosse"],
+  "materials": ["Ciment", "Sable lavé", "Gravier jusqu’à 20 mm", "Eau"],
+  "safety": ["Gants, lunettes et protection des oreilles", "Ne mettez ni la main ni la pelle quand la cuve tourne", "Prise avec différentiel et câble loin de l’eau"],
+  "steps": [
+   { "title": "Mesurez tout à côté", "text": "Pour le béton 1:2:3, préparez 1 seau de ciment, 2 de sable et 3 de gravier. Calez la bétonnière pour qu’elle ne bouge pas." },
+   { "title": "Commencez par l’eau", "text": "Cuve en marche, versez environ la moitié de l’eau. Le mélange ne collera pas aux parois." },
+   { "title": "Chargez dans l’ordre", "text": "Mettez le gravier, puis le ciment et enfin le sable. Approchez le seau ou la pelle de l’ouverture, sans entrer dedans.", "tip": "Ne dépassez pas la limite du fabricant : si la cuve déborde, elle ne mélange plus." },
+   { "title": "Laissez tourner 3 minutes", "text": "Ajoutez le reste de l’eau petit à petit. C’est prêt quand tout le gravier est couvert de pâte grise et que le mélange tombe en paquets, pas en filet." },
+   { "title": "Versez et utilisez", "text": "Videz dans la brouette et mettez le béton en place en moins d’une heure. Plus vite encore s’il fait chaud." },
+   { "title": "Nettoyez tout de suite", "text": "Mettez de l’eau et quelques pelletées de gravier, laissez tourner 5 minutes et videz. Débranchez avant de brosser l’intérieur. Ne jetez pas cette eau à l’égout." }
+  ],
+  "mistakes": ["Le faire très liquide pour qu’il coule : il perd sa résistance et se fissure", "Laisser sécher du béton dans la cuve", "Changer les proportions d’une gâchée à l’autre"]
+ }
+}

@@ -1648,6 +1648,442 @@
       "dgtText": "Registre officiel, copié une fois par jour."
     }
   },
+  "building": {
+    "title": "Construction",
+    "intro": "Calculez les mélanges et les matériaux de petits travaux et apprenez à les faire pas à pas : mortier, béton, murs, sols et soudure.",
+    "missing": "Remplissez les mesures avec des nombres supérieurs à 0 pour voir le résultat.",
+    "waste10": "Comprend 10 % de plus",
+    "calcs": {
+      "title": "Calculatrices",
+      "text": "Chacune commence par un exemple. Changez les nombres et le résultat se met à jour aussitôt.",
+      "mix": "Mortier et béton",
+      "wall": "Mur de briques ou de blocs",
+      "concrete": "Dalle, tranchée ou poteaux",
+      "render": "Enduit",
+      "tiles": "Carrelage et faïence",
+      "stairs": "Escalier",
+      "weld": "Soudure"
+    },
+    "materials": {
+      "cement": "Ciment",
+      "lime": "Chaux hydratée",
+      "sand": "Sable",
+      "gravel": "Gravier",
+      "water": "Eau"
+    },
+    "units": {
+      "kg": "kg",
+      "l": "litres",
+      "bucket": "seaux de 10 L",
+      "bag": "sacs de 25 kg"
+    },
+    "batch": {
+      "title": "Matériaux du mélange",
+      "material": "Matériau",
+      "weight": "Poids",
+      "buckets": "Seaux de {{n}} L",
+      "note": "Détail",
+      "left": "Il reste {{kg}}",
+      "exact": "Tout est utilisé",
+      "bags_one": "{{count}} sac de {{n}} kg",
+      "bags_other": "{{count}} sacs de {{n}} kg",
+      "water": "Ajoutez-la petit à petit"
+    },
+    "mix": {
+      "mode": "Ce que vous voulez calculer",
+      "have": "J’ai des matériaux : combien j’obtiens ?",
+      "need": "Il me faut une quantité",
+      "recipe": "Mélange",
+      "sand": "État du sable",
+      "sands": {
+        "dry": "Sec",
+        "damp": "Humide",
+        "wet": "Mouillé"
+      },
+      "sandHint": "Le sable humide prend plus de place et contient déjà de l’eau : le calcul en tient compte.",
+      "haveText": "Écrivez seulement ce que vous avez et laissez le reste vide. Si vous en remplissez plusieurs, le calcul indique lequel s’épuise en premier et ce qui reste des autres.",
+      "unitOf": "Unité : {{name}}",
+      "amount": "Quantité de mélange",
+      "amountUnit": "Unité du mélange",
+      "empty": "Écrivez une quantité pour voir le mélange.",
+      "out": {
+        "mortar": "Mortier obtenu",
+        "concrete": "Béton obtenu"
+      },
+      "outKg": "Pèse environ {{kg}} à l’état frais",
+      "bricks": "Briques que vous pouvez poser",
+      "bricksNote": "Perforées, 24 × 11,5 × 5 cm, sans compter les pertes",
+      "render": "Mur que vous pouvez enduire",
+      "renderNote": "Sur 1 cm d’épaisseur",
+      "slab": "Sol que vous pouvez bétonner",
+      "slabNote": "Sur 10 cm d’épaisseur",
+      "limit": "Le matériau qui s’épuise en premier décide : {{name}}. Le reste se calcule à partir de lui.",
+      "note": "C’est une estimation : le poids du sable et du gravier change selon la carrière. Versez d’abord 80 % de l’eau, puis ajustez en regardant le mélange."
+    },
+    "mixes": {
+      "m3": {
+        "name": "Mortier 1:3, fort",
+        "use": "Scellements, marches, joints apparents et endroits très humides."
+      },
+      "m4": {
+        "name": "Mortier 1:4, résistant",
+        "use": "Murs extérieurs, regards et couches exposées aux chocs."
+      },
+      "m6": {
+        "name": "Mortier 1:6, courant",
+        "use": "Cloisons, murets de jardin et pose de briques."
+      },
+      "lime": {
+        "name": "Mortier bâtard à la chaux 1:1:6",
+        "use": "Enduits : plus facile à travailler et moins de fissures."
+      },
+      "c3": {
+        "name": "Béton 1:2:3, résistant",
+        "use": "Dalles, fondations de murets et bases d’abri."
+      },
+      "c35": {
+        "name": "Béton 1:2,5:3,5, courant",
+        "use": "Poteaux de clôture et fondations légères."
+      },
+      "c6": {
+        "name": "Béton 1:3:6, de propreté",
+        "use": "Couche mince pour égaliser le fond d’une tranchée. Il ne porte aucune charge."
+      }
+    },
+    "wall": {
+      "length": "Longueur du mur",
+      "height": "Hauteur du mur",
+      "openings": "Portes et fenêtres",
+      "openingsHint": "Surface à déduire. Laissez vide s’il n’y en a pas.",
+      "brick": "Élément",
+      "bricks": {
+        "hollow": "Brique creuse, cloison de 7 cm",
+        "large": "Grande brique creuse 50 × 20 × 7 cm",
+        "perforated": "Brique perforée, mur de 11,5 cm",
+        "foot": "Brique perforée, mur de 24 cm",
+        "block10": "Bloc de béton de 10 cm",
+        "block15": "Bloc de béton de 15 cm",
+        "block20": "Bloc de béton de 20 cm",
+        "custom": "Autre taille"
+      },
+      "size": {
+        "l": "Longueur de l’élément",
+        "h": "Hauteur de l’élément",
+        "t": "Épaisseur du mur"
+      },
+      "joint": "Joint",
+      "waste": "Matériau en plus",
+      "wasteHint": "Pour la casse et les coupes.",
+      "mix": "Mortier",
+      "count": "Éléments",
+      "perM2": "{{n}} par m²",
+      "mortar": "Mortier",
+      "mortarM2": "{{n}} L par m²",
+      "area": "Surface",
+      "courses_one": "{{count}} rang",
+      "courses_other": "{{count}} rangs",
+      "tall": "Au-delà de 1 m de haut, le vent peut renverser un mur isolé. Il faut une fondation, des piliers ou une armature calculés : consultez un professionnel."
+    },
+    "concrete": {
+      "shape": "Ce que vous allez bétonner",
+      "shapes": {
+        "slab": "Dalle",
+        "trench": "Tranchée",
+        "posts": "Trous de poteaux"
+      },
+      "length": "Longueur",
+      "width": "Largeur",
+      "thick": "Épaisseur",
+      "thickHint": "10 cm pour marcher ; 15 cm pour une voiture.",
+      "depth": "Profondeur",
+      "count": "Nombre de trous",
+      "diameter": "Diamètre du trou",
+      "base": "Couche de gravier dessous",
+      "mix": "Béton",
+      "total": "Béton",
+      "net": "{{v}} plus 10 % de pertes",
+      "dry": "Ou sacs de béton prêt à gâcher",
+      "dryNote": "De 25 kg ; il suffit d’ajouter de l’eau",
+      "gravel": "Gravier pour la base",
+      "gravelNote": "Tassement déjà compté",
+      "truck": "C’est plus de 1 m³. À la main, cela prend de longues heures : demandez un prix à une centrale à béton proche.",
+      "note": "Pour les trous, la place du poteau n’est pas déduite. Le treillis s’achète à part."
+    },
+    "render": {
+      "area": "Surface",
+      "areaHint": "Longueur par hauteur, sans les ouvertures.",
+      "thick": "Épaisseur totale",
+      "thickHint": "En général 15 mm.",
+      "mix": "Mortier",
+      "coats": "Couches",
+      "coatsNote": "De 10 mm au maximum chacune"
+    },
+    "tiles": {
+      "area": "Surface",
+      "a": "Longueur du carreau",
+      "b": "Largeur du carreau",
+      "thick": "Épaisseur du carreau",
+      "joint": "Joint",
+      "pattern": "Pose",
+      "patterns": {
+        "straight": "Droite",
+        "diagonal": "En diagonale"
+      },
+      "buy": "À acheter",
+      "pieces_one": "{{n}} carreau, avec coupes et casse",
+      "pieces_other": "{{n}} carreaux, avec coupes et casse",
+      "glue": "Mortier-colle",
+      "grout": "Mortier à joints",
+      "trowel": "Peigne cranté",
+      "single": "Colle seulement sur le sol ou le mur",
+      "double": "Colle aussi au dos du carreau",
+      "note": "La consommation change selon la marque et la planéité du support : vérifiez sur le sac."
+    },
+    "stairs": {
+      "rise": "Hauteur totale",
+      "riseHint": "De sol fini à sol fini.",
+      "run": "Place disponible au sol",
+      "runHint": "Laissez vide pour obtenir le giron le plus confortable.",
+      "steps": "Marches",
+      "riser": "Hauteur de chaque marche",
+      "tread": "Giron",
+      "length": "Longueur au sol",
+      "lengthNote": "La dernière marche est déjà le sol d’en haut",
+      "fit": {
+        "general": "Respecte les mesures de la norme espagnole pour les escaliers d’usage général.",
+        "private": "Convient comme escalier d’usage restreint, dans un logement. Plus raide que confortable.",
+        "bad": "Dans cette place, l’escalier ne respecte pas la norme : trop raide ou giron trop court. Trouvez plus de longueur."
+      },
+      "note": "Règle utilisée : deux hauteurs plus un giron font environ 63 cm. Le calcul donne seulement la forme, pas la structure."
+    },
+    "weld": {
+      "process": "Avec quoi vous soudez",
+      "processes": {
+        "stick": "Électrode",
+        "mag": "Fil (MIG/MAG)"
+      },
+      "processHint": {
+        "stick": "Poste bon marché, marche dehors et tolère un peu de rouille.",
+        "mag": "Plus facile sur tôle fine. Avec gaz, à l’abri du vent."
+      },
+      "metal": "Ce que vous assemblez",
+      "metals": {
+        "steel": "Fer ou acier courant",
+        "stainless": "Acier inoxydable",
+        "mixed": "Inox avec acier courant",
+        "cast": "Fonte"
+      },
+      "joint": "Type d’assemblage",
+      "joints": {
+        "fillet": "En angle",
+        "butt": "Bout à bout"
+      },
+      "thick": "Épaisseur de la pièce la plus fine",
+      "thickHint": "Pour un tube, celle de sa paroi.",
+      "length": "Longueur totale du cordon",
+      "filler": {
+        "stick": "Électrode",
+        "mag": "Fil"
+      },
+      "amps": "Intensité",
+      "ampsStick": "Commencez au milieu de la plage",
+      "ampsMag": "Règle : environ 40 A par mm d’acier",
+      "rods": "Électrodes",
+      "rodsNote": "Compte un mégot de 5 cm et 10 % de plus",
+      "wire": "Fil",
+      "speed": "Vitesse : environ {{n}} m/min",
+      "shade": "Verre du masque",
+      "shadeNote": "Numéro minimal indicatif (DIN)",
+      "polarity": {
+        "stick": "Polarité : regardez la boîte. L’E6013 se soude en général avec le porte-électrode au négatif ; les électrodes inox, au positif.",
+        "mag": "Gaz : argon avec CO₂ pour l’acier courant ; pour l’inox, argon avec 2 % de CO₂. Fil plein avec la torche au positif."
+      },
+      "notes": {
+        "bevel": "Au-delà de 4 mm, chanfreinez les bords bout à bout et faites plusieurs passes, en nettoyant entre chacune.",
+        "heavy": "Une telle épaisseur est souvent une structure. Faites-la calculer et souder par un professionnel qualifié.",
+        "thin": "Sous 1 mm, la tôle se perce tout de suite : soudez par points.",
+        "thinStick": "Sous 1,5 mm, l’électrode perce facilement la tôle. Mieux vaut le fil, par points.",
+        "castMag": "La fonte se répare mieux avec une électrode au nickel. Choisissez « Électrode »."
+      },
+      "note": "Ce sont des valeurs de départ. Essayez toujours d’abord sur une chute de même épaisseur."
+    },
+    "recipes": {
+      "title": "Quel mélange utiliser",
+      "text": "Mesurez toutes les parts avec le même seau. « 1:4 » veut dire un seau de ciment pour quatre de sable.",
+      "mortar": "Mortier (pour poser et enduire)",
+      "concrete": "Béton (avec gravier)",
+      "strength": "Environ {{n}} N/mm² à 28 jours.",
+      "try": "Calculer avec ce mélange"
+    },
+    "metals": {
+      "title": "Quel métal vous avez et comment le souder",
+      "text": "Avant d’allumer le poste, trouvez ce que c’est. L’aimant et les étincelles de la meuleuse aident beaucoup.",
+      "metal": "Métal",
+      "clue": "Comment le reconnaître",
+      "how": "Comment le souder",
+      "mild": {
+        "name": "Fer ou acier courant",
+        "clue": "L’aimant colle. Il rouille en rouge. La meuleuse fait de longues étincelles jaunes.",
+        "how": "Électrode E6013 ou fil ER70S-6. Le plus facile pour apprendre."
+      },
+      "rebar": {
+        "name": "Fer à béton",
+        "clue": "Barres à nervures, en Espagne presque toujours B 500 S.",
+        "how": "Pour une grille ou un support, électrode E7018 sèche. Ne soudez pas l’armature d’une structure : elle se ligature au fil."
+      },
+      "galvanized": {
+        "name": "Galvanisé",
+        "clue": "Gris avec des taches brillantes, sans rouille. L’aimant colle.",
+        "how": "Enlevez le zinc sur environ 5 cm de chaque côté. Ses fumées donnent de la fièvre : dehors seulement, avec un masque pour fumées métalliques."
+      },
+      "stainless": {
+        "name": "Acier inoxydable",
+        "clue": "Il ne rouille pas. Sur les plus courants (304 et 316), l’aimant ne colle pas ou à peine.",
+        "how": "E308L ou fil ER308L ; pour l’assembler à l’acier courant, E309L. Peu de chaleur."
+      },
+      "cast": {
+        "name": "Fonte",
+        "clue": "Lourde, à grain visible, sans arêtes fines : radiateurs, plaques, bâtis. La limaille s’effrite.",
+        "how": "Électrode au nickel, cordons de 2,5 cm et refroidissement très lent. Elle se fissure facilement."
+      },
+      "aluminium": {
+        "name": "Aluminium",
+        "clue": "Très léger et mou. L’aimant ne colle pas.",
+        "how": "Rien sur cette page ne convient : il faut du TIG en courant alternatif ou du MIG à l’argon pur."
+      }
+    },
+    "guidesTitle": "Tutoriels pas à pas",
+    "guidesText": "Choisissez-en un pour voir les outils, les matériaux, un dessin de chaque étape et les erreurs courantes.",
+    "groups": {
+      "masonry": "Maçonnerie",
+      "welding": "Soudure du fer et de l’acier"
+    },
+    "guide": {
+      "back": "Tous les tutoriels",
+      "levels": {
+        "1": "Facile",
+        "2": "Moyen",
+        "3": "Difficile"
+      },
+      "hours": "environ {{n}} h de travail",
+      "steps_one": "{{count}} étape",
+      "steps_other": "{{count}} étapes",
+      "loading": "Chargement du tutoriel…",
+      "error": "Impossible de charger le tutoriel. Rechargez la page.",
+      "tools": "Outils",
+      "materials": "Matériaux",
+      "safety": "Sécurité",
+      "calc": "Calculer les matériaux",
+      "tip": "Conseil :",
+      "mistakes": "Erreurs courantes"
+    },
+    "guides": {
+      "mortar": {
+        "title": "Faire du mortier à la main",
+        "summary": "Le mélange de ciment et de sable pour poser des briques ou enduire, fait à la pelle."
+      },
+      "concrete": {
+        "title": "Faire du béton à la bétonnière",
+        "summary": "Dans quel ordre tout verser et comment savoir qu’il est prêt."
+      },
+      "footing": {
+        "title": "Faire la fondation d’un muret",
+        "summary": "Une tranchée avec béton et acier pour qu’un mur bas ne bouge pas."
+      },
+      "wall": {
+        "title": "Monter un mur de briques",
+        "summary": "De l’implantation aux joints, avec un mur droit, de niveau et d’aplomb."
+      },
+      "render": {
+        "title": "Enduire un mur",
+        "summary": "Couvrir la brique d’un mortier lisse, avec des guides et une règle."
+      },
+      "slab": {
+        "title": "Faire une dalle de béton",
+        "summary": "Un sol ferme pour un abri, une terrasse ou une place de parking."
+      },
+      "tiles": {
+        "title": "Poser du carrelage",
+        "summary": "Implantation, colle au peigne cranté, niveaux et joints."
+      },
+      "repair": {
+        "title": "Réparer fissures et trous",
+        "summary": "Ouvrir, nettoyer, remplir et lisser pour que cela ne revienne pas."
+      },
+      "weldPrep": {
+        "title": "Préparer le poste et la pièce",
+        "summary": "Protection, feu, fumées et préparation du métal avant de souder."
+      },
+      "weldStick": {
+        "title": "Souder le fer et l’acier à l’électrode",
+        "summary": "Régler le poste, amorcer l’arc et faire un cordon régulier."
+      },
+      "weldMag": {
+        "title": "Souder au fil (MIG/MAG)",
+        "summary": "Gaz, fil et réglages pour tôle et tube fin sans les percer."
+      },
+      "weldInox": {
+        "title": "Souder l’acier inoxydable",
+        "summary": "Quel métal d’apport utiliser et comment éviter déformation et rouille."
+      },
+      "weldCast": {
+        "title": "Réparer la fonte",
+        "summary": "Fermer une fissure à l’électrode au nickel sans en ouvrir une autre à côté."
+      }
+    },
+    "safety": {
+      "title": "Avant de commencer",
+      "items": [
+        {
+          "title": "Autorisation de travaux",
+          "text": "En Espagne, presque tous les petits travaux se déclarent à la mairie : communication préalable, déclaration responsable ou permis. Demandez avant d’acheter."
+        },
+        {
+          "title": "Quand appeler un professionnel",
+          "text": "Murs porteurs, piliers, poutres, planchers, murs qui retiennent la terre et toute soudure qui porte des personnes. Cette page ne calcule pas les structures."
+        },
+        {
+          "title": "Ciment sur la peau",
+          "text": "Le ciment mouillé brûle. Portez gants en caoutchouc, lunettes et manches longues, et rincez aussitôt les éclaboussures. Avec de la poussière, masque FFP2 ou mieux."
+        },
+        {
+          "title": "Froid, chaleur et pluie",
+          "text": "Travaillez entre 5 et 30 °C. Ne bétonnez pas et n’enduisez pas s’il va geler ou pleuvoir. Par temps chaud, mouillez le support et couvrez l’ouvrage."
+        },
+        {
+          "title": "Feu pendant la soudure",
+          "text": "Éloignez de 10 m tout ce qui brûle, gardez un extincteur à portée de main et surveillez la zone au moins 30 minutes après le dernier cordon."
+        },
+        {
+          "title": "Ne soudez jamais ceci",
+          "text": "Bidons, réservoirs ou tuyaux ayant contenu du carburant ou des produits chimiques : ils peuvent exploser même s’ils semblent vides."
+        },
+        {
+          "title": "Câbles et tuyaux",
+          "text": "Avant de piquer ou de creuser, repérez électricité, eau et gaz. Coupez le courant là où vous travaillez."
+        }
+      ]
+    },
+    "sources": {
+      "title": "D’où viennent les chiffres",
+      "text": "Les proportions et les limites viennent de ces sources. Les densités, l’eau, les consommations intermédiaires et les heures sont des estimations ; le sac ou la fiche de votre produit passe toujours avant.",
+      "fl90": "NBE FL-90 : mortiers par parts en volume (ancienne norme espagnole, indicative)",
+      "utn": "UTN : notes de cours sur mortiers et bétons",
+      "ietcc": "Institut Eduardo Torroja (CSIC) : pose de la brique",
+      "sua": "CTE DB SUA 1 : mesures des escaliers",
+      "glue": "Holcim : fiche de mortier-colle",
+      "trowel": "Sika : peigne selon le format du carreau",
+      "render": "Weber : fiche de mortier d’enduit",
+      "dry": "Holcim : fiche de béton prêt à gâcher",
+      "safety": "Ibermutua : travailler avec le ciment",
+      "rod": "Lincoln Electric : intensité de l’électrode E6013",
+      "inox": "Lincoln Electric : électrode inox E308L",
+      "mag": "Miller Electric : réglages de soudure au fil",
+      "cast": "Inspenet : souder la fonte",
+      "arc": "INSST, NTP 494 : sécurité en soudure à l’arc",
+      "fire": "OSHA 1910.252 : feu et protection des yeux"
+    }
+  },
   "contact": {
     "title": "Contact",
     "subtitle": "Vous avez un projet en tête ou envie d'échanger ? Contactez-moi !",
@@ -6960,7 +7396,8 @@
         "other": "Autres pages",
         "ai": "Intelligence artificielle",
         "agriculture": "Agriculture",
-        "fuel": "Stations-service"
+        "fuel": "Stations-service",
+        "building": "Construction"
       }
     },
     "sponsors": {
@@ -7026,7 +7463,8 @@
         "genealogy": "Généalogie",
         "privacy": "Confidentialité",
         "agriculture": "Agriculture",
-        "fuel": "Stations-service"
+        "fuel": "Stations-service",
+        "building": "Construction"
       }
     }
   },

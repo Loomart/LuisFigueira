@@ -22,6 +22,7 @@
     "verify:beat-maker": "node scripts/music/verify.mjs",
     "verify:ai-projects": "node scripts/ai/verify.mjs",
     "verify:fuel": "node scripts/fuel/verify.mjs",
+    "verify:building": "node scripts/building/verify.mjs",
     "verify:agriculture": "node scripts/agriculture/verify.mjs",
     "voice:inventory": "node scripts/voice/inventory.mjs",
     "voice:check": "node scripts/voice/inventory.mjs --check",

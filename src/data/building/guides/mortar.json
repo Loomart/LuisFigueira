@@ -1,0 +1,58 @@
+{
+ "es": {
+  "tools": ["Pala y paleta", "2 cubos iguales, uno solo para el cemento", "Tablero, carretilla o artesa limpia", "Cubo con agua"],
+  "materials": ["Cemento (saco de 25 kg, sin grumos)", "Arena de río lavada, de 0 a 4 mm", "Agua del grifo"],
+  "safety": ["Guantes de goma, gafas y manga larga", "Mascarilla al vaciar el saco", "Si te salpica un ojo, lávalo con agua 15 minutos y ve al médico"],
+  "steps": [
+   { "title": "Mide con el mismo cubo", "text": "Echa 4 cubos rasos de arena y 1 de cemento. Esa es la mezcla 1:4. No midas a paladas: cada una lleva una cantidad distinta." },
+   { "title": "Mezcla en seco", "text": "Pasa el montón de un lado a otro con la pala, tres veces, hasta que tenga un solo color gris sin vetas.", "tip": "Si ves arena amarilla suelta, dale otra vuelta antes de echar agua." },
+   { "title": "Abre un cráter y echa agua", "text": "Haz un hueco en el centro y echa más o menos la mitad del agua. Las paredes deben aguantarla sin que se escape." },
+   { "title": "Mete los bordes hacia dentro", "text": "Empuja la mezcla seca de los bordes al agua, poco a poco. Cuando la absorba, voltea todo y añade el resto del agua a chorritos." },
+   { "title": "Comprueba el punto", "text": "Haz unos surcos con la paleta: deben quedarse marcados y brillar un poco. Si se cierran, sobra agua; si se desmorona, falta.", "tip": "Si te pasas de agua, añade cemento y arena en la misma proporción, nunca cemento solo." },
+   { "title": "Gástalo a tiempo", "text": "Prepara solo lo que uses en 1 o 2 horas, y menos si hace calor. Cuando empiece a endurecer, tíralo: añadir agua lo deja sin fuerza." }
+  ],
+  "mistakes": ["Echar toda el agua de golpe", "Usar arena de playa o con tierra", "Revivir con agua un mortero que ya endurece"]
+ },
+ "en": {
+  "tools": ["Shovel and trowel", "2 identical buckets, one only for cement", "Clean board, wheelbarrow or mixing tray", "Bucket of water"],
+  "materials": ["Cement (25 kg bag, no lumps)", "Washed river sand, 0 to 4 mm", "Tap water"],
+  "safety": ["Rubber gloves, goggles and long sleeves", "A mask when emptying the bag", "If it splashes in your eye, rinse for 15 minutes and see a doctor"],
+  "steps": [
+   { "title": "Measure with the same bucket", "text": "Tip out 4 level buckets of sand and 1 of cement. That is the 1:4 mix. Do not measure by the shovel: each shovelful is different." },
+   { "title": "Mix it dry", "text": "Turn the heap from one side to the other with the shovel, three times, until it is one even grey with no streaks.", "tip": "If you can still see loose yellow sand, turn it once more before adding water." },
+   { "title": "Open a crater and add water", "text": "Make a hollow in the middle and pour in about half the water. The sides should hold it in." },
+   { "title": "Fold in the edges", "text": "Push the dry mix from the edges into the water, bit by bit. Once it is absorbed, turn everything over and add the rest of the water in small splashes." },
+   { "title": "Check it is ready", "text": "Cut some ridges with the trowel: they should hold their shape and shine slightly. If they close up there is too much water; if it crumbles there is too little.", "tip": "If you add too much water, add cement and sand in the same proportion, never cement alone." },
+   { "title": "Use it in time", "text": "Mix only what you will use in 1 or 2 hours, less in hot weather. Once it starts to harden, throw it away: adding water leaves it weak." }
+  ],
+  "mistakes": ["Adding all the water at once", "Using beach sand or sand with soil in it", "Adding water to revive mortar that is already hardening"]
+ },
+ "pt": {
+  "tools": ["Pá e colher de pedreiro", "2 baldes iguais, um só para o cimento", "Tabuleiro, carrinho de mão ou masseira limpos", "Balde com água"],
+  "materials": ["Cimento (saco de 25 kg, sem grumos)", "Areia de rio lavada, de 0 a 4 mm", "Água da torneira"],
+  "safety": ["Luvas de borracha, óculos e manga comprida", "Máscara ao despejar o saco", "Se saltar para um olho, lave com água 15 minutos e vá ao médico"],
+  "steps": [
+   { "title": "Meça com o mesmo balde", "text": "Deite 4 baldes rasos de areia e 1 de cimento. É a mistura 1:4. Não meça às pazadas: cada uma leva uma quantidade diferente." },
+   { "title": "Misture a seco", "text": "Passe o monte de um lado para o outro com a pá, três vezes, até ficar de um só cinzento, sem veios.", "tip": "Se vir areia amarela solta, dê mais uma volta antes de deitar água." },
+   { "title": "Abra uma cratera e deite água", "text": "Faça uma cova no centro e deite cerca de metade da água. As paredes devem segurá-la sem a deixar fugir." },
+   { "title": "Puxe as bordas para dentro", "text": "Empurre a mistura seca das bordas para a água, aos poucos. Quando a absorver, vire tudo e junte o resto da água em pequenos jatos." },
+   { "title": "Veja se está no ponto", "text": "Faça uns sulcos com a colher: devem ficar marcados e brilhar um pouco. Se fecham, há água a mais; se se desfaz, falta.", "tip": "Se exagerar na água, junte cimento e areia na mesma proporção, nunca só cimento." },
+   { "title": "Gaste-a a tempo", "text": "Prepare só o que vai usar em 1 ou 2 horas, e menos com calor. Quando começar a endurecer, deite-a fora: juntar água tira-lhe a força." }
+  ],
+  "mistakes": ["Deitar a água toda de uma vez", "Usar areia da praia ou com terra", "Reanimar com água uma argamassa que já endurece"]
+ },
+ "fr": {
+  "tools": ["Pelle et truelle", "2 seaux identiques, dont un réservé au ciment", "Planche, brouette ou auge propre", "Seau d’eau"],
+  "materials": ["Ciment (sac de 25 kg, sans grumeaux)", "Sable de rivière lavé, de 0 à 4 mm", "Eau du robinet"],
+  "safety": ["Gants en caoutchouc, lunettes et manches longues", "Masque en vidant le sac", "En cas de projection dans l’œil, rincez 15 minutes et voyez un médecin"],
+  "steps": [
+   { "title": "Mesurez avec le même seau", "text": "Versez 4 seaux ras de sable et 1 de ciment. C’est le mélange 1:4. Ne mesurez pas à la pelle : chaque pelletée est différente." },
+   { "title": "Mélangez à sec", "text": "Déplacez le tas d’un côté à l’autre avec la pelle, trois fois, jusqu’à obtenir un gris uniforme, sans traînées.", "tip": "S’il reste du sable jaune, retournez encore une fois avant de mettre l’eau." },
+   { "title": "Ouvrez un cratère et versez l’eau", "text": "Faites un creux au centre et versez environ la moitié de l’eau. Les bords doivent la retenir." },
+   { "title": "Ramenez les bords vers le centre", "text": "Poussez peu à peu le mélange sec des bords dans l’eau. Une fois l’eau absorbée, retournez le tout et ajoutez le reste par petites quantités." },
+   { "title": "Vérifiez la consistance", "text": "Tracez des sillons à la truelle : ils doivent tenir et briller un peu. S’ils se referment, il y a trop d’eau ; si cela s’effrite, il en manque.", "tip": "Si vous avez mis trop d’eau, ajoutez ciment et sable dans la même proportion, jamais du ciment seul." },
+   { "title": "Utilisez-le à temps", "text": "Préparez seulement ce que vous utiliserez en 1 ou 2 heures, moins par temps chaud. Dès qu’il durcit, jetez-le : ajouter de l’eau lui enlève sa résistance." }
+  ],
+  "mistakes": ["Verser toute l’eau d’un coup", "Utiliser du sable de plage ou terreux", "Remettre de l’eau dans un mortier qui durcit déjà"]
+ }
+}
