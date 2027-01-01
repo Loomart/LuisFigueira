@@ -35,7 +35,7 @@ const Header = () => {
   const [moreOpen, setMoreOpen] = useState(false);
   const moreRef = useRef(null);
   const { pathname } = useLocation();
-  const moreActive = ['/games', '/cuentos', '/agricultura', '/construccion', '/gasolineras', '/formula1'].some((p) => pathname.startsWith(p)) || pathname.startsWith('/crypto') || pathname.startsWith('/genealogia');
+  const moreActive = ['/ia', '/musica', '/games', '/cuentos', '/agricultura', '/construccion', '/gasolineras', '/formula1'].some((p) => pathname.startsWith(p)) || pathname.startsWith('/crypto') || pathname.startsWith('/genealogia');
 
   useEffect(() => {
     if (!moreOpen) return undefined;
@@ -78,8 +78,6 @@ const Header = () => {
               <li><NavLink to="/portfolio" onClick={handleClose}>{t('portfolio')}</NavLink></li>
               <li><NavLink to="/cv" onClick={handleClose}>{t('cv.title')}</NavLink></li>
               <li><NavLink to="/certificaciones" onClick={handleClose}>{t('certifications.title')}</NavLink></li>
-              <li><NavLink to="/ia" onClick={handleClose} title={t('ai.title')}>{t('ai.nav')}</NavLink></li>
-              <li><NavLink to="/musica" onClick={handleClose}>{t('musicPage.nav')}</NavLink></li>
               <li><NavLink to="/contacto" onClick={handleClose}>{t('contact.title')}</NavLink></li>
               <li className={`nav-more ${moreOpen ? 'open' : ''}`} ref={moreRef}>
                 <button
@@ -92,6 +90,8 @@ const Header = () => {
                   {t('nav.more')}<span className="nav-more-caret" aria-hidden="true" />
                 </button>
                 <ul className="nav-more-list">
+                  <li><NavLink to="/ia" onClick={handleClose} title={t('ai.title')}>{t('ai.nav')}</NavLink></li>
+                  <li><NavLink to="/musica" onClick={handleClose}>{t('musicPage.nav')}</NavLink></li>
                   <li><NavLink to="/agricultura" onClick={handleClose}>{t('agriculture.title')}</NavLink></li>
                   <li><NavLink to="/construccion" onClick={handleClose}>{t('building.title')}</NavLink></li>
                   <li><NavLink to="/gasolineras" onClick={handleClose}>{t('fuel.title')}</NavLink></li>
