@@ -79,6 +79,7 @@ const Header = () => {
               <li><NavLink to="/cv" onClick={handleClose}>{t('cv.title')}</NavLink></li>
               <li><NavLink to="/certificaciones" onClick={handleClose}>{t('certifications.title')}</NavLink></li>
               <li><NavLink to="/ia" onClick={handleClose} title={t('ai.title')}>{t('ai.nav')}</NavLink></li>
+              <li><NavLink to="/musica" onClick={handleClose}>{t('musicPage.nav')}</NavLink></li>
               <li><NavLink to="/contacto" onClick={handleClose}>{t('contact.title')}</NavLink></li>
               <li className={`nav-more ${moreOpen ? 'open' : ''}`} ref={moreRef}>
                 <button

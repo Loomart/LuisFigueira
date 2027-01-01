@@ -7,7 +7,7 @@ import { logger } from './logger';
  * Sin fila o con error vale lo que diga DEFAULTS (si no está ahí, apagado). Sin Supabase, todo apagado.
  */
 // Páginas que nacen cerradas al público: siguen así hasta que el admin las abra en Construcción.
-const DEFAULTS = { build_ai: true };
+const DEFAULTS = { build_ai: true, build_music: true };
 
 let cache = null;
 

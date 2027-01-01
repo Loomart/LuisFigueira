@@ -637,6 +637,136 @@
       }
     }
   },
+  "musicPage": {
+    "nav": "Musique",
+    "title": "Musique",
+    "intro": "Un coin pour créer de la musique dans le navigateur, sans rien installer.",
+    "file": "rythme",
+    "volume": "Volume",
+    "beat": {
+      "title": "Créateur de rythmes",
+      "text": "Joue avec les 25 touches, ajoute tes propres sons et place-les sur une ligne de temps d'une minute maximum. À la fin, télécharge l'audio."
+    },
+    "transport": {
+      "label": "Lecture",
+      "play": "Lire",
+      "pause": "Pause",
+      "stop": "Arrêter",
+      "record": "Enregistrer",
+      "undo": "Annuler"
+    },
+    "pads": {
+      "title": "Pavé de sons",
+      "mode": "Quand tu appuies",
+      "shot": "Joue une fois",
+      "loop": "En boucle",
+      "sound": "Son de la touche",
+      "upload": "Ajouter des sons",
+      "add": "Mettre sur la ligne de temps",
+      "uploadHint": "MP3, WAV, OGG ou M4A jusqu'à 20 Mo (seule la première minute est utilisée). Plusieurs fichiers remplissent cette touche et les suivantes. Tu peux aussi les déposer sur une touche. Ils ne quittent pas ton appareil."
+    },
+    "groups": {
+      "own": "Mes sons",
+      "drums": "Batterie",
+      "perc": "Percussions",
+      "bass": "Basse",
+      "keys": "Clavier",
+      "fx": "Accords et effets"
+    },
+    "every": {
+      "label": "Se répète tous les",
+      "auto": "Automatique",
+      "b0_25": "¼ de temps",
+      "b0_5": "½ temps",
+      "b1": "1 temps",
+      "b2": "2 temps",
+      "b4": "4 temps (1 mesure)",
+      "b8": "8 temps (2 mesures)",
+      "own": "La durée du son"
+    },
+    "snap": {
+      "label": "Caler sur",
+      "b4": "Mesure",
+      "b1": "Temps",
+      "b0_5": "½ temps",
+      "b0_25": "¼ de temps",
+      "b0": "Libre"
+    },
+    "timeline": {
+      "title": "Ligne de temps",
+      "duration": "Durée",
+      "tempo": "Tempo",
+      "zoom": "Zoom",
+      "repeat": "Répéter le morceau",
+      "metronome": "Métronome",
+      "hint": "Touche une piste pour placer « {{name}} ». Fais glisser un son pour le déplacer et étire son bord droit pour qu'il se répète. Avec « Enregistrer », ce que tu joues sur le pavé s'écrit ici.",
+      "example": "Charger un rythme d'exemple",
+      "hidden_one": "{{count}} son se trouve après la fin. Allonge la durée pour le voir.",
+      "hidden_other": "{{count}} sons se trouvent après la fin. Allonge la durée pour les voir.",
+      "position": "Position en secondes",
+      "track": "Piste {{n}}",
+      "mute": "Couper la piste",
+      "solo": "Écouter seulement cette piste"
+    },
+    "clip": {
+      "label": "{{name}}, piste {{track}}, seconde {{time}}",
+      "none": "Choisis un son sur la ligne de temps pour le modifier.",
+      "loop": "Répéter",
+      "duplicate": "Dupliquer",
+      "delete": "Retirer"
+    },
+    "save": {
+      "title": "Sauvegarder et exporter",
+      "export": "Télécharger l'audio (WAV)",
+      "exporting": "Préparation de l'audio…",
+      "project": "Sauvegarder le projet",
+      "open": "Ouvrir un projet",
+      "clear": "Vider la ligne de temps",
+      "auto": "Sauvegardé dans ce navigateur. Pour l'emporter sur un autre appareil, utilise « Sauvegarder le projet ».",
+      "ready": "Le projet se sauvegarde tout seul dans ce navigateur. Pour l'emporter sur un autre appareil, utilise « Sauvegarder le projet ».",
+      "memory": "Ce projet est perdu quand tu fermes la page, car tu n'as pas accepté les cookies de préférences. Utilise « Sauvegarder le projet » pour continuer un autre jour.",
+      "failed": "Impossible de sauvegarder dans ce navigateur. Utilise « Sauvegarder le projet » pour ne pas le perdre.",
+      "older": "Tu as un projet sauvegardé d'un autre jour.",
+      "olderOpen": "Ouvrir le projet sauvegardé",
+      "olderDrop": "Garder celui-ci"
+    },
+    "notice": {
+      "close": "Fermer",
+      "badSound": "Lecture impossible : {{files}}. Essaie un MP3 ou un WAV de moins de 20 Mo.",
+      "badProject": "Ce fichier n'est pas un projet du créateur de rythmes.",
+      "exported": "Audio téléchargé.",
+      "exportError": "Le fichier n'a pas pu être créé. Réessaie.",
+      "full": "La ligne de temps est pleine. Retire un son pour en ajouter.",
+      "noRoom": "Une autre copie ne tient pas avant la fin. Allonge la durée."
+    },
+    "sounds": {
+      "kick": "Grosse caisse",
+      "snare": "Caisse claire",
+      "clap": "Clap",
+      "hatClosed": "Charley fermé",
+      "hatOpen": "Charley ouvert",
+      "tomLow": "Tom grave",
+      "tomHigh": "Tom aigu",
+      "rim": "Rim",
+      "cowbell": "Cloche",
+      "shaker": "Shaker",
+      "bassC": "Basse Do",
+      "bassEb": "Basse Mi♭",
+      "bassF": "Basse Fa",
+      "bassG": "Basse Sol",
+      "bassBb": "Basse Si♭",
+      "keyC": "Touche Do",
+      "keyEb": "Touche Mi♭",
+      "keyF": "Touche Fa",
+      "keyG": "Touche Sol",
+      "keyBb": "Touche Si♭",
+      "chordCm": "Accord Do m",
+      "chordAb": "Accord La♭",
+      "chordBb": "Accord Si♭",
+      "crash": "Cymbale",
+      "riser": "Montée"
+    }
+  },
   "contact": {
     "title": "Contact",
     "subtitle": "Vous avez un projet en tête ou envie d'échanger ? Contactez-moi !",
@@ -5939,6 +6069,7 @@
         "portfolio": "Portfolio",
         "cv": "CV",
         "certifications": "Certifications",
+        "music": "Musique",
         "contact": "Contact",
         "games": "Jeux",
         "stories": "Contes",
@@ -5995,6 +6126,7 @@
         "cv": "CV",
         "certs": "Certifications",
         "ai": "Intelligence artificielle",
+        "music": "Musique",
         "contact": "Contact",
         "games": "Jeux",
         "stories": "Contes",
@@ -6407,7 +6539,7 @@
   },
   "privacy": {
     "title": "Politique de confidentialité",
-    "updated": "Dernière mise à jour : 19 décembre 2026",
+    "updated": "Dernière mise à jour : 31 décembre 2026",
     "intro": "Cette page explique quelles données personnelles luis-figueira.net collecte, pourquoi, et ce que tu peux faire. Le site est un portfolio personnel avec des jeux gratuits pour les enfants. Il n'a ni publicité ni pistage, seulement un compteur de visites et une mesure du temps par section, sans cookies, et ne vend jamais de données.",
     "contactText": "Des questions, ou envie de voir, corriger ou supprimer tes données ? Écris via le",
     "contactLink": "formulaire de contact",
@@ -6451,7 +6583,8 @@
         "paragraphs": [
           "Si tu acceptes les cookies de préférences, le site enregistre des réglages sur ton appareil, comme le thème, la langue, la musique, la voix, la neige de Noël, le fait d'avoir vu l'astuce « ajouter à l'écran d'accueil », la progression dans les jeux, les contes lus, le mode de jeu (Petits ou Grands) et la limite de temps de jeu. Sans consentement, ils ne sont gardés que tant que la page est ouverte. Si tu te connectes, la session est aussi enregistrée sur l'appareil pour que tu restes connecté. Rien de tout cela ne sert à te suivre.",
           "Les photos que tu ajoutes au jeu de puzzles ne quittent jamais ton appareil : elles sont recadrées et découpées en pièces dans ton navigateur. Si tu acceptes les cookies de préférences ou joues avec un compte connecté, les puzzles en cours (avec leur photo) sont gardés dans le stockage de ton navigateur (jamais envoyés au compte) pour que tu puisses les reprendre un autre jour, et ils sont supprimés quand tu termines le puzzle ou le supprimes. Sans consentement, ils ne durent que tant que la page est ouverte.",
-          "Le jeu « Invente des histoires » peut enregistrer avec le micro l’histoire que raconte l’enfant, seulement si l’on appuie sur « Enregistrer » et que le navigateur le permet. L’enregistrement reste dans la mémoire de la page pour l’écouter : il n’est jamais envoyé ni gardé, et il est effacé quand on change d’histoire ou qu’on ferme le jeu."
+          "Le jeu « Invente des histoires » peut enregistrer avec le micro l’histoire que raconte l’enfant, seulement si l’on appuie sur « Enregistrer » et que le navigateur le permet. L’enregistrement reste dans la mémoire de la page pour l’écouter : il n’est jamais envoyé ni gardé, et il est effacé quand on change d’histoire ou qu’on ferme le jeu.",
+          "Le créateur de rythmes de la page Musique fonctionne entièrement dans ton navigateur : les sons que tu ajoutes ne sont jamais envoyés à un serveur. Si tu acceptes les cookies de préférences ou si tu es connecté, le projet et les sons qu'il utilise sont gardés dans le stockage de ton navigateur pour continuer un autre jour. Sans consentement, ils ne sont gardés que tant que la page est ouverte."
         ]
       },
       {
