@@ -1,0 +1,702 @@
+[
+ {
+  "skill": "appointment-reminders",
+  "icon": "⏰",
+  "cron": "0 17 * * *",
+  "files": [
+   "data/appointments.csv",
+   "data/hours.md"
+  ],
+  "es": {
+   "title": "Recordatorios de citas",
+   "text": "Prepara el mensaje de cada cita de mañana y te avisa de los huecos libres.",
+   "use": "Úsala por la tarde o cuando se pida avisar a los clientes.",
+   "steps": [
+    "Lee data/appointments.csv y quédate solo con las citas de mañana.",
+    "Escribe un mensaje corto por cita: día, hora, servicio y cómo cambiarla.",
+    "Si hay una nota, añade lo que la persona deba saber antes de venir.",
+    "Lista los huecos de más de una hora dentro del horario de data/hours.md.",
+    "No envíes nada: deja los mensajes listos para copiar."
+   ],
+   "result": "10:00, Cliente 1: «Hola, te esperamos mañana viernes a las 10:00 para el corte. Si no puedes venir, avísanos hoy.»\n\nHuecos: de 13:00 a 14:00 y de 17:00 a 19:00",
+   "data": {
+    "appointments.csv": "date,time,client,service,note\n2027-01-08,10:00,Cliente 1,corte,\n2027-01-08,11:30,Cliente 2,color,venir con el pelo seco\n2027-01-08,16:00,Cliente 3,manicura,",
+    "hours.md": "- Martes a viernes: 10:00-14:00 y 16:00-19:00\n- Corte: 45 min. Color: 90 min. Manicura: 60 min\n- Cambios: hasta el día anterior"
+   }
+  },
+  "en": {
+   "title": "Appointment reminders",
+   "text": "Prepares the message for each of tomorrow's appointments and points out free slots.",
+   "use": "Use it in the afternoon or when asked to remind clients.",
+   "steps": [
+    "Read data/appointments.csv and keep only tomorrow's appointments.",
+    "Write one short message per appointment: day, time, service and how to change it.",
+    "If there is a note, add what the person needs to know before coming.",
+    "List the gaps of an hour or more within the hours in data/hours.md.",
+    "Do not send anything: leave the messages ready to copy."
+   ],
+   "result": "10:00, Client 1: “Hello, see you tomorrow, Friday, at 10:00 for your haircut. If you cannot make it, let us know today.”\n\nFree: 13:00 to 14:00 and 17:00 to 19:00",
+   "data": {
+    "appointments.csv": "date,time,client,service,note\n2027-01-08,10:00,Client 1,haircut,\n2027-01-08,11:30,Client 2,colour,come with dry hair\n2027-01-08,16:00,Client 3,manicure,",
+    "hours.md": "- Tuesday to Friday: 10:00-14:00 and 16:00-19:00\n- Haircut: 45 min. Colour: 90 min. Manicure: 60 min\n- Changes: up to the day before"
+   }
+  },
+  "pt": {
+   "title": "Lembretes de marcações",
+   "text": "Prepara a mensagem de cada marcação de amanhã e avisa dos horários livres.",
+   "use": "Usar à tarde ou quando se pedir para avisar os clientes.",
+   "steps": [
+    "Lê data/appointments.csv e fica só com as marcações de amanhã.",
+    "Escreve uma mensagem curta por marcação: dia, hora, serviço e como a alterar.",
+    "Se houver uma nota, acrescenta o que a pessoa deve saber antes de vir.",
+    "Lista os intervalos de uma hora ou mais dentro do horário de data/hours.md.",
+    "Não envies nada: deixa as mensagens prontas a copiar."
+   ],
+   "result": "10:00, Cliente 1: «Olá, esperamos por si amanhã, sexta-feira, às 10:00 para o corte. Se não puder vir, avise-nos hoje.»\n\nLivre: das 13:00 às 14:00 e das 17:00 às 19:00",
+   "data": {
+    "appointments.csv": "date,time,client,service,note\n2027-01-08,10:00,Cliente 1,corte,\n2027-01-08,11:30,Cliente 2,coloração,vir com o cabelo seco\n2027-01-08,16:00,Cliente 3,manicura,",
+    "hours.md": "- Terça a sexta: 10:00-14:00 e 16:00-19:00\n- Corte: 45 min. Coloração: 90 min. Manicura: 60 min\n- Alterações: até ao dia anterior"
+   }
+  },
+  "fr": {
+   "title": "Rappels de rendez-vous",
+   "text": "Prépare le message de chaque rendez-vous de demain et signale les créneaux libres.",
+   "use": "À utiliser l’après-midi ou quand on demande de prévenir les clients.",
+   "steps": [
+    "Lis data/appointments.csv et garde seulement les rendez-vous de demain.",
+    "Rédige un court message par rendez-vous : jour, heure, prestation et comment le modifier.",
+    "S’il y a une note, ajoute ce que la personne doit savoir avant de venir.",
+    "Liste les créneaux d’une heure ou plus dans les horaires de data/hours.md.",
+    "N’envoie rien : laisse les messages prêts à copier."
+   ],
+   "result": "10:00, Client 1 : « Bonjour, nous vous attendons demain, vendredi, à 10 h pour votre coupe. En cas d’empêchement, prévenez-nous aujourd’hui. »\n\nLibre : de 13 h à 14 h et de 17 h à 19 h",
+   "data": {
+    "appointments.csv": "date,time,client,service,note\n2027-01-08,10:00,Client 1,coupe,\n2027-01-08,11:30,Client 2,couleur,venir les cheveux secs\n2027-01-08,16:00,Client 3,manucure,",
+    "hours.md": "- Mardi à vendredi : 10:00-14:00 et 16:00-19:00\n- Coupe : 45 min. Couleur : 90 min. Manucure : 60 min\n- Modifications : jusqu’à la veille"
+   }
+  }
+ },
+ {
+  "skill": "week-posts",
+  "icon": "📱",
+  "cron": "0 18 * * 0",
+  "files": [
+   "data/business.md"
+  ],
+  "es": {
+   "title": "Publicaciones de la semana",
+   "text": "Propone tres publicaciones para redes con tus servicios y ofertas, sin prometer milagros.",
+   "use": "Úsala cuando se pida contenido para redes.",
+   "steps": [
+    "Lee data/business.md: servicios, novedades y tono.",
+    "Propón tres publicaciones: un consejo, un servicio y algo del día a día.",
+    "De cada una, escribe el texto (menos de 60 palabras), la foto que haría falta y el mejor día.",
+    "No prometas resultados de salud o belleza ni inventes precios u opiniones.",
+    "No publiques nada: deja el texto listo para revisar."
+   ],
+   "result": "Martes, consejo: cómo cuidar el color en invierno\nFoto: detalle de un mechón con luz natural\n\nJueves, servicio: manicura de 60 minutos\nSábado, día a día: preparando el local",
+   "data": {
+    "business.md": "- Servicios: corte, color, manicura\n- Novedad: abrimos los sábados por la mañana\n- Tono: cercano, sin exageraciones"
+   }
+  },
+  "en": {
+   "title": "This week's posts",
+   "text": "Suggests three social media posts about your services and offers, without promising miracles.",
+   "use": "Use it when asked for social media content.",
+   "steps": [
+    "Read data/business.md: services, news and tone.",
+    "Suggest three posts: a tip, a service and something from everyday work.",
+    "For each one, write the text (under 60 words), the photo needed and the best day.",
+    "Do not promise health or beauty results or make up prices or opinions.",
+    "Do not publish anything: leave the text ready to review."
+   ],
+   "result": "Tuesday, tip: looking after hair colour in winter\nPhoto: close-up of a lock in natural light\n\nThursday, service: 60-minute manicure\nSaturday, everyday: getting the salon ready",
+   "data": {
+    "business.md": "- Services: haircut, colour, manicure\n- News: we now open on Saturday mornings\n- Tone: friendly, no exaggeration"
+   }
+  },
+  "pt": {
+   "title": "Publicações da semana",
+   "text": "Propõe três publicações para redes com os seus serviços e ofertas, sem prometer milagres.",
+   "use": "Usar quando se pedir conteúdo para redes.",
+   "steps": [
+    "Lê data/business.md: serviços, novidades e tom.",
+    "Propõe três publicações: um conselho, um serviço e algo do dia a dia.",
+    "De cada uma, escreve o texto (menos de 60 palavras), a foto necessária e o melhor dia.",
+    "Não prometas resultados de saúde ou beleza nem inventes preços ou opiniões.",
+    "Não publiques nada: deixa o texto pronto para rever."
+   ],
+   "result": "Terça, conselho: como cuidar da cor no inverno\nFoto: detalhe de uma madeixa com luz natural\n\nQuinta, serviço: manicura de 60 minutos\nSábado, dia a dia: a preparar o salão",
+   "data": {
+    "business.md": "- Serviços: corte, coloração, manicura\n- Novidade: abrimos aos sábados de manhã\n- Tom: próximo, sem exageros"
+   }
+  },
+  "fr": {
+   "title": "Publications de la semaine",
+   "text": "Propose trois publications pour les réseaux sur vos prestations et offres, sans promettre de miracles.",
+   "use": "À utiliser quand on demande du contenu pour les réseaux.",
+   "steps": [
+    "Lis data/business.md : prestations, nouveautés et ton.",
+    "Propose trois publications : un conseil, une prestation et un moment du quotidien.",
+    "Pour chacune, rédige le texte (moins de 60 mots), la photo nécessaire et le meilleur jour.",
+    "Ne promets pas de résultats de santé ou de beauté et n’invente ni prix ni avis.",
+    "Ne publie rien : laisse le texte prêt à relire."
+   ],
+   "result": "Mardi, conseil : entretenir sa couleur en hiver\nPhoto : détail d’une mèche en lumière naturelle\n\nJeudi, prestation : manucure de 60 minutes\nSamedi, quotidien : préparation du salon",
+   "data": {
+    "business.md": "- Prestations : coupe, couleur, manucure\n- Nouveauté : ouverture le samedi matin\n- Ton : proche, sans exagération"
+   }
+  }
+ },
+ {
+  "skill": "salon-stock",
+  "icon": "🧴",
+  "cron": "0 18 * * 5",
+  "front": [
+   "allowed-tools: Bash(python3 \"${CLAUDE_SKILL_DIR}/scripts/stock.py\" *)"
+  ],
+  "files": [
+   "scripts/stock.py",
+   "data/products.csv"
+  ],
+  "es": {
+   "title": "Productos del salón",
+   "text": "Avisa de tintes, champús y ceras que se acaban y prepara el pedido del mes.",
+   "use": "Úsala cuando se pregunte qué productos hay que pedir.",
+   "steps": [
+    "Ejecuta: python3 \"${CLAUDE_SKILL_DIR}/scripts/stock.py\" data/products.csv 30",
+    "Usa las cifras y fechas del script tal cual. No calcules nada por tu cuenta.",
+    "Separa lo de uso en cabina de lo de venta.",
+    "Señala lo que no se ha vendido en 30 días y propón un pack.",
+    "No envíes ni publiques nada: deja el texto listo para revisar."
+   ],
+   "result": "Champú: quedan 7 días, pedir 26\nSin ventas: laca, 6 unidades. Pack: laca y peine.",
+   "data": {
+    "products.csv": "product,units,sold_30_days,delivery_days\nChampú,7,28,5\nTinte castaño,30,20,7\nLaca,6,0,5"
+   }
+  },
+  "en": {
+   "title": "Salon products",
+   "text": "Warns about dyes, shampoos and waxes running out and prepares the month's order.",
+   "use": "Use it when asked which products to order.",
+   "steps": [
+    "Run: python3 \"${CLAUDE_SKILL_DIR}/scripts/stock.py\" data/products.csv 30",
+    "Use the script's figures and dates as they are. Do not work anything out yourself.",
+    "Separate products for use in the salon from those for sale.",
+    "Point out anything not sold in 30 days and suggest a bundle.",
+    "Do not send or publish anything: leave the text ready to review."
+   ],
+   "result": "Shampoo: 7 days left, order 26\nNo sales: hairspray, 6 units. Bundle: hairspray and comb.",
+   "data": {
+    "products.csv": "product,units,sold_30_days,delivery_days\nShampoo,7,28,5\nBrown dye,30,20,7\nHairspray,6,0,5"
+   }
+  },
+  "pt": {
+   "title": "Produtos do salão",
+   "text": "Avisa de tintas, champôs e ceras que estão a acabar e prepara a encomenda do mês.",
+   "use": "Usar quando se perguntar que produtos é preciso encomendar.",
+   "steps": [
+    "Executa: python3 \"${CLAUDE_SKILL_DIR}/scripts/stock.py\" data/products.csv 30",
+    "Usa os números e as datas do script tal como estão. Não calcules nada por ti.",
+    "Separa o que é de uso no salão do que é para venda.",
+    "Assinala o que não se vendeu em 30 dias e propõe um conjunto.",
+    "Não envies nem publiques nada: deixa o texto pronto para rever."
+   ],
+   "result": "Champô: restam 7 dias, encomendar 26\nSem vendas: laca, 6 unidades. Conjunto: laca e pente.",
+   "data": {
+    "products.csv": "product,units,sold_30_days,delivery_days\nChampô,7,28,5\nTinta castanha,30,20,7\nLaca,6,0,5"
+   }
+  },
+  "fr": {
+   "title": "Produits du salon",
+   "text": "Prévient quand colorations, shampoings et cires vont manquer et prépare la commande du mois.",
+   "use": "À utiliser quand on demande quels produits commander.",
+   "steps": [
+    "Exécute : python3 \"${CLAUDE_SKILL_DIR}/scripts/stock.py\" data/products.csv 30",
+    "Utilise les chiffres et les dates du script tels quels. Ne calcule rien toi-même.",
+    "Sépare les produits utilisés en cabine de ceux à vendre.",
+    "Signale ce qui ne s’est pas vendu en 30 jours et propose un lot.",
+    "N’envoie et ne publie rien : laisse le texte prêt à relire."
+   ],
+   "result": "Shampoing : 7 jours restants, commander 26\nSans vente : laque, 6 unités. Lot : laque et peigne.",
+   "data": {
+    "products.csv": "product,units,sold_30_days,delivery_days\nShampoing,7,28,5\nColoration châtain,30,20,7\nLaque,6,0,5"
+   }
+  }
+ },
+ {
+  "skill": "service-income",
+  "icon": "💶",
+  "cron": "0 9 1 * *",
+  "front": [
+   "allowed-tools: Bash(python3 \"${CLAUDE_SKILL_DIR}/scripts/total.py\" *)"
+  ],
+  "files": [
+   "scripts/total.py",
+   "data/services.csv"
+  ],
+  "es": {
+   "title": "Ingresos por servicio",
+   "text": "Suma lo que ha dejado cada servicio en el mes y lo compara con el tiempo que ocupa.",
+   "use": "Úsala cuando se pregunte qué servicio funciona mejor.",
+   "steps": [
+    "Ejecuta: python3 \"${CLAUDE_SKILL_DIR}/scripts/total.py\" data/services.csv service price",
+    "Usa las cifras y fechas del script tal cual. No calcules nada por tu cuenta.",
+    "Con los minutos de data/services.csv, di qué servicio deja más por hora.",
+    "Propón un cambio en la agenda, no en los precios."
+   ],
+   "result": "Color 130,00 · Corte 60,00 · Manicura 25,00\nTotal: 215,00 €\n\nPor hora, el corte y el color van casi igual.",
+   "data": {
+    "services.csv": "date,service,price,minutes\n2026-12-28,Corte,20.00,30\n2026-12-28,Color,65.00,90\n2026-12-29,Corte,20.00,30\n2026-12-30,Corte,20.00,30\n2026-12-30,Color,65.00,90\n2026-12-31,Manicura,25.00,60"
+   }
+  },
+  "en": {
+   "title": "Income per service",
+   "text": "Adds up what each service earned this month and compares it with the time it takes.",
+   "use": "Use it when asked which service does best.",
+   "steps": [
+    "Run: python3 \"${CLAUDE_SKILL_DIR}/scripts/total.py\" data/services.csv service price",
+    "Use the script's figures and dates as they are. Do not work anything out yourself.",
+    "Using the minutes in data/services.csv, say which service earns most per hour.",
+    "Suggest a change to the diary, not to prices."
+   ],
+   "result": "Colour 130.00 · Haircut 60.00 · Manicure 25.00\nTotal: €215.00\n\nPer hour, haircuts and colour are almost equal.",
+   "data": {
+    "services.csv": "date,service,price,minutes\n2026-12-28,Haircut,20.00,30\n2026-12-28,Colour,65.00,90\n2026-12-29,Haircut,20.00,30\n2026-12-30,Haircut,20.00,30\n2026-12-30,Colour,65.00,90\n2026-12-31,Manicure,25.00,60"
+   }
+  },
+  "pt": {
+   "title": "Receita por serviço",
+   "text": "Soma o que rendeu cada serviço no mês e compara com o tempo que ocupa.",
+   "use": "Usar quando se perguntar que serviço corre melhor.",
+   "steps": [
+    "Executa: python3 \"${CLAUDE_SKILL_DIR}/scripts/total.py\" data/services.csv service price",
+    "Usa os números e as datas do script tal como estão. Não calcules nada por ti.",
+    "Com os minutos de data/services.csv, diz que serviço rende mais por hora.",
+    "Propõe uma mudança na agenda, não nos preços."
+   ],
+   "result": "Coloração 130,00 · Corte 60,00 · Manicura 25,00\nTotal: 215,00 €\n\nPor hora, o corte e a coloração estão quase iguais.",
+   "data": {
+    "services.csv": "date,service,price,minutes\n2026-12-28,Corte,20.00,30\n2026-12-28,Coloração,65.00,90\n2026-12-29,Corte,20.00,30\n2026-12-30,Corte,20.00,30\n2026-12-30,Coloração,65.00,90\n2026-12-31,Manicura,25.00,60"
+   }
+  },
+  "fr": {
+   "title": "Recettes par prestation",
+   "text": "Additionne ce que rapporte chaque prestation et le compare au temps passé.",
+   "use": "À utiliser quand on demande quelle prestation marche le mieux.",
+   "steps": [
+    "Exécute : python3 \"${CLAUDE_SKILL_DIR}/scripts/total.py\" data/services.csv service price",
+    "Utilise les chiffres et les dates du script tels quels. Ne calcule rien toi-même.",
+    "Avec les minutes de data/services.csv, dis laquelle rapporte le plus à l’heure.",
+    "Propose un changement d’agenda, pas de prix."
+   ],
+   "result": "Couleur 130,00 · Coupe 60,00 · Manucure 25,00\nTotal : 215,00 €\n\nÀ l’heure, coupe et couleur sont presque à égalité.",
+   "data": {
+    "services.csv": "date,service,price,minutes\n2026-12-28,Coupe,20.00,30\n2026-12-28,Couleur,65.00,90\n2026-12-29,Coupe,20.00,30\n2026-12-30,Coupe,20.00,30\n2026-12-30,Couleur,65.00,90\n2026-12-31,Manucure,25.00,60"
+   }
+  }
+ },
+ {
+  "skill": "aftercare-card",
+  "icon": "💅",
+  "files": [],
+  "es": {
+   "title": "Consejos para después",
+   "text": "Escribe la tarjeta de cuidados en casa de cada servicio, sin promesas médicas.",
+   "use": "Úsala cuando se pida una tarjeta de cuidados.",
+   "steps": [
+    "Servicio: $ARGUMENTS. Lee las notas de care/ si existen.",
+    "Escribe cinco consejos cortos: primeras 24 horas, primera semana y cuándo volver.",
+    "Usa solo lo que diga el fabricante o tus notas.",
+    "Añade: «Si notas picor, hinchazón o dolor, acude a un médico»."
+   ],
+   "result": "Primeras 24 h: no laves el pelo\nPrimera semana: agua templada y champú suave\nVuelve en 6 semanas\n\nSi notas picor, hinchazón o dolor, acude a un médico.",
+   "args": "tinte de pelo"
+  },
+  "en": {
+   "title": "Aftercare tips",
+   "text": "Writes the home-care card for each service, without medical promises.",
+   "use": "Use it when asked for an aftercare card.",
+   "steps": [
+    "Service: $ARGUMENTS. Read the notes in care/ if they exist.",
+    "Write five short tips: first 24 hours, first week and when to come back.",
+    "Use only what the manufacturer or your notes say.",
+    "Add: “If you notice itching, swelling or pain, see a doctor”."
+   ],
+   "result": "First 24 h: do not wash your hair\nFirst week: lukewarm water and mild shampoo\nCome back in 6 weeks\n\nIf you notice itching, swelling or pain, see a doctor.",
+   "args": "hair colour"
+  },
+  "pt": {
+   "title": "Conselhos para depois",
+   "text": "Escreve o cartão de cuidados em casa de cada serviço, sem promessas médicas.",
+   "use": "Usar quando se pedir um cartão de cuidados.",
+   "steps": [
+    "Serviço: $ARGUMENTS. Lê as notas de care/ se existirem.",
+    "Escreve cinco conselhos curtos: primeiras 24 horas, primeira semana e quando voltar.",
+    "Usa só o que disser o fabricante ou as tuas notas.",
+    "Acrescenta: «Se sentir comichão, inchaço ou dor, consulte um médico»."
+   ],
+   "result": "Primeiras 24 h: não lave o cabelo\nPrimeira semana: água morna e champô suave\nVolte em 6 semanas\n\nSe sentir comichão, inchaço ou dor, consulte um médico.",
+   "args": "coloração de cabelo"
+  },
+  "fr": {
+   "title": "Conseils d’entretien",
+   "text": "Rédige la carte de soins à la maison pour chaque prestation, sans promesse médicale.",
+   "use": "À utiliser quand on demande une carte de conseils.",
+   "steps": [
+    "Prestation : $ARGUMENTS. Lis les notes de care/ si elles existent.",
+    "Écris cinq conseils courts : premières 24 heures, première semaine et prochain rendez-vous.",
+    "Utilise seulement ce que disent le fabricant ou tes notes.",
+    "Ajoute : « En cas de démangeaisons, gonflement ou douleur, consultez un médecin »."
+   ],
+   "result": "Premières 24 h : ne lavez pas vos cheveux\nPremière semaine : eau tiède et shampoing doux\nRevenez dans 6 semaines\n\nEn cas de démangeaisons, gonflement ou douleur, consultez un médecin.",
+   "args": "coloration des cheveux"
+  }
+ },
+ {
+  "skill": "day-prep",
+  "icon": "🌅",
+  "cron": "0 8 * * 2-6",
+  "files": [
+   "data/appointments.csv"
+  ],
+  "es": {
+   "title": "Preparar la jornada",
+   "text": "Lee la agenda de hoy y dice qué preparar: material, tiempos justos y huecos.",
+   "use": "Úsala cuando se pregunte por la agenda de hoy.",
+   "steps": [
+    "Lee data/appointments.csv y quédate con las citas de hoy.",
+    "Lista el material por hora y lo que conviene dejar mezclado o esterilizado.",
+    "Señala dos citas muy pegadas y los huecos de más de 45 minutos.",
+    "No uses nombres: solo hora y servicio."
+   ],
+   "result": "10:00 corte · 11:00 color (preparar tinte a las 10:45)\nJusto: 12:30 y 12:45\nHueco: 13:30 a 15:00",
+   "data": {
+    "appointments.csv": "date,time,service,minutes\n2027-01-08,10:00,corte,45\n2027-01-08,11:00,color,90\n2027-01-08,12:30,corte,45\n2027-01-08,12:45,manicura,45\n2027-01-08,15:00,corte,45"
+   }
+  },
+  "en": {
+   "title": "Prepare the day",
+   "text": "Reads today's diary and says what to prepare: supplies, tight times and gaps.",
+   "use": "Use it when asked about today's diary.",
+   "steps": [
+    "Read data/appointments.csv and keep today's.",
+    "List the supplies by time and what should be mixed or sterilised beforehand.",
+    "Point out appointments too close together and gaps over 45 minutes.",
+    "Do not use names: only time and service."
+   ],
+   "result": "10:00 haircut · 11:00 colour (mix the dye at 10:45)\nTight: 12:30 and 12:45\nGap: 13:30 to 15:00",
+   "data": {
+    "appointments.csv": "date,time,service,minutes\n2027-01-08,10:00,haircut,45\n2027-01-08,11:00,colour,90\n2027-01-08,12:30,haircut,45\n2027-01-08,12:45,manicure,45\n2027-01-08,15:00,haircut,45"
+   }
+  },
+  "pt": {
+   "title": "Preparar o dia",
+   "text": "Lê a agenda de hoje e diz o que preparar: material, tempos apertados e intervalos.",
+   "use": "Usar quando se perguntar pela agenda de hoje.",
+   "steps": [
+    "Lê data/appointments.csv e fica com as marcações de hoje.",
+    "Lista o material por hora e o que convém deixar misturado ou esterilizado.",
+    "Assinala marcações muito juntas e intervalos de mais de 45 minutos.",
+    "Não uses nomes: só hora e serviço."
+   ],
+   "result": "10:00 corte · 11:00 coloração (preparar a tinta às 10:45)\nApertado: 12:30 e 12:45\nIntervalo: 13:30 às 15:00",
+   "data": {
+    "appointments.csv": "date,time,service,minutes\n2027-01-08,10:00,corte,45\n2027-01-08,11:00,coloração,90\n2027-01-08,12:30,corte,45\n2027-01-08,12:45,manicura,45\n2027-01-08,15:00,corte,45"
+   }
+  },
+  "fr": {
+   "title": "Préparer la journée",
+   "text": "Lit l’agenda du jour et dit quoi préparer : matériel, horaires serrés et creux.",
+   "use": "À utiliser quand on demande l’agenda du jour.",
+   "steps": [
+    "Lis data/appointments.csv et garde les rendez-vous du jour.",
+    "Liste le matériel par heure et ce qu’il faut mélanger ou stériliser avant.",
+    "Signale les rendez-vous trop proches et les creux de plus de 45 minutes.",
+    "N’utilise pas de noms : seulement l’heure et la prestation."
+   ],
+   "result": "10 h coupe · 11 h couleur (préparer la teinte à 10 h 45)\nSerré : 12 h 30 et 12 h 45\nCreux : 13 h 30 à 15 h",
+   "data": {
+    "appointments.csv": "date,time,service,minutes\n2027-01-08,10:00,coupe,45\n2027-01-08,11:00,couleur,90\n2027-01-08,12:30,coupe,45\n2027-01-08,12:45,manucure,45\n2027-01-08,15:00,coupe,45"
+   }
+  }
+ },
+ {
+  "skill": "cancellation-reply",
+  "icon": "🔁",
+  "files": [
+   "data/policy.md"
+  ],
+  "es": {
+   "title": "Cambios y cancelaciones",
+   "text": "Responde a quien cancela con tus normas y le ofrece otra hora.",
+   "use": "Úsala cuando alguien cancele o pida cambiar una cita.",
+   "steps": [
+    "Lee el mensaje de inbox/, las normas de data/policy.md y la agenda de data/appointments.csv si existe.",
+    "Responde en tres frases: entendido, qué dice la norma y dos horas alternativas.",
+    "Si cancela por enfermedad o una urgencia, no menciones la señal: pásalo a una persona.",
+    "No uses nombres, teléfonos ni direcciones: escribe «Cliente 1» o deja el hueco en blanco.",
+    "No envíes ni publiques nada: deja el texto listo para revisar."
+   ],
+   "result": "«Sin problema, queda anulada. Como avisas con más de 24 horas, no pierdes la señal. ¿Te va bien el martes a las 11:00 o el jueves a las 17:00?»",
+   "data": {
+    "policy.md": "- Cambios gratis hasta 24 horas antes\n- Después se pierde la señal de 10 €\n- Retraso de más de 15 minutos: se acorta el servicio"
+   }
+  },
+  "en": {
+   "title": "Changes and cancellations",
+   "text": "Replies to people who cancel using your rules and offers them another time.",
+   "use": "Use it when someone cancels or asks to change an appointment.",
+   "steps": [
+    "Read the message in inbox/, the rules in data/policy.md and the diary in data/appointments.csv if it exists.",
+    "Reply in three sentences: understood, what the rule says and two other times.",
+    "If they cancel because of illness or an emergency, do not mention the deposit: pass it to a person.",
+    "Do not use names, phone numbers or addresses: write “Client 1” or leave a blank.",
+    "Do not send or publish anything: leave the text ready to review."
+   ],
+   "result": "“No problem, it is cancelled. As you told us more than 24 hours ahead, you keep your deposit. Would Tuesday at 11:00 or Thursday at 17:00 suit you?”",
+   "data": {
+    "policy.md": "- Free changes up to 24 hours before\n- After that, the €10 deposit is lost\n- Over 15 minutes late: shorter service"
+   }
+  },
+  "pt": {
+   "title": "Alterações e cancelamentos",
+   "text": "Responde a quem cancela com as suas regras e oferece outra hora.",
+   "use": "Usar quando alguém cancelar ou pedir para mudar uma marcação.",
+   "steps": [
+    "Lê a mensagem de inbox/, as regras de data/policy.md e a agenda de data/appointments.csv se existir.",
+    "Responde em três frases: entendido, o que diz a regra e duas horas alternativas.",
+    "Se cancelar por doença ou urgência, não menciones o sinal: passa a uma pessoa.",
+    "Não uses nomes, telefones nem moradas: escreve «Cliente 1» ou deixa o espaço em branco.",
+    "Não envies nem publiques nada: deixa o texto pronto para rever."
+   ],
+   "result": "«Sem problema, fica anulada. Como avisou com mais de 24 horas, não perde o sinal. Dá-lhe jeito terça às 11:00 ou quinta às 17:00?»",
+   "data": {
+    "policy.md": "- Alterações grátis até 24 horas antes\n- Depois perde-se o sinal de 10 €\n- Atraso de mais de 15 minutos: serviço mais curto"
+   }
+  },
+  "fr": {
+   "title": "Changements et annulations",
+   "text": "Répond à ceux qui annulent selon vos règles et propose un autre horaire.",
+   "use": "À utiliser quand quelqu’un annule ou veut changer un rendez-vous.",
+   "steps": [
+    "Lis le message dans inbox/, les règles de data/policy.md et l’agenda data/appointments.csv s’il existe.",
+    "Réponds en trois phrases : c’est noté, ce que dit la règle et deux autres horaires.",
+    "En cas de maladie ou d’urgence, ne parle pas de l’acompte : transmets à une personne.",
+    "N’utilise ni noms, ni téléphones, ni adresses : écris « Client 1 » ou laisse un blanc.",
+    "N’envoie et ne publie rien : laisse le texte prêt à relire."
+   ],
+   "result": "« Pas de souci, c’est annulé. Vous prévenez plus de 24 heures avant, l’acompte est conservé. Mardi à 11 h ou jeudi à 17 h vous conviendrait ? »",
+   "data": {
+    "policy.md": "- Changement gratuit jusqu’à 24 heures avant\n- Ensuite, l’acompte de 10 € est perdu\n- Plus de 15 minutes de retard : prestation raccourcie"
+   }
+  }
+ },
+ {
+  "skill": "price-list",
+  "icon": "📋",
+  "files": [
+   "data/prices.csv"
+  ],
+  "es": {
+   "title": "Lista de precios",
+   "text": "Crea una tarifa clara para imprimir o poner en la web a partir de una tabla.",
+   "use": "Úsala cuando se pida actualizar la lista de precios.",
+   "steps": [
+    "Lee data/prices.csv.",
+    "Agrupa por tipo de servicio y ordena de más corto a más largo.",
+    "Crea price-list.html, legible en móvil y en una hoja A4, con precio y duración.",
+    "No cambies ningún precio. Señala servicios sin precio o sin duración."
+   ],
+   "result": "price-list.html creado: 2 grupos, 3 servicios\n\nSin duración: uñas de gel",
+   "data": {
+    "prices.csv": "group,service,price,minutes\nPelo,Corte,20.00,30\nPelo,Color,65.00,90\nManos,Uñas de gel,35.00,"
+   }
+  },
+  "en": {
+   "title": "Price list",
+   "text": "Creates a clear price list to print or put on the website from a table.",
+   "use": "Use it when asked to update the price list.",
+   "steps": [
+    "Read data/prices.csv.",
+    "Group by type of service and sort from shortest to longest.",
+    "Create price-list.html, readable on a phone and on one A4 sheet, with price and length.",
+    "Do not change any price. Point out services without a price or length."
+   ],
+   "result": "price-list.html created: 2 groups, 3 services\n\nNo length: gel nails",
+   "data": {
+    "prices.csv": "group,service,price,minutes\nHair,Haircut,20.00,30\nHair,Colour,65.00,90\nHands,Gel nails,35.00,"
+   }
+  },
+  "pt": {
+   "title": "Tabela de preços",
+   "text": "Cria uma tabela clara para imprimir ou pôr no site a partir de um ficheiro.",
+   "use": "Usar quando se pedir para atualizar a tabela de preços.",
+   "steps": [
+    "Lê data/prices.csv.",
+    "Agrupa por tipo de serviço e ordena do mais curto ao mais longo.",
+    "Cria price-list.html, legível no telemóvel e numa folha A4, com preço e duração.",
+    "Não mudes nenhum preço. Assinala serviços sem preço ou sem duração."
+   ],
+   "result": "price-list.html criado: 2 grupos, 3 serviços\n\nSem duração: unhas de gel",
+   "data": {
+    "prices.csv": "group,service,price,minutes\nCabelo,Corte,20.00,30\nCabelo,Coloração,65.00,90\nMãos,Unhas de gel,35.00,"
+   }
+  },
+  "fr": {
+   "title": "Liste des tarifs",
+   "text": "Crée des tarifs clairs à imprimer ou à mettre sur le site à partir d’un tableau.",
+   "use": "À utiliser quand on demande de mettre à jour les tarifs.",
+   "steps": [
+    "Lis data/prices.csv.",
+    "Regroupe par type de prestation et trie de la plus courte à la plus longue.",
+    "Crée price-list.html, lisible sur téléphone et sur une page A4, avec prix et durée.",
+    "Ne change aucun prix. Signale les prestations sans prix ou sans durée."
+   ],
+   "result": "price-list.html créé : 2 groupes, 3 prestations\n\nSans durée : ongles en gel",
+   "data": {
+    "prices.csv": "group,service,price,minutes\nCheveux,Coupe,20.00,30\nCheveux,Couleur,65.00,90\nMains,Ongles en gel,35.00,"
+   }
+  }
+ },
+ {
+  "skill": "client-return",
+  "icon": "💌",
+  "cron": "0 10 1 * *",
+  "files": [
+   "data/last-visits.csv"
+  ],
+  "es": {
+   "title": "Clientes que no vuelven",
+   "text": "Encuentra a quien lleva tiempo sin venir y prepara un mensaje amable.",
+   "use": "Úsala cuando se pregunte qué clientes han dejado de venir.",
+   "steps": [
+    "Lee data/last-visits.csv. Usa solo los que aceptan mensajes.",
+    "Quédate con quien lleva más del doble de su frecuencia habitual sin venir.",
+    "Escribe un mensaje corto según su último servicio, sin reproches ni presión.",
+    "Ofrece siempre la opción de no recibir más mensajes.",
+    "No envíes ni publiques nada: deja el texto listo para revisar."
+   ],
+   "result": "Cliente 2: 120 días (suele venir cada 40)\n«¡Hola! Hace tiempo que no nos vemos. Si quieres repasar el color, esta semana hay hueco. Responde BAJA si prefieres no recibir mensajes.»",
+   "data": {
+    "last-visits.csv": "client,last_visit,usual_days,service,accepts_messages\nCliente 1,2026-12-10,30,corte,yes\nCliente 2,2026-09-03,40,color,yes\nCliente 3,2026-06-01,45,corte,no"
+   }
+  },
+  "en": {
+   "title": "Clients who stopped coming",
+   "text": "Finds people who have not been for a while and prepares a friendly message.",
+   "use": "Use it when asked which clients have stopped coming.",
+   "steps": [
+    "Read data/last-visits.csv. Use only those who accept messages.",
+    "Keep those who have gone more than twice their usual interval.",
+    "Write a short message based on their last service, without blame or pressure.",
+    "Always offer a way to stop receiving messages.",
+    "Do not send or publish anything: leave the text ready to review."
+   ],
+   "result": "Client 2: 120 days (usually every 40)\n“Hello! It has been a while. If you would like your colour refreshed, we have space this week. Reply STOP to receive no more messages.”",
+   "data": {
+    "last-visits.csv": "client,last_visit,usual_days,service,accepts_messages\nClient 1,2026-12-10,30,haircut,yes\nClient 2,2026-09-03,40,colour,yes\nClient 3,2026-06-01,45,haircut,no"
+   }
+  },
+  "pt": {
+   "title": "Clientes que não voltam",
+   "text": "Encontra quem não vem há algum tempo e prepara uma mensagem simpática.",
+   "use": "Usar quando se perguntar que clientes deixaram de vir.",
+   "steps": [
+    "Lê data/last-visits.csv. Usa só os que aceitam mensagens.",
+    "Fica com quem passou mais do dobro da sua frequência habitual sem vir.",
+    "Escreve uma mensagem curta conforme o último serviço, sem censura nem pressão.",
+    "Oferece sempre a opção de não receber mais mensagens.",
+    "Não envies nem publiques nada: deixa o texto pronto para rever."
+   ],
+   "result": "Cliente 2: 120 dias (costuma vir a cada 40)\n«Olá! Há algum tempo que não nos vemos. Se quiser retocar a cor, esta semana há vagas. Responda PARAR se preferir não receber mensagens.»",
+   "data": {
+    "last-visits.csv": "client,last_visit,usual_days,service,accepts_messages\nCliente 1,2026-12-10,30,corte,yes\nCliente 2,2026-09-03,40,coloração,yes\nCliente 3,2026-06-01,45,corte,no"
+   }
+  },
+  "fr": {
+   "title": "Clients qui ne reviennent plus",
+   "text": "Repère ceux qu’on n’a pas vus depuis longtemps et prépare un message aimable.",
+   "use": "À utiliser quand on demande quels clients ne viennent plus.",
+   "steps": [
+    "Lis data/last-visits.csv. Utilise seulement ceux qui acceptent les messages.",
+    "Garde ceux absents depuis plus du double de leur rythme habituel.",
+    "Écris un court message selon leur dernière prestation, sans reproche ni pression.",
+    "Propose toujours de ne plus recevoir de messages.",
+    "N’envoie et ne publie rien : laisse le texte prêt à relire."
+   ],
+   "result": "Client 2 : 120 jours (vient d’habitude tous les 40)\n« Bonjour ! Cela fait un moment. Si vous voulez raviver votre couleur, il y a de la place cette semaine. Répondez STOP pour ne plus recevoir de messages. »",
+   "data": {
+    "last-visits.csv": "client,last_visit,usual_days,service,accepts_messages\nClient 1,2026-12-10,30,coupe,yes\nClient 2,2026-09-03,40,couleur,yes\nClient 3,2026-06-01,45,coupe,no"
+   }
+  }
+ },
+ {
+  "skill": "hygiene-log",
+  "icon": "🧼",
+  "cron": "0 19 * * 2-6",
+  "files": [
+   "data/hygiene.md"
+  ],
+  "es": {
+   "title": "Registro de higiene",
+   "text": "Prepara la hoja de limpieza y esterilización del día para firmar.",
+   "use": "Úsala cuando se pida la hoja de higiene.",
+   "steps": [
+    "Lee data/hygiene.md y mira qué día es.",
+    "Haz una hoja con lo de cada cliente, lo de cada día y lo semanal que toque.",
+    "Añade hora, producto y casilla de firma. No marques nada como hecho.",
+    "Señala lo que caduca este mes."
+   ],
+   "result": "Sábado\n[ ] Tijeras y peines: esterilizar\n[ ] Lavacabezas\n[ ] Hoy toca: filtro del secador\nCaduca este mes: desinfectante",
+   "data": {
+    "hygiene.md": "# Entre clientes\n- Tijeras, peines\n# Cada día\n- Lavacabezas, suelo\n# Sábado\n- Filtro del secador\n# Caducidades\n- Desinfectante: 2027-01-31"
+   }
+  },
+  "en": {
+   "title": "Hygiene log",
+   "text": "Prepares the day's cleaning and sterilising sheet, ready to sign.",
+   "use": "Use it when asked for the hygiene sheet.",
+   "steps": [
+    "Read data/hygiene.md and check what day it is.",
+    "Make a sheet with jobs between clients, daily jobs and any weekly ones due.",
+    "Add time, product and a box to sign. Do not mark anything as done.",
+    "Point out what expires this month."
+   ],
+   "result": "Saturday\n[ ] Scissors and combs: sterilise\n[ ] Wash basins\n[ ] Today: dryer filter\nExpires this month: disinfectant",
+   "data": {
+    "hygiene.md": "# Between clients\n- Scissors, combs\n# Every day\n- Wash basins, floor\n# Saturday\n- Dryer filter\n# Expiry dates\n- Disinfectant: 2027-01-31"
+   }
+  },
+  "pt": {
+   "title": "Registo de higiene",
+   "text": "Prepara a folha de limpeza e esterilização do dia para assinar.",
+   "use": "Usar quando se pedir a folha de higiene.",
+   "steps": [
+    "Lê data/hygiene.md e vê que dia é.",
+    "Faz uma folha com o de cada cliente, o de cada dia e o semanal que calhe.",
+    "Acrescenta hora, produto e espaço para assinar. Não marques nada como feito.",
+    "Assinala o que passa de prazo este mês."
+   ],
+   "result": "Sábado\n[ ] Tesouras e pentes: esterilizar\n[ ] Rampas de lavagem\n[ ] Hoje: filtro do secador\nFim de prazo este mês: desinfetante",
+   "data": {
+    "hygiene.md": "# Entre clientes\n- Tesouras, pentes\n# Todos os dias\n- Rampas de lavagem, chão\n# Sábado\n- Filtro do secador\n# Prazos\n- Desinfetante: 2027-01-31"
+   }
+  },
+  "fr": {
+   "title": "Registre d’hygiène",
+   "text": "Prépare la fiche de nettoyage et de stérilisation du jour, prête à signer.",
+   "use": "À utiliser quand on demande la fiche d’hygiène.",
+   "steps": [
+    "Lis data/hygiene.md et regarde quel jour on est.",
+    "Fais une fiche avec les tâches entre clients, quotidiennes et hebdomadaires du jour.",
+    "Ajoute heure, produit et case de signature. Ne coche rien comme fait.",
+    "Signale ce qui périme ce mois-ci."
+   ],
+   "result": "Samedi\n[ ] Ciseaux et peignes : stériliser\n[ ] Bacs à shampoing\n[ ] Aujourd’hui : filtre du sèche-cheveux\nPérime ce mois-ci : désinfectant",
+   "data": {
+    "hygiene.md": "# Entre clients\n- Ciseaux, peignes\n# Chaque jour\n- Bacs, sol\n# Samedi\n- Filtre du sèche-cheveux\n# Péremption\n- Désinfectant : 2027-01-31"
+   }
+  }
+ }
+]

@@ -1,29 +1,45 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { aiProfiles } from '../../data/aiProjects';
 import CodeBlock from './CodeBlock';
+import { parseCron, skillMd, weekdayName } from './skillFile';
+
+const scripts = import.meta.glob('./projects/*', { query: '?raw', import: 'default', eager: true });
+const loaders = import.meta.glob('../../data/aiSkills/*.json', { import: 'default' });
+const loadSkills = (profileId) => loaders[`../../data/aiSkills/${profileId}.json`]();
 
 const Project = ({ project }) => {
-  const { t } = useTranslation();
-  const text = (key) => t(`ai.projects.items.${project.id}.${key}`);
+  const { t, i18n } = useTranslation();
+  const lang = i18n.resolvedLanguage;
+  const texts = project[lang] ?? project.en;
   const folder = `.claude/skills/${project.skill}`;
   const files = [
-    { path: `${folder}/SKILL.md`, code: text('skill') },
-    ...project.files.map((f) => (f.script
-      ? { path: `${folder}/${f.path}`, code: f.script.trimEnd() }
-      : { path: f.path, code: text(f.key) })),
+    { path: `${folder}/SKILL.md`, code: skillMd(project, texts) },
+    ...project.files.map((path) => {
+      const name = path.split('/').pop();
+      return path.startsWith('scripts/')
+        ? { path: `${folder}/${path}`, code: scripts[`./projects/${name}`].trimEnd() }
+        : { path, code: texts.data[name] };
+    }),
   ];
+  const args = texts.args ?? project.args;
+  const output = `${project.skill}.md`;
   // Programada va siempre sin argumentos: cada skill sabe qué hacer sin ellos.
-  const command = project.cron && `${project.cron} cd /path/to/folder && /path/to/claude -p "/${project.skill}" > ${project.output}`;
+  const command = project.cron && `${project.cron} cd /path/to/folder && /path/to/claude -p "/${project.skill}" > ${output}`;
+  const when = () => {
+    const { key, day, from, to, ...rest } = parseCron(project.cron);
+    const name = (n) => (n === undefined ? undefined : weekdayName(n, lang));
+    return t(`ai.projects.when.${key}`, { ...rest, day: name(day), from: name(from), to: name(to) });
+  };
 
   return (
     <details className="ai-project">
       <summary>
         <span className="ai-project-icon" aria-hidden="true">{project.icon}</span>
         <span className="ai-project-head">
-          <strong>{text('title')}</strong>
-          <span>{text('text')}</span>
-          <span className="ai-project-when"><span aria-hidden="true">⏱</span> {project.cron ? t(`ai.projects.when.${project.id}`) : t('ai.projects.onDemand')}</span>
+          <strong>{texts.title}</strong>
+          <span>{texts.text}</span>
+          <span className="ai-project-when"><span aria-hidden="true">⏱</span> {project.cron ? when() : t('ai.projects.onDemand')}</span>
         </span>
       </summary>
       <div className="ai-project-body">
@@ -44,16 +60,16 @@ const Project = ({ project }) => {
         </div>
         <div>
           <h4>{t('ai.projects.run')}</h4>
-          <CodeBlock code={project.args ? `/${project.skill} ${project.args}` : `/${project.skill}`} label={t('ai.projects.run')} />
+          <CodeBlock code={args ? `/${project.skill} ${args}` : `/${project.skill}`} label={t('ai.projects.run')} />
           {command ? (
             <>
               <h4>{t('ai.projects.auto')}</h4>
-              <p>{t('ai.projects.autoText', { file: project.output })}</p>
+              <p>{t('ai.projects.autoText', { file: output })}</p>
               <CodeBlock code={command} label={t('ai.projects.auto')} />
             </>
           ) : <p>{t('ai.projects.onDemandText')}</p>}
           <h4>{t('ai.projects.result')}</h4>
-          <pre className="ai-result">{text('result')}</pre>
+          <pre className="ai-result">{texts.result}</pre>
         </div>
       </div>
     </details>
@@ -64,7 +80,21 @@ const Project = ({ project }) => {
 export default function Projects() {
   const { t } = useTranslation();
   const [profileId, setProfileId] = useState(aiProfiles[0].id);
-  const profile = aiProfiles.find((p) => p.id === profileId);
+  const [loaded, setLoaded] = useState({}); // por perfil: lista de skills, o 'error'
+  const [attempt, setAttempt] = useState(0);
+  const skills = loaded[profileId];
+
+  useEffect(() => {
+    let active = true;
+    const done = (value) => active && setLoaded((prev) => ({ ...prev, [profileId]: value }));
+    loadSkills(profileId).then(done, () => done('error'));
+    return () => { active = false; };
+  }, [profileId, attempt]);
+
+  const retry = () => {
+    setLoaded((prev) => ({ ...prev, [profileId]: undefined }));
+    setAttempt((n) => n + 1);
+  };
 
   return (
     <>
@@ -79,7 +109,11 @@ export default function Projects() {
           </button>
         ))}
       </div>
-      {profile.projects.map((p) => <Project key={p.id} project={p} />)}
+      {!skills && <p role="status">{t('ai.projects.loading')}</p>}
+      {skills === 'error' && (
+        <p role="alert">{t('ai.projects.loadError')} <button type="button" className="ai-retry" onClick={retry}>{t('ai.projects.retry')}</button></p>
+      )}
+      {Array.isArray(skills) && skills.map((p) => <Project key={p.skill} project={p} />)}
       <p className="ai-warning"><strong>{t('ai.projects.privacy')}</strong> {t('ai.projects.privacyText')}</p>
     </>
   );

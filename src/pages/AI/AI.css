@@ -205,3 +205,8 @@
 }
 .ai-profiles button:hover { border-color: var(--primary-color); }
 .ai-profiles button[aria-pressed="true"] { border-color: var(--primary-color); background: var(--badge-bg); color: var(--primary-color); font-weight: 700; }
+.ai-retry { min-height: 44px; padding: 0.4rem 0.9rem; border: 1px solid var(--primary-color); border-radius: 999px; background: none; color: var(--primary-color); font: inherit; cursor: pointer; }
+/* En el móvil, 15 perfiles apilados ocuparían toda la pantalla: tres filas que se desplazan de lado. */
+@media (max-width: 600px) {
+  .ai-profiles { display: grid; grid-template-rows: repeat(3, auto); grid-auto-flow: column; grid-auto-columns: max-content; overflow-x: auto; padding-bottom: 0.5rem; }
+}

@@ -1,0 +1,680 @@
+[
+ {
+  "skill": "daily-specials",
+  "icon": "🍲",
+  "cron": "0 8 * * *",
+  "files": [
+   "data/fridge.csv"
+  ],
+  "es": {
+   "title": "Menú del día",
+   "text": "Propone el menú con lo que hay en cámara y gasta antes lo que caduca primero.",
+   "use": "Úsala cuando se pregunte qué poner de menú.",
+   "steps": [
+    "Lee data/fridge.csv y mira la fecha de hoy.",
+    "Descarta lo caducado y dilo aparte.",
+    "Propón dos primeros, dos segundos y un postre. Usa antes lo que caduca antes.",
+    "Incluye al menos una opción vegetariana y anota los alérgenos de cada plato.",
+    "No calcules raciones ni precios: la cocina los confirma."
+   ],
+   "result": "Primeros: crema de calabaza / ensalada de tomate\nSegundos: merluza al horno / arroz de verduras (vegetariano)\nPostre: peras al vino\n\nUsar hoy: merluza (caduca mañana)",
+   "data": {
+    "fridge.csv": "product,quantity,use_by\nmerluza,4 kg,2027-01-09\ncalabaza,6 kg,2027-01-14\ntomate,5 kg,2027-01-11\nperas,3 kg,2027-01-12"
+   }
+  },
+  "en": {
+   "title": "Today's menu",
+   "text": "Suggests the menu from what is in the fridge and uses up first what expires first.",
+   "use": "Use it when asked what to put on the menu.",
+   "steps": [
+    "Read data/fridge.csv and check today's date.",
+    "Leave out anything past its date and list it separately.",
+    "Suggest two starters, two mains and a dessert. Use first what expires first.",
+    "Include at least one vegetarian option and note the allergens in each dish.",
+    "Do not work out portions or prices: the kitchen confirms them."
+   ],
+   "result": "Starters: pumpkin soup / tomato salad\nMains: baked hake / vegetable rice (vegetarian)\nDessert: pears in wine\n\nUse today: hake (expires tomorrow)",
+   "data": {
+    "fridge.csv": "product,quantity,use_by\nhake,4 kg,2027-01-09\npumpkin,6 kg,2027-01-14\ntomatoes,5 kg,2027-01-11\npears,3 kg,2027-01-12"
+   }
+  },
+  "pt": {
+   "title": "Menu do dia",
+   "text": "Propõe o menu com o que há no frigorífico e gasta primeiro o que acaba o prazo mais cedo.",
+   "use": "Usar quando se perguntar o que pôr no menu.",
+   "steps": [
+    "Lê data/fridge.csv e vê a data de hoje.",
+    "Exclui o que está fora de prazo e indica-o à parte.",
+    "Propõe duas entradas, dois pratos principais e uma sobremesa. Usa primeiro o que acaba o prazo mais cedo.",
+    "Inclui pelo menos uma opção vegetariana e anota os alergénios de cada prato.",
+    "Não calcules doses nem preços: a cozinha confirma-os."
+   ],
+   "result": "Entradas: creme de abóbora / salada de tomate\nPratos: pescada no forno / arroz de legumes (vegetariano)\nSobremesa: peras em vinho\n\nUsar hoje: pescada (o prazo acaba amanhã)",
+   "data": {
+    "fridge.csv": "product,quantity,use_by\npescada,4 kg,2027-01-09\nabóbora,6 kg,2027-01-14\ntomate,5 kg,2027-01-11\nperas,3 kg,2027-01-12"
+   }
+  },
+  "fr": {
+   "title": "Menu du jour",
+   "text": "Propose le menu avec ce qu’il y a au frais et utilise d’abord ce qui se périme en premier.",
+   "use": "À utiliser quand on demande quoi mettre au menu.",
+   "steps": [
+    "Lis data/fridge.csv et regarde la date du jour.",
+    "Écarte ce qui est périmé et signale-le à part.",
+    "Propose deux entrées, deux plats et un dessert. Utilise d’abord ce qui se périme en premier.",
+    "Prévois au moins une option végétarienne et note les allergènes de chaque plat.",
+    "Ne calcule ni portions ni prix : la cuisine les confirme."
+   ],
+   "result": "Entrées : velouté de potiron / salade de tomates\nPlats : merlu au four / riz aux légumes (végétarien)\nDessert : poires au vin\n\nÀ utiliser aujourd’hui : merlu (à consommer avant demain)",
+   "data": {
+    "fridge.csv": "product,quantity,use_by\nmerlu,4 kg,2027-01-09\npotiron,6 kg,2027-01-14\ntomates,5 kg,2027-01-11\npoires,3 kg,2027-01-12"
+   }
+  }
+ },
+ {
+  "skill": "review-replies",
+  "icon": "💬",
+  "cron": "0 10 * * 1",
+  "files": [
+   "data/reviews.md"
+  ],
+  "es": {
+   "title": "Responder reseñas",
+   "text": "Prepara respuestas educadas a las reseñas y saca las quejas que se repiten.",
+   "use": "Úsala cuando haya opiniones nuevas que contestar.",
+   "steps": [
+    "Lee data/reviews.md. Cada reseña lleva puntuación y texto, sin nombres.",
+    "Escribe una respuesta de tres frases como mucho: agradecer, contestar a lo concreto y dar una solución.",
+    "No discutas, no des excusas y no ofrezcas descuentos ni devoluciones por tu cuenta.",
+    "Si alguien habla de una intoxicación, un accidente o una denuncia, no contestes: márcalo para la persona responsable.",
+    "Acaba con las quejas que se repiten y una mejora posible. No publiques nada."
+   ],
+   "result": "3 estrellas, «rico, pero esperamos 40 minutos»\nBorrador: «Gracias por contarlo. Ese día nos retrasamos en cocina y lo sentimos. Si reservas, tendremos la mesa lista a tu hora.»\n\nSe repite: esperas el sábado por la noche (3 de 8)",
+   "data": {
+    "reviews.md": "- 5 estrellas: Todo muy rico y trato amable.\n- 3 estrellas: Rico, pero esperamos 40 minutos.\n- 2 estrellas: El plato llegó frío."
+   }
+  },
+  "en": {
+   "title": "Reply to reviews",
+   "text": "Drafts polite replies to reviews and picks out the complaints that keep coming up.",
+   "use": "Use it when there are new opinions to answer.",
+   "steps": [
+    "Read data/reviews.md. Each review has a rating and text, without names.",
+    "Write a reply of three sentences at most: thank them, answer the specific point and offer a solution.",
+    "Do not argue, make excuses, or offer discounts or refunds on your own.",
+    "If someone mentions food poisoning, an accident or legal action, do not reply: flag it for the person in charge.",
+    "End with the complaints that keep coming up and one possible improvement. Do not publish anything."
+   ],
+   "result": "3 stars, “tasty, but we waited 40 minutes”\nDraft: “Thank you for telling us. The kitchen fell behind that day and we are sorry. If you book, we will have your table ready on time.”\n\nKeeps coming up: waiting on Saturday nights (3 of 8)",
+   "data": {
+    "reviews.md": "- 5 stars: Everything was tasty and the staff were kind.\n- 3 stars: Tasty, but we waited 40 minutes.\n- 2 stars: The dish arrived cold."
+   }
+  },
+  "pt": {
+   "title": "Responder a avaliações",
+   "text": "Prepara respostas educadas às avaliações e destaca as queixas que se repetem.",
+   "use": "Usar quando houver opiniões novas para responder.",
+   "steps": [
+    "Lê data/reviews.md. Cada avaliação tem pontuação e texto, sem nomes.",
+    "Escreve uma resposta de três frases no máximo: agradecer, responder ao ponto concreto e dar uma solução.",
+    "Não discutas, não dês desculpas e não ofereças descontos nem reembolsos por tua conta.",
+    "Se alguém falar de uma intoxicação, um acidente ou uma queixa legal, não respondas: assinala-o para a pessoa responsável.",
+    "Termina com as queixas que se repetem e uma melhoria possível. Não publiques nada."
+   ],
+   "result": "3 estrelas, «saboroso, mas esperámos 40 minutos»\nRascunho: «Obrigado por nos contar. Nesse dia a cozinha atrasou-se e pedimos desculpa. Se reservar, teremos a mesa pronta à hora.»\n\nRepete-se: esperas ao sábado à noite (3 de 8)",
+   "data": {
+    "reviews.md": "- 5 estrelas: Tudo muito saboroso e atendimento simpático.\n- 3 estrelas: Saboroso, mas esperámos 40 minutos.\n- 2 estrelas: O prato chegou frio."
+   }
+  },
+  "fr": {
+   "title": "Répondre aux avis",
+   "text": "Prépare des réponses polies aux avis et relève les plaintes qui reviennent.",
+   "use": "À utiliser quand il y a de nouveaux avis.",
+   "steps": [
+    "Lis data/reviews.md. Chaque avis comporte une note et un texte, sans nom.",
+    "Rédige une réponse de trois phrases maximum : remercier, répondre au point précis et proposer une solution.",
+    "Ne discute pas, ne cherche pas d’excuses et n’offre ni remise ni remboursement de ta propre initiative.",
+    "Si quelqu’un parle d’intoxication, d’accident ou de plainte en justice, ne réponds pas : signale-le à la personne responsable.",
+    "Termine par les plaintes qui reviennent et une amélioration possible. Ne publie rien."
+   ],
+   "result": "3 étoiles, « bon, mais 40 minutes d’attente »\nBrouillon : « Merci de nous l’avoir signalé. La cuisine a pris du retard ce jour-là et nous en sommes désolés. Si vous réservez, votre table sera prête à l’heure. »\n\nRevient souvent : l’attente le samedi soir (3 sur 8)",
+   "data": {
+    "reviews.md": "- 5 étoiles : Tout était bon et l’accueil aimable.\n- 3 étoiles : Bon, mais 40 minutes d’attente.\n- 2 étoiles : Le plat est arrivé froid."
+   }
+  }
+ },
+ {
+  "skill": "dish-cost",
+  "icon": "🧮",
+  "front": [
+   "allowed-tools: Bash(python3 \"${CLAUDE_SKILL_DIR}/scripts/total.py\" *)"
+  ],
+  "files": [
+   "scripts/total.py",
+   "data/dishes.csv"
+  ],
+  "es": {
+   "title": "Coste de cada plato",
+   "text": "Calcula el coste de ingredientes de cada plato y avisa de los que dejan poco margen.",
+   "use": "Úsala cuando se pregunte cuánto cuesta un plato.",
+   "steps": [
+    "Ejecuta: python3 \"${CLAUDE_SKILL_DIR}/scripts/total.py\" data/dishes.csv dish price quantity",
+    "Usa las cifras y fechas del script tal cual. No calcules nada por tu cuenta.",
+    "Lee los precios de carta en data/dishes.csv y di qué plato revisarías primero y por qué.",
+    "Propón un cambio de ración o de ingrediente, sin decidirlo."
+   ],
+   "result": "Merluza: 4,20 € · Arroz: 1,55 €\n\nRevisar primero la merluza: casi todo el coste es el pescado.",
+   "data": {
+    "dishes.csv": "dish,ingredient,price,quantity,menu_price\nMerluza,merluza (kg),16.00,0.25,14.00\nMerluza,patata (kg),1.00,0.20,14.00\nArroz,arroz (kg),2.50,0.10,11.00\nArroz,verdura (kg),3.25,0.40,11.00"
+   }
+  },
+  "en": {
+   "title": "Cost of each dish",
+   "text": "Works out each dish's ingredient cost and points out those with a thin margin.",
+   "use": "Use it when asked how much a dish costs.",
+   "steps": [
+    "Run: python3 \"${CLAUDE_SKILL_DIR}/scripts/total.py\" data/dishes.csv dish price quantity",
+    "Use the script's figures and dates as they are. Do not work anything out yourself.",
+    "Read the menu prices in data/dishes.csv and say which dish you would review first and why.",
+    "Suggest a change of portion or ingredient, without deciding it."
+   ],
+   "result": "Hake: €4.20 · Rice: €1.55\n\nReview the hake first: almost all the cost is the fish.",
+   "data": {
+    "dishes.csv": "dish,ingredient,price,quantity,menu_price\nHake,hake (kg),16.00,0.25,14.00\nHake,potato (kg),1.00,0.20,14.00\nRice,rice (kg),2.50,0.10,11.00\nRice,vegetables (kg),3.25,0.40,11.00"
+   }
+  },
+  "pt": {
+   "title": "Custo de cada prato",
+   "text": "Calcula o custo dos ingredientes de cada prato e avisa dos que deixam pouca margem.",
+   "use": "Usar quando se perguntar quanto custa um prato.",
+   "steps": [
+    "Executa: python3 \"${CLAUDE_SKILL_DIR}/scripts/total.py\" data/dishes.csv dish price quantity",
+    "Usa os números e as datas do script tal como estão. Não calcules nada por ti.",
+    "Lê os preços da carta em data/dishes.csv e diz que prato reverias primeiro e porquê.",
+    "Propõe uma mudança de dose ou de ingrediente, sem a decidir."
+   ],
+   "result": "Pescada: 4,20 € · Arroz: 1,55 €\n\nRever primeiro a pescada: quase todo o custo é o peixe.",
+   "data": {
+    "dishes.csv": "dish,ingredient,price,quantity,menu_price\nPescada,pescada (kg),16.00,0.25,14.00\nPescada,batata (kg),1.00,0.20,14.00\nArroz,arroz (kg),2.50,0.10,11.00\nArroz,legumes (kg),3.25,0.40,11.00"
+   }
+  },
+  "fr": {
+   "title": "Coût de chaque plat",
+   "text": "Calcule le coût des ingrédients de chaque plat et signale ceux qui laissent peu de marge.",
+   "use": "À utiliser quand on demande combien coûte un plat.",
+   "steps": [
+    "Exécute : python3 \"${CLAUDE_SKILL_DIR}/scripts/total.py\" data/dishes.csv dish price quantity",
+    "Utilise les chiffres et les dates du script tels quels. Ne calcule rien toi-même.",
+    "Lis les prix de la carte dans data/dishes.csv et dis quel plat revoir en premier et pourquoi.",
+    "Propose un changement de portion ou d’ingrédient, sans le décider."
+   ],
+   "result": "Merlu : 4,20 € · Riz : 1,55 €\n\nRevoir d’abord le merlu : presque tout le coût vient du poisson.",
+   "data": {
+    "dishes.csv": "dish,ingredient,price,quantity,menu_price\nMerlu,merlu (kg),16.00,0.25,14.00\nMerlu,pomme de terre (kg),1.00,0.20,14.00\nRiz,riz (kg),2.50,0.10,11.00\nRiz,légumes (kg),3.25,0.40,11.00"
+   }
+  }
+ },
+ {
+  "skill": "kitchen-order",
+  "icon": "🚚",
+  "cron": "0 16 * * 1-5",
+  "front": [
+   "allowed-tools: Bash(python3 \"${CLAUDE_SKILL_DIR}/scripts/stock.py\" *)"
+  ],
+  "files": [
+   "scripts/stock.py",
+   "data/kitchen.csv"
+  ],
+  "es": {
+   "title": "Pedido a proveedores",
+   "text": "Mira el almacén y prepara un pedido por proveedor con lo que no llega a fin de semana.",
+   "use": "Úsala cuando se pregunte qué hay que pedir para la cocina.",
+   "steps": [
+    "Ejecuta: python3 \"${CLAUDE_SKILL_DIR}/scripts/stock.py\" data/kitchen.csv 7",
+    "Usa las cifras y fechas del script tal cual. No calcules nada por tu cuenta.",
+    "Agrupa por proveedor según data/kitchen.csv y redondea al formato de compra.",
+    "Añade lo que necesiten las reservas grandes que te diga, si las hay.",
+    "No envíes ni publiques nada: deja el texto listo para revisar."
+   ],
+   "result": "Proveedor de bebidas\n- Agua (cajas): quedan 6 días, pedir 4\n\nEl aceite aguanta: no pedir",
+   "data": {
+    "kitchen.csv": "product,units,sold_30_days,delivery_days,supplier\nAgua (cajas),8,40,2,bebidas\nAceite (l),30,45,3,almacén"
+   }
+  },
+  "en": {
+   "title": "Supplier orders",
+   "text": "Checks the stockroom and prepares an order per supplier with what will not last the week.",
+   "use": "Use it when asked what to order for the kitchen.",
+   "steps": [
+    "Run: python3 \"${CLAUDE_SKILL_DIR}/scripts/stock.py\" data/kitchen.csv 7",
+    "Use the script's figures and dates as they are. Do not work anything out yourself.",
+    "Group by supplier using data/kitchen.csv and round to the size it is sold in.",
+    "Add what large bookings need if I mention any.",
+    "Do not send or publish anything: leave the text ready to review."
+   ],
+   "result": "Drinks supplier\n- Water (cases): 6 days left, order 4\n\nOil will last: do not order",
+   "data": {
+    "kitchen.csv": "product,units,sold_30_days,delivery_days,supplier\nWater (cases),8,40,2,drinks\nOil (l),30,45,3,dry goods"
+   }
+  },
+  "pt": {
+   "title": "Encomenda a fornecedores",
+   "text": "Vê o armazém e prepara uma encomenda por fornecedor com o que não chega ao fim de semana.",
+   "use": "Usar quando se perguntar o que é preciso encomendar para a cozinha.",
+   "steps": [
+    "Executa: python3 \"${CLAUDE_SKILL_DIR}/scripts/stock.py\" data/kitchen.csv 7",
+    "Usa os números e as datas do script tal como estão. Não calcules nada por ti.",
+    "Agrupa por fornecedor segundo data/kitchen.csv e arredonda ao formato de compra.",
+    "Acrescenta o que precisem as reservas grandes que te disser, se houver.",
+    "Não envies nem publiques nada: deixa o texto pronto para rever."
+   ],
+   "result": "Fornecedor de bebidas\n- Água (caixas): restam 6 dias, encomendar 4\n\nO azeite chega: não encomendar",
+   "data": {
+    "kitchen.csv": "product,units,sold_30_days,delivery_days,supplier\nÁgua (caixas),8,40,2,bebidas\nAzeite (l),30,45,3,mercearia"
+   }
+  },
+  "fr": {
+   "title": "Commande aux fournisseurs",
+   "text": "Regarde la réserve et prépare une commande par fournisseur avec ce qui ne tiendra pas la semaine.",
+   "use": "À utiliser quand on demande quoi commander pour la cuisine.",
+   "steps": [
+    "Exécute : python3 \"${CLAUDE_SKILL_DIR}/scripts/stock.py\" data/kitchen.csv 7",
+    "Utilise les chiffres et les dates du script tels quels. Ne calcule rien toi-même.",
+    "Regroupe par fournisseur selon data/kitchen.csv et arrondis au conditionnement.",
+    "Ajoute ce qu’il faut pour les grosses réservations que je signale, s’il y en a.",
+    "N’envoie et ne publie rien : laisse le texte prêt à relire."
+   ],
+   "result": "Fournisseur de boissons\n- Eau (caisses) : 6 jours restants, commander 4\n\nL’huile suffit : ne pas commander",
+   "data": {
+    "kitchen.csv": "product,units,sold_30_days,delivery_days,supplier\nEau (caisses),8,40,2,boissons\nHuile (l),30,45,3,épicerie"
+   }
+  }
+ },
+ {
+  "skill": "menu-translate",
+  "icon": "🌐",
+  "args": "en fr de",
+  "files": [],
+  "es": {
+   "title": "Traducir la carta",
+   "text": "Traduce la carta explicando los platos típicos y conservando los alérgenos.",
+   "use": "Úsala cuando haya que traducir la carta.",
+   "steps": [
+    "Idiomas: $ARGUMENTS. Lee la carta en menu/menu.md.",
+    "Traduce explicando los platos típicos en pocas palabras, en vez de traducirlos literalmente.",
+    "No cambies precios ni alérgenos. Comprueba al final que son los mismos.",
+    "Crea un fichero por idioma y marca lo que convenga revisar."
+   ],
+   "result": "Salmorejo → Cold tomato and bread cream with ham\nAlérgenos: gluten, huevo (sin cambios)\n\nCreados: menu.en.md, menu.fr.md, menu.de.md"
+  },
+  "en": {
+   "title": "Translate the menu",
+   "text": "Translates the menu, explaining local dishes and keeping the allergens.",
+   "use": "Use it when the menu needs translating.",
+   "steps": [
+    "Languages: $ARGUMENTS. Read the menu in menu/menu.md.",
+    "Translate by explaining local dishes in a few words instead of literally.",
+    "Do not change prices or allergens. Check at the end that they are the same.",
+    "Create one file per language and mark anything worth reviewing."
+   ],
+   "result": "Salmorejo → Cold tomato and bread cream with ham\nAllergens: gluten, egg (unchanged)\n\nCreated: menu.en.md, menu.fr.md, menu.de.md"
+  },
+  "pt": {
+   "title": "Traduzir a carta",
+   "text": "Traduz a carta explicando os pratos típicos e mantendo os alergénios.",
+   "use": "Usar quando for preciso traduzir a carta.",
+   "steps": [
+    "Línguas: $ARGUMENTS. Lê a carta em menu/menu.md.",
+    "Traduz explicando os pratos típicos em poucas palavras, em vez de literalmente.",
+    "Não mudes preços nem alergénios. Confirma no fim que são os mesmos.",
+    "Cria um ficheiro por língua e assinala o que convém rever."
+   ],
+   "result": "Açorda → Bread and coriander soup with egg\nAlergénios: glúten, ovo (sem alterações)\n\nCriados: menu.en.md, menu.fr.md, menu.de.md"
+  },
+  "fr": {
+   "title": "Traduire la carte",
+   "text": "Traduit la carte en expliquant les plats typiques et en gardant les allergènes.",
+   "use": "À utiliser quand il faut traduire la carte.",
+   "steps": [
+    "Langues : $ARGUMENTS. Lis la carte dans menu/menu.md.",
+    "Traduis en expliquant les plats typiques en quelques mots, sans mot à mot.",
+    "Ne change ni les prix ni les allergènes. Vérifie à la fin qu’ils sont identiques.",
+    "Crée un fichier par langue et marque ce qui mérite une relecture."
+   ],
+   "result": "Piperade → Peppers and tomato stew with eggs\nAllergènes : œuf (inchangé)\n\nCréés : menu.en.md, menu.fr.md, menu.de.md"
+  }
+ },
+ {
+  "skill": "bookings-brief",
+  "icon": "📒",
+  "cron": "0 11 * * *",
+  "files": [
+   "data/bookings.csv"
+  ],
+  "es": {
+   "title": "Resumen de reservas",
+   "text": "Prepara el parte del servicio: mesas, horas punta, alergias y grupos grandes.",
+   "use": "Úsala cuando se pregunte por las reservas de hoy.",
+   "steps": [
+    "Lee data/bookings.csv y quédate con las de hoy.",
+    "Resume por turno: comensales, hora punta y grupos de más de seis.",
+    "Pon aparte las alergias y peticiones, con la hora y la mesa.",
+    "Avisa si en media hora entran más de 20 personas. No uses nombres."
+   ],
+   "result": "Comida: 26 personas, punta a las 14:00\nGrupo de 8 a las 14:00\nALERGIA: celíaco, 13:30, mesa 4",
+   "data": {
+    "bookings.csv": "date,time,people,table,note\n2027-01-08,13:30,4,4,celíaco\n2027-01-08,14:00,8,1,\n2027-01-08,14:00,14,2,cumpleaños"
+   }
+  },
+  "en": {
+   "title": "Bookings summary",
+   "text": "Prepares the service brief: tables, peak times, allergies and large groups.",
+   "use": "Use it when asked about today's bookings.",
+   "steps": [
+    "Read data/bookings.csv and keep today's.",
+    "Sum up by service: number of guests, peak time and groups of more than six.",
+    "List allergies and requests separately, with time and table.",
+    "Warn if more than 20 people arrive within half an hour. Do not use names."
+   ],
+   "result": "Lunch: 26 people, peak at 14:00\nGroup of 8 at 14:00\nALLERGY: coeliac, 13:30, table 4",
+   "data": {
+    "bookings.csv": "date,time,people,table,note\n2027-01-08,13:30,4,4,coeliac\n2027-01-08,14:00,8,1,\n2027-01-08,14:00,14,2,birthday"
+   }
+  },
+  "pt": {
+   "title": "Resumo de reservas",
+   "text": "Prepara o resumo do serviço: mesas, horas de ponta, alergias e grupos grandes.",
+   "use": "Usar quando se perguntar pelas reservas de hoje.",
+   "steps": [
+    "Lê data/bookings.csv e fica com as de hoje.",
+    "Resume por turno: pessoas, hora de ponta e grupos de mais de seis.",
+    "Põe à parte as alergias e pedidos, com a hora e a mesa.",
+    "Avisa se em meia hora entrarem mais de 20 pessoas. Não uses nomes."
+   ],
+   "result": "Almoço: 26 pessoas, ponta às 14:00\nGrupo de 8 às 14:00\nALERGIA: celíaco, 13:30, mesa 4",
+   "data": {
+    "bookings.csv": "date,time,people,table,note\n2027-01-08,13:30,4,4,celíaco\n2027-01-08,14:00,8,1,\n2027-01-08,14:00,14,2,aniversário"
+   }
+  },
+  "fr": {
+   "title": "Point sur les réservations",
+   "text": "Prépare le brief du service : tables, pic d’affluence, allergies et grands groupes.",
+   "use": "À utiliser quand on demande les réservations du jour.",
+   "steps": [
+    "Lis data/bookings.csv et garde celles du jour.",
+    "Résume par service : couverts, pic d’affluence et groupes de plus de six.",
+    "Mets à part les allergies et demandes, avec l’heure et la table.",
+    "Préviens si plus de 20 personnes arrivent en une demi-heure. N’utilise pas de noms."
+   ],
+   "result": "Déjeuner : 26 personnes, pic à 14 h\nGroupe de 8 à 14 h\nALLERGIE : cœliaque, 13 h 30, table 4",
+   "data": {
+    "bookings.csv": "date,time,people,table,note\n2027-01-08,13:30,4,4,cœliaque\n2027-01-08,14:00,8,1,\n2027-01-08,14:00,14,2,anniversaire"
+   }
+  }
+ },
+ {
+  "skill": "shift-handover",
+  "icon": "🔄",
+  "files": [],
+  "es": {
+   "title": "Cambio de turno",
+   "text": "Convierte tus notas sueltas en un parte corto para el turno siguiente.",
+   "use": "Úsala cuando acabe un turno.",
+   "steps": [
+    "Pide o lee las notas del turno en notes/.",
+    "Ordena en cuatro apartados: pendiente, averías, lo que falta y avisos de clientes.",
+    "Empieza por lo que hay que hacer en la primera hora.",
+    "No señales culpables: describe qué pasó y qué falta."
+   ],
+   "result": "Primera hora: descongelar el caldo\nAvería: lavavajillas pierde agua, técnico avisado\nFalta: leche sin lactosa\nAviso: mesa 4 vuelve a por un paraguas"
+  },
+  "en": {
+   "title": "Shift handover",
+   "text": "Turns your loose notes into a short brief for the next shift.",
+   "use": "Use it when a shift ends.",
+   "steps": [
+    "Ask for or read the shift's notes in notes/.",
+    "Sort into four parts: to do, breakdowns, what is missing and customer notes.",
+    "Start with what must be done in the first hour.",
+    "Do not blame anyone: describe what happened and what is left."
+   ],
+   "result": "First hour: defrost the stock\nBreakdown: dishwasher leaking, technician called\nMissing: lactose-free milk\nNote: table 4 is coming back for an umbrella"
+  },
+  "pt": {
+   "title": "Passagem de turno",
+   "text": "Transforma as suas notas soltas num resumo curto para o turno seguinte.",
+   "use": "Usar quando acabar um turno.",
+   "steps": [
+    "Pede ou lê as notas do turno em notes/.",
+    "Ordena em quatro partes: pendente, avarias, o que falta e avisos de clientes.",
+    "Começa pelo que é preciso fazer na primeira hora.",
+    "Não apontes culpados: descreve o que aconteceu e o que falta."
+   ],
+   "result": "Primeira hora: descongelar o caldo\nAvaria: a máquina de loiça perde água, técnico avisado\nFalta: leite sem lactose\nAviso: a mesa 4 volta para buscar um guarda-chuva"
+  },
+  "fr": {
+   "title": "Passage de relais",
+   "text": "Transforme vos notes en vrac en point court pour l’équipe suivante.",
+   "use": "À utiliser quand un service se termine.",
+   "steps": [
+    "Demande ou lis les notes du service dans notes/.",
+    "Classe en quatre parties : à faire, pannes, ce qui manque et messages de clients.",
+    "Commence par ce qu’il faut faire dans la première heure.",
+    "Ne désigne pas de coupable : décris ce qui s’est passé et ce qui reste."
+   ],
+   "result": "Première heure : décongeler le bouillon\nPanne : le lave-vaisselle fuit, technicien prévenu\nManque : lait sans lactose\nMessage : la table 4 revient chercher un parapluie"
+  }
+ },
+ {
+  "skill": "staff-rota",
+  "icon": "👥",
+  "cron": "0 10 * * 4",
+  "files": [
+   "data/staff.md"
+  ],
+  "es": {
+   "title": "Cuadrante de turnos",
+   "text": "Propone los turnos de la semana respetando descansos, horas de contrato y peticiones.",
+   "use": "Úsala cuando haya que hacer el cuadrante.",
+   "steps": [
+    "Lee data/staff.md: puestos, horas, días libres y normas.",
+    "Propón el cuadrante con los mínimos por servicio y reparte los fines de semana.",
+    "Suma las horas de cada puesto y compáralas con su contrato.",
+    "Lista lo que no se puede cumplir y dos alternativas. La persona responsable decide."
+   ],
+   "result": "Sala 1: 38 de 40 h, libra lunes y martes\nSala 2: 40 de 40 h, libra miércoles y jueves\n\nNo se cumple: falta una persona el sábado noche",
+   "data": {
+    "staff.md": "- Sala 1: 40 h. Sala 2: 40 h. Cocina 1: 40 h\n- Mínimo: 2 en sala, 1 en cocina\n- Descanso: 12 h entre turnos, 2 días seguidos\n- Sala 1 pide libre el lunes"
+   }
+  },
+  "en": {
+   "title": "Staff rota",
+   "text": "Suggests the week's shifts while respecting rest, contract hours and requests.",
+   "use": "Use it when the rota has to be made.",
+   "steps": [
+    "Read data/staff.md: roles, hours, days off and rules.",
+    "Suggest the rota with the minimum per service and share out the weekends.",
+    "Add up each role's hours and compare them with the contract.",
+    "List what cannot be met and two alternatives. The person in charge decides."
+   ],
+   "result": "Floor 1: 38 of 40 h, off Monday and Tuesday\nFloor 2: 40 of 40 h, off Wednesday and Thursday\n\nNot met: one person short on Saturday night",
+   "data": {
+    "staff.md": "- Floor 1: 40 h. Floor 2: 40 h. Kitchen 1: 40 h\n- Minimum: 2 on the floor, 1 in the kitchen\n- Rest: 12 h between shifts, 2 days in a row\n- Floor 1 asks for Monday off"
+   }
+  },
+  "pt": {
+   "title": "Escala de turnos",
+   "text": "Propõe os turnos da semana respeitando descansos, horas de contrato e pedidos.",
+   "use": "Usar quando for preciso fazer a escala.",
+   "steps": [
+    "Lê data/staff.md: postos, horas, folgas e regras.",
+    "Propõe a escala com os mínimos por serviço e reparte os fins de semana.",
+    "Soma as horas de cada posto e compara-as com o contrato.",
+    "Lista o que não se consegue cumprir e duas alternativas. A pessoa responsável decide."
+   ],
+   "result": "Sala 1: 38 de 40 h, folga segunda e terça\nSala 2: 40 de 40 h, folga quarta e quinta\n\nNão se cumpre: falta uma pessoa no sábado à noite",
+   "data": {
+    "staff.md": "- Sala 1: 40 h. Sala 2: 40 h. Cozinha 1: 40 h\n- Mínimo: 2 na sala, 1 na cozinha\n- Descanso: 12 h entre turnos, 2 dias seguidos\n- Sala 1 pede folga na segunda"
+   }
+  },
+  "fr": {
+   "title": "Planning des équipes",
+   "text": "Propose les horaires de la semaine en respectant repos, contrats et demandes.",
+   "use": "À utiliser quand il faut faire le planning.",
+   "steps": [
+    "Lis data/staff.md : postes, heures, repos et règles.",
+    "Propose le planning avec les minimums par service et répartis les week-ends.",
+    "Additionne les heures de chaque poste et compare-les au contrat.",
+    "Liste ce qui ne peut pas être respecté et deux solutions. La personne responsable décide."
+   ],
+   "result": "Salle 1 : 38 h sur 40, repos lundi et mardi\nSalle 2 : 40 h sur 40, repos mercredi et jeudi\n\nNon respecté : il manque une personne samedi soir",
+   "data": {
+    "staff.md": "- Salle 1 : 40 h. Salle 2 : 40 h. Cuisine 1 : 40 h\n- Minimum : 2 en salle, 1 en cuisine\n- Repos : 12 h entre deux services, 2 jours de suite\n- Salle 1 demande son lundi"
+   }
+  }
+ },
+ {
+  "skill": "event-quote",
+  "icon": "🥂",
+  "front": [
+   "allowed-tools: Bash(python3 \"${CLAUDE_SKILL_DIR}/scripts/quote.py\" *)"
+  ],
+  "files": [
+   "scripts/quote.py",
+   "data/event.csv",
+   "data/rates.csv"
+  ],
+  "es": {
+   "title": "Presupuesto de grupos",
+   "text": "Prepara el presupuesto de una comida de grupo o evento, con menú, bebida y condiciones.",
+   "use": "Úsala cuando un grupo pida presupuesto.",
+   "steps": [
+    "Confirma personas, fecha y alergias, y ponlas en data/event.csv.",
+    "Ejecuta: python3 \"${CLAUDE_SKILL_DIR}/scripts/quote.py\" data/event.csv data/rates.csv 10",
+    "Usa las cifras y fechas del script tal cual. No calcules nada por tu cuenta.",
+    "Redacta el presupuesto: menú, total, señal y hasta cuándo se puede cambiar el número de personas."
+   ],
+   "result": "25 menús      750,00\n25 bebidas    200,00\nBase          950,00\nIVA 10 %       95,00\nTotal       1.045,00 €",
+   "data": {
+    "event.csv": "code,quantity\nMENU,25\nDRINK,25",
+    "rates.csv": "code,what,unit,price\nMENU,Menú de grupo,persona,30.00\nDRINK,Bebida,persona,8.00"
+   }
+  },
+  "en": {
+   "title": "Group quotes",
+   "text": "Prepares the quote for a group meal or event, with menu, drinks and conditions.",
+   "use": "Use it when a group asks for a quote.",
+   "steps": [
+    "Confirm people, date and allergies, and enter them in data/event.csv.",
+    "Run: python3 \"${CLAUDE_SKILL_DIR}/scripts/quote.py\" data/event.csv data/rates.csv 10",
+    "Use the script's figures and dates as they are. Do not work anything out yourself.",
+    "Write the quote: menu, total, deposit and until when the number of people can change."
+   ],
+   "result": "25 menus      750.00\n25 drinks     200.00\nSubtotal      950.00\nTax 10%        95.00\nTotal      €1,045.00",
+   "data": {
+    "event.csv": "code,quantity\nMENU,25\nDRINK,25",
+    "rates.csv": "code,what,unit,price\nMENU,Group menu,person,30.00\nDRINK,Drinks,person,8.00"
+   }
+  },
+  "pt": {
+   "title": "Orçamento de grupos",
+   "text": "Prepara o orçamento de uma refeição de grupo ou evento, com menu, bebida e condições.",
+   "use": "Usar quando um grupo pedir orçamento.",
+   "steps": [
+    "Confirma pessoas, data e alergias, e põe-nas em data/event.csv.",
+    "Executa: python3 \"${CLAUDE_SKILL_DIR}/scripts/quote.py\" data/event.csv data/rates.csv 10",
+    "Usa os números e as datas do script tal como estão. Não calcules nada por ti.",
+    "Redige o orçamento: menu, total, sinal e até quando se pode mudar o número de pessoas."
+   ],
+   "result": "25 menus      750,00\n25 bebidas    200,00\nBase          950,00\nIVA 10%        95,00\nTotal       1.045,00 €",
+   "data": {
+    "event.csv": "code,quantity\nMENU,25\nDRINK,25",
+    "rates.csv": "code,what,unit,price\nMENU,Menu de grupo,pessoa,30.00\nDRINK,Bebida,pessoa,8.00"
+   }
+  },
+  "fr": {
+   "title": "Devis pour groupes",
+   "text": "Prépare le devis d’un repas de groupe ou d’un événement, avec menu, boissons et conditions.",
+   "use": "À utiliser quand un groupe demande un devis.",
+   "steps": [
+    "Confirme le nombre, la date et les allergies, et note-les dans data/event.csv.",
+    "Exécute : python3 \"${CLAUDE_SKILL_DIR}/scripts/quote.py\" data/event.csv data/rates.csv 10",
+    "Utilise les chiffres et les dates du script tels quels. Ne calcule rien toi-même.",
+    "Rédige le devis : menu, total, acompte et date limite pour changer le nombre de personnes."
+   ],
+   "result": "25 menus      750,00\n25 boissons   200,00\nTotal HT      950,00\nTVA 10 %       95,00\nTotal TTC   1 045,00 €",
+   "data": {
+    "event.csv": "code,quantity\nMENU,25\nDRINK,25",
+    "rates.csv": "code,what,unit,price\nMENU,Menu de groupe,personne,30.00\nDRINK,Boissons,personne,8.00"
+   }
+  }
+ },
+ {
+  "skill": "temperature-log",
+  "icon": "🌡️",
+  "cron": "0 23 * * *",
+  "files": [
+   "data/temperatures.csv"
+  ],
+  "es": {
+   "title": "Registro de temperaturas",
+   "text": "Revisa el registro de cámaras del día y avisa de valores fuera de rango o huecos.",
+   "use": "Úsala cuando se revisen las temperaturas de las cámaras.",
+   "steps": [
+    "Lee data/temperatures.csv: hora, cámara, grados y máximo permitido.",
+    "Lista las lecturas por encima del máximo y las horas sin anotar.",
+    "Para cada una, di qué comprobar: puerta, carga o avería.",
+    "No corrijas ni rellenes lecturas: el registro lo firma una persona."
+   ],
+   "result": "Cámara 2, 16:00: 7 °C, máximo 4\nComprobar puerta y producto\n\nSin anotar: congelador a las 16:00",
+   "data": {
+    "temperatures.csv": "time,unit,degrees,max\n10:00,Cámara 2,3,4\n16:00,Cámara 2,7,4\n10:00,Congelador,-19,-18\n16:00,Congelador,,-18"
+   }
+  },
+  "en": {
+   "title": "Temperature log",
+   "text": "Checks the day's fridge log and warns about out-of-range values or gaps.",
+   "use": "Use it when checking fridge temperatures.",
+   "steps": [
+    "Read data/temperatures.csv: time, unit, degrees and maximum allowed.",
+    "List the readings above the maximum and the times with no entry.",
+    "For each one, say what to check: door, load or breakdown.",
+    "Do not correct or fill in readings: a person signs the log."
+   ],
+   "result": "Fridge 2, 16:00: 7 °C, maximum 4\nCheck the door and the food\n\nNo entry: freezer at 16:00",
+   "data": {
+    "temperatures.csv": "time,unit,degrees,max\n10:00,Fridge 2,3,4\n16:00,Fridge 2,7,4\n10:00,Freezer,-19,-18\n16:00,Freezer,,-18"
+   }
+  },
+  "pt": {
+   "title": "Registo de temperaturas",
+   "text": "Revê o registo das câmaras do dia e avisa de valores fora do limite ou falhas.",
+   "use": "Usar quando se reverem as temperaturas das câmaras.",
+   "steps": [
+    "Lê data/temperatures.csv: hora, câmara, graus e máximo permitido.",
+    "Lista as leituras acima do máximo e as horas sem registo.",
+    "Para cada uma, diz o que verificar: porta, carga ou avaria.",
+    "Não corrijas nem preenchas leituras: o registo é assinado por uma pessoa."
+   ],
+   "result": "Câmara 2, 16:00: 7 °C, máximo 4\nVerificar a porta e os produtos\n\nSem registo: congelador às 16:00",
+   "data": {
+    "temperatures.csv": "time,unit,degrees,max\n10:00,Câmara 2,3,4\n16:00,Câmara 2,7,4\n10:00,Congelador,-19,-18\n16:00,Congelador,,-18"
+   }
+  },
+  "fr": {
+   "title": "Relevé des températures",
+   "text": "Vérifie le relevé du jour et signale les valeurs hors limites ou manquantes.",
+   "use": "À utiliser quand on contrôle les températures des chambres froides.",
+   "steps": [
+    "Lis data/temperatures.csv : heure, appareil, degrés et maximum autorisé.",
+    "Liste les relevés au-dessus du maximum et les heures sans valeur.",
+    "Pour chacun, dis quoi vérifier : porte, charge ou panne.",
+    "Ne corrige et ne complète aucun relevé : une personne signe le registre."
+   ],
+   "result": "Chambre 2, 16 h : 7 °C, maximum 4\nVérifier la porte et les produits\n\nManquant : congélateur à 16 h",
+   "data": {
+    "temperatures.csv": "time,unit,degrees,max\n10:00,Chambre 2,3,4\n16:00,Chambre 2,7,4\n10:00,Congélateur,-19,-18\n16:00,Congélateur,,-18"
+   }
+  }
+ }
+]
