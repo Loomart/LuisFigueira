@@ -576,7 +576,7 @@
   },
   "agriculture": {
     "title": "Agriculture",
-    "intro": "Choisissez une culture et la taille de votre parcelle. Vous verrez quand semer, arroser et tailler, le travail demandé, ce que vous pouvez gagner ou perdre et comment la protéger de la chaleur et du gel.",
+    "intro": "Choisissez une culture et la taille de votre potager. Vous verrez quand semer, arroser et tailler, le travail demandé, la récolte possible pour la famille et comment la protéger de la chaleur et du gel.",
     "plotTitle": "Votre parcelle",
     "groups": {
       "veg": "Légumes",
@@ -618,26 +618,16 @@
         "loam": "Limoneux",
         "clay": "Argileux"
       },
-      "channel": "Mode de vente",
-      "channels": {
-        "wholesale": "À un grossiste ou une coopérative",
-        "direct": "Directement au consommateur"
-      },
       "frostGuard": "La protéger du gel",
-      "frostGuardHelp": "Voile ou aspersion antigel. Gagne environ 2,5 °C, coût ajouté.",
+      "frostGuardHelp": "Voile ou aspersion antigel. Gagne environ 2,5 °C et retire des points pour le matériel.",
       "heatGuard": "La protéger de la chaleur",
-      "heatGuardHelp": "Filet d'ombrage ou kaolin. Retire environ 3 °C, coût ajouté.",
-      "ownLabour": "Je fais le travail moi-même",
-      "ownLabourHelp": "Ne compte pas de salaires et indique votre gain horaire.",
-      "adjust": "Ajuster prix, rendement et coûts",
-      "adjustHelp": "Si vous connaissez vos chiffres, saisissez-les : le résultat sera plus fiable qu'avec des moyennes.",
-      "price": "Prix de vente",
+      "heatGuardHelp": "Filet d'ombrage ou kaolin. Retire environ 3 °C, et des points pour le matériel.",
+      "ownLabour": "Le travail se fait en famille",
+      "ownLabourHelp": "Vos heures ne retirent pas de points.",
+      "adjust": "Ajuster la récolte attendue",
+      "adjustHelp": "Si vous savez ce que donne votre terre, saisissez-le : ce sera plus fiable que la moyenne.",
       "yield": "Rendement attendu",
-      "wage": "Coût de l'heure de travail",
-      "waterPrice": "Prix de l'eau",
-      "rent": "Fermage annuel",
-      "zoneLocal": "Dates de semis selon la zone la plus proche : {{zone}}.",
-      "priceMarket": "Prix réel du marché espagnol. Saisissez le vôtre si vous le connaissez."
+      "zoneLocal": "Dates de semis selon la zone la plus proche : {{zone}}."
     },
     "fit": {
       "good": "Adapté",
@@ -661,8 +651,8 @@
       "seed": "de semence",
       "harvest": "Récolte par an",
       "between": "8 années sur 10, entre {{a}} et {{b}}",
-      "margin": "Bénéfice d'une année normale",
-      "lossProb": "Probabilité de perdre de l'argent : {{p}}",
+      "margin": "Bilan d'une année normale",
+      "lossProb": "Risque que l'effort ne paie pas : {{p}}",
       "hours": "Travail par an",
       "workdays_one": "{{count}} journée de 8 h",
       "workdays_other": "{{count}} journées de 8 h",
@@ -706,47 +696,43 @@
       "none": "Cette culture ne se taille pas. Consacrez ce temps au désherbage, surtout les premières semaines."
     },
     "money": {
-      "title": "Rentabilité probable",
-      "text": "Nous avons simulé 2 000 campagnes avec des récoltes, prix, gelées et canicules différents. Vous gagnez de l'argent dans {{p}} d'entre elles.",
-      "textTree": "Nous avons simulé 2 000 années d'une plantation adulte avec des récoltes, prix, gelées et canicules différents. Vous gagnez de l'argent dans {{p}} d'entre elles, hors investissement initial.",
-      "chart": "Répartition du bénéfice des campagnes simulées",
+      "title": "L'effort en vaut-il la peine ?",
+      "text": "Les points comparent ce que donne la récolte à ce que vous y mettez : plants, engrais, eau et matériel. Au-dessus de zéro, ça vaut la peine. C'est le cas dans {{p}} des 2 000 campagnes simulées.",
+      "textTree": "Les points comparent ce que donne la récolte à ce que vous y mettez : engrais, eau et matériel. Au-dessus de zéro, ça vaut la peine. Avec des plantes adultes, c'est le cas dans {{p}} des 2 000 années simulées, hors effort de plantation.",
+      "chart": "Répartition du bilan des campagnes simulées",
       "median": "Année normale",
-      "loss": "Vous perdez de l'argent",
-      "gain": "Vous gagnez de l'argent",
+      "loss": "Ne vaut pas la peine",
+      "gain": "Vaut la peine",
       "bad": "Mauvaise année",
       "badNote": "1 sur 10 est pire",
       "normal": "Année normale",
       "normalNote": "La moitié fait mieux, l'autre moins bien",
       "great": "Bonne année",
       "greatNote": "1 sur 10 est meilleure",
-      "breakEven": "Prix d'équilibre",
-      "breakEvenNote": "Nous utilisons {{price}}/kg en moyenne",
-      "perHour": "Votre gain horaire",
-      "perHourNote": "Bénéfice divisé par vos heures",
-      "costs": "Où va l'argent chaque année",
+      "costs": "Ce que vous y mettez chaque année",
       "cost": {
-        "labour": "Main-d'œuvre",
+        "labour": "Travail d'autres personnes",
         "inputs": "Plants, engrais et traitements",
         "machine": "Machines",
         "water": "Eau",
         "protection": "Protection climatique",
         "rent": "Fermage",
-        "overhead": "Assurances et frais généraux"
+        "overhead": "Divers"
       },
       "total": "Total",
-      "orchard": "Quand récupérez-vous l'investissement ?",
-      "orchardText": "Planter et installer l'irrigation coûte environ {{invest}}. Une plantation dure environ {{life}} ans et s'amortit dans {{p}} des cas.",
+      "orchard": "Au bout de combien d'années la plantation vaut-elle la peine ?",
+      "orchardText": "Planter et installer l'arrosage représente environ {{invest}}. Une plantation dure environ {{life}} ans et finit par valoir la peine dans {{p}} des cas.",
       "payback_one": "Il faut en général {{count}} an.",
       "payback_other": "Il faut en général {{count}} ans.",
-      "noPayback": "En général, il n'est pas récupéré en {{life}} ans.",
+      "noPayback": "En général, ce n'est pas compensé en {{life}} ans.",
       "year": "Année",
-      "medianLine": "Cas normal, total cumulé",
+      "medianLine": "Cas normal, points cumulés",
       "band": "8 cas sur 10",
-      "note": "Hors aides de la PAC, impôts et inflation. C'est une indication, pas un conseil en investissement : demandez des devis avant de dépenser."
+      "note": "Les points sont une mesure propre à cette page pour comparer les cultures, à titre indicatif."
     },
     "time": {
       "title": "Temps de travail",
-      "text": "Environ {{total}} heures par an : {{care}} d'entretien et {{harvest}} de récolte et vente. Les petites parcelles demandent plus de temps au mètre, car presque tout se fait à la main.",
+      "text": "Environ {{total}} heures par an : {{care}} d'entretien et {{harvest}} de récolte. Les petits potagers demandent plus de temps au mètre, car presque tout se fait à la main.",
       "chart": "Heures de travail par mois"
     },
     "climate": {
@@ -929,15 +915,15 @@
       }
     },
     "compare": {
-      "title": "Ce qui rapporte le plus sur votre parcelle",
-      "text": "Les 34 cultures avec votre surface, climat et façon de travailler, chacune avec son meilleur type de plante. D'abord celles adaptées à votre climat. Pour les arbres et la vigne, le bénéfice est la moyenne annuelle, investissement déduit.",
+      "title": "Ce qui réussit le mieux dans votre potager",
+      "text": "Les 34 cultures avec votre surface et votre climat, chacune avec son meilleur type de plante. D'abord celles adaptées à votre climat. Pour les arbres, la vigne, les framboises et les mûres, la récolte est celle de plantes adultes et le bilan est la moyenne annuelle, plantation comprise.",
       "crop": "Culture",
       "fit": "Dans votre climat",
-      "margin": "Bénéfice par an",
-      "risk": "Risque de perte",
+      "margin": "Bilan par an",
       "hours": "Travail",
       "water": "Eau",
-      "first": "Première récolte"
+      "first": "Première récolte",
+      "harvest": "Récolte par an"
     },
     "sources": {
       "title": "D'où viennent les chiffres",
@@ -946,13 +932,13 @@
       "faoFrost": "FAO : protection contre le gel",
       "aemet": "AEMET : climat moyen de six stations, surtout de 1981 à 2010",
       "esyrce": "Ministère espagnol de l'Agriculture (ESYRCE) : rendements moyens",
-      "imida": "IMIDA, Murcie : investissement et densités des vergers",
-      "aemo": "AEMO 2026 : coûts de l'oliveraie",
-      "estimates": "Sauf les prix indiqués comme prix de marché, prix, heures, dépenses et seuils de chaleur sont des estimations. Le climat est celui des années passées et les étés sont déjà plus chauds : le risque réel peut être supérieur. Avant de décider, consultez un technicien ou une coopérative locale. Les jours de pépinière, les quantités de semence, le séchage, la rotation et les rendements de transformation sont aussi des estimations. Le climat de votre commune vient d'un modèle, pas d'un thermomètre : il peut geler davantage dans les creux.",
+      "imida": "IMIDA, Murcie : plantation et densités des vergers",
+      "aemo": "AEMO 2026 : travail et intrants de l'oliveraie",
+      "estimates": "Points, heures et seuils de chaleur sont des estimations. Le climat est celui des années passées et les étés sont déjà plus chauds : le risque réel peut être supérieur. Avant de décider, consultez un technicien ou une coopérative locale. Les jours de pépinière, les quantités de semence, le séchage, la rotation et les rendements de transformation sont aussi des estimations. Le climat de votre commune vient d'un modèle, pas d'un thermomètre : il peut geler davantage dans les creux.",
       "germination": "Université de Californie : température du sol pour la levée",
       "oilYield": "Junta de Andalucía : rendement en huile des olives, campagne 2025/26",
       "openMeteo": "Open-Meteo : prévisions et dix ans de climat local (CC BY 4.0)",
-      "euPrices": "Commission européenne : prix agricoles espagnols, actualisés chaque jour",
+      "euPrices": "Commission européenne : données agricoles espagnoles, actualisées chaque jour",
       "aemetWarnings": "AEMET : alertes officielles, actualisées toutes les heures",
       "sigpac": "SIGPAC, FEGA : parcelles agricoles (CC BY 4.0)"
     },
@@ -1455,7 +1441,7 @@
       "madeNote": "Issu de la récolte d'une année normale",
       "pestsNote": "N'utilisez que des produits autorisés pour votre culture et respectez le délai avant récolte.",
       "register": "Registre officiel espagnol",
-      "note": "La rentabilité de cette page correspond à la vente de la récolte brute. Faire de l'huile, du vin ou de la farine a d'autres coûts, permis et prix.",
+      "note": "Le bilan en points de cette page compte la récolte telle qu'elle sort du champ, sans en faire d'huile, de vin ou de farine.",
       "runnersNote": "3 % de plus en cas de perte. Commandez-les quelques mois à l'avance."
     },
     "place": {
@@ -1487,13 +1473,16 @@
       "parcelName": "votre parcelle",
       "privacy": "Le lieu est envoyé à Open-Meteo et, si vous cherchez une parcelle, sa position ou sa référence au SIGPAC. Si vous avez accepté les cookies de préférences, le climat de vos derniers lieux est conservé dans ce navigateur."
     },
-    "market": {
-      "used": "Le prix est celui payé à l'agriculteur en Espagne pendant vos mois de récolte, en moyenne sur trois ans : {{price}}/kg.",
-      "usedYear": "Le prix vient de la moyenne du marché espagnol sur douze mois : {{price}}/kg.",
-      "known": "Pour référence, le marché espagnol.",
-      "packed": "Le prix agriculteur est une estimation : seul le prix emballé départ station est publié, en général plus élevé.",
-      "last": "Dernière donnée : {{price}}/kg (semaine du {{date}}). Source : Commission européenne.",
-      "lastOil": "Calculé à partir de l'huile d'olive vierge : 19 % de rendement et 5 centimes par kilo de trituration. Dernier prix de l'huile : {{price}}/kg (semaine du {{date}}). Source : Commission européenne."
+    "points": "{{n}} pts",
+    "harvest": {
+      "title": "Ce que vous pouvez récolter",
+      "text": "Récolte de {{name}} sur 2 000 années simulées, avec gel, canicules et années plus ou moins bonnes.",
+      "textTree": "Récolte de {{name}} sur 2 000 années simulées avec des plantes adultes, avec gel, canicules et années plus ou moins bonnes.",
+      "week": "Par semaine de cueillette",
+      "weekNote": "Du {{a}} au {{b}}, en moyenne",
+      "plant": "Par plante",
+      "plantNote": "En année normale",
+      "tip": "Si c'est trop à manger frais, voyez dans les étapes comment conserver ou transformer, ou cultivez moins de surface."
     }
   },
   "fuel": {

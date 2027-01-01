@@ -18,8 +18,8 @@ const DIRECT = { priceK: 1.7, sold: 0.85, hoursPerTonne: 12 };
 const BLOCK = 10; // días: una ola de calor o una entrada de aire frío se decide por bloques
 
 export const DEFAULTS = {
-  crop: 'tomato', type: 'salad', area: 1000, zone: 'mediterranean', water: 'irrigated', system: 'drip', soil: 'loam',
-  channel: 'wholesale', ownLabour: false, frostGuard: false, heatGuard: false, wage: 12, rent: 0,
+  crop: 'tomato', type: 'salad', area: 100, zone: 'mediterranean', water: 'irrigated', system: 'drip', soil: 'loam',
+  channel: 'wholesale', ownLabour: true, frostGuard: false, heatGuard: false, wage: 12, rent: 0,
   price: null, yield: null, waterPrice: null,
 };
 export const AREA = { min: 10, max: 5000000 };
@@ -240,7 +240,7 @@ const spread = (months, from, to, amount) => {
 
 /**
  * Plan completo para unas entradas. `runs` = campañas simuladas.
- * Dinero en € para toda la parcela; horas para toda la parcela.
+ * Balance y gastos en € para toda la parcela (la página los enseña como puntos, sin moneda); horas para toda la parcela.
  * `local` = clima del pueblo (localClimate.js) en vez de la zona tipo; `market` = precios de la UE (market.js).
  */
 export const buildPlan = (raw, runs = 2000, { local = null, market = null } = {}) => {
@@ -368,7 +368,7 @@ export const buildPlan = (raw, runs = 2000, { local = null, market = null } = {}
     input, crop, zone, ha, plan, plants, months, climate, fit: suited, orchard, price, quote, waterPrice, yieldHa,
     seedKg: crop.seed ? crop.seed * ha : null,
     water: { m3: waterM3, m3ha: waterM3 / ha },
-    tonnes: { p10: quantile(sortedT, 0.1), p50: quantile(sortedT, 0.5), p90: quantile(sortedT, 0.9), mean: meanT },
+    tonnes: { sorted: sortedT, p10: quantile(sortedT, 0.1), p50: quantile(sortedT, 0.5), p90: quantile(sortedT, 0.9), mean: meanT },
     costs: yearCosts, costTotal,
     breakEven: meanT > 0 ? costTotal / (meanT * 1000 * sold) : null,
     margin: {

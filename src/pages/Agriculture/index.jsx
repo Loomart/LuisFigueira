@@ -14,7 +14,7 @@ import { Histogram, MonthBars, PathChart } from './Charts';
 import { makeFormat } from './format';
 import { readParams, writeParams } from './params';
 import { usePlace } from './usePlace';
-import { SERIES, fetchMarket } from '../../lib/agriculture/market';
+import { fetchMarket } from '../../lib/agriculture/market';
 import './Agriculture.css';
 
 const SOURCES = [
@@ -38,7 +38,7 @@ const Tile = ({ label, value, note, tone }) => (
 );
 const Steps = ({ items }) => <ul className="ag-steps">{Array.isArray(items) && items.map((x) => <li key={x}>{x}</li>)}</ul>;
 
-/** Agricultura (/agricultura): planificador de cultivos con calendario, riego, podas, rentabilidad y clima. */
+/** Agricultura (/agricultura): planificador de cultivos con calendario, riego, podas, cosecha y clima. */
 const Agriculture = () => {
   const { t, i18n } = useTranslation();
   const a = useCallback((key, o) => t(`agriculture.${key}`, o), [t]);
@@ -64,13 +64,14 @@ const Agriculture = () => {
   const changeForm = (patch) => { if (patch.zone) site.dropZone(); change(patch); };
   const result = useMemo(() => buildPlan(input, 2000, extra), [input, extra]);
   const bins = useMemo(() => histogram(result.margin.sorted), [result]);
-  const f = useMemo(() => makeFormat(i18n.language), [i18n.language]);
+  const harvestBins = useMemo(() => histogram(result.tonnes.sorted), [result]);
+  const f = useMemo(() => makeFormat(i18n.language, (n) => a('points', { n })), [i18n.language, a]);
 
-  const { crop, plan, orchard, margin, hours, water, climate, fit, months } = result;
+  const { crop, plan, orchard, margin, tonnes, hours, water, climate, fit, months } = result;
+  const weeks = (plan.harvest[1] - plan.harvest[0]) / 7;
   const name = a(`crops.${crop.id}.name`);
   const monthNames = months.map((m) => f.month(m.month));
   const guardGroup = guardOf(crop);
-  const perHour = (v) => v / Math.max(1, hours.total);
   const risk = (list) => list.map((v, m) => ({ v, m })).filter((x) => x.v >= 0.01);
 
   return (
@@ -94,13 +95,31 @@ const Agriculture = () => {
         <div className="ag-tiles ag-tiles-3">
           <Tile label={a('tiles.plants')} value={result.plants ? f.int(result.plants) : `${f.num(result.seedKg)} kg`} note={crop.spacing ? a('tiles.spacing', { row: f.num(crop.spacing[0]), plant: f.num(crop.spacing[1]) }) : a('tiles.seed')} />
           <Tile label={a('tiles.harvest')} value={f.kg(result.tonnes.p50)} note={a('tiles.between', { a: f.kg(result.tonnes.p10), b: f.kg(result.tonnes.p90) })} />
-          <Tile label={a('tiles.margin')} value={f.money(margin.p50)} note={a('tiles.lossProb', { p: f.pct(margin.lossProb) })} tone={margin.p50 < 0 ? 'bad' : 'good'} />
+          <Tile label={a('tiles.margin')} value={f.points(margin.p50)} note={a('tiles.lossProb', { p: f.pct(margin.lossProb) })} tone={margin.p50 < 0 ? 'bad' : 'good'} />
           <Tile label={a('tiles.hours')} value={`${f.int(hours.total)} h`} note={a('tiles.workdays', { count: Math.max(1, Math.round(hours.total / 8)) })} />
           <Tile label={a('tiles.water')} value={`${f.int(water.m3)} m³`} note={input.water === 'rainfed' ? a('tiles.rainfed') : `${f.int(water.m3ha)} m³/ha`} />
           {orchard
             ? <Tile label={a('tiles.first')} value={a('years', { count: orchard.firstHarvest })} note={a('tiles.full', { n: orchard.fullHarvest })} />
             : <Tile label={a('tiles.first')} value={a('days', { count: result.days.first })} note={a('tiles.last', { n: result.days.last })} />}
         </div>
+      </section>
+
+      <section aria-labelledby="ag-harvest">
+        <h2 id="ag-harvest">{a('harvest.title')}</h2>
+        <p>{a(orchard ? 'harvest.textTree' : 'harvest.text', { name: name.toLowerCase() })}</p>
+        <Histogram
+          bins={harvestBins} fmt={f.kg} label={a('harvest.title')}
+          marks={[{ v: tonnes.p50, label: a('money.median') }]}
+          describe={(b) => <>{f.kg(Math.max(0, b.from))} – {f.kg(b.to)}: <strong>{f.pct(b.share)}</strong></>}
+        />
+        <div className="ag-tiles">
+          <Tile label={a('money.bad')} value={f.kg(tonnes.p10)} note={a('money.badNote')} />
+          <Tile label={a('money.normal')} value={f.kg(tonnes.p50)} note={a('money.normalNote')} />
+          <Tile label={a('money.great')} value={f.kg(tonnes.p90)} note={a('money.greatNote')} />
+          {weeks >= 2 && <Tile label={a('harvest.week')} value={f.kg(tonnes.p50 / weeks)} note={a('harvest.weekNote', { a: f.day(plan.harvest[0]), b: f.day(plan.harvest[1]) })} />}
+          {result.plants && <Tile label={a('harvest.plant')} value={f.kg(tonnes.p50 / result.plants)} note={a('harvest.plantNote')} />}
+        </div>
+        <p className="ag-note">{a('harvest.tip')}</p>
       </section>
 
       <section aria-labelledby="ag-process">
@@ -161,17 +180,15 @@ const Agriculture = () => {
         <h2 id="ag-money">{a('money.title')}</h2>
         <p>{a(orchard ? 'money.textTree' : 'money.text', { p: f.pct(1 - margin.lossProb) })}</p>
         <Histogram
-          bins={bins} fmt={f.money} label={a('money.chart')}
+          bins={bins} fmt={f.points} label={a('money.chart')}
           marks={[{ v: margin.p50, label: a('money.median') }]}
-          describe={(b) => <>{f.money(b.from)} – {f.money(b.to)}: <strong>{f.pct(b.share)}</strong></>}
+          describe={(b) => <>{f.points(b.from)} – {f.points(b.to)}: <strong>{f.pct(b.share)}</strong></>}
         />
         <p className="ag-legend"><span><i className="ag-neg" />{a('money.loss')}</span><span><i className="ag-pos" />{a('money.gain')}</span></p>
         <div className="ag-tiles">
-          <Tile label={a('money.bad')} value={f.money(margin.p10)} note={a('money.badNote')} tone={margin.p10 < 0 ? 'bad' : 'good'} />
-          <Tile label={a('money.normal')} value={f.money(margin.p50)} note={a('money.normalNote')} tone={margin.p50 < 0 ? 'bad' : 'good'} />
-          <Tile label={a('money.great')} value={f.money(margin.p90)} note={a('money.greatNote')} tone={margin.p90 < 0 ? 'bad' : 'good'} />
-          <Tile label={a('money.breakEven')} value={result.breakEven ? `${f.money2(result.breakEven)}/kg` : '–'} note={a('money.breakEvenNote', { price: f.money2(result.price) })} />
-          {input.ownLabour && <Tile label={a('money.perHour')} value={`${f.money2(perHour(margin.p50))}/h`} note={a('money.perHourNote')} tone={margin.p50 < 0 ? 'bad' : 'good'} />}
+          <Tile label={a('money.bad')} value={f.points(margin.p10)} note={a('money.badNote')} tone={margin.p10 < 0 ? 'bad' : 'good'} />
+          <Tile label={a('money.normal')} value={f.points(margin.p50)} note={a('money.normalNote')} tone={margin.p50 < 0 ? 'bad' : 'good'} />
+          <Tile label={a('money.great')} value={f.points(margin.p90)} note={a('money.greatNote')} tone={margin.p90 < 0 ? 'bad' : 'good'} />
         </div>
 
         <h3>{a('money.costs')}</h3>
@@ -180,30 +197,22 @@ const Agriculture = () => {
             <li key={c}>
               <span>{a(`money.cost.${c}`)}</span>
               <i aria-hidden="true"><b style={{ width: `${(result.costs[c] / result.costTotal) * 100}%` }} /></i>
-              <strong>{f.money(result.costs[c])}</strong>
+              <strong>{f.points(result.costs[c])}</strong>
             </li>
           ))}
-          <li className="ag-total"><span>{a('money.total')}</span><i aria-hidden="true" /><strong>{f.money(result.costTotal)}</strong></li>
+          <li className="ag-total"><span>{a('money.total')}</span><i aria-hidden="true" /><strong>{f.points(result.costTotal)}</strong></li>
         </ul>
 
         {orchard && (
           <>
             <h3>{a('money.orchard')}</h3>
-            <p>{a('money.orchardText', { invest: f.money(orchard.invest), life: orchard.life, p: f.pct(orchard.recovered) })} {orchard.payback ? a('money.payback', { count: orchard.payback }) : a('money.noPayback', { life: orchard.life })}</p>
+            <p>{a('money.orchardText', { invest: f.points(orchard.invest), life: orchard.life, p: f.pct(orchard.recovered) })} {orchard.payback ? a('money.payback', { count: orchard.payback }) : a('money.noPayback', { life: orchard.life })}</p>
             <PathChart
-              path={orchard.path} invest={orchard.invest} fmt={f.money} label={a('money.orchard')} yearLabel={a('money.year')}
-              describe={(r) => <>{a('money.year')} {r.year}: <strong>{f.money(r.p50)}</strong> ({f.money(r.p10)} – {f.money(r.p90)})</>}
+              path={orchard.path} invest={orchard.invest} fmt={f.points} label={a('money.orchard')} yearLabel={a('money.year')}
+              describe={(r) => <>{a('money.year')} {r.year}: <strong>{f.points(r.p50)}</strong> ({f.points(r.p10)} – {f.points(r.p90)})</>}
             />
             <p className="ag-legend"><span><i className="ag-key-line" />{a('money.medianLine')}</span><span><i className="ag-key-band" />{a('money.band')}</span></p>
           </>
-        )}
-        {result.quote && (
-          <p className="ag-note">
-            {result.quote.usable && !input.price
-              ? a(result.quote.stored ? 'market.usedYear' : 'market.used', { price: f.money2(result.quote.price) })
-              : a(SERIES[result.quote.id].price ? 'market.known' : 'market.packed')}
-            {' '}{a(`market.last${crop.id === 'olive' ? 'Oil' : ''}`, { price: f.money2(result.quote.last.price), date: f.date(result.quote.last.date) })}
-          </p>
         )}
         <p className="ag-note">{a('money.note')}</p>
       </section>

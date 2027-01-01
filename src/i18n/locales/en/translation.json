@@ -576,7 +576,7 @@
   },
   "agriculture": {
     "title": "Farming",
-    "intro": "Choose a crop and the size of your plot. You'll see when to sow, water and prune, how much work it takes, what you could earn or lose, and how to protect it from heat and frost.",
+    "intro": "Choose a crop and the size of your garden. You'll see when to sow, water and prune, how much work it takes, what harvest your family could get, and how to protect it from heat and frost.",
     "plotTitle": "Your plot",
     "groups": {
       "veg": "Vegetables",
@@ -618,26 +618,16 @@
         "loam": "Loam",
         "clay": "Clay"
       },
-      "channel": "How you sell",
-      "channels": {
-        "wholesale": "To a packer or co-op",
-        "direct": "Direct to consumers"
-      },
       "frostGuard": "Protect it from frost",
-      "frostGuardHelp": "Fleece or anti-frost sprinklers. Adds about 2.5 °C, and its cost.",
+      "frostGuardHelp": "Fleece or anti-frost sprinklers. Adds about 2.5 °C and takes off points for the materials.",
       "heatGuard": "Protect it from heat",
-      "heatGuardHelp": "Shade net or kaolin. Takes off about 3 °C, and adds its cost.",
-      "ownLabour": "I do the work myself",
-      "ownLabourHelp": "Leaves out wages and tells you what you make per hour.",
-      "adjust": "Adjust price, yield and costs",
-      "adjustHelp": "If you know your own figures, type them in: the result will be more reliable than with averages.",
-      "price": "Selling price",
+      "heatGuardHelp": "Shade net or kaolin. Takes off about 3 °C, and points for the materials.",
+      "ownLabour": "The family does the work",
+      "ownLabourHelp": "Your hours don't take off points.",
+      "adjust": "Adjust the expected yield",
+      "adjustHelp": "If you know what your land gives, type it in: the result will be more reliable than the average.",
       "yield": "Expected yield",
-      "wage": "Labour cost per hour",
-      "waterPrice": "Water price",
-      "rent": "Land rent per year",
-      "zoneLocal": "Sowing dates follow the most similar area: {{zone}}.",
-      "priceMarket": "Actual Spanish market price. Enter your own if you know it."
+      "zoneLocal": "Sowing dates follow the most similar area: {{zone}}."
     },
     "fit": {
       "good": "Good fit",
@@ -661,8 +651,8 @@
       "seed": "of seed",
       "harvest": "Harvest per year",
       "between": "8 years in 10, between {{a}} and {{b}}",
-      "margin": "Profit in a typical year",
-      "lossProb": "Chance of losing money: {{p}}",
+      "margin": "Balance in a typical year",
+      "lossProb": "Chance it isn't worth it: {{p}}",
       "hours": "Work per year",
       "workdays_one": "{{count}} 8-hour day",
       "workdays_other": "{{count}} 8-hour days",
@@ -706,47 +696,43 @@
       "none": "This crop isn't pruned. Spend that time weeding, above all in the first weeks."
     },
     "money": {
-      "title": "Likely profit",
-      "text": "We simulated 2,000 seasons with different yields, prices, frosts and heatwaves. You make money in {{p}} of them.",
-      "textTree": "We simulated 2,000 years of a mature orchard with different yields, prices, frosts and heatwaves. You make money in {{p}} of them, before the initial investment.",
-      "chart": "Spread of profit across simulated seasons",
+      "title": "Is it worth the effort?",
+      "text": "Points compare what the harvest gives with what you put in: plants, fertiliser, water and materials. Above zero, it's worth it. That happens in {{p}} of 2,000 simulated seasons.",
+      "textTree": "Points compare what the harvest gives with what you put in: fertiliser, water and materials. Above zero, it's worth it. With mature plants that happens in {{p}} of 2,000 simulated years, not counting the effort of planting.",
+      "chart": "Spread of the balance across simulated seasons",
       "median": "Typical year",
-      "loss": "You lose money",
-      "gain": "You make money",
+      "loss": "Not worth it",
+      "gain": "Worth it",
       "bad": "Bad year",
       "badNote": "1 in 10 is worse",
       "normal": "Typical year",
       "normalNote": "Half do better, half worse",
       "great": "Good year",
       "greatNote": "1 in 10 is better",
-      "breakEven": "Break-even price",
-      "breakEvenNote": "We use {{price}}/kg on average",
-      "perHour": "What you make per hour",
-      "perHourNote": "Profit divided by your hours",
-      "costs": "Where the money goes each year",
+      "costs": "What you put in each year",
       "cost": {
-        "labour": "Labour",
+        "labour": "Other people's work",
         "inputs": "Plants, fertiliser and treatments",
         "machine": "Machinery",
         "water": "Water",
         "protection": "Weather protection",
         "rent": "Land rent",
-        "overhead": "Insurance and overheads"
+        "overhead": "Other"
       },
       "total": "Total",
-      "orchard": "When do you get your investment back?",
-      "orchardText": "Planting and setting up irrigation costs about {{invest}}. An orchard lasts about {{life}} years and pays for itself in {{p}} of cases.",
+      "orchard": "When does planting pay off?",
+      "orchardText": "Planting and setting up irrigation takes about {{invest}}. A plantation lasts about {{life}} years and ends up worth it in {{p}} of cases.",
       "payback_one": "It typically takes {{count}} year.",
       "payback_other": "It typically takes {{count}} years.",
-      "noPayback": "Typically you don't get it back within those {{life}} years.",
+      "noPayback": "Typically it isn't made up within those {{life}} years.",
       "year": "Year",
-      "medianLine": "Typical case, running total",
+      "medianLine": "Typical case, running total of points",
       "band": "8 in 10 cases",
-      "note": "Leaves out CAP subsidies, taxes and inflation. This is guidance, not investment advice: get quotes before you spend."
+      "note": "Points are this page's own measure for comparing crops, and are only a guide."
     },
     "time": {
       "title": "Working time",
-      "text": "About {{total}} hours a year: {{care}} of care and {{harvest}} of harvesting and selling. Small plots take longer per metre, as nearly everything is done by hand.",
+      "text": "About {{total}} hours a year: {{care}} of care and {{harvest}} of harvesting. Small gardens take longer per metre, as nearly everything is done by hand.",
       "chart": "Hours of work per month"
     },
     "climate": {
@@ -929,15 +915,15 @@
       }
     },
     "compare": {
-      "title": "What pays best on your plot",
-      "text": "All 34 crops with your size, climate and way of working, each with its best plant type. Those that suit your climate come first. For trees and vines, profit is the yearly average after paying for the investment.",
+      "title": "What grows best in your garden",
+      "text": "All 34 crops with your size and climate, each with its best plant type. Those that suit your climate come first. For trees, vines, raspberries and blackberries, the harvest is from mature plants and the balance is the yearly average, planting effort included.",
       "crop": "Crop",
       "fit": "In your climate",
-      "margin": "Profit per year",
-      "risk": "Risk of loss",
+      "margin": "Balance per year",
       "hours": "Work",
       "water": "Water",
-      "first": "First harvest"
+      "first": "First harvest",
+      "harvest": "Harvest per year"
     },
     "sources": {
       "title": "Where the numbers come from",
@@ -946,13 +932,13 @@
       "faoFrost": "FAO: frost protection",
       "aemet": "AEMET: average climate at six stations, mostly 1981 to 2010",
       "esyrce": "Spanish Ministry of Agriculture (ESYRCE): average yields in Spain",
-      "imida": "IMIDA, Murcia: orchard investment and spacing",
-      "aemo": "AEMO 2026: olive growing costs",
-      "estimates": "Except for prices we mark as market prices, prices, hours, expenses and heat limits are rough estimates. The climate data is from past years and summers are already hotter, so the real heat risk may be higher. Before deciding, check with a local adviser or co-op. Nursery days, seed quantities, curing, rotation and processing yields are estimates too. Your town's climate comes from a model, not a thermometer: hollows can get more frost.",
+      "imida": "IMIDA, Murcia: orchard planting and spacing",
+      "aemo": "AEMO 2026: work and inputs in olive growing",
+      "estimates": "Points, hours and heat limits are rough estimates. The climate data is from past years and summers are already hotter, so the real heat risk may be higher. Before deciding, check with a local adviser or co-op. Nursery days, seed quantities, curing, rotation and processing yields are estimates too. Your town's climate comes from a model, not a thermometer: hollows can get more frost.",
       "germination": "University of California: soil temperature for seed germination",
       "oilYield": "Junta de Andalucía: oil yield of olives, 2025/26 season",
       "openMeteo": "Open-Meteo: forecast and ten years of climate for your town (CC BY 4.0)",
-      "euPrices": "European Commission: Spanish farm prices, refreshed daily",
+      "euPrices": "European Commission: Spanish farm data, refreshed daily",
       "aemetWarnings": "AEMET: official warnings, refreshed hourly",
       "sigpac": "SIGPAC, FEGA: farm plots (CC BY 4.0)"
     },
@@ -1455,7 +1441,7 @@
       "madeNote": "From a normal year's harvest",
       "pestsNote": "Use only products authorised for your crop and respect the waiting period before harvest.",
       "register": "Spain's official register",
-      "note": "The profit on this page is for selling the harvest unprocessed. Making oil, wine or flour has its own costs, permits and prices.",
+      "note": "The points balance on this page counts the harvest as it leaves the field, before making oil, wine or flour.",
       "runnersNote": "3 % extra in case some fail. Order them a few months ahead."
     },
     "place": {
@@ -1487,13 +1473,16 @@
       "parcelName": "your plot",
       "privacy": "The place is sent to Open-Meteo and, if you look up a plot, its position or reference to SIGPAC. If you accepted preference cookies, the climate of your last places is kept in this browser."
     },
-    "market": {
-      "used": "The price is what farmers are paid in Spain in your harvest months, averaged over the last three years: {{price}}/kg.",
-      "usedYear": "The price comes from the Spanish market average over the last twelve months: {{price}}/kg.",
-      "known": "For reference, the Spanish market.",
-      "packed": "The farmer's price is an estimate: only the packed price leaving the warehouse is published, which is usually higher.",
-      "last": "Latest figure: {{price}}/kg (week of {{date}}). Source: European Commission.",
-      "lastOil": "It is worked out from virgin olive oil: 19 % yield and 5 cents per kilo for milling. Latest oil price: {{price}}/kg (week of {{date}}). Source: European Commission."
+    "points": "{{n}} pts",
+    "harvest": {
+      "title": "What you could harvest",
+      "text": "Harvest of {{name}} over 2,000 simulated years, with frosts, heatwaves, and better and worse years.",
+      "textTree": "Harvest of {{name}} over 2,000 simulated years with mature plants, with frosts, heatwaves, and better and worse years.",
+      "week": "Per week of picking",
+      "weekNote": "From {{a}} to {{b}}, on average",
+      "plant": "Per plant",
+      "plantNote": "In a typical year",
+      "tip": "If it's too much to eat fresh, see the steps for storing or processing it, or grow a smaller area."
     }
   },
   "fuel": {

@@ -576,7 +576,7 @@
   },
   "agriculture": {
     "title": "Agricultura",
-    "intro": "Escolha uma cultura e o tamanho da parcela. Verá quando semear, regar e podar, quanto trabalho dá, o que pode ganhar ou perder e como a proteger do calor e das geadas.",
+    "intro": "Escolha uma cultura e o tamanho da horta. Verá quando semear, regar e podar, quanto trabalho dá, que colheita pode vir a ter em casa e como a proteger do calor e das geadas.",
     "plotTitle": "A sua parcela",
     "groups": {
       "veg": "Horta",
@@ -618,26 +618,16 @@
         "loam": "Franco",
         "clay": "Argiloso"
       },
-      "channel": "Como vende",
-      "channels": {
-        "wholesale": "A armazém ou cooperativa",
-        "direct": "Direto ao consumidor"
-      },
       "frostGuard": "Protegê-la das geadas",
-      "frostGuardHelp": "Manta térmica ou rega antigeada. Sobe cerca de 2,5 °C e soma o custo.",
+      "frostGuardHelp": "Manta térmica ou rega antigeada. Sobe cerca de 2,5 °C e tira pontos pelo material.",
       "heatGuard": "Protegê-la do calor",
-      "heatGuardHelp": "Rede de sombra ou caulino. Baixa cerca de 3 °C e soma o custo.",
-      "ownLabour": "O trabalho faço-o eu",
-      "ownLabourHelp": "Não conta jornas e diz quanto ganha por hora.",
-      "adjust": "Ajustar preço, colheita e custos",
-      "adjustHelp": "Se conhece os seus números, escreva-os: o resultado será mais fiável do que com as médias.",
-      "price": "Preço de venda",
+      "heatGuardHelp": "Rede de sombra ou caulino. Baixa cerca de 3 °C e tira pontos pelo material.",
+      "ownLabour": "O trabalho é feito em família",
+      "ownLabourHelp": "As vossas horas não tiram pontos.",
+      "adjust": "Ajustar a colheita esperada",
+      "adjustHelp": "Se já sabe quanto dá a sua terra, escreva-o: será mais fiável do que a média.",
       "yield": "Colheita esperada",
-      "wage": "Custo da hora de trabalho",
-      "waterPrice": "Preço da água",
-      "rent": "Renda da terra por ano",
-      "zoneLocal": "Datas de sementeira segundo a zona mais parecida: {{zone}}.",
-      "priceMarket": "Preço real do mercado espanhol. Escreva o seu se o souber."
+      "zoneLocal": "Datas de sementeira segundo a zona mais parecida: {{zone}}."
     },
     "fit": {
       "good": "Dá-se bem",
@@ -661,8 +651,8 @@
       "seed": "de semente",
       "harvest": "Colheita por ano",
       "between": "8 em cada 10 anos, entre {{a}} e {{b}}",
-      "margin": "Lucro num ano normal",
-      "lossProb": "Probabilidade de perder dinheiro: {{p}}",
+      "margin": "Balanço de um ano normal",
+      "lossProb": "Probabilidade de não compensar: {{p}}",
       "hours": "Trabalho por ano",
       "workdays_one": "{{count}} jornada de 8 h",
       "workdays_other": "{{count}} jornadas de 8 h",
@@ -706,47 +696,43 @@
       "none": "Esta cultura não se poda. Dedique esse tempo a tirar ervas daninhas, sobretudo nas primeiras semanas."
     },
     "money": {
-      "title": "Rentabilidade provável",
-      "text": "Simulámos 2000 campanhas com colheitas, preços, geadas e ondas de calor diferentes. Ganha dinheiro em {{p}} delas.",
-      "textTree": "Simulámos 2000 anos de uma plantação adulta com colheitas, preços, geadas e ondas de calor diferentes. Ganha dinheiro em {{p}} deles, sem contar o investimento inicial.",
-      "chart": "Distribuição do lucro nas campanhas simuladas",
+      "title": "Compensa o esforço?",
+      "text": "Os pontos comparam o que a colheita dá com o que lá põe: plantas, adubo, água e material. Acima de zero, compensa. Acontece em {{p}} das 2000 campanhas simuladas.",
+      "textTree": "Os pontos comparam o que a colheita dá com o que lá põe: adubo, água e material. Acima de zero, compensa. Com plantas adultas acontece em {{p}} dos 2000 anos simulados, sem contar o esforço de plantar.",
+      "chart": "Distribuição do balanço nas campanhas simuladas",
       "median": "Ano normal",
-      "loss": "Perde dinheiro",
-      "gain": "Ganha dinheiro",
+      "loss": "Não compensa",
+      "gain": "Compensa",
       "bad": "Ano mau",
       "badNote": "1 em cada 10 é pior",
       "normal": "Ano normal",
       "normalNote": "Metade sai melhor e metade pior",
       "great": "Ano bom",
       "greatNote": "1 em cada 10 é melhor",
-      "breakEven": "Preço para não perder",
-      "breakEvenNote": "Usamos {{price}}/kg em média",
-      "perHour": "O que ganha por hora",
-      "perHourNote": "Lucro dividido pelas suas horas",
-      "costs": "Para onde vai o dinheiro em cada ano",
+      "costs": "O que lá põe em cada ano",
       "cost": {
-        "labour": "Mão de obra",
+        "labour": "Trabalho de outras pessoas",
         "inputs": "Plantas, adubo e tratamentos",
         "machine": "Maquinaria",
         "water": "Água",
         "protection": "Proteção contra o clima",
         "rent": "Renda da terra",
-        "overhead": "Seguros e despesas gerais"
+        "overhead": "Outros"
       },
       "total": "Total",
-      "orchard": "Quando recupera o investimento?",
-      "orchardText": "Plantar e montar a rega custa cerca de {{invest}}. Uma plantação dura uns {{life}} anos e em {{p}} dos casos acaba por se pagar.",
+      "orchard": "Quando compensa ter plantado?",
+      "orchardText": "Plantar e montar a rega são cerca de {{invest}}. Uma plantação dura uns {{life}} anos e em {{p}} dos casos acaba por compensar.",
       "payback_one": "O normal é consegui-lo em {{count}} ano.",
       "payback_other": "O normal é consegui-lo em {{count}} anos.",
-      "noPayback": "O normal é não o recuperar nesses {{life}} anos.",
+      "noPayback": "O normal é não compensar nesses {{life}} anos.",
       "year": "Ano",
-      "medianLine": "Caso normal, dinheiro acumulado",
+      "medianLine": "Caso normal, pontos acumulados",
       "band": "8 em cada 10 casos",
-      "note": "Não inclui ajudas da PAC, impostos nem inflação. É uma orientação, não um conselho de investimento: peça orçamentos antes de gastar."
+      "note": "Os pontos são uma medida própria desta página para comparar culturas e são indicativos."
     },
     "time": {
       "title": "Tempo de trabalho",
-      "text": "Cerca de {{total}} horas por ano: {{care}} de cuidados e {{harvest}} de colheita e venda. Em parcelas pequenas demora-se mais por metro, porque quase tudo é à mão.",
+      "text": "Cerca de {{total}} horas por ano: {{care}} de cuidados e {{harvest}} de colheita. Em hortas pequenas demora-se mais por metro, porque quase tudo é à mão.",
       "chart": "Horas de trabalho por mês"
     },
     "climate": {
@@ -929,15 +915,15 @@
       }
     },
     "compare": {
-      "title": "O que rende mais na sua parcela",
-      "text": "As 34 culturas com o seu tamanho, clima e forma de trabalhar, cada uma com o melhor tipo de planta. Primeiro as que se dão bem no seu clima. Em fruteiras, oliveira e vinha, o lucro é a média anual já com o investimento descontado.",
+      "title": "O que se dá melhor na sua horta",
+      "text": "As 34 culturas com o seu tamanho e clima, cada uma com o melhor tipo de planta. Primeiro as que se dão bem no seu clima. Em fruteiras, oliveira, vinha, framboesa e amora, a colheita é a de plantas adultas e o balanço é a média anual, já com o esforço de plantar.",
       "crop": "Cultura",
       "fit": "No seu clima",
-      "margin": "Lucro por ano",
-      "risk": "Risco de perder",
+      "margin": "Balanço por ano",
       "hours": "Trabalho",
       "water": "Rega",
-      "first": "Primeira colheita"
+      "first": "Primeira colheita",
+      "harvest": "Colheita por ano"
     },
     "sources": {
       "title": "De onde vêm os números",
@@ -946,13 +932,13 @@
       "faoFrost": "FAO: proteção contra as geadas",
       "aemet": "AEMET: clima médio de seis estações, sobretudo de 1981 a 2010",
       "esyrce": "Ministério da Agricultura de Espanha (ESYRCE): colheitas médias",
-      "imida": "IMIDA, Múrcia: investimento e compassos de fruteiras",
-      "aemo": "AEMO 2026: custos do olival",
-      "estimates": "Exceto os preços que indicamos como de mercado, os preços, as horas, as despesas e os limites de calor são estimativas. O clima é o de anos passados e os verões já são mais quentes, por isso o risco real de calor pode ser maior. Para decidir, confirme com um técnico ou cooperativa da sua zona. Também são estimativas os dias de viveiro, a quantidade de semente, a cura, a rotação e o que sai ao transformar a colheita. O clima da sua terra vem de um modelo, não de um termómetro: nas baixas pode gear mais.",
+      "imida": "IMIDA, Múrcia: plantação e compassos de fruteiras",
+      "aemo": "AEMO 2026: trabalho e gastos do olival",
+      "estimates": "Os pontos, as horas e os limites de calor são estimativas. O clima é o de anos passados e os verões já são mais quentes, por isso o risco real de calor pode ser maior. Para decidir, confirme com um técnico ou cooperativa da sua zona. Também são estimativas os dias de viveiro, a quantidade de semente, a cura, a rotação e o que sai ao transformar a colheita. O clima da sua terra vem de um modelo, não de um termómetro: nas baixas pode gear mais.",
       "germination": "Universidade da Califórnia: temperatura do solo para a semente nascer",
       "oilYield": "Junta de Andalucía: azeite que a azeitona dá, campanha 2025/26",
       "openMeteo": "Open-Meteo: previsão e dez anos de clima da sua terra (CC BY 4.0)",
-      "euPrices": "Comissão Europeia: preços agrícolas de Espanha, renovados todos os dias",
+      "euPrices": "Comissão Europeia: dados agrícolas de Espanha, renovados todos os dias",
       "aemetWarnings": "AEMET: avisos oficiais, renovados a cada hora",
       "sigpac": "SIGPAC, FEGA: parcelas agrícolas (CC BY 4.0)"
     },
@@ -1455,7 +1441,7 @@
       "madeNote": "O que sai da colheita de um ano normal",
       "pestsNote": "Use só produtos autorizados para a sua cultura e respeite o intervalo de segurança antes de colher.",
       "register": "Registo oficial de Espanha",
-      "note": "A rentabilidade desta página é a de vender a colheita sem transformar. Fazer azeite, vinho ou farinha tem outros custos, licenças e preços.",
+      "note": "O balanço em pontos desta página conta a colheita tal como sai do campo, sem fazer azeite, vinho ou farinha.",
       "runnersNote": "Mais 3 % para o caso de falhar alguma. Encomende-as uns meses antes."
     },
     "place": {
@@ -1487,13 +1473,16 @@
       "parcelName": "a sua parcela",
       "privacy": "O lugar é enviado ao Open-Meteo e, se procurar uma parcela, a sua posição ou referência ao SIGPAC. Se aceitou os cookies de preferências, o clima dos seus últimos lugares fica guardado neste navegador."
     },
-    "market": {
-      "used": "O preço é o que se paga ao agricultor em Espanha nos meses da sua colheita, média dos últimos três anos: {{price}}/kg.",
-      "usedYear": "O preço vem da média do mercado espanhol nos últimos doze meses: {{price}}/kg.",
-      "known": "Como referência, o mercado espanhol.",
-      "packed": "O preço do agricultor é uma estimativa: só se publica o de saída do armazém, já embalado, que costuma ser maior.",
-      "last": "Último dado: {{price}}/kg (semana de {{date}}). Fonte: Comissão Europeia.",
-      "lastOil": "Calcula-se a partir do azeite virgem: 19 % de rendimento e 5 cêntimos por quilo de moagem. Último dado do azeite: {{price}}/kg (semana de {{date}}). Fonte: Comissão Europeia."
+    "points": "{{n}} pts",
+    "harvest": {
+      "title": "O que pode vir a ter",
+      "text": "Colheita de {{name}} em 2000 anos simulados, com geadas, ondas de calor e anos melhores e piores.",
+      "textTree": "Colheita de {{name}} em 2000 anos simulados com plantas já adultas, com geadas, ondas de calor e anos melhores e piores.",
+      "week": "Por semana de colheita",
+      "weekNote": "Entre {{a}} e {{b}}, em média",
+      "plant": "Por planta",
+      "plantNote": "Num ano normal",
+      "tip": "Se for demasiado para comer fresco, veja nos passos como guardar ou transformar, ou cultive menos metros."
     }
   },
   "fuel": {

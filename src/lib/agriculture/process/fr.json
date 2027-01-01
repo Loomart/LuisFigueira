@@ -80,7 +80,7 @@
    "pests": "Surveillez thrips, pucerons et araignées rouges : les deux premiers apportent des virus. Si le collet noircit et que la plante flétrit, c'est un champignon du sol dû à l'excès d'eau.",
    "harvest": "Coupez aux ciseaux en gardant le pédoncule. Vert, on récolte plus tôt et la plante produit plus ; rouge, il est plus lourd et plus doux. Le Padrón se cueille à 3-5 cm.",
    "store": "Il tient deux à cinq semaines vers 7 °C avec beaucoup d'humidité. Plus froid, des taches creuses apparaissent.",
-   "product": "Poivrons frais calibrés. Les rouges se vendent aussi grillés en conserve, ou séchés et moulus en paprika."
+   "product": "Poivrons frais calibrés. Les rouges se préparent aussi grillés en conserve, ou séchés et moulus en paprika."
   },
   "zucchini": {
    "seed": "Semez une graine par godet, à plat ou sur la tranche. Elle pousse très vite : ne semez pas trop tôt, sinon le plant sera trop grand.",
@@ -90,7 +90,7 @@
    "pests": "La poudre blanche sur les feuilles est l'oïdium. Aleurodes et pucerons portent des virus qui déforment le fruit : arrachez la plante malade.",
    "harvest": "Récoltez tous les jours ou tous les deux jours, à 14-20 cm. Si vous en laissez grossir une, la plante cesse de produire.",
    "store": "La peau se marque très vite : portez des gants et n'empilez pas. Elle tient une à deux semaines entre 5 et 10 °C.",
-   "product": "Courgettes fraîches en caisse, triées par calibre. La fleur se vend aussi, cueillie tôt le matin."
+   "product": "Courgettes fraîches en caisse, triées par calibre. La fleur se mange aussi, cueillie tôt le matin."
   },
   "melon": {
    "seed": "Semez une graine par godet, à chaleur constante. Beaucoup de producteurs achètent des plants greffés sur courge, plus résistants aux champignons du sol.",
@@ -100,7 +100,7 @@
    "pests": "Surveillez pucerons, araignées rouges et oïdium. Si la plante se dessèche d'un coup avec des fruits formés, le problème vient du sol : ne remettez pas de melon là.",
    "harvest": "Le galia et le cantaloup se détachent presque seuls. Le piel de sapo, non : coupez-le quand la feuille voisine sèche et que le dessous jaunit.",
    "store": "Mettez-le à l'ombre et au frais. Le cantaloup tient environ deux semaines ; le piel de sapo, un à deux mois au frais et au sec, vers 10 °C.",
-   "product": "Melons frais à la pièce, triés par poids et teneur en sucre. À partir de 12 degrés Brix, ils se vendent comme sucrés."
+   "product": "Melons frais à la pièce, triés par poids et teneur en sucre. À partir de 12 degrés Brix, ils sont bien sucrés."
   },
   "potato": {
    "seed": "On ne sème pas de graine : on plante un tubercule certifié, sans virus. Laissez-le un mois à la lumière et au frais pour obtenir des germes courts et forts. Coupez les gros avec deux yeux par morceau et laissez sécher la coupe.",
@@ -150,7 +150,7 @@
    "pests": "Regardez les deux feuilles du haut en avril et mai : rouille jaune ou brune et septoriose. Ce sont elles qui remplissent le grain.",
    "harvest": "Moissonnez quand le grain est dur, sous 13 à 14 % d'humidité. Attention au feu : ayez un extincteur et évitez les heures les plus chaudes.",
    "store": "Nettoyez le grain et stockez-le sec, frais et ventilé, dans un local sans restes de l'an passé. Surveillez charançons et température du tas.",
-   "product": "Le blé tendre se moud en farine pour le pain ; le dur donne la semoule pour les pâtes. Le son et la paille se vendent aussi."
+   "product": "Le blé tendre se moud en farine pour le pain ; le dur donne la semoule pour les pâtes. Le son et la paille servent aussi."
   },
   "maize": {
    "seed": "Achetez une semence hybride chaque année et choisissez la précocité selon votre zone : les tardifs produisent plus mais demandent plus de jours chauds.",
@@ -170,7 +170,7 @@
    "pests": "Les oiseaux mangent le semis et les graines mûres. Arrachez l'orobanche avant qu'elle graine : elle reste des années dans le sol.",
    "harvest": "Récoltez quand le dos du capitule est brun et la graine proche de 9 % d'humidité.",
    "store": "Enlevez les débris et stockez au sec, ventilé : une graine humide chauffe et l'huile devient acide.",
-   "product": "L'huilerie extrait l'huile ; le tourteau restant nourrit le bétail. L'oléique résiste mieux à la friture et se paie plus."
+   "product": "L'huilerie extrait l'huile ; le tourteau restant nourrit le bétail. L'oléique résiste mieux à la friture."
   },
   "chickpea": {
    "seed": "Utilisez une semence saine et entière : l'anthracnose se transmet par le grain. Si la terre n'a jamais porté de pois chiche, enrobez-la de sa bactérie (inoculum) pour fixer l'azote.",
@@ -180,7 +180,7 @@
    "pests": "L'anthracnose dessèche tiges et gousses après les pluies de printemps. L'héliothis est une chenille qui perce les gousses.",
    "harvest": "Récoltez quand la plante est jaune et sèche, tôt le matin pour éviter l'ouverture des gousses et la casse.",
    "store": "Nettoyez, triez par taille et gardez au sec. Pour de petites quantités, quelques jours au congélateur tuent les bruches.",
-   "product": "Pois chiches secs en sac ou paquet, payés selon la taille et la cuisson. Aussi cuits en bocal ou en farine."
+   "product": "Pois chiches secs en sac ou paquet. Aussi cuits en bocal ou en farine."
   },
   "olive": {
    "seed": "L'olivier ne se sème pas : il se bouture. La pépinière enracine des rameaux de la variété choisie à la chaleur et à l'humidité, puis les élève en pot jusqu'à obtenir un tronc droit. Pas besoin de greffe.",
@@ -200,7 +200,7 @@
    "pests": "Les pluies de printemps amènent moniliose, criblure et taches ocre. La guêpe de l'amande laisse des fruits secs sur l'arbre : retirez-les et détruisez-les en hiver.",
    "harvest": "Secouez quand l'enveloppe verte est ouverte, même au centre de l'arbre. Le parapluie récolte l'amande sans contact avec le sol.",
    "store": "Écalez-la aussitôt et séchez-la au soleil ou à l'air jusqu'à 6 % d'humidité dans l'amandon. En coque et au sec, elle tient plus d'un an.",
-   "product": "La casserie brise la coque et trie l'amandon par calibre. Il se vend cru, mondé, grillé, en poudre ou pour le nougat. La coque sert de combustible."
+   "product": "La casserie brise la coque et trie l'amandon par calibre. Il se mange cru, mondé, grillé, en poudre ou pour le nougat. La coque sert de combustible."
   },
   "vine": {
    "seed": "Elle ne se sème pas. La pépinière unit une bouture de vigne américaine, résistante au phylloxéra, à un œil du cépage. Ce plant greffé s'enracine un an avant la vente.",
@@ -230,7 +230,7 @@
    "pests": "La drosophile à ailes tachetées pond dans les fruits mûrissants : récoltez tout et ne laissez rien au sol. Avec la pluie, moniliose. Un filet arrête les oiseaux.",
    "harvest": "Cueillez à la main, avec la queue, selon la couleur, en deux ou trois passages. Elle ne mûrit plus une fois cueillie.",
    "store": "Refroidissez-la en moins de quatre heures. Elle tient deux à quatre semaines à 0 °C ; hors du réfrigérateur, deux jours.",
-   "product": "Cerises fraîches par calibre : plus elles sont grosses, mieux elles se paient. Le reste va en confiture, liqueur, sirop ou surgelé."
+   "product": "Cerises fraîches par calibre. Le reste va en confiture, liqueur, sirop ou surgelé."
   },
   "peach": {
    "seed": "Le pied vient de graines de pêcher ou de boutures d'un hybride avec l'amandier, qui supporte mieux le calcaire et la replantation.",
@@ -290,7 +290,7 @@
    "pests": "Acariens et pucerons en été. Graisse et rouille suivent les orages. La bruche pond au champ et sort au stockage.",
    "harvest": "Arrachez quand la plupart des gousses sont sèches, laissez quelques jours au soleil et battez. Tôt le matin, pour éviter qu'elles s'ouvrent.",
    "store": "Nettoyez et ôtez les grains cassés. Gardez au sec et au frais ; quelques jours au congélateur tuent la bruche pour de petites quantités.",
-   "product": "Haricot sec en paquet ou en sac, payé selon calibre, finesse de peau et origine. Aussi cuit en bocal."
+   "product": "Haricot sec en paquet ou en sac. Aussi cuit en bocal."
   },
   "pumpkin": {
    "seed": "Semez une graine par grand godet, pointe en bas. Elle pousse vite : trois semaines suffisent.",
@@ -310,7 +310,7 @@
    "pests": "Le botrytis, moisissure grise, pourrit les fruits par temps humide : aérez et retirez les fruits touchés. Surveillez acariens, thrips et limaces.",
    "harvest": "Cueillez tous les deux ou trois jours, tôt, avec le pédoncule et bien rouge : elle ne mûrit plus ensuite. Mettez-la directement en barquette.",
    "store": "Refroidissez en une à deux heures et ne lavez qu'au moment de manger. Elle se garde cinq à sept jours entre 0 et 2 °C.",
-   "product": "Fraise en barquette, payée selon calibre, couleur et date : la précoce vaut plus. Mûre ou petite, elle va en confiture, surgelé ou smoothie."
+   "product": "Fraise en barquette. Mûre ou petite, elle va en confiture, surgelé ou smoothie."
   },
   "raspberry": {
    "seed": "On ne le sème pas : il se multiplie par drageons. Achetez des plants certifiés sans virus ; le type d'automne fructifie dès la première année et se taille facilement.",

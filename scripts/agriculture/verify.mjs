@@ -134,8 +134,13 @@ check(buildPlan({ crop: 'avocado', zone: 'mountain' }).fit.level === 'poor', 'El
 check(buildPlan({ crop: 'avocado', zone: 'subtropical' }).fit.level === 'good', 'El aguacate debe ir bien en la costa subtropical');
 check(buildPlan({ crop: 'wheat', zone: 'plateau', water: 'rainfed' }).fit.level === 'good', 'El trigo debe ir bien en la meseta');
 check(frostDamage(-2, -2, -4) === 0.1 && near(frostDamage(-4, -2, -4), 0.9, 1e-9) && frostDamage(1, -2, -4) === 0 && frostDamage(-9, -2, -4) === 1, 'Curva de daño por helada');
+// La página es para la familia: nada de monedas, precios ni ventas en sus textos (decisión del dueño).
+for (const l of ['es', 'en', 'pt', 'fr']) {
+  const money = `${JSON.stringify(texts[l])}${JSON.stringify(process_[l])}`.replace(/"[^"]*":/g, '').match(/[€$£]|\b(euros?|dinero|money|dinheiro|precios?|prices?|preços?|prix|rentabilidad|beneficio|profit|lucro|bénéfice|vender?|sell|sold|vendre)\b/i);
+  check(!money, `${l}: texto de dinero en Agricultura («${money?.[0]}»)`);
+}
 const odd = normalize({ crop: 'x', type: 'y', zone: 'z', area: 'abc', wage: '-3', price: 'NaN', system: 'q', soil: 'q' });
-check(odd.crop === 'tomato' && odd.type === 'salad' && odd.area === 1000 && odd.wage === 12 && odd.price === null && odd.system === 'drip' && odd.soil === 'loam', 'Entradas raras sin corregir');
+check(odd.crop === 'tomato' && odd.type === 'salad' && odd.area === 100 && odd.wage === 12 && odd.price === null && odd.system === 'drip' && odd.soil === 'loam', 'Entradas raras sin corregir');
 check(normalize({ area: 1e12 }).area === AREA.max && normalize({ area: 1 }).area === AREA.min, 'Tamaño fuera de límites');
 check(normalize({ crop: 'tomato', water: 'rainfed' }).water === 'irrigated', 'Tomate de secano');
 

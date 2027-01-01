@@ -80,7 +80,7 @@
    "pests": "Vigila trips, pulgón y araña roja: los dos primeros traen virus. Si el cuello se pone negro y la planta se seca, es un hongo del suelo por exceso de agua.",
    "harvest": "Corta con tijera y deja el rabito. En verde recoges antes y la planta da más; en rojo pesa más y es más dulce. El de Padrón, con 3 a 5 cm.",
    "store": "Aguanta de dos a cinco semanas a unos 7 °C con mucha humedad. Con más frío le salen manchas hundidas.",
-   "product": "Pimiento fresco clasificado. El rojo también se vende asado en conserva o seco y molido como pimentón."
+   "product": "Pimiento fresco clasificado. El rojo también se prepara asado en conserva o seco y molido como pimentón."
   },
   "zucchini": {
    "seed": "Siembra una semilla por vaso, tumbada o de canto. Crece muy rápido: no adelantes la siembra o se pasará antes de plantar.",
@@ -90,7 +90,7 @@
    "pests": "El polvo blanco en las hojas es oídio. La mosca blanca y el pulgón traen virus que deforman el fruto: arranca la planta enferma.",
    "harvest": "Recoge cada uno o dos días, con 14 a 20 cm. Si dejas uno crecer, la planta deja de dar.",
    "store": "La piel se marca con nada: usa guantes y no lo apiles. Dura de una a dos semanas entre 5 y 10 °C.",
-   "product": "Calabacín fresco en caja, clasificado por calibre. La flor también se vende, recogida a primera hora."
+   "product": "Calabacín fresco en caja, clasificado por calibre. La flor también se come, recogida a primera hora."
   },
   "melon": {
    "seed": "Siembra una semilla por vaso con calor constante. Muchos productores compran planta injertada sobre calabaza, que aguanta mejor los hongos del suelo.",
@@ -100,7 +100,7 @@
    "pests": "Vigila pulgón, araña roja y oídio. Si la planta se seca de golpe con el fruto ya hecho, es el colapso, un problema del suelo: no repitas melón ahí.",
    "harvest": "El galia y el cantalupo se sueltan casi solos. El piel de sapo no: córtalo cuando se seque la hoja de al lado y la base esté amarilla.",
    "store": "Ponlo a la sombra y enfríalo. El cantalupo dura unas dos semanas; el piel de sapo, uno o dos meses en sitio fresco y seco, a unos 10 °C.",
-   "product": "Melón fresco por piezas, clasificado por peso y dulzor. Con 12 grados Brix o más se vende como dulce."
+   "product": "Melón fresco por piezas, clasificado por peso y dulzor. Con 12 grados Brix o más es de los dulces."
   },
   "potato": {
    "seed": "No se siembra semilla, sino tubérculo certificado, libre de virus. Ponlo un mes con luz y fresco para que saque brotes cortos y fuertes. Trocea los grandes con dos ojos por trozo y deja secar el corte.",
@@ -150,7 +150,7 @@
    "pests": "Mira las dos hojas de arriba en abril y mayo: roya amarilla o parda y septoria. Son las hojas que llenan el grano.",
    "harvest": "Cosecha con el grano duro, con menos del 13 o 14 % de humedad. Cuidado con los incendios: lleva extintor y evita las horas de más calor.",
    "store": "Limpia el grano y guárdalo seco, fresco y ventilado, en un granero sin restos del año anterior. Vigila gorgojos y la temperatura del montón.",
-   "product": "El blando se muele para harina y pan; el duro da sémola para pasta. El salvado y la paja también se venden."
+   "product": "El blando se muele para harina y pan; el duro da sémola para pasta. El salvado y la paja también se aprovechan."
   },
   "maize": {
    "seed": "Compra semilla híbrida cada año y elige el ciclo según tu zona: los largos producen más, pero necesitan más días de calor.",
@@ -170,7 +170,7 @@
    "pests": "Los pájaros se comen la siembra y las pipas maduras. Arranca el jopo antes de que dé semilla: dura años en el suelo.",
    "harvest": "Cosecha con el dorso del capítulo marrón y la pipa cerca del 9 % de humedad.",
    "store": "Límpiala de restos y guárdala seca y ventilada: la pipa húmeda se calienta y el aceite se vuelve ácido.",
-   "product": "La almazara o la extractora saca el aceite. Lo que queda es torta para pienso. El alto oleico aguanta mejor la fritura y se paga más."
+   "product": "La almazara o la extractora saca el aceite. Lo que queda es torta para pienso. El alto oleico aguanta mejor la fritura."
   },
   "chickpea": {
    "seed": "Usa semilla sana y entera: la rabia se transmite en el grano. Si nunca hubo garbanzo en esa tierra, mézclala con su bacteria (inóculo) para que fije nitrógeno.",
@@ -180,7 +180,7 @@
    "pests": "La rabia seca tallos y vainas tras lluvias de primavera. La heliothis es una oruga que agujerea las vainas.",
    "harvest": "Cosecha con la planta amarilla y seca, a primera hora para que no se abran las vainas ni se parta el grano.",
    "store": "Límpialo, críbalo por tamaño y guárdalo seco. Unos días en congelador matan el gorgojo en cantidades de casa.",
-   "product": "Garbanzo seco en saco o paquete, pagado según tamaño y si cuece tierno. También cocido en bote o en harina."
+   "product": "Garbanzo seco en saco o paquete. También cocido en bote o en harina."
   },
   "olive": {
    "seed": "El olivo no se siembra: se hace de estaca. En el vivero enraízan ramitas de la variedad elegida con humedad y calor, y crecen en maceta hasta tener un tronco recto. No hace falta injertar.",
@@ -200,10 +200,10 @@
    "pests": "Con lluvia en primavera llegan monilia, cribado y mancha ocre. La avispilla deja almendras secas en el árbol: retíralas en invierno y quémalas o tritúralas.",
    "harvest": "Vibra cuando se haya abierto la piel verde, también en el centro del árbol. El paraguas recoge la almendra sin que toque el suelo.",
    "store": "Pélala enseguida y sécala al sol o con aire hasta un 6 % de humedad en el grano. En cáscara y en seco dura más de un año.",
-   "product": "La descascaradora parte la cáscara y clasifica el grano por calibre. Se vende cruda, repelada, tostada, en harina o para turrón. La cáscara sirve de combustible."
+   "product": "La descascaradora parte la cáscara y clasifica el grano por calibre. Se come cruda, repelada, tostada, en harina o para turrón. La cáscara sirve de combustible."
   },
   "vine": {
-   "seed": "No se siembra. El vivero une una estaca de vid americana, que resiste a la filoxera, con una yema de la variedad de uva. Ese injerto enraíza un año antes de venderse.",
+   "seed": "No se siembra. El vivero une una estaca de vid americana, que resiste a la filoxera, con una yema de la variedad de uva. Ese injerto enraíza un año en el vivero antes de ir a la tierra.",
    "plant": "Planta en parada, con el injerto fuera de la tierra. Antes pide los derechos: para plantar viña de vino hace falta autorización.",
    "care": "Abona poco: demasiado vigor da uva peor. En espaldera, sube los alambres según crecen los brotes. Labra o siega las calles en primavera.",
    "form": "Se poliniza sola en una o dos semanas. Con frío o lluvia el racimo queda con pocos granos. En verano la uva cambia de color: es el envero.",
@@ -230,7 +230,7 @@
    "pests": "La drosófila de alas manchadas pone huevos en la fruta que madura: recoge todo y no dejes cerezas caídas. Con lluvia, monilia. Una red frena a los pájaros.",
    "harvest": "Recoge a mano, con rabito y por color, en dos o tres pasadas. No madura después de cortarla.",
    "store": "Enfríala en menos de cuatro horas. Dura de dos a cuatro semanas a 0 °C; fuera de la nevera, un par de días.",
-   "product": "Cereza fresca por calibre: cuanto más grande, mejor se paga. El resto va a mermelada, licor, almíbar o congelado."
+   "product": "Cereza fresca por calibre. El resto va a mermelada, licor, almíbar o congelado."
   },
   "peach": {
    "seed": "El pie sale de semilla de melocotonero o de esquejes de un híbrido con almendro, que aguanta mejor la cal y la replantación.",
@@ -290,7 +290,7 @@
    "pests": "Araña roja y pulgón en verano. La grasa y la roya llegan con las tormentas. El gorgojo pone huevos en el campo y sale en el almacén.",
    "harvest": "Arranca las matas cuando la mayoría de vainas estén secas, déjalas unos días al sol y trilla. Hazlo temprano, para que no se abran.",
    "store": "Limpia y quita los granos rotos. Guárdala seca y fresca; unos días de congelador matan el gorgojo en cantidades de casa.",
-   "product": "Alubia seca en paquete o saco, pagada por tamaño, piel fina y origen. También cocida en bote."
+   "product": "Alubia seca en paquete o saco. También cocida en bote."
   },
   "pumpkin": {
    "seed": "Siembra una semilla por vaso grande, con la punta hacia abajo. Crece rápido: basta con tres semanas de semillero.",
@@ -310,7 +310,7 @@
    "pests": "La botritis es el moho gris que pudre la fruta con humedad: ventila y retira los frutos tocados. Vigila araña roja, trips y babosas.",
    "harvest": "Recoge cada dos o tres días, a primera hora, con rabito y del todo roja: no madura después. Ponla directamente en la tarrina.",
    "store": "Enfríala en una o dos horas y no la laves hasta comerla. Dura de cinco a siete días a 0 o 2 °C.",
-   "product": "Fresa en tarrina, pagada por tamaño, color y fecha: la temprana vale más. La madura o pequeña va a mermelada, congelado o batidos."
+   "product": "Fresa en tarrina. La madura o pequeña va a mermelada, congelado o batidos."
   },
   "raspberry": {
    "seed": "No se siembra: se multiplica por brotes de raíz. Compra planta certificada sin virus y elige tipo: la de otoño da fruta el primer año y se poda fácil.",

@@ -80,7 +80,7 @@
    "pests": "Watch for thrips, aphids and spider mites; the first two spread viruses. If the base turns black and the plant wilts, it is a soil fungus caused by too much water.",
    "harvest": "Cut with scissors and leave the stalk on. Picked green you harvest sooner and the plant yields more; red ones are heavier and sweeter. Padrón peppers, at 3 to 5 cm.",
    "store": "It keeps two to five weeks at about 7 °C in very humid air. Colder than that, sunken spots appear.",
-   "product": "Graded fresh peppers. Red ones are also sold roasted in jars, or dried and ground as paprika."
+   "product": "Graded fresh peppers. Red ones are also roasted in jars, or dried and ground as paprika."
   },
   "zucchini": {
    "seed": "Sow one seed per pot, flat or on its edge. It grows very fast, so do not start early or it will outgrow the pot.",
@@ -90,7 +90,7 @@
    "pests": "White powder on the leaves is powdery mildew. Whitefly and aphids carry viruses that deform the fruit: pull up any sick plant.",
    "harvest": "Pick every day or two, at 14 to 20 cm. If you let one grow big, the plant stops producing.",
    "store": "The skin marks very easily: wear gloves and do not stack it. It keeps one to two weeks at 5 to 10 °C.",
-   "product": "Fresh courgettes graded by size and boxed. The flowers sell too, picked first thing in the morning."
+   "product": "Fresh courgettes graded by size and boxed. The flowers are edible too, picked first thing in the morning."
   },
   "melon": {
    "seed": "Sow one seed per pot in steady warmth. Many growers buy plants grafted onto squash, which stands up better to soil fungi.",
@@ -100,7 +100,7 @@
    "pests": "Watch for aphids, spider mites and powdery mildew. If the plant collapses suddenly with full-size fruit, the cause is in the soil: do not grow melon there again.",
    "harvest": "Galia and cantaloupe come away almost by themselves. Piel de sapo does not: cut it when the nearest leaf dries and the underside turns yellow.",
    "store": "Shade it and cool it. Cantaloupe keeps about two weeks; piel de sapo one or two months somewhere cool and dry, at about 10 °C.",
-   "product": "Fresh whole melons graded by weight and sweetness. At 12 degrees Brix or more they sell as sweet."
+   "product": "Fresh whole melons graded by weight and sweetness. At 12 degrees Brix or more they count as sweet."
   },
   "potato": {
    "seed": "You plant certified, virus-free tubers, not true seed. Keep them cool and in the light for a month so they grow short, strong shoots. Cut large ones with two eyes per piece and let the cut dry.",
@@ -130,7 +130,7 @@
    "pests": "Orange spots on the leaves are rust, common in damp springs. If the base rots with white mould, keep garlic and onions off that plot for many years.",
    "harvest": "Lift when half the leaves have dried. If you wait longer, the heads split open.",
    "store": "Dry for two to three weeks in airy shade, hung in bunches. It keeps about 6 months dry at 0 °C; at home, several months somewhere airy.",
-   "product": "Dry, clean garlic in nets, boxes or plaits. Also sold green, peeled, powdered or as black garlic."
+   "product": "Dry, clean garlic in nets, boxes or plaits. Also green, peeled, powdered or as black garlic."
   },
   "lettuce": {
    "seed": "Sow almost on the surface: it needs light to sprout. Above 27 °C it goes dormant, so in summer sow in the evening somewhere cool.",
@@ -150,7 +150,7 @@
    "pests": "Check the top two leaves in April and May for yellow or brown rust and septoria. Those leaves fill the grain.",
    "harvest": "Combine when the grain is hard and below 13 to 14 % moisture. Beware of fire: carry an extinguisher and avoid the hottest hours.",
    "store": "Clean the grain and store it dry, cool and ventilated, in a barn free of last year's residue. Watch for weevils and the heap's temperature.",
-   "product": "Soft wheat is milled into flour for bread; durum gives semolina for pasta. Bran and straw sell too."
+   "product": "Soft wheat is milled into flour for bread; durum gives semolina for pasta. Bran and straw are used too."
   },
   "maize": {
    "seed": "Buy hybrid seed every year and match the maturity to your area: long-season types yield more but need more warm days.",
@@ -170,7 +170,7 @@
    "pests": "Birds eat both the seedlings and the ripe seed. Pull up broomrape before it seeds: it lasts for years in the soil.",
    "harvest": "Harvest when the back of the head is brown and the seed is near 9 % moisture.",
    "store": "Clean out the debris and store it dry and ventilated: damp seed heats up and the oil turns acid.",
-   "product": "The mill extracts the oil and the remaining cake feeds animals. High-oleic oil stands up better to frying and pays more."
+   "product": "The mill extracts the oil and the remaining cake feeds animals. High-oleic oil stands up better to frying."
   },
   "chickpea": {
    "seed": "Use sound, whole seed: ascochyta blight travels in the grain. If chickpeas were never grown there, coat it with its bacteria (inoculant) so it can fix nitrogen.",
@@ -180,7 +180,7 @@
    "pests": "Ascochyta blight withers stems and pods after spring rain. The pod borer is a caterpillar that drills into the pods.",
    "harvest": "Harvest when the plant is yellow and dry, early in the day so pods do not open and seed does not crack.",
    "store": "Clean it, sieve it by size and keep it dry. For household amounts, a few days in the freezer kill weevils.",
-   "product": "Dry chickpeas in sacks or packs, priced by size and how tender they cook. Also sold cooked in jars or as flour."
+   "product": "Dry chickpeas in sacks or packs. Also cooked in jars or as flour."
   },
   "olive": {
    "seed": "Olives are not sown but grown from cuttings. The nursery roots twigs of the chosen variety in warmth and humidity, then grows them in pots until the trunk is straight. No grafting is needed.",
@@ -200,7 +200,7 @@
    "pests": "Spring rain brings blossom blight, shot hole and red leaf blotch. Almond wasp leaves dried nuts on the tree: remove and destroy them in winter.",
    "harvest": "Shake when the green hulls have split, even in the middle of the tree. An umbrella catcher keeps the nuts off the ground.",
    "store": "Hull it at once and dry it in the sun or with air until the kernel is at about 6 % moisture. In the shell and kept dry, it lasts over a year.",
-   "product": "The sheller cracks the shell and sorts kernels by size. They sell raw, blanched, roasted, ground or for nougat. Shells are burned as fuel."
+   "product": "The sheller cracks the shell and sorts kernels by size. Eat them raw, blanched, roasted, ground or for nougat. Shells are burned as fuel."
   },
   "vine": {
    "seed": "It is not sown. The nursery joins a cutting of American vine, which resists phylloxera, to a bud of the grape variety. That graft roots for a year before sale.",
@@ -230,7 +230,7 @@
    "pests": "Spotted wing drosophila lays eggs in ripening fruit: pick everything and leave no fallen cherries. Rain brings brown rot. Netting stops birds.",
    "harvest": "Pick by hand, with stalks, by colour, in two or three rounds. It does not ripen after picking.",
    "store": "Cool it within four hours. It keeps two to four weeks at 0 °C; out of the fridge, a couple of days.",
-   "product": "Fresh cherries by size: the bigger, the better paid. The rest goes to jam, liqueur, syrup or the freezer."
+   "product": "Fresh cherries by size. The rest goes to jam, liqueur, syrup or the freezer."
   },
   "peach": {
    "seed": "The root comes from peach seed or from cuttings of a peach-almond hybrid, which copes better with lime and replanting.",
@@ -260,7 +260,7 @@
    "pests": "The worst enemy is root rot, a fungus of waterlogged soil. Persea mite also spots the leaves and makes them drop.",
    "harvest": "It does not soften on the tree: the sign is dry matter, from 21 to 23 % in Hass. Cut with clippers and leave a short stub of stalk.",
    "store": "Freshly cut it keeps two to four weeks at 5 to 7 °C. At room temperature it ripens in one to two weeks, sooner next to apples or bananas.",
-   "product": "Fresh avocados by size, sold hard or ripened in chambers and ready to eat. Marked ones go to guacamole or oil."
+   "product": "Fresh avocados by size, hard or ripened in chambers and ready to eat. Marked ones go to guacamole or oil."
   },
   "carrot": {
    "seed": "Use this year's seed and always sow in place: transplanted carrots grow crooked. Pelleted seed is easier to space.",
@@ -290,7 +290,7 @@
    "pests": "Spider mite and aphids in summer. Blight and rust arrive with storms. Bean weevil lays eggs in the field and emerges in storage.",
    "harvest": "Pull the plants when most pods are dry, leave them in the sun for a few days and thresh. Do it early in the day so pods do not open.",
    "store": "Clean it and remove broken beans. Keep it dry and cool; a few days in the freezer kill weevils in household amounts.",
-   "product": "Dry beans in packs or sacks, priced by size, thin skin and origin. Also cooked in jars."
+   "product": "Dry beans in packs or sacks. Also cooked in jars."
   },
   "pumpkin": {
    "seed": "Sow one seed per large pot, pointed end down. It grows fast: three weeks in the nursery are enough.",
@@ -310,7 +310,7 @@
    "pests": "Botrytis is the grey mould that rots fruit in damp weather: ventilate and remove affected berries. Watch for spider mite, thrips and slugs.",
    "harvest": "Pick every two or three days, early, with the stalk and fully red: it does not ripen afterwards. Put it straight into the punnet.",
    "store": "Cool it within an hour or two and do not wash it until you eat it. It keeps five to seven days at 0 to 2 °C.",
-   "product": "Strawberries in punnets, priced by size, colour and date: early fruit is worth more. Ripe or small ones go to jam, freezing or smoothies."
+   "product": "Strawberries in punnets. Ripe or small ones go to jam, freezing or smoothies."
   },
   "raspberry": {
    "seed": "It is not grown from seed but from root suckers. Buy certified virus-free plants and choose the type: autumn ones fruit in their first year and are easy to prune.",
@@ -343,7 +343,7 @@
    "product": "Fresh cucumbers by size. Gherkins are picked very small and pickled in vinegar."
   },
   "eggplant": {
-   "seed": "Sow under cover and warm: it is slow and needs seven to nine weeks. Grafted plants, which resist soil fungi, are also sold.",
+   "seed": "Sow under cover and warm: it is slow and needs seven to nine weeks. Nurseries also have grafted plants, which resist soil fungi.",
    "plant": "Plant it out last of all, once the soil is above 16 °C. Leave half a metre between plants and stake them.",
    "care": "Feed every few weeks: it crops for months. Tie the stems, because the weight of the fruit breaks them.",
    "form": "Wind and bumblebees pollinate it. Below 15 °C at night or above 35 °C, flowers drop.",

@@ -80,7 +80,7 @@
    "pests": "Vigie tripes, afídeos e aranhiço-vermelho: os dois primeiros trazem vírus. Se o colo fica negro e a planta seca, é um fungo do solo por excesso de água.",
    "harvest": "Corte com tesoura e deixe o pedúnculo. Em verde colhe antes e a planta dá mais; em vermelho pesa mais e é mais doce. O de Padrón, com 3 a 5 cm.",
    "store": "Aguenta de duas a cinco semanas a uns 7 °C com muita humidade. Com mais frio surgem manchas afundadas.",
-   "product": "Pimento fresco calibrado. O vermelho também se vende assado em conserva ou seco e moído como colorau."
+   "product": "Pimento fresco calibrado. O vermelho também se prepara assado em conserva ou seco e moído como colorau."
   },
   "zucchini": {
    "seed": "Semeie uma semente por vaso, deitada ou de lado. Cresce muito depressa: não antecipe a sementeira ou passa do ponto antes de plantar.",
@@ -90,7 +90,7 @@
    "pests": "O pó branco nas folhas é oídio. A mosca-branca e os afídeos trazem vírus que deformam o fruto: arranque a planta doente.",
    "harvest": "Colha a cada um ou dois dias, com 14 a 20 cm. Se deixar crescer um, a planta deixa de dar.",
    "store": "A pele marca-se com facilidade: use luvas e não empilhe. Dura uma a duas semanas entre 5 e 10 °C.",
-   "product": "Curgete fresca em caixa, separada por calibre. A flor também se vende, colhida logo de manhã."
+   "product": "Curgete fresca em caixa, separada por calibre. A flor também se come, colhida logo de manhã."
   },
   "melon": {
    "seed": "Semeie uma semente por vaso com calor constante. Muitos produtores compram planta enxertada em abóbora, que resiste melhor aos fungos do solo.",
@@ -100,7 +100,7 @@
    "pests": "Vigie afídeos, aranhiço-vermelho e oídio. Se a planta seca de repente com o fruto já feito, o problema está no solo: não repita melão aí.",
    "harvest": "O gália e o cantalupo soltam-se quase sozinhos. O pele-de-sapo não: corte-o quando a folha ao lado secar e a base estiver amarela.",
    "store": "Ponha-o à sombra e arrefeça-o. O cantalupo dura umas duas semanas; o pele-de-sapo, um ou dois meses em local fresco e seco, a uns 10 °C.",
-   "product": "Melão fresco à peça, separado por peso e doçura. Com 12 graus Brix ou mais vende-se como doce."
+   "product": "Melão fresco à peça, separado por peso e doçura. Com 12 graus Brix ou mais é dos doces."
   },
   "potato": {
    "seed": "Não se semeia semente, mas tubérculo certificado, livre de vírus. Ponha-o um mês com luz e ao fresco para criar rebentos curtos e fortes. Corte os grandes com dois olhos por pedaço e deixe secar o corte.",
@@ -150,7 +150,7 @@
    "pests": "Veja as duas folhas de cima em abril e maio: ferrugem amarela ou castanha e septoriose. São as folhas que enchem o grão.",
    "harvest": "Colha com o grão duro, com menos de 13 ou 14 % de humidade. Cuidado com os incêndios: leve extintor e evite as horas de mais calor.",
    "store": "Limpe o grão e guarde-o seco, fresco e ventilado, num celeiro sem restos do ano anterior. Vigie gorgulhos e a temperatura do monte.",
-   "product": "O mole é moído para farinha e pão; o duro dá sêmola para massa. O farelo e a palha também se vendem."
+   "product": "O mole é moído para farinha e pão; o duro dá sêmola para massa. O farelo e a palha também se aproveitam."
   },
   "maize": {
    "seed": "Compre semente híbrida todos os anos e escolha o ciclo conforme a sua zona: os longos produzem mais, mas precisam de mais dias de calor.",
@@ -170,7 +170,7 @@
    "pests": "Os pássaros comem a sementeira e as sementes maduras. Arranque a orobanca antes de dar semente: dura anos no solo.",
    "harvest": "Colha com as costas do capítulo castanhas e a semente perto dos 9 % de humidade.",
    "store": "Limpe-a de restos e guarde-a seca e ventilada: a semente húmida aquece e o óleo fica ácido.",
-   "product": "A fábrica extrai o óleo. O que sobra é bagaço para ração. O alto oleico aguenta melhor a fritura e paga-se mais."
+   "product": "A fábrica extrai o óleo. O que sobra é bagaço para ração. O alto oleico aguenta melhor a fritura."
   },
   "chickpea": {
    "seed": "Use semente sã e inteira: a raiva transmite-se no grão. Se nunca houve grão-de-bico nessa terra, misture-a com a sua bactéria (inóculo) para fixar azoto.",
@@ -180,7 +180,7 @@
    "pests": "A raiva seca caules e vagens depois das chuvas de primavera. A heliothis é uma lagarta que fura as vagens.",
    "harvest": "Colha com a planta amarela e seca, logo de manhã para as vagens não abrirem nem o grão partir.",
    "store": "Limpe-o, crive-o por tamanho e guarde-o seco. Uns dias no congelador matam o gorgulho em quantidades caseiras.",
-   "product": "Grão-de-bico seco em saco ou pacote, pago conforme o tamanho e se coze tenro. Também cozido em frasco ou em farinha."
+   "product": "Grão-de-bico seco em saco ou pacote. Também cozido em frasco ou em farinha."
   },
   "olive": {
    "seed": "A oliveira não se semeia: faz-se por estaca. No viveiro enraízam raminhos da variedade escolhida com humidade e calor, e crescem em vaso até terem um tronco direito. Não é preciso enxertar.",
@@ -200,10 +200,10 @@
    "pests": "Com chuva na primavera chegam moniliose, crivado e mancha-ocre. A vespinha deixa amêndoas secas na árvore: retire-as no inverno e destrua-as.",
    "harvest": "Vibre quando a casca verde tiver aberto, também no centro da árvore. O guarda-chuva apanha a amêndoa sem tocar no solo.",
    "store": "Descasque-a de imediato e seque-a ao sol ou com ar até 6 % de humidade no miolo. Com casca e em seco dura mais de um ano.",
-   "product": "A descascadora parte a casca e separa o miolo por calibre. Vende-se crua, pelada, torrada, em farinha ou para torrão. A casca serve de combustível."
+   "product": "A descascadora parte a casca e separa o miolo por calibre. Come-se crua, pelada, torrada, em farinha ou para torrão. A casca serve de combustível."
   },
   "vine": {
-   "seed": "Não se semeia. O viveiro une uma estaca de videira americana, que resiste à filoxera, a um gomo da casta. Esse enxerto enraíza um ano antes de se vender.",
+   "seed": "Não se semeia. O viveiro une uma estaca de videira americana, que resiste à filoxera, a um gomo da casta. Esse enxerto enraíza um ano no viveiro antes de ir para a terra.",
    "plant": "Plante em repouso, com o enxerto fora da terra. Antes trate da licença: para plantar vinha de vinho é preciso autorização.",
    "care": "Adube pouco: vigor a mais dá uva pior. Em espaldeira, suba os arames à medida que os rebentos crescem. Lavre ou corte a erva na primavera.",
    "form": "Poliniza-se sozinha numa ou duas semanas. Com frio ou chuva o cacho fica com poucos bagos. No verão a uva muda de cor: é o pintor.",
@@ -230,7 +230,7 @@
    "pests": "A drosófila-de-asa-manchada põe ovos na fruta que amadurece: colha tudo e não deixe cerejas caídas. Com chuva, moniliose. Uma rede trava os pássaros.",
    "harvest": "Colha à mão, com pedúnculo e por cor, em duas ou três passagens. Não amadurece depois de colhida.",
    "store": "Arrefeça-a em menos de quatro horas. Dura duas a quatro semanas a 0 °C; fora do frigorífico, um par de dias.",
-   "product": "Cereja fresca por calibre: quanto maior, mais se paga. O resto vai para compota, licor, calda ou congelado."
+   "product": "Cereja fresca por calibre. O resto vai para compota, licor, calda ou congelado."
   },
   "peach": {
    "seed": "O pé vem de semente de pessegueiro ou de estacas de um híbrido com amendoeira, que aguenta melhor o calcário e a replantação.",
@@ -290,7 +290,7 @@
    "pests": "Aranhiço-vermelho e afídeos no verão. As bacterioses e a ferrugem chegam com as trovoadas. O gorgulho põe ovos no campo e sai no armazém.",
    "harvest": "Arranque as plantas quando a maioria das vagens estiver seca, deixe-as uns dias ao sol e debulhe. Faça-o cedo, para não se abrirem.",
    "store": "Limpe e retire os grãos partidos. Guarde-o seco e fresco; uns dias no congelador matam o gorgulho em quantidades de casa.",
-   "product": "Feijão seco em pacote ou saco, pago por tamanho, pele fina e origem. Também cozido em frasco."
+   "product": "Feijão seco em pacote ou saco. Também cozido em frasco."
   },
   "pumpkin": {
    "seed": "Semeie uma semente por vaso grande, com a ponta para baixo. Cresce depressa: bastam três semanas de viveiro.",
@@ -310,7 +310,7 @@
    "pests": "A botrytis é o bolor cinzento que apodrece a fruta com humidade: areje e retire os frutos afetados. Vigie aranhiço-vermelho, tripes e lesmas.",
    "harvest": "Colha a cada dois ou três dias, cedo, com pedúnculo e toda vermelha: não amadurece depois. Ponha-a diretamente na cuvete.",
    "store": "Arrefeça-o em uma ou duas horas e não o lave até comer. Dura cinco a sete dias a 0 ou 2 °C.",
-   "product": "Morango em cuvete, pago por tamanho, cor e data: o temporão vale mais. O maduro ou pequeno vai para compota, congelados ou batidos."
+   "product": "Morango em cuvete. O maduro ou pequeno vai para compota, congelados ou batidos."
   },
   "raspberry": {
    "seed": "Não se semeia: multiplica-se por rebentos de raiz. Compre planta certificada sem vírus e escolha o tipo: a de outono dá fruta no primeiro ano e poda-se facilmente.",
