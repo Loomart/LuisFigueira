@@ -39,7 +39,7 @@ const TITLES = {
   'circuit:monsanto': 'Monsanto Park Circuit', 'circuit:porto': 'Circuito da Boavista', 'circuit:aintree': 'Aintree Motor Racing Circuit', 'circuit:dallas': 'Fair Park',
 };
 /** El coche del equipo: mejor foto que su logotipo. Wikipedia escribe «Mercedes W17» y F1DB «Mercedes F1 W17». */
-const carTitle = (chassis) => chassis.replace(/^Mercedes F1 /, 'Mercedes ').replace(/^Cadillac CA01$/, 'Cadillac MAC-26');
+const carTitle = (chassis) => chassis.replace(/^Mercedes F1 /, 'Mercedes ').replace(/^Cadillac CA01$/, 'Cadillac MAC-26').replace(/^Red Bull RB/, 'Red Bull Racing RB');
 
 /** Qué se busca: parrilla y campeones, equipos actuales (artículo y coche) y los circuitos. */
 const subject = (key, ...titles) => ({ key, titles: [...new Set([TITLES[key], ...titles].filter(Boolean))] });
@@ -88,7 +88,7 @@ export const buildWiki = async (input, minutes = 12) => {
     for (const p of q.pages || []) {
       const i = p.imageinfo?.[0]; const meta = i?.extmetadata;
       if (i?.thumburl && meta?.LicenseShortName) {
-        info.set(p.title.slice(5).replace(/ /g, '_'), { src: https(i.thumburl), w: i.thumbwidth, h: i.thumbheight, by: plain(meta.Artist?.value).slice(0, 90) || 'Wikimedia Commons', lic: plain(meta.LicenseShortName.value), licUrl: https(meta.LicenseUrl?.value), page: https(i.descriptionurl) });
+        info.set(p.title.slice(5).replace(/ /g, '_'), { src: https(i.thumburl)?.split('?')[0], w: i.thumbwidth, h: i.thumbheight, by: plain(meta.Artist?.value).slice(0, 90) || 'Wikimedia Commons', lic: plain(meta.LicenseShortName.value), licUrl: https(meta.LicenseUrl?.value), page: https(i.descriptionurl) });
       }
     }
   } });

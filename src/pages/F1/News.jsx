@@ -15,7 +15,7 @@ const Item = ({ n, source, topics }) => {
   const team = n.d[0] ? topics.teamOf(n.d[0]) : n.t[0];
   return (
     <li className="f1-news-item" style={{ '--team': colorOf(team) }}>
-      {images?.[key] && <img src={images[key].src} alt="" width="76" height="76" loading="lazy" className={n.d[0] ? 'is-face' : ''} />}
+      {images?.[key] && <img src={images[key].src} onError={(e) => { e.currentTarget.hidden = true; }} alt="" width="76" height="76" loading="lazy" className={n.d[0] ? 'is-face' : ''} />}
       <div>
         <Out href={n.url}><span lang={source?.lang}>{n.title}</span></Out>
         <small>{source?.name}{!n.undated && <> · <time dateTime={n.date}>{f.ago(n.date)}</time></>}</small>

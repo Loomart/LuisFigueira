@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { useF1 } from '../../lib/f1/data';
 import { colorOf, flagOf } from '../../lib/f1/model';
 import { usePage } from './context';
@@ -58,12 +59,13 @@ export const Stat = ({ label, value }) => <div><dt>{label}</dt><dd>{value}</dd><
 export const Photo = ({ item, name, team, credit = false, optional = false }) => {
   const { a } = usePage();
   const images = useF1('wiki-images').data?.items;
-  const img = images?.[item];
+  const [broken, setBroken] = useState(null);
+  const img = images?.[item]?.src === broken ? undefined : images?.[item]; // si no carga, las iniciales
   const initials = name.split(/\s+/).map((w) => w[0]).slice(0, 2).join('');
   if (optional && !img) return null;
   return (
     <figure className="f1-photo" style={{ '--team': colorOf(team) }}>
-      {img ? <img src={img.src} width={img.w} height={img.h} alt={credit ? name : ''} loading="lazy" decoding="async" className={item.startsWith('driver:') ? 'is-face' : ''} />
+      {img ? <img src={img.src} onError={() => setBroken(img.src)} width={img.w} height={img.h} alt={credit ? name : ''} loading="lazy" decoding="async" className={item.startsWith('driver:') ? 'is-face' : ''} />
         : <span className="f1-initials" aria-hidden="true">{initials}</span>}
       {img && credit && <figcaption>{a('photo')}: <Out href={img.page}>{img.by}</Out>, {img.licUrl ? <Out href={img.licUrl}>{img.lic}</Out> : img.lic}</figcaption>}
     </figure>
