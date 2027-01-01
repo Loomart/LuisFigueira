@@ -14,19 +14,21 @@ const Num = ({ id, label, unit, hint, value, onChange }) => (
 );
 
 /** Calculadora: cuánto tarda en cargar la batería con la potencia de un cargador. */
-const Charging = ({ car, onChange, f }) => {
+const Charging = ({ car, dc, onChange, f }) => {
   const { t } = useTranslation();
   const a = (key, o) => t(`fuel.charging.${key}`, o);
   const v = Object.fromEntries(Object.entries(car).map(([k, s]) => [k, readNumber(s)]));
-  const plan = chargePlan(v);
-  const set = (id) => ({ id, value: car[id].replace('.', f.point), onChange });
+  const plan = chargePlan({ ...v, dc });
+  // Al cambiar la potencia a mano ya no se sabe el conector.
+  const change = (patch) => onChange('kw' in patch ? { dc: undefined, ...patch } : patch);
+  const set = (id) => ({ id, value: car[id].replace('.', f.point), onChange: change });
   const ready = plan?.hours ? new Date(Date.now() + plan.hours * 36e5) : null;
 
   return (
     <div className="fu-charging">
       <div className="fu-kw" role="group" aria-label={a('charger')}>
         {[...HOME_KW, ...PUBLIC_KW].map((kw) => (
-          <button key={kw} type="button" aria-pressed={v.kw === kw} className={v.kw === kw ? 'is-on' : ''} onClick={() => onChange({ kw: String(kw) })}>
+          <button key={kw} type="button" aria-pressed={v.kw === kw} className={v.kw === kw ? 'is-on' : ''} onClick={() => change({ kw: String(kw) })}>
             <strong>{f.num(kw)} kW</strong><small>{a(`presets.${String(kw).replace('.', '_')}`)}</small>
           </button>
         ))}

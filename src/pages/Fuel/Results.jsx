@@ -106,7 +106,7 @@ const Results = ({ kind, near, place, prefs, onChange, fuels, f, onUsePower }) =
                   {s.fit.map((p) => (
                     <li key={`${p.type}${p.kw}`}>
                       <strong>{p.kw ? `${f.num(p.kw)} kW` : a('results.noPower')}</strong> {a(`plugs.${p.type}`)} × {p.count}
-                      {p.kw > 0 && <button type="button" onClick={() => onUsePower(p.kw)}>{a('results.howLong')}</button>}
+                      {p.kw > 0 && <button type="button" onClick={() => onUsePower(p)}>{a('results.howLong')}</button>}
                     </li>
                   ))}
                 </ul>

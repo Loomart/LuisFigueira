@@ -1,6 +1,7 @@
 import { useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import useDocumentTitle from '../../hooks/useDocumentTitle';
+import { isDc } from '../../lib/fuel/chargers';
 import { VEHICLES, vehicleOf } from '../../lib/fuel/vehicles';
 import Charging from './Charging';
 import PlacePicker from './PlacePicker';
@@ -31,7 +32,7 @@ const Fuel = () => {
   const kind = both ? view : vehicle.electric ? 'electric' : 'fuel';
   const near = useNearby(kind, place, prefs.radius);
   const changeCar = (patch) => change({ cars: { ...prefs.cars, [vehicle.id]: { ...prefs.cars[vehicle.id], ...patch } } });
-  const pickPower = (kw) => { changeCar({ kw: String(kw) }); calc.current?.scrollIntoView({ block: 'start' }); calc.current?.focus({ preventScroll: true }); };
+  const pickPower = ({ kw, type }) => { changeCar({ kw: String(kw), dc: isDc(type) }); calc.current?.scrollIntoView({ block: 'start' }); calc.current?.focus({ preventScroll: true }); };
 
   return (
     <div className="fu-page">
@@ -70,7 +71,7 @@ const Fuel = () => {
         <section aria-labelledby="fu-calc">
           <h2 id="fu-calc" ref={calc} tabIndex={-1}>{a('charging.title')}</h2>
           <p>{a('charging.text')}</p>
-          <Charging car={carOf(prefs)} onChange={changeCar} f={f} />
+          <Charging car={carOf(prefs)} dc={prefs.cars[vehicle.id]?.dc} onChange={changeCar} f={f} />
         </section>
       )}
 

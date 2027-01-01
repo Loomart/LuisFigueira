@@ -89,7 +89,8 @@ La pestaña **Predictor** (`?s=predictor`, solo con el permiso `system_settings`
 
 - Precios: API del Ministerio (`energia.serviciosmin.gob.es`), pedida desde el navegador. Según quienes la usan, solo responde a conexiones desde España, así que no hay copia en GitHub: fuera de España o si se cae, la página lo dice y enlaza al Geoportal.
 - Puntos de recarga: registro de la DGT, que `fuel-data.yml` copia cada día a la rama `fuel-data`. No trae precios ni ocupación; el mapa REVE sí, pero pide una clave.
-- **Sin comprobar con datos reales:** se probó en Chromium con respuestas inventadas. La primera copia de puntos de recarga se hace al llegar a `main`.
+- Comprobado el 2027-01-01 con el registro real de la DGT: 12 262 emplazamientos, todos leídos, en 93 casillas (3 MB). La primera copia en `fuel-data` se hace al llegar a `main`.
+- **Sin comprobar con datos reales:** los precios. El Ministerio cortó la conexión desde el entorno de trabajo (fuera de España); se probó con respuestas inventadas con los nombres de campo publicados.
 
 ## Montimel
 

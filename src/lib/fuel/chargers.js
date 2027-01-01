@@ -8,7 +8,8 @@ import { distance } from './geo.js';
 
 const DATA_URL = 'https://raw.githubusercontent.com/Loomart/LuisFigueira/fuel-data';
 export const PLUGS = ['t2', 'ccs', 'chademo', 'schuko', 'other'];
-export const DC_FROM = 22; // por encima de 22 kW se trata como corriente continua
+export const DC_FROM = 22.5; // kW: por encima se supone corriente continua, si no se sabe el conector
+export const isDc = (plug) => plug === 'ccs' || plug === 'chademo';
 
 let index = null;
 const fetchIndex = () => {

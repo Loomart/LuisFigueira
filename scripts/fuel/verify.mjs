@@ -9,7 +9,7 @@ import { distance, provincesNear, routesTo, tilesNear } from '../../src/lib/fuel
 import { PROVINCE_CELLS } from '../../src/lib/fuel/provinces.js';
 import { median, nearbyStations, readStations, tidy } from '../../src/lib/fuel/stations.js';
 import { FUELS, VEHICLES } from '../../src/lib/fuel/vehicles.js';
-import { groupTiles, readSiteXml, splitSites } from './data/parse.mjs';
+import { groupTiles, readHours, readSiteXml, splitSites } from './data/parse.mjs';
 
 const errors = [];
 const check = (ok, msg) => { if (!ok) errors.push(msg); };
@@ -76,6 +76,9 @@ for await (const s of splitSites(xml.match(/[\s\S]{1,97}/g))) read.push(readSite
 check(read.length === 3 && read[2] === null, `puntos leídos: ${read.length}`);
 const expected = ['A', 'Punto & Ejemplo', 'Calle De Ejemplo, 2', 'Madrid', 40.42, -3.7, 'Operador de ejemplo', '24/7', [['ccs', 150, 1], ['chademo', 50, 1], ['t2', 22, 2]]];
 check(JSON.stringify(read[0]) === JSON.stringify(expected), `punto mal leído: ${JSON.stringify(read[0])}`);
+const all7 = (h) => ['Martes', 'Lunes', 'Miercoles', 'Domingo', 'Sabado', 'Viernes', 'Jueves'].map((d) => `${d} (${h})`).join(' ');
+check(readHours(all7('00:00 - 23:59')) === '24H' && readHours(all7('00:00 - 00:00')) === '24H' && readHours('') === '', 'horario de todo el día');
+check(readHours(`Martes (08:30 - 17:30) Lunes (08:30 - 17:30) Sábado (00:00 - 00:00) Domingo (00:00 - 23:59)`) === 'L-M: 08:30-17:30; D: 24H', 'horario por días');
 const tiles = groupTiles([read[0], read[1], read[1]]);
 check(Object.keys(tiles).join() === '40_-4' && tiles['40_-4'].length === 2, 'casillas mal repartidas');
 const chargers = tiles['40_-4'].map(readSite);
@@ -87,6 +90,7 @@ check(nearbyChargers(chargers, MADRID, { ...want, plug: 't2' })[0].kw === 22, 'p
 // Calculadora de carga.
 const car = { battery: 60, from: 20, to: 80, kw: 7.4, carAc: 11, carDc: 120, price: 0.15, use: 17 };
 const home = chargePlan(car);
+check(chargePlan({ ...car, kw: 43, dc: false }).power === 11 && chargePlan({ ...car, kw: 22.2 }).dc === false && chargePlan({ ...car, kw: 20, dc: true }).dc, 'alterna y continua');
 check(near(home.hours, 36 / (7.4 * 0.88), 1e-9) && near(home.grid, 36 / 0.88, 1e-9) && near(home.cost, (36 / 0.88) * 0.15, 1e-9), 'carga en casa');
 check(chargePlan({ ...car, kw: 22 }).power === 11 && chargePlan({ ...car, kw: 22 }).carLimits, 'el coche limita en alterna');
 check(chargePlan({ ...car, kw: 50, to: 100 }).hours > 1.5 * chargePlan({ ...car, kw: 50 }).hours, 'por encima del 80 % va más lento');

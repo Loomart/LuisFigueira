@@ -40,6 +40,24 @@ export const plugOf = (type) => {
 /** La potencia viene en vatios; los valores pequeños ya son kilovatios. */
 const kilowatts = (v) => { const n = Number(v); return n > 0 ? Math.round((n >= 1000 ? n / 1000 : n) * 10) / 10 : 0; };
 
+const DAYS = ['lunes', 'martes', 'miercoles', 'jueves', 'viernes', 'sabado', 'domingo'];
+const LETTERS = 'LMXJVSD';
+/** «Martes (08:30 - 17:30) Lunes (…)…» → «L-V: 08:30-17:30», como los del Ministerio; todo el día, «24H». */
+export const readHours = (label) => {
+  const found = {};
+  for (const [, day, from, to] of label.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().matchAll(/([a-z]+)\s*\((\d\d:\d\d)\s*-\s*(\d\d:\d\d)\)/g)) {
+    const i = DAYS.indexOf(day);
+    if (i >= 0) (found[i] ||= []).push(from === '00:00' && to === '23:59' ? '24H' : `${from}-${to}`);
+  }
+  if (!Object.keys(found).length) return label.length <= 40 ? label : '';
+  const week = DAYS.map((_, i) => [...new Set(found[i] || [])].sort().join(' y '));
+  const empty = '00:00-00:00'; // los siete días así es «siempre»; en días sueltos no se sabe, y se omite
+  if (week.every((h) => h === '24H' || h === empty)) return '24H';
+  const runs = [];
+  week.forEach((h, i) => { const last = runs.at(-1); if (last && last.h === h) last.b = i; else runs.push({ h, a: i, b: i }); });
+  return runs.filter((r) => r.h && r.h !== empty).map((r) => `${LETTERS[r.a]}${r.b > r.a ? `-${LETTERS[r.b]}` : ''}: ${r.h}`).join('; ');
+};
+
 /** Un <energyInfrastructureSite> → fila compacta (la lee src/lib/fuel/chargers.js), o null si no sirve. */
 export const readSiteXml = (xml) => {
   const site = readXml(xml);
@@ -63,7 +81,7 @@ export const readSiteXml = (xml) => {
   if (!list.length) return null;
   const round = (v) => Math.round(v * 1e5) / 1e5;
   return [id, tidy(textOf(kid(site, 'name'))), tidy(address.street.join(', ')), tidy(address.town), round(lat), round(lon),
-    tidy(textOf(kid(kid(site, 'operator'), 'name'))), textOf(kid(kid(site, 'operatingHours'), 'label')), list];
+    tidy(textOf(kid(kid(site, 'operator'), 'name'))), readHours(textOf(kid(kid(site, 'operatingHours'), 'label'))), list];
 };
 
 /** Trozos de texto (el fichero no cabe entero) → cada <energyInfrastructureSite>…</…>. */
