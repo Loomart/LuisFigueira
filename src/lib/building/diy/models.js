@@ -7,18 +7,18 @@
 import { wall } from '../works.js';
 import { box, disc, prism } from './geometry.js';
 
-const kit = () => {
+export const kit = () => {
   const parts = [];
   const add = (stage, mat, solid, o = {}) => { parts.push({ stage, mat, solid, ...o }); };
   return { parts, add };
 };
-const seq = (n, f) => Array.from({ length: n }, (_, i) => f(i));
+export const seq = (n, f) => Array.from({ length: n }, (_, i) => f(i));
 /** Posiciones de n piezas de ancho w repartidas entre a y b, tocando los dos extremos. */
-const spread = (a, b, w, n) => seq(n, (i) => a + (n === 1 ? (b - a - w) / 2 : ((b - a - w) * i) / (n - 1)));
-const fit = (length, max, w) => Math.max(2, Math.ceil((length - w) / max) + 1);
-const boxes = (n, size) => Math.ceil(n / size) * size;
-const ceil = (v, step) => Math.round(Math.ceil(v / step - 1e-6) * step * 100) / 100;
-const ground = (k, x0, x1, y0, y1, h = 6) => k.add(0, 'grass', box(x0, y0, -h, x1 - x0, y1 - y0, h));
+export const spread = (a, b, w, n) => seq(n, (i) => a + (n === 1 ? (b - a - w) / 2 : ((b - a - w) * i) / (n - 1)));
+export const fit = (length, max, w) => Math.max(2, Math.ceil((length - w) / max) + 1);
+export const boxes = (n, size) => Math.ceil(n / size) * size;
+export const ceil = (v, step) => Math.round(Math.ceil(v / step - 1e-6) * step * 100) / 100;
+export const ground = (k, x0, x1, y0, y1, h = 6) => k.add(0, 'grass', box(x0, y0, -h, x1 - x0, y1 - y0, h));
 /** Suelo con un hueco: cuatro trozos alrededor. */
 const pit = (k, stage, [x0, x1, y0, y1], [a, b, c, d], h) => {
   const o = { ground: true };

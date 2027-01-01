@@ -18,12 +18,14 @@ const SOURCES = {
 /** Lo que se lee en cada opción: los números sueltos (filas, losas, ladrillos) se traducen a centímetros. */
 const optionLabel = (param, v, d, f) => {
   if (['glass', 'hole', 'dog'].includes(param.id)) return d(`options.${param.id}.${v}`);
-  const cm = { rows: v * 14, columns: v * 41 + 9, bricks: v * 25 - 1 }[param.id];
+  const cm = { rows: v * 14, columns: v * 41 + 9, bricks: v * 25 - 1, slats: v * 17 - 2, pallets: v * 120, courses: v * 8 + 9, bays: v * 180 + 9 }[param.id];
   if (cm) return d(`options.${param.id}`, { cm, n: v });
   return param.unit ? `${f.num(v)} ${param.unit}` : f.num(v);
 };
 
-const Project = ({ project, lang, d, f, onBack }) => {
+const FITS = ['litres', 'stere', 'seats', 'shade'];
+
+const Project = ({ project, lang, d, f, guides, onGuide, onBack }) => {
   const [values, setValues] = useState(() => defaults(project));
   const [yaw, setYaw] = useState(35);
   const [texts, setTexts] = useState(null);
@@ -96,6 +98,7 @@ const Project = ({ project, lang, d, f, onBack }) => {
           </dl>
           {model.inside && <p className="dy-note">{d('inside', { a: f.num(model.inside[0]), b: f.num(model.inside[1]), c: model.door[0], d: model.door[1] })}</p>}
           {model.inner && <p className="dy-note">{d('grillSize', { a: f.num(model.inner[0]), b: f.num(model.inner[1]) })}</p>}
+          {FITS.filter((k) => model[k]).map((k) => <p key={k} className="dy-note">{d(`fits.${k}`, { n: f.num(model[k]) })}</p>)}
           {model.shown > 0 && <p className="dy-note">{d('shownPart', { m: f.num(model.shown / 100) })}</p>}
         </div>
       </div>
@@ -161,6 +164,13 @@ const Project = ({ project, lang, d, f, onBack }) => {
               </li>
             ))}
           </ol>
+
+          {guides.length > 0 && (
+            <>
+              <h4>{d('related')}</h4>
+              <ul className="dy-related">{guides.map(([id, name]) => <li key={id}><button type="button" onClick={() => onGuide(id)}>{name} →</button></li>)}</ul>
+            </>
+          )}
 
           {sources.length > 0 && (
             <>

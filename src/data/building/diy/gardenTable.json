@@ -1,0 +1,170 @@
+{
+ "es": {
+  "tools": [
+   "Sierra circular o ingletadora",
+   "Taladro atornillador con brocas de 4 y 6 mm",
+   "Lijadora",
+   "Escuadra, metro y lápiz",
+   "Dos sargentos"
+  ],
+  "safety": [
+   "Usa gafas, mascarilla y protección de oídos al cortar y lijar.",
+   "La mesa pesa: dale la vuelta entre dos personas."
+  ],
+  "steps": [
+   {
+    "title": "Corta las piezas",
+    "text": "Corta las cuatro patas, los travesaños del bastidor y los seis tablones del tablero según el plano. Las patas tienen que medir exactamente lo mismo.",
+    "tip": "Corta las patas juntas, sujetas con un sargento, y saldrán iguales."
+   },
+   {
+    "title": "Monta los dos extremos",
+    "text": "Une cada pareja de patas con un travesaño corto, enrasado por arriba y por la cara de fuera, con dos tornillos largos por pata. Comprueba la escuadra.",
+    "tip": "Haz agujero guía y avellana para que la cabeza del tornillo quede hundida."
+   },
+   {
+    "title": "Une los extremos con los largueros",
+    "text": "Pon de pie los dos extremos y atornilla entre las patas los dos largueros, a la misma altura que los travesaños. Ya tienes el bastidor."
+   },
+   {
+    "title": "Añade el travesaño central",
+    "text": "Atornilla los travesaños intermedios entre los dos largueros, repartidos a lo largo. Evitan que los tablones se comben con el peso."
+   },
+   {
+    "title": "Atornilla el tablero",
+    "text": "Reparte los seis tablones sobre el bastidor dejando 1 cm entre ellos para que corra el agua, con el mismo vuelo en los dos extremos. Pon dos tornillos por tablón en cada travesaño, desde arriba y en línea.",
+    "tip": "Empieza por los dos tablones de fuera y reparte los demás con un separador de 1 cm."
+   },
+   {
+    "title": "Lija y protege",
+    "text": "Redondea los cantos del tablero, lija con grano 120 y da dos manos de lasur de exterior, también por debajo. Clava los tacos de goma en las patas para que no chupen agua del suelo."
+   }
+  ]
+ },
+ "en": {
+  "tools": [
+   "Circular or mitre saw",
+   "Drill driver with 4 and 6 mm bits",
+   "Sander",
+   "Square, tape measure and pencil",
+   "Two clamps"
+  ],
+  "safety": [
+   "Wear goggles, a mask and ear protection when cutting and sanding.",
+   "The table is heavy: turn it over with another person."
+  ],
+  "steps": [
+   {
+    "title": "Cut the pieces",
+    "text": "Cut the four legs, the frame rails and the six top planks following the plan. The legs must be exactly the same length.",
+    "tip": "Clamp the legs together and cut them in one go so they match."
+   },
+   {
+    "title": "Build the two ends",
+    "text": "Join each pair of legs with a short rail, flush at the top and on the outer face, with two long screws per leg. Check it is square.",
+    "tip": "Drill a pilot hole and countersink so the screw head sits below the surface."
+   },
+   {
+    "title": "Join the ends with the long rails",
+    "text": "Stand the two ends up and screw the two long rails between the legs, at the same height as the short rails. The frame is done."
+   },
+   {
+    "title": "Add the middle rail",
+    "text": "Screw the intermediate rails between the two long rails, spaced along the length. They stop the planks sagging under load."
+   },
+   {
+    "title": "Screw on the top",
+    "text": "Space the six planks on the frame 1 cm apart so water runs off, with the same overhang at both ends. Use two screws per plank on each rail, from above and in line.",
+    "tip": "Start with the two outer planks and space the rest with a 1 cm spacer."
+   },
+   {
+    "title": "Sand and protect",
+    "text": "Round the edges of the top, sand with 120 grit and apply two coats of exterior wood stain, underneath too. Nail the rubber feet to the legs so they do not soak up water from the ground."
+   }
+  ]
+ },
+ "pt": {
+  "tools": [
+   "Serra circular ou de esquadria",
+   "Aparafusadora com brocas de 4 e 6 mm",
+   "Lixadora",
+   "Esquadro, fita métrica e lápis",
+   "Dois grampos"
+  ],
+  "safety": [
+   "Usa óculos, máscara e proteção para os ouvidos ao cortar e lixar.",
+   "A mesa é pesada: vira-a com outra pessoa."
+  ],
+  "steps": [
+   {
+    "title": "Corta as peças",
+    "text": "Corta as quatro pernas, as travessas da estrutura e as seis pranchas do tampo segundo o plano. As pernas têm de medir exatamente o mesmo.",
+    "tip": "Corta as pernas juntas, presas com um grampo, e saem iguais."
+   },
+   {
+    "title": "Monta as duas cabeceiras",
+    "text": "Une cada par de pernas com uma travessa curta, à face por cima e pela face de fora, com dois parafusos compridos por perna. Confirma a esquadria.",
+    "tip": "Faz furo-guia e escareia para a cabeça do parafuso ficar enterrada."
+   },
+   {
+    "title": "Une as cabeceiras com as longarinas",
+    "text": "Põe de pé as duas cabeceiras e aparafusa entre as pernas as duas longarinas, à mesma altura das travessas. A estrutura está feita."
+   },
+   {
+    "title": "Junta a travessa central",
+    "text": "Aparafusa as travessas intermédias entre as duas longarinas, distribuídas ao comprido. Evitam que as pranchas cedam com o peso."
+   },
+   {
+    "title": "Aparafusa o tampo",
+    "text": "Distribui as seis pranchas sobre a estrutura com 1 cm entre elas para a água escorrer, com a mesma saliência nas duas pontas. Põe dois parafusos por prancha em cada travessa, por cima e alinhados.",
+    "tip": "Começa pelas duas pranchas de fora e distribui as restantes com um espaçador de 1 cm."
+   },
+   {
+    "title": "Lixa e protege",
+    "text": "Arredonda as arestas do tampo, lixa com grão 120 e dá duas demãos de velatura de exterior, também por baixo. Prega os pés de borracha nas pernas para não absorverem água do chão."
+   }
+  ]
+ },
+ "fr": {
+  "tools": [
+   "Scie circulaire ou à onglet",
+   "Visseuse avec mèches de 4 et 6 mm",
+   "Ponceuse",
+   "Équerre, mètre et crayon",
+   "Deux serre-joints"
+  ],
+  "safety": [
+   "Porte des lunettes, un masque et une protection auditive pour couper et poncer.",
+   "La table est lourde : retourne-la à deux."
+  ],
+  "steps": [
+   {
+    "title": "Coupe les pièces",
+    "text": "Coupe les quatre pieds, les traverses du cadre et les six madriers du plateau selon le plan. Les pieds doivent avoir exactement la même longueur.",
+    "tip": "Serre les pieds ensemble et coupe-les en une fois : ils seront identiques."
+   },
+   {
+    "title": "Monte les deux piètements",
+    "text": "Relie chaque paire de pieds par une traverse courte, à fleur en haut et sur la face extérieure, avec deux longues vis par pied. Vérifie l’équerre.",
+    "tip": "Perce un avant-trou et fraise pour noyer la tête de vis."
+   },
+   {
+    "title": "Relie les piètements par les longerons",
+    "text": "Dresse les deux piètements et visse entre les pieds les deux longerons, à la même hauteur que les traverses. Le cadre est fait."
+   },
+   {
+    "title": "Ajoute la traverse centrale",
+    "text": "Visse les traverses intermédiaires entre les deux longerons, réparties sur la longueur. Elles empêchent les madriers de fléchir sous le poids."
+   },
+   {
+    "title": "Visse le plateau",
+    "text": "Répartis les six madriers sur le cadre avec 1 cm d’écart pour que l’eau s’écoule, avec le même débord aux deux bouts. Mets deux vis par madrier sur chaque traverse, par le dessus et alignées.",
+    "tip": "Commence par les deux madriers extérieurs et répartis les autres avec une cale de 1 cm."
+   },
+   {
+    "title": "Ponce et protège",
+    "text": "Arrondis les bords du plateau, ponce au grain 120 et passe deux couches de lasure d’extérieur, dessous aussi. Cloue les patins en caoutchouc sous les pieds pour qu’ils ne boivent pas l’eau du sol."
+   }
+  ]
+ }
+}

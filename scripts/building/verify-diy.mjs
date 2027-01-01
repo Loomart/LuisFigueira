@@ -3,6 +3,7 @@
  * medidas posibles, que las piezas no se crucen, que los cortes quepan en lo que se compra y que las cuentas salgan.
  */
 import { readFileSync, readdirSync } from 'node:fs';
+import { GUIDES } from '../../src/data/building/guides.js';
 import { MIX, mixItems } from '../../src/lib/building/diy/mix.js';
 import { brickwork } from '../../src/lib/building/diy/models.js';
 import { sceneOf } from '../../src/lib/building/diy/paint.js';
@@ -22,7 +23,7 @@ LANGS.forEach((l) => {
   Object.entries(labels[l]).forEach(([k, v]) => check(String(v).trim() && vars(v) === vars(labels.es[k]), `${l}: texto vacío o variables distintas en ${k}`));
 });
 const need = (key, who) => check(labels.es[key], `${who}: falta el texto building.diy.${key}`);
-check(PROJECTS.length === 10 && new Set(PROJECTS.map((p) => p.id)).size === 10, 'tienen que ser 10 proyectos distintos');
+check(PROJECTS.length === 20 && new Set(PROJECTS.map((p) => p.id)).size === 20, 'tienen que ser 20 proyectos distintos');
 check(readdirSync('src/data/building/diy').length === PROJECTS.length, 'sobran o faltan ficheros de texto');
 PROJECTS.forEach((p) => {
   const text = JSON.parse(readFileSync(`src/data/building/diy/${p.id}.json`, 'utf8'));
@@ -38,6 +39,8 @@ PROJECTS.forEach((p) => {
   ['title', 'summary'].forEach((k) => need(`items.${p.id}.${k}`, p.id));
   need(`levels.${p.level}`, p.id);
   p.params.forEach((x) => need(`params.${x.id}`, p.id));
+  need(`kinds.${p.kind}`, p.id);
+  (p.guides || []).forEach((g) => check(GUIDES.some((x) => x.id === g), `${p.id}: no existe el tutorial ${g}`));
 });
 
 // Dos piezas convexas que están a la vez no pueden ocupar el mismo sitio (holgura de 1 mm).

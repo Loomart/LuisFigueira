@@ -1,5 +1,6 @@
 import { Arrow, Bag, Barrow, Box, Bricks, Brush, Bucket, Clock, Dim, Drops, Float, Level, Line, Mark, Mixer, Pebbles, Pile, Rule, Scene, Shovel, Stake, Tag, Trowel } from './kit';
 import { C } from './colors';
+import MoreDrawing from './more';
 import WeldingDrawing from './welding';
 
 const Board = ({ x = 50, w = 220 }) => <Box x={x} y={148} w={w} h={7} fill={C.wood} />;
@@ -86,5 +87,5 @@ const SCENES = {
 };
 
 /** Dibujo de un paso. Es un apoyo visual del texto que lleva al lado, por eso se oculta a los lectores de pantalla. */
-const Drawing = ({ id }) => { const S = SCENES[id]; return S ? <S /> : <WeldingDrawing id={id} />; };
+const Drawing = ({ id }) => { const S = SCENES[id]; return S ? <S /> : <MoreDrawing id={id} fallback={<WeldingDrawing id={id} />} />; };
 export default Drawing;

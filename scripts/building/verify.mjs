@@ -31,7 +31,7 @@ for (const [lang, tree] of Object.entries(texts)) {
 }
 
 // Tutoriales: un texto y un dibujo por paso.
-const art = ['index', 'welding'].map((n) => readFileSync(`src/pages/Building/art/${n}.jsx`, 'utf8')).join('\n');
+const art = ['index', 'welding', 'more'].map((n) => readFileSync(`src/pages/Building/art/${n}.jsx`, 'utf8')).join('\n');
 const drawn = new Set([...art.matchAll(/^ {2}(\w+): \(\) => /gm)].map((m) => m[1]));
 const used = GUIDES.flatMap((g) => g.steps);
 check(new Set(used).size === used.length, 'dibujos repetidos entre pasos');

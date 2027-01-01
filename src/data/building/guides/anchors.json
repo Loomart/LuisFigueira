@@ -1,0 +1,218 @@
+{
+ "es": {
+  "tools": [
+   "Taladro (con percutor para ladrillo macizo y hormigón)",
+   "Brocas de pared del diámetro del taco",
+   "Detector de cables y tuberías",
+   "Nivel, lápiz y cinta de carrocero",
+   "Martillo y destornillador",
+   "Aspirador o pera de soplar"
+  ],
+  "materials": [
+   "Tacos adecuados a tu pared",
+   "Tornillos del diámetro que pide el taco",
+   "Anclaje químico o metálico para cargas pesadas"
+  ],
+  "safety": [
+   "Gafas al taladrar, y mascarilla si taladras mucho",
+   "Nunca taladres en la vertical ni en la horizontal de enchufes e interruptores",
+   "Para cargas que pueden caer sobre alguien (un televisor, un mueble alto), respeta el peso que indica el fabricante del taco"
+  ],
+  "steps": [
+   {
+    "title": "Averigua qué pared tienes",
+    "text": "Golpea con los nudillos y haz un agujero de prueba con una broca fina: polvo rojo y resistencia continua es ladrillo macizo (1); si la broca se cuela a trechos, ladrillo hueco (2); polvo blanco y hueco detrás, placa de yeso (3). El hormigón da polvo gris y cuesta mucho."
+   },
+   {
+    "title": "Comprueba que no pasa nada por ahí",
+    "text": "Los cables suben y bajan en vertical desde enchufes e interruptores y corren en horizontal cerca del techo; las tuberías, en la vertical de los grifos. Pasa el detector y, si duda, cambia de sitio."
+   },
+   {
+    "title": "Taladra a la medida",
+    "text": "Usa una broca del mismo diámetro que el taco y marca en ella con cinta la profundidad: el largo del taco más 1 cm. Taladra recto. Percutor solo en macizo y hormigón; en ladrillo hueco y placa, sin percutor.",
+    "tip": "Pega un sobre abierto debajo con cinta de carrocero y recogerá el polvo."
+   },
+   {
+    "title": "Limpia el agujero",
+    "text": "Sopla o aspira el polvo. Un agujero con polvo agarra mucho menos, y con anclaje químico no agarra."
+   },
+   {
+    "title": "Mete el taco",
+    "text": "El taco tiene que entrar justo, con golpecitos de martillo, y quedar a ras de la pared. Si entra flojo o baila, el agujero es grande: usa un taco mayor o un anclaje químico.",
+    "tip": "En ladrillo hueco y placa de yeso usa tacos que se abren o se anudan por detrás, no los de expansión normales."
+   },
+   {
+    "title": "Atornilla",
+    "text": "Un taco de 6 mm lleva tornillos de 4 a 5 mm. El largo del tornillo es el largo del taco más el grueso de lo que cuelgas. Aprieta hasta notar resistencia y para: si sigues, el taco gira y ya no sirve."
+   }
+  ],
+  "mistakes": [
+   "Usar percutor en ladrillo hueco: revienta las celdas y el taco no agarra",
+   "Tornillo demasiado fino o corto para el taco",
+   "Dejar el taco asomando y apretar contra él",
+   "Colgar peso de un solo taco en placa de yeso"
+  ]
+ },
+ "en": {
+  "tools": [
+   "Drill (with hammer action for solid brick and concrete)",
+   "Masonry bits the same diameter as the plug",
+   "Cable and pipe detector",
+   "Level, pencil and masking tape",
+   "Hammer and screwdriver",
+   "Vacuum cleaner or blow-out bulb"
+  ],
+  "materials": [
+   "Plugs suited to your wall",
+   "Screws of the diameter the plug asks for",
+   "Chemical or metal anchor for heavy loads"
+  ],
+  "safety": [
+   "Goggles when drilling, and a mask if you drill a lot",
+   "Never drill directly above, below or level with sockets and switches",
+   "For loads that could fall on someone (a television, a tall cabinet), respect the weight stated by the plug maker"
+  ],
+  "steps": [
+   {
+    "title": "Find out what wall you have",
+    "text": "Knock with your knuckles and drill a test hole with a thin bit: red dust and steady resistance means solid brick (1); if the bit drops through in places, hollow brick (2); white dust and a void behind, plasterboard (3). Concrete gives grey dust and is very hard going."
+   },
+   {
+    "title": "Check nothing runs there",
+    "text": "Cables run straight up and down from sockets and switches and horizontally near the ceiling; pipes run in line with taps. Use the detector and, if in doubt, move."
+   },
+   {
+    "title": "Drill to size",
+    "text": "Use a bit the same diameter as the plug and mark the depth on it with tape: the plug length plus 1 cm. Drill straight. Hammer action only in solid brick and concrete; none in hollow brick or plasterboard.",
+    "tip": "Tape an open envelope underneath and it will catch the dust."
+   },
+   {
+    "title": "Clean the hole",
+    "text": "Blow or vacuum the dust out. A dusty hole grips much less, and with chemical anchor it does not grip at all."
+   },
+   {
+    "title": "Insert the plug",
+    "text": "The plug should go in snugly, with light hammer taps, and sit flush with the wall. If it is loose or wobbles, the hole is too big: use a larger plug or a chemical anchor.",
+    "tip": "In hollow brick and plasterboard use plugs that open or knot behind the wall, not ordinary expansion plugs."
+   },
+   {
+    "title": "Drive the screw",
+    "text": "A 6 mm plug takes 4 to 5 mm screws. The screw length is the plug length plus the thickness of what you hang. Tighten until you feel resistance and stop: if you go on, the plug spins and is useless."
+   }
+  ],
+  "mistakes": [
+   "Hammer action in hollow brick: it smashes the cells and the plug cannot grip",
+   "A screw too thin or too short for the plug",
+   "Leaving the plug sticking out and tightening against it",
+   "Hanging weight from a single plug in plasterboard"
+  ]
+ },
+ "pt": {
+  "tools": [
+   "Berbequim (com percussão para tijolo maciço e betão)",
+   "Brocas de parede do diâmetro da bucha",
+   "Detetor de cabos e tubos",
+   "Nível, lápis e fita de pintor",
+   "Martelo e chave de parafusos",
+   "Aspirador ou pera de soprar"
+  ],
+  "materials": [
+   "Buchas adequadas à tua parede",
+   "Parafusos do diâmetro que a bucha pede",
+   "Ancoragem química ou metálica para cargas pesadas"
+  ],
+  "safety": [
+   "Óculos ao furar, e máscara se furares muito",
+   "Nunca fures na vertical nem na horizontal de tomadas e interruptores",
+   "Para cargas que podem cair sobre alguém (um televisor, um móvel alto), respeita o peso indicado pelo fabricante da bucha"
+  ],
+  "steps": [
+   {
+    "title": "Descobre que parede tens",
+    "text": "Bate com os nós dos dedos e faz um furo de teste com uma broca fina: pó vermelho e resistência contínua é tijolo maciço (1); se a broca entra de repente a espaços, tijolo furado (2); pó branco e vazio atrás, gesso cartonado (3). O betão dá pó cinzento e custa muito."
+   },
+   {
+    "title": "Confirma que não passa nada por aí",
+    "text": "Os cabos sobem e descem na vertical de tomadas e interruptores e correm na horizontal junto ao teto; os tubos, na vertical das torneiras. Passa o detetor e, na dúvida, muda de sítio."
+   },
+   {
+    "title": "Fura à medida",
+    "text": "Usa uma broca do mesmo diâmetro da bucha e marca nela com fita a profundidade: o comprimento da bucha mais 1 cm. Fura a direito. Percussão só em maciço e betão; em tijolo furado e gesso cartonado, sem percussão.",
+    "tip": "Cola um envelope aberto por baixo com fita de pintor e ele apanha o pó."
+   },
+   {
+    "title": "Limpa o furo",
+    "text": "Sopra ou aspira o pó. Um furo com pó agarra muito menos, e com ancoragem química não agarra."
+   },
+   {
+    "title": "Mete a bucha",
+    "text": "A bucha tem de entrar justa, com pancadinhas de martelo, e ficar à face da parede. Se entrar folgada ou dançar, o furo é grande: usa uma bucha maior ou uma ancoragem química.",
+    "tip": "Em tijolo furado e gesso cartonado usa buchas que abrem ou dão nó por trás, não as de expansão normais."
+   },
+   {
+    "title": "Aparafusa",
+    "text": "Uma bucha de 6 mm leva parafusos de 4 a 5 mm. O comprimento do parafuso é o da bucha mais a espessura do que penduras. Aperta até sentires resistência e para: se continuares, a bucha roda e já não serve."
+   }
+  ],
+  "mistakes": [
+   "Usar percussão em tijolo furado: rebenta os alvéolos e a bucha não agarra",
+   "Parafuso demasiado fino ou curto para a bucha",
+   "Deixar a bucha saliente e apertar contra ela",
+   "Pendurar peso numa só bucha em gesso cartonado"
+  ]
+ },
+ "fr": {
+  "tools": [
+   "Perceuse (à percussion pour brique pleine et béton)",
+   "Forets à maçonnerie du diamètre de la cheville",
+   "Détecteur de câbles et de tuyaux",
+   "Niveau, crayon et ruban de masquage",
+   "Marteau et tournevis",
+   "Aspirateur ou poire soufflante"
+  ],
+  "materials": [
+   "Chevilles adaptées à ton mur",
+   "Vis du diamètre demandé par la cheville",
+   "Scellement chimique ou cheville métallique pour les charges lourdes"
+  ],
+  "safety": [
+   "Lunettes pour percer, et masque si tu perces beaucoup",
+   "Ne perce jamais à la verticale ni à l’horizontale des prises et interrupteurs",
+   "Pour une charge qui peut tomber sur quelqu’un (un téléviseur, un meuble haut), respecte le poids indiqué par le fabricant de la cheville"
+  ],
+  "steps": [
+   {
+    "title": "Identifie ton mur",
+    "text": "Frappe avec les doigts et perce un trou d’essai avec un foret fin : poussière rouge et résistance continue, c’est de la brique pleine (1) ; si le foret s’enfonce par à-coups, de la brique creuse (2) ; poussière blanche et vide derrière, de la plaque de plâtre (3). Le béton donne une poussière grise et résiste beaucoup."
+   },
+   {
+    "title": "Vérifie que rien ne passe là",
+    "text": "Les câbles montent et descendent à la verticale des prises et interrupteurs et courent à l’horizontale près du plafond ; les tuyaux, à la verticale des robinets. Passe le détecteur et, dans le doute, change d’endroit."
+   },
+   {
+    "title": "Perce à la bonne cote",
+    "text": "Prends un foret du même diamètre que la cheville et marque dessus la profondeur avec du ruban : la longueur de la cheville plus 1 cm. Perce droit. Percussion seulement dans le plein et le béton ; jamais dans la brique creuse ni la plaque.",
+    "tip": "Colle une enveloppe ouverte dessous avec du ruban de masquage : elle récupère la poussière."
+   },
+   {
+    "title": "Nettoie le trou",
+    "text": "Souffle ou aspire la poussière. Un trou poussiéreux tient beaucoup moins, et avec un scellement chimique il ne tient pas."
+   },
+   {
+    "title": "Enfonce la cheville",
+    "text": "La cheville doit entrer juste, à petits coups de marteau, et arriver à fleur du mur. Si elle flotte, le trou est trop grand : prends une cheville plus grosse ou un scellement chimique.",
+    "tip": "Dans la brique creuse et la plaque de plâtre, utilise des chevilles qui s’ouvrent ou se nouent derrière, pas les chevilles à expansion ordinaires."
+   },
+   {
+    "title": "Visse",
+    "text": "Une cheville de 6 mm reçoit des vis de 4 à 5 mm. La longueur de la vis est celle de la cheville plus l’épaisseur de ce que tu fixes. Serre jusqu’à sentir une résistance et arrête : si tu continues, la cheville tourne et ne sert plus à rien."
+   }
+  ],
+  "mistakes": [
+   "Percussion dans la brique creuse : elle éclate les alvéoles et la cheville ne tient pas",
+   "Vis trop fine ou trop courte pour la cheville",
+   "Laisser dépasser la cheville et serrer contre elle",
+   "Suspendre du poids à une seule cheville dans une plaque de plâtre"
+  ]
+ }
+}

@@ -123,3 +123,8 @@
   .bd-tile strong { font-size: 1.3rem; }
   .bd-steps li { grid-template-columns: minmax(0, 1fr); gap: 0.8rem; }
 }
+
+/* Índice de la página */
+.bd-toc { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.25rem; }
+.bd-toc a { display: inline-flex; align-items: center; min-height: 44px; padding: 0.4rem 1rem; border: 1px solid var(--border-color); border-radius: 999px; background: var(--card-bg); color: var(--text-color); font-size: 0.95rem; text-decoration: none; }
+.bd-toc a:hover { border-color: var(--primary-color); color: var(--primary-color); }

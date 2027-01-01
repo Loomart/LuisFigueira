@@ -43,7 +43,12 @@ const SOURCES = [
   ['cast', 'https://inspenet.com/articulos/guia-como-soldar-hierro-fundido/'],
   ['arc', 'https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/14-serie-ntp-numeros-471-a-505-ano-1999/ntp-494-soldadura-electrica-al-arco-normas-de-seguridad'],
   ['fire', 'https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.252'],
+  ['grinder', 'https://www.insst.es/documentacion/colecciones-tecnicas/ntp-notas-tecnicas-de-prevencion/8-serie-ntp-numeros-261-a-295-ano-1992/ntp-281-amoladoras-angulares'],
+  ['post', 'https://www.quikrete.com/athome/SettingPostsInstructions.asp'],
 ];
+
+/** Índice de la página: ancla y texto de cada sección. */
+const TOC = [['bd-calc', 'calcs.title'], ['bd-mixes', 'recipes.title'], ['bd-metals', 'metals.title'], ['bd-guides', 'guidesTitle'], ['bd-diy', 'diy.title'], ['bd-safety', 'safety.title']];
 
 const METAL_TABLE = ['mild', 'rebar', 'galvanized', 'stainless', 'cast', 'aluminium'];
 
@@ -72,6 +77,9 @@ const Building = () => {
       <header className="bd-hero">
         <h1>{b('title')}</h1>
         <p>{b('intro')}</p>
+        <nav className="bd-toc" aria-label={b('toc')}>
+          {TOC.map(([id, key]) => <a key={id} href={`#${id}`} onClick={(e) => { e.preventDefault(); document.getElementById(id)?.closest('section')?.scrollIntoView({ block: 'start' }); }}>{b(key)}</a>)}
+        </nav>
       </header>
 
       <section aria-labelledby="bd-calc" ref={calcs}>

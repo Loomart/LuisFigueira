@@ -1,0 +1,174 @@
+{
+ "es": {
+  "tools": [
+   "Sierra circular con guía",
+   "Taladro atornillador con brocas de 4 y 6 mm",
+   "Escuadra, nivel y metro",
+   "Dos sargentos",
+   "Lijadora"
+  ],
+  "safety": [
+   "Usa gafas, mascarilla y protección de oídos al cortar.",
+   "Sujeta siempre el tablero con sargentos antes de cortarlo.",
+   "Si vas a poner un tornillo de banco, colócalo sobre una pata, no en el centro."
+  ],
+  "steps": [
+   {
+    "title": "Corta las piezas",
+    "text": "Corta las cuatro patas, los listones del bastidor y los dos tableros según el plano. Si no tienes sierra con guía, pide en la tienda que te corten los tableros a medida.",
+    "tip": "Comprueba que las cuatro patas miden lo mismo poniéndolas juntas de pie."
+   },
+   {
+    "title": "Monta los dos laterales",
+    "text": "Une cada pareja de patas con dos travesaños cortos: uno arriba, enrasado con la cabeza de las patas, y otro a 15 cm del suelo. Dos tornillos por unión y siempre a escuadra.",
+    "tip": "Pon un taco de 15 cm debajo del travesaño de abajo mientras atornillas."
+   },
+   {
+    "title": "Une los laterales con los largueros",
+    "text": "Pon de pie los laterales y atornilla los cuatro largueros entre las patas, a la misma altura que los travesaños: dos delante y dos detrás. Mide las diagonales antes de apretar del todo."
+   },
+   {
+    "title": "Refuerza con los travesaños intermedios",
+    "text": "Atornilla los travesaños intermedios entre los largueros, arriba y abajo. Son los que aguantan el tablero cuando golpees encima."
+   },
+   {
+    "title": "Coloca la balda",
+    "text": "Apoya la balda sobre el bastidor de abajo, entre las patas, y atorníllala cada 20 cm. Además de guardar cosas, impide que el banco se descuadre."
+   },
+   {
+    "title": "Atornilla el tablero",
+    "text": "Coloca el tablero de arriba enrasado con las patas y atorníllalo cada 20 cm a todo el bastidor, con las cabezas hundidas. Lija los cantos y da dos manos de barniz para que no chupe aceite ni cola.",
+    "tip": "Si el suelo no está llano, calza las patas hasta que el nivel marque bien en las dos direcciones."
+   }
+  ]
+ },
+ "en": {
+  "tools": [
+   "Circular saw with guide rail",
+   "Drill driver with 4 and 6 mm bits",
+   "Square, level and tape measure",
+   "Two clamps",
+   "Sander"
+  ],
+  "safety": [
+   "Wear goggles, a mask and ear protection when cutting.",
+   "Always clamp the sheet down before cutting it.",
+   "If you fit a vice, place it over a leg, not in the middle."
+  ],
+  "steps": [
+   {
+    "title": "Cut the pieces",
+    "text": "Cut the four legs, the frame battens and the two sheets following the plan. If you have no guided saw, ask the shop to cut the sheets to size.",
+    "tip": "Stand the four legs together to check they are the same length."
+   },
+   {
+    "title": "Build the two end frames",
+    "text": "Join each pair of legs with two short rails: one at the top, flush with the head of the legs, and one 15 cm from the floor. Two screws per joint and always square.",
+    "tip": "Rest the lower rail on a 15 cm block while you screw it."
+   },
+   {
+    "title": "Join the ends with the long rails",
+    "text": "Stand the end frames up and screw the four long rails between the legs, at the same height as the short rails: two at the front and two at the back. Measure the diagonals before tightening fully."
+   },
+   {
+    "title": "Stiffen with the middle rails",
+    "text": "Screw the intermediate rails between the long rails, top and bottom. They are what hold the top when you hammer on it."
+   },
+   {
+    "title": "Fit the shelf",
+    "text": "Rest the shelf on the lower frame, between the legs, and screw it every 20 cm. Besides storage, it stops the bench going out of square."
+   },
+   {
+    "title": "Screw on the top",
+    "text": "Place the top sheet flush with the legs and screw it every 20 cm to the whole frame, with the heads sunk. Sand the edges and apply two coats of varnish so it does not soak up oil or glue.",
+    "tip": "If the floor is not flat, shim the legs until the level reads true both ways."
+   }
+  ]
+ },
+ "pt": {
+  "tools": [
+   "Serra circular com guia",
+   "Aparafusadora com brocas de 4 e 6 mm",
+   "Esquadro, nível e fita métrica",
+   "Dois grampos",
+   "Lixadora"
+  ],
+  "safety": [
+   "Usa óculos, máscara e proteção para os ouvidos ao cortar.",
+   "Prende sempre o painel com grampos antes de o cortar.",
+   "Se fores pôr um torno de bancada, coloca-o sobre uma perna, não ao centro."
+  ],
+  "steps": [
+   {
+    "title": "Corta as peças",
+    "text": "Corta as quatro pernas, as ripas da estrutura e os dois painéis segundo o plano. Se não tiveres serra com guia, pede na loja que te cortem os painéis à medida.",
+    "tip": "Confirma que as quatro pernas medem o mesmo pondo-as juntas de pé."
+   },
+   {
+    "title": "Monta as duas laterais",
+    "text": "Une cada par de pernas com duas travessas curtas: uma em cima, à face da cabeça das pernas, e outra a 15 cm do chão. Dois parafusos por união e sempre em esquadria.",
+    "tip": "Põe um taco de 15 cm por baixo da travessa de baixo enquanto aparafusas."
+   },
+   {
+    "title": "Une as laterais com as longarinas",
+    "text": "Põe de pé as laterais e aparafusa as quatro longarinas entre as pernas, à mesma altura das travessas: duas à frente e duas atrás. Mede as diagonais antes de apertar tudo."
+   },
+   {
+    "title": "Reforça com as travessas intermédias",
+    "text": "Aparafusa as travessas intermédias entre as longarinas, em cima e em baixo. São elas que aguentam o tampo quando bateres em cima."
+   },
+   {
+    "title": "Coloca a prateleira",
+    "text": "Apoia a prateleira na estrutura de baixo, entre as pernas, e aparafusa-a de 20 em 20 cm. Além de arrumar coisas, impede a bancada de sair da esquadria."
+   },
+   {
+    "title": "Aparafusa o tampo",
+    "text": "Coloca o painel de cima à face das pernas e aparafusa-o de 20 em 20 cm a toda a estrutura, com as cabeças enterradas. Lixa as arestas e dá duas demãos de verniz para não absorver óleo nem cola.",
+    "tip": "Se o chão não for plano, calça as pernas até o nível marcar bem nas duas direções."
+   }
+  ]
+ },
+ "fr": {
+  "tools": [
+   "Scie circulaire avec rail",
+   "Visseuse avec mèches de 4 et 6 mm",
+   "Équerre, niveau et mètre",
+   "Deux serre-joints",
+   "Ponceuse"
+  ],
+  "safety": [
+   "Porte des lunettes, un masque et une protection auditive pour couper.",
+   "Bloque toujours le panneau avec des serre-joints avant de le couper.",
+   "Si tu poses un étau, place-le au-dessus d’un pied, pas au milieu."
+  ],
+  "steps": [
+   {
+    "title": "Coupe les pièces",
+    "text": "Coupe les quatre pieds, les tasseaux du cadre et les deux panneaux selon le plan. Sans scie à rail, demande au magasin de couper les panneaux à dimension.",
+    "tip": "Mets les quatre pieds debout côte à côte pour vérifier qu’ils ont la même longueur."
+   },
+   {
+    "title": "Monte les deux côtés",
+    "text": "Relie chaque paire de pieds par deux traverses courtes : une en haut, à fleur de la tête des pieds, et une à 15 cm du sol. Deux vis par assemblage et toujours d’équerre.",
+    "tip": "Pose la traverse basse sur une cale de 15 cm pendant que tu visses."
+   },
+   {
+    "title": "Relie les côtés par les longerons",
+    "text": "Dresse les côtés et visse les quatre longerons entre les pieds, à la même hauteur que les traverses : deux devant et deux derrière. Mesure les diagonales avant de serrer à fond."
+   },
+   {
+    "title": "Renforce avec les traverses intermédiaires",
+    "text": "Visse les traverses intermédiaires entre les longerons, en haut et en bas. Ce sont elles qui soutiennent le plateau quand tu frappes dessus."
+   },
+   {
+    "title": "Pose la tablette",
+    "text": "Pose la tablette sur le cadre du bas, entre les pieds, et visse-la tous les 20 cm. En plus du rangement, elle empêche l’établi de se déformer."
+   },
+   {
+    "title": "Visse le plateau",
+    "text": "Place le panneau du dessus à fleur des pieds et visse-le tous les 20 cm sur tout le cadre, têtes noyées. Ponce les chants et passe deux couches de vernis pour qu’il ne boive ni huile ni colle.",
+    "tip": "Si le sol n’est pas plan, cale les pieds jusqu’à ce que le niveau soit juste dans les deux sens."
+   }
+  ]
+ }
+}

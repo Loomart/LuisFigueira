@@ -2029,6 +2029,30 @@
       "weldCast": {
         "title": "Repair cast iron",
         "summary": "Close a crack with a nickel electrode without opening another beside it."
+      },
+      "blockWall": {
+        "title": "Build a low block wall",
+        "summary": "Concrete blocks for a garden wall: setting out, bond, filling and coping."
+      },
+      "post": {
+        "title": "Set a post in concrete",
+        "summary": "For fences, pergolas or washing lines: hole, gravel, plumb and concrete."
+      },
+      "pointing": {
+        "title": "Repoint a brick wall",
+        "summary": "Rake out the old joints and refill them so the wall lasts another fifty years."
+      },
+      "anchors": {
+        "title": "Fixing things to the wall: plugs and anchors",
+        "summary": "Which plug suits each wall and how to drill without hitting cables or pipes."
+      },
+      "grinder": {
+        "title": "Cutting and grinding with the angle grinder",
+        "summary": "The grinder used properly: which disc to fit, how to clamp the work and where to cut."
+      },
+      "weldFrame": {
+        "title": "Weld a square frame",
+        "summary": "A tube frame that does not twist: diagonals, cross tacking and alternating beads."
       }
     },
     "safety": {
@@ -2081,11 +2105,13 @@
       "mag": "Miller Electric: wire welding settings",
       "cast": "Inspenet: welding cast iron",
       "arc": "INSST, NTP 494: safety in arc welding",
-      "fire": "OSHA 1910.252: fire and eye protection"
+      "fire": "OSHA 1910.252: fire and eye protection",
+      "grinder": "INSST, NTP 281: angle grinders (in Spanish)",
+      "post": "Quikrete: how to set a post in concrete"
     },
     "diy": {
       "title": "Do-it-yourself projects",
-      "intro": "Ten projects in wood and brick, from one afternoon to several weekends. Choose the size and you get a drawing of every step, the cuts and the shopping list.",
+      "intro": "Twenty projects in timber, pallets and masonry, from one afternoon to several weekends. Pick the sizes and you get a drawing of every step, the cuts and the shopping list.",
       "back": "All projects",
       "loading": "Loading the steps…",
       "error": "The steps could not be loaded. Reload the page.",
@@ -2119,7 +2145,13 @@
         "hole": "Birds",
         "dog": "Dog size",
         "columns": "Width",
-        "bricks": "Width"
+        "bricks": "Width",
+        "size": "Side",
+        "slats": "Height",
+        "pallets": "Length",
+        "courses": "Height",
+        "bays": "Length",
+        "height": "Height"
       },
       "options": {
         "glass": {
@@ -2137,7 +2169,11 @@
         },
         "rows": "{{cm}} cm ({{n}} planks)",
         "columns": "{{cm}} cm ({{n}} slabs)",
-        "bricks": "{{cm}} cm ({{n}} bricks)"
+        "bricks": "{{cm}} cm ({{n}} bricks)",
+        "slats": "{{cm}} cm ({{n}} boards)",
+        "pallets": "{{cm}} cm ({{n}} pallets wide)",
+        "courses": "{{cm}} cm ({{n}} courses)",
+        "bays": "{{cm}} cm ({{n}} bays)"
       },
       "inside": "Inside it measures {{a}} × {{b}} cm and the door is {{c}} × {{d}} cm.",
       "grillSize": "Look for a grill and tray of about {{a}} × {{b}} cm at most.",
@@ -2176,7 +2212,9 @@
         "plank": "Plank 45 × 140 mm",
         "batten": "Batten 45 × 70 mm",
         "board": "Untreated board 20 × 150 mm",
-        "sheet": "18 mm plywood sheet, 250 × 125 cm"
+        "sheet": "18 mm plywood sheet, 250 × 125 cm",
+        "picket": "Treated board 20 × 95 mm",
+        "beam": "Glulam beam 60 × 160 mm"
       },
       "units": {
         "u": "{{n}}",
@@ -2245,7 +2283,17 @@
         "windowSet": "Window for a 60 × 64 cm opening",
         "roofPanel": "30 mm insulated roof panel",
         "roofScrews": "Roof screws with rubber washers",
-        "anchors": "Metal anchors for brick"
+        "anchors": "Metal anchors for brick",
+        "wireMesh": "Small-gauge galvanised wire mesh",
+        "seatCushion": "Seat cushions, about 60 × 70 cm",
+        "backCushion": "Back cushions, about 60 × 45 cm",
+        "playSand": "Washed play sand",
+        "cover": "Tarp with eyelets to cover it",
+        "bitumen": "Water-based bitumen paint",
+        "postAnchors": "Metal post anchors for 90 × 90 mm posts",
+        "anchorBolts": "10 mm concrete anchor bolts",
+        "bolts10": "10 mm through bolts with nut and washers",
+        "postCaps": "Post caps for 90 × 90 mm posts"
       },
       "pieces": {
         "back": "Back",
@@ -2274,7 +2322,23 @@
         "header": "Door or window header",
         "ridge": "Ridge board",
         "rafter": "Rafter",
-        "blocking": "Block between rafters"
+        "blocking": "Block between rafters",
+        "cleat": "Support batten",
+        "bottom": "Bottom board",
+        "top": "Top",
+        "sideSlat": "Side board",
+        "backSlat": "Back board",
+        "frontSlat": "Front board",
+        "postFront": "Front post",
+        "postBack": "Back post",
+        "backRail": "Back batten",
+        "slat": "Floor batten",
+        "purlin": "Roof purlin",
+        "corner": "Corner block",
+        "cornerSeat": "Corner seat (ends at 45°)",
+        "rail": "Rail",
+        "picket": "Fence board",
+        "kneeBrace": "Brace (ends at 45°)"
       },
       "items": {
         "birdHouse": {
@@ -2316,6 +2380,46 @@
         "brickHouse": {
           "title": "Small brick shed",
           "summary": "Tool shed with a concrete slab, door, window and sloping roof."
+        },
+        "planter": {
+          "title": "Timber planter",
+          "summary": "Planter on legs for the terrace or balcony, with a draining bottom."
+        },
+        "palletSofa": {
+          "title": "Pallet sofa",
+          "summary": "Terrace sofa with a double base, backrest and cushions."
+        },
+        "compostBin": {
+          "title": "Compost bin",
+          "summary": "Slatted timber bin that turns garden waste into compost."
+        },
+        "sandbox": {
+          "title": "Sandbox",
+          "summary": "Sand pit for play, with seats on the corners."
+        },
+        "gardenTable": {
+          "title": "Garden table",
+          "summary": "Solid plank table for eating outside."
+        },
+        "workbench": {
+          "title": "Workbench",
+          "summary": "Sturdy bench for the workshop, with a shelf and a top at 90 cm."
+        },
+        "logStore": {
+          "title": "Log store",
+          "summary": "Open shelter that keeps firewood dry and aired."
+        },
+        "fence": {
+          "title": "Timber fence",
+          "summary": "Board fence with concreted posts, in 1.8 m bays."
+        },
+        "brickPlanter": {
+          "title": "Brick planter",
+          "summary": "Masonry planter with footing, drainage and a waterproofed inside."
+        },
+        "pergola": {
+          "title": "Pergola",
+          "summary": "Light four-post pergola for shade in the garden."
         }
       },
       "source": {
@@ -2324,8 +2428,24 @@
         "nestPlace": "Nest box height, direction and cleaning (Madrid City Council, in Spanish)",
         "slab": "Slab thickness and curing (Heidelberg Materials)",
         "bbq": "Barbecue courses (Homebuilding)"
+      },
+      "filter": "Type of project",
+      "kinds": {
+        "all": "All",
+        "wood": "Timber",
+        "pallet": "Pallets",
+        "masonry": "Masonry"
+      },
+      "related": "Guides that help",
+      "none": "There are no projects of this type.",
+      "fits": {
+        "litres": "It holds about {{n}} litres of waste.",
+        "stere": "It holds about {{n}} m³ of stacked logs.",
+        "seats": "It seats {{n}} people.",
+        "shade": "It shades about {{n}} m²."
       }
-    }
+    },
+    "toc": "On this page"
   },
   "contact": {
     "title": "Contact",

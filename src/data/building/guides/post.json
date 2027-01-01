@@ -1,0 +1,214 @@
+{
+ "es": {
+  "tools": [
+   "Pala estrecha o ahoyadora",
+   "Nivel, cuerda y metro",
+   "Cubo o carretilla y pala",
+   "Un palo o barra para picar el hormigón",
+   "Dos listones y estacas para apuntalar"
+  ],
+  "materials": [
+   "Grava para el fondo",
+   "Cemento, arena y grava (o sacos de hormigón seco)",
+   "Protector para el extremo enterrado, si el poste es de madera"
+  ],
+  "safety": [
+   "Antes de cavar, averigua por dónde pasan tuberías y cables enterrados",
+   "Guantes de goma y gafas: el cemento quema la piel",
+   "Un poste largo pesa y se vence: levántalo entre dos"
+  ],
+  "steps": [
+   {
+    "title": "Marca dónde va cada poste",
+    "text": "Tensa una cuerda entre dos estacas y marca los hoyos sobre ella. En una valla, lo normal es un poste cada 1,5 o 2 m, medido de centro a centro."
+   },
+   {
+    "title": "Cava el hoyo",
+    "text": "Hazlo 3 veces más ancho que el poste y hondo como un tercio de lo que quedará fuera: para una valla de 1,8 m, al menos 60 cm. Las paredes, rectas; no en forma de embudo.",
+    "tip": "En zonas de heladas fuertes hay que bajar más: pregunta a qué profundidad hiela en tu zona."
+   },
+   {
+    "title": "Echa grava en el fondo",
+    "text": "Pon 10 cm de grava y apisónala con el propio poste. Así el agua no se queda parada bajo la madera o el metal."
+   },
+   {
+    "title": "Presenta el poste y aplómalo",
+    "text": "Mete el poste, arrímalo a la cuerda y sujétalo con dos listones en ángulo clavados a estacas. Comprueba el plomo con el nivel en dos caras contiguas."
+   },
+   {
+    "title": "Rellena de hormigón",
+    "text": "Echa el hormigón por capas de unos 20 cm y pica cada una con un palo para sacar el aire. Vuelve a mirar el nivel antes de que endurezca.",
+    "tip": "Hazlo más bien seco: un hormigón aguado tarda más y aguanta menos."
+   },
+   {
+    "title": "Remata y espera",
+    "text": "Termina el hormigón unos centímetros por encima del terreno y con caída hacia fuera, para que el agua se aleje del poste. Espera 48 horas antes de colgar nada y no quites los puntales hasta entonces."
+   }
+  ],
+  "mistakes": [
+   "Hoyo poco hondo: el poste se mueve con el primer viento",
+   "Terminar el hormigón en cuenco: el agua se queda contra el poste y lo pudre u oxida",
+   "Fiarse del ojo en vez del nivel",
+   "Cargar el poste al día siguiente"
+  ]
+ },
+ "en": {
+  "tools": [
+   "Narrow spade or post-hole digger",
+   "Level, string and tape measure",
+   "Bucket or wheelbarrow and shovel",
+   "A stick or bar to tamp the concrete",
+   "Two battens and stakes for props"
+  ],
+  "materials": [
+   "Gravel for the bottom",
+   "Cement, sand and gravel (or bags of dry concrete mix)",
+   "Preservative for the buried end, if the post is timber"
+  ],
+  "safety": [
+   "Before digging, find out where buried pipes and cables run",
+   "Rubber gloves and goggles: cement burns skin",
+   "A long post is heavy and tips over: lift it with another person"
+  ],
+  "steps": [
+   {
+    "title": "Mark where each post goes",
+    "text": "Stretch a string between two stakes and mark the holes along it. For a fence, the usual spacing is one post every 1.5 to 2 m, measured centre to centre."
+   },
+   {
+    "title": "Dig the hole",
+    "text": "Make it 3 times as wide as the post and as deep as one third of the height left above ground: for a 1.8 m fence, at least 60 cm. Keep the sides straight, not funnel-shaped.",
+    "tip": "In areas with hard frost you must go deeper: ask how deep the ground freezes where you live."
+   },
+   {
+    "title": "Put gravel in the bottom",
+    "text": "Add 10 cm of gravel and tamp it with the post itself. This way water does not sit under the timber or metal."
+   },
+   {
+    "title": "Stand the post and plumb it",
+    "text": "Drop the post in, bring it up to the string and hold it with two angled battens nailed to stakes. Check plumb with the level on two adjacent faces."
+   },
+   {
+    "title": "Fill with concrete",
+    "text": "Pour the concrete in layers of about 20 cm and tamp each one with a stick to let the air out. Check the level again before it sets.",
+    "tip": "Keep it on the dry side: runny concrete takes longer and is weaker."
+   },
+   {
+    "title": "Finish and wait",
+    "text": "Finish the concrete a few centimetres above the ground and sloping outwards, so water runs away from the post. Wait 48 hours before hanging anything and leave the props until then."
+   }
+  ],
+  "mistakes": [
+   "A shallow hole: the post moves with the first wind",
+   "Finishing the concrete like a bowl: water sits against the post and rots or rusts it",
+   "Trusting your eye instead of the level",
+   "Loading the post the next day"
+  ]
+ },
+ "pt": {
+  "tools": [
+   "Pá estreita ou abre-covas",
+   "Nível, fio e fita métrica",
+   "Balde ou carrinho de mão e pá",
+   "Um pau ou barra para picar o betão",
+   "Duas ripas e estacas para escorar"
+  ],
+  "materials": [
+   "Brita para o fundo",
+   "Cimento, areia e brita (ou sacos de betão seco)",
+   "Protetor para a ponta enterrada, se o poste for de madeira"
+  ],
+  "safety": [
+   "Antes de cavar, informa-te por onde passam tubos e cabos enterrados",
+   "Luvas de borracha e óculos: o cimento queima a pele",
+   "Um poste comprido pesa e tomba: levanta-o a dois"
+  ],
+  "steps": [
+   {
+    "title": "Marca onde fica cada poste",
+    "text": "Estica um fio entre duas estacas e marca as covas sobre ele. Numa vedação, o normal é um poste a cada 1,5 ou 2 m, medidos de centro a centro."
+   },
+   {
+    "title": "Abre a cova",
+    "text": "Faz a cova 3 vezes mais larga do que o poste e funda como um terço do que fica de fora: para uma vedação de 1,8 m, pelo menos 60 cm. As paredes, direitas; não em funil.",
+    "tip": "Em zonas de geadas fortes é preciso ir mais fundo: pergunta a que profundidade gela na tua zona."
+   },
+   {
+    "title": "Deita brita no fundo",
+    "text": "Põe 10 cm de brita e calca-a com o próprio poste. Assim a água não fica parada debaixo da madeira ou do metal."
+   },
+   {
+    "title": "Apresenta o poste e apruma-o",
+    "text": "Mete o poste, encosta-o ao fio e segura-o com duas ripas em ângulo pregadas a estacas. Confirma o prumo com o nível em duas faces contíguas."
+   },
+   {
+    "title": "Enche de betão",
+    "text": "Deita o betão por camadas de cerca de 20 cm e pica cada uma com um pau para tirar o ar. Volta a ver o nível antes de endurecer.",
+    "tip": "Fá-lo mais para o seco: um betão aguado demora mais e aguenta menos."
+   },
+   {
+    "title": "Remata e espera",
+    "text": "Termina o betão uns centímetros acima do terreno e com inclinação para fora, para a água se afastar do poste. Espera 48 horas antes de pendurar alguma coisa e não tires as escoras até lá."
+   }
+  ],
+  "mistakes": [
+   "Cova pouco funda: o poste mexe com o primeiro vento",
+   "Terminar o betão em bacia: a água fica contra o poste e apodrece-o ou enferruja-o",
+   "Confiar no olho em vez do nível",
+   "Carregar o poste no dia seguinte"
+  ]
+ },
+ "fr": {
+  "tools": [
+   "Bêche étroite ou tarière",
+   "Niveau, cordeau et mètre",
+   "Seau ou brouette et pelle",
+   "Un bâton ou une barre pour piquer le béton",
+   "Deux tasseaux et des piquets pour étayer"
+  ],
+  "materials": [
+   "Gravier pour le fond",
+   "Ciment, sable et gravier (ou sacs de béton sec)",
+   "Produit de protection pour le bout enterré, si le poteau est en bois"
+  ],
+  "safety": [
+   "Avant de creuser, renseigne-toi sur le passage des tuyaux et câbles enterrés",
+   "Gants en caoutchouc et lunettes : le ciment brûle la peau",
+   "Un long poteau est lourd et bascule : lève-le à deux"
+  ],
+  "steps": [
+   {
+    "title": "Marque l’emplacement de chaque poteau",
+    "text": "Tends un cordeau entre deux piquets et marque les trous dessus. Pour une clôture, on met d’habitude un poteau tous les 1,5 à 2 m, d’axe en axe."
+   },
+   {
+    "title": "Creuse le trou",
+    "text": "Fais-le 3 fois plus large que le poteau et profond comme un tiers de la hauteur hors sol : pour une clôture de 1,8 m, au moins 60 cm. Des parois droites, pas en entonnoir.",
+    "tip": "Dans les régions de fortes gelées, il faut descendre plus bas : demande à quelle profondeur le sol gèle chez toi."
+   },
+   {
+    "title": "Mets du gravier au fond",
+    "text": "Verse 10 cm de gravier et tasse-le avec le poteau lui-même. L’eau ne stagne ainsi pas sous le bois ou le métal."
+   },
+   {
+    "title": "Présente le poteau et mets-le d’aplomb",
+    "text": "Place le poteau, amène-le contre le cordeau et tiens-le avec deux tasseaux en biais cloués à des piquets. Vérifie l’aplomb au niveau sur deux faces voisines."
+   },
+   {
+    "title": "Remplis de béton",
+    "text": "Verse le béton par couches d’environ 20 cm et pique chacune avec un bâton pour chasser l’air. Revérifie le niveau avant la prise.",
+    "tip": "Fais-le plutôt ferme : un béton trop mouillé met plus de temps et résiste moins."
+   },
+   {
+    "title": "Finis et attends",
+    "text": "Termine le béton quelques centimètres au-dessus du terrain et en pente vers l’extérieur, pour éloigner l’eau du poteau. Attends 48 heures avant d’y accrocher quoi que ce soit et laisse les étais jusque-là."
+   }
+  ],
+  "mistakes": [
+   "Trou pas assez profond : le poteau bouge au premier vent",
+   "Finir le béton en cuvette : l’eau stagne contre le poteau et le fait pourrir ou rouiller",
+   "Se fier à l’œil plutôt qu’au niveau",
+   "Charger le poteau dès le lendemain"
+  ]
+ }
+}

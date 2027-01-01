@@ -2029,6 +2029,30 @@
       "weldCast": {
         "title": "Réparer la fonte",
         "summary": "Fermer une fissure à l’électrode au nickel sans en ouvrir une autre à côté."
+      },
+      "blockWall": {
+        "title": "Monter un muret en parpaings",
+        "summary": "Des parpaings pour un muret de jardin : implantation, appareillage, remplissage et couronnement."
+      },
+      "post": {
+        "title": "Sceller un poteau dans le béton",
+        "summary": "Pour clôtures, pergolas ou étendoirs : trou, gravier, aplomb et béton."
+      },
+      "pointing": {
+        "title": "Rejointoyer un mur en briques",
+        "summary": "Dégarnir les vieux joints et les regarnir pour que le mur tienne encore cinquante ans."
+      },
+      "anchors": {
+        "title": "Fixer au mur : chevilles et ancrages",
+        "summary": "Quelle cheville pour quel mur et comment percer sans toucher câbles ni tuyaux."
+      },
+      "grinder": {
+        "title": "Couper et ébarber à la meuleuse",
+        "summary": "La meuleuse bien utilisée : quel disque monter, comment bloquer la pièce et où couper."
+      },
+      "weldFrame": {
+        "title": "Souder un cadre d’équerre",
+        "summary": "Un cadre en tube qui ne se voile pas : diagonales, pointage en croix et cordons alternés."
       }
     },
     "safety": {
@@ -2081,11 +2105,13 @@
       "mag": "Miller Electric : réglages de soudure au fil",
       "cast": "Inspenet : souder la fonte",
       "arc": "INSST, NTP 494 : sécurité en soudure à l’arc",
-      "fire": "OSHA 1910.252 : feu et protection des yeux"
+      "fire": "OSHA 1910.252 : feu et protection des yeux",
+      "grinder": "INSST, NTP 281 : meuleuses d’angle (en espagnol)",
+      "post": "Quikrete : sceller un poteau dans le béton (en anglais)"
     },
     "diy": {
       "title": "Projets à faire soi-même",
-      "intro": "Dix projets en bois et en brique, d’un après-midi à plusieurs week-ends. Choisis les dimensions et tu obtiens le dessin de chaque étape, les coupes et la liste d’achats.",
+      "intro": "Vingt projets en bois, en palettes et en maçonnerie, d’un après-midi à plusieurs week-ends. Choisis les dimensions et tu obtiens le dessin de chaque étape, les coupes et la liste d’achats.",
       "back": "Tous les projets",
       "loading": "Chargement des étapes…",
       "error": "Impossible de charger les étapes. Recharge la page.",
@@ -2119,7 +2145,13 @@
         "hole": "Oiseaux",
         "dog": "Taille du chien",
         "columns": "Largeur",
-        "bricks": "Largeur"
+        "bricks": "Largeur",
+        "size": "Côté",
+        "slats": "Hauteur",
+        "pallets": "Longueur",
+        "courses": "Hauteur",
+        "bays": "Longueur",
+        "height": "Hauteur"
       },
       "options": {
         "glass": {
@@ -2137,7 +2169,11 @@
         },
         "rows": "{{cm}} cm ({{n}} madriers)",
         "columns": "{{cm}} cm ({{n}} dalles)",
-        "bricks": "{{cm}} cm ({{n}} briques)"
+        "bricks": "{{cm}} cm ({{n}} briques)",
+        "slats": "{{cm}} cm ({{n}} planches)",
+        "pallets": "{{cm}} cm ({{n}} palettes de large)",
+        "courses": "{{cm}} cm ({{n}} rangs)",
+        "bays": "{{cm}} cm ({{n}} travées)"
       },
       "inside": "L’intérieur mesure {{a}} × {{b}} cm et la porte {{c}} × {{d}} cm.",
       "grillSize": "Cherche une grille et un bac d’environ {{a}} × {{b}} cm au maximum.",
@@ -2176,7 +2212,9 @@
         "plank": "Madrier 45 × 140 mm",
         "batten": "Tasseau 45 × 70 mm",
         "board": "Planche non traitée 20 × 150 mm",
-        "sheet": "Panneau de contreplaqué 18 mm, 250 × 125 cm"
+        "sheet": "Panneau de contreplaqué 18 mm, 250 × 125 cm",
+        "picket": "Planche traitée 20 × 95 mm",
+        "beam": "Poutre lamellé-collé 60 × 160 mm"
       },
       "units": {
         "u": "{{n}}",
@@ -2245,7 +2283,17 @@
         "windowSet": "Fenêtre pour ouverture de 60 × 64 cm",
         "roofPanel": "Panneau sandwich de toiture de 30 mm",
         "roofScrews": "Vis de toiture à rondelle caoutchouc",
-        "anchors": "Chevilles métalliques pour brique"
+        "anchors": "Chevilles métalliques pour brique",
+        "wireMesh": "Grillage galvanisé à petites mailles",
+        "seatCushion": "Coussins d’assise d’environ 60 × 70 cm",
+        "backCushion": "Coussins de dossier d’environ 60 × 45 cm",
+        "playSand": "Sable de jeu lavé",
+        "cover": "Bâche à œillets pour le couvrir",
+        "bitumen": "Peinture bitumineuse à l’eau",
+        "postAnchors": "Ancrages métalliques pour poteau de 90 × 90 mm",
+        "anchorBolts": "Goujons d’ancrage béton de 10 mm",
+        "bolts10": "Boulons traversants de 10 mm avec écrou et rondelles",
+        "postCaps": "Chapeaux de poteau 90 × 90 mm"
       },
       "pieces": {
         "back": "Dos",
@@ -2274,7 +2322,23 @@
         "header": "Linteau de porte ou fenêtre",
         "ridge": "Faîtière",
         "rafter": "Chevron",
-        "blocking": "Cale entre chevrons"
+        "blocking": "Cale entre chevrons",
+        "cleat": "Tasseau d’appui",
+        "bottom": "Planche du fond",
+        "top": "Plateau",
+        "sideSlat": "Planche de côté",
+        "backSlat": "Planche arrière",
+        "frontSlat": "Planche de façade",
+        "postFront": "Poteau avant",
+        "postBack": "Poteau arrière",
+        "backRail": "Tasseau arrière",
+        "slat": "Tasseau du plancher",
+        "purlin": "Panne du toit",
+        "corner": "Tasseau d’angle",
+        "cornerSeat": "Assise d’angle (bouts à 45°)",
+        "rail": "Lisse",
+        "picket": "Planche de clôture",
+        "kneeBrace": "Jambe de force (bouts à 45°)"
       },
       "items": {
         "birdHouse": {
@@ -2316,6 +2380,46 @@
         "brickHouse": {
           "title": "Petit abri en brique",
           "summary": "Abri à outils avec dalle, porte, fenêtre et toit en pente."
+        },
+        "planter": {
+          "title": "Jardinière en bois",
+          "summary": "Jardinière sur pieds pour la terrasse ou le balcon, avec un fond drainant."
+        },
+        "palletSofa": {
+          "title": "Canapé en palettes",
+          "summary": "Canapé de terrasse avec base double, dossier et coussins."
+        },
+        "compostBin": {
+          "title": "Composteur",
+          "summary": "Bac en planches ajourées pour transformer les déchets du jardin en compost."
+        },
+        "sandbox": {
+          "title": "Bac à sable",
+          "summary": "Bac à sable pour jouer, avec des assises aux angles."
+        },
+        "gardenTable": {
+          "title": "Table de jardin",
+          "summary": "Table massive en madriers pour manger dehors."
+        },
+        "workbench": {
+          "title": "Établi",
+          "summary": "Établi solide pour l’atelier, avec tablette et plateau à 90 cm."
+        },
+        "logStore": {
+          "title": "Abri à bûches",
+          "summary": "Abri ouvert qui garde le bois sec et aéré."
+        },
+        "fence": {
+          "title": "Clôture en bois",
+          "summary": "Clôture en planches avec poteaux bétonnés, par travées de 1,8 m."
+        },
+        "brickPlanter": {
+          "title": "Jardinière en briques",
+          "summary": "Jardinière maçonnée avec fondation, drainage et intérieur étanché."
+        },
+        "pergola": {
+          "title": "Pergola",
+          "summary": "Pergola légère à quatre poteaux pour ombrager le jardin."
         }
       },
       "source": {
@@ -2324,8 +2428,24 @@
         "nestPlace": "Hauteur, orientation et nettoyage du nichoir (Ville de Madrid, en espagnol)",
         "slab": "Épaisseur et cure de la dalle (Heidelberg Materials, en anglais)",
         "bbq": "Rangs du barbecue (Homebuilding, en anglais)"
+      },
+      "filter": "Type de projet",
+      "kinds": {
+        "all": "Tous",
+        "wood": "Bois",
+        "pallet": "Palettes",
+        "masonry": "Maçonnerie"
+      },
+      "related": "Tutoriels utiles",
+      "none": "Il n’y a pas de projet de ce type.",
+      "fits": {
+        "litres": "Il contient environ {{n}} litres de déchets.",
+        "stere": "Il contient environ {{n}} m³ de bois empilé.",
+        "seats": "{{n}} personnes peuvent s’y asseoir.",
+        "shade": "Elle ombrage environ {{n}} m²."
       }
-    }
+    },
+    "toc": "Sur cette page"
   },
   "contact": {
     "title": "Contact",

@@ -2029,6 +2029,30 @@
       "weldCast": {
         "title": "Reparar ferro fundido",
         "summary": "Fechar uma fissura com elétrodo de níquel sem abrir outra ao lado."
+      },
+      "blockWall": {
+        "title": "Levantar um murete de blocos",
+        "summary": "Blocos de betão para um murete de jardim: marcação, travamento, enchimento e remate."
+      },
+      "post": {
+        "title": "Pôr um poste em betão",
+        "summary": "Para vedações, pérgulas ou estendais: cova, brita, prumo e betão."
+      },
+      "pointing": {
+        "title": "Refechar as juntas de um muro de tijolo",
+        "summary": "Esvaziar as juntas velhas e enchê-las para o muro durar mais cinquenta anos."
+      },
+      "anchors": {
+        "title": "Fixar coisas à parede: buchas e ancoragens",
+        "summary": "Que bucha serve para cada parede e como furar sem tocar em cabos nem tubos."
+      },
+      "grinder": {
+        "title": "Cortar e desbastar com a rebarbadora",
+        "summary": "A rebarbadora bem usada: que disco pôr, como prender a peça e por onde cortar."
+      },
+      "weldFrame": {
+        "title": "Soldar um aro em esquadria",
+        "summary": "Um aro de tubo que não torce: diagonais, pontos em cruz e cordões alternados."
       }
     },
     "safety": {
@@ -2081,11 +2105,13 @@
       "mag": "Miller Electric: ajustes de soldadura com fio",
       "cast": "Inspenet: soldar ferro fundido",
       "arc": "INSST, NTP 494: segurança na soldadura por arco",
-      "fire": "OSHA 1910.252: fogo e proteção da vista"
+      "fire": "OSHA 1910.252: fogo e proteção da vista",
+      "grinder": "INSST, NTP 281: rebarbadoras (em espanhol)",
+      "post": "Quikrete: como betonar um poste (em inglês)"
     },
     "diy": {
       "title": "Projetos para fazeres tu mesmo",
-      "intro": "Dez projetos de madeira e de tijolo, de uma tarde a vários fins de semana. Escolhe as medidas e vês o desenho de cada passo, os cortes e a lista de compras.",
+      "intro": "Vinte projetos de madeira, de paletes e de alvenaria, de uma tarde a vários fins de semana. Escolhe as medidas e vês o desenho de cada passo, os cortes e a lista de compras.",
       "back": "Todos os projetos",
       "loading": "A carregar os passos…",
       "error": "Não foi possível carregar os passos. Recarrega a página.",
@@ -2119,7 +2145,13 @@
         "hole": "Aves",
         "dog": "Tamanho do cão",
         "columns": "Largura",
-        "bricks": "Largura"
+        "bricks": "Largura",
+        "size": "Lado",
+        "slats": "Altura",
+        "pallets": "Comprimento",
+        "courses": "Altura",
+        "bays": "Comprimento",
+        "height": "Altura"
       },
       "options": {
         "glass": {
@@ -2137,7 +2169,11 @@
         },
         "rows": "{{cm}} cm ({{n}} pranchas)",
         "columns": "{{cm}} cm ({{n}} lajes)",
-        "bricks": "{{cm}} cm ({{n}} tijolos)"
+        "bricks": "{{cm}} cm ({{n}} tijolos)",
+        "slats": "{{cm}} cm ({{n}} tábuas)",
+        "pallets": "{{cm}} cm ({{n}} paletes de largura)",
+        "courses": "{{cm}} cm ({{n}} fiadas)",
+        "bays": "{{cm}} cm ({{n}} tramos)"
       },
       "inside": "Por dentro ficam {{a}} × {{b}} cm e a porta mede {{c}} × {{d}} cm.",
       "grillSize": "Procura uma grelha e um tabuleiro de cerca de {{a}} × {{b}} cm no máximo.",
@@ -2176,7 +2212,9 @@
         "plank": "Prancha 45 × 140 mm",
         "batten": "Barrote 45 × 70 mm",
         "board": "Tábua sem tratamento 20 × 150 mm",
-        "sheet": "Placa de contraplacado de 18 mm, 250 × 125 cm"
+        "sheet": "Placa de contraplacado de 18 mm, 250 × 125 cm",
+        "picket": "Tábua tratada 20 × 95 mm",
+        "beam": "Viga lamelada 60 × 160 mm"
       },
       "units": {
         "u": "{{n}}",
@@ -2245,7 +2283,17 @@
         "windowSet": "Janela para vão de 60 × 64 cm",
         "roofPanel": "Painel sandwich de cobertura de 30 mm",
         "roofScrews": "Parafusos de cobertura com anilha de borracha",
-        "anchors": "Buchas metálicas para tijolo"
+        "anchors": "Buchas metálicas para tijolo",
+        "wireMesh": "Rede metálica galvanizada de malha pequena",
+        "seatCushion": "Almofadas de assento com cerca de 60 × 70 cm",
+        "backCushion": "Almofadas de encosto com cerca de 60 × 45 cm",
+        "playSand": "Areia lavada para brincar",
+        "cover": "Lona com ilhós para o tapar",
+        "bitumen": "Tinta asfáltica aquosa",
+        "postAnchors": "Ancoragens metálicas para poste de 90 × 90 mm",
+        "anchorBolts": "Buchas de ancoragem para betão de 10 mm",
+        "bolts10": "Parafusos passantes de 10 mm com porca e anilhas",
+        "postCaps": "Capacetes para poste de 90 × 90 mm"
       },
       "pieces": {
         "back": "Costas",
@@ -2274,7 +2322,23 @@
         "header": "Verga de porta ou janela",
         "ridge": "Cumeeira",
         "rafter": "Caibro ou viga do telhado",
-        "blocking": "Calço entre vigas"
+        "blocking": "Calço entre vigas",
+        "cleat": "Ripa de apoio",
+        "bottom": "Tábua do fundo",
+        "top": "Tampo",
+        "sideSlat": "Tábua do lado",
+        "backSlat": "Tábua de trás",
+        "frontSlat": "Tábua da frente",
+        "postFront": "Poste da frente",
+        "postBack": "Poste de trás",
+        "backRail": "Ripa traseira",
+        "slat": "Ripa do chão",
+        "purlin": "Madre do telhado",
+        "corner": "Taco de canto",
+        "cornerSeat": "Assento de canto (pontas a 45°)",
+        "rail": "Travessa",
+        "picket": "Tábua da vedação",
+        "kneeBrace": "Escora (pontas a 45°)"
       },
       "items": {
         "birdHouse": {
@@ -2316,6 +2380,46 @@
         "brickHouse": {
           "title": "Casinha de tijolo",
           "summary": "Arrecadação de ferramentas com laje, porta, janela e telhado inclinado."
+        },
+        "planter": {
+          "title": "Floreira de madeira",
+          "summary": "Floreira com pernas para o terraço ou a varanda, com fundo que drena."
+        },
+        "palletSofa": {
+          "title": "Sofá de paletes",
+          "summary": "Sofá de terraço com base dupla, encosto e almofadas."
+        },
+        "compostBin": {
+          "title": "Compostor",
+          "summary": "Caixa de tábuas com folgas para transformar os restos do jardim em adubo."
+        },
+        "sandbox": {
+          "title": "Caixa de areia",
+          "summary": "Caixa de areia para brincar, com assentos nos cantos."
+        },
+        "gardenTable": {
+          "title": "Mesa de jardim",
+          "summary": "Mesa maciça de pranchas para comer lá fora."
+        },
+        "workbench": {
+          "title": "Bancada de trabalho",
+          "summary": "Bancada firme para a oficina, com prateleira e tampo a 90 cm."
+        },
+        "logStore": {
+          "title": "Abrigo para lenha",
+          "summary": "Telheiro aberto que mantém a lenha seca e arejada."
+        },
+        "fence": {
+          "title": "Vedação de madeira",
+          "summary": "Vedação de tábuas com postes betonados, por tramos de 1,8 m."
+        },
+        "brickPlanter": {
+          "title": "Floreira de tijolo",
+          "summary": "Floreira de alvenaria com fundação, drenagem e interior impermeabilizado."
+        },
+        "pergola": {
+          "title": "Pérgula",
+          "summary": "Pérgula leve de quatro postes para dar sombra no jardim."
         }
       },
       "source": {
@@ -2324,8 +2428,24 @@
         "nestPlace": "Altura, orientação e limpeza da caixa-ninho (Câmara de Madrid, em espanhol)",
         "slab": "Espessura e cura da laje (Heidelberg Materials, em inglês)",
         "bbq": "Fiadas da churrasqueira (Homebuilding, em inglês)"
+      },
+      "filter": "Tipo de projeto",
+      "kinds": {
+        "all": "Todos",
+        "wood": "Madeira",
+        "pallet": "Paletes",
+        "masonry": "Alvenaria"
+      },
+      "related": "Tutoriais que te ajudam",
+      "none": "Não há projetos deste tipo.",
+      "fits": {
+        "litres": "Cabem cerca de {{n}} litros de restos.",
+        "stere": "Cabem cerca de {{n}} m³ de lenha empilhada.",
+        "seats": "Cabem {{n}} pessoas sentadas.",
+        "shade": "Dá sombra a cerca de {{n}} m²."
       }
-    }
+    },
+    "toc": "Nesta página"
   },
   "contact": {
     "title": "Contactos",

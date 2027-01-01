@@ -1,0 +1,190 @@
+{
+ "es": {
+  "tools": [
+   "Sierra circular o ingletadora",
+   "Taladro atornillador con brocas de 4 y 6 mm",
+   "Nivel, escuadra y metro",
+   "Cúter y martillo",
+   "Brocha"
+  ],
+  "safety": [
+   "Usa gafas y protección de oídos al cortar.",
+   "Ponlo contra una pared o sujétalo a ella: lleno de leña no debe poder volcar.",
+   "No apiles la leña por encima de los postes."
+  ],
+  "steps": [
+   {
+    "title": "Corta las piezas",
+    "text": "Corta los postes delanteros y traseros (los de atrás son más cortos para dar caída al tejado), los largueros, los listones y el tablero del tejado según el plano."
+   },
+   {
+    "title": "Monta los dos laterales",
+    "text": "Une un poste delantero y uno trasero con el travesaño de abajo, a 10 cm del suelo, y con el cabio inclinado por arriba, que vuela por delante y por detrás. Haz los dos laterales iguales y apóyalos sobre las losas.",
+    "tip": "Monta el segundo lateral encima del primero para que salgan idénticos."
+   },
+   {
+    "title": "Une los laterales",
+    "text": "Pon de pie los laterales sobre las losas y atornilla entre los postes los dos largueros de abajo y el listón trasero de arriba. Comprueba con el nivel que los postes están a plomo."
+   },
+   {
+    "title": "Pon el suelo de listones",
+    "text": "Reparte los listones sobre los largueros y atorníllalos. La leña queda levantada del suelo y el aire pasa por debajo, que es lo que la seca."
+   },
+   {
+    "title": "Coloca el tejado",
+    "text": "Atornilla las dos correas sobre los cabios, a lo largo, y encima el tablero, con el mismo vuelo por los dos lados y más por delante que por detrás.",
+    "tip": "Marca en el tablero por dónde pasan las correas para no fallar ningún tornillo."
+   },
+   {
+    "title": "Protege la madera y el tejado",
+    "text": "Da dos manos de lasur a toda la estructura. Cubre el tablero con tela asfáltica, doblándola 5 cm sobre los cantos, y clávala cada 10 cm."
+   },
+   {
+    "title": "Apila la leña",
+    "text": "Apila los troncos con la corteza hacia arriba y sin apretarlos, dejando la cara delantera abierta al aire. La leña recién cortada necesita entre 1 y 2 veranos para secarse.",
+    "tip": "Pon a un lado la leña nueva y al otro la seca, y así gastas siempre la más vieja."
+   }
+  ]
+ },
+ "en": {
+  "tools": [
+   "Circular or mitre saw",
+   "Drill driver with 4 and 6 mm bits",
+   "Level, square and tape measure",
+   "Utility knife and hammer",
+   "Brush"
+  ],
+  "safety": [
+   "Wear goggles and ear protection when cutting.",
+   "Stand it against a wall or fix it to one: full of logs it must not be able to tip over.",
+   "Do not stack logs higher than the posts."
+  ],
+  "steps": [
+   {
+    "title": "Cut the pieces",
+    "text": "Cut the front and back posts (the back ones are shorter to give the roof a fall), the rails, the battens and the roof sheet following the plan."
+   },
+   {
+    "title": "Build the two end frames",
+    "text": "Join a front post and a back post with the lower rail, 10 cm from the ground, and with the sloping rafter on top, which overhangs front and back. Make both ends the same and stand them on the slabs.",
+    "tip": "Build the second end on top of the first so they come out identical."
+   },
+   {
+    "title": "Join the ends",
+    "text": "Stand the ends on the slabs and screw the two lower rails and the upper back batten between the posts. Check with the level that the posts are plumb."
+   },
+   {
+    "title": "Lay the slatted floor",
+    "text": "Space the battens over the rails and screw them down. The logs sit off the ground and air flows underneath, which is what dries them."
+   },
+   {
+    "title": "Fit the roof",
+    "text": "Screw the two purlins across the rafters, lengthways, and the sheet on top, with the same overhang at both sides and more at the front than at the back.",
+    "tip": "Mark on the sheet where the purlins run so no screw misses."
+   },
+   {
+    "title": "Protect the wood and the roof",
+    "text": "Apply two coats of wood stain to the whole frame. Cover the sheet with roofing felt, folding it 5 cm over the edges, and nail it every 10 cm."
+   },
+   {
+    "title": "Stack the logs",
+    "text": "Stack the logs bark side up and not too tight, leaving the front open to the air. Freshly cut wood needs 1 to 2 summers to dry.",
+    "tip": "Keep new logs on one side and dry ones on the other, so you always burn the oldest."
+   }
+  ]
+ },
+ "pt": {
+  "tools": [
+   "Serra circular ou de esquadria",
+   "Aparafusadora com brocas de 4 e 6 mm",
+   "Nível, esquadro e fita métrica",
+   "X-ato e martelo",
+   "Trincha"
+  ],
+  "safety": [
+   "Usa óculos e proteção para os ouvidos ao cortar.",
+   "Encosta-o a uma parede ou fixa-o a ela: cheio de lenha não pode tombar.",
+   "Não empilhes a lenha acima dos postes."
+  ],
+  "steps": [
+   {
+    "title": "Corta as peças",
+    "text": "Corta os postes da frente e de trás (os de trás são mais curtos para dar inclinação ao telhado), as longarinas, as ripas e o painel do telhado segundo o plano."
+   },
+   {
+    "title": "Monta as duas laterais",
+    "text": "Une um poste da frente e um de trás com a travessa de baixo, a 10 cm do chão, e com o caibro inclinado por cima, que sobressai à frente e atrás. Faz as duas laterais iguais e apoia-as nas lajes.",
+    "tip": "Monta a segunda lateral em cima da primeira para saírem idênticas."
+   },
+   {
+    "title": "Une as laterais",
+    "text": "Põe de pé as laterais sobre as lajes e aparafusa entre os postes as duas longarinas de baixo e a ripa traseira de cima. Confirma com o nível que os postes estão a prumo."
+   },
+   {
+    "title": "Põe o chão de ripas",
+    "text": "Distribui as ripas sobre as longarinas e aparafusa-as. A lenha fica levantada do chão e o ar passa por baixo, que é o que a seca."
+   },
+   {
+    "title": "Coloca o telhado",
+    "text": "Aparafusa as duas madres sobre os caibros, ao comprido, e por cima o painel, com a mesma saliência dos dois lados e mais à frente do que atrás.",
+    "tip": "Marca no painel por onde passam as madres para não falhar nenhum parafuso."
+   },
+   {
+    "title": "Protege a madeira e o telhado",
+    "text": "Dá duas demãos de velatura a toda a estrutura. Cobre o painel com tela asfáltica, dobrando-a 5 cm sobre as arestas, e prega-a de 10 em 10 cm."
+   },
+   {
+    "title": "Empilha a lenha",
+    "text": "Empilha os toros com a casca para cima e sem os apertar, deixando a frente aberta ao ar. A lenha acabada de cortar precisa de 1 a 2 verões para secar.",
+    "tip": "Põe de um lado a lenha nova e do outro a seca, e assim gastas sempre a mais velha."
+   }
+  ]
+ },
+ "fr": {
+  "tools": [
+   "Scie circulaire ou à onglet",
+   "Visseuse avec mèches de 4 et 6 mm",
+   "Niveau, équerre et mètre",
+   "Cutter et marteau",
+   "Pinceau"
+  ],
+  "safety": [
+   "Porte des lunettes et une protection auditive pour couper.",
+   "Adosse-le à un mur ou fixe-le : plein de bois, il ne doit pas pouvoir basculer.",
+   "N’empile pas le bois plus haut que les poteaux."
+  ],
+  "steps": [
+   {
+    "title": "Coupe les pièces",
+    "text": "Coupe les poteaux avant et arrière (ceux de l’arrière sont plus courts pour donner de la pente au toit), les longerons, les tasseaux et le panneau du toit selon le plan."
+   },
+   {
+    "title": "Monte les deux côtés",
+    "text": "Relie un poteau avant et un poteau arrière par la traverse basse, à 10 cm du sol, et par le chevron incliné en haut, qui dépasse devant et derrière. Fais les deux côtés identiques et pose-les sur les dalles.",
+    "tip": "Monte le second côté sur le premier pour qu’ils soient identiques."
+   },
+   {
+    "title": "Relie les côtés",
+    "text": "Dresse les côtés sur les dalles et visse entre les poteaux les deux longerons du bas et le tasseau arrière du haut. Vérifie au niveau que les poteaux sont d’aplomb."
+   },
+   {
+    "title": "Pose le plancher à claire-voie",
+    "text": "Répartis les tasseaux sur les longerons et visse-les. Le bois est surélevé et l’air passe dessous : c’est ce qui le sèche."
+   },
+   {
+    "title": "Pose le toit",
+    "text": "Visse les deux pannes sur les chevrons, dans la longueur, puis le panneau par-dessus, avec le même débord des deux côtés et plus devant que derrière.",
+    "tip": "Trace sur le panneau le passage des pannes pour ne rater aucune vis."
+   },
+   {
+    "title": "Protège le bois et le toit",
+    "text": "Passe deux couches de lasure sur toute la structure. Couvre le panneau de feutre bitumé, en le rabattant de 5 cm sur les chants, et cloue-le tous les 10 cm."
+   },
+   {
+    "title": "Empile le bois",
+    "text": "Empile les bûches écorce vers le haut et sans les serrer, en laissant la face avant ouverte à l’air. Le bois fraîchement coupé demande 1 à 2 étés pour sécher.",
+    "tip": "Mets le bois neuf d’un côté et le sec de l’autre : tu brûles toujours le plus ancien."
+   }
+  ]
+ }
+}

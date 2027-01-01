@@ -1,0 +1,210 @@
+{
+ "es": {
+  "tools": [
+   "Pala estrecha o ahoyadora",
+   "Nivel largo, cuerda y metro",
+   "Sierra circular o ingletadora",
+   "Taladro atornillador",
+   "Cubo o carretilla para el hormigón",
+   "Listones y sargentos para apuntalar"
+  ],
+  "safety": [
+   "Antes de cavar, averigua por dónde pasan tuberías y cables enterrados.",
+   "Comprueba dónde está la linde y si tu ayuntamiento limita la altura de las vallas.",
+   "El cemento quema la piel: guantes de goma y gafas."
+  ],
+  "steps": [
+   {
+    "title": "Corta las piezas",
+    "text": "Corta los postes, los travesaños y las tablas según el plano. Cada poste lleva 60 cm de más para ir enterrado.",
+    "tip": "Da una mano de protector al extremo que se entierra antes de empezar."
+   },
+   {
+    "title": "Replantea y marca los hoyos",
+    "text": "Tensa una cuerda entre dos estacas por donde irá la cara delantera de la valla y marca un hoyo cada 180 cm, medido de centro a centro de poste."
+   },
+   {
+    "title": "Cava y presenta los postes",
+    "text": "Cava hoyos de unos 30 cm de lado y 60 cm de hondo, echa 5 cm de grava en el fondo y mete los postes. Apuntala cada uno con dos listones en ángulo hasta que el nivel marque plomo en dos caras.",
+    "tip": "Coloca primero los dos postes de los extremos y tensa entre ellos una cuerda arriba: los del medio se alinean con ella."
+   },
+   {
+    "title": "Prepara el hormigón",
+    "text": "Mezcla el hormigón en las proporciones del dibujo, con poca agua: tiene que quedar como tierra húmeda que se apelmaza al apretarla."
+   },
+   {
+    "title": "Hormigona los hoyos",
+    "text": "Rellena los hoyos por capas, picando con un palo para sacar el aire, y remata en pendiente hacia fuera para que el agua se aleje del poste. Vuelve a comprobar el plomo y espera 48 horas antes de cargar los postes."
+   },
+   {
+    "title": "Atornilla los travesaños",
+    "text": "Atornilla dos travesaños por tramo a la cara delantera de los postes, uno abajo y otro arriba, con las uniones sobre el centro de cada poste. Usa el nivel en cada uno."
+   },
+   {
+    "title": "Coloca las tablas",
+    "text": "Atornilla las tablas de pie sobre los travesaños, con dos tornillos en cada cruce, a 5 cm del suelo para que no chupen humedad. Comprueba el plomo cada cuatro o cinco tablas.",
+    "tip": "Corta un separador con el ancho de la ranura y apóyalo entre tabla y tabla."
+   },
+   {
+    "title": "Remata y protege",
+    "text": "Pon un capuchón en cada poste para que el agua no entre por la testa y da dos manos de lasur a todo, insistiendo en los cortes."
+   }
+  ]
+ },
+ "en": {
+  "tools": [
+   "Narrow spade or post-hole digger",
+   "Long level, string and tape measure",
+   "Circular or mitre saw",
+   "Drill driver",
+   "Bucket or wheelbarrow for the concrete",
+   "Battens and clamps for props"
+  ],
+  "safety": [
+   "Before digging, find out where buried pipes and cables run.",
+   "Check where the boundary is and whether your council limits fence height.",
+   "Cement burns skin: rubber gloves and goggles."
+  ],
+  "steps": [
+   {
+    "title": "Cut the pieces",
+    "text": "Cut the posts, rails and boards following the plan. Each post has 60 cm extra to go in the ground.",
+    "tip": "Coat the end that gets buried with preservative before you start."
+   },
+   {
+    "title": "Set out and mark the holes",
+    "text": "Stretch a string between two stakes where the front face of the fence will run and mark a hole every 180 cm, measured from post centre to post centre."
+   },
+   {
+    "title": "Dig and stand the posts",
+    "text": "Dig holes about 30 cm across and 60 cm deep, put 5 cm of gravel in the bottom and drop the posts in. Prop each one with two angled battens until the level reads plumb on two faces.",
+    "tip": "Set the two end posts first and stretch a string between their tops: the middle ones line up with it."
+   },
+   {
+    "title": "Prepare the concrete",
+    "text": "Mix the concrete in the proportions shown in the drawing, with little water: it should look like damp earth that holds together when squeezed."
+   },
+   {
+    "title": "Concrete the holes",
+    "text": "Fill the holes in layers, poking with a stick to let the air out, and finish with a slope outwards so water runs away from the post. Check plumb again and wait 48 hours before loading the posts."
+   },
+   {
+    "title": "Screw on the rails",
+    "text": "Screw two rails per bay to the front face of the posts, one low and one high, with the joints over the centre of each post. Use the level on each one."
+   },
+   {
+    "title": "Fix the boards",
+    "text": "Screw the boards upright onto the rails, with two screws at each crossing, 5 cm off the ground so they do not soak up damp. Check plumb every four or five boards.",
+    "tip": "Cut a spacer the width of the gap and rest it between boards."
+   },
+   {
+    "title": "Finish and protect",
+    "text": "Fit a cap on each post so water cannot get into the end grain and apply two coats of wood stain all over, especially on the cuts."
+   }
+  ]
+ },
+ "pt": {
+  "tools": [
+   "Pá estreita ou abre-covas",
+   "Nível comprido, fio e fita métrica",
+   "Serra circular ou de esquadria",
+   "Aparafusadora",
+   "Balde ou carrinho de mão para o betão",
+   "Ripas e grampos para escorar"
+  ],
+  "safety": [
+   "Antes de cavar, informa-te por onde passam tubos e cabos enterrados.",
+   "Confirma onde fica a estrema e se a tua câmara limita a altura das vedações.",
+   "O cimento queima a pele: luvas de borracha e óculos."
+  ],
+  "steps": [
+   {
+    "title": "Corta as peças",
+    "text": "Corta os postes, as travessas e as tábuas segundo o plano. Cada poste leva 60 cm a mais para ficar enterrado.",
+    "tip": "Dá uma demão de protetor à ponta que fica enterrada antes de começar."
+   },
+   {
+    "title": "Marca o alinhamento e as covas",
+    "text": "Estica um fio entre duas estacas por onde vai passar a face da frente da vedação e marca uma cova de 180 em 180 cm, medidos de centro a centro de poste."
+   },
+   {
+    "title": "Cava e apresenta os postes",
+    "text": "Abre covas com cerca de 30 cm de lado e 60 cm de fundo, deita 5 cm de brita no fundo e mete os postes. Escora cada um com duas ripas em ângulo até o nível marcar prumo em duas faces.",
+    "tip": "Coloca primeiro os dois postes das pontas e estica um fio entre eles em cima: os do meio alinham-se por ele."
+   },
+   {
+    "title": "Prepara o betão",
+    "text": "Mistura o betão nas proporções do desenho, com pouca água: tem de ficar como terra húmida que se mantém unida ao apertar."
+   },
+   {
+    "title": "Betona as covas",
+    "text": "Enche as covas por camadas, picando com um pau para tirar o ar, e remata com inclinação para fora para a água se afastar do poste. Volta a confirmar o prumo e espera 48 horas antes de carregar os postes."
+   },
+   {
+    "title": "Aparafusa as travessas",
+    "text": "Aparafusa duas travessas por tramo à face da frente dos postes, uma em baixo e outra em cima, com as uniões sobre o centro de cada poste. Usa o nível em cada uma."
+   },
+   {
+    "title": "Coloca as tábuas",
+    "text": "Aparafusa as tábuas ao alto sobre as travessas, com dois parafusos em cada cruzamento, a 5 cm do chão para não absorverem humidade. Confirma o prumo a cada quatro ou cinco tábuas.",
+    "tip": "Corta um espaçador com a largura da folga e apoia-o entre tábua e tábua."
+   },
+   {
+    "title": "Remata e protege",
+    "text": "Põe um capacete em cada poste para a água não entrar pelo topo e dá duas demãos de velatura a tudo, insistindo nos cortes."
+   }
+  ]
+ },
+ "fr": {
+  "tools": [
+   "Bêche étroite ou tarière",
+   "Grand niveau, cordeau et mètre",
+   "Scie circulaire ou à onglet",
+   "Visseuse",
+   "Seau ou brouette pour le béton",
+   "Tasseaux et serre-joints pour étayer"
+  ],
+  "safety": [
+   "Avant de creuser, renseigne-toi sur le passage des tuyaux et câbles enterrés.",
+   "Vérifie la limite du terrain et si ta mairie limite la hauteur des clôtures.",
+   "Le ciment brûle la peau : gants en caoutchouc et lunettes."
+  ],
+  "steps": [
+   {
+    "title": "Coupe les pièces",
+    "text": "Coupe les poteaux, les lisses et les planches selon le plan. Chaque poteau a 60 cm de plus pour être enterré.",
+    "tip": "Passe une couche de produit de protection sur le bout enterré avant de commencer."
+   },
+   {
+    "title": "Implante et marque les trous",
+    "text": "Tends un cordeau entre deux piquets là où passera la face avant de la clôture et marque un trou tous les 180 cm, mesurés d’axe en axe de poteau."
+   },
+   {
+    "title": "Creuse et présente les poteaux",
+    "text": "Creuse des trous d’environ 30 cm de côté et 60 cm de profondeur, verse 5 cm de gravier au fond et place les poteaux. Étaie chacun avec deux tasseaux en biais jusqu’à ce que le niveau indique l’aplomb sur deux faces.",
+    "tip": "Pose d’abord les deux poteaux d’extrémité et tends un cordeau entre leurs têtes : ceux du milieu s’alignent dessus."
+   },
+   {
+    "title": "Prépare le béton",
+    "text": "Gâche le béton dans les proportions du dessin, avec peu d’eau : il doit ressembler à de la terre humide qui se tient quand on la serre."
+   },
+   {
+    "title": "Bétonne les trous",
+    "text": "Remplis les trous par couches, en piquant avec un bâton pour chasser l’air, et finis en pente vers l’extérieur pour éloigner l’eau du poteau. Revérifie l’aplomb et attends 48 heures avant de charger les poteaux."
+   },
+   {
+    "title": "Visse les lisses",
+    "text": "Visse deux lisses par travée sur la face avant des poteaux, une en bas et une en haut, avec les raccords sur l’axe de chaque poteau. Utilise le niveau pour chacune."
+   },
+   {
+    "title": "Pose les planches",
+    "text": "Visse les planches debout sur les lisses, avec deux vis à chaque croisement, à 5 cm du sol pour qu’elles ne boivent pas l’humidité. Vérifie l’aplomb toutes les quatre ou cinq planches.",
+    "tip": "Coupe une cale de la largeur du jour et pose-la entre deux planches."
+   },
+   {
+    "title": "Finis et protège",
+    "text": "Pose un chapeau sur chaque poteau pour que l’eau n’entre pas par le bout et passe deux couches de lasure partout, en insistant sur les coupes."
+   }
+  ]
+ }
+}

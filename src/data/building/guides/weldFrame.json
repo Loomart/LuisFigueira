@@ -1,0 +1,214 @@
+{
+ "es": {
+  "tools": [
+   "Equipo de soldar (electrodo o hilo) y careta",
+   "Amoladora con disco de corte y de láminas",
+   "Escuadra, metro y rotulador",
+   "Escuadras magnéticas y sargentos",
+   "Una mesa o tablero plano que no arda"
+  ],
+  "materials": [
+   "Tubo cuadrado de acero de 2 mm de pared",
+   "Electrodos de 2 o 2,5 mm, o hilo de 0,8 mm",
+   "Imprimación antioxidante"
+  ],
+  "safety": [
+   "Careta, guantes de cuero, manga larga y botas: como en cualquier soldadura",
+   "El tubo recién soldado quema aunque no esté rojo: márcalo o déjalo siempre en el mismo sitio",
+   "No sueldes tubo galvanizado sin quitar antes el zinc y con buena ventilación"
+  ],
+  "steps": [
+   {
+    "title": "Corta y limpia",
+    "text": "Marca y corta los cuatro lados con los extremos a 45° (inglete), iguales de dos en dos. Quita la rebaba y limpia hasta ver metal brillante 2 cm a cada lado del corte.",
+    "tip": "Corta juntos, uno sobre otro, los dos lados que tienen que medir lo mismo."
+   },
+   {
+    "title": "Presenta el marco en plano",
+    "text": "Coloca los cuatro lados sobre la mesa y sujeta cada esquina con una escuadra magnética o con sargentos. Las esquinas deben tocarse sin huecos."
+   },
+   {
+    "title": "Mide las diagonales",
+    "text": "Mide de esquina a esquina en los dos sentidos. Si las dos diagonales miden lo mismo, el marco está a escuadra; si no, empuja la esquina de la diagonal larga hasta igualarlas."
+   },
+   {
+    "title": "Puntea en cruz",
+    "text": "Da un punto corto en cada esquina siguiendo el orden 1, 2, 3, 4 del dibujo: siempre la esquina opuesta a la anterior. Vuelve a medir las diagonales; con solo puntos todavía puedes corregir con un golpe de martillo."
+   },
+   {
+    "title": "Suelda por tramos y alternando",
+    "text": "Suelda cada esquina con cordones cortos, de 2 o 3 cm, saltando a la esquina opuesta después de cada uno y dejando enfriar. Si sueldas una esquina entera de una vez, el calor tira del marco y lo tuerce.",
+    "tip": "En tubo de 2 mm baja la corriente y avanza rápido: se agujerea con facilidad."
+   },
+   {
+    "title": "Repasa y protege",
+    "text": "Dale la vuelta y suelda la otra cara con el mismo orden. Iguala los cordones con el disco de láminas, limpia el polvo y da una mano de imprimación antioxidante el mismo día."
+   }
+  ],
+  "mistakes": [
+   "Soldar sin puntear: el marco se cierra con el primer cordón",
+   "Soldar seguido todo el contorno de una esquina",
+   "Fiarse de la escuadra y no medir las diagonales",
+   "Dejar el acero desnudo: se oxida en días"
+  ]
+ },
+ "en": {
+  "tools": [
+   "Welder (stick or wire) and helmet",
+   "Angle grinder with cutting and flap discs",
+   "Square, tape measure and marker",
+   "Magnetic squares and clamps",
+   "A flat table or board that will not burn"
+  ],
+  "materials": [
+   "Square steel tube with a 2 mm wall",
+   "2 or 2.5 mm electrodes, or 0.8 mm wire",
+   "Anti-rust primer"
+  ],
+  "safety": [
+   "Helmet, leather gloves, long sleeves and boots: as for any welding",
+   "Freshly welded tube burns even when it is not red: mark it or always put it in the same place",
+   "Do not weld galvanised tube without removing the zinc first and with good ventilation"
+  ],
+  "steps": [
+   {
+    "title": "Cut and clean",
+    "text": "Mark and cut the four sides with the ends at 45° (mitres), matching in pairs. Remove the burr and clean to bright metal 2 cm either side of the cut.",
+    "tip": "Cut the two sides that must match together, one on top of the other."
+   },
+   {
+    "title": "Lay the frame out flat",
+    "text": "Place the four sides on the table and hold each corner with a magnetic square or clamps. The corners should meet with no gaps."
+   },
+   {
+    "title": "Measure the diagonals",
+    "text": "Measure corner to corner both ways. If both diagonals are equal, the frame is square; if not, push the corner of the long diagonal until they match."
+   },
+   {
+    "title": "Tack in a cross pattern",
+    "text": "Put a short tack on each corner in the order 1, 2, 3, 4 shown in the drawing: always the corner opposite the last. Measure the diagonals again; with tacks only you can still correct with a hammer tap."
+   },
+   {
+    "title": "Weld in short runs, alternating",
+    "text": "Weld each corner with short beads of 2 or 3 cm, jumping to the opposite corner after each one and letting it cool. If you weld a whole corner in one go, the heat pulls the frame and twists it.",
+    "tip": "On 2 mm tube lower the current and move fast: it burns through easily."
+   },
+   {
+    "title": "Dress and protect",
+    "text": "Turn it over and weld the other face in the same order. Blend the beads with the flap disc, clean off the dust and apply a coat of anti-rust primer the same day."
+   }
+  ],
+  "mistakes": [
+   "Welding without tacking: the frame closes up with the first bead",
+   "Welding right round one corner in a single run",
+   "Trusting the square and not measuring the diagonals",
+   "Leaving the steel bare: it rusts within days"
+  ]
+ },
+ "pt": {
+  "tools": [
+   "Máquina de soldar (elétrodo ou fio) e máscara",
+   "Rebarbadora com disco de corte e lamelado",
+   "Esquadro, fita métrica e marcador",
+   "Esquadros magnéticos e grampos",
+   "Uma mesa ou tampo plano que não arda"
+  ],
+  "materials": [
+   "Tubo quadrado de aço com 2 mm de parede",
+   "Elétrodos de 2 ou 2,5 mm, ou fio de 0,8 mm",
+   "Primário antiferrugem"
+  ],
+  "safety": [
+   "Máscara, luvas de couro, manga comprida e botas: como em qualquer soldadura",
+   "O tubo acabado de soldar queima mesmo sem estar vermelho: marca-o ou pousa-o sempre no mesmo sítio",
+   "Não soldes tubo galvanizado sem tirar antes o zinco e com boa ventilação"
+  ],
+  "steps": [
+   {
+    "title": "Corta e limpa",
+    "text": "Marca e corta os quatro lados com as pontas a 45° (meia-esquadria), iguais dois a dois. Tira a rebarba e limpa até ver metal brilhante 2 cm para cada lado do corte.",
+    "tip": "Corta juntos, um sobre o outro, os dois lados que têm de medir o mesmo."
+   },
+   {
+    "title": "Apresenta o aro em plano",
+    "text": "Coloca os quatro lados sobre a mesa e prende cada canto com um esquadro magnético ou com grampos. Os cantos devem tocar-se sem folgas."
+   },
+   {
+    "title": "Mede as diagonais",
+    "text": "Mede de canto a canto nos dois sentidos. Se as duas diagonais medirem o mesmo, o aro está em esquadria; se não, empurra o canto da diagonal comprida até igualarem."
+   },
+   {
+    "title": "Pinga em cruz",
+    "text": "Dá um ponto curto em cada canto pela ordem 1, 2, 3, 4 do desenho: sempre o canto oposto ao anterior. Volta a medir as diagonais; só com pontos ainda podes corrigir com uma pancada de martelo."
+   },
+   {
+    "title": "Solda por troços e alternando",
+    "text": "Solda cada canto com cordões curtos, de 2 ou 3 cm, saltando para o canto oposto depois de cada um e deixando arrefecer. Se soldares um canto inteiro de uma vez, o calor puxa o aro e torce-o.",
+    "tip": "Em tubo de 2 mm baixa a corrente e avança depressa: fura com facilidade."
+   },
+   {
+    "title": "Acaba e protege",
+    "text": "Vira-o e solda a outra face pela mesma ordem. Iguala os cordões com o disco lamelado, limpa o pó e dá uma demão de primário antiferrugem no mesmo dia."
+   }
+  ],
+  "mistakes": [
+   "Soldar sem pingar: o aro fecha com o primeiro cordão",
+   "Soldar de seguida todo o contorno de um canto",
+   "Confiar no esquadro e não medir as diagonais",
+   "Deixar o aço nu: enferruja em dias"
+  ]
+ },
+ "fr": {
+  "tools": [
+   "Poste à souder (électrode ou fil) et masque",
+   "Meuleuse avec disque à tronçonner et à lamelles",
+   "Équerre, mètre et marqueur",
+   "Équerres magnétiques et serre-joints",
+   "Une table ou un plateau plan qui ne brûle pas"
+  ],
+  "materials": [
+   "Tube carré en acier de 2 mm d’épaisseur",
+   "Électrodes de 2 ou 2,5 mm, ou fil de 0,8 mm",
+   "Primaire antirouille"
+  ],
+  "safety": [
+   "Masque, gants en cuir, manches longues et chaussures montantes : comme pour toute soudure",
+   "Le tube fraîchement soudé brûle même s’il n’est pas rouge : marque-le ou pose-le toujours au même endroit",
+   "Ne soude pas de tube galvanisé sans enlever d’abord le zinc et sans bonne ventilation"
+  ],
+  "steps": [
+   {
+    "title": "Coupe et nettoie",
+    "text": "Trace et coupe les quatre côtés avec les bouts à 45° (onglets), égaux deux à deux. Ébavure et nettoie jusqu’au métal brillant sur 2 cm de chaque côté de la coupe.",
+    "tip": "Coupe ensemble, l’un sur l’autre, les deux côtés qui doivent avoir la même longueur."
+   },
+   {
+    "title": "Présente le cadre à plat",
+    "text": "Pose les quatre côtés sur la table et maintiens chaque angle avec une équerre magnétique ou des serre-joints. Les angles doivent se toucher sans jour."
+   },
+   {
+    "title": "Mesure les diagonales",
+    "text": "Mesure d’angle à angle dans les deux sens. Si les deux diagonales sont égales, le cadre est d’équerre ; sinon, pousse l’angle de la grande diagonale jusqu’à les égaliser."
+   },
+   {
+    "title": "Pointe en croix",
+    "text": "Fais un point court à chaque angle dans l’ordre 1, 2, 3, 4 du dessin : toujours l’angle opposé au précédent. Remesure les diagonales ; avec de simples points, tu peux encore corriger d’un coup de marteau."
+   },
+   {
+    "title": "Soude par petits cordons, en alternant",
+    "text": "Soude chaque angle par cordons courts de 2 ou 3 cm, en passant à l’angle opposé après chacun et en laissant refroidir. Si tu soudes un angle entier d’un coup, la chaleur tire sur le cadre et le voile.",
+    "tip": "Sur du tube de 2 mm, baisse l’intensité et avance vite : il se perce facilement."
+   },
+   {
+    "title": "Finis et protège",
+    "text": "Retourne-le et soude l’autre face dans le même ordre. Arase les cordons au disque à lamelles, dépoussière et passe une couche de primaire antirouille le jour même."
+   }
+  ],
+  "mistakes": [
+   "Souder sans pointer : le cadre se referme au premier cordon",
+   "Souder d’une traite tout le tour d’un angle",
+   "Se fier à l’équerre sans mesurer les diagonales",
+   "Laisser l’acier nu : il rouille en quelques jours"
+  ]
+ }
+}

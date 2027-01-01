@@ -1,0 +1,202 @@
+{
+ "es": {
+  "tools": [
+   "Amoladora angular (radial) de 115 o 125 mm, con su protector y su empuñadura lateral",
+   "Discos de corte, de desbaste y de láminas para metal",
+   "Llave del disco",
+   "Sargentos o tornillo de banco"
+  ],
+  "materials": [
+   "Un recorte del mismo metal para probar"
+  ],
+  "safety": [
+   "Gafas cerradas o pantalla, protección de oídos, guantes y manga larga de algodón",
+   "Nunca quites el protector del disco ni uses un disco más grande que el de la máquina",
+   "Despeja lo que pueda arder: las chispas llegan a varios metros",
+   "Sin ropa suelta, cordones, pulseras ni pelo suelto cerca del disco"
+  ],
+  "steps": [
+   {
+    "title": "Protégete",
+    "text": "Ponte gafas cerradas o pantalla, protección de oídos, guantes y ropa de algodón que tape brazos y piernas. Quien esté cerca también necesita gafas."
+   },
+   {
+    "title": "Elige el disco",
+    "text": "Para cortar, disco fino de 1 mm. Para desbastar soldaduras, disco grueso de 6 mm. Para alisar y quitar óxido, disco de láminas de grano 40 a 80. Mira que sea para metal, que aguante las revoluciones de tu máquina y que no esté caducado ni golpeado.",
+    "tip": "Después de montarlo, deja girar la máquina 30 segundos apuntando lejos de ti: si el disco tiene un defecto, se rompe ahí."
+   },
+   {
+    "title": "Sujeta la pieza",
+    "text": "Desenchufa siempre la máquina para cambiar el disco. Sujeta la pieza con sargentos y corta por fuera de los apoyos, en el trozo que vuela: así el corte se abre al caer y no pellizca el disco."
+   },
+   {
+    "title": "Corta recto y sin apretar",
+    "text": "Agarra la máquina con las dos manos, espera a que coja todas las revoluciones y baja el disco en línea recta, dejando que corte por su peso. Colócate a un lado de la línea del disco, nunca detrás, y dirige las chispas lejos de ti y de otras personas."
+   },
+   {
+    "title": "Desbasta con inclinación",
+    "text": "Con el disco grueso o el de láminas, trabaja inclinado entre 15 y 30° y mueve la máquina de un lado a otro sin pararte en un punto. Nunca desbastes con la cara de un disco de corte: se rompe."
+   },
+   {
+    "title": "Espera a que pare",
+    "text": "Suelta el gatillo y espera a que el disco se detenga del todo antes de dejar la máquina, con el disco hacia arriba. La pieza quema: no la toques sin guantes durante unos minutos."
+   }
+  ],
+  "mistakes": [
+   "Quitar el protector «porque estorba»",
+   "Forzar el disco o torcerlo dentro del corte: se rompe y sale despedido",
+   "Cortar entre dos apoyos: la pieza se cierra y atrapa el disco",
+   "Trabajar con una mano y sujetar la pieza con la otra"
+  ]
+ },
+ "en": {
+  "tools": [
+   "115 or 125 mm angle grinder, with its guard and side handle",
+   "Cutting, grinding and flap discs for metal",
+   "Disc spanner",
+   "Clamps or a vice"
+  ],
+  "materials": [
+   "An offcut of the same metal to practise on"
+  ],
+  "safety": [
+   "Sealed goggles or a face shield, ear protection, gloves and long cotton sleeves",
+   "Never remove the disc guard or fit a disc larger than the machine takes",
+   "Clear away anything that can burn: sparks travel several metres",
+   "No loose clothing, laces, bracelets or loose hair near the disc"
+  ],
+  "steps": [
+   {
+    "title": "Protect yourself",
+    "text": "Put on sealed goggles or a face shield, ear protection, gloves and cotton clothing that covers arms and legs. Anyone nearby needs goggles too."
+   },
+   {
+    "title": "Choose the disc",
+    "text": "For cutting, a thin 1 mm disc. For grinding down welds, a thick 6 mm disc. For smoothing and removing rust, a flap disc of 40 to 80 grit. Check that it is for metal, that it is rated for your machine's speed and that it is neither out of date nor knocked.",
+    "tip": "After fitting it, let the machine run for 30 seconds pointing away from you: if the disc is faulty, that is when it breaks."
+   },
+   {
+    "title": "Clamp the work",
+    "text": "Always unplug the machine to change the disc. Clamp the piece and cut outside the supports, on the overhanging part: that way the cut opens as it drops and does not pinch the disc."
+   },
+   {
+    "title": "Cut straight without forcing",
+    "text": "Hold the machine with both hands, wait until it reaches full speed and lower the disc in a straight line, letting it cut under its own weight. Stand to one side of the line of the disc, never behind it, and aim the sparks away from yourself and others."
+   },
+   {
+    "title": "Grind at an angle",
+    "text": "With the thick disc or the flap disc, work at an angle of 15 to 30° and move the machine from side to side without stopping on one spot. Never grind with the face of a cutting disc: it breaks."
+   },
+   {
+    "title": "Wait until it stops",
+    "text": "Release the trigger and wait until the disc has stopped completely before putting the machine down, disc facing up. The piece is hot: do not touch it without gloves for a few minutes."
+   }
+  ],
+  "mistakes": [
+   "Removing the guard because it is 'in the way'",
+   "Forcing the disc or twisting it in the cut: it breaks and flies off",
+   "Cutting between two supports: the piece closes and traps the disc",
+   "Working one-handed while holding the piece with the other"
+  ]
+ },
+ "pt": {
+  "tools": [
+   "Rebarbadora de 115 ou 125 mm, com o resguardo e o punho lateral",
+   "Discos de corte, de desbaste e lamelados para metal",
+   "Chave do disco",
+   "Grampos ou torno de bancada"
+  ],
+  "materials": [
+   "Um resto do mesmo metal para experimentar"
+  ],
+  "safety": [
+   "Óculos fechados ou viseira, proteção para os ouvidos, luvas e manga comprida de algodão",
+   "Nunca tires o resguardo do disco nem uses um disco maior do que o da máquina",
+   "Afasta o que possa arder: as faíscas chegam a vários metros",
+   "Sem roupa larga, atacadores, pulseiras nem cabelo solto perto do disco"
+  ],
+  "steps": [
+   {
+    "title": "Protege-te",
+    "text": "Põe óculos fechados ou viseira, proteção para os ouvidos, luvas e roupa de algodão que tape braços e pernas. Quem estiver por perto também precisa de óculos."
+   },
+   {
+    "title": "Escolhe o disco",
+    "text": "Para cortar, disco fino de 1 mm. Para desbastar soldaduras, disco grosso de 6 mm. Para alisar e tirar ferrugem, disco lamelado de grão 40 a 80. Vê se é para metal, se aguenta as rotações da tua máquina e se não está fora de prazo nem batido.",
+    "tip": "Depois de o montar, deixa a máquina rodar 30 segundos apontada para longe de ti: se o disco tiver defeito, parte aí."
+   },
+   {
+    "title": "Prende a peça",
+    "text": "Desliga sempre a máquina da tomada para mudar o disco. Prende a peça com grampos e corta por fora dos apoios, na parte em balanço: assim o corte abre ao cair e não entala o disco."
+   },
+   {
+    "title": "Corta a direito e sem forçar",
+    "text": "Agarra a máquina com as duas mãos, espera que atinja todas as rotações e baixa o disco em linha reta, deixando-o cortar pelo seu peso. Põe-te ao lado da linha do disco, nunca atrás, e dirige as faíscas para longe de ti e dos outros."
+   },
+   {
+    "title": "Desbasta inclinado",
+    "text": "Com o disco grosso ou o lamelado, trabalha inclinado entre 15 e 30° e move a máquina de um lado para o outro sem parar num ponto. Nunca desbastes com a face de um disco de corte: parte-se."
+   },
+   {
+    "title": "Espera que pare",
+    "text": "Larga o gatilho e espera que o disco pare por completo antes de pousar a máquina, com o disco para cima. A peça queima: não lhe toques sem luvas durante uns minutos."
+   }
+  ],
+  "mistakes": [
+   "Tirar o resguardo «porque estorva»",
+   "Forçar o disco ou torcê-lo dentro do corte: parte-se e é projetado",
+   "Cortar entre dois apoios: a peça fecha e prende o disco",
+   "Trabalhar com uma mão e segurar a peça com a outra"
+  ]
+ },
+ "fr": {
+  "tools": [
+   "Meuleuse d’angle de 115 ou 125 mm, avec son carter et sa poignée latérale",
+   "Disques à tronçonner, à ébarber et à lamelles pour métal",
+   "Clé de disque",
+   "Serre-joints ou étau"
+  ],
+  "materials": [
+   "Une chute du même métal pour s’exercer"
+  ],
+  "safety": [
+   "Lunettes fermées ou visière, protection auditive, gants et manches longues en coton",
+   "Ne retire jamais le carter et ne monte jamais un disque plus grand que celui de la machine",
+   "Écarte tout ce qui peut brûler : les étincelles partent à plusieurs mètres",
+   "Pas de vêtement ample, de lacets, de bracelets ni de cheveux détachés près du disque"
+  ],
+  "steps": [
+   {
+    "title": "Protège-toi",
+    "text": "Mets des lunettes fermées ou une visière, une protection auditive, des gants et des vêtements en coton couvrant bras et jambes. Les personnes proches ont aussi besoin de lunettes."
+   },
+   {
+    "title": "Choisis le disque",
+    "text": "Pour couper, un disque fin de 1 mm. Pour ébarber les soudures, un disque épais de 6 mm. Pour lisser et enlever la rouille, un disque à lamelles de grain 40 à 80. Vérifie qu’il est prévu pour le métal, qu’il supporte la vitesse de ta machine et qu’il n’est ni périmé ni choqué.",
+    "tip": "Après le montage, laisse tourner la machine 30 secondes en la pointant loin de toi : un disque défectueux casse à ce moment-là."
+   },
+   {
+    "title": "Bloque la pièce",
+    "text": "Débranche toujours la machine pour changer le disque. Bloque la pièce avec des serre-joints et coupe en dehors des appuis, sur la partie en porte-à-faux : la coupe s’ouvre en tombant et ne pince pas le disque."
+   },
+   {
+    "title": "Coupe droit sans forcer",
+    "text": "Tiens la machine à deux mains, attends qu’elle atteigne son plein régime et descends le disque en ligne droite, en le laissant couper par son poids. Place-toi à côté de la ligne du disque, jamais derrière, et dirige les étincelles loin de toi et des autres."
+   },
+   {
+    "title": "Ébarbe incliné",
+    "text": "Avec le disque épais ou à lamelles, travaille incliné entre 15 et 30° et déplace la machine d’un côté à l’autre sans t’arrêter sur un point. N’ébarbe jamais avec la face d’un disque à tronçonner : il casse."
+   },
+   {
+    "title": "Attends l’arrêt",
+    "text": "Relâche la gâchette et attends l’arrêt complet du disque avant de poser la machine, disque vers le haut. La pièce brûle : ne la touche pas sans gants pendant quelques minutes."
+   }
+  ],
+  "mistakes": [
+   "Retirer le carter « parce qu’il gêne »",
+   "Forcer le disque ou le tordre dans la coupe : il casse et est projeté",
+   "Couper entre deux appuis : la pièce se referme et coince le disque",
+   "Travailler d’une main en tenant la pièce de l’autre"
+  ]
+ }
+}

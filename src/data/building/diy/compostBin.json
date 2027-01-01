@@ -1,0 +1,154 @@
+{
+ "es": {
+  "tools": [
+   "Sierra de mano o circular",
+   "Taladro atornillador con broca de 3 mm",
+   "Grapadora o martillo",
+   "Nivel, metro y lápiz",
+   "Tenazas para cortar la malla"
+  ],
+  "safety": [
+   "Usa guantes al cortar la malla metálica: los alambres pinchan.",
+   "No pintes ni barnices el interior: el compost acaba en el huerto."
+  ],
+  "steps": [
+   {
+    "title": "Corta las piezas",
+    "text": "Corta los cuatro postes y las tablas de los costados, la trasera y el frente según el plano."
+   },
+   {
+    "title": "Monta los dos costados",
+    "text": "Tumba dos postes en el suelo y atornilla encima las tablas de un costado, dejando 2 cm de ranura entre ellas para que entre el aire. Haz igual el otro costado.",
+    "tip": "Usa un recorte de tabla de 2 cm como separador y todas las ranuras saldrán iguales."
+   },
+   {
+    "title": "Une los costados con la trasera",
+    "text": "Pon de pie los dos costados en su sitio, sobre tierra y en semisombra, y atornilla las tablas traseras de abajo arriba. Comprueba con el nivel que los postes están a plomo.",
+    "tip": "Extiende antes la malla metálica en el suelo: deja pasar a las lombrices y frena a los roedores."
+   },
+   {
+    "title": "Cierra el frente",
+    "text": "Atornilla las tablas del frente con solo dos tornillos por tabla: así podrás quitar las de abajo para sacar el compost hecho."
+   },
+   {
+    "title": "Empieza a llenarlo",
+    "text": "Echa primero ramas finas para que respire por abajo y después alterna capas de restos verdes (cocina, césped) y secos (hojas, cartón). Mantenlo húmedo como una esponja escurrida.",
+    "tip": "No eches carne, pescado ni comida cocinada: atraen animales y huelen."
+   }
+  ]
+ },
+ "en": {
+  "tools": [
+   "Hand saw or circular saw",
+   "Drill driver with a 3 mm bit",
+   "Staple gun or hammer",
+   "Level, tape measure and pencil",
+   "Pliers to cut the mesh"
+  ],
+  "safety": [
+   "Wear gloves when cutting the wire mesh: the wires are sharp.",
+   "Do not paint or varnish the inside: the compost ends up in the vegetable garden."
+  ],
+  "steps": [
+   {
+    "title": "Cut the pieces",
+    "text": "Cut the four posts and the boards for the sides, back and front following the plan."
+   },
+   {
+    "title": "Build the two sides",
+    "text": "Lay two posts on the ground and screw the boards of one side on top, leaving a 2 cm gap between them so air gets in. Build the other side the same way.",
+    "tip": "Use a 2 cm offcut as a spacer and every gap will match."
+   },
+   {
+    "title": "Join the sides with the back",
+    "text": "Stand both sides in place, on bare soil and in partial shade, and screw on the back boards from the bottom up. Check with the level that the posts are plumb.",
+    "tip": "Spread the wire mesh on the ground first: worms get through, rodents do not."
+   },
+   {
+    "title": "Close the front",
+    "text": "Screw on the front boards with only two screws per board: that way you can remove the lower ones to take out the finished compost."
+   },
+   {
+    "title": "Start filling it",
+    "text": "Put in thin branches first so it breathes from below, then alternate layers of green waste (kitchen scraps, grass) and dry waste (leaves, cardboard). Keep it as damp as a wrung-out sponge.",
+    "tip": "Do not add meat, fish or cooked food: they attract animals and smell."
+   }
+  ]
+ },
+ "pt": {
+  "tools": [
+   "Serrote ou serra circular",
+   "Aparafusadora com broca de 3 mm",
+   "Agrafador ou martelo",
+   "Nível, fita métrica e lápis",
+   "Alicate para cortar a rede"
+  ],
+  "safety": [
+   "Usa luvas ao cortar a rede metálica: os arames picam.",
+   "Não pintes nem envernizes o interior: o composto acaba na horta."
+  ],
+  "steps": [
+   {
+    "title": "Corta as peças",
+    "text": "Corta os quatro postes e as tábuas dos lados, da traseira e da frente segundo o plano."
+   },
+   {
+    "title": "Monta os dois lados",
+    "text": "Deita dois postes no chão e aparafusa por cima as tábuas de um lado, deixando 2 cm de folga entre elas para entrar ar. Faz igual o outro lado.",
+    "tip": "Usa um resto de tábua de 2 cm como espaçador e todas as folgas ficam iguais."
+   },
+   {
+    "title": "Une os lados com a traseira",
+    "text": "Põe de pé os dois lados no sítio, sobre terra e a meia-sombra, e aparafusa as tábuas de trás de baixo para cima. Confirma com o nível que os postes estão a prumo.",
+    "tip": "Estende antes a rede metálica no chão: deixa passar as minhocas e trava os roedores."
+   },
+   {
+    "title": "Fecha a frente",
+    "text": "Aparafusa as tábuas da frente só com dois parafusos por tábua: assim podes tirar as de baixo para retirar o composto pronto."
+   },
+   {
+    "title": "Começa a enchê-lo",
+    "text": "Deita primeiro ramos finos para respirar por baixo e depois alterna camadas de restos verdes (cozinha, relva) e secos (folhas, cartão). Mantém-no húmido como uma esponja espremida.",
+    "tip": "Não deites carne, peixe nem comida cozinhada: atraem animais e cheiram mal."
+   }
+  ]
+ },
+ "fr": {
+  "tools": [
+   "Scie égoïne ou scie circulaire",
+   "Visseuse avec mèche de 3 mm",
+   "Agrafeuse ou marteau",
+   "Niveau, mètre et crayon",
+   "Pince pour couper le grillage"
+  ],
+  "safety": [
+   "Porte des gants pour couper le grillage : les fils piquent.",
+   "Ne peins et ne vernis pas l’intérieur : le compost finit au potager."
+  ],
+  "steps": [
+   {
+    "title": "Coupe les pièces",
+    "text": "Coupe les quatre poteaux et les planches des côtés, de l’arrière et de la façade selon le plan."
+   },
+   {
+    "title": "Monte les deux côtés",
+    "text": "Couche deux poteaux au sol et visse dessus les planches d’un côté, en laissant 2 cm de jour entre elles pour que l’air entre. Fais l’autre côté de la même façon.",
+    "tip": "Une chute de planche de 2 cm sert de cale : tous les jours seront égaux."
+   },
+   {
+    "title": "Relie les côtés par l’arrière",
+    "text": "Dresse les deux côtés à leur place, sur la terre et à mi-ombre, et visse les planches arrière de bas en haut. Vérifie au niveau que les poteaux sont d’aplomb.",
+    "tip": "Étale d’abord le grillage au sol : il laisse passer les vers et arrête les rongeurs."
+   },
+   {
+    "title": "Ferme la façade",
+    "text": "Visse les planches de façade avec seulement deux vis par planche : tu pourras ainsi retirer celles du bas pour sortir le compost mûr."
+   },
+   {
+    "title": "Commence à le remplir",
+    "text": "Mets d’abord des branches fines pour qu’il respire par le bas, puis alterne des couches de déchets verts (cuisine, tonte) et secs (feuilles, carton). Garde-le humide comme une éponge essorée.",
+    "tip": "N’y mets ni viande, ni poisson, ni plats cuisinés : ils attirent les animaux et sentent mauvais."
+   }
+  ]
+ }
+}
