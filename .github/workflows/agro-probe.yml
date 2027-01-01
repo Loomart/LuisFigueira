@@ -1,0 +1,17 @@
+name: Agro probe
+on:
+  push:
+    branches: [claude/project-thread-xf4lrc]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node scripts/agriculture/data/fetch.mjs /tmp/out || true
+      - run: ls -l /tmp/out; cat /tmp/out/prices.json; echo; head -c 2500 /tmp/out/warnings.json
+      - run: node scripts/agriculture/probe.mjs
