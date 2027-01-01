@@ -581,7 +581,8 @@
     "groups": {
       "veg": "Huerta",
       "field": "Extensivos",
-      "tree": "Frutales, olivo y viña"
+      "tree": "Frutales, olivo y viña",
+      "berry": "Fresas y frutos del bosque"
     },
     "zones": {
       "mediterranean": "Litoral mediterráneo",
@@ -775,6 +776,11 @@
             "Planta en ladera o zona alta, nunca en el fondo del valle, y elige variedades de floración tardía.",
             "Retrasa la poda y no abones con nitrógeno al final del verano.",
             "Envuelve el tronco de los árboles jóvenes y mira el seguro agrario."
+          ],
+          "berry": [
+            "Ten a mano manta térmica o túnel bajo, y ponlo la tarde anterior, no de noche.",
+            "Riega el suelo el día antes: la tierra húmeda guarda más calor.",
+            "Retrasa quitar la protección de invierno si ya hay flores abiertas."
           ]
         },
         "during": {
@@ -791,6 +797,10 @@
             "Riega el día antes y ten la hierba segada: el suelo limpio y húmedo suelta calor de noche.",
             "Con aspersión antihelada, empieza antes de llegar a 0 °C y no pares hasta que se funda el hielo. Parar antes hace más daño que no regar.",
             "Los ventiladores ayudan si no hay viento y el aire está más templado arriba."
+          ],
+          "berry": [
+            "Mantén la manta bien cerrada hasta que suba la temperatura y que no toque las flores.",
+            "Si usas aspersión, empieza antes de llegar a 0 °C y no pares hasta que se derrita el hielo."
           ]
         },
         "after": {
@@ -806,6 +816,10 @@
             "Abre flores al día siguiente: si el centro está negro, no dará fruto.",
             "No aclares frutos hasta saber cuántos quedan.",
             "Poda la madera helada en primavera, cuando se vea hasta dónde llegó, y avisa al seguro."
+          ],
+          "berry": [
+            "Mira el centro de las flores: si está negro, esa flor no dará fruta.",
+            "Quita flores y frutos helados para que no entre la botritis."
           ]
         }
       },
@@ -828,6 +842,10 @@
             "Aplica caolín antes de la ola, no durante: refleja el sol y evita quemaduras.",
             "No deshojes ni podes fuerte en verano: las hojas dan sombra a la fruta.",
             "Pinta de blanco los troncos jóvenes y cubre el suelo con restos de poda."
+          ],
+          "berry": [
+            "Pon malla de sombra del 30 % y acolcha con paja, que mantiene fresca la raíz.",
+            "Adelanta la recogida: la fruta madura es la primera que se estropea."
           ]
         },
         "during": {
@@ -845,6 +863,10 @@
             "Llega con el suelo húmedo y reparte el riego en más veces, de noche.",
             "Adelanta la cosecha de la fruta que ya esté lista.",
             "No trates con azufre ni aceites a más de 30 °C: queman. Y trabaja a primera hora."
+          ],
+          "berry": [
+            "Riega poco y varias veces al día, sin encharcar.",
+            "Recoge solo al amanecer y lleva la fruta al frío al momento. Abre los túneles por los lados."
           ]
         },
         "after": {
@@ -859,6 +881,10 @@
           "tree": [
             "No cortes las ramas quemadas enseguida: dan sombra a las demás.",
             "Quita la fruta dañada y vigila la araña roja."
+          ],
+          "berry": [
+            "Retira la fruta quemada o blanda, que atrae moscas y hongos.",
+            "Revisa la araña roja: se dispara después del calor seco."
           ]
         }
       }
@@ -904,7 +930,7 @@
     },
     "compare": {
       "title": "Qué rinde más en tu parcela",
-      "text": "Los 20 cultivos con tu tamaño, clima y forma de trabajar, cada uno con su mejor tipo de planta. Primero los que van bien en tu clima. En frutales, olivo y viña, el beneficio es la media por año con la inversión ya descontada.",
+      "text": "Los 34 cultivos con tu tamaño, clima y forma de trabajar, cada uno con su mejor tipo de planta. Primero los que van bien en tu clima. En frutales, olivo y viña, el beneficio es la media por año con la inversión ya descontada.",
       "crop": "Cultivo",
       "fit": "En tu clima",
       "margin": "Beneficio al año",
@@ -1221,6 +1247,173 @@
             "text": "Despunta los brotes más fuertes. No podes en plena ola de calor."
           }
         }
+      },
+      "carrot": {
+        "name": "Zanahoria",
+        "types": {
+          "long": "Larga, de primavera",
+          "bunch": "Temprana, en manojo",
+          "autumn": "Larga, de otoño"
+        },
+        "water": "Riega poco y a menudo hasta que nazca, sin que se haga costra. Después, riego regular: los cambios bruscos rajan la raíz."
+      },
+      "greenBean": {
+        "name": "Judía verde",
+        "types": {
+          "bush": "De mata baja",
+          "climbing": "De enrame, con tutor"
+        },
+        "water": "No le falte agua desde la flor: con sed, la flor cae y la vaina sale con hebra. Sin encharcar, que pudre la raíz."
+      },
+      "dryBean": {
+        "name": "Judía seca (alubia)",
+        "types": {
+          "pinto": "Pinta",
+          "white": "Blanca"
+        },
+        "water": "Riega desde la flor hasta que llene el grano y corta el agua cuando amarilleen las vainas."
+      },
+      "pumpkin": {
+        "name": "Calabaza",
+        "types": {
+          "butternut": "Cacahuete",
+          "giant": "Grande, de guardar",
+          "hokkaido": "Hokkaido, pequeña"
+        },
+        "water": "Raíz honda: mejor riegos espaciados y abundantes. Corta el agua dos semanas antes de recoger para que se guarde bien.",
+        "pruning": {
+          "pinching": {
+            "title": "Despuntar las guías",
+            "text": "Corta la punta de las guías cuando cada una tenga uno o dos frutos cuajados. Engordan más y maduran antes."
+          }
+        }
+      },
+      "strawberry": {
+        "name": "Fresa",
+        "types": {
+          "tunnel": "De día corto, bajo túnel",
+          "open": "De día corto, al aire libre"
+        },
+        "water": "Raíz muy superficial: riegos cortos y frecuentes por goteo, sin mojar flores ni frutos. No aguanta el agua salada.",
+        "pruning": {
+          "runners": {
+            "title": "Quitar estolones y hojas viejas",
+            "text": "Corta los estolones, los tallos largos que buscan dónde enraizar, para que la fuerza vaya a la fruta. Quita también las hojas secas."
+          }
+        }
+      },
+      "raspberry": {
+        "name": "Frambuesa",
+        "types": {
+          "autumn": "Remontante, de otoño",
+          "summer": "De verano, una cosecha"
+        },
+        "water": "Riego por goteo frecuente, sobre todo al madurar. No soporta el suelo encharcado ni la caliza fuerte.",
+        "pruning": {
+          "main": {
+            "title": "Cortar las cañas viejas",
+            "text": "En las de verano, corta a ras las cañas que ya dieron fruta y deja las verdes. En las de otoño, corta todas a ras de suelo al final del invierno."
+          },
+          "green": {
+            "title": "Aclarar brotes",
+            "text": "Deja de 10 a 12 cañas fuertes por metro y quita las demás y las que salgan en la calle."
+          }
+        }
+      },
+      "blackberry": {
+        "name": "Mora (zarzamora)",
+        "types": {
+          "thornless": "Sin espinas",
+          "thorny": "Con espinas, más rústica"
+        },
+        "water": "Aguanta mejor la sequía que la frambuesa, pero sin agua en verano la mora queda pequeña y seca.",
+        "pruning": {
+          "main": {
+            "title": "Quitar las cañas que dieron fruta",
+            "text": "Después de la cosecha, corta a ras las cañas que ya dieron moras: no vuelven a dar. Ata en su lugar las nuevas."
+          },
+          "green": {
+            "title": "Despuntar los brotes nuevos",
+            "text": "Corta la punta de las cañas nuevas al llegar a metro y medio, para que echen ramas laterales: ahí saldrá la fruta del año siguiente."
+          }
+        }
+      },
+      "cucumber": {
+        "name": "Pepino",
+        "types": {
+          "short": "Corto, español",
+          "long": "Largo, holandés",
+          "gherkin": "Pepinillo"
+        },
+        "water": "Necesita agua a diario en verano: con sed, el pepino amarga y se curva.",
+        "pruning": {
+          "sides": {
+            "title": "Quitar brotes de abajo",
+            "text": "En plantas con tutor, quita brotes y frutos de los primeros 50 cm y despunta los laterales tras el segundo fruto."
+          }
+        }
+      },
+      "eggplant": {
+        "name": "Berenjena",
+        "types": {
+          "black": "Negra",
+          "striped": "Rayada",
+          "pickling": "Pequeña, para encurtir"
+        },
+        "water": "Riego constante desde la flor. Con falta de agua, la piel pierde brillo y la carne amarga.",
+        "pruning": {
+          "arms": {
+            "title": "Dejar dos o tres brazos",
+            "text": "Quita los brotes por debajo de la primera flor y deja dos o tres tallos principales. Retira las hojas viejas de abajo."
+          }
+        }
+      },
+      "watermelon": {
+        "name": "Sandía",
+        "types": {
+          "seedless": "Sin pepitas",
+          "seeded": "Con pepitas"
+        },
+        "water": "Mucha agua mientras engorda y menos en la última semana, para que salga dulce y no se raje."
+      },
+      "broccoli": {
+        "name": "Brócoli",
+        "types": {
+          "autumn": "De otoño e invierno",
+          "spring": "De primavera"
+        },
+        "water": "Riego regular hasta cortar. Si pasa sed de joven, hace una cabeza pequeña antes de tiempo."
+      },
+      "pea": {
+        "name": "Guisante",
+        "types": {
+          "shelling": "De desgranar",
+          "snow": "Tirabeque, se come con vaina"
+        },
+        "water": "Poca agua hasta la flor y sin falta desde entonces. No aguanta el encharcamiento."
+      },
+      "broadBean": {
+        "name": "Haba",
+        "types": {
+          "long": "De vaina larga",
+          "baby": "Pequeña, para habitas",
+          "spring": "De siembra a final del invierno, zonas frías"
+        },
+        "water": "En invierno suele bastar la lluvia. Riega en primavera, sobre todo con la flor y la vaina.",
+        "pruning": {
+          "topping": {
+            "title": "Despuntar",
+            "text": "Corta la punta de la planta cuando ya tenga varias vainas abajo. Engordan antes y se va el pulgón negro, que vive ahí."
+          }
+        }
+      },
+      "spinach": {
+        "name": "Espinaca",
+        "types": {
+          "autumn": "De otoño",
+          "spring": "De primavera"
+        },
+        "water": "Mantén la tierra siempre húmeda, con riegos cortos. La sed y el calor la hacen subir a flor."
       }
     },
     "process": {
@@ -1262,7 +1455,8 @@
       "madeNote": "Lo que sale de la cosecha de un año normal",
       "pestsNote": "Usa solo productos autorizados para tu cultivo y respeta el plazo de seguridad antes de cosechar.",
       "register": "Registro oficial de España",
-      "note": "La rentabilidad de esta página es la de vender la cosecha sin transformar. Hacer aceite, vino o harina tiene otros costes, permisos y precios."
+      "note": "La rentabilidad de esta página es la de vender la cosecha sin transformar. Hacer aceite, vino o harina tiene otros costes, permisos y precios.",
+      "runnersNote": "Un 3 % más por si falla alguna. Encárgalas unos meses antes."
     },
     "place": {
       "town": "Tu pueblo o ciudad",

@@ -5,7 +5,7 @@ import { buildPlan, canRainfed } from '../../lib/agriculture/model';
 
 const ORDER = { good: 0, fair: 1, poor: 2 };
 
-/** Los veinte cultivos en la misma parcela, con el mejor tipo de planta de cada uno. */
+/** Todos los cultivos en la misma parcela, con el mejor tipo de planta de cada uno. */
 const Compare = ({ input, extra, onPick, f }) => {
   const { t } = useTranslation();
   const a = (key) => t(`agriculture.compare.${key}`);

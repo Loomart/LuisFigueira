@@ -32,7 +32,12 @@
   "harvest": "Récolter à point",
   "store": "Sécher, refroidir ou stocker",
   "product": "Le produit final",
-  "next": "Boucler le cycle"
+  "next": "Boucler le cycle",
+  "runner": "Choisir les plants de pépinière",
+  "root": "La racine grossit",
+  "leaves": "Les feuilles poussent",
+  "flowerHead": "La tête se forme",
+  "rooting": "Les plants s'enracinent"
  },
  "shared": {
   "harden": "Dix jours avant de planter, sortez les plants un peu plus chaque jour et arrosez un peu moins. Ils ne brûleront pas et reprendront vite.",
@@ -49,7 +54,12 @@
   "saveSelf": "Vous pouvez garder la graine des meilleures plantes : elle s'autopollinise et reste presque identique. Pas si c'est un hybride (F1).",
   "saveCross": "Garder la graine est difficile, car elle se croise avec les plantes voisines de la même espèce. Si c'est un hybride (F1), rachetez-la chaque année.",
   "saveClone": "Vous pouvez garder une partie de la récolte pour replanter, mais les virus s'accumulent : renouvelez avec du plant certifié tous les quelques ans.",
-  "renew": "Après la récolte l'arbre fait ses réserves pour l'année suivante : ne l'abandonnez pas. Une plantation dure environ {{life}} ans. À l'arrachage, broyez le bois sain et laissez reposer la terre avant de replanter."
+  "renew": "Après la récolte l'arbre fait ses réserves pour l'année suivante : ne l'abandonnez pas. Une plantation dure environ {{life}} ans. À l'arrachage, broyez le bois sain et laissez reposer la terre avant de replanter.",
+  "rooting": "Arrosez plusieurs fois par jour la première semaine, peu à chaque fois. De nouvelles feuilles sortent en {{a}} à {{b}} jours : la reprise est faite. Remplacez ceux qui sèchent.",
+  "soilBerry": "Analysez le sol et l'eau : ces plantes veulent une terre meuble, légèrement acide et sans sel. Ajoutez du compost, ôtez les vivaces, montez des buttes et posez le goutte-à-goutte.",
+  "trainBerry": "La première année, la plante fait racines et cannes. Attachez-les aux fils au fur et à mesure et arrosez sans faute en été.",
+  "renewBerry": "Retirez cannes sèches et fruits tombés. Une plantation dure environ {{life}} ans ; ensuite, changez de terre, car champignons et virus restent au sol.",
+  "saveRunner": "Elle tient deux ou trois ans, mais produit moins chaque année. Vous pouvez repiquer les stolons, mais ils accumulent des virus : renouvelez avec des plants certifiés."
  },
  "crops": {
   "tomato": {
@@ -251,6 +261,146 @@
    "harvest": "Il ne ramollit pas sur l'arbre : on se fie à la matière sèche, dès 21 à 23 % pour Hass. Coupez au sécateur en gardant un bout de pédoncule.",
    "store": "Fraîchement cueilli, il tient deux à quatre semaines entre 5 et 7 °C. À température ambiante il mûrit en une à deux semaines, plus vite près de pommes ou bananes.",
    "product": "Avocats frais par calibre, durs ou affinés en chambre et prêts à manger. Ceux qui sont marqués vont au guacamole ou à l'huile."
+  },
+  "carrot": {
+   "seed": "Utilisez des graines de l'année et semez toujours en place : repiquée, elle pousse tordue. La graine enrobée se répartit mieux.",
+   "plant": "Semez en lignes, à 1 cm, dans une terre meuble et sans cailloux. Pas de fumier frais : la racine fourche.",
+   "care": "Éclaircissez à 3 ou 4 feuilles, un plant tous les 4 à 5 cm. Désherbez tôt, car elle pousse lentement, et buttez le collet pour qu'il ne verdisse pas.",
+   "form": "La racine s'allonge d'abord, puis grossit et se colore. Au-dessus de 30 °C, elle reste courte et pâle.",
+   "pests": "La mouche de la carotte creuse des galeries : couvrez d'un filet fin dès le semis. Alternariose ou oïdium possibles sur les feuilles.",
+   "harvest": "Arrachez en terre légèrement humide quand le collet fait 2 à 3 cm. Trop tard, elle éclate et durcit.",
+   "store": "Coupez les fanes, qui la dessèchent. Sans fanes, elle se garde des mois à 0 °C en air humide ; en botte, une dizaine de jours.",
+   "product": "Carotte lavée en sachet, en botte ou en vrac. Les tordues ou cassées vont au jus, au surgelé ou à l'alimentation animale."
+  },
+  "greenBean": {
+   "seed": "Choisissez des graines saines et sans taches pour éviter graisse et virus. Ne les trempez pas des heures : elles pourrissent.",
+   "plant": "Semez à 3 ou 4 cm après les gelées. Nain : une graine tous les 10 à 12 cm ; à rames : au pied de chaque tuteur ou filet.",
+   "care": "Presque pas d'azote : ses racines en fabriquent. Buttez le pied et guidez les variétés à rames les premières semaines.",
+   "form": "Il s'autopollinise. Au-dessus de 32 °C ou en air très sec, les fleurs tombent sans former de gousses.",
+   "pests": "Acariens par chaleur sèche, thrips et aleurodes. Par temps humide, rouille et anthracnose : ne récoltez pas feuilles mouillées.",
+   "harvest": "Récoltez tous les deux ou trois jours, gousse tendre et avant que le grain se marque. Les vieilles gousses arrêtent la plante.",
+   "store": "Refroidissez vite, entre 5 et 7 °C : plus froid, il se tache. Il se garde une à deux semaines.",
+   "product": "Haricot frais en caisse ou barquette, plat ou rond. Aussi surgelé ou en conserve."
+  },
+  "dryBean": {
+   "seed": "Achetez des semences certifiées : graisse et mosaïque voyagent dans le grain. Si la terre n'a jamais porté de haricots, ajoutez leur bactérie (inoculum).",
+   "plant": "Semez à 4 ou 5 cm, en lignes espacées d'un demi-mètre, en terre tiède et humide. Les variétés naines se passent de tuteur, pas celles à rames.",
+   "care": "Désherbez le premier mois, à la machine ou à la main. Apportez phosphore et potassium, très peu d'azote.",
+   "form": "La floraison dure environ deux semaines. Forte chaleur ou soif à ce moment laissent des gousses vides.",
+   "pests": "Acariens et pucerons en été. Graisse et rouille suivent les orages. La bruche pond au champ et sort au stockage.",
+   "harvest": "Arrachez quand la plupart des gousses sont sèches, laissez quelques jours au soleil et battez. Tôt le matin, pour éviter qu'elles s'ouvrent.",
+   "store": "Nettoyez et ôtez les grains cassés. Gardez au sec et au frais ; quelques jours au congélateur tuent la bruche pour de petites quantités.",
+   "product": "Haricot sec en paquet ou en sac, payé selon calibre, finesse de peau et origine. Aussi cuit en bocal."
+  },
+  "pumpkin": {
+   "seed": "Semez une graine par grand godet, pointe en bas. Elle pousse vite : trois semaines suffisent.",
+   "plant": "Plantez après les gelées, à 2 ou 3 feuilles et avec de la place : les tiges courent sur plusieurs mètres. Le semis direct marche aussi.",
+   "care": "Elle aime beaucoup de compost. Désherbez avant que les tiges couvrent le sol et glissez de la paille sous les fruits.",
+   "form": "Fleurs mâles et femelles, pollinisées par les abeilles. Les premières sont souvent mâles : il est normal qu'elles ne nouent pas.",
+   "pests": "L'oïdium blanchit les feuilles en fin d'été. Surveillez les pucerons, porteurs de virus, et les limaces sur jeunes plants.",
+   "harvest": "Récoltez quand l'ongle ne marque plus la peau et que le pédoncule est sec. Gardez quelques centimètres de queue, avant la première gelée.",
+   "store": "Laissez-la sécher une dizaine de jours au chaud et à l'air. Elle se garde ensuite deux à six mois entre 10 et 13 °C, sans empiler.",
+   "product": "Courge entière, en morceaux ou épluchée. Aussi velouté ou confiture selon le type, et graines grillées."
+  },
+  "strawberry": {
+   "seed": "On ne la sème pas : la graine ne reproduit pas la mère. Achetez des plants certifiés, frais ou conservés au froid, élevés en altitude. Ils viennent des stolons d'une autre plante.",
+   "plant": "Formez des buttes avec goutte-à-goutte, couvertes de plastique ou de paille. Plantez tous les 25 cm, collet au ras du sol : enterré il pourrit, trop haut il sèche.",
+   "care": "Ôtez les premières fleurs si le plant est encore petit. Fertilisez peu et souvent, avec plus de potassium dès la floraison. Sous tunnel, ouvrez les côtés au soleil.",
+   "form": "Elle fleurit par vagues. Abeilles et bourdons donnent des fruits bien formés. Le gel noircit le cœur de la fleur, qui ne donnera plus de fraise.",
+   "pests": "Le botrytis, moisissure grise, pourrit les fruits par temps humide : aérez et retirez les fruits touchés. Surveillez acariens, thrips et limaces.",
+   "harvest": "Cueillez tous les deux ou trois jours, tôt, avec le pédoncule et bien rouge : elle ne mûrit plus ensuite. Mettez-la directement en barquette.",
+   "store": "Refroidissez en une à deux heures et ne lavez qu'au moment de manger. Elle se garde cinq à sept jours entre 0 et 2 °C.",
+   "product": "Fraise en barquette, payée selon calibre, couleur et date : la précoce vaut plus. Mûre ou petite, elle va en confiture, surgelé ou smoothie."
+  },
+  "raspberry": {
+   "seed": "On ne le sème pas : il se multiplie par drageons. Achetez des plants certifiés sans virus ; le type d'automne fructifie dès la première année et se taille facilement.",
+   "plant": "Plantez au repos, tous les 50 cm, sur butte et en terre légèrement acide. Posez des poteaux et deux fils de chaque côté pour tenir les cannes.",
+   "care": "Paillez le rang pour garder l'humidité et freiner les herbes. Compost et un peu de potassium au printemps. En zone chaude, posez un ombrage.",
+   "form": "Pollinisé par les abeilles, il fleurit plusieurs semaines. Au-dessus de 30 °C, les fruits sont petits, mous ou tachés de blanc.",
+   "pests": "La drosophile à ailes tachetées pond dans les fruits mûrs : cueillez souvent et ne laissez rien. Aussi acariens, botrytis et pourriture des racines.",
+   "harvest": "Cueillez tous les deux jours, à la main et sans serrer. Elle est prête quand elle se détache seule de son cœur blanc.",
+   "store": "C'est le fruit le plus fragile : refroidissez en moins d'une heure et ne lavez pas. Il se garde deux à cinq jours à 0 °C.",
+   "product": "Framboise en barquettes de 125 g. Celles qui ne voyagent pas vont au surgelé, en confiture, coulis ou liqueur."
+  },
+  "blackberry": {
+   "seed": "Achetez des plants de pépinière, issus d'un bout de canne enraciné ou d'une bouture. Sans épines, la cueillette est bien plus facile.",
+   "plant": "Plantez au repos, tous les mètres, avec des fils à 60, 100 et 150 cm. Évitez les endroits où l'eau stagne.",
+   "care": "Palissez les cannes en éventail, en séparant les nouvelles des fructifères. Fertilisez au printemps et arrachez les rejets hors du rang : elle s'étend vite.",
+   "form": "Elle fleurit tard et évite bien des gelées. Les fruits viennent sur les cannes de l'année précédente.",
+   "pests": "La drosophile à ailes tachetées attaque les fruits mûrs. Un soleil très fort blanchit des grains. Surveillez aussi la rouille et l'acarien qui laisse des grains rouges.",
+   "harvest": "Cueillez tous les deux ou trois jours, quand elle est noire, un peu mate et se détache sans tirer. Brillante, elle est encore acide.",
+   "store": "À l'ombre aussitôt et à 0 °C au plus vite. Elle se garde trois à sept jours ; surgelée en vrac, un an.",
+   "product": "Mûre en barquette. Aussi confiture, yaourt, jus ou surgelée pour la pâtisserie."
+  },
+  "cucumber": {
+   "seed": "Semez une graine par alvéole, sous abri et au chaud. Le plant est prêt en trois ou quatre semaines.",
+   "plant": "Repiquez à 3 feuilles sans casser la motte, quand les nuits dépassent 12 °C. Donnez-lui un filet : les fruits seront plus droits et propres.",
+   "care": "Guidez la plante vers le haut et paillez le sol. Fertilisez peu et souvent dès les premiers fruits.",
+   "form": "Beaucoup de variétés modernes nouent sans abeilles ; celles de plein champ en ont besoin. Un fruit rétréci d'un côté signale soif ou mauvaise pollinisation.",
+   "pests": "Oïdium et mildiou sur les feuilles. Aleurodes, pucerons et thrips apportent des virus : pièges colorés, et retirez les plants malades.",
+   "harvest": "Cueillez tous les un ou deux jours, ferme et vert. Jaune, il est passé et freine la plante.",
+   "store": "Gardez-le entre 10 et 12 °C : plus froid, il ramollit. Il tient une à deux semaines, loin des tomates et des pommes.",
+   "product": "Concombre frais par calibre. Le cornichon se cueille tout petit et va au vinaigre."
+  },
+  "eggplant": {
+   "seed": "Semez sous abri et au chaud : elle est lente, comptez sept à neuf semaines. Il existe des plants greffés, résistants aux champignons du sol.",
+   "plant": "Repiquez-la en dernier au potager, quand le sol dépasse 16 °C. Un demi-mètre entre plants, et un tuteur.",
+   "care": "Fertilisez toutes les quelques semaines : elle produit des mois. Attachez les tiges, que le poids des fruits casse.",
+   "form": "Vent et bourdons la pollinisent. Sous 15 °C la nuit ou au-dessus de 35 °C, les fleurs tombent.",
+   "pests": "Le doryphore dévore les feuilles : ôtez-le à la main avec ses œufs. Acariens et aleurodes par temps chaud.",
+   "harvest": "Coupez-la au sécateur, brillante et ferme, tous les trois à cinq jours. Mate, ses graines sont déjà dures.",
+   "store": "Elle se garde une à deux semaines entre 10 et 12 °C. Plus froid, elle se tache de brun.",
+   "product": "Aubergine fraîche en caisse. Les petites se confisent au vinaigre ; aussi grillée, en bocal ou surgelée."
+  },
+  "watermelon": {
+   "seed": "Semez sous abri, à plus de 20 °C. Presque tous les plants professionnels sont greffés sur courge, résistante aux champignons du sol.",
+   "plant": "Repiquez à 3 ou 4 feuilles, sol à plus de 16 °C. La pastèque sans pépins a besoin d'un plant à pépins sur trois pour la polliniser.",
+   "care": "Paillez et couvrez d'un voile jusqu'à la floraison. Orientez les tiges pour pouvoir passer, puis n'y touchez plus.",
+   "form": "Ôtez le voile à la floraison et installez des ruches. Gardez deux ou trois fruits par plant.",
+   "pests": "Les pucerons se cachent sous les feuilles et les enroulent. Surveillez acariens et oïdium, et changez de parcelle : la fusariose reste dans le sol.",
+   "harvest": "Elle est prête quand la vrille voisine sèche et que la tache au sol passe du blanc au jaune. Coupez avec un bout de queue.",
+   "store": "Elle ne mûrit plus une fois coupée. Elle se garde deux ou trois semaines entre 10 et 15 °C, sans chocs.",
+   "product": "Pastèque entière au poids, ou coupée et emballée. Aussi jus et fruits découpés."
+  },
+  "broccoli": {
+   "seed": "Semez une graine par alvéole et gardez la plaque au frais et aérée : au chaud, les plants filent et tombent.",
+   "plant": "Repiquez à 4 ou 5 feuilles, tous les 40 cm, en terre ferme. Arrosez aussitôt et évitez le plein soleil.",
+   "care": "Il lui faut de l'azote et un peu de bore, sinon la tige est creuse. Désherbez et buttez le pied.",
+   "form": "La tête se forme au frais, entre 12 et 20 °C. À la chaleur, elle s'ouvre et fleurit d'un coup.",
+   "pests": "Chenilles du chou et teigne mangent les feuilles et entrent dans la tête : filet ou Bacillus. Aussi pucerons et aleurodes.",
+   "harvest": "Coupez la tête serrée, avant toute fleur jaune, avec 10 à 15 cm de tige. Beaucoup de variétés donnent ensuite de petits jets.",
+   "store": "Refroidissez aussitôt, glace ou chambre froide : à température ambiante il jaunit en deux jours. À 0 °C, il tient deux à trois semaines.",
+   "product": "Brocoli entier ou en fleurettes, et une grande part surgelée."
+  },
+  "pea": {
+   "seed": "Utilisez des graines saines. Les lisses résistent mieux au froid ; les ridées sont plus sucrées.",
+   "plant": "Semez à 4 cm, en ligne et assez serré. Posez filet ou rames dès le début, sauf pour les variétés naines.",
+   "care": "Pas d'azote : il le prend dans l'air. Désherbez jeune et protégez la levée des oiseaux.",
+   "form": "Il s'autopollinise. Fleurs et jeunes gousses gèlent avant la plante, et au-dessus de 27 °C il ne noue plus.",
+   "pests": "Oïdium à l'arrivée de la chaleur et pucerons sur les pousses. La tordeuse met des chenilles dans les gousses.",
+   "harvest": "Cueillez tous les deux jours, gousse pleine mais brillante. Le mangetout, avant que le grain gonfle.",
+   "store": "Son sucre devient amidon en quelques heures : refroidissez à 0 °C ou surgelez le jour même.",
+   "product": "Petit pois frais en gousse ou écossé. La plupart est surgelée ou en conserve."
+  },
+  "broadBean": {
+   "seed": "Prenez de gros grains sans trous de bruche. En terre neuve pour la fève, ajoutez sa bactérie.",
+   "plant": "Semez à l'automne à 5 ou 6 cm, un grain tous les 25 cm. En zone très froide, attendez la fin de l'hiver.",
+   "care": "Buttez le pied contre le vent. Elle fabrique son azote et laisse une terre meilleure pour la suite.",
+   "form": "Les premières fleurs se perdent au froid. Les abeilles améliorent beaucoup la récolte.",
+   "pests": "Le puceron noir couvre les pousses au printemps. Sous la pluie, taches chocolat et rouille. L'orobanche parasite les racines : si elle apparaît, changez de parcelle.",
+   "harvest": "Cueillez de bas en haut, gousse pleine et grain tendre. Pour les févettes, bien plus tôt.",
+   "store": "En gousse, elle se garde une à deux semaines au froid. Écossée, surgelez-la le jour même.",
+   "product": "Fève fraîche en gousse, févettes à l'huile ou surgelées. Sèche, pour la cuisine et l'alimentation animale."
+  },
+  "spinach": {
+   "seed": "Graines de moins de deux ans. Pour le printemps, choisissez des variétés lentes à monter.",
+   "plant": "Semez en place à 2 cm, en lignes, en terre fraîche : au-dessus de 25 °C, il ne lève presque pas.",
+   "care": "Éclaircissez à un plant tous les 5 à 10 cm et désherbez tôt. N'abusez pas de l'azote : les nitrates s'accumulent dans la feuille.",
+   "form": "Il pousse vite en rosette par jours courts et frais. Quand les jours allongent, il monte en fleur et la feuille devient amère.",
+   "pests": "Le mildiou fait des taches jaunes dessus et un feutrage gris dessous : variétés résistantes, et pas de feuilles mouillées la nuit. Aussi pucerons et mineuses.",
+   "harvest": "Coupez des feuilles dès six semaines, ou la plante entière au ras du sol. Si vous laissez le cœur, il repousse.",
+   "store": "Refroidissez aussitôt à 0 °C : il fane en quelques heures. Il se garde une dizaine de jours.",
+   "product": "Épinard en botte, lavé en sachet ou surgelé en portions."
   }
  }
 }

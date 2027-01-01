@@ -33,7 +33,7 @@ for (const [lang, tree] of Object.entries(texts)) {
     const own = tree.crops[c.id];
     check(own?.name && own.water, `${lang}: faltan textos de ${c.id}`);
     c.types.forEach((x) => check(own?.types[x.id], `${lang}: falta el tipo ${c.id}.${x.id}`));
-    c.pruning.forEach((x) => check(own?.pruning?.[x.id]?.title && own.pruning[x.id].text, `${lang}: falta la poda ${c.id}.${x.id}`));
+    [...c.pruning, ...c.types.flatMap((x) => x.pruning || [])].forEach((x) => check(own?.pruning?.[x.id]?.title && own.pruning[x.id].text, `${lang}: falta la poda ${c.id}.${x.id}`));
   }
   ZONES.forEach((z) => check(tree.zones[z.id], `${lang}: falta la zona ${z.id}`));
   ['frost', 'heat'].forEach((h) => ['before', 'during', 'after'].forEach((w) => GROUPS.forEach((g) => check(tree.climate[h][w][g]?.length >= 2, `${lang}: faltan medidas ${h}.${w}.${g}`))));
@@ -79,7 +79,7 @@ for (const c of CROPS) for (const type of c.types) for (const z of ZONES) for (c
 }
 check(JSON.stringify([monthRuns([0, 1, 10, 11]), monthRuns([3, 4, 6]), monthRuns([...Array(12).keys()])]) === '[[[10,1]],[[3,4],[6,6]],[[0,11]]]', 'Tramos de meses');
 // Dosis de siembra habituales por hectárea (kg).
-const DOSE = { tomato: [0.05, 0.3], onion: [1, 3], potato: [1800, 3000], garlic: [700, 1300], maize: [20, 35], sunflower: [3, 6], chickpea: [80, 180], wheat: [150, 220], lettuce: [0.04, 0.15] };
+const DOSE = { tomato: [0.05, 0.3], onion: [1, 3], potato: [1800, 3000], garlic: [700, 1300], maize: [20, 35], sunflower: [3, 6], chickpea: [80, 180], wheat: [150, 220], lettuce: [0.04, 0.15], carrot: [1.2, 3], greenBean: [40, 100], dryBean: [70, 140], pea: [80, 180], broadBean: [80, 180], spinach: [6, 20], broccoli: [0.1, 0.3], watermelon: [0.1, 0.4], cucumber: [0.4, 1.5] };
 for (const [id, [lo, hi]] of Object.entries(DOSE)) {
   const { kg } = seedNeeds(buildPlan({ crop: id, area: 10000 }, 50));
   check(kg >= lo && kg <= hi, `Semilla de ${id}: ${kg.toFixed(2)} kg/ha, lo habitual es ${lo}-${hi}`);
@@ -138,6 +138,9 @@ const odd = normalize({ crop: 'x', type: 'y', zone: 'z', area: 'abc', wage: '-3'
 check(odd.crop === 'tomato' && odd.type === 'salad' && odd.area === 1000 && odd.wage === 12 && odd.price === null && odd.system === 'drip' && odd.soil === 'loam', 'Entradas raras sin corregir');
 check(normalize({ area: 1e12 }).area === AREA.max && normalize({ area: 1 }).area === AREA.min, 'Tamaño fuera de límites');
 check(normalize({ crop: 'tomato', water: 'rainfed' }).water === 'irrigated', 'Tomate de secano');
+
+check(buildPlan({ crop: 'raspberry', zone: 'south', area: 10000 }).fit.level === 'poor' && buildPlan({ crop: 'broadBean', type: 'spring', zone: 'plateau', area: 10000 }).fit.level !== 'poor', 'La frambuesa de otoño no aguanta el calor del sur y el haba tardía sí vale en la meseta');
+check(buildPlan({ crop: 'strawberry', type: 'tunnel', zone: 'mediterranean', area: 10000 }).tonnes.mean > buildPlan({ crop: 'strawberry', type: 'open', zone: 'mediterranean', area: 10000 }).tonnes.mean * 1.8, 'La fresa en túnel da más');
 
 // Avisos con previsiones inventadas.
 const week = (start, list) => list.map(([min, max, rain = 0], i) => ({ date: new Date(Date.parse(start) + i * 864e5).toISOString().slice(0, 10), min, max, rain, et0: 5 }));

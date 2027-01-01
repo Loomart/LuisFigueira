@@ -581,7 +581,8 @@
     "groups": {
       "veg": "Horta",
       "field": "Extensivas",
-      "tree": "Fruteiras, oliveira e vinha"
+      "tree": "Fruteiras, oliveira e vinha",
+      "berry": "Morangos e frutos vermelhos"
     },
     "zones": {
       "mediterranean": "Litoral mediterrânico",
@@ -775,6 +776,11 @@
             "Plante em encosta ou zona alta, nunca no fundo do vale, e escolha variedades de floração tardia.",
             "Atrase a poda e não adube com azoto no fim do verão.",
             "Envolva o tronco das árvores jovens e veja o seguro agrícola."
+          ],
+          "berry": [
+            "Tenha à mão manta térmica ou túnel baixo, e ponha-o na tarde anterior, não de noite.",
+            "Regue o solo no dia anterior: a terra húmida guarda mais calor.",
+            "Adie tirar a proteção de inverno se já houver flores abertas."
           ]
         },
         "during": {
@@ -791,6 +797,10 @@
             "Regue na véspera e tenha a erva cortada: o solo limpo e húmido liberta calor à noite.",
             "Com aspersão antigeada, comece antes dos 0 °C e não pare até o gelo derreter. Parar antes faz mais dano do que não regar.",
             "Os ventiladores ajudam se não houver vento e o ar for mais quente em cima."
+          ],
+          "berry": [
+            "Mantenha a manta bem fechada até subir a temperatura e sem tocar nas flores.",
+            "Se usar aspersão, comece antes de chegar a 0 °C e não pare até o gelo derreter."
           ]
         },
         "after": {
@@ -806,6 +816,10 @@
             "Abra flores no dia seguinte: se o centro estiver negro, não darão fruto.",
             "Não faça monda até saber quantos frutos restam.",
             "Pode a madeira gelada na primavera, quando se vir até onde chegou, e avise o seguro."
+          ],
+          "berry": [
+            "Veja o centro das flores: se estiver preto, essa flor não dará fruta.",
+            "Tire flores e frutos gelados para não entrar a botrytis."
           ]
         }
       },
@@ -828,6 +842,10 @@
             "Aplique caulino antes da onda, não durante: reflete o sol e evita queimaduras.",
             "Não desfolhe nem pode forte no verão: as folhas dão sombra à fruta.",
             "Pinte de branco os troncos jovens e cubra o solo com restos de poda."
+          ],
+          "berry": [
+            "Ponha rede de sombra de 30 % e cubra com palha, que mantém a raiz fresca.",
+            "Antecipe a colheita: a fruta madura é a primeira a estragar-se."
           ]
         },
         "during": {
@@ -845,6 +863,10 @@
             "Chegue com o solo húmido e divida a rega em mais vezes, à noite.",
             "Antecipe a colheita da fruta que já esteja pronta.",
             "Não trate com enxofre nem óleos acima de 30 °C: queimam. E trabalhe cedo."
+          ],
+          "berry": [
+            "Regue pouco e várias vezes ao dia, sem encharcar.",
+            "Colha só ao amanhecer e leve a fruta logo para o frio. Abra os túneis dos lados."
           ]
         },
         "after": {
@@ -859,6 +881,10 @@
           "tree": [
             "Não corte logo os ramos queimados: dão sombra aos outros.",
             "Tire a fruta danificada e vigie a aranha-vermelha."
+          ],
+          "berry": [
+            "Retire a fruta queimada ou mole, que atrai moscas e fungos.",
+            "Verifique o aranhiço-vermelho: dispara depois do calor seco."
           ]
         }
       }
@@ -904,7 +930,7 @@
     },
     "compare": {
       "title": "O que rende mais na sua parcela",
-      "text": "As 20 culturas com o seu tamanho, clima e forma de trabalhar, cada uma com o melhor tipo de planta. Primeiro as que se dão bem no seu clima. Em fruteiras, oliveira e vinha, o lucro é a média anual já com o investimento descontado.",
+      "text": "As 34 culturas com o seu tamanho, clima e forma de trabalhar, cada uma com o melhor tipo de planta. Primeiro as que se dão bem no seu clima. Em fruteiras, oliveira e vinha, o lucro é a média anual já com o investimento descontado.",
       "crop": "Cultura",
       "fit": "No seu clima",
       "margin": "Lucro por ano",
@@ -1221,6 +1247,173 @@
             "text": "Desponte os rebentos mais fortes. Não pode em plena onda de calor."
           }
         }
+      },
+      "carrot": {
+        "name": "Cenoura",
+        "types": {
+          "long": "Comprida, de primavera",
+          "bunch": "Temporã, em molho",
+          "autumn": "Comprida, de outono"
+        },
+        "water": "Regue pouco e muitas vezes até nascer, sem deixar formar crosta. Depois, rega regular: as mudanças bruscas racham a raiz."
+      },
+      "greenBean": {
+        "name": "Feijão-verde",
+        "types": {
+          "bush": "Anão",
+          "climbing": "De trepar, com tutor"
+        },
+        "water": "Não lhe falte água a partir da flor: com sede, a flor cai e a vagem ganha fio. Sem encharcar, que apodrece a raiz."
+      },
+      "dryBean": {
+        "name": "Feijão seco",
+        "types": {
+          "pinto": "Catarino",
+          "white": "Branco"
+        },
+        "water": "Regue desde a flor até o grão encher e corte a água quando as vagens amarelecerem."
+      },
+      "pumpkin": {
+        "name": "Abóbora",
+        "types": {
+          "butternut": "Manteiga",
+          "giant": "Grande, de guardar",
+          "hokkaido": "Hokkaido, pequena"
+        },
+        "water": "Raiz funda: melhor regas espaçadas e abundantes. Corte a água duas semanas antes de colher para se guardar bem.",
+        "pruning": {
+          "pinching": {
+            "title": "Despontar as guias",
+            "text": "Corte a ponta das guias quando cada uma tiver um ou dois frutos vingados. Engrossam mais e amadurecem antes."
+          }
+        }
+      },
+      "strawberry": {
+        "name": "Morango",
+        "types": {
+          "tunnel": "De dia curto, sob túnel",
+          "open": "De dia curto, ao ar livre"
+        },
+        "water": "Raiz muito superficial: regas curtas e frequentes gota a gota, sem molhar flores nem frutos. Não aguenta água salgada.",
+        "pruning": {
+          "runners": {
+            "title": "Tirar estolhos e folhas velhas",
+            "text": "Corte os estolhos, os caules compridos que procuram onde enraizar, para a força ir para a fruta. Tire também as folhas secas."
+          }
+        }
+      },
+      "raspberry": {
+        "name": "Framboesa",
+        "types": {
+          "autumn": "Remontante, de outono",
+          "summer": "De verão, uma colheita"
+        },
+        "water": "Rega gota a gota frequente, sobretudo ao amadurecer. Não suporta solo encharcado nem calcário forte.",
+        "pruning": {
+          "main": {
+            "title": "Cortar as canas velhas",
+            "text": "Nas de verão, corte rente as canas que já deram fruta e deixe as verdes. Nas de outono, corte todas rente ao solo no fim do inverno."
+          },
+          "green": {
+            "title": "Desbastar rebentos",
+            "text": "Deixe 10 a 12 canas fortes por metro e tire as restantes e as que saiam na rua."
+          }
+        }
+      },
+      "blackberry": {
+        "name": "Amora-silvestre",
+        "types": {
+          "thornless": "Sem espinhos",
+          "thorny": "Com espinhos, mais rústica"
+        },
+        "water": "Aguenta melhor a seca do que a framboesa, mas sem água no verão a amora fica pequena e seca.",
+        "pruning": {
+          "main": {
+            "title": "Tirar as canas que deram fruta",
+            "text": "Depois da colheita, corte rente as canas que já deram amoras: não voltam a dar. Ate as novas no seu lugar."
+          },
+          "green": {
+            "title": "Despontar os rebentos novos",
+            "text": "Corte a ponta das canas novas ao chegarem a metro e meio, para deitarem ramos laterais: aí sairá a fruta do ano seguinte."
+          }
+        }
+      },
+      "cucumber": {
+        "name": "Pepino",
+        "types": {
+          "short": "Curto, espanhol",
+          "long": "Comprido, holandês",
+          "gherkin": "Cornichão"
+        },
+        "water": "Precisa de água todos os dias no verão: com sede, o pepino amarga e curva-se.",
+        "pruning": {
+          "sides": {
+            "title": "Tirar rebentos de baixo",
+            "text": "Em plantas com tutor, tire rebentos e frutos dos primeiros 50 cm e desponte os laterais depois do segundo fruto."
+          }
+        }
+      },
+      "eggplant": {
+        "name": "Beringela",
+        "types": {
+          "black": "Preta",
+          "striped": "Riscada",
+          "pickling": "Pequena, para conserva"
+        },
+        "water": "Rega constante desde a flor. Com falta de água, a pele perde brilho e a polpa amarga.",
+        "pruning": {
+          "arms": {
+            "title": "Deixar dois ou três braços",
+            "text": "Tire os rebentos abaixo da primeira flor e deixe dois ou três caules principais. Retire as folhas velhas de baixo."
+          }
+        }
+      },
+      "watermelon": {
+        "name": "Melancia",
+        "types": {
+          "seedless": "Sem pevides",
+          "seeded": "Com pevides"
+        },
+        "water": "Muita água enquanto engrossa e menos na última semana, para sair doce e não rachar."
+      },
+      "broccoli": {
+        "name": "Brócolos",
+        "types": {
+          "autumn": "De outono e inverno",
+          "spring": "De primavera"
+        },
+        "water": "Rega regular até cortar. Se passar sede em jovem, faz uma cabeça pequena antes do tempo."
+      },
+      "pea": {
+        "name": "Ervilha",
+        "types": {
+          "shelling": "De debulhar",
+          "snow": "Torta, come-se com vagem"
+        },
+        "water": "Pouca água até à flor e sem falta a partir daí. Não aguenta o encharcamento."
+      },
+      "broadBean": {
+        "name": "Fava",
+        "types": {
+          "long": "De vagem comprida",
+          "baby": "Pequena, para favinhas",
+          "spring": "De sementeira no fim do inverno, zonas frias"
+        },
+        "water": "No inverno costuma bastar a chuva. Regue na primavera, sobretudo com a flor e a vagem.",
+        "pruning": {
+          "topping": {
+            "title": "Despontar",
+            "text": "Corte a ponta da planta quando já tiver várias vagens em baixo. Enchem antes e vai-se o afídeo preto, que vive aí."
+          }
+        }
+      },
+      "spinach": {
+        "name": "Espinafre",
+        "types": {
+          "autumn": "De outono",
+          "spring": "De primavera"
+        },
+        "water": "Mantenha a terra sempre húmida, com regas curtas. A sede e o calor fazem-no espigar."
       }
     },
     "process": {
@@ -1262,7 +1455,8 @@
       "madeNote": "O que sai da colheita de um ano normal",
       "pestsNote": "Use só produtos autorizados para a sua cultura e respeite o intervalo de segurança antes de colher.",
       "register": "Registo oficial de Espanha",
-      "note": "A rentabilidade desta página é a de vender a colheita sem transformar. Fazer azeite, vinho ou farinha tem outros custos, licenças e preços."
+      "note": "A rentabilidade desta página é a de vender a colheita sem transformar. Fazer azeite, vinho ou farinha tem outros custos, licenças e preços.",
+      "runnersNote": "Mais 3 % para o caso de falhar alguma. Encomende-as uns meses antes."
     },
     "place": {
       "town": "A sua terra ou cidade",

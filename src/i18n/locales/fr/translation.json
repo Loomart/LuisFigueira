@@ -581,7 +581,8 @@
     "groups": {
       "veg": "Légumes",
       "field": "Grandes cultures",
-      "tree": "Fruitiers, olivier et vigne"
+      "tree": "Fruitiers, olivier et vigne",
+      "berry": "Fraises et fruits rouges"
     },
     "zones": {
       "mediterranean": "Littoral méditerranéen",
@@ -775,6 +776,11 @@
             "Plantez en pente ou en hauteur, jamais en fond de vallée, et choisissez des variétés à floraison tardive.",
             "Retardez la taille et n'apportez pas d'azote en fin d'été.",
             "Protégez le tronc des jeunes arbres et voyez l'assurance récolte."
+          ],
+          "berry": [
+            "Gardez un voile ou un tunnel bas à portée et posez-le l'après-midi d'avant, pas la nuit.",
+            "Arrosez le sol la veille : une terre humide garde mieux la chaleur.",
+            "Retardez le retrait de la protection d'hiver si des fleurs sont ouvertes."
           ]
         },
         "during": {
@@ -791,6 +797,10 @@
             "Arrosez la veille et tondez l'herbe : un sol nu et humide restitue la chaleur la nuit.",
             "Avec l'aspersion antigel, démarrez avant 0 °C et n'arrêtez pas avant la fonte. S'arrêter plus tôt est pire que ne rien faire.",
             "Les tours à vent aident par temps calme, si l'air est plus doux en hauteur."
+          ],
+          "berry": [
+            "Gardez le voile bien fermé jusqu'au réchauffement, sans qu'il touche les fleurs.",
+            "En aspersion, commencez avant 0 °C et n'arrêtez qu'à la fonte de la glace."
           ]
         },
         "after": {
@@ -806,6 +816,10 @@
             "Ouvrez des fleurs le lendemain : si le cœur est noir, pas de fruit.",
             "N'éclaircissez pas avant de savoir combien de fruits restent.",
             "Taillez le bois gelé au printemps, une fois l'étendue visible, et prévenez l'assurance."
+          ],
+          "berry": [
+            "Regardez le cœur des fleurs : noir, il ne donnera pas de fruit.",
+            "Ôtez fleurs et fruits gelés pour éviter le botrytis."
           ]
         }
       },
@@ -828,6 +842,10 @@
             "Appliquez du kaolin avant la canicule, pas pendant : il réfléchit le soleil et évite les brûlures.",
             "N'effeuillez pas et ne taillez pas fort en été : les feuilles ombrent les fruits.",
             "Blanchissez les jeunes troncs et couvrez le sol de broyat."
+          ],
+          "berry": [
+            "Posez un ombrage de 30 % et paillez, ce qui garde les racines au frais.",
+            "Avancez la cueillette : les fruits mûrs s'abîment les premiers."
           ]
         },
         "during": {
@@ -845,6 +863,10 @@
             "Abordez-la avec un sol humide et fractionnez l'arrosage, la nuit.",
             "Avancez la récolte des fruits prêts.",
             "Pas de soufre ni d'huiles au-dessus de 30 °C : ils brûlent. Et travaillez tôt."
+          ],
+          "berry": [
+            "Arrosez peu et plusieurs fois par jour, sans détremper.",
+            "Cueillez seulement à l'aube et mettez aussitôt les fruits au froid. Ouvrez les tunnels sur les côtés."
           ]
         },
         "after": {
@@ -859,6 +881,10 @@
           "tree": [
             "Ne coupez pas tout de suite les branches brûlées : elles ombrent les autres.",
             "Retirez les fruits abîmés et surveillez l'acarien rouge."
+          ],
+          "berry": [
+            "Retirez les fruits brûlés ou mous, qui attirent mouches et champignons.",
+            "Vérifiez les acariens : ils explosent après une chaleur sèche."
           ]
         }
       }
@@ -904,7 +930,7 @@
     },
     "compare": {
       "title": "Ce qui rapporte le plus sur votre parcelle",
-      "text": "Les 20 cultures avec votre surface, climat et façon de travailler, chacune avec son meilleur type de plante. D'abord celles adaptées à votre climat. Pour les arbres et la vigne, le bénéfice est la moyenne annuelle, investissement déduit.",
+      "text": "Les 34 cultures avec votre surface, climat et façon de travailler, chacune avec son meilleur type de plante. D'abord celles adaptées à votre climat. Pour les arbres et la vigne, le bénéfice est la moyenne annuelle, investissement déduit.",
       "crop": "Culture",
       "fit": "Dans votre climat",
       "margin": "Bénéfice par an",
@@ -1221,6 +1247,173 @@
             "text": "Pincez les pousses les plus fortes. Ne taillez pas en pleine canicule."
           }
         }
+      },
+      "carrot": {
+        "name": "Carotte",
+        "types": {
+          "long": "Longue, de printemps",
+          "bunch": "Précoce, en botte",
+          "autumn": "Longue, d'automne"
+        },
+        "water": "Arrosez peu et souvent jusqu'à la levée, sans laisser de croûte. Ensuite, arrosage régulier : les à-coups font éclater la racine."
+      },
+      "greenBean": {
+        "name": "Haricot vert",
+        "types": {
+          "bush": "Nain",
+          "climbing": "À rames"
+        },
+        "water": "Ne manquez jamais d'eau dès la floraison : assoiffé, il perd ses fleurs et fait des fils. Sans excès, sinon les racines pourrissent."
+      },
+      "dryBean": {
+        "name": "Haricot sec",
+        "types": {
+          "pinto": "Pinto",
+          "white": "Blanc"
+        },
+        "water": "Irriguez de la floraison au remplissage du grain, puis arrêtez quand les gousses jaunissent."
+      },
+      "pumpkin": {
+        "name": "Courge",
+        "types": {
+          "butternut": "Butternut",
+          "giant": "Grosse, de garde",
+          "hokkaido": "Potimarron"
+        },
+        "water": "Racines profondes : arrosages copieux et espacés. Arrêtez deux semaines avant la récolte pour une bonne conservation.",
+        "pruning": {
+          "pinching": {
+            "title": "Pincer les tiges",
+            "text": "Coupez l'extrémité de chaque tige dès qu'elle porte un ou deux fruits noués. Ils grossissent plus et mûrissent plus tôt."
+          }
+        }
+      },
+      "strawberry": {
+        "name": "Fraise",
+        "types": {
+          "tunnel": "De jours courts, sous tunnel",
+          "open": "De jours courts, en plein air"
+        },
+        "water": "Racines très superficielles : arrosages courts et fréquents au goutte-à-goutte, sans mouiller fleurs ni fruits. Elle craint l'eau salée.",
+        "pruning": {
+          "runners": {
+            "title": "Ôter stolons et vieilles feuilles",
+            "text": "Coupez les stolons, ces longues tiges qui cherchent à s'enraciner, pour que la vigueur aille aux fruits. Ôtez aussi les feuilles sèches."
+          }
+        }
+      },
+      "raspberry": {
+        "name": "Framboise",
+        "types": {
+          "autumn": "Remontante, d'automne",
+          "summer": "D'été, une récolte"
+        },
+        "water": "Goutte-à-goutte fréquent, surtout à maturité. Il ne supporte ni l'eau stagnante ni le calcaire marqué.",
+        "pruning": {
+          "main": {
+            "title": "Couper les vieilles cannes",
+            "text": "Variétés d'été : rabattez au sol les cannes ayant fructifié, gardez les vertes. Variétés d'automne : rabattez tout au ras du sol en fin d'hiver."
+          },
+          "green": {
+            "title": "Éclaircir les pousses",
+            "text": "Gardez 10 à 12 cannes fortes par mètre ; ôtez les autres et celles qui sortent dans l'allée."
+          }
+        }
+      },
+      "blackberry": {
+        "name": "Mûre (ronce)",
+        "types": {
+          "thornless": "Sans épines",
+          "thorny": "Épineuse, plus rustique"
+        },
+        "water": "Elle résiste mieux à la sécheresse que le framboisier, mais sans eau en été les mûres restent petites et sèches.",
+        "pruning": {
+          "main": {
+            "title": "Ôter les cannes ayant fructifié",
+            "text": "Après la récolte, rabattez au sol les cannes ayant produit : elles ne redonneront pas. Attachez les nouvelles à leur place."
+          },
+          "green": {
+            "title": "Pincer les nouvelles pousses",
+            "text": "Coupez la pointe des nouvelles cannes à un mètre et demi pour qu'elles se ramifient : les fruits de l'an prochain y pousseront."
+          }
+        }
+      },
+      "cucumber": {
+        "name": "Concombre",
+        "types": {
+          "short": "Court, type espagnol",
+          "long": "Long, type hollandais",
+          "gherkin": "Cornichon"
+        },
+        "water": "Il lui faut de l'eau chaque jour en été : assoiffé, il devient amer et se courbe.",
+        "pruning": {
+          "sides": {
+            "title": "Ôter les pousses du bas",
+            "text": "Sur plants tuteurés, ôtez pousses et fruits des 50 premiers cm et pincez les latérales après le deuxième fruit."
+          }
+        }
+      },
+      "eggplant": {
+        "name": "Aubergine",
+        "types": {
+          "black": "Noire",
+          "striped": "Zébrée",
+          "pickling": "Petite, à confire au vinaigre"
+        },
+        "water": "Arrosage constant dès la floraison. En manque d'eau, la peau se ternit et la chair devient amère.",
+        "pruning": {
+          "arms": {
+            "title": "Garder deux ou trois bras",
+            "text": "Ôtez les pousses sous la première fleur et gardez deux ou trois tiges principales. Retirez les vieilles feuilles du bas."
+          }
+        }
+      },
+      "watermelon": {
+        "name": "Pastèque",
+        "types": {
+          "seedless": "Sans pépins",
+          "seeded": "Avec pépins"
+        },
+        "water": "Beaucoup d'eau pendant le grossissement, moins la dernière semaine, pour qu'elle soit sucrée et n'éclate pas."
+      },
+      "broccoli": {
+        "name": "Brocoli",
+        "types": {
+          "autumn": "D'automne et d'hiver",
+          "spring": "De printemps"
+        },
+        "water": "Arrosage régulier jusqu'à la coupe. Assoiffé jeune, il forme trop tôt une petite tête."
+      },
+      "pea": {
+        "name": "Petit pois",
+        "types": {
+          "shelling": "À écosser",
+          "snow": "Mangetout"
+        },
+        "water": "Peu d'eau jusqu'à la floraison, puis sans manquer. Il ne supporte pas l'eau stagnante."
+      },
+      "broadBean": {
+        "name": "Fève",
+        "types": {
+          "long": "À longue gousse",
+          "baby": "Petite, pour févettes",
+          "spring": "Semis de fin d'hiver, zones froides"
+        },
+        "water": "En hiver, la pluie suffit souvent. Arrosez au printemps, surtout à la floraison et à la formation des gousses.",
+        "pruning": {
+          "topping": {
+            "title": "Pincer",
+            "text": "Coupez la tête de la plante dès que plusieurs gousses sont formées en bas. Elles grossissent plus vite et le puceron noir, qui y vit, disparaît."
+          }
+        }
+      },
+      "spinach": {
+        "name": "Épinard",
+        "types": {
+          "autumn": "D'automne",
+          "spring": "De printemps"
+        },
+        "water": "Gardez la terre toujours humide par de courts arrosages. Soif et chaleur le font monter en graine."
       }
     },
     "process": {
@@ -1262,7 +1455,8 @@
       "madeNote": "Issu de la récolte d'une année normale",
       "pestsNote": "N'utilisez que des produits autorisés pour votre culture et respectez le délai avant récolte.",
       "register": "Registre officiel espagnol",
-      "note": "La rentabilité de cette page correspond à la vente de la récolte brute. Faire de l'huile, du vin ou de la farine a d'autres coûts, permis et prix."
+      "note": "La rentabilité de cette page correspond à la vente de la récolte brute. Faire de l'huile, du vin ou de la farine a d'autres coûts, permis et prix.",
+      "runnersNote": "3 % de plus en cas de perte. Commandez-les quelques mois à l'avance."
     },
     "place": {
       "town": "Votre village ou ville",

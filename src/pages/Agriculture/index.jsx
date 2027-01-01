@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import useDocumentTitle from '../../hooks/useDocumentTitle';
+import { guardOf } from '../../lib/agriculture/crops';
 import { buildPlan, histogram, normalize } from '../../lib/agriculture/model';
 import Calendar from './Calendar';
 import Compare from './Compare';
@@ -68,7 +69,7 @@ const Agriculture = () => {
   const { crop, plan, orchard, margin, hours, water, climate, fit, months } = result;
   const name = a(`crops.${crop.id}.name`);
   const monthNames = months.map((m) => f.month(m.month));
-  const guardGroup = crop.group;
+  const guardGroup = guardOf(crop);
   const perHour = (v) => v / Math.max(1, hours.total);
   const risk = (list) => list.map((v, m) => ({ v, m })).filter((x) => x.v >= 0.01);
 

@@ -68,8 +68,8 @@ export const normalize = (input) => {
   };
 };
 
-/** Parón del invierno en los cultivos de otoño de ciclo largo (cereal, ajo). */
-const winterWait = (crop, zone) => (crop.season === 'autumn' && sum(crop.stages) > 150 ? zone.winter || 0 : 0);
+/** Parón del invierno en los cultivos de otoño de ciclo largo (cereal, ajo, haba, fresa). */
+const winterWait = (crop, zone) => (crop.season === 'autumn' && sum(crop.stages) > 150 ? (zone.winter || 0) * (crop.winterK || 1) : 0);
 
 /** Fechas (día del año, pueden pasar de 365) del cultivo en la zona. */
 export const schedule = (crop, zone) => {
@@ -175,10 +175,11 @@ export const simulateClimate = (crop, plan, zone, { frostGuard, heatGuard }, yea
   const rng = mulberry(seed);
   const shift = frostGuard ? PROTECT_FROST.degrees : 0;
   const cool = heatGuard ? PROTECT_HEAT.degrees : 0;
-  // En los anuales, lo ya recogido no se pierde.
+  // Lo ya recogido no se pierde en los anuales ni en los frutos rojos, que se cogen durante semanas.
+  const allAtOnce = crop.group === 'tree' && crop.shelf !== 'berry';
   const [hFrom, hTo] = plan.harvest;
   const pending = (d) => clamp((hTo - d) / (hTo - hFrom), 0, 1);
-  const frostBlocks = plan.frost.flatMap((f) => blocksOf(f.from, f.to).map((b) => ({ ...b, t10: f.t10, t90: f.t90, tm: daily(zone.Tm, b.mid), m: monthOf(b.mid), left: crop.group === 'tree' ? 1 : pending(b.mid) })));
+  const frostBlocks = plan.frost.flatMap((f) => blocksOf(f.from, f.to).map((b) => ({ ...b, t10: f.t10, t90: f.t90, tm: daily(zone.Tm, b.mid), m: monthOf(b.mid), left: allAtOnce ? 1 : pending(b.mid) })));
   const heatBlocks = blocksOf(plan.heat.from, plan.heat.to).map((b) => ({ ...b, tx: daily(zone.TM, b.mid), m: monthOf(b.mid) }));
   const frostMonths = Array(12).fill(0);
   const heatMonths = Array(12).fill(0);

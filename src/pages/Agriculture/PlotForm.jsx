@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { ZONES } from '../../lib/agriculture/climate';
-import { CROPS, GROUPS, cropById, withType } from '../../lib/agriculture/crops';
+import { CROPS, GROUPS, cropById, shelfOf, withType } from '../../lib/agriculture/crops';
 import { canRainfed } from '../../lib/agriculture/model';
 import { AREA } from './params';
 
@@ -61,7 +61,7 @@ const PlotForm = ({ input, result, areaKey, onChange, f }) => {
           <div key={g} className="ag-crop-group">
             <h3>{t(`agriculture.groups.${g}`)}</h3>
             <div>
-              {CROPS.filter((c) => c.group === g).map((c) => (
+              {CROPS.filter((c) => shelfOf(c) === g).map((c) => (
                 <button key={c.id} type="button" role="radio" aria-checked={c.id === crop.id} className={c.id === crop.id ? 'is-on' : ''} onClick={() => pickCrop(c.id)}>
                   <span aria-hidden="true">{c.icon}</span>{t(`agriculture.crops.${c.id}.name`)}
                 </button>
