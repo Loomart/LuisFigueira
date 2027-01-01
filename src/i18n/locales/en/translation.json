@@ -460,7 +460,9 @@
       "pause": "Pause",
       "stop": "Stop",
       "record": "Record",
-      "undo": "Undo"
+      "undo": "Undo",
+      "full": "Full screen",
+      "exitFull": "Exit full screen"
     },
     "pads": {
       "title": "Sound pads",
@@ -470,7 +472,8 @@
       "sound": "Pad sound",
       "upload": "Upload sounds",
       "add": "Add to timeline",
-      "uploadHint": "MP3, WAV, OGG or M4A up to 20 MB (the first minute is used). Several files fill this pad and the next ones. You can also drop them on a pad. They never leave your device."
+      "uploadHint": "MP3, WAV, OGG or M4A up to 20 MB (the first minute is used). Several files fill this pad and the next ones. You can also drop them on a pad. They never leave your device.",
+      "settings": "Settings"
     },
     "groups": {
       "own": "My sounds",
@@ -500,24 +503,25 @@
       "b0": "Free"
     },
     "timeline": {
-      "title": "Timeline",
       "duration": "Length",
       "tempo": "Tempo",
-      "zoom": "Zoom",
       "repeat": "Repeat the song",
       "metronome": "Metronome",
-      "hint": "Tap a track to place “{{name}}”. Drag a sound to move it, and stretch its right edge to make it repeat. With “Record”, what you play on the pads is written here.",
+      "hint": "Tap a track to place the chosen sound. Drag a sound to move it; with a finger, press and hold it first. Stretch its right edge to make it repeat. With “Record”, what you play on the pads is written on the timeline.",
       "example": "Load an example beat",
       "hidden_one": "{{count}} sound sits past the end. Make the song longer to see it.",
       "hidden_other": "{{count}} sounds sit past the end. Make the song longer to see them.",
       "position": "Position in seconds",
       "track": "Track {{n}}",
       "mute": "Mute track",
-      "solo": "Hear only this track"
+      "solo": "Hear only this track",
+      "settings": "Song",
+      "zoomIn": "Zoom in",
+      "zoomOut": "Zoom out",
+      "empty": "Tap a pad to choose a sound, then tap a track to place it."
     },
     "clip": {
       "label": "{{name}}, track {{track}}, second {{time}}",
-      "none": "Pick a sound on the timeline to change it.",
       "loop": "Repeat",
       "duplicate": "Duplicate",
       "delete": "Remove"
@@ -535,7 +539,8 @@
       "failed": "It couldn't be saved in this browser. Use “Save project” so you don't lose it.",
       "older": "You have a project saved from another day.",
       "olderOpen": "Open the saved one",
-      "olderDrop": "Keep this one"
+      "olderDrop": "Keep this one",
+      "button": "Save"
     },
     "notice": {
       "close": "Close",
