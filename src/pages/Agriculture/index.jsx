@@ -6,17 +6,24 @@ import { buildPlan, histogram, normalize } from '../../lib/agriculture/model';
 import Calendar from './Calendar';
 import Compare from './Compare';
 import Forecast from './Forecast';
+import Place from './Place';
 import PlotForm from './PlotForm';
 import Process from './Process';
 import { Histogram, MonthBars, PathChart } from './Charts';
 import { makeFormat } from './format';
 import { readParams, writeParams } from './params';
+import { usePlace } from './usePlace';
+import { SERIES, fetchMarket } from '../../lib/agriculture/market';
 import './Agriculture.css';
 
 const SOURCES = [
   ['fao56', 'https://www.fao.org/4/X0490e/x0490e0b.htm'],
   ['faoFrost', 'https://www.fao.org/4/y7223e/y7223e00.htm'],
   ['aemet', 'https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos'],
+  ['openMeteo', 'https://open-meteo.com/en/docs/historical-weather-api'],
+  ['euPrices', 'https://agridata.ec.europa.eu/'],
+  ['aemetWarnings', 'https://www.aemet.es/es/eltiempo/prediccion/avisos'],
+  ['sigpac', 'https://sigpac.mapa.es/feg/visor/'],
   ['germination', 'https://ucanr.edu/program/uc-master-gardener-program/seed-germination-temperature-and-timing'],
   ['oilYield', 'https://cdn.juntadeandalucia.es/sites/default/files/inline-files/2025/10/Estimacion_ACEITE_MESA_2025_26.pdf'],
   ['esyrce', 'https://www.mapa.gob.es/va/estadistica/temas/estadisticas-agrarias/agricultura/esyrce/informes-sectoriales'],
@@ -40,7 +47,21 @@ const Agriculture = () => {
   const [input, setInput] = useState(() => readParams(params));
   useEffect(() => { setParams(writeParams(input), { replace: true, preventScrollReset: true }); }, [input]); // eslint-disable-line react-hooks/exhaustive-deps
   const change = useCallback((patch) => setInput((prev) => normalize({ ...prev, ...patch })), []);
-  const result = useMemo(() => buildPlan(input), [input]);
+  const site = usePlace();
+  const [areaKey, setAreaKey] = useState(0); // cambia al usar una parcela, para refrescar el campo del tamaño
+  const [market, setMarket] = useState(null);
+  useEffect(() => {
+    let alive = true;
+    fetchMarket().then((data) => { if (alive) setMarket(data); }, () => { /* sin precios de la UE: se usan las estimaciones */ });
+    return () => { alive = false; };
+  }, []);
+  const extra = useMemo(() => ({ local: site.zone, market }), [site.zone, market]);
+  const choosePlace = async (place) => {
+    const zone = await site.choose(place);
+    if (zone) change({ zone: zone.id }); // la zona tipo más parecida, para el enlace de la página
+  };
+  const changeForm = (patch) => { if (patch.zone) site.dropZone(); change(patch); };
+  const result = useMemo(() => buildPlan(input, 2000, extra), [input, extra]);
   const bins = useMemo(() => histogram(result.margin.sorted), [result]);
   const f = useMemo(() => makeFormat(i18n.language), [i18n.language]);
 
@@ -60,13 +81,14 @@ const Agriculture = () => {
 
       <section aria-labelledby="ag-plot">
         <h2 id="ag-plot">{a('plotTitle')}</h2>
-        <PlotForm input={input} result={result} onChange={change} f={f} />
+        <div id="ag-site"><Place site={site} onPlace={choosePlace} onArea={(area) => { change({ area }); setAreaKey((n) => n + 1); }} f={f} /></div>
+        <PlotForm input={input} result={result} areaKey={areaKey} onChange={changeForm} f={f} />
       </section>
 
       <section aria-labelledby="ag-summary">
         <h2 id="ag-summary"><span aria-hidden="true">{crop.icon}</span> {name}: {a(`crops.${crop.id}.types.${crop.typeId}`)}</h2>
         <p className={`ag-verdict ag-verdict-${fit.level}`}>
-          <strong>{a(`fit.${fit.level}`)}</strong> {a(`fitText.${fit.level}`, { zone: a(`zones.${result.zone.id}`) })} {fit.reasons.map((r) => a(`reasons.${r}`)).join(' ')}
+          <strong>{a(`fit.${fit.level}`)}</strong> {a(`fitText.${fit.level}`, { zone: result.zone.local ? result.zone.station : a(`zones.${result.zone.id}`) })} {fit.reasons.map((r) => a(`reasons.${r}`)).join(' ')}
         </p>
         <div className="ag-tiles ag-tiles-3">
           <Tile label={a('tiles.plants')} value={result.plants ? f.int(result.plants) : `${f.num(result.seedKg)} kg`} note={crop.spacing ? a('tiles.spacing', { row: f.num(crop.spacing[0]), plant: f.num(crop.spacing[1]) }) : a('tiles.seed')} />
@@ -174,6 +196,14 @@ const Agriculture = () => {
             <p className="ag-legend"><span><i className="ag-key-line" />{a('money.medianLine')}</span><span><i className="ag-key-band" />{a('money.band')}</span></p>
           </>
         )}
+        {result.quote && (
+          <p className="ag-note">
+            {result.quote.usable && !input.price
+              ? a(result.quote.stored ? 'market.usedYear' : 'market.used', { price: f.money2(result.quote.price) })
+              : a(SERIES[result.quote.id].price ? 'market.known' : 'market.packed')}
+            {' '}{a(`market.last${crop.id === 'olive' ? 'Oil' : ''}`, { price: f.money2(result.quote.last.price), date: f.date(result.quote.last.date) })}
+          </p>
+        )}
         <p className="ag-note">{a('money.note')}</p>
       </section>
 
@@ -187,7 +217,7 @@ const Agriculture = () => {
       <section aria-labelledby="ag-climate">
         <h2 id="ag-climate">{a('climate.title')}</h2>
         <p>{a('climate.text')}</p>
-        <Forecast result={result} f={f} />
+        <Forecast result={result} site={site} f={f} />
         <div className="ag-two">
           {[['frost', climate.frostMonths, climate.frostLoss], ['heat', climate.heatMonths, climate.heatLoss]].map(([id, list, loss]) => (
             <article key={id} className={`ag-hazard ag-hazard-${id}`}>
@@ -220,7 +250,7 @@ const Agriculture = () => {
       <section aria-labelledby="ag-compare">
         <h2 id="ag-compare">{a('compare.title')}</h2>
         <p>{a('compare.text')}</p>
-        <Compare input={input} onPick={change} f={f} />
+        <Compare input={input} extra={extra} onPick={change} f={f} />
       </section>
 
       <section aria-labelledby="ag-sources">

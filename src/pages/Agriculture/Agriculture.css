@@ -161,13 +161,24 @@
 .ag-forecast { margin-top: 1.25rem; padding: 1.25rem; border: 1px solid var(--border-color); border-radius: 16px; background: var(--card-bg); }
 .ag-forecast h3 { margin-top: 0; }
 .ag-forecast h4 small, .ag-places small { margin-left: 0.5rem; font-weight: 400; font-size: 0.88rem; color: var(--text-muted); }
-.ag-forecast form { max-width: 32rem; margin-top: 0.9rem; }
-.ag-forecast form label { font-weight: 600; font-size: 0.92rem; }
-.ag-forecast form div { display: flex; gap: 0.5rem; margin-top: 0.3rem; }
-.ag-forecast form button { min-height: 44px; padding: 0.4rem 1.1rem; border: 0; border-radius: 10px; background: #4f46e5; color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
-.ag-forecast form button:disabled { opacity: 0.6; }
+.ag-place form { max-width: 32rem; margin-top: 0.9rem; }
+.ag-place form label { font-weight: 600; font-size: 0.92rem; }
+.ag-place form div { display: flex; gap: 0.5rem; margin-top: 0.3rem; }
+.ag-place form button, .ag-parcel button { min-height: 44px; padding: 0.4rem 1.1rem; border: 0; border-radius: 10px; background: #4f46e5; color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+.ag-place form button:disabled { opacity: 0.6; }
 .ag-places { list-style: none; margin-top: 0.75rem; }
 .ag-places button { width: 100%; min-height: 44px; padding: 0.4rem 0; border: 0; border-bottom: 1px solid var(--border-color); background: none; color: var(--text-color); font: inherit; font-weight: 600; text-align: left; cursor: pointer; }
+.ag-place { margin: 1rem 0 1.5rem; }
+.ag-place > div > .ag-alert { margin-top: 0.75rem; max-width: 46rem; }
+.ag-place .ag-more > p, .ag-place .ag-alert { max-width: 46rem; }
+.ag-link { text-align: left; margin-top: 0.5rem; min-height: 44px; padding: 0.4rem 0; border: 0; background: none; color: var(--primary-color); font: inherit; font-weight: 600; cursor: pointer; }
+.ag-parcel { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; align-items: center; margin-top: 1rem; }
+.ag-parcel svg { width: 160px; height: 140px; flex: none; }
+.ag-parcel path { fill: var(--ag-green); fill-opacity: 0.2; stroke: var(--ag-green); stroke-width: 2; }
+.ag-parcel > div { flex: 1 1 15rem; }
+.ag-parcel h4 { margin: 0 0 0.25rem; overflow-wrap: anywhere; }
+.ag-parcel button { margin-top: 0.75rem; }
+.ag-official { margin-bottom: 1.25rem; }
 .ag-alerts { list-style: none; display: grid; gap: 0.5rem; }
 .ag-alert { padding: 0.6rem 0.85rem; border: 1px solid var(--border-color); border-radius: 10px; line-height: 1.45; }
 .ag-alert-bad { border-color: var(--ag-red); }

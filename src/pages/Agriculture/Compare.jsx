@@ -6,19 +6,20 @@ import { buildPlan, canRainfed } from '../../lib/agriculture/model';
 const ORDER = { good: 0, fair: 1, poor: 2 };
 
 /** Los veinte cultivos en la misma parcela, con el mejor tipo de planta de cada uno. */
-const Compare = ({ input, onPick, f }) => {
+const Compare = ({ input, extra, onPick, f }) => {
   const { t } = useTranslation();
   const a = (key) => t(`agriculture.compare.${key}`);
   const base = useDeferredValue(input);
+  const opts = useDeferredValue(extra);
   const rows = useMemo(() => CROPS.map((c) => {
     const water = base.water === 'rainfed' && canRainfed(c, base.zone) ? 'rainfed' : 'irrigated';
     const options = c.types.map((type) => {
-      const r = buildPlan({ ...base, crop: c.id, type: type.id, water, price: null, yield: null, channel: withType(c, type.id).direct ? base.channel : 'wholesale' }, 250);
+      const r = buildPlan({ ...base, crop: c.id, type: type.id, water, price: null, yield: null, channel: withType(c, type.id).direct ? base.channel : 'wholesale' }, 250, opts);
       // En leñosos, media por año de toda la vida de la plantación, con la inversión descontada.
       return { r, yearly: r.orchard ? r.orchard.total[1] / r.orchard.life : r.margin.p50, risk: r.orchard ? 1 - r.orchard.recovered : r.margin.lossProb };
     });
     return { crop: c, ...options.reduce((best, o) => (o.yearly > best.yearly ? o : best)) };
-  }).sort((x, y) => ORDER[x.r.fit.level] - ORDER[y.r.fit.level] || y.yearly - x.yearly), [base]);
+  }).sort((x, y) => ORDER[x.r.fit.level] - ORDER[y.r.fit.level] || y.yearly - x.yearly), [base, opts]);
 
   return (
     <div className="ag-scroll" tabIndex={0} role="region" aria-label={a('title')}>

@@ -43,7 +43,7 @@ const NumberField = ({ label, value, placeholder, unit, onChange, help }) => {
   );
 };
 
-const PlotForm = ({ input, result, onChange, f }) => {
+const PlotForm = ({ input, result, areaKey, onChange, f }) => {
   const { t } = useTranslation();
   const a = (key, o) => t(`agriculture.form.${key}`, o);
   const crop = cropById(input.crop);
@@ -76,7 +76,7 @@ const PlotForm = ({ input, result, onChange, f }) => {
         <div className="ag-field">
           <label htmlFor="ag-area">{a('area')}</label>
           <span className="ag-unit">
-            <AreaInput key={unit} id="ag-area" value={input.area / k} onChange={(v) => onChange({ area: Math.min(AREA.max, Math.max(AREA.min, v * k)) })} />
+            <AreaInput key={`${unit}-${areaKey}`} id="ag-area" value={input.area / k} onChange={(v) => onChange({ area: Math.min(AREA.max, Math.max(AREA.min, v * k)) })} />
             <select aria-label={a('areaUnit')} value={unit} onChange={(e) => setUnit(e.target.value)}>
               <option value="m2">m²</option>
               <option value="ha">ha</option>
@@ -84,7 +84,7 @@ const PlotForm = ({ input, result, onChange, f }) => {
           </span>
           <small>{a('areaHelp')}</small>
         </div>
-        <Choice label={a('zone')} value={input.zone} options={ZONES.map((z) => ({ id: z.id, label: t(`agriculture.zones.${z.id}`) }))} onChange={(zone) => onChange({ zone })} help={a('zoneHelp', { place: result.zone.station })} />
+        <Choice label={a('zone')} value={result.zone.local ? 'local' : input.zone} options={[...(result.zone.local ? [{ id: 'local', label: result.zone.station }] : []), ...ZONES.map((z) => ({ id: z.id, label: t(`agriculture.zones.${z.id}`) }))]} onChange={(zone) => zone !== 'local' && onChange({ zone })} help={result.zone.local ? a('zoneLocal', { zone: t(`agriculture.zones.${result.zone.id}`) }) : a('zoneHelp', { place: result.zone.station })} />
         <Choice
           label={a('water')} value={input.water}
           options={[{ id: 'irrigated', label: a('waters.irrigated') }, { id: 'rainfed', label: a('waters.rainfed'), disabled: !rain }]}
@@ -106,7 +106,7 @@ const PlotForm = ({ input, result, onChange, f }) => {
         <summary>{a('adjust')}</summary>
         <p className="ag-note">{a('adjustHelp')}</p>
         <div className="ag-fields">
-          <NumberField label={a('price')} unit="€/kg" value={input.price} placeholder={f.num(result.price)} onChange={(price) => onChange({ price })} />
+          <NumberField label={a('price')} unit="€/kg" value={input.price} placeholder={f.num(result.price)} onChange={(price) => onChange({ price })} help={result.quote?.usable && !input.price ? a('priceMarket') : null} />
           <NumberField label={a('yield')} unit="kg/ha" value={input.yield} placeholder={f.int(result.yieldHa)} onChange={(v) => onChange({ yield: v })} />
           <NumberField label={a('wage')} unit="€/h" value={input.wage} placeholder="12" onChange={(v) => onChange({ wage: v ?? 12 })} />
           <NumberField label={a('waterPrice')} unit="€/m³" value={input.waterPrice} placeholder={f.num(result.zone.waterPrice)} onChange={(v) => onChange({ waterPrice: v })} />
@@ -118,7 +118,8 @@ const PlotForm = ({ input, result, onChange, f }) => {
 };
 
 const AreaInput = ({ id, value, onChange }) => {
-  const [text, setText] = useState(String(Math.round(value * 10000) / 10000));
+  const show = (v) => String(Math.round(v * 10000) / 10000);
+  const [text, setText] = useState(show(value));
   const parse = (s) => Number(s.replace(',', '.'));
   return (
     <input
@@ -128,7 +129,7 @@ const AreaInput = ({ id, value, onChange }) => {
         const n = parse(e.target.value);
         if (n > 0 && Number.isFinite(n)) onChange(n);
       }}
-      onBlur={() => setText(String(Math.round(value * 10000) / 10000))}
+      onBlur={() => setText(show(value))}
     />
   );
 };
