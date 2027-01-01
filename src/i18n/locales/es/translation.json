@@ -460,7 +460,9 @@
       "pause": "Pausar",
       "stop": "Parar",
       "record": "Grabar",
-      "undo": "Deshacer"
+      "undo": "Deshacer",
+      "full": "Pantalla completa",
+      "exitFull": "Salir de pantalla completa"
     },
     "pads": {
       "title": "Tablero de sonidos",
@@ -470,7 +472,8 @@
       "sound": "Sonido del botón",
       "upload": "Subir sonidos",
       "add": "Añadir a la línea de tiempo",
-      "uploadHint": "MP3, WAV, OGG o M4A de hasta 20 MB (se usa el primer minuto). Si subes varios, ocupan este botón y los siguientes. También puedes soltarlos encima de un botón. No salen de tu dispositivo."
+      "uploadHint": "MP3, WAV, OGG o M4A de hasta 20 MB (se usa el primer minuto). Si subes varios, ocupan este botón y los siguientes. También puedes soltarlos encima de un botón. No salen de tu dispositivo.",
+      "settings": "Ajustes"
     },
     "groups": {
       "own": "Mis sonidos",
@@ -500,24 +503,25 @@
       "b0": "Libre"
     },
     "timeline": {
-      "title": "Línea de tiempo",
       "duration": "Duración",
       "tempo": "Tempo",
-      "zoom": "Zoom",
       "repeat": "Repetir la canción",
       "metronome": "Metrónomo",
-      "hint": "Toca una pista para poner «{{name}}». Arrastra un sonido para moverlo y estira su borde derecho para que se repita. Con «Grabar», lo que toques en el tablero se apunta aquí.",
+      "hint": "Toca una pista para poner el sonido elegido. Para mover un sonido, arrástralo; con el dedo, mantenlo pulsado primero. Estira su borde derecho para que se repita. Con «Grabar», lo que toques en el tablero se apunta en la línea.",
       "example": "Cargar un ritmo de ejemplo",
       "hidden_one": "Hay {{count}} sonido después del final. Alarga la duración para verlo.",
       "hidden_other": "Hay {{count}} sonidos después del final. Alarga la duración para verlos.",
       "position": "Posición en segundos",
       "track": "Pista {{n}}",
       "mute": "Silenciar pista",
-      "solo": "Escuchar solo esta pista"
+      "solo": "Escuchar solo esta pista",
+      "settings": "Canción",
+      "zoomIn": "Acercar",
+      "zoomOut": "Alejar",
+      "empty": "Toca un botón para elegir un sonido y después toca una pista para ponerlo."
     },
     "clip": {
       "label": "{{name}}, pista {{track}}, segundo {{time}}",
-      "none": "Elige un sonido de la línea de tiempo para cambiarlo.",
       "loop": "Repetir",
       "duplicate": "Duplicar",
       "delete": "Quitar"
@@ -535,7 +539,8 @@
       "failed": "No se ha podido guardar en este navegador. Usa «Guardar proyecto» para no perderlo.",
       "older": "Tienes un proyecto guardado de otro día.",
       "olderOpen": "Abrir el guardado",
-      "olderDrop": "Seguir con este"
+      "olderDrop": "Seguir con este",
+      "button": "Guardar"
     },
     "notice": {
       "close": "Cerrar",
