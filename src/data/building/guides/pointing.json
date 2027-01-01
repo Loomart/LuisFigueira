@@ -1,0 +1,198 @@
+{
+ "es": {
+  "tools": [
+   "Cortafríos estrecho y maceta",
+   "Cepillo de raíces y brocha",
+   "Paleta pequeña o paletín de juntas",
+   "Llaguero (o un trozo de tubo doblado)",
+   "Pulverizador de agua"
+  ],
+  "materials": [
+   "Mortero de cal o mortero bastardo para muros viejos",
+   "Mortero de cemento 1:4 solo si el muro es moderno",
+   "Agua limpia"
+  ],
+  "safety": [
+   "Gafas siempre al picar: saltan esquirlas",
+   "Mascarilla FFP2: el polvo de mortero viejo es muy fino",
+   "Guantes de goma con la cal y el cemento"
+  ],
+  "steps": [
+   {
+    "title": "Vacía las juntas viejas",
+    "text": "Pica el mortero suelto hasta unos 2 cm de fondo, primero las juntas horizontales y luego las verticales, sin dañar el canto de los ladrillos. Trabaja por paños de 1 m² más o menos.",
+    "tip": "Si usas radial, solo en las juntas horizontales y sin llegar al ladrillo: en las verticales se te irá el disco."
+   },
+   {
+    "title": "Cepilla y moja",
+    "text": "Cepilla el polvo de las juntas y mójalas con la brocha o el pulverizador. El muro tiene que estar húmedo pero sin gotear, para que no le robe el agua al mortero nuevo."
+   },
+   {
+    "title": "Rellena apretando",
+    "text": "Carga un poco de mortero en una tabla, acércala a la junta y empújalo dentro con el paletín, apretando bien. Primero las verticales (1) y después las horizontales (2), en dos pasadas si la junta es honda.",
+    "tip": "El mortero nuevo no debe ser más duro que el ladrillo: en muros viejos, cal."
+   },
+   {
+    "title": "Repasa con el llaguero",
+    "text": "Cuando el mortero aguante la marca del dedo sin pegarse, pasa el llaguero para compactarlo y dejarlo algo hundido. Después cepilla en seco las rebabas."
+   },
+   {
+    "title": "Cura despacio",
+    "text": "Mantén las juntas húmedas 3 días con el pulverizador y protégelas del sol, el viento y la lluvia fuerte con una lona. No trabajes por debajo de 5 °C."
+   }
+  ],
+  "mistakes": [
+   "Rejuntar por encima sin vaciar: se cae en dos inviernos",
+   "Usar cemento fuerte en un muro viejo: rompe los ladrillos",
+   "Manchar la cara del ladrillo y limpiarla cuando ya ha fraguado",
+   "Dejar la junta saliente: el agua se queda encima"
+  ]
+ },
+ "en": {
+  "tools": [
+   "Narrow plugging chisel and club hammer",
+   "Stiff brush and paint brush",
+   "Small pointing trowel",
+   "Jointing tool (or a bent piece of pipe)",
+   "Water sprayer"
+  ],
+  "materials": [
+   "Lime mortar or lime-cement mortar for old walls",
+   "1:4 cement mortar only if the wall is modern",
+   "Clean water"
+  ],
+  "safety": [
+   "Always wear goggles when chiselling: chips fly",
+   "FFP2 mask: old mortar dust is very fine",
+   "Rubber gloves with lime and cement"
+  ],
+  "steps": [
+   {
+    "title": "Rake out the old joints",
+    "text": "Chisel out the loose mortar to about 2 cm deep, horizontal joints first and then the vertical ones, without damaging the brick edges. Work in areas of roughly 1 m².",
+    "tip": "If you use an angle grinder, only on horizontal joints and without touching the brick: on vertical ones the disc will run off."
+   },
+   {
+    "title": "Brush and wet",
+    "text": "Brush the dust out of the joints and wet them with the brush or sprayer. The wall must be damp but not dripping, so it does not suck the water out of the new mortar."
+   },
+   {
+    "title": "Fill, pressing hard",
+    "text": "Load a little mortar on a board, hold it up to the joint and push it in with the pointing trowel, pressing firmly. Vertical joints first (1) and then horizontal ones (2), in two passes if the joint is deep.",
+    "tip": "New mortar must not be harder than the brick: on old walls, lime."
+   },
+   {
+    "title": "Tool the joints",
+    "text": "When the mortar takes a thumbprint without sticking, run the jointing tool to compact it and leave it slightly recessed. Then dry-brush the crumbs away."
+   },
+   {
+    "title": "Cure slowly",
+    "text": "Keep the joints damp for 3 days with the sprayer and shield them from sun, wind and heavy rain with a sheet. Do not work below 5 °C."
+   }
+  ],
+  "mistakes": [
+   "Pointing over the top without raking out: it falls off in two winters",
+   "Using strong cement on an old wall: it breaks the bricks",
+   "Smearing the brick face and cleaning it once it has set",
+   "Leaving the joint proud: water sits on it"
+  ]
+ },
+ "pt": {
+  "tools": [
+   "Escopro estreito e maceta",
+   "Escova de piaçaba e trincha",
+   "Colher pequena ou ferro de juntas",
+   "Ferro de juntas curvo (ou um pedaço de tubo dobrado)",
+   "Pulverizador de água"
+  ],
+  "materials": [
+   "Argamassa de cal ou argamassa bastarda para muros antigos",
+   "Argamassa de cimento 1:4 só se o muro for moderno",
+   "Água limpa"
+  ],
+  "safety": [
+   "Óculos sempre ao picar: saltam lascas",
+   "Máscara FFP2: o pó de argamassa velha é muito fino",
+   "Luvas de borracha com a cal e o cimento"
+  ],
+  "steps": [
+   {
+    "title": "Esvazia as juntas velhas",
+    "text": "Pica a argamassa solta até cerca de 2 cm de fundo, primeiro as juntas horizontais e depois as verticais, sem estragar a aresta dos tijolos. Trabalha por panos de 1 m² mais ou menos.",
+    "tip": "Se usares rebarbadora, só nas juntas horizontais e sem chegar ao tijolo: nas verticais o disco foge-te."
+   },
+   {
+    "title": "Escova e molha",
+    "text": "Escova o pó das juntas e molha-as com a trincha ou o pulverizador. O muro tem de estar húmido mas sem pingar, para não roubar a água à argamassa nova."
+   },
+   {
+    "title": "Enche apertando",
+    "text": "Põe um pouco de argamassa numa tábua, aproxima-a da junta e empurra-a para dentro com o ferro, apertando bem. Primeiro as verticais (1) e depois as horizontais (2), em duas passagens se a junta for funda.",
+    "tip": "A argamassa nova não deve ser mais dura do que o tijolo: em muros antigos, cal."
+   },
+   {
+    "title": "Passa o ferro de juntas",
+    "text": "Quando a argamassa aguentar a marca do dedo sem colar, passa o ferro para a compactar e deixá-la um pouco recolhida. Depois escova a seco as rebarbas."
+   },
+   {
+    "title": "Cura devagar",
+    "text": "Mantém as juntas húmidas 3 dias com o pulverizador e protege-as do sol, do vento e da chuva forte com uma lona. Não trabalhes abaixo de 5 °C."
+   }
+  ],
+  "mistakes": [
+   "Refechar por cima sem esvaziar: cai em dois invernos",
+   "Usar cimento forte num muro antigo: parte os tijolos",
+   "Sujar a face do tijolo e limpá-la quando já fez presa",
+   "Deixar a junta saliente: a água fica em cima"
+  ]
+ },
+ "fr": {
+  "tools": [
+   "Ciseau étroit et massette",
+   "Brosse dure et pinceau",
+   "Petite truelle ou fer à joint plat",
+   "Fer à joint (ou un bout de tube cintré)",
+   "Pulvérisateur d’eau"
+  ],
+  "materials": [
+   "Mortier de chaux ou mortier bâtard pour les vieux murs",
+   "Mortier de ciment 1:4 seulement si le mur est moderne",
+   "Eau propre"
+  ],
+  "safety": [
+   "Lunettes obligatoires pour piquer : des éclats sautent",
+   "Masque FFP2 : la poussière de vieux mortier est très fine",
+   "Gants en caoutchouc avec la chaux et le ciment"
+  ],
+  "steps": [
+   {
+    "title": "Dégarnis les vieux joints",
+    "text": "Pique le mortier friable sur environ 2 cm de profondeur, d’abord les joints horizontaux puis les verticaux, sans abîmer l’arête des briques. Travaille par zones d’à peu près 1 m².",
+    "tip": "Avec une meuleuse, seulement les joints horizontaux et sans toucher la brique : dans les verticaux, le disque dérape."
+   },
+   {
+    "title": "Brosse et mouille",
+    "text": "Brosse la poussière des joints et mouille-les au pinceau ou au pulvérisateur. Le mur doit être humide sans ruisseler, pour ne pas boire l’eau du mortier neuf."
+   },
+   {
+    "title": "Garnis en serrant",
+    "text": "Charge un peu de mortier sur une planche, approche-la du joint et pousse-le dedans avec le fer, en serrant bien. D’abord les verticaux (1) puis les horizontaux (2), en deux passes si le joint est profond.",
+    "tip": "Le mortier neuf ne doit pas être plus dur que la brique : sur les vieux murs, de la chaux."
+   },
+   {
+    "title": "Passe le fer à joint",
+    "text": "Quand le mortier garde l’empreinte du doigt sans coller, passe le fer pour le compacter et le laisser légèrement en retrait. Brosse ensuite à sec les bavures."
+   },
+   {
+    "title": "Laisse durcir lentement",
+    "text": "Garde les joints humides 3 jours au pulvérisateur et protège-les du soleil, du vent et des fortes pluies avec une bâche. Ne travaille pas en dessous de 5 °C."
+   }
+  ],
+  "mistakes": [
+   "Rejointoyer par-dessus sans dégarnir : ça tombe en deux hivers",
+   "Utiliser un ciment fort sur un vieux mur : il casse les briques",
+   "Salir la face de la brique et la nettoyer une fois le mortier pris",
+   "Laisser le joint en saillie : l’eau reste dessus"
+  ]
+ }
+}

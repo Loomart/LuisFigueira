@@ -1,0 +1,170 @@
+{
+ "es": {
+  "tools": [
+   "Sierra circular o ingletadora (cortes a 45°)",
+   "Taladro atornillador con broca de 4 mm",
+   "Lijadora",
+   "Grapadora",
+   "Nivel, escuadra y metro"
+  ],
+  "safety": [
+   "Lija y redondea todos los cantos: los niños se sentarán y apoyarán en ellos.",
+   "Usa arena lavada de juego, no arena de obra.",
+   "Tápalo siempre que no se use para que no entren gatos ni hojas."
+  ],
+  "steps": [
+   {
+    "title": "Corta las piezas",
+    "text": "Corta los tablones de los lados, los tacos de esquina y los cuatro asientos, con los dos extremos a 45° como indica el plano."
+   },
+   {
+    "title": "Monta la primera fila",
+    "text": "Sobre un suelo llano, forma el cuadrado con los cuatro tablones de abajo y atorníllalos a los tacos de esquina, que van por dentro. Comprueba que las dos diagonales miden lo mismo.",
+    "tip": "Si las diagonales no coinciden, empuja la esquina más larga hasta igualarlas."
+   },
+   {
+    "title": "Sube la segunda fila",
+    "text": "Coloca los tablones de arriba sobre los de abajo y atorníllalos a los mismos tacos, con dos tornillos por extremo."
+   },
+   {
+    "title": "Atornilla los asientos",
+    "text": "Apoya un asiento en cada esquina, enrasado con el canto exterior, y atorníllalo desde arriba a los dos tablones. Además de servir para sentarse, mantienen el cuadrado rígido."
+   },
+   {
+    "title": "Lija, protege y pon el geotextil",
+    "text": "Lija cantos y asientos hasta que no quede una astilla y da dos manos de lasur al agua. Cuando seque, extiende el geotextil en el fondo y grápalo a los tablones: deja salir el agua y frena las hierbas."
+   },
+   {
+    "title": "Llena de arena",
+    "text": "Vacía los sacos y extiende la arena hasta unos 18 cm de altura, dejando 10 cm libres hasta el borde para que no se salga al jugar. Tápalo con la lona al terminar.",
+    "tip": "Remueve la arena de vez en cuando y deja que le dé el sol: se mantiene más limpia."
+   }
+  ]
+ },
+ "en": {
+  "tools": [
+   "Circular or mitre saw (45° cuts)",
+   "Drill driver with a 4 mm bit",
+   "Sander",
+   "Staple gun",
+   "Level, square and tape measure"
+  ],
+  "safety": [
+   "Sand and round every edge: children will sit and lean on them.",
+   "Use washed play sand, not building sand.",
+   "Always cover it when not in use to keep cats and leaves out."
+  ],
+  "steps": [
+   {
+    "title": "Cut the pieces",
+    "text": "Cut the side planks, the corner blocks and the four seats, with both ends at 45° as shown on the plan."
+   },
+   {
+    "title": "Build the first row",
+    "text": "On level ground, form the square with the four lower planks and screw them to the corner blocks, which go inside. Check that both diagonals measure the same.",
+    "tip": "If the diagonals differ, push the longer corner until they match."
+   },
+   {
+    "title": "Add the second row",
+    "text": "Place the upper planks on the lower ones and screw them to the same blocks, with two screws per end."
+   },
+   {
+    "title": "Screw on the seats",
+    "text": "Rest a seat on each corner, flush with the outer edge, and screw it from above into both planks. Besides being seats, they keep the square rigid."
+   },
+   {
+    "title": "Sand, protect and lay the geotextile",
+    "text": "Sand edges and seats until no splinter is left and apply two coats of water-based stain. Once dry, spread the geotextile on the bottom and staple it to the planks: it lets water out and stops weeds."
+   },
+   {
+    "title": "Fill with sand",
+    "text": "Empty the bags and spread the sand to about 18 cm deep, leaving 10 cm free below the rim so it does not spill during play. Cover it with the tarp when you finish.",
+    "tip": "Rake the sand now and then and let the sun reach it: it stays cleaner."
+   }
+  ]
+ },
+ "pt": {
+  "tools": [
+   "Serra circular ou de esquadria (cortes a 45°)",
+   "Aparafusadora com broca de 4 mm",
+   "Lixadora",
+   "Agrafador",
+   "Nível, esquadro e fita métrica"
+  ],
+  "safety": [
+   "Lixa e arredonda todas as arestas: as crianças vão sentar-se e apoiar-se nelas.",
+   "Usa areia lavada para brincar, não areia de obra.",
+   "Tapa-a sempre que não estiver a ser usada para não entrarem gatos nem folhas."
+  ],
+  "steps": [
+   {
+    "title": "Corta as peças",
+    "text": "Corta as pranchas dos lados, os tacos de canto e os quatro assentos, com as duas pontas a 45° como indica o plano."
+   },
+   {
+    "title": "Monta a primeira fila",
+    "text": "Num chão plano, forma o quadrado com as quatro pranchas de baixo e aparafusa-as aos tacos de canto, que ficam por dentro. Confirma que as duas diagonais medem o mesmo.",
+    "tip": "Se as diagonais não coincidirem, empurra o canto mais comprido até igualarem."
+   },
+   {
+    "title": "Sobe a segunda fila",
+    "text": "Coloca as pranchas de cima sobre as de baixo e aparafusa-as aos mesmos tacos, com dois parafusos por ponta."
+   },
+   {
+    "title": "Aparafusa os assentos",
+    "text": "Apoia um assento em cada canto, à face da aresta exterior, e aparafusa-o por cima às duas pranchas. Além de servirem para sentar, mantêm o quadrado rígido."
+   },
+   {
+    "title": "Lixa, protege e põe o geotêxtil",
+    "text": "Lixa arestas e assentos até não ficar uma farpa e dá duas demãos de velatura aquosa. Quando secar, estende o geotêxtil no fundo e agrafa-o às pranchas: deixa sair a água e trava as ervas."
+   },
+   {
+    "title": "Enche de areia",
+    "text": "Despeja os sacos e espalha a areia até cerca de 18 cm de altura, deixando 10 cm livres até ao rebordo para não sair ao brincar. Tapa com a lona no fim.",
+    "tip": "Remexe a areia de vez em quando e deixa-a apanhar sol: mantém-se mais limpa."
+   }
+  ]
+ },
+ "fr": {
+  "tools": [
+   "Scie circulaire ou à onglet (coupes à 45°)",
+   "Visseuse avec mèche de 4 mm",
+   "Ponceuse",
+   "Agrafeuse",
+   "Niveau, équerre et mètre"
+  ],
+  "safety": [
+   "Ponce et arrondis toutes les arêtes : les enfants vont s’y asseoir et s’y appuyer.",
+   "Utilise du sable de jeu lavé, pas du sable de chantier.",
+   "Couvre-le dès qu’il ne sert pas pour éloigner chats et feuilles."
+  ],
+  "steps": [
+   {
+    "title": "Coupe les pièces",
+    "text": "Coupe les madriers des côtés, les tasseaux d’angle et les quatre assises, avec les deux bouts à 45° comme indiqué sur le plan."
+   },
+   {
+    "title": "Monte le premier rang",
+    "text": "Sur un sol plat, forme le carré avec les quatre madriers du bas et visse-les aux tasseaux d’angle, placés à l’intérieur. Vérifie que les deux diagonales mesurent la même chose.",
+    "tip": "Si les diagonales diffèrent, pousse l’angle le plus long jusqu’à les égaliser."
+   },
+   {
+    "title": "Monte le second rang",
+    "text": "Pose les madriers du haut sur ceux du bas et visse-les aux mêmes tasseaux, avec deux vis par bout."
+   },
+   {
+    "title": "Visse les assises",
+    "text": "Pose une assise sur chaque angle, à fleur du bord extérieur, et visse-la par le dessus dans les deux madriers. En plus de servir de siège, elles rigidifient le carré."
+   },
+   {
+    "title": "Ponce, protège et pose le géotextile",
+    "text": "Ponce arêtes et assises jusqu’à ne laisser aucune écharde et passe deux couches de lasure à l’eau. Une fois sec, étale le géotextile au fond et agrafe-le aux madriers : il laisse sortir l’eau et bloque les herbes."
+   },
+   {
+    "title": "Remplis de sable",
+    "text": "Vide les sacs et étale le sable sur environ 18 cm de haut, en laissant 10 cm libres sous le bord pour qu’il ne déborde pas pendant le jeu. Couvre avec la bâche à la fin.",
+    "tip": "Remue le sable de temps en temps et laisse-le au soleil : il reste plus propre."
+   }
+  ]
+ }
+}

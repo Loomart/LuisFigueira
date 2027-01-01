@@ -1,7 +1,7 @@
-import { useCallback, useMemo } from 'react';
+import { useCallback, useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { PROJECTS, defaults, plan, projectOf } from '../../../lib/building/diy/projects';
+import { KINDS, PROJECTS, defaults, plan, projectOf } from '../../../lib/building/diy/projects';
 import Project from './Project';
 import Scene from './Scene';
 import './Diy.css';
@@ -20,7 +20,7 @@ const Card = ({ project, d, onOpen }) => {
   );
 };
 
-/** Los 10 proyectos de la sección de construcción. El abierto va en la dirección: ?diy=<id>. */
+/** Los proyectos de la sección de construcción, con filtro por tipo. El abierto va en la dirección: ?diy=<id>. */
 const DiyProjects = () => {
   const { t, i18n } = useTranslation();
   const d = useCallback((key, o) => t(`building.diy.${key}`, o), [t]);
@@ -30,15 +30,28 @@ const DiyProjects = () => {
     return { int: (v) => int.format(v), num: (v) => num.format(v) };
   }, [i18n.language]);
   const [params, setParams] = useSearchParams();
+  const [kind, setKind] = useState('all');
   const open = projectOf(params.get('diy'));
   const go = (id) => setParams((prev) => { const next = new URLSearchParams(prev); if (id) next.set('diy', id); else next.delete('diy'); return next; }, { preventScrollReset: true });
 
+  // Un tutorial de la página: se abre en su sección, más arriba, y el proyecto sigue abierto al volver.
+  const openGuide = (id) => setParams((prev) => { const next = new URLSearchParams(prev); next.set('guia', id); return next; }, { preventScrollReset: true });
+  const guides = (open?.guides || []).map((id) => [id, t(`building.guides.${id}.title`)]);
+  const list = PROJECTS.filter((p) => kind === 'all' || p.kind === kind);
+
   return (
     <div className="dy">
-      {open ? <Project key={open.id} project={open} lang={lang} d={d} f={f} onBack={() => go(null)} /> : (
+      {open ? <Project key={open.id} project={open} lang={lang} d={d} f={f} guides={guides} onGuide={openGuide} onBack={() => go(null)} /> : (
         <>
           <p className="dy-lead">{d('intro')}</p>
-          <ul className="dy-grid">{PROJECTS.map((p) => <Card key={p.id} project={p} d={d} onOpen={() => go(p.id)} />)}</ul>
+          <div className="dy-kinds" role="group" aria-label={d('filter')}>
+            {['all', ...KINDS].map((k) => (
+              <button key={k} type="button" aria-pressed={kind === k} onClick={() => setKind(k)}>
+                {d(`kinds.${k}`)} <small>{k === 'all' ? PROJECTS.length : PROJECTS.filter((p) => p.kind === k).length}</small>
+              </button>
+            ))}
+          </div>
+          <ul className="dy-grid">{list.map((p) => <Card key={p.id} project={p} d={d} onOpen={() => go(p.id)} />)}</ul>
         </>
       )}
     </div>

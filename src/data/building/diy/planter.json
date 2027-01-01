@@ -1,0 +1,170 @@
+{
+ "es": {
+  "tools": [
+   "Sierra de mano o circular",
+   "Taladro atornillador con broca de 4 mm",
+   "Grapadora",
+   "Escuadra, metro y lápiz",
+   "Brocha"
+  ],
+  "safety": [
+   "Usa gafas y guantes al cortar y atornillar.",
+   "Llena de tierra pesa mucho: colócala en su sitio antes de llenarla."
+  ],
+  "steps": [
+   {
+    "title": "Corta las piezas",
+    "text": "Corta las patas, los lados, los listones de apoyo y las tablas del fondo según el plano. Marca cada pieza con su letra a lápiz.",
+    "tip": "Lija los cantos recién cortados antes de montar: luego no llegas."
+   },
+   {
+    "title": "Une los lados largos a las patas",
+    "text": "Tumba dos patas en el suelo y atornilla encima los tablones de un lado largo, enrasados por arriba y sobresaliendo el grueso de un tablón por cada extremo. Las patas asoman 10 cm por abajo. Repite con el otro lado.",
+    "tip": "Haz antes un agujero guía de 4 mm para que el tablón no se raje."
+   },
+   {
+    "title": "Cierra con los lados cortos",
+    "text": "Pon de pie los dos lados largos y atornilla entre ellos los tablones cortos, contra las patas. Comprueba con la escuadra que las esquinas quedan a 90°."
+   },
+   {
+    "title": "Pon el fondo",
+    "text": "Atornilla por dentro los dos listones de apoyo, a ras del canto inferior de los tablones, y reparte encima las tablas del fondo dejando ranuras entre ellas para que salga el agua."
+   },
+   {
+    "title": "Protege y forra",
+    "text": "Da dos manos de lasur por fuera y en las patas. Cuando seque, grapa el geotextil por dentro, cubriendo el fondo y las paredes: deja pasar el agua y retiene la tierra.",
+    "tip": "No uses plástico sin agujeros: el agua se queda dentro y pudre raíces y madera."
+   },
+   {
+    "title": "Llena y planta",
+    "text": "Llévala a su sitio, clava los tacos de goma en las patas y llénala con la mezcla de tierra y compost hasta 3 cm del borde. Planta y riega hasta que gotee por abajo."
+   }
+  ]
+ },
+ "en": {
+  "tools": [
+   "Hand saw or circular saw",
+   "Drill driver with a 4 mm bit",
+   "Staple gun",
+   "Square, tape measure and pencil",
+   "Brush"
+  ],
+  "safety": [
+   "Wear goggles and gloves when cutting and screwing.",
+   "Full of soil it is very heavy: put it in place before filling it."
+  ],
+  "steps": [
+   {
+    "title": "Cut the pieces",
+    "text": "Cut the legs, sides, support battens and bottom boards following the plan. Pencil its letter on each piece.",
+    "tip": "Sand the freshly cut edges before assembly: you cannot reach them later."
+   },
+   {
+    "title": "Fix the long sides to the legs",
+    "text": "Lay two legs on the floor and screw the planks of one long side on top, flush at the top and overhanging by one plank thickness at each end. The legs stick out 10 cm at the bottom. Repeat with the other side.",
+    "tip": "Drill a 4 mm pilot hole first so the plank does not split."
+   },
+   {
+    "title": "Close it with the short sides",
+    "text": "Stand the two long sides up and screw the short planks between them, against the legs. Check with the square that the corners are at 90°."
+   },
+   {
+    "title": "Fit the bottom",
+    "text": "Screw the two support battens inside, flush with the lower edge of the planks, and spread the bottom boards on top leaving gaps between them so water can drain."
+   },
+   {
+    "title": "Protect and line",
+    "text": "Apply two coats of wood stain outside and on the legs. Once dry, staple the geotextile inside, covering the bottom and the walls: it lets water through and holds the soil.",
+    "tip": "Do not use plastic without holes: water stays inside and rots roots and wood."
+   },
+   {
+    "title": "Fill and plant",
+    "text": "Carry it to its place, nail the rubber feet to the legs and fill it with the soil and compost mix up to 3 cm from the rim. Plant and water until it drips underneath."
+   }
+  ]
+ },
+ "pt": {
+  "tools": [
+   "Serrote ou serra circular",
+   "Aparafusadora com broca de 4 mm",
+   "Agrafador",
+   "Esquadro, fita métrica e lápis",
+   "Trincha"
+  ],
+  "safety": [
+   "Usa óculos e luvas ao cortar e aparafusar.",
+   "Cheia de terra pesa muito: coloca-a no sítio antes de a encher."
+  ],
+  "steps": [
+   {
+    "title": "Corta as peças",
+    "text": "Corta as pernas, os lados, as ripas de apoio e as tábuas do fundo segundo o plano. Marca cada peça com a sua letra a lápis.",
+    "tip": "Lixa as arestas acabadas de cortar antes de montar: depois não chegas lá."
+   },
+   {
+    "title": "Une os lados compridos às pernas",
+    "text": "Deita duas pernas no chão e aparafusa por cima as pranchas de um lado comprido, à face por cima e a sobressair a espessura de uma prancha em cada ponta. As pernas ficam 10 cm de fora por baixo. Repete com o outro lado.",
+    "tip": "Faz antes um furo-guia de 4 mm para a prancha não rachar."
+   },
+   {
+    "title": "Fecha com os lados curtos",
+    "text": "Põe de pé os dois lados compridos e aparafusa entre eles as pranchas curtas, contra as pernas. Confirma com o esquadro que os cantos ficam a 90°."
+   },
+   {
+    "title": "Põe o fundo",
+    "text": "Aparafusa por dentro as duas ripas de apoio, à face da aresta inferior das pranchas, e distribui por cima as tábuas do fundo deixando folgas entre elas para a água sair."
+   },
+   {
+    "title": "Protege e forra",
+    "text": "Dá duas demãos de velatura por fora e nas pernas. Quando secar, agrafa o geotêxtil por dentro, a cobrir o fundo e as paredes: deixa passar a água e segura a terra.",
+    "tip": "Não uses plástico sem furos: a água fica lá dentro e apodrece raízes e madeira."
+   },
+   {
+    "title": "Enche e planta",
+    "text": "Leva-a para o sítio, prega os pés de borracha nas pernas e enche-a com a mistura de terra e composto até 3 cm do rebordo. Planta e rega até pingar por baixo."
+   }
+  ]
+ },
+ "fr": {
+  "tools": [
+   "Scie égoïne ou scie circulaire",
+   "Visseuse avec mèche de 4 mm",
+   "Agrafeuse",
+   "Équerre, mètre et crayon",
+   "Pinceau"
+  ],
+  "safety": [
+   "Porte des lunettes et des gants pour couper et visser.",
+   "Pleine de terre, elle est très lourde : mets-la en place avant de la remplir."
+  ],
+  "steps": [
+   {
+    "title": "Coupe les pièces",
+    "text": "Coupe les pieds, les côtés, les tasseaux d’appui et les planches du fond selon le plan. Note au crayon la lettre de chaque pièce.",
+    "tip": "Ponce les chants fraîchement coupés avant le montage : après, tu n’y accèdes plus."
+   },
+   {
+    "title": "Fixe les grands côtés aux pieds",
+    "text": "Couche deux pieds au sol et visse dessus les madriers d’un grand côté, à fleur en haut et dépassant d’une épaisseur de madrier à chaque bout. Les pieds dépassent de 10 cm en bas. Recommence avec l’autre côté.",
+    "tip": "Perce d’abord un avant-trou de 4 mm pour que le madrier ne fende pas."
+   },
+   {
+    "title": "Ferme avec les petits côtés",
+    "text": "Mets debout les deux grands côtés et visse entre eux les madriers courts, contre les pieds. Vérifie à l’équerre que les angles sont à 90°."
+   },
+   {
+    "title": "Pose le fond",
+    "text": "Visse à l’intérieur les deux tasseaux d’appui, à fleur du chant inférieur des madriers, et répartis dessus les planches du fond en laissant des jours entre elles pour que l’eau s’écoule."
+   },
+   {
+    "title": "Protège et tapisse",
+    "text": "Passe deux couches de lasure à l’extérieur et sur les pieds. Une fois sec, agrafe le géotextile à l’intérieur, sur le fond et les parois : il laisse passer l’eau et retient la terre.",
+    "tip": "N’utilise pas de plastique sans trous : l’eau reste dedans et pourrit racines et bois."
+   },
+   {
+    "title": "Remplis et plante",
+    "text": "Porte-la à sa place, cloue les patins en caoutchouc sous les pieds et remplis-la du mélange de terre et de compost jusqu’à 3 cm du bord. Plante et arrose jusqu’à ce que l’eau goutte en dessous."
+   }
+  ]
+ }
+}

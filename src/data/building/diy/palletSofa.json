@@ -1,0 +1,170 @@
+{
+ "es": {
+  "tools": [
+   "Lijadora con granos 80 y 120",
+   "Taladro atornillador",
+   "Cepillo de alambre",
+   "Brocha o rodillo",
+   "Guantes, gafas y mascarilla"
+  ],
+  "safety": [
+   "Usa solo palets con la marca HT (tratados con calor). Descarta los marcados MB y los que huelan a químico o tengan manchas.",
+   "Un palet pesa unos 25 kg: levántalo entre dos personas.",
+   "Arranca o remacha todos los clavos que asomen antes de lijar."
+  ],
+  "steps": [
+   {
+    "title": "Elige los palets",
+    "text": "Busca europalets iguales, de 120 × 80 cm, secos y sin tablas rotas. Mira la marca grabada en los tacos: tiene que poner HT.",
+    "tip": "Apila uno sobre otro en la tienda: si cojean, busca otros."
+   },
+   {
+    "title": "Limpia y lija",
+    "text": "Cepilla la suciedad y lija primero con grano 80 y luego con 120, sobre todo las tablas de arriba y los cantos, hasta que la mano no se enganche en ninguna astilla."
+   },
+   {
+    "title": "Apila la base",
+    "text": "Coloca la segunda capa de palets encima de la primera, bien alineada, y únelas con pletinas atornilladas en los tacos: dos por delante y dos por detrás en cada palet.",
+    "tip": "Pon tacos de goma debajo para no rayar el suelo y que la madera no toque el agua."
+   },
+   {
+    "title": "Monta el respaldo",
+    "text": "Pon de pie un palet por detrás de la base, con las tablas mirando al frente, y atorníllalo a la base con pletinas por la parte de atrás. No debe moverse al empujarlo."
+   },
+   {
+    "title": "Barniza",
+    "text": "Quita el polvo y da dos o tres manos finas de barniz al agua o lasur, lijando suave entre manos. Deja secar el tiempo que diga el bote antes de usarlo."
+   },
+   {
+    "title": "Pon los cojines",
+    "text": "Coloca los cojines de asiento y apoya los de respaldo contra el palet vertical. Si va a estar fuera, elige fundas de exterior y guarda los cojines cuando llueva."
+   }
+  ]
+ },
+ "en": {
+  "tools": [
+   "Sander with 80 and 120 grit",
+   "Drill driver",
+   "Wire brush",
+   "Brush or roller",
+   "Gloves, goggles and mask"
+  ],
+  "safety": [
+   "Only use pallets stamped HT (heat treated). Reject any marked MB and any that smell of chemicals or are stained.",
+   "A pallet weighs about 25 kg: lift it with another person.",
+   "Pull out or hammer in every nail that sticks out before sanding."
+  ],
+  "steps": [
+   {
+    "title": "Choose the pallets",
+    "text": "Look for matching Euro pallets, 120 × 80 cm, dry and with no broken boards. Check the stamp on the blocks: it must say HT.",
+    "tip": "Stack one on another at the shop: if they wobble, pick others."
+   },
+   {
+    "title": "Clean and sand",
+    "text": "Brush off the dirt and sand first with 80 grit and then 120, especially the top boards and the edges, until your hand does not catch on any splinter."
+   },
+   {
+    "title": "Stack the base",
+    "text": "Place the second layer of pallets on the first, well aligned, and join them with plates screwed to the blocks: two at the front and two at the back of each pallet.",
+    "tip": "Fit rubber feet underneath so the floor is not scratched and the wood stays out of water."
+   },
+   {
+    "title": "Fit the backrest",
+    "text": "Stand a pallet up behind the base, with its boards facing the front, and screw it to the base with plates from behind. It should not move when pushed."
+   },
+   {
+    "title": "Varnish",
+    "text": "Remove the dust and apply two or three thin coats of water-based varnish or stain, sanding lightly between coats. Let it dry for the time stated on the tin before use."
+   },
+   {
+    "title": "Add the cushions",
+    "text": "Lay the seat cushions and rest the back cushions against the upright pallet. If it will live outside, choose outdoor covers and store the cushions when it rains."
+   }
+  ]
+ },
+ "pt": {
+  "tools": [
+   "Lixadora com grãos 80 e 120",
+   "Aparafusadora",
+   "Escova de arame",
+   "Trincha ou rolo",
+   "Luvas, óculos e máscara"
+  ],
+  "safety": [
+   "Usa só paletes com a marca HT (tratadas pelo calor). Rejeita as marcadas MB e as que cheirem a químico ou tenham manchas.",
+   "Uma palete pesa cerca de 25 kg: levanta-a com outra pessoa.",
+   "Arranca ou rebate todos os pregos salientes antes de lixar."
+  ],
+  "steps": [
+   {
+    "title": "Escolhe as paletes",
+    "text": "Procura europaletes iguais, de 120 × 80 cm, secas e sem tábuas partidas. Vê a marca gravada nos tacos: tem de dizer HT.",
+    "tip": "Empilha uma sobre a outra na loja: se abanarem, procura outras."
+   },
+   {
+    "title": "Limpa e lixa",
+    "text": "Escova a sujidade e lixa primeiro com grão 80 e depois com 120, sobretudo as tábuas de cima e as arestas, até a mão não prender em nenhuma farpa."
+   },
+   {
+    "title": "Empilha a base",
+    "text": "Coloca a segunda camada de paletes sobre a primeira, bem alinhada, e une-as com chapas aparafusadas nos tacos: duas à frente e duas atrás em cada palete.",
+    "tip": "Põe pés de borracha por baixo para não riscar o chão e a madeira não tocar na água."
+   },
+   {
+    "title": "Monta o encosto",
+    "text": "Põe de pé uma palete por trás da base, com as tábuas viradas para a frente, e aparafusa-a à base com chapas pela parte de trás. Não deve mexer quando a empurras."
+   },
+   {
+    "title": "Enverniza",
+    "text": "Tira o pó e dá duas ou três demãos finas de verniz aquoso ou velatura, lixando de leve entre demãos. Deixa secar o tempo indicado na lata antes de usar."
+   },
+   {
+    "title": "Põe as almofadas",
+    "text": "Coloca as almofadas de assento e encosta as de costas à palete vertical. Se ficar na rua, escolhe capas de exterior e guarda as almofadas quando chover."
+   }
+  ]
+ },
+ "fr": {
+  "tools": [
+   "Ponceuse avec grains 80 et 120",
+   "Visseuse",
+   "Brosse métallique",
+   "Pinceau ou rouleau",
+   "Gants, lunettes et masque"
+  ],
+  "safety": [
+   "N’utilise que des palettes marquées HT (traitées à la chaleur). Écarte celles marquées MB et celles qui sentent le produit chimique ou sont tachées.",
+   "Une palette pèse environ 25 kg : soulève-la à deux.",
+   "Arrache ou renfonce tous les clous qui dépassent avant de poncer."
+  ],
+  "steps": [
+   {
+    "title": "Choisis les palettes",
+    "text": "Cherche des palettes Europe identiques, de 120 × 80 cm, sèches et sans planche cassée. Regarde le marquage sur les dés : il doit indiquer HT.",
+    "tip": "Empile-les au magasin : si elles boitent, prends-en d’autres."
+   },
+   {
+    "title": "Nettoie et ponce",
+    "text": "Brosse la saleté et ponce d’abord au grain 80 puis au 120, surtout les planches du dessus et les arêtes, jusqu’à ce que la main n’accroche plus aucune écharde."
+   },
+   {
+    "title": "Empile la base",
+    "text": "Pose la deuxième couche de palettes sur la première, bien alignée, et relie-les par des platines vissées dans les dés : deux devant et deux derrière pour chaque palette.",
+    "tip": "Mets des patins en caoutchouc dessous pour ne pas rayer le sol et garder le bois hors de l’eau."
+   },
+   {
+    "title": "Monte le dossier",
+    "text": "Dresse une palette derrière la base, planches tournées vers l’avant, et visse-la à la base avec des platines par l’arrière. Elle ne doit pas bouger quand on la pousse."
+   },
+   {
+    "title": "Vernis",
+    "text": "Dépoussière et passe deux ou trois couches fines de vernis à l’eau ou de lasure, en ponçant légèrement entre les couches. Laisse sécher le temps indiqué sur le pot avant usage."
+   },
+   {
+    "title": "Pose les coussins",
+    "text": "Installe les coussins d’assise et appuie ceux du dossier contre la palette verticale. S’il reste dehors, choisis des housses d’extérieur et rentre les coussins quand il pleut."
+   }
+  ]
+ }
+}

@@ -8,6 +8,8 @@ export const TIMBER = {
   plank: { w: 14, t: 4.5, lengths: [240, 300] },
   batten: { w: 7, t: 4.5, lengths: [240, 300] },
   board: { w: 15, t: 2, lengths: [200] },
+  picket: { w: 9.5, t: 2, lengths: [240] },
+  beam: { w: 16, t: 6, lengths: [300, 400] },
 };
 export const SHEET = { w: 250, h: 125, t: 1.8 };
 

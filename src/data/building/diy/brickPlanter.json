@@ -1,0 +1,210 @@
+{
+ "es": {
+  "tools": [
+   "Paleta, llana y maceta de goma",
+   "Nivel, cuerda, escuadra y metro",
+   "Cubo, pastera o carretilla y pala",
+   "Cortafríos y maza (o radial con disco de piedra)",
+   "Llaguero para las juntas",
+   "Brocha para la pintura asfáltica"
+  ],
+  "safety": [
+   "El cemento quema la piel: guantes de goma, gafas y manga larga.",
+   "Usa gafas y mascarilla al cortar ladrillos.",
+   "No la adoses a la fachada de la casa sin impermeabilizar: la humedad pasaría a la pared."
+  ],
+  "steps": [
+   {
+    "title": "Replantea y encofra el cimiento",
+    "text": "Limpia y nivela el terreno. Monta con tablas un encofrado con forma de anillo: un marco por fuera y otro por dentro, separados 25 cm, a nivel y a escuadra. El centro queda abierto a la tierra para que drene.",
+    "tip": "Las dos diagonales del marco de fuera tienen que medir lo mismo."
+   },
+   {
+    "title": "Prepara el hormigón",
+    "text": "Mide con el mismo cubo las partes del dibujo y mézclalas en seco antes de añadir el agua poco a poco, hasta que la masa se sostenga en la pala."
+   },
+   {
+    "title": "Hormigona el cimiento",
+    "text": "Llena el anillo hasta arriba, pica con un palo para sacar el aire y enrasa con un listón apoyado en las tablas. Tápalo con un plástico y mójalo los primeros días. Desencofra a las 48 horas."
+   },
+   {
+    "title": "Prepara el mortero",
+    "text": "Mezcla el mortero en las proporciones del dibujo. Haz poca cantidad cada vez: solo la que vayas a gastar en una hora."
+   },
+   {
+    "title": "Coloca la primera hilada",
+    "text": "Moja los ladrillos. Extiende una cama de mortero sobre el cimiento y coloca la primera hilada empezando por las esquinas, con juntas de 1 cm, a nivel y a cuerda.",
+    "tip": "Deja sin mortero dos juntas verticales de cada lado largo: por ahí saldrá el agua que sobre."
+   },
+   {
+    "title": "Levanta las paredes",
+    "text": "Sube hilada a hilada, siempre a matajunta: cada ladrillo monta medio sobre los de abajo. Comprueba nivel y plomo en cada hilada y repasa las juntas con el llaguero antes de que endurezcan."
+   },
+   {
+    "title": "Impermeabiliza y pon el drenaje",
+    "text": "Espera una semana. Pinta el interior con dos manos de pintura asfáltica, sin tapar las juntas de desagüe. Echa grava en el fondo hasta 8 cm por encima del cimiento y cúbrela con geotextil.",
+    "tip": "El geotextil evita que la tierra se cuele en la grava y atasque el drenaje."
+   },
+   {
+    "title": "Llena y planta",
+    "text": "Llena con la mezcla de tierra y compost hasta 3 cm del borde, planta y riega. La tierra bajará unos centímetros las primeras semanas: rellena entonces."
+   }
+  ]
+ },
+ "en": {
+  "tools": [
+   "Brick trowel, float and rubber mallet",
+   "Level, string, square and tape measure",
+   "Bucket, mixing tray or wheelbarrow and shovel",
+   "Bolster chisel and club hammer (or angle grinder with stone disc)",
+   "Jointing tool",
+   "Brush for the bitumen paint"
+  ],
+  "safety": [
+   "Cement burns skin: rubber gloves, goggles and long sleeves.",
+   "Wear goggles and a mask when cutting bricks.",
+   "Do not build it against the house wall without waterproofing: damp would pass into the wall."
+  ],
+  "steps": [
+   {
+    "title": "Set out and form the footing",
+    "text": "Clear and level the ground. Use boards to build ring-shaped formwork: one frame outside and one inside, 25 cm apart, level and square. The centre stays open to the soil so it drains.",
+    "tip": "Both diagonals of the outer frame must measure the same."
+   },
+   {
+    "title": "Prepare the concrete",
+    "text": "Measure the parts shown in the drawing with the same bucket and mix them dry before adding water little by little, until the mix holds its shape on the shovel."
+   },
+   {
+    "title": "Pour the footing",
+    "text": "Fill the ring to the top, poke with a stick to let the air out and level it with a batten resting on the boards. Cover it with plastic and wet it for the first few days. Strip the formwork after 48 hours."
+   },
+   {
+    "title": "Prepare the mortar",
+    "text": "Mix the mortar in the proportions shown in the drawing. Make small batches: only what you will use in one hour."
+   },
+   {
+    "title": "Lay the first course",
+    "text": "Wet the bricks. Spread a bed of mortar on the footing and lay the first course starting at the corners, with 1 cm joints, level and to the line.",
+    "tip": "Leave two vertical joints on each long side without mortar: surplus water will drain through them."
+   },
+   {
+    "title": "Build the walls",
+    "text": "Go up course by course, always staggered: each brick sits half over the ones below. Check level and plumb on every course and tool the joints before they harden."
+   },
+   {
+    "title": "Waterproof and add drainage",
+    "text": "Wait one week. Paint the inside with two coats of bitumen paint, without blocking the drain joints. Add gravel to the bottom up to 8 cm above the footing and cover it with geotextile.",
+    "tip": "The geotextile stops soil washing into the gravel and clogging the drainage."
+   },
+   {
+    "title": "Fill and plant",
+    "text": "Fill with the soil and compost mix up to 3 cm from the rim, plant and water. The soil will settle a few centimetres in the first weeks: top it up then."
+   }
+  ]
+ },
+ "pt": {
+  "tools": [
+   "Colher de pedreiro, talocha e maço de borracha",
+   "Nível, fio, esquadro e fita métrica",
+   "Balde, masseira ou carrinho de mão e pá",
+   "Escopro e maceta (ou rebarbadora com disco de pedra)",
+   "Ferro de juntas",
+   "Trincha para a tinta asfáltica"
+  ],
+  "safety": [
+   "O cimento queima a pele: luvas de borracha, óculos e manga comprida.",
+   "Usa óculos e máscara ao cortar tijolos.",
+   "Não a encostes à fachada da casa sem impermeabilizar: a humidade passaria para a parede."
+  ],
+  "steps": [
+   {
+    "title": "Marca e faz a cofragem da fundação",
+    "text": "Limpa e nivela o terreno. Monta com tábuas uma cofragem em forma de anel: um aro por fora e outro por dentro, afastados 25 cm, nivelados e em esquadria. O centro fica aberto à terra para drenar.",
+    "tip": "As duas diagonais do aro de fora têm de medir o mesmo."
+   },
+   {
+    "title": "Prepara o betão",
+    "text": "Mede com o mesmo balde as partes do desenho e mistura-as a seco antes de juntar a água aos poucos, até a massa se aguentar na pá."
+   },
+   {
+    "title": "Betona a fundação",
+    "text": "Enche o anel até cima, pica com um pau para tirar o ar e rasa com uma ripa apoiada nas tábuas. Tapa com um plástico e molha nos primeiros dias. Descofra às 48 horas."
+   },
+   {
+    "title": "Prepara a argamassa",
+    "text": "Mistura a argamassa nas proporções do desenho. Faz pouca de cada vez: só a que fores gastar numa hora."
+   },
+   {
+    "title": "Assenta a primeira fiada",
+    "text": "Molha os tijolos. Estende uma cama de argamassa sobre a fundação e assenta a primeira fiada começando pelos cantos, com juntas de 1 cm, nivelada e pelo fio.",
+    "tip": "Deixa sem argamassa duas juntas verticais de cada lado comprido: é por aí que sai a água a mais."
+   },
+   {
+    "title": "Levanta as paredes",
+    "text": "Sobe fiada a fiada, sempre em junta desencontrada: cada tijolo apoia metade sobre os de baixo. Confirma nível e prumo em cada fiada e passa o ferro nas juntas antes de endurecerem."
+   },
+   {
+    "title": "Impermeabiliza e põe a drenagem",
+    "text": "Espera uma semana. Pinta o interior com duas demãos de tinta asfáltica, sem tapar as juntas de escoamento. Deita brita no fundo até 8 cm acima da fundação e cobre-a com geotêxtil.",
+    "tip": "O geotêxtil impede a terra de entrar na brita e entupir a drenagem."
+   },
+   {
+    "title": "Enche e planta",
+    "text": "Enche com a mistura de terra e composto até 3 cm do rebordo, planta e rega. A terra baixa alguns centímetros nas primeiras semanas: completa nessa altura."
+   }
+  ]
+ },
+ "fr": {
+  "tools": [
+   "Truelle, taloche et maillet en caoutchouc",
+   "Niveau, cordeau, équerre et mètre",
+   "Seau, auge ou brouette et pelle",
+   "Ciseau de maçon et massette (ou meuleuse avec disque pierre)",
+   "Fer à joint",
+   "Pinceau pour la peinture bitumineuse"
+  ],
+  "safety": [
+   "Le ciment brûle la peau : gants en caoutchouc, lunettes et manches longues.",
+   "Porte des lunettes et un masque pour couper les briques.",
+   "Ne l’adosse pas à la façade de la maison sans étanchéité : l’humidité passerait dans le mur."
+  ],
+  "steps": [
+   {
+    "title": "Implante et coffre la fondation",
+    "text": "Nettoie et nivelle le terrain. Monte avec des planches un coffrage en anneau : un cadre dehors et un autre dedans, espacés de 25 cm, de niveau et d’équerre. Le centre reste ouvert sur la terre pour drainer.",
+    "tip": "Les deux diagonales du cadre extérieur doivent mesurer la même chose."
+   },
+   {
+    "title": "Prépare le béton",
+    "text": "Mesure avec le même seau les parts du dessin et mélange-les à sec avant d’ajouter l’eau peu à peu, jusqu’à ce que le béton tienne sur la pelle."
+   },
+   {
+    "title": "Coule la fondation",
+    "text": "Remplis l’anneau jusqu’en haut, pique avec un bâton pour chasser l’air et arase avec un tasseau posé sur les planches. Couvre d’un plastique et mouille les premiers jours. Décoffre après 48 heures."
+   },
+   {
+    "title": "Prépare le mortier",
+    "text": "Gâche le mortier dans les proportions du dessin. Fais-en peu à la fois : seulement ce que tu utiliseras en une heure."
+   },
+   {
+    "title": "Pose le premier rang",
+    "text": "Mouille les briques. Étale un lit de mortier sur la fondation et pose le premier rang en commençant par les angles, avec des joints de 1 cm, de niveau et au cordeau.",
+    "tip": "Laisse sans mortier deux joints verticaux de chaque grand côté : l’eau en trop sortira par là."
+   },
+   {
+    "title": "Monte les murs",
+    "text": "Monte rang par rang, toujours à joints croisés : chaque brique chevauche de moitié celles du dessous. Vérifie niveau et aplomb à chaque rang et tire les joints au fer avant qu’ils durcissent."
+   },
+   {
+    "title": "Étanche et draine",
+    "text": "Attends une semaine. Peins l’intérieur avec deux couches de peinture bitumineuse, sans boucher les joints d’écoulement. Verse du gravier au fond jusqu’à 8 cm au-dessus de la fondation et couvre-le de géotextile.",
+    "tip": "Le géotextile empêche la terre de passer dans le gravier et de colmater le drainage."
+   },
+   {
+    "title": "Remplis et plante",
+    "text": "Remplis du mélange de terre et de compost jusqu’à 3 cm du bord, plante et arrose. La terre va se tasser de quelques centimètres les premières semaines : complète alors."
+   }
+  ]
+ }
+}

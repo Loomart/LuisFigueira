@@ -1,0 +1,218 @@
+{
+ "es": {
+  "tools": [
+   "Paleta, maceta de goma y nivel largo",
+   "Cuerda, plomada y metro",
+   "Pastera o carretilla y pala",
+   "Radial con disco de diamante o cortafríos ancho y maza",
+   "Llaguero"
+  ],
+  "materials": [
+   "Bloques de hormigón de 40 × 20 × 20 cm (12,5 por m²)",
+   "Mortero 1:4",
+   "Varillas corrugadas y hormigón para rellenar los huecos de esquinas y extremos",
+   "Albardilla o piezas de remate"
+  ],
+  "safety": [
+   "Un bloque pesa unos 15 kg: dobla las rodillas y acércalos antes de empezar",
+   "Guantes de goma y gafas: el cemento quema la piel",
+   "Este tutorial es para muretes de jardín de hasta 1 m. Si va a contener tierra o es más alto, lo tiene que calcular un técnico"
+  ],
+  "steps": [
+   {
+    "title": "Replantea en seco",
+    "text": "Sobre el cimiento ya endurecido, coloca la primera hilada sin mortero, con 1 cm entre bloques. Así ves si hay que cortar alguno y repartes los cortes antes de mancharte. Un bloque ocupa 40 cm de largo y 20 de alto contando la junta."
+   },
+   {
+    "title": "Mortero en dos cordones",
+    "text": "Extiende el mortero en dos cordones, uno bajo cada cara larga del bloque, y unta también los dos cantos del extremo. Los huecos del centro quedan limpios.",
+    "tip": "Coloca el bloque con la cara de paredes más gruesas hacia arriba: hay más sitio para el mortero."
+   },
+   {
+    "title": "Traba a medio bloque",
+    "text": "Empieza cada hilada alterna con medio bloque para que las juntas verticales nunca coincidan. Asienta cada pieza con la maceta hasta dejar 1 cm de junta y comprueba el nivel a lo largo y a lo ancho."
+   },
+   {
+    "title": "Primero las esquinas, luego la cuerda",
+    "text": "Levanta 3 hiladas en cada extremo, en escalera, comprobando plomo y nivel. Tensa una cuerda entre los dos y rellena el centro siguiéndola."
+   },
+   {
+    "title": "Rellena esquinas y extremos",
+    "text": "Mete una varilla corrugada en los huecos de las esquinas y de los extremos, clavada en el cimiento fresco o anclada a él, y rellena esos huecos con hormigón, picando con un palo.",
+    "tip": "Rellena cada 3 hiladas, no al final: así el hormigón llega abajo."
+   },
+   {
+    "title": "Remata arriba",
+    "text": "Cierra la última hilada con una albardilla que vuele 3 cm por cada lado y tenga caída, para que el agua no entre en los huecos. Repasa las juntas con el llaguero y mantén el muro húmedo 3 días."
+   }
+  ],
+  "mistakes": [
+   "Llenar de mortero toda la cara del bloque: se gasta el doble y no agarra mejor",
+   "Juntas verticales alineadas: el muro se abre por ahí",
+   "No tapar el muro por arriba: el agua lo llena y la helada lo revienta",
+   "Levantar más de 1 m en un día con el mortero fresco"
+  ]
+ },
+ "en": {
+  "tools": [
+   "Brick trowel, rubber mallet and long level",
+   "String, plumb line and tape measure",
+   "Mixing tray or wheelbarrow and shovel",
+   "Angle grinder with diamond disc or wide bolster and club hammer",
+   "Jointing tool"
+  ],
+  "materials": [
+   "Concrete blocks 40 × 20 × 20 cm (12.5 per m²)",
+   "1:4 mortar",
+   "Rebar and concrete to fill the cores at corners and ends",
+   "Coping or capping pieces"
+  ],
+  "safety": [
+   "A block weighs about 15 kg: bend your knees and bring them close before you start",
+   "Rubber gloves and goggles: cement burns skin",
+   "This guide is for garden walls up to 1 m. If it will hold back soil or is taller, a professional must design it"
+  ],
+  "steps": [
+   {
+    "title": "Set out dry",
+    "text": "On the hardened footing, lay the first course without mortar, with 1 cm between blocks. You see whether any need cutting and spread the cuts before getting dirty. A block takes up 40 cm in length and 20 in height including the joint."
+   },
+   {
+    "title": "Mortar in two strips",
+    "text": "Spread the mortar in two strips, one under each long face of the block, and butter the two end edges as well. The cores in the middle stay clean.",
+    "tip": "Lay the block with its thicker-walled face up: there is more room for the mortar."
+   },
+   {
+    "title": "Stagger by half a block",
+    "text": "Start every other course with a half block so the vertical joints never line up. Tap each block down with the mallet to a 1 cm joint and check level along and across."
+   },
+   {
+    "title": "Corners first, then the line",
+    "text": "Build 3 courses at each end, stepped back, checking plumb and level. Stretch a string between them and fill the middle following it."
+   },
+   {
+    "title": "Fill corners and ends",
+    "text": "Put a length of rebar in the cores at the corners and ends, set into the fresh footing or anchored to it, and fill those cores with concrete, tamping with a stick.",
+    "tip": "Fill every 3 courses, not at the end: that way the concrete reaches the bottom."
+   },
+   {
+    "title": "Finish the top",
+    "text": "Close the last course with a coping that overhangs 3 cm each side and has a fall, so water cannot get into the cores. Tool the joints and keep the wall damp for 3 days."
+   }
+  ],
+  "mistakes": [
+   "Covering the whole block face with mortar: it uses twice as much and grips no better",
+   "Vertical joints in line: the wall cracks there",
+   "Leaving the top open: water fills it and frost bursts it",
+   "Building more than 1 m in a day on fresh mortar"
+  ]
+ },
+ "pt": {
+  "tools": [
+   "Colher de pedreiro, maço de borracha e nível comprido",
+   "Fio, prumo e fita métrica",
+   "Masseira ou carrinho de mão e pá",
+   "Rebarbadora com disco de diamante ou escopro largo e maceta",
+   "Ferro de juntas"
+  ],
+  "materials": [
+   "Blocos de betão de 40 × 20 × 20 cm (12,5 por m²)",
+   "Argamassa 1:4",
+   "Varões nervurados e betão para encher os furos de cantos e extremos",
+   "Capeamento ou peças de remate"
+  ],
+  "safety": [
+   "Um bloco pesa cerca de 15 kg: dobra os joelhos e aproxima-os antes de começar",
+   "Luvas de borracha e óculos: o cimento queima a pele",
+   "Este tutorial é para muretes de jardim até 1 m. Se for suportar terra ou for mais alto, tem de ser calculado por um técnico"
+  ],
+  "steps": [
+   {
+    "title": "Marca a seco",
+    "text": "Sobre a fundação já endurecida, coloca a primeira fiada sem argamassa, com 1 cm entre blocos. Assim vês se é preciso cortar algum e distribuis os cortes antes de te sujares. Um bloco ocupa 40 cm de comprimento e 20 de altura contando com a junta."
+   },
+   {
+    "title": "Argamassa em dois cordões",
+    "text": "Estende a argamassa em dois cordões, um debaixo de cada face comprida do bloco, e barra também as duas arestas do topo. Os furos do meio ficam limpos.",
+    "tip": "Assenta o bloco com a face de paredes mais grossas para cima: há mais espaço para a argamassa."
+   },
+   {
+    "title": "Desencontra meio bloco",
+    "text": "Começa fiada sim, fiada não com meio bloco para as juntas verticais nunca coincidirem. Assenta cada peça com o maço até ficar 1 cm de junta e confirma o nível ao comprido e à largura."
+   },
+   {
+    "title": "Primeiro os cantos, depois o fio",
+    "text": "Levanta 3 fiadas em cada extremo, em escada, confirmando prumo e nível. Estica um fio entre os dois e enche o meio seguindo-o."
+   },
+   {
+    "title": "Enche cantos e extremos",
+    "text": "Mete um varão nervurado nos furos dos cantos e dos extremos, cravado na fundação fresca ou ancorado a ela, e enche esses furos com betão, picando com um pau.",
+    "tip": "Enche a cada 3 fiadas, não no fim: assim o betão chega lá abaixo."
+   },
+   {
+    "title": "Remata em cima",
+    "text": "Fecha a última fiada com um capeamento que saia 3 cm para cada lado e tenha inclinação, para a água não entrar nos furos. Passa o ferro nas juntas e mantém o muro húmido 3 dias."
+   }
+  ],
+  "mistakes": [
+   "Encher de argamassa toda a face do bloco: gasta o dobro e não agarra melhor",
+   "Juntas verticais alinhadas: o muro abre por aí",
+   "Não tapar o muro por cima: a água enche-o e a geada rebenta-o",
+   "Levantar mais de 1 m num dia com a argamassa fresca"
+  ]
+ },
+ "fr": {
+  "tools": [
+   "Truelle, maillet en caoutchouc et grand niveau",
+   "Cordeau, fil à plomb et mètre",
+   "Auge ou brouette et pelle",
+   "Meuleuse avec disque diamant ou ciseau large et massette",
+   "Fer à joint"
+  ],
+  "materials": [
+   "Parpaings de 40 × 20 × 20 cm (12,5 par m²)",
+   "Mortier 1:4",
+   "Fers à béton et béton pour remplir les alvéoles des angles et des extrémités",
+   "Chaperon ou pièces de couronnement"
+  ],
+  "safety": [
+   "Un parpaing pèse environ 15 kg : plie les genoux et rapproche-les avant de commencer",
+   "Gants en caoutchouc et lunettes : le ciment brûle la peau",
+   "Ce tutoriel concerne les murets de jardin jusqu’à 1 m. S’il doit retenir de la terre ou s’il est plus haut, il doit être calculé par un professionnel"
+  ],
+  "steps": [
+   {
+    "title": "Implante à sec",
+    "text": "Sur la fondation durcie, pose le premier rang sans mortier, avec 1 cm entre les parpaings. Tu vois ainsi s’il faut en couper et tu répartis les coupes avant de te salir. Un parpaing occupe 40 cm de long et 20 de haut joint compris."
+   },
+   {
+    "title": "Le mortier en deux cordons",
+    "text": "Étale le mortier en deux cordons, un sous chaque face longue du parpaing, et beurre aussi les deux chants du bout. Les alvéoles du milieu restent propres.",
+    "tip": "Pose le parpaing avec la face aux parois les plus épaisses vers le haut : il y a plus de place pour le mortier."
+   },
+   {
+    "title": "Croise d’un demi-parpaing",
+    "text": "Commence un rang sur deux par un demi-parpaing pour que les joints verticaux ne s’alignent jamais. Règle chaque pièce au maillet jusqu’à 1 cm de joint et vérifie le niveau en long et en travers."
+   },
+   {
+    "title": "Les angles d’abord, puis le cordeau",
+    "text": "Monte 3 rangs à chaque extrémité, en escalier, en vérifiant aplomb et niveau. Tends un cordeau entre les deux et remplis le milieu en le suivant."
+   },
+   {
+    "title": "Remplis angles et extrémités",
+    "text": "Glisse un fer à béton dans les alvéoles des angles et des extrémités, planté dans la fondation fraîche ou scellé dedans, et remplis ces alvéoles de béton en piquant avec un bâton.",
+    "tip": "Remplis tous les 3 rangs, pas à la fin : le béton arrive ainsi jusqu’en bas."
+   },
+   {
+    "title": "Couronne le mur",
+    "text": "Ferme le dernier rang avec un chaperon qui déborde de 3 cm de chaque côté et qui a de la pente, pour que l’eau n’entre pas dans les alvéoles. Tire les joints au fer et garde le mur humide 3 jours."
+   }
+  ],
+  "mistakes": [
+   "Couvrir de mortier toute la face du parpaing : deux fois plus de mortier sans meilleure tenue",
+   "Joints verticaux alignés : le mur se fissure à cet endroit",
+   "Laisser le dessus ouvert : l’eau le remplit et le gel le fait éclater",
+   "Monter plus de 1 m par jour sur mortier frais"
+  ]
+ }
+}

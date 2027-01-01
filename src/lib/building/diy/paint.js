@@ -6,8 +6,9 @@ const COLORS = {
   board: '#e3bd84', pallet: '#dcb47c', post: '#d3a365', plank: '#deb577', batten: '#e6c38d', timber: '#c89a5f', cladding: '#e2b678', sheet: '#e8cb9a',
   brick: '#c8694a', metal: '#8f98a3', grill: '#59616b', mesh: '#7b6a5d', rubber: '#3c4046', dark: '#2b2320', felt: '#5d6670', panel: '#8fa3b5',
   glass: '#b9e0ea', plant: '#4f9a4a', string: '#e2483d', door: '#4f7d6b',
+  picket: '#e3bd84', beam: '#d9ad6e', fabric: '#4a4f57', cushion: '#e9e2d0', log: '#a9794c',
 };
-const PAINTED = { board: '#7fa58c', pallet: '#b98a55', post: '#a8703c', plank: '#b67c45', batten: '#a8703c', sheet: '#7fa58c', cladding: '#8fb7c4', brick: '#c8694a' };
+const PAINTED = { board: '#7fa58c', pallet: '#b98a55', post: '#a8703c', plank: '#b67c45', batten: '#a8703c', sheet: '#7fa58c', cladding: '#8fb7c4', brick: '#c8694a', picket: '#b67c45', beam: '#a8703c' };
 const EDGES = 'rgba(40, 30, 24, 0.55)';
 
 const shade = (hex, light) => {

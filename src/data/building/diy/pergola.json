@@ -1,0 +1,218 @@
+{
+ "es": {
+  "tools": [
+   "Pala o ahoyadora, cubo y pastera",
+   "Nivel largo, cuerda, escuadra y metro",
+   "Sierra circular o ingletadora (cortes a 45°)",
+   "Taladro con brocas de madera de 10 mm y de hormigón",
+   "Llaves para los tornillos pasantes",
+   "Dos escaleras estables y sargentos"
+  ],
+  "safety": [
+   "Es trabajo de dos personas: las vigas pesan y se colocan por encima de la cabeza.",
+   "Antes de cavar, averigua por dónde pasan tuberías y cables enterrados. Pregunta en tu ayuntamiento si necesitas comunicar la obra.",
+   "Es una pérgola ligera para dar sombra: no cuelgues de ella columpios ni hamacas ni la cubras con un techo pesado.",
+   "En zonas de mucho viento o nieve, consulta a un técnico."
+  ],
+  "steps": [
+   {
+    "title": "Replantea las cuatro zapatas",
+    "text": "Marca con estacas y cuerdas el rectángulo de los postes y comprueba que las dos diagonales miden lo mismo. Marca en cada esquina un hoyo de 30 × 30 cm.",
+    "tip": "La regla 3-4-5 da una esquina a escuadra: 3 m por un lado, 4 m por el otro y 5 m entre las dos marcas."
+   },
+   {
+    "title": "Prepara el hormigón",
+    "text": "Cava los cuatro hoyos de 50 cm de hondo y mezcla el hormigón en las proporciones del dibujo."
+   },
+   {
+    "title": "Hormigona y fija los anclajes",
+    "text": "Llena los hoyos, enrasa la superficie y déjala 2 cm por encima del terreno. A los 7 días, presenta los anclajes metálicos con la cuerda, marca, taladra y fíjalos con sus tornillos de anclaje.",
+    "tip": "El anclaje levanta el poste del suelo: la madera que no toca tierra ni agua dura muchos años más."
+   },
+   {
+    "title": "Corta las piezas",
+    "text": "Corta los postes, las dos vigas, los cabios y las ocho tornapuntas, que llevan los dos extremos cortados a 45° como indica el plano.",
+    "tip": "Da la primera mano de lasur ahora, en el suelo: es mucho más cómodo que subido a la escalera."
+   },
+   {
+    "title": "Levanta los postes",
+    "text": "Mete cada poste en su anclaje, ponlo a plomo en dos caras y sujétalo con dos listones en ángulo clavados a estacas. Atorníllalo al anclaje con tornillos pasantes."
+   },
+   {
+    "title": "Sube las vigas y sus tornapuntas",
+    "text": "Entre dos personas, apoya cada viga sobre las cabezas de dos postes, con el mismo vuelo en los dos extremos, y fíjala con tornillos largos. Coloca una tornapunta a 45° entre cada poste y su viga: son las que impiden que la pérgola se mueva de lado."
+   },
+   {
+    "title": "Reparte los cabios",
+    "text": "Coloca los cabios de canto sobre las vigas, cruzados y repartidos a distancias iguales, y atorníllalos en cada cruce. El primero y el último van sobre los postes y llevan otra tornapunta cada uno hacia el poste.",
+    "tip": "Marca la posición de todos los cabios en las dos vigas antes de subir ninguno."
+   },
+   {
+    "title": "Protege la madera",
+    "text": "Da la segunda mano de lasur, insistiendo en las testas y en los cortes. Quita los puntales cuando todas las tornapuntas estén atornilladas. Revisa y aprieta los tornillos pasado el primer verano."
+   }
+  ]
+ },
+ "en": {
+  "tools": [
+   "Spade or post-hole digger, bucket and mixing tray",
+   "Long level, string, square and tape measure",
+   "Circular or mitre saw (45° cuts)",
+   "Drill with 10 mm wood bits and masonry bits",
+   "Spanners for the through bolts",
+   "Two stable ladders and clamps"
+  ],
+  "safety": [
+   "This is a two-person job: the beams are heavy and go above head height.",
+   "Before digging, find out where buried pipes and cables run. Ask your council whether you need to notify the work.",
+   "This is a light pergola for shade: do not hang swings or hammocks from it or cover it with a heavy roof.",
+   "In very windy or snowy areas, consult a professional."
+  ],
+  "steps": [
+   {
+    "title": "Set out the four footings",
+    "text": "Mark the rectangle of the posts with stakes and strings and check that both diagonals measure the same. Mark a 30 × 30 cm hole at each corner.",
+    "tip": "The 3-4-5 rule gives a square corner: 3 m along one side, 4 m along the other and 5 m between the two marks."
+   },
+   {
+    "title": "Prepare the concrete",
+    "text": "Dig the four holes 50 cm deep and mix the concrete in the proportions shown in the drawing."
+   },
+   {
+    "title": "Pour and fix the anchors",
+    "text": "Fill the holes, level the surface and leave it 2 cm above the ground. After 7 days, line up the metal anchors with the string, mark, drill and fix them with their anchor bolts.",
+    "tip": "The anchor lifts the post off the ground: wood that touches neither soil nor water lasts many more years."
+   },
+   {
+    "title": "Cut the pieces",
+    "text": "Cut the posts, the two beams, the rafters and the eight braces, which have both ends cut at 45° as shown on the plan.",
+    "tip": "Apply the first coat of stain now, on the ground: it is far easier than up a ladder."
+   },
+   {
+    "title": "Raise the posts",
+    "text": "Drop each post into its anchor, plumb it on two faces and hold it with two angled battens nailed to stakes. Bolt it to the anchor with through bolts."
+   },
+   {
+    "title": "Lift the beams and their braces",
+    "text": "With two people, rest each beam on the heads of two posts, with the same overhang at both ends, and fix it with long screws. Fit a 45° brace between each post and its beam: they are what stop the pergola swaying sideways."
+   },
+   {
+    "title": "Space the rafters",
+    "text": "Set the rafters on edge across the beams, evenly spaced, and screw them at every crossing. The first and last sit over the posts and each takes another brace down to the post.",
+    "tip": "Mark the position of every rafter on both beams before lifting any."
+   },
+   {
+    "title": "Protect the wood",
+    "text": "Apply the second coat of stain, especially on end grain and cuts. Remove the props once every brace is screwed on. Check and tighten the bolts after the first summer."
+   }
+  ]
+ },
+ "pt": {
+  "tools": [
+   "Pá ou abre-covas, balde e masseira",
+   "Nível comprido, fio, esquadro e fita métrica",
+   "Serra circular ou de esquadria (cortes a 45°)",
+   "Berbequim com brocas de madeira de 10 mm e de betão",
+   "Chaves para os parafusos passantes",
+   "Dois escadotes estáveis e grampos"
+  ],
+  "safety": [
+   "É trabalho para duas pessoas: as vigas pesam e colocam-se acima da cabeça.",
+   "Antes de cavar, informa-te por onde passam tubos e cabos enterrados. Pergunta na tua câmara se tens de comunicar a obra.",
+   "É uma pérgula leve para dar sombra: não pendures nela baloiços nem camas de rede nem a cubras com um teto pesado.",
+   "Em zonas de muito vento ou neve, consulta um técnico."
+  ],
+  "steps": [
+   {
+    "title": "Marca as quatro sapatas",
+    "text": "Marca com estacas e fios o retângulo dos postes e confirma que as duas diagonais medem o mesmo. Marca em cada canto uma cova de 30 × 30 cm.",
+    "tip": "A regra 3-4-5 dá um canto em esquadria: 3 m por um lado, 4 m pelo outro e 5 m entre as duas marcas."
+   },
+   {
+    "title": "Prepara o betão",
+    "text": "Abre as quatro covas com 50 cm de fundo e mistura o betão nas proporções do desenho."
+   },
+   {
+    "title": "Betona e fixa as ancoragens",
+    "text": "Enche as covas, rasa a superfície e deixa-a 2 cm acima do terreno. Aos 7 dias, apresenta as ancoragens metálicas pelo fio, marca, fura e fixa-as com as suas buchas.",
+    "tip": "A ancoragem levanta o poste do chão: a madeira que não toca em terra nem em água dura muitos mais anos."
+   },
+   {
+    "title": "Corta as peças",
+    "text": "Corta os postes, as duas vigas, os caibros e as oito escoras, que levam as duas pontas cortadas a 45° como indica o plano.",
+    "tip": "Dá a primeira demão de velatura agora, no chão: é muito mais cómodo do que em cima do escadote."
+   },
+   {
+    "title": "Levanta os postes",
+    "text": "Mete cada poste na sua ancoragem, põe-no a prumo em duas faces e segura-o com duas ripas em ângulo pregadas a estacas. Aparafusa-o à ancoragem com parafusos passantes."
+   },
+   {
+    "title": "Sobe as vigas e as suas escoras",
+    "text": "A dois, apoia cada viga sobre as cabeças de dois postes, com a mesma saliência nas duas pontas, e fixa-a com parafusos compridos. Coloca uma escora a 45° entre cada poste e a sua viga: são elas que impedem a pérgula de abanar de lado."
+   },
+   {
+    "title": "Distribui os caibros",
+    "text": "Coloca os caibros de cutelo sobre as vigas, cruzados e a distâncias iguais, e aparafusa-os em cada cruzamento. O primeiro e o último ficam sobre os postes e levam mais uma escora cada um até ao poste.",
+    "tip": "Marca a posição de todos os caibros nas duas vigas antes de subir algum."
+   },
+   {
+    "title": "Protege a madeira",
+    "text": "Dá a segunda demão de velatura, insistindo nos topos e nos cortes. Tira as escoras provisórias quando todas as escoras estiverem aparafusadas. Revê e aperta os parafusos passado o primeiro verão."
+   }
+  ]
+ },
+ "fr": {
+  "tools": [
+   "Bêche ou tarière, seau et auge",
+   "Grand niveau, cordeau, équerre et mètre",
+   "Scie circulaire ou à onglet (coupes à 45°)",
+   "Perceuse avec mèches à bois de 10 mm et forets béton",
+   "Clés pour les boulons traversants",
+   "Deux échelles stables et serre-joints"
+  ],
+  "safety": [
+   "C’est un travail à deux : les poutres sont lourdes et se posent au-dessus de la tête.",
+   "Avant de creuser, renseigne-toi sur le passage des tuyaux et câbles enterrés. Demande à ta mairie s’il faut déclarer les travaux.",
+   "C’est une pergola légère pour l’ombre : n’y suspends ni balançoire ni hamac et ne la couvre pas d’un toit lourd.",
+   "En zone très ventée ou enneigée, consulte un professionnel."
+  ],
+  "steps": [
+   {
+    "title": "Implante les quatre plots",
+    "text": "Marque avec des piquets et des cordeaux le rectangle des poteaux et vérifie que les deux diagonales mesurent la même chose. Marque à chaque angle un trou de 30 × 30 cm.",
+    "tip": "La règle 3-4-5 donne un angle d’équerre : 3 m d’un côté, 4 m de l’autre et 5 m entre les deux repères."
+   },
+   {
+    "title": "Prépare le béton",
+    "text": "Creuse les quatre trous à 50 cm de profondeur et gâche le béton dans les proportions du dessin."
+   },
+   {
+    "title": "Coule et fixe les ancrages",
+    "text": "Remplis les trous, arase la surface et laisse-la 2 cm au-dessus du terrain. Après 7 jours, présente les ancrages métalliques au cordeau, marque, perce et fixe-les avec leurs goujons.",
+    "tip": "L’ancrage soulève le poteau du sol : un bois qui ne touche ni terre ni eau dure bien plus longtemps."
+   },
+   {
+    "title": "Coupe les pièces",
+    "text": "Coupe les poteaux, les deux poutres, les chevrons et les huit jambes de force, dont les deux bouts sont coupés à 45° comme indiqué sur le plan.",
+    "tip": "Passe la première couche de lasure maintenant, au sol : c’est bien plus simple que sur l’échelle."
+   },
+   {
+    "title": "Dresse les poteaux",
+    "text": "Place chaque poteau dans son ancrage, mets-le d’aplomb sur deux faces et tiens-le avec deux tasseaux en biais cloués à des piquets. Boulonne-le à l’ancrage avec des boulons traversants."
+   },
+   {
+    "title": "Monte les poutres et leurs jambes de force",
+    "text": "À deux, pose chaque poutre sur les têtes de deux poteaux, avec le même débord aux deux bouts, et fixe-la avec de longues vis. Pose une jambe de force à 45° entre chaque poteau et sa poutre : ce sont elles qui empêchent la pergola de bouger de côté."
+   },
+   {
+    "title": "Répartis les chevrons",
+    "text": "Pose les chevrons de chant sur les poutres, en travers et à intervalles égaux, et visse-les à chaque croisement. Le premier et le dernier sont au-dessus des poteaux et reçoivent chacun une autre jambe de force vers le poteau.",
+    "tip": "Trace la position de tous les chevrons sur les deux poutres avant d’en monter un seul."
+   },
+   {
+    "title": "Protège le bois",
+    "text": "Passe la seconde couche de lasure, en insistant sur les bouts et les coupes. Retire les étais quand toutes les jambes de force sont vissées. Vérifie et resserre les boulons après le premier été."
+   }
+  ]
+ }
+}
