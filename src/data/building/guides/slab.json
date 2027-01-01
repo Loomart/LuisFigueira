@@ -1,0 +1,62 @@
+{
+ "es": {
+  "tools": ["Estacas, cuerda y nivel largo", "Pala y carretilla", "Pisón o bandeja vibrante de alquiler", "Regla o tabla recta más larga que el ancho", "Llana o fratás"],
+  "materials": ["Hormigón 1:2:3", "Grava para la base", "Plástico grueso", "Mallazo de 15 × 15 cm con barra de 6 mm", "Separadores y tablas para el molde"],
+  "safety": ["Botas de goma y guantes: arrodillarse en hormigón fresco quema", "Dos personas para pasar la regla", "Mira la previsión: ni helada ni lluvia"],
+  "steps": [
+   { "title": "Marca y vacía", "text": "Señala la superficie con cuerdas y mide las diagonales: si son iguales, está a escuadra. Quita la tierra vegetal y cava unos 25 cm." },
+   { "title": "Grava compactada", "text": "Extiende 15 cm de grava y compáctala bien, en dos tandas. Es lo que evita que la solera se hunda o coja humedad." },
+   { "title": "Molde y pendiente", "text": "Clava las tablas a la altura final. Al aire libre, dales una caída de 1 a 2 cm por metro hacia fuera. Pon el plástico encima de la grava, con 20 cm de solape.", "tip": "Si la solera toca una pared, pon entre las dos una tira de porexpán de 1 cm." },
+   { "title": "Mallazo levantado", "text": "Coloca el mallazo sobre separadores, a unos 4 cm del plástico. Solapa dos cuadros entre piezas. En el suelo no sirve de nada." },
+   { "title": "Vierte sin parar", "text": "Empieza por el fondo y repártelo con la pala. Calcula la gente para acabar el mismo día: si paras, queda una junta débil." },
+   { "title": "Pasa la regla", "text": "Apoya la regla en las tablas y avanza en zigzag, rellenando los huecos. Espera a que desaparezca el agua de encima y pasa la llana." },
+   { "title": "Corta juntas y cura", "text": "Al día siguiente corta una ranura cada 3 m, de un tercio del grueso. Mantén la solera mojada y tapada 7 días. Pisar, a las 24 o 48 horas; coches, a las 4 semanas." }
+  ],
+  "mistakes": ["Echar agua al hormigón para extenderlo mejor", "Mallazo pegado al plástico", "No hacer juntas: la solera las hace sola, torcidas"]
+ },
+ "en": {
+  "tools": ["Stakes, string and long level", "Shovel and wheelbarrow", "Tamper or hired plate compactor", "Straightedge or board longer than the width", "Steel trowel or float"],
+  "materials": ["1:2:3 concrete", "Gravel for the base", "Thick plastic sheet", "15 × 15 cm steel mesh with 6 mm bar", "Spacers and boards for the formwork"],
+  "safety": ["Rubber boots and gloves: kneeling in fresh concrete burns", "Two people to work the straightedge", "Check the forecast: no frost and no rain"],
+  "steps": [
+   { "title": "Mark out and dig", "text": "Mark the area with string and measure the diagonals: if they match, it is square. Remove the topsoil and dig about 25 cm." },
+   { "title": "Compacted gravel", "text": "Spread 15 cm of gravel and compact it well, in two goes. This is what stops the slab sinking or drawing up damp." },
+   { "title": "Formwork and slope", "text": "Fix the boards at the finished height. Outdoors, give them a fall of 1 to 2 cm per metre outwards. Lay the plastic over the gravel with a 20 cm overlap.", "tip": "If the slab meets a wall, put a 1 cm strip of polystyrene between them." },
+   { "title": "Raise the mesh", "text": "Set the mesh on spacers, about 4 cm above the plastic. Overlap sheets by two squares. Lying on the ground it does nothing." },
+   { "title": "Pour without stopping", "text": "Start at the far end and spread it with the shovel. Get enough help to finish the same day: if you stop, you leave a weak joint." },
+   { "title": "Screed it", "text": "Rest the straightedge on the boards and move forward in a zigzag, filling hollows. Wait until the surface water has gone, then trowel it." },
+   { "title": "Cut joints and cure", "text": "The next day, cut a groove every 3 m, a third of the thickness deep. Keep the slab wet and covered for 7 days. Walk on it after 24 to 48 hours; cars after 4 weeks." }
+  ],
+  "mistakes": ["Adding water so the concrete spreads better", "Mesh lying on the plastic", "No joints: the slab makes its own, and they are crooked"]
+ },
+ "pt": {
+  "tools": ["Estacas, fio e nível comprido", "Pá e carrinho de mão", "Maço ou placa vibratória alugada", "Régua ou tábua direita mais comprida do que a largura", "Talocha"],
+  "materials": ["Betão 1:2:3", "Brita para a base", "Plástico grosso", "Malha de aço de 15 × 15 cm com varão de 6 mm", "Espaçadores e tábuas para a cofragem"],
+  "safety": ["Botas de borracha e luvas: ajoelhar-se em betão fresco queima", "Duas pessoas para passar a régua", "Veja a previsão: nem geada nem chuva"],
+  "steps": [
+   { "title": "Marque e escave", "text": "Assinale a área com fios e meça as diagonais: se forem iguais, está em esquadria. Tire a terra vegetal e cave cerca de 25 cm." },
+   { "title": "Brita compactada", "text": "Espalhe 15 cm de brita e compacte bem, em duas vezes. É o que evita que o chão abata ou puxe humidade." },
+   { "title": "Cofragem e pendente", "text": "Fixe as tábuas à altura final. Ao ar livre, dê-lhes uma queda de 1 a 2 cm por metro para fora. Ponha o plástico sobre a brita, com 20 cm de sobreposição.", "tip": "Se a laje tocar numa parede, ponha entre as duas uma tira de esferovite de 1 cm." },
+   { "title": "Malha levantada", "text": "Coloque a malha sobre espaçadores, a cerca de 4 cm do plástico. Sobreponha dois quadrados entre peças. No chão não serve de nada." },
+   { "title": "Deite sem parar", "text": "Comece pelo fundo e espalhe com a pá. Junte gente suficiente para acabar no mesmo dia: se parar, fica uma junta fraca." },
+   { "title": "Passe a régua", "text": "Apoie a régua nas tábuas e avance em ziguezague, enchendo as covas. Espere que a água de cima desapareça e passe a talocha." },
+   { "title": "Corte juntas e cure", "text": "No dia seguinte corte uma ranhura a cada 3 m, com um terço da espessura. Mantenha a laje molhada e tapada 7 dias. Pisar, às 24 ou 48 horas; carros, às 4 semanas." }
+  ],
+  "mistakes": ["Deitar água no betão para o espalhar melhor", "Malha encostada ao plástico", "Não fazer juntas: a laje fá-las sozinha, tortas"]
+ },
+ "fr": {
+  "tools": ["Piquets, cordeau et grand niveau", "Pelle et brouette", "Dame ou plaque vibrante en location", "Règle ou planche droite plus longue que la largeur", "Lisseuse ou taloche"],
+  "materials": ["Béton 1:2:3", "Gravier pour la base", "Film plastique épais", "Treillis soudé 15 × 15 cm en fil de 6 mm", "Cales et planches de coffrage"],
+  "safety": ["Bottes en caoutchouc et gants : s’agenouiller dans le béton frais brûle", "Deux personnes pour tirer la règle", "Regardez la météo : ni gel ni pluie"],
+  "steps": [
+   { "title": "Tracez et creusez", "text": "Délimitez la surface au cordeau et mesurez les diagonales : si elles sont égales, c’est d’équerre. Enlevez la terre végétale et creusez environ 25 cm." },
+   { "title": "Gravier compacté", "text": "Étalez 15 cm de gravier et compactez bien, en deux fois. C’est ce qui évite que la dalle s’affaisse ou prenne l’humidité." },
+   { "title": "Coffrage et pente", "text": "Fixez les planches à la hauteur finale. Dehors, donnez une pente de 1 à 2 cm par mètre vers l’extérieur. Posez le film sur le gravier, avec 20 cm de recouvrement.", "tip": "Si la dalle touche un mur, placez entre les deux une bande de polystyrène de 1 cm." },
+   { "title": "Treillis surélevé", "text": "Posez le treillis sur des cales, à environ 4 cm du film. Faites chevaucher deux mailles entre panneaux. Au sol, il ne sert à rien." },
+   { "title": "Coulez sans arrêt", "text": "Commencez par le fond et étalez à la pelle. Prévoyez assez de monde pour finir le jour même : un arrêt laisse un joint faible." },
+   { "title": "Tirez à la règle", "text": "Appuyez la règle sur les planches et avancez en zigzag en comblant les creux. Attendez que l’eau de surface disparaisse, puis lissez." },
+   { "title": "Sciez les joints et curez", "text": "Le lendemain, sciez une rainure tous les 3 m, sur un tiers de l’épaisseur. Gardez la dalle mouillée et couverte 7 jours. On y marche après 24 à 48 heures ; voitures après 4 semaines." }
+  ],
+  "mistakes": ["Ajouter de l’eau pour étaler le béton plus facilement", "Treillis posé sur le film", "Pas de joints : la dalle les fait toute seule, de travers"]
+ }
+}

@@ -20,6 +20,7 @@ const PATHS = {
   '/musica': 'music',
   '/agricultura': 'agriculture',
   '/gasolineras': 'fuel',
+  '/construccion': 'building',
   '/contacto': 'contact',
   '/games': 'games',
   '/cuentos': 'stories',

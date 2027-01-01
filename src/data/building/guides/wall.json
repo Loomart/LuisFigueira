@@ -1,0 +1,66 @@
+{
+ "es": {
+  "tools": ["Paleta y cubo", "Nivel de 1 m y plomada", "Cuerda y dos reglas marcadas", "Maza de goma", "Radial con disco de corte o piqueta", "Llaguero (para las juntas)"],
+  "materials": ["Ladrillos, con un 5 % de más", "Mortero 1:6, o 1:4 si está a la intemperie"],
+  "safety": ["Guantes, gafas y calzado con puntera", "Corta los ladrillos en mojado o con mascarilla FFP3: el polvo de sílice daña los pulmones", "No levantes más de 1,5 m en un día"],
+  "steps": [
+   { "title": "Marca la línea y las hiladas", "text": "Pon una regla a plomo en cada extremo y marca en ellas la altura de cada hilada: ladrillo más junta. Con ladrillos de 5 cm, una marca cada 6. Tensa la cuerda en la primera." },
+   { "title": "Prueba la primera hilada en seco", "text": "Coloca los ladrillos sin mortero, separados 1 cm. Así ves dónde caen los cortes y evitas acabar con un trozo muy pequeño." },
+   { "title": "Extiende el mortero", "text": "Moja los ladrillos y el cimiento. Extiende una tira de mortero de unos 2 cm de grueso para tres o cuatro ladrillos y ábrele un surco en el centro." },
+   { "title": "Asienta y nivela la primera", "text": "Aprieta cada ladrillo hasta que la junta quede en 1 cm. Comprueba el nivel y corrige con golpecitos de maza. Si esta hilada sale bien, el resto es fácil.", "tip": "Si un ladrillo se mueve cuando ya agarró, quítalo y pon mortero nuevo." },
+   { "title": "Unta el canto", "text": "Pon mortero en la cabeza de cada ladrillo antes de colocarlo y empújalo contra el anterior. Recoge con la paleta lo que rebose." },
+   { "title": "Sube primero las esquinas", "text": "Levanta cuatro o cinco hiladas en cada extremo, en escalera. Luego tensa la cuerda entre las dos y rellena el centro. Empieza una hilada sí y otra no con medio ladrillo." },
+   { "title": "Comprueba nivel y plomo", "text": "Cada tres hiladas pasa el nivel en horizontal, en vertical y en diagonal. Corrige en ese momento: después ya no se puede." },
+   { "title": "Remata las juntas", "text": "Cuando el mortero no manche el dedo, repasa las juntas con el llaguero y cepilla el muro. Con sol tápalo y mójalo dos días; con riesgo de helada, tápalo." }
+  ],
+  "mistakes": ["Juntas verticales alineadas: por ahí se abre la grieta", "Ladrillos secos en verano: chupan el agua del mortero", "Fiarse del ojo en vez del nivel"]
+ },
+ "en": {
+  "tools": ["Trowel and bucket", "1 m level and plumb line", "String and two marked rods", "Rubber mallet", "Grinder with cutting disc or brick hammer", "Jointing tool"],
+  "materials": ["Bricks, plus 5% extra", "1:6 mortar, or 1:4 if exposed to the weather"],
+  "safety": ["Gloves, goggles and toe-cap shoes", "Cut bricks wet or wear an FFP3 mask: silica dust damages the lungs", "Do not build more than 1.5 m high in a day"],
+  "steps": [
+   { "title": "Mark the line and the courses", "text": "Stand a plumb rod at each end and mark the height of every course: brick plus joint. With 5 cm bricks, a mark every 6. Stretch the string at the first one." },
+   { "title": "Try the first course dry", "text": "Lay the bricks without mortar, 1 cm apart. You will see where the cuts fall and avoid ending with a tiny piece." },
+   { "title": "Spread the mortar", "text": "Wet the bricks and the footing. Spread a strip of mortar about 2 cm thick for three or four bricks and open a furrow down the middle." },
+   { "title": "Bed and level the first course", "text": "Press each brick down until the joint is 1 cm. Check the level and correct with light taps of the mallet. If this course is right, the rest is easy.", "tip": "If a brick moves after it has gripped, take it off and use fresh mortar." },
+   { "title": "Butter the end", "text": "Put mortar on the end of each brick before laying it and push it against the last one. Collect what squeezes out with the trowel." },
+   { "title": "Raise the corners first", "text": "Build four or five courses at each end, stepped back. Then stretch the string between them and fill the middle. Start every other course with half a brick." },
+   { "title": "Check level and plumb", "text": "Every three courses, use the level horizontally, vertically and diagonally. Correct it then: later you cannot." },
+   { "title": "Finish the joints", "text": "When the mortar no longer marks your finger, run the jointing tool along the joints and brush the wall. In sun, cover and wet it for two days; if frost is likely, cover it." }
+  ],
+  "mistakes": ["Vertical joints in line: that is where it cracks", "Dry bricks in summer: they suck the water out of the mortar", "Trusting your eye instead of the level"]
+ },
+ "pt": {
+  "tools": ["Colher de pedreiro e balde", "Nível de 1 m e fio de prumo", "Fio e duas réguas marcadas", "Maço de borracha", "Rebarbadora com disco de corte ou picadeira", "Ferro de juntas"],
+  "materials": ["Tijolos, com 5 % a mais", "Argamassa 1:6, ou 1:4 se ficar exposto ao tempo"],
+  "safety": ["Luvas, óculos e calçado com biqueira", "Corte os tijolos molhados ou com máscara FFP3: o pó de sílica faz mal aos pulmões", "Não levante mais de 1,5 m num dia"],
+  "steps": [
+   { "title": "Marque a linha e as fiadas", "text": "Ponha uma régua a prumo em cada ponta e marque a altura de cada fiada: tijolo mais junta. Com tijolos de 5 cm, uma marca a cada 6. Estique o fio na primeira." },
+   { "title": "Experimente a primeira fiada a seco", "text": "Coloque os tijolos sem argamassa, separados 1 cm. Assim vê onde caem os cortes e evita acabar com um pedaço muito pequeno." },
+   { "title": "Estenda a argamassa", "text": "Molhe os tijolos e a fundação. Estenda uma faixa de argamassa com cerca de 2 cm para três ou quatro tijolos e abra um sulco ao meio." },
+   { "title": "Assente e nivele a primeira", "text": "Aperte cada tijolo até a junta ficar com 1 cm. Veja o nível e corrija com pancadinhas do maço. Se esta fiada sair bem, o resto é fácil.", "tip": "Se um tijolo se mexer depois de agarrar, tire-o e ponha argamassa nova." },
+   { "title": "Barre o topo", "text": "Ponha argamassa no topo de cada tijolo antes de o colocar e empurre-o contra o anterior. Recolha com a colher o que sobrar." },
+   { "title": "Suba primeiro os cantos", "text": "Levante quatro ou cinco fiadas em cada ponta, em escada. Depois estique o fio entre as duas e preencha o meio. Comece fiada sim, fiada não com meio tijolo." },
+   { "title": "Veja o nível e o prumo", "text": "A cada três fiadas passe o nível na horizontal, na vertical e na diagonal. Corrija nesse momento: depois já não dá." },
+   { "title": "Acabe as juntas", "text": "Quando a argamassa não sujar o dedo, passe o ferro nas juntas e escove o muro. Com sol, tape e molhe dois dias; com risco de geada, tape." }
+  ],
+  "mistakes": ["Juntas verticais alinhadas: é por aí que abre a fissura", "Tijolos secos no verão: chupam a água da argamassa", "Confiar no olho em vez do nível"]
+ },
+ "fr": {
+  "tools": ["Truelle et seau", "Niveau de 1 m et fil à plomb", "Cordeau et deux règles graduées", "Maillet en caoutchouc", "Meuleuse à disque ou marteau de maçon", "Fer à joints"],
+  "materials": ["Briques, avec 5 % de plus", "Mortier 1:6, ou 1:4 en plein air"],
+  "safety": ["Gants, lunettes et chaussures de sécurité", "Coupez les briques mouillées ou avec un masque FFP3 : la poussière de silice abîme les poumons", "Ne montez pas plus de 1,5 m par jour"],
+  "steps": [
+   { "title": "Tracez la ligne et les rangs", "text": "Placez une règle d’aplomb à chaque bout et marquez la hauteur de chaque rang : brique plus joint. Avec des briques de 5 cm, une marque tous les 6. Tendez le cordeau sur la première." },
+   { "title": "Essayez le premier rang à sec", "text": "Posez les briques sans mortier, à 1 cm l’une de l’autre. Vous verrez où tombent les coupes et éviterez de finir par un tout petit morceau." },
+   { "title": "Étalez le mortier", "text": "Mouillez les briques et la fondation. Étalez une bande de mortier d’environ 2 cm pour trois ou quatre briques et ouvrez un sillon au milieu." },
+   { "title": "Posez et nivelez le premier rang", "text": "Appuyez sur chaque brique jusqu’à un joint de 1 cm. Vérifiez le niveau et corrigez à petits coups de maillet. Si ce rang est bon, le reste est facile.", "tip": "Si une brique bouge après la prise, retirez-la et remettez du mortier frais." },
+   { "title": "Garnissez le bout", "text": "Mettez du mortier sur le bout de chaque brique avant de la poser et poussez-la contre la précédente. Ramassez à la truelle ce qui déborde." },
+   { "title": "Montez d’abord les angles", "text": "Montez quatre ou cinq rangs à chaque bout, en escalier. Tendez ensuite le cordeau entre les deux et remplissez le milieu. Commencez un rang sur deux par une demi-brique." },
+   { "title": "Vérifiez niveau et aplomb", "text": "Tous les trois rangs, passez le niveau à l’horizontale, à la verticale et en diagonale. Corrigez à ce moment-là : après, c’est trop tard." },
+   { "title": "Finissez les joints", "text": "Quand le mortier ne tache plus le doigt, passez le fer à joints et brossez le mur. Au soleil, couvrez et mouillez deux jours ; s’il risque de geler, couvrez." }
+  ],
+  "mistakes": ["Joints verticaux alignés : c’est là que le mur se fissure", "Briques sèches en été : elles boivent l’eau du mortier", "Se fier à l’œil plutôt qu’au niveau"]
+ }
+}

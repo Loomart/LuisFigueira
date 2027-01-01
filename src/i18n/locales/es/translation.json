@@ -1450,6 +1450,442 @@
       "dgtText": "Registro oficial, copiado una vez al día."
     }
   },
+  "building": {
+    "title": "Construcción civil",
+    "intro": "Calcula mezclas y materiales para obras pequeñas y aprende a hacerlas paso a paso: mortero, hormigón, muros, suelos y soldadura.",
+    "missing": "Rellena las medidas con números mayores que 0 para ver el resultado.",
+    "waste10": "Incluye un 10 % de más",
+    "calcs": {
+      "title": "Calculadoras",
+      "text": "Cada una empieza con un ejemplo. Cambia los números y el resultado se actualiza al momento.",
+      "mix": "Mortero y hormigón",
+      "wall": "Muro de ladrillo o bloque",
+      "concrete": "Solera, zanja o postes",
+      "render": "Enfoscado",
+      "tiles": "Baldosas y azulejos",
+      "stairs": "Escalera",
+      "weld": "Soldadura"
+    },
+    "materials": {
+      "cement": "Cemento",
+      "lime": "Cal hidratada",
+      "sand": "Arena",
+      "gravel": "Grava",
+      "water": "Agua"
+    },
+    "units": {
+      "kg": "kg",
+      "l": "litros",
+      "bucket": "cubos de 10 L",
+      "bag": "sacos de 25 kg"
+    },
+    "batch": {
+      "title": "Materiales de la mezcla",
+      "material": "Material",
+      "weight": "Peso",
+      "buckets": "Cubos de {{n}} L",
+      "note": "Detalle",
+      "left": "Sobran {{kg}}",
+      "exact": "Se gasta todo",
+      "bags_one": "{{count}} saco de {{n}} kg",
+      "bags_other": "{{count}} sacos de {{n}} kg",
+      "water": "Añádela poco a poco"
+    },
+    "mix": {
+      "mode": "Qué quieres calcular",
+      "have": "Tengo material, ¿qué sale?",
+      "need": "Necesito una cantidad",
+      "recipe": "Mezcla",
+      "sand": "Cómo está la arena",
+      "sands": {
+        "dry": "Seca",
+        "damp": "Húmeda",
+        "wet": "Mojada"
+      },
+      "sandHint": "La arena húmeda abulta más y ya lleva agua: la cuenta lo corrige.",
+      "haveText": "Escribe solo lo que tienes y deja lo demás en blanco. Si rellenas varios, la cuenta te dice cuál se acaba antes y cuánto sobra.",
+      "unitOf": "Unidad de {{name}}",
+      "amount": "Cantidad de masa",
+      "amountUnit": "Unidad de la masa",
+      "empty": "Escribe una cantidad para ver la mezcla.",
+      "out": {
+        "mortar": "Mortero que sale",
+        "concrete": "Hormigón que sale"
+      },
+      "outKg": "Pesa unos {{kg}} en fresco",
+      "bricks": "Ladrillos que puedes pegar",
+      "bricksNote": "Perforado de 24 × 11,5 × 5 cm, sin contar pérdidas",
+      "render": "Pared que puedes enfoscar",
+      "renderNote": "Con 1 cm de grueso",
+      "slab": "Suelo que puedes hormigonar",
+      "slabNote": "Con 10 cm de grueso",
+      "limit": "Manda el material que antes se acaba: {{name}}. Lo demás se calcula a partir de él.",
+      "note": "Es una estimación: el peso de la arena y la grava cambia según la cantera. Echa primero el 80 % del agua y ajusta mirando la masa."
+    },
+    "mixes": {
+      "m3": {
+        "name": "Mortero 1:3, fuerte",
+        "use": "Anclajes, peldaños, juntas a la vista y zonas con mucha agua."
+      },
+      "m4": {
+        "name": "Mortero 1:4, resistente",
+        "use": "Muros exteriores, arquetas y capas que soportan golpes."
+      },
+      "m6": {
+        "name": "Mortero 1:6, general",
+        "use": "Tabiques, muros de jardín y agarre de ladrillos."
+      },
+      "lime": {
+        "name": "Mortero mixto con cal 1:1:6",
+        "use": "Enfoscados: se trabaja mejor y se agrieta menos."
+      },
+      "c3": {
+        "name": "Hormigón 1:2:3, resistente",
+        "use": "Soleras, cimientos de muros de jardín y bases de caseta."
+      },
+      "c35": {
+        "name": "Hormigón 1:2,5:3,5, normal",
+        "use": "Postes de valla y cimientos ligeros."
+      },
+      "c6": {
+        "name": "Hormigón 1:3:6, de limpieza",
+        "use": "Capa fina para nivelar el fondo de una zanja. No aguanta cargas."
+      }
+    },
+    "wall": {
+      "length": "Largo del muro",
+      "height": "Alto del muro",
+      "openings": "Puertas y ventanas",
+      "openingsHint": "Superficie que se descuenta. Vacío si no hay.",
+      "brick": "Pieza",
+      "bricks": {
+        "hollow": "Ladrillo hueco doble, tabique de 7 cm",
+        "large": "Ladrillo de gran formato 50 × 20 × 7 cm",
+        "perforated": "Ladrillo perforado, muro de 11,5 cm",
+        "foot": "Ladrillo perforado, muro de 24 cm (1 pie)",
+        "block10": "Bloque de hormigón de 10 cm",
+        "block15": "Bloque de hormigón de 15 cm",
+        "block20": "Bloque de hormigón de 20 cm",
+        "custom": "Otra medida"
+      },
+      "size": {
+        "l": "Largo de la pieza",
+        "h": "Alto de la pieza",
+        "t": "Grueso del muro"
+      },
+      "joint": "Junta",
+      "waste": "Material de más",
+      "wasteHint": "Para roturas y cortes.",
+      "mix": "Mortero",
+      "count": "Piezas",
+      "perM2": "{{n}} por m²",
+      "mortar": "Mortero",
+      "mortarM2": "{{n}} L por m²",
+      "area": "Superficie",
+      "courses_one": "{{count}} hilada",
+      "courses_other": "{{count}} hiladas",
+      "tall": "Con más de 1 m de alto, el viento puede tumbar un muro suelto. Necesita cimiento, pilares o armadura calculados: consulta a un técnico."
+    },
+    "concrete": {
+      "shape": "Qué vas a hormigonar",
+      "shapes": {
+        "slab": "Solera",
+        "trench": "Zanja",
+        "posts": "Hoyos para postes"
+      },
+      "length": "Largo",
+      "width": "Ancho",
+      "thick": "Grueso",
+      "thickHint": "10 cm para pisar; 15 cm si entra un coche.",
+      "depth": "Profundidad",
+      "count": "Número de hoyos",
+      "diameter": "Diámetro del hoyo",
+      "base": "Capa de grava debajo",
+      "mix": "Hormigón",
+      "total": "Hormigón",
+      "net": "{{v}} más un 10 % de pérdidas",
+      "dry": "O sacos de hormigón seco",
+      "dryNote": "De 25 kg; solo hay que añadir agua",
+      "gravel": "Grava para la base",
+      "gravelNote": "Ya contado lo que baja al compactar",
+      "truck": "Es más de 1 m³. A mano son muchas horas: pide precio a una planta de hormigón cercana.",
+      "note": "En los hoyos no se descuenta lo que ocupa el poste. El mallazo se compra aparte."
+    },
+    "render": {
+      "area": "Superficie",
+      "areaHint": "Largo por alto, sin los huecos.",
+      "thick": "Grueso total",
+      "thickHint": "Lo normal es 15 mm.",
+      "mix": "Mortero",
+      "coats": "Capas",
+      "coatsNote": "De 10 mm como mucho cada una"
+    },
+    "tiles": {
+      "area": "Superficie",
+      "a": "Largo de la baldosa",
+      "b": "Ancho de la baldosa",
+      "thick": "Grueso de la baldosa",
+      "joint": "Junta",
+      "pattern": "Colocación",
+      "patterns": {
+        "straight": "Recta",
+        "diagonal": "En diagonal"
+      },
+      "buy": "Compra",
+      "pieces_one": "{{n}} baldosa, con cortes y roturas",
+      "pieces_other": "{{n}} baldosas, con cortes y roturas",
+      "glue": "Cemento cola",
+      "grout": "Mortero de juntas",
+      "trowel": "Llana dentada",
+      "single": "Cola solo en el suelo o la pared",
+      "double": "Cola también en el dorso de la pieza",
+      "note": "El consumo cambia con la marca y lo liso que esté el soporte: confírmalo en el saco."
+    },
+    "stairs": {
+      "rise": "Altura total",
+      "riseHint": "De suelo acabado a suelo acabado.",
+      "run": "Espacio en planta",
+      "runHint": "Vacío para calcular la huella más cómoda.",
+      "steps": "Peldaños",
+      "riser": "Alto de cada peldaño",
+      "tread": "Huella",
+      "length": "Largo en planta",
+      "lengthNote": "El último peldaño ya es el suelo de arriba",
+      "fit": {
+        "general": "Cumple las medidas de la norma española para escaleras de uso general.",
+        "private": "Vale como escalera de uso restringido, dentro de una vivienda. Es más empinada de lo cómodo.",
+        "bad": "Con ese espacio la escalera no cumple la norma: queda demasiado empinada o con poca huella. Busca más largo."
+      },
+      "note": "Regla usada: dos alturas más una huella deben sumar unos 63 cm. Solo calcula la forma, no la estructura."
+    },
+    "weld": {
+      "process": "Con qué sueldas",
+      "processes": {
+        "stick": "Electrodo",
+        "mag": "Hilo (MIG/MAG)"
+      },
+      "processHint": {
+        "stick": "Máquina barata, sirve en la calle y perdona algo de óxido.",
+        "mag": "Más fácil en chapa fina. Con gas, sin viento."
+      },
+      "metal": "Qué vas a unir",
+      "metals": {
+        "steel": "Hierro o acero normal",
+        "stainless": "Acero inoxidable",
+        "mixed": "Inoxidable con acero normal",
+        "cast": "Hierro fundido"
+      },
+      "joint": "Tipo de unión",
+      "joints": {
+        "fillet": "En ángulo (rincón)",
+        "butt": "A tope (canto con canto)"
+      },
+      "thick": "Grueso de la pieza más fina",
+      "thickHint": "En un tubo, el de su pared.",
+      "length": "Largo total del cordón",
+      "filler": {
+        "stick": "Electrodo",
+        "mag": "Hilo"
+      },
+      "amps": "Intensidad",
+      "ampsStick": "Empieza por el centro del margen",
+      "ampsMag": "Regla: unos 40 A por mm de acero",
+      "rods": "Electrodos",
+      "rodsNote": "Cuenta la colilla de 5 cm y un 10 % de más",
+      "wire": "Hilo",
+      "speed": "Velocidad: unos {{n}} m/min",
+      "shade": "Cristal de la careta",
+      "shadeNote": "Número mínimo orientativo (DIN)",
+      "polarity": {
+        "stick": "Polaridad: mira la caja. El E6013 suele ir con la pinza del electrodo al negativo; los de inoxidable, al positivo.",
+        "mag": "Gas: argón con CO₂ para acero normal; para inoxidable, argón con un 2 % de CO₂. Hilo macizo con la antorcha al positivo."
+      },
+      "notes": {
+        "bevel": "Con más de 4 mm, bisela los cantos si van a tope y da varias pasadas, limpiando entre una y otra.",
+        "heavy": "Un grueso así suele ser estructura. Que lo calcule y suelde un profesional homologado.",
+        "thin": "Por debajo de 1 mm se agujerea enseguida: suelda por puntos.",
+        "thinStick": "Por debajo de 1,5 mm el electrodo agujerea la chapa con facilidad. Mejor hilo y por puntos.",
+        "castMag": "El hierro fundido se repara mejor con electrodo de níquel. Elige «Electrodo»."
+      },
+      "note": "Son valores para empezar. Prueba siempre antes en un recorte del mismo grueso."
+    },
+    "recipes": {
+      "title": "Qué mezcla usar",
+      "text": "Las partes se miden siempre con el mismo cubo. «1:4» es un cubo de cemento por cuatro de arena.",
+      "mortar": "Mortero (la masa de pegar y revestir)",
+      "concrete": "Hormigón (con grava)",
+      "strength": "Unos {{n}} N/mm² a los 28 días.",
+      "try": "Calcular con esta mezcla"
+    },
+    "metals": {
+      "title": "Qué metal tienes y cómo se suelda",
+      "text": "Antes de encender la máquina, averigua qué es. El imán y la chispa de la radial ayudan mucho.",
+      "metal": "Metal",
+      "clue": "Cómo reconocerlo",
+      "how": "Cómo soldarlo",
+      "mild": {
+        "name": "Hierro o acero normal",
+        "clue": "El imán se pega. Se oxida en rojo. La radial saca chispas largas y amarillas.",
+        "how": "Electrodo E6013 o hilo ER70S-6. Es el más fácil para aprender."
+      },
+      "rebar": {
+        "name": "Corrugado de obra",
+        "clue": "Barras con resaltes, normalmente B 500 S.",
+        "how": "Para una reja o un soporte, electrodo E7018 seco. En la armadura de una estructura no sueldes: se ata con alambre."
+      },
+      "galvanized": {
+        "name": "Galvanizado",
+        "clue": "Gris con manchas brillantes, sin óxido. El imán se pega.",
+        "how": "Quita el zinc unos 5 cm a cada lado. Su humo da fiebre: solo al aire libre y con mascarilla para humos metálicos."
+      },
+      "stainless": {
+        "name": "Acero inoxidable",
+        "clue": "No se oxida. En los más comunes (304 y 316) el imán no se pega o apenas.",
+        "how": "E308L o hilo ER308L; para unirlo a acero normal, E309L. Poco calor."
+      },
+      "cast": {
+        "name": "Hierro fundido",
+        "clue": "Pesado, con grano y sin cantos finos: radiadores, tapas, bancadas. La viruta se deshace.",
+        "how": "Electrodo de níquel, cordones de 2,5 cm y enfriado muy lento. Se agrieta con facilidad."
+      },
+      "aluminium": {
+        "name": "Aluminio",
+        "clue": "Muy ligero y blando. El imán no se pega.",
+        "how": "No sirve nada de esta página: necesita TIG en alterna o MIG con argón puro."
+      }
+    },
+    "guidesTitle": "Tutoriales paso a paso",
+    "guidesText": "Elige uno para ver herramientas, materiales, un dibujo de cada paso y los fallos típicos.",
+    "groups": {
+      "masonry": "Albañilería",
+      "welding": "Soldadura de hierro y acero"
+    },
+    "guide": {
+      "back": "Todos los tutoriales",
+      "levels": {
+        "1": "Fácil",
+        "2": "Media",
+        "3": "Difícil"
+      },
+      "hours": "unas {{n}} h de trabajo",
+      "steps_one": "{{count}} paso",
+      "steps_other": "{{count}} pasos",
+      "loading": "Cargando el tutorial…",
+      "error": "No se pudo cargar el tutorial. Recarga la página.",
+      "tools": "Herramientas",
+      "materials": "Materiales",
+      "safety": "Seguridad",
+      "calc": "Calcular los materiales",
+      "tip": "Consejo:",
+      "mistakes": "Fallos típicos"
+    },
+    "guides": {
+      "mortar": {
+        "title": "Hacer mortero a mano",
+        "summary": "La masa de cemento y arena para pegar ladrillos o enfoscar, mezclada con pala."
+      },
+      "concrete": {
+        "title": "Hacer hormigón en hormigonera",
+        "summary": "En qué orden se echa cada cosa y cómo saber que está en su punto."
+      },
+      "footing": {
+        "title": "Hacer el cimiento de un muro de jardín",
+        "summary": "Una zanja con hormigón y hierro para que un muro bajo no se mueva."
+      },
+      "wall": {
+        "title": "Levantar un muro de ladrillo",
+        "summary": "Del replanteo a las juntas, con el muro recto, a nivel y a plomo."
+      },
+      "render": {
+        "title": "Enfoscar una pared",
+        "summary": "Revestir el ladrillo con mortero liso, con maestras y regla."
+      },
+      "slab": {
+        "title": "Hacer una solera de hormigón",
+        "summary": "Un suelo firme para una caseta, un patio o un aparcamiento."
+      },
+      "tiles": {
+        "title": "Poner baldosas",
+        "summary": "Replanteo, cola con llana dentada, niveles y juntas."
+      },
+      "repair": {
+        "title": "Reparar grietas y agujeros",
+        "summary": "Abrir, limpiar, rellenar y alisar para que no vuelva a salir."
+      },
+      "weldPrep": {
+        "title": "Preparar el puesto y la pieza",
+        "summary": "Protección, fuego, humos y cómo dejar el metal listo antes de soldar."
+      },
+      "weldStick": {
+        "title": "Soldar hierro y acero con electrodo",
+        "summary": "Regular la máquina, cebar el arco y hacer un cordón parejo."
+      },
+      "weldMag": {
+        "title": "Soldar con hilo (MIG/MAG)",
+        "summary": "Gas, hilo y ajustes para chapa y tubo fino sin agujerearlos."
+      },
+      "weldInox": {
+        "title": "Soldar acero inoxidable",
+        "summary": "Qué material de aporte usar y cómo evitar que se deforme o se oxide."
+      },
+      "weldCast": {
+        "title": "Reparar hierro fundido",
+        "summary": "Cerrar una grieta con electrodo de níquel sin abrir otra al lado."
+      }
+    },
+    "safety": {
+      "title": "Antes de empezar",
+      "items": [
+        {
+          "title": "Permiso de obra",
+          "text": "Casi toda obra pequeña necesita avisar al ayuntamiento: comunicación previa, declaración responsable o licencia. Pregunta antes de comprar material."
+        },
+        {
+          "title": "Cuándo llamar a un técnico",
+          "text": "Muros de carga, pilares, vigas, forjados, muros que sujetan tierra y cualquier soldadura que aguante a personas. Esta página no calcula estructuras."
+        },
+        {
+          "title": "Cemento en la piel",
+          "text": "El cemento mojado quema. Usa guantes de goma, gafas y manga larga, y lávate enseguida con agua si te salpica. Con polvo, mascarilla FFP2 o mejor."
+        },
+        {
+          "title": "Frío, calor y lluvia",
+          "text": "Trabaja entre 5 y 30 °C. No hormigones ni enfosques si va a helar o a llover. Con calor, moja el soporte y tapa lo hecho."
+        },
+        {
+          "title": "Fuego al soldar",
+          "text": "Aparta 10 m todo lo que arda, ten un extintor a mano y vigila la zona al menos 30 minutos después del último cordón."
+        },
+        {
+          "title": "Nunca sueldes esto",
+          "text": "Bidones, depósitos o tubos que hayan llevado combustible o productos químicos: pueden explotar aunque parezcan vacíos."
+        },
+        {
+          "title": "Cables y tuberías",
+          "text": "Antes de picar o excavar, localiza luz, agua y gas. Corta la corriente de la zona donde trabajas."
+        }
+      ]
+    },
+    "sources": {
+      "title": "De dónde salen los números",
+      "text": "Las proporciones y los límites vienen de estas fuentes. Las densidades, el agua, los consumos intermedios y las horas son estimaciones; lo que diga el saco o la ficha de tu producto manda.",
+      "fl90": "NBE FL-90: morteros por partes en volumen (norma antigua, orientativa)",
+      "utn": "UTN: apuntes de morteros y hormigones",
+      "ietcc": "Instituto Eduardo Torroja (CSIC): puesta en obra del ladrillo",
+      "sua": "CTE DB SUA 1: medidas de escaleras",
+      "glue": "Holcim: ficha de cemento cola",
+      "trowel": "Sika: llana según el formato de la baldosa",
+      "render": "Weber: ficha de mortero de enfoscado",
+      "dry": "Holcim: ficha de hormigón seco",
+      "safety": "Ibermutua: trabajar con cemento",
+      "rod": "Lincoln Electric: amperios del electrodo E6013",
+      "inox": "Lincoln Electric: electrodo de inoxidable E308L",
+      "mag": "Miller Electric: ajustes de soldadura con hilo",
+      "cast": "Inspenet: soldar hierro fundido",
+      "arc": "INSST, NTP 494: seguridad en la soldadura al arco",
+      "fire": "OSHA 1910.252: fuego y protección de la vista"
+    }
+  },
   "contact": {
     "title": "Contacto",
     "subtitle": "¿Tienes un proyecto en mente o quieres charlar? ¡Contáctame!",
@@ -6772,7 +7208,8 @@
         "other": "Otras páginas",
         "ai": "Inteligencia Artificial",
         "agriculture": "Agricultura",
-        "fuel": "Gasolineras"
+        "fuel": "Gasolineras",
+        "building": "Construcción civil"
       }
     },
     "sponsors": {
@@ -6838,7 +7275,8 @@
         "genealogy": "Genealogía",
         "privacy": "Privacidad",
         "agriculture": "Agricultura",
-        "fuel": "Gasolineras"
+        "fuel": "Gasolineras",
+        "building": "Construcción civil"
       }
     }
   },

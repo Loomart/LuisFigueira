@@ -1,0 +1,117 @@
+/* ---------- Construcción civil (/construccion) ---------- */
+.bd-page {
+  --bd-cement: #8a949e; --bd-sand: #dfb15f; --bd-gravel: #5f6673; --bd-lime: #c9d3c4; --bd-water: #4b9fd6;
+  max-width: 1080px; margin: 0 auto; padding: 2rem 2rem 8rem;
+}
+.bd-page section { display: block; min-height: 0; padding: 0; margin-top: 3.5rem; border: 0; font-size: 1rem; scroll-margin-top: 5.5rem; }
+.bd-page h1 {
+  font-size: clamp(1.9rem, 5vw, 3rem); line-height: 1.15; letter-spacing: -0.02em; padding-bottom: 0.1em;
+  background: var(--gradient); -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.bd-page h2 { font-size: clamp(1.4rem, 3vw, 1.8rem); letter-spacing: -0.02em; line-height: 1.25; margin-bottom: 0.6rem; }
+.bd-page h3 { font-size: 1.12rem; line-height: 1.3; margin: 1.5rem 0 0.6rem; }
+.bd-page h4 { font-size: 1rem; line-height: 1.35; }
+.bd-page section > p, .bd-lead { max-width: 46rem; }
+.bd-hero p { max-width: 46rem; margin-top: 0.5rem; font-size: 1.1rem; color: var(--text-muted); }
+.bd-note { max-width: 46rem; margin-top: 0.8rem; font-size: 0.9rem; line-height: 1.5; color: var(--text-muted); }
+.bd-alert { max-width: 46rem; margin-top: 1rem; padding: 0.6rem 0.85rem; border: 1px solid #d97706; border-radius: 10px; line-height: 1.45; }
+.bd-page a { color: var(--primary-color); text-decoration: underline; }
+.bd-link { min-height: 44px; padding: 0.3rem 0; border: 0; background: none; color: var(--primary-color); font: inherit; font-weight: 600; text-align: left; cursor: pointer; }
+.bd-button { min-height: 44px; margin-top: 1.25rem; padding: 0.5rem 1.1rem; border: 0; border-radius: 10px; background: #4f46e5; color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+
+/* Calculadoras */
+.bd-choice { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+.bd-page section > .bd-choice { margin-top: 1rem; }
+.bd-choice button {
+  display: inline-flex; align-items: center; gap: 0.45rem; min-height: 44px; padding: 0.35rem 0.85rem; border: 1px solid var(--border-color);
+  border-radius: 10px; background: var(--card-bg); color: var(--text-color); font: inherit; font-size: 0.95rem; text-align: left; cursor: pointer;
+}
+.bd-choice button:hover { border-color: var(--primary-color); }
+.bd-choice button[aria-pressed="true"] { border-color: var(--primary-color); background: var(--badge-bg); color: var(--badge-text); font-weight: 600; box-shadow: inset 0 0 0 1px var(--primary-color); }
+.bd-panel { margin-top: 1rem; padding: 1.5rem; border: 1px solid var(--border-color); border-radius: 16px; background: var(--card-bg); }
+.bd-panel .bd-choice + .bd-fields, .bd-panel .bd-lead { margin-top: 1.25rem; }
+.bd-fields { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 1rem; align-items: start; }
+.bd-fields + .bd-fields, .bd-lead + .bd-fields { margin-top: 1rem; }
+.bd-field { display: block; min-width: 0; }
+.bd-field > label, .bd-field > span:first-child { display: block; margin-bottom: 0.3rem; font-size: 0.92rem; font-weight: 600; }
+.bd-field small { display: block; margin-top: 0.3rem; font-size: 0.85rem; line-height: 1.4; color: var(--text-muted); }
+.bd-page input, .bd-page select {
+  width: 100%; min-width: 0; min-height: 44px; padding: 0.45rem 0.7rem; border: 1px solid var(--border-color); border-radius: 10px;
+  background: var(--bg-color); color: var(--text-color); font: inherit; font-size: 1rem;
+}
+.bd-unit { display: flex; align-items: center; gap: 0.5rem; }
+.bd-unit input { flex: 1 1 4rem; }
+.bd-unit select { flex: 0 1 8.5rem; }
+.bd-unit i { flex: none; font-style: normal; font-size: 0.9rem; color: var(--text-muted); }
+.bd-result { margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid var(--border-color); }
+.bd-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 0.5rem 1.5rem; }
+.bd-tile { min-width: 0; }
+.bd-tile span { display: block; font-size: 0.9rem; line-height: 1.35; color: var(--text-muted); }
+.bd-tile strong { display: block; margin: 0.1rem 0; font-size: 1.6rem; line-height: 1.25; letter-spacing: -0.01em; }
+.bd-tile small { display: block; font-size: 0.85rem; line-height: 1.4; color: var(--text-muted); }
+.bd-scroll { margin-top: 1.1rem; overflow-x: auto; }
+.bd-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; line-height: 1.4; }
+.bd-table th, .bd-table td { padding: 0.55rem 0.9rem 0.55rem 0; text-align: left; border-bottom: 1px solid var(--border-color); font-variant-numeric: tabular-nums; }
+.bd-table thead th { font-size: 0.88rem; color: var(--text-muted); font-weight: 600; vertical-align: bottom; }
+.bd-table tbody th { font-weight: 600; white-space: nowrap; }
+.bd-table td:not(:last-child) { white-space: nowrap; }
+.bd-table .is-need td:nth-child(2) { font-weight: 700; }
+.bd-dot { display: inline-block; width: 12px; height: 12px; margin-right: 0.5rem; border-radius: 3px; }
+.bd-dot-cement { background: var(--bd-cement); }
+.bd-dot-lime { background: var(--bd-lime); }
+.bd-dot-sand { background: var(--bd-sand); }
+.bd-dot-gravel { background: var(--bd-gravel); }
+.bd-dot-water { background: var(--bd-water); }
+.bd-stairs { display: block; width: 100%; margin-top: 1.25rem; }
+.bd-stairs path { fill: var(--bd-cement); fill-opacity: 0.35; stroke: var(--text-color); stroke-width: 2; stroke-linejoin: round; }
+
+.bd-metals td, .bd-table.bd-metals td:not(:last-child) { min-width: 15rem; white-space: normal; vertical-align: top; }
+.bd-metals tbody th { vertical-align: top; }
+
+/* Recetas */
+.bd-recipes { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1.5rem 2rem; }
+.bd-recipes li { display: flex; flex-direction: column; }
+.bd-recipes p { margin-top: 0.35rem; line-height: 1.5; }
+.bd-recipes .bd-parts { font-size: 0.9rem; color: var(--text-muted); }
+.bd-recipes .bd-link { margin-top: auto; }
+.bd-bar { display: flex; gap: 2px; height: 12px; margin-top: 0.5rem; }
+.bd-bar i { flex-basis: 0; border-radius: 3px; }
+
+/* Tutoriales */
+.bd-cards { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.25rem; }
+.bd-cards button {
+  display: flex; flex-direction: column; width: 100%; height: 100%; padding: 0 0 1rem; overflow: hidden; border: 1px solid var(--border-color); border-radius: 14px;
+  background: var(--card-bg); color: var(--text-color); font: inherit; text-align: left; cursor: pointer;
+}
+.bd-cards button:hover { border-color: var(--primary-color); }
+.bd-cards svg { display: block; width: 100%; }
+.bd-cards strong, .bd-cards span, .bd-cards small { padding: 0 1rem; }
+.bd-cards strong { margin-top: 0.8rem; line-height: 1.35; }
+.bd-cards span { margin: 0.3rem 0 0.6rem; font-size: 0.93rem; line-height: 1.45; }
+.bd-cards small { margin-top: auto; font-size: 0.85rem; color: var(--text-muted); }
+.bd-guide h3 { margin: 0.5rem 0 0.2rem; font-size: 1.35rem; scroll-margin-top: 6rem; }
+.bd-guide h3:focus { outline: none; }
+.bd-meta { font-size: 0.92rem; color: var(--text-muted); }
+.bd-guide .bd-lead { margin-top: 0.5rem; }
+.bd-lists { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem 2rem; margin-top: 1.25rem; }
+.bd-lists ul, .bd-sources { margin-top: 0.3rem; padding-left: 1.2rem; }
+.bd-lists li, .bd-sources li { margin: 0.25rem 0; line-height: 1.5; }
+.bd-steps { list-style: none; margin-top: 1.75rem; }
+.bd-steps li { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 1.5rem; align-items: center; padding: 1.1rem 0; border-top: 1px solid var(--border-color); }
+.bd-steps h4 { font-size: 1.08rem; }
+.bd-steps p { margin-top: 0.4rem; max-width: 40rem; line-height: 1.6; }
+.bd-steps .bd-tip { font-size: 0.93rem; color: var(--text-muted); }
+.bd-pic svg { display: block; width: 100%; border-radius: 12px; }
+.bd-safety { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.25rem 2.5rem; margin-top: 1rem; }
+.bd-safety dt { font-weight: 600; }
+.bd-safety dd { margin-top: 0.2rem; line-height: 1.55; }
+[data-theme="dark"] .bd-page svg:not(.bd-stairs) { filter: brightness(0.88); }
+
+@media (max-width: 700px) {
+  .bd-page { padding: 1.25rem 1rem 7rem; }
+  .bd-page section { margin-top: 2.75rem; }
+  .bd-panel { padding: 1rem; }
+  .bd-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.9rem 1rem; }
+  .bd-tile strong { font-size: 1.3rem; }
+  .bd-steps li { grid-template-columns: minmax(0, 1fr); gap: 0.8rem; }
+}
