@@ -8,6 +8,7 @@ export const CONSTRUCTION_PAGES = [
   { id: 'music', icon: '🎵', path: '/musica' },
   { id: 'agriculture', icon: '🌱', path: '/agricultura' },
   { id: 'fuel', icon: '⛽', path: '/gasolineras' },
+  { id: 'f1', icon: '🏎️', path: '/formula1' },
   { id: 'contact', icon: '✉️', path: '/contacto' },
   { id: 'games', icon: '🎮', path: '/games' },
   { id: 'stories', icon: '📚', path: '/cuentos' },

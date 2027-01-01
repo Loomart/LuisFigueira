@@ -264,7 +264,11 @@
         "SIGPAC (OGC API, parcelles agricoles en GeoJSON)",
         "API de géolocalisation du navigateur",
         "API des prix des carburants du ministère espagnol (MITECO)",
-        "DATEX II (bornes de recharge de la DGT en XML)"
+        "DATEX II (bornes de recharge de la DGT en XML)",
+        "F1DB (base de données ouverte de Formule 1 en YAML)",
+        "API de Wikimedia (photos et textes libres)",
+        "RSS et Atom (titres et vidéos)",
+        "iCalendar (.ics)"
       ]
     },
     "export": {
@@ -1300,6 +1304,377 @@
       "packed": "Le prix agriculteur est une estimation : seul le prix emballé départ station est publié, en général plus élevé.",
       "last": "Dernière donnée : {{price}}/kg (semaine du {{date}}). Source : Commission européenne.",
       "lastOil": "Calculé à partir de l'huile d'olive vierge : 19 % de rendement et 5 centimes par kilo de trituration. Dernier prix de l'huile : {{price}}/kg (semaine du {{date}}). Source : Commission européenne."
+    }
+  },
+  "f1": {
+    "title": "Formule 1",
+    "intro": "Calendrier, résultats, classements, pilotes, écuries, circuits, actualités et vidéos. Toutes les saisons depuis 1950.",
+    "menu": "Rubriques de Formule 1",
+    "tabs": {
+      "home": "Accueil",
+      "calendar": "Calendrier",
+      "results": "Résultats",
+      "standings": "Classements",
+      "drivers": "Pilotes",
+      "teams": "Écuries",
+      "circuits": "Circuits",
+      "records": "Records",
+      "news": "Actualités",
+      "videos": "Vidéos",
+      "guide": "Guide"
+    },
+    "disclaimer": "Page non officielle, sans lien avec Formula 1, la FIA ni les écuries. F1 et FORMULA 1 sont des marques de Formula One Licensing B.V.",
+    "loading": "Chargement des données…",
+    "error": "Impossible de charger les données.",
+    "retry": "Réessayer",
+    "newTab": "(s’ouvre dans un nouvel onglet)",
+    "notFound": "Introuvable.",
+    "more": "Voir plus",
+    "all": "Tous",
+    "show": "Afficher",
+    "search": "Rechercher",
+    "sortBy": "Trier par",
+    "name": "Nom",
+    "updated": "Mis à jour {{when}}.",
+    "season": "Saison",
+    "prevSeason": "Saison précédente",
+    "nextSeason": "Saison suivante",
+    "round": "Manche {{n}}",
+    "sprint": "Sprint",
+    "driver": "Pilote",
+    "team": "Écurie",
+    "country": "Pays",
+    "pos": "Place",
+    "points": "Points",
+    "champion": "Champion",
+    "career": "Année par année",
+    "noRaces": "Aucune course pour l’instant.",
+    "greatBritain": "Grande-Bretagne",
+    "localTime": "Horaires dans votre fuseau horaire.",
+    "photo": "Photo",
+    "readWiki": "Lire la suite sur Wikipédia",
+    "sessions": {
+      "fp1": "Essais libres 1",
+      "fp2": "Essais libres 2",
+      "fp3": "Essais libres 3",
+      "sq": "Qualifications sprint",
+      "sprint": "Sprint",
+      "quali": "Qualifications",
+      "race": "Course"
+    },
+    "home": {
+      "next": "Prochaine course",
+      "seasonOver": "La saison {{year}} est terminée.",
+      "live": "En cours :",
+      "days": "jours",
+      "hours": "heures",
+      "minutes": "minutes",
+      "seeCalendar": "Voir le calendrier",
+      "last": "Dernière course",
+      "fullResult": "Résultat complet",
+      "seeAll": "Tout voir"
+    },
+    "calendar": {
+      "title": "Calendrier {{year}}",
+      "next": "Suivante",
+      "all": "Toutes",
+      "upcoming": "À venir",
+      "past": "Terminées",
+      "sessions": "Horaires",
+      "laps_one": "{{count}} tour",
+      "laps_other": "{{count}} tours",
+      "download": "Ajouter à mon calendrier",
+      "none": "Aucune course avec ce filtre."
+    },
+    "results": {
+      "title": "Résultats {{year}}",
+      "race": "Grand Prix",
+      "matrix": "Toute la saison",
+      "matrixNote": "Place de chaque pilote à chaque course. Appuyez sur un drapeau pour voir cette course.",
+      "session": "Séance",
+      "grid": "Départ",
+      "laps": "Tours",
+      "time": "Temps",
+      "gained_one": "Gagne {{count}} place",
+      "gained_other": "Gagne {{count}} places",
+      "lost_one": "Perd {{count}} place",
+      "lost_other": "Perd {{count}} places",
+      "pitlane": "Départ depuis la voie des stands",
+      "pole": "Premier sur la grille",
+      "fastest": "Meilleur tour",
+      "pit": "Arrêt le plus rapide",
+      "pitNote": "Le temps d’arrêt compte tout le passage par la voie des stands, pas seulement le changement de pneus.",
+      "dotd": "Pilote du jour",
+      "highlights": "Vidéos de la course",
+      "none": "Cette course n’a pas encore de résultats."
+    },
+    "out": {
+      "DNF": "Abandon",
+      "DNS": "Non partant",
+      "DNQ": "Non qualifié",
+      "DNPQ": "Non préqualifié",
+      "DNP": "N’a pas participé",
+      "DSQ": "Disqualifié",
+      "NC": "Non classé",
+      "EX": "Exclu"
+    },
+    "reasonRaw": "{{text}}",
+    "reasons": {
+      "engine": "Moteur",
+      "power_unit": "Unité de puissance",
+      "collision": "Collision",
+      "collision_damage": "Dégâts après collision",
+      "accident": "Accident",
+      "accident_damage": "Dégâts après accident",
+      "fatal_accident": "Accident mortel",
+      "gearbox": "Boîte de vitesses",
+      "spun_off": "Sortie de piste",
+      "suspension": "Suspension",
+      "electrical": "Problème électrique",
+      "transmission": "Transmission",
+      "brakes": "Freins",
+      "clutch": "Embrayage",
+      "hydraulics": "Circuit hydraulique",
+      "fuel_system": "Circuit de carburant",
+      "turbo": "Turbo",
+      "overheating": "Surchauffe",
+      "ignition": "Allumage",
+      "oil_leak": "Fuite d’huile",
+      "water_leak": "Fuite d’eau",
+      "fuel_leak": "Fuite de carburant",
+      "water_pressure": "Pression d’eau",
+      "oil_pressure": "Pression d’huile",
+      "fuel_pressure": "Pression de carburant",
+      "throttle": "Accélérateur",
+      "out_of_fuel": "Panne d’essence",
+      "wheel": "Roue",
+      "withdrew": "Retrait",
+      "differential": "Différentiel",
+      "tyre": "Pneu",
+      "puncture": "Crevaison",
+      "steering": "Direction",
+      "radiator": "Radiateur",
+      "battery": "Batterie",
+      "undertray": "Fond plat",
+      "mechanical": "Panne mécanique",
+      "power_loss": "Perte de puissance",
+      "illegal_skid_block_wear": "Usure illégale du patin",
+      "car_underweight": "Voiture trop légère",
+      "vibrations": "Vibrations",
+      "injury": "Blessure"
+    },
+    "standings": {
+      "title": "Classements {{year}}",
+      "of": "Championnat",
+      "drivers": "Pilotes",
+      "teams": "Constructeurs",
+      "gap": "Écart",
+      "inChart": "Sur le graphique",
+      "evolution": "Évolution des points",
+      "chartNote": "Choisissez-en jusqu’à {{n}} dans la colonne « Sur le graphique ». Passez le doigt ou la souris pour voir chaque course.",
+      "final": "Classement final.",
+      "partial": "Classement provisoire : la saison n’est pas terminée.",
+      "noTeams": "Pas de classement. Le championnat des constructeurs a commencé en 1958.",
+      "dropped": "Jusqu’en 1990, seuls les meilleurs résultats de chacun comptaient : le total peut être inférieur à la somme des courses."
+    },
+    "stats": {
+      "titles": "Titres mondiaux",
+      "wins": "Victoires",
+      "podiums": "Podiums",
+      "poles": "Poles",
+      "fastest": "Meilleurs tours",
+      "starts": "Courses",
+      "points": "Points",
+      "sprintWins": "Victoires en sprint",
+      "laps": "Tours parcourus",
+      "winRate": "% de victoires",
+      "best": "Meilleure place"
+    },
+    "drivers": {
+      "title": "Pilotes",
+      "grid": "Grille actuelle",
+      "champions": "Champions",
+      "every": "Tous",
+      "back": "Tous les pilotes",
+      "born": "Naissance",
+      "died": "Décès",
+      "ageLabel": "Âge",
+      "age_one": "{{count}} an",
+      "age_other": "{{count}} ans",
+      "years": "En F1",
+      "compare": "Comparer des pilotes",
+      "winsShort_one": "{{count}} victoire",
+      "winsShort_other": "{{count}} victoires",
+      "count_one": "{{count}} pilote",
+      "count_other": "{{count}} pilotes",
+      "duelRace": "Devant en course ({{year}})",
+      "duelQuali": "Devant en qualifications ({{year}})",
+      "ahead": "meilleur",
+      "compareNote": "Le face-à-face par saison compte les courses et qualifications où les deux ont été classés."
+    },
+    "teams": {
+      "now": "Actuelles",
+      "champions": "Championnes",
+      "every": "Toutes",
+      "back": "Toutes les écuries",
+      "lineup": "Pilotes",
+      "car": "Voiture",
+      "engine": "Moteur",
+      "years": "En F1",
+      "before": "Anciens noms",
+      "titlesNote": "Chaque nom compte à part : une écurie renommée ne cumule pas ses anciens résultats. Les titres sont ceux des constructeurs, attribués depuis 1958.",
+      "count_one": "{{count}} écurie",
+      "count_other": "{{count}} écuries"
+    },
+    "circuits": {
+      "now": "Du calendrier actuel",
+      "every": "Tous",
+      "back": "Tous les circuits",
+      "map": "Voir sur la carte",
+      "trackOf": "Tracé de {{name}}",
+      "length": "Longueur",
+      "turns": "Virages",
+      "turnsN_one": "{{count}} virage",
+      "turnsN_other": "{{count}} virages",
+      "type": "Type",
+      "types": {
+        "RACE": "Permanent",
+        "STREET": "Urbain",
+        "ROAD": "Routes"
+      },
+      "direction": "Sens",
+      "dirs": {
+        "CLOCKWISE": "Horaire",
+        "ANTI_CLOCKWISE": "Antihoraire"
+      },
+      "race": "Course",
+      "held": "Grands Prix disputés",
+      "years": "Années",
+      "king": "Pilote le plus victorieux",
+      "kingTeam": "Écurie la plus victorieuse",
+      "winners": "Vainqueurs",
+      "count_one": "{{count}} circuit",
+      "count_other": "{{count}} circuits"
+    },
+    "records": {
+      "stat": "Record",
+      "ever": "De tous les temps",
+      "active": "Actuels seulement",
+      "note": "Données jusqu’à la dernière course de {{year}}.",
+      "rateNote": "Avec 20 courses ou plus.",
+      "pointsNote": "Le barème a beaucoup changé : on marque aujourd’hui bien plus de points qu’avant."
+    },
+    "news": {
+      "text": "Titres de plusieurs médias. Chacun se lit sur son site.",
+      "language": "Langue",
+      "source": "Média",
+      "none": "Aucune actualité avec ces filtres."
+    },
+    "videos": {
+      "text": "Les nouveautés des chaînes officielles et de la presse. Elles s’ouvrent sur YouTube.",
+      "kind": "Durée",
+      "long": "Vidéos",
+      "short": "Courtes",
+      "channel": "Chaîne",
+      "channels": "Chaînes",
+      "none": "Aucune vidéo avec ces filtres."
+    },
+    "guide": {
+      "weekendTitle": "Comment se déroule un week-end",
+      "weekend": [
+        "Normal : trois séances d’essais libres, qualifications le samedi et course le dimanche.",
+        "Avec sprint : une séance d’essais libres et les qualifications sprint le vendredi, course sprint et qualifications le samedi, et course le dimanche.",
+        "Qualifications à 22 voitures : 6 sont éliminées en Q1 et 6 en Q2, et les 10 restantes se disputent la pole en Q3.",
+        "Le sprint est une course courte, d’environ 100 km, qui rapporte aussi des points."
+      ],
+      "pointsTitle": "Points",
+      "pointsText": "Les écuries additionnent les points de leurs deux voitures. Le meilleur tour ne rapporte plus de point depuis 2025. Si la course est écourtée, moins de points sont attribués.",
+      "rulesTitle": "Règles de 2026 et 2027",
+      "rules": [
+        "Aérodynamique active : les ailerons s’ouvrent en ligne droite pour aller plus vite et se ferment en virage pour mieux adhérer.",
+        "Mode dépassement : à moins d’une seconde de la voiture de devant, le pilote dispose de plus d’énergie électrique pour attaquer. Il remplace le DRS.",
+        "Voitures plus petites et légères : 768 kg minimum en 2026, soit 32 kg de moins.",
+        "Moteurs hybrides au carburant durable. En 2027, le moteur thermique prend plus de place : environ 58 % de la puissance, contre 42 % pour l’électrique.",
+        "En 2027, les courses sont un peu plus courtes, environ 290 km au lieu de 305. Monaco reste à 260 km.",
+        "En 2027, il y a 24 courses et 10 sprints."
+      ],
+      "flagsTitle": "Drapeaux",
+      "flags": {
+        "green": "Vert : piste libre.",
+        "yellow": "Jaune : danger, dépassement interdit. Avec deux, il faut être prêt à s’arrêter.",
+        "red": "Rouge : séance arrêtée.",
+        "blue": "Bleu : laissez passer la voiture qui vous prend un tour.",
+        "white": "Blanc : voiture lente devant.",
+        "blackWhite": "Noir et blanc : avertissement pour conduite antisportive.",
+        "black": "Noir : disqualifié.",
+        "chequered": "À damier : fin de la séance."
+      },
+      "tyresTitle": "Pneus",
+      "tyres": {
+        "soft": "Tendre (rouge) : le plus rapide, s’use le plus vite.",
+        "medium": "Médium (jaune) : un compromis.",
+        "hard": "Dur (blanc) : dure le plus longtemps, le plus lent.",
+        "inter": "Intermédiaire (vert) : piste humide.",
+        "wet": "Pluie (bleu) : beaucoup d’eau."
+      },
+      "termsTitle": "Mots clés",
+      "terms": [
+        [
+          "Pole",
+          "La première place sur la grille de départ."
+        ],
+        [
+          "Grille",
+          "L’ordre de départ des voitures."
+        ],
+        [
+          "Undercut",
+          "S’arrêter avant un rival pour le passer grâce aux pneus neufs."
+        ],
+        [
+          "Overcut",
+          "S’arrêter après un rival et gagner du temps sur une piste libre."
+        ],
+        [
+          "Parc fermé",
+          "Dès les qualifications, on ne peut presque plus toucher à la voiture."
+        ],
+        [
+          "Safety car",
+          "Voiture de sécurité : tous suivent en file, sans dépasser."
+        ],
+        [
+          "Stands",
+          "Où les écuries changent les pneus et réparent la voiture."
+        ],
+        [
+          "Grand chelem",
+          "Pole, victoire, meilleur tour et tous les tours en tête."
+        ]
+      ],
+      "linksTitle": "Liens",
+      "groups": {
+        "official": "Officiels",
+        "teams": "Écuries",
+        "more": "Données et autres catégories"
+      },
+      "links": {
+        "formula1": "Formula1.com",
+        "f1tv": "F1 TV",
+        "fia": "FIA",
+        "rules": "Règlement (FIA)",
+        "tickets": "Billets",
+        "f1db": "F1DB (données ouvertes)",
+        "statsf1": "StatsF1",
+        "pirelli": "Pirelli",
+        "wiki": "Wikipédia",
+        "f1academy": "F1 Academy",
+        "f2": "Formule 2",
+        "f3": "Formule 3"
+      },
+      "sourcesTitle": "D’où viennent les données",
+      "sourcesText": "Résultats, classements et tracés : F1DB (CC BY 4.0). Textes de présentation : Wikipédia (CC BY-SA 4.0). Photos : Wikimedia Commons, avec auteur et licence. Actualités et vidéos : les flux publics de chaque média, avec lien vers l’original.",
+      "photoCredits": "Auteurs des photos"
     }
   },
   "fuel": {
@@ -6762,7 +7137,8 @@
         "other": "Autres pages",
         "ai": "Intelligence artificielle",
         "agriculture": "Agriculture",
-        "fuel": "Stations-service"
+        "fuel": "Stations-service",
+        "f1": "Formule 1"
       }
     },
     "sponsors": {
@@ -6828,7 +7204,8 @@
         "genealogy": "Généalogie",
         "privacy": "Confidentialité",
         "agriculture": "Agriculture",
-        "fuel": "Stations-service"
+        "fuel": "Stations-service",
+        "f1": "Formule 1"
       }
     }
   },
@@ -7304,7 +7681,7 @@
       {
         "title": "Services utilisés",
         "paragraphs": [
-          "Supabase stocke les messages de contact, les comptes et les scores, et gère la connexion. Le site est hébergé sur GitHub Pages, dont les serveurs voient ton adresse IP quand ils envoient les pages. Si tu choisis un service de connexion, sa propre politique de confidentialité s'applique à cette étape. La page Crypto charge les prix et les actualités directement depuis CoinGecko et cryptocurrency.cv, qui voient aussi ton adresse IP. La page Généalogie envoie ce que tu cherches (prénom, nom et lieu) à notre service de recherche, hébergé chez Render, qui le transmet à WikiTree ; aucun des deux ne l'enregistre pour notre compte et tous deux voient l'adresse IP de l'auteur de la requête. La page Agriculture ne cherche un lieu que si vous le demandez : le lieu saisi et ses coordonnées approximatives sont envoyés à Open-Meteo et, si vous cherchez une parcelle ou utilisez votre position, cette position exacte ou la référence au SIGPAC (FEGA). Ces services voient votre adresse IP. Les prix et alertes officielles sont chargés depuis GitHub, qui la voit aussi. Si vous acceptez les cookies de préférences ou êtes connecté, le climat de vos derniers lieux est conservé dans votre navigateur. Les données de la parcelle figurent dans l'adresse de la page et ne sont pas conservées. La page Stations-service demande les prix au ministère espagnol de la Transition écologique et les bornes à GitHub : seule la province ou la zone est envoyée, jamais votre position exacte. Si vous saisissez une ville, ce texte est envoyé à Open-Meteo. Ces services voient votre adresse IP. Si vous ouvrez l’itinéraire, Google Maps, Apple Maps ou Waze reçoivent la destination. Si vous acceptez les cookies de préférences ou êtes connecté, le type de véhicule, les filtres et les données de la batterie sont conservés dans votre navigateur ; le lieu ne l’est pas."
+          "Supabase stocke les messages de contact, les comptes et les scores, et gère la connexion. Le site est hébergé sur GitHub Pages, dont les serveurs voient ton adresse IP quand ils envoient les pages. Si tu choisis un service de connexion, sa propre politique de confidentialité s'applique à cette étape. La page Crypto charge les prix et les actualités directement depuis CoinGecko et cryptocurrency.cv, qui voient aussi ton adresse IP. La page Généalogie envoie ce que tu cherches (prénom, nom et lieu) à notre service de recherche, hébergé chez Render, qui le transmet à WikiTree ; aucun des deux ne l'enregistre pour notre compte et tous deux voient l'adresse IP de l'auteur de la requête. La page Agriculture ne cherche un lieu que si vous le demandez : le lieu saisi et ses coordonnées approximatives sont envoyés à Open-Meteo et, si vous cherchez une parcelle ou utilisez votre position, cette position exacte ou la référence au SIGPAC (FEGA). Ces services voient votre adresse IP. Les prix et alertes officielles sont chargés depuis GitHub, qui la voit aussi. Si vous acceptez les cookies de préférences ou êtes connecté, le climat de vos derniers lieux est conservé dans votre navigateur. Les données de la parcelle figurent dans l'adresse de la page et ne sont pas conservées. La page Stations-service demande les prix au ministère espagnol de la Transition écologique et les bornes à GitHub : seule la province ou la zone est envoyée, jamais votre position exacte. Si vous saisissez une ville, ce texte est envoyé à Open-Meteo. Ces services voient votre adresse IP. Si vous ouvrez l’itinéraire, Google Maps, Apple Maps ou Waze reçoivent la destination. Si vous acceptez les cookies de préférences ou êtes connecté, le type de véhicule, les filtres et les données de la batterie sont conservés dans votre navigateur ; le lieu ne l’est pas. La page Formule 1 charge ses données depuis GitHub, les photos depuis Wikimedia Commons et les miniatures des vidéos depuis YouTube (Google) : ces services voient votre adresse IP. Elle n’enregistre rien dans votre navigateur."
         ]
       },
       {

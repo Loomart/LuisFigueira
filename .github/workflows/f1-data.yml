@@ -1,0 +1,54 @@
+name: F1 data
+
+# Prepara para /formula1 los resultados y clasificaciones (F1DB), las fotos y textos (Wikimedia), los titulares (RSS) y
+# los vídeos (YouTube). Los deja en la rama `f1-data`, con un solo commit que se sustituye cada vez, sin tocar `main`
+# ni volver a desplegar la web. Noticias y vídeos cada hora; lo demás, cada 6 horas.
+# GitHub pausa los horarios si el repositorio pasa 60 días sin actividad: se reactiva en la pestaña Actions.
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/f1/data/**', '.github/workflows/f1-data.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: f1-data
+
+jobs:
+  data:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - name: Previous copy
+        run: |
+          mkdir -p /tmp/f1-data
+          git fetch --depth=1 origin f1-data && git archive FETCH_HEAD | tar -x -C /tmp/f1-data || echo "No previous copy"
+      - name: Fetch
+        id: fetch
+        continue-on-error: true
+        run: node scripts/f1/data/fetch.mjs /tmp/f1-data ${{ github.event_name != 'schedule' && '--all' || '' }}
+      - name: Publish to the f1-data branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd /tmp/f1-data
+          test -f index.json || exit 1
+          git init -q -b f1-data
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Datos de Fórmula 1"
+          git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" f1-data
+      - name: Report a failed source
+        if: steps.fetch.outcome == 'failure'
+        run: exit 1

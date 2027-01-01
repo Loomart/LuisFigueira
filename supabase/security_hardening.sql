@@ -40,7 +40,7 @@ declare
   det text := coalesce(p_detail, '');
 begin
   if p_session is null or secs = 0 then return; end if;
-  if p_section not in ('about', 'portfolio', 'cv', 'certifications', 'ai', 'music', 'agriculture', 'fuel', 'contact',
+  if p_section not in ('about', 'portfolio', 'cv', 'certifications', 'ai', 'music', 'agriculture', 'fuel', 'f1', 'contact',
                        'games', 'stories', 'crypto', 'genealogy', 'privacy', 'other') then
     return;
   end if;

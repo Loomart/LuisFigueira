@@ -84,5 +84,8 @@ jobs:
       - name: Fuel stations (prices, charging points, charging time, texts)
         run: npm run verify:fuel
 
+      - name: Formula 1 (F1DB reader, feeds, calculations, texts)
+        run: npm run verify:f1
+
       - name: Voice phrase list is up to date
         run: npm run voice:check
