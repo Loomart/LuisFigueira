@@ -87,7 +87,7 @@ PROJECTS.forEach((p) => {
 });
 
 // Ladrillo: 50 piezas por m² de medio pie (24 × 11,5 × 7 con junta de 1 cm), más las roturas.
-check(brickwork(1).bricks === 54 && Math.abs(brickwork(1).mortar - 0.023) < 0.001, 'las cuentas de ladrillo por m² han cambiado');
+check(brickwork(1).bricks === 55 && Math.abs(brickwork(1).mortar - 0.0223) < 0.001, 'las cuentas de ladrillo por m² han cambiado');
 
 if (errors.size) { console.error([...errors].slice(0, 40).join('\n')); console.error(`\n${errors.size} errores`); process.exit(1); }
 console.log(`OK: ${PROJECTS.length} proyectos, ${count} combinaciones de medidas, textos en ${LANGS.length} idiomas.`);

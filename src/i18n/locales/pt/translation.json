@@ -1884,6 +1884,249 @@
       "cast": "Inspenet: soldar ferro fundido",
       "arc": "INSST, NTP 494: segurança na soldadura por arco",
       "fire": "OSHA 1910.252: fogo e proteção da vista"
+    },
+    "diy": {
+      "title": "Projetos para fazeres tu mesmo",
+      "intro": "Dez projetos de madeira e de tijolo, de uma tarde a vários fins de semana. Escolhe as medidas e vês o desenho de cada passo, os cortes e a lista de compras.",
+      "back": "Todos os projetos",
+      "loading": "A carregar os passos…",
+      "error": "Não foi possível carregar os passos. Recarrega a página.",
+      "levels": {
+        "1": "Fácil",
+        "2": "Médio",
+        "3": "Difícil",
+        "4": "Muito difícil"
+      },
+      "facts": {
+        "level": "Dificuldade",
+        "hours": "Trabalho",
+        "people": "Pessoas",
+        "size": "Medida final"
+      },
+      "hours": "{{a}} a {{b}} h",
+      "drawing": "Desenho de «{{name}}» terminado",
+      "stepDrawing": "Desenho do passo {{n}}: {{title}}",
+      "rotateLeft": "Rodar o desenho para a esquerda",
+      "rotateRight": "Rodar o desenho para a direita",
+      "shownPart": "O desenho mostra um troço de {{m}} m; a lista conta o caminho inteiro.",
+      "size": "Escolhe as medidas",
+      "params": {
+        "length": "Comprimento",
+        "width": "Largura",
+        "depth": "Profundidade",
+        "rows": "Altura",
+        "shelves": "Prateleiras",
+        "layers": "Paletes empilhadas",
+        "glass": "Tampo",
+        "hole": "Aves",
+        "dog": "Tamanho do cão",
+        "columns": "Largura",
+        "bricks": "Largura"
+      },
+      "options": {
+        "glass": {
+          "0": "Sem vidro",
+          "1": "Com vidro"
+        },
+        "hole": {
+          "28": "Chapim-azul, chapim-carvoeiro (28 mm)",
+          "32": "Chapim-real, pardal (32 mm)"
+        },
+        "dog": {
+          "s": "Pequeno",
+          "m": "Médio",
+          "l": "Grande"
+        },
+        "rows": "{{cm}} cm ({{n}} pranchas)",
+        "columns": "{{cm}} cm ({{n}} lajes)",
+        "bricks": "{{cm}} cm ({{n}} tijolos)"
+      },
+      "inside": "Por dentro ficam {{a}} × {{b}} cm e a porta mede {{c}} × {{d}} cm.",
+      "grillSize": "Procura uma grelha e um tabuleiro de cerca de {{a}} × {{b}} cm no máximo.",
+      "shopping": "Lista de compras",
+      "material": "Material",
+      "amount": "Quantidade",
+      "copy": "Copiar a lista",
+      "copied": "Lista copiada",
+      "copyError": "Não foi possível copiar",
+      "shoppingNote": "As quantidades já incluem uma margem para cortes e quebras. Compara as medidas com as que há na tua loja antes de cortar.",
+      "tools": "Ferramentas",
+      "safety": "Antes de começar",
+      "cuts": "Plano de corte",
+      "cutsText": "Cada faixa é uma barra ou uma placa das que se compram. A letra diz que peça sai de cada troço; o tracejado sobra.",
+      "piece": "Peça",
+      "measure": "Medida",
+      "count": "Quantas",
+      "barTitle": "{{name}} de {{len}} m",
+      "times": "{{n}} iguais",
+      "steps": "Passo a passo",
+      "newParts": "Em cada desenho, o que é novo tem a borda laranja.",
+      "newBricks": "Os tijolos novos veem-se mais vivos.",
+      "tip": "Dica",
+      "buckets": "Partes da mistura, medidas com o mesmo balde",
+      "mixTotal": "No total, cerca de {{n}} litros de massa.",
+      "parts": {
+        "cement": "Cimento",
+        "sand": "Areia",
+        "gravel": "Brita",
+        "lime": "Cal"
+      },
+      "sources": "De onde vêm os dados",
+      "sourcesText": "As medidas e os tempos são indicativos.",
+      "mats": {
+        "post": "Poste quadrado 90 × 90 mm",
+        "plank": "Prancha 45 × 140 mm",
+        "batten": "Barrote 45 × 70 mm",
+        "board": "Tábua sem tratamento 20 × 150 mm",
+        "sheet": "Placa de contraplacado de 18 mm, 250 × 125 cm"
+      },
+      "units": {
+        "u": "{{n}}",
+        "bag": "{{n}} sacos de 25 kg",
+        "box": "{{n}}",
+        "L": "{{n}} L",
+        "kg": "{{n}} kg",
+        "m": "{{n}} m",
+        "cm": "{{n}} cm",
+        "m2": "{{n}} m²",
+        "m3": "{{n}} m³"
+      },
+      "materials": {
+        "cement": "Cimento",
+        "sandMix": "Areia lavada para a massa",
+        "gravelMix": "Brita até 20 mm para o betão",
+        "screws40": "Parafusos inoxidáveis 4 × 40 mm",
+        "screws80": "Parafusos inoxidáveis 5 × 80 mm para a pendurar",
+        "rubberStrip": "Tira de borracha para a dobradiça",
+        "lasur": "Velatura de exterior à base de água",
+        "palletEur": "Europaletes 120 × 80 cm (marca HT)",
+        "casters": "Rodas giratórias de cerca de 10 cm de altura, duas com travão",
+        "screws5x40": "Parafusos 5 × 40 mm",
+        "plates": "Chapas de aço perfuradas",
+        "screws4x35": "Parafusos 4 × 35 mm",
+        "screws4x45": "Parafusos inoxidáveis 4 × 45 mm",
+        "sandpaper": "Folhas de lixa (grãos 80 e 120)",
+        "varnish": "Verniz à base de água ou velatura",
+        "glassTop": "Vidro temperado de 8 mm, 120 × 80 cm",
+        "pads": "Batentes de silicone transparentes",
+        "screws6x140": "Parafusos estruturais 6 × 140 mm",
+        "screws6x100": "Parafusos de exterior 6 × 100 mm",
+        "screws6x80": "Parafusos 6 × 80 mm",
+        "rubberFeet": "Pés de borracha para as pernas",
+        "geotextile": "Geotêxtil",
+        "staples": "Caixa de agrafos galvanizados",
+        "gravel": "Gravilha",
+        "soilMix": "Mistura de terra vegetal e composto",
+        "angles": "Esquadros metálicos",
+        "plugs": "Buchas e parafusos para o teu tipo de parede",
+        "battenSmall": "Ripas 40 × 40 mm de 2,4 m para os cantos",
+        "felt": "Tela asfáltica",
+        "feltNails": "Pregos de cabeça larga de 15 mm",
+        "hinges": "Dobradiças inoxidáveis",
+        "slabs40": "Lajes de 40 × 40 × 4 cm",
+        "kerbs": "Lancis de jardim de 1 m",
+        "gravelSub": "Gravilha ou tout-venant para a base",
+        "sandBed": "Areia lavada para assentar",
+        "jointSand": "Areia fina seca para juntas",
+        "skip": "Terra que terás de retirar",
+        "brickSolid": "Tijolos maciços de barro 24 × 11,5 × 7 cm",
+        "brickPerf": "Tijolos perfurados 24 × 11,5 × 7 cm",
+        "mesh": "Malha de aço 15 × 15 cm, 6 mm",
+        "formwork": "Tábua de cofragem",
+        "tray": "Tabuleiro de aço para o carvão",
+        "grill": "Grelha de aço inoxidável",
+        "blocks20": "Blocos maciços de betão 20 × 20 cm",
+        "claddingBoard": "Tábuas macho-fêmea 20 mm, 11,5 cm úteis, 2,4 m",
+        "shingles": "Telha asfáltica",
+        "paintToy": "Tinta de exterior à base de água, própria para brinquedos",
+        "dpm": "Filme grosso de polietileno",
+        "spacers": "Espaçadores para a malha",
+        "lintelDoor": "Lintel de betão de 120 cm",
+        "lintelWindow": "Lintel de betão de 90 cm",
+        "doorSet": "Porta exterior com aro para vão de 80 × 200 cm",
+        "windowSet": "Janela para vão de 60 × 64 cm",
+        "roofPanel": "Painel sandwich de cobertura de 30 mm",
+        "roofScrews": "Parafusos de cobertura com anilha de borracha",
+        "anchors": "Buchas metálicas para tijolo"
+      },
+      "pieces": {
+        "back": "Costas",
+        "side": "Lado",
+        "floor": "Fundo",
+        "front": "Frente",
+        "frontDoor": "Frente com a porta",
+        "roof": "Telhado",
+        "leg": "Perna",
+        "crossbar": "Travessa",
+        "brace": "Reforço",
+        "seat": "Assento",
+        "post": "Poste",
+        "sideLong": "Lado comprido",
+        "sideShort": "Lado curto",
+        "upright": "Prumo",
+        "sideRail": "Travessa lateral",
+        "beam": "Longarina",
+        "shelf": "Prateleira",
+        "frameLong": "Caixilho, lado comprido",
+        "frameShort": "Caixilho, travessa",
+        "joist": "Vigota do chão",
+        "stud": "Prumo de parede",
+        "plate": "Travessa da parede comprida",
+        "plateSide": "Travessa da parede curta",
+        "header": "Verga de porta ou janela",
+        "ridge": "Cumeeira",
+        "rafter": "Caibro ou viga do telhado",
+        "blocking": "Calço entre vigas"
+      },
+      "items": {
+        "birdHouse": {
+          "title": "Caixa-ninho para aves",
+          "summary": "De uma só tábua. Bom primeiro projeto para fazer com crianças."
+        },
+        "palletTable": {
+          "title": "Mesa de paletes",
+          "summary": "Mesa baixa com rodas para a sala ou o terraço."
+        },
+        "raisedBed": {
+          "title": "Canteiro elevado para a horta",
+          "summary": "Caixa de madeira para cultivar sem te baixares tanto."
+        },
+        "bench": {
+          "title": "Banco de jardim",
+          "summary": "Banco maciço sem encosto, à altura de uma cadeira."
+        },
+        "shelf": {
+          "title": "Estante para a oficina",
+          "summary": "Estante resistente de barrotes e contraplacado para garagem ou arrumos."
+        },
+        "dogHouse": {
+          "title": "Casota para o cão",
+          "summary": "Casota elevada do chão, com telhado que se abre para limpar."
+        },
+        "path": {
+          "title": "Caminho de lajes",
+          "summary": "Caminho firme sobre gravilha e areia, sem cimento debaixo das lajes."
+        },
+        "barbecue": {
+          "title": "Churrasqueira de tijolo",
+          "summary": "Para aprender a levantar muros: três paredes baixas, grelha e tabuleiro."
+        },
+        "woodHouse": {
+          "title": "Casinha de madeira",
+          "summary": "Casinha de brincar para o jardim, com chão, janela e telhado de duas águas."
+        },
+        "brickHouse": {
+          "title": "Casinha de tijolo",
+          "summary": "Arrecadação de ferramentas com laje, porta, janela e telhado inclinado."
+        }
+      },
+      "source": {
+        "ispm": "Marcas das paletes: norma NIMF 15 (Ministério da Agricultura de Espanha, em espanhol)",
+        "nest": "Medidas da caixa-ninho (Consumer, Fundación Eroski, em espanhol)",
+        "nestPlace": "Altura, orientação e limpeza da caixa-ninho (Câmara de Madrid, em espanhol)",
+        "slab": "Espessura e cura da laje (Heidelberg Materials, em inglês)",
+        "bbq": "Fiadas da churrasqueira (Homebuilding, em inglês)"
+      }
     }
   },
   "contact": {

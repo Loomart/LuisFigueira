@@ -4,6 +4,7 @@
  * `stage` = fase en la que aparece; `until` = fase en la que desaparece; `cut` = largo que hay que cortar;
  * `sheet` = [ancho, alto] que se corta de un tablero. Lo que no es una pieza (tornillos, arena…) va en `extras`.
  */
+import { wall } from '../works.js';
 import { box, disc, prism } from './geometry.js';
 
 const kit = () => {
@@ -176,10 +177,11 @@ const path = ({ length, columns }) => {
 
 /* ---------- Ladrillo: 24 × 11,5 × 7 cm con junta de 1 cm ---------- */
 export const BRICK = { l: 24, w: 11.5, h: 7, joint: 1, course: 8 };
-const PER_M2 = 1e4 / ((BRICK.l + BRICK.joint) * BRICK.course); // 50
-/** Ladrillos (con 8 % de roturas) y m³ de mortero (con 25 % de pérdidas y huecos) de una pared de medio pie. */
-export const brickwork = (m2) => ({ bricks: Math.ceil(m2 * PER_M2 * 1.08), mortar: m2 * (0.115 - PER_M2 * 0.24 * 0.115 * 0.07) * 1.25 });
-const WALL = { pat: { type: 'brick' } };
+/** Ladrillos y m³ de mortero de una pared de medio pie, con un 10 % de más para roturas y pérdidas. */
+export const brickwork = (m2) => {
+  const w = wall({ length: m2, height: 1, brick: { l: BRICK.l, h: BRICK.h, t: BRICK.w }, joint: BRICK.joint, waste: 0.1 });
+  return { bricks: w.bricks, mortar: w.mortar / 1000 };
+};
 
 /* ---------- 8. Barbacoa ---------- */
 const barbecue = ({ bricks }) => {
@@ -188,14 +190,14 @@ const barbecue = ({ bricks }) => {
   k.add(1, 'timber', box(-12, -12, 0, L + 24, 2, base), { until: 3 }); k.add(1, 'timber', box(-12, D + 10, 0, L + 24, 2, base), { until: 3 });
   [-12, L + 10].forEach((x) => k.add(1, 'timber', box(x, -10, 0, 2, D + 20, base), { until: 3 }));
   k.add(1, 'concrete', box(-10, -10, 0, L + 20, D + 20, base));
-  const z = (n) => base + n * C; const wall = (stage, a, b) => {
+  const z = (n) => base + n * C; const ring = (stage, a, b) => {
     const h = z(b) - z(a);
     k.add(stage, 'brick', box(0, D - t, z(a), L, t, h), { pat: { type: 'brick', off: base } });
     [0, L - t].forEach((x) => k.add(stage, 'brick', box(x, 0, z(a), t, D - t, h), { pat: { type: 'brick', off: base } }));
   };
-  wall(3, 0, 4); wall(4, 4, 7);
+  ring(3, 0, 4); ring(4, 4, 7);
   const ledge = (stage, n) => [t, L - t - 12.5].forEach((x) => seq(3, (i) => k.add(stage, 'brick', box(x, 3 + i * 20, z(n), 12.5, t, 7))));
-  ledge(4, 6); wall(5, 7, 12); ledge(5, 8);
+  ledge(4, 6); ring(5, 7, 12); ledge(5, 8);
   const inner = L - 2 * t;
   k.add(6, 'metal', box(t + 1, 1, z(6) + 7, inner - 2, D - t - 2, 1.2));
   k.add(6, 'grill', box(t + 1, 1, z(8) + 7, inner - 2, D - t - 2, 1), { pat: { type: 'grid', step: 5, faces: 'top' } });
@@ -275,21 +277,21 @@ const brickHouse = ({ length: L, width: W }) => {
   [-e - 2, W + e].forEach((y) => k.add(3, 'timber', box(-e - 2, y, 0, L + 2 * e + 4, 2, z0), { until: 5 })); [-e - 2, L + e].forEach((x) => k.add(3, 'timber', box(x, -e, 0, 2, W + 2 * e, z0), { until: 5 }));
   k.add(4, 'concrete', box(-e, -e, -10, L + 2 * e, W + 2 * e, 10 + z0));
   const pat = { pat: { type: 'brick', off: z0 }, paint: 99 };
-  const wall = (stage, x, y, w, d, a, b) => { if (w > 0.1 && b > a) k.add(stage, 'brick', box(x, y, z0 + a, w, d, b - a), pat); };
+  const run = (stage, x, y, w, d, a, b) => { if (w > 0.1 && b > a) k.add(stage, 'brick', box(x, y, z0 + a, w, d, b - a), pat); };
   const door = { x: 25, w: 80, h: 25 * C }; const S = W - 2 * t; const win = { y: t + (S - 60) / 2, w: 60, a: 13 * C, b: 21 * C };
   const pier = L > 250;
   const band = (stage, a, b) => {
-    wall(stage, 0, 0, door.x, t, a, b); wall(stage, door.x + door.w, 0, L - door.x - door.w, t, a, b);
-    wall(stage, 0, W - t, L, t, a, Math.min(b, Hb)); wall(stage, 0, t, t, S, a, Math.min(b, 22 * C));
-    if (pier) wall(stage, L / 2 - 12, W - 2 * t, 24, t, a, Math.min(b, 22 * C));
-    const lo = Math.min(b, win.a); wall(stage, L - t, t, t, S, a, lo);
+    run(stage, 0, 0, door.x, t, a, b); run(stage, door.x + door.w, 0, L - door.x - door.w, t, a, b);
+    run(stage, 0, W - t, L, t, a, Math.min(b, Hb)); run(stage, 0, t, t, S, a, Math.min(b, 22 * C));
+    if (pier) run(stage, L / 2 - 12, W - 2 * t, 24, t, a, Math.min(b, 22 * C));
+    const lo = Math.min(b, win.a); run(stage, L - t, t, t, S, a, lo);
     const m = [Math.max(a, win.a), Math.min(b, win.b)];
-    wall(stage, L - t, t, t, win.y - t, ...m); wall(stage, L - t, win.y + win.w, t, W - t - win.y - win.w, ...m);
+    run(stage, L - t, t, t, win.y - t, ...m); run(stage, L - t, win.y + win.w, t, W - t - win.y - win.w, ...m);
   };
   band(6, 0, 4 * C); band(7, 4 * C, 25 * C);
   const lintel = (x, y, w, d, a) => k.add(8, 'concrete', box(x, y, z0 + a, w, d, C));
-  lintel(door.x - 20, 0, door.w + 40, t, door.h); wall(8, 0, 0, door.x - 20, t, door.h, door.h + C); wall(8, door.x + door.w + 20, 0, L - door.x - door.w - 20, t, door.h, door.h + C); wall(8, 0, 0, L, t, door.h + C, Hf);
-  lintel(L - t, win.y - 15, t, win.w + 30, win.b); wall(8, L - t, t, t, win.y - 15 - t, win.b, 22 * C); wall(8, L - t, win.y + win.w + 15, t, W - t - win.y - win.w - 15, win.b, 22 * C);
+  lintel(door.x - 20, 0, door.w + 40, t, door.h); run(8, 0, 0, door.x - 20, t, door.h, door.h + C); run(8, door.x + door.w + 20, 0, L - door.x - door.w - 20, t, door.h, door.h + C); run(8, 0, 0, L, t, door.h + C, Hf);
+  lintel(L - t, win.y - 15, t, win.w + 30, win.b); run(8, L - t, t, t, win.y - 15 - t, win.b, 22 * C); run(8, L - t, win.y + win.w + 15, t, W - t - win.y - win.w - 15, win.b, 22 * C);
   // Cubierta a un agua, hacia atrás: los costados se rematan con la pendiente.
   const fall = (Hf - Hb) / (W - t); const line = (y) => z0 + Hf - fall * (y - t);
   const edge = (y) => Math.min(line(y), z0 + Hf);

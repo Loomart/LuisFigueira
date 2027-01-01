@@ -1884,6 +1884,249 @@
       "cast": "Inspenet : souder la fonte",
       "arc": "INSST, NTP 494 : sécurité en soudure à l’arc",
       "fire": "OSHA 1910.252 : feu et protection des yeux"
+    },
+    "diy": {
+      "title": "Projets à faire soi-même",
+      "intro": "Dix projets en bois et en brique, d’un après-midi à plusieurs week-ends. Choisis les dimensions et tu obtiens le dessin de chaque étape, les coupes et la liste d’achats.",
+      "back": "Tous les projets",
+      "loading": "Chargement des étapes…",
+      "error": "Impossible de charger les étapes. Recharge la page.",
+      "levels": {
+        "1": "Facile",
+        "2": "Moyen",
+        "3": "Difficile",
+        "4": "Très difficile"
+      },
+      "facts": {
+        "level": "Difficulté",
+        "hours": "Travail",
+        "people": "Personnes",
+        "size": "Dimensions finales"
+      },
+      "hours": "{{a}} à {{b}} h",
+      "drawing": "Dessin du projet terminé : {{name}}",
+      "stepDrawing": "Dessin de l’étape {{n}} : {{title}}",
+      "rotateLeft": "Tourner le dessin vers la gauche",
+      "rotateRight": "Tourner le dessin vers la droite",
+      "shownPart": "Le dessin montre un tronçon de {{m}} m ; la liste compte toute l’allée.",
+      "size": "Choisis les dimensions",
+      "params": {
+        "length": "Longueur",
+        "width": "Largeur",
+        "depth": "Profondeur",
+        "rows": "Hauteur",
+        "shelves": "Tablettes",
+        "layers": "Palettes empilées",
+        "glass": "Dessus",
+        "hole": "Oiseaux",
+        "dog": "Taille du chien",
+        "columns": "Largeur",
+        "bricks": "Largeur"
+      },
+      "options": {
+        "glass": {
+          "0": "Sans verre",
+          "1": "Avec verre"
+        },
+        "hole": {
+          "28": "Mésange bleue, mésange noire (28 mm)",
+          "32": "Mésange charbonnière, moineau (32 mm)"
+        },
+        "dog": {
+          "s": "Petit",
+          "m": "Moyen",
+          "l": "Grand"
+        },
+        "rows": "{{cm}} cm ({{n}} madriers)",
+        "columns": "{{cm}} cm ({{n}} dalles)",
+        "bricks": "{{cm}} cm ({{n}} briques)"
+      },
+      "inside": "L’intérieur mesure {{a}} × {{b}} cm et la porte {{c}} × {{d}} cm.",
+      "grillSize": "Cherche une grille et un bac d’environ {{a}} × {{b}} cm au maximum.",
+      "shopping": "Liste d’achats",
+      "material": "Matériau",
+      "amount": "Quantité",
+      "copy": "Copier la liste",
+      "copied": "Liste copiée",
+      "copyError": "Copie impossible",
+      "shoppingNote": "Les quantités comprennent déjà une marge pour les coupes et la casse. Compare les dimensions avec celles de ton magasin avant de couper.",
+      "tools": "Outils",
+      "safety": "Avant de commencer",
+      "cuts": "Plan de coupe",
+      "cutsText": "Chaque bande est une barre ou un panneau tel qu’on l’achète. La lettre indique la pièce ; la partie hachurée est la chute.",
+      "piece": "Pièce",
+      "measure": "Dimension",
+      "count": "Combien",
+      "barTitle": "{{name}} de {{len}} m",
+      "times": "{{n}} identiques",
+      "steps": "Étape par étape",
+      "newParts": "Sur chaque dessin, les nouvelles pièces ont un bord orange.",
+      "newBricks": "Les briques neuves sont plus vives.",
+      "tip": "Astuce",
+      "buckets": "Parts du mélange, mesurées avec le même seau",
+      "mixTotal": "Environ {{n}} litres de mélange au total.",
+      "parts": {
+        "cement": "Ciment",
+        "sand": "Sable",
+        "gravel": "Gravier",
+        "lime": "Chaux"
+      },
+      "sources": "D’où viennent les données",
+      "sourcesText": "Les dimensions et les durées sont indicatives.",
+      "mats": {
+        "post": "Poteau carré 90 × 90 mm",
+        "plank": "Madrier 45 × 140 mm",
+        "batten": "Tasseau 45 × 70 mm",
+        "board": "Planche non traitée 20 × 150 mm",
+        "sheet": "Panneau de contreplaqué 18 mm, 250 × 125 cm"
+      },
+      "units": {
+        "u": "{{n}}",
+        "bag": "{{n}} sacs de 25 kg",
+        "box": "{{n}}",
+        "L": "{{n}} L",
+        "kg": "{{n}} kg",
+        "m": "{{n}} m",
+        "cm": "{{n}} cm",
+        "m2": "{{n}} m²",
+        "m3": "{{n}} m³"
+      },
+      "materials": {
+        "cement": "Ciment",
+        "sandMix": "Sable lavé pour le mélange",
+        "gravelMix": "Gravier jusqu’à 20 mm pour le béton",
+        "screws40": "Vis inox 4 × 40 mm",
+        "screws80": "Vis inox 5 × 80 mm pour l’accrocher",
+        "rubberStrip": "Bande de caoutchouc pour la charnière",
+        "lasur": "Lasure d’extérieur à l’eau",
+        "palletEur": "Palettes Europe 120 × 80 cm (marque HT)",
+        "casters": "Roulettes pivotantes d’environ 10 cm de haut, deux à frein",
+        "screws5x40": "Vis 5 × 40 mm",
+        "plates": "Plaques d’acier perforées",
+        "screws4x35": "Vis 4 × 35 mm",
+        "screws4x45": "Vis inox 4 × 45 mm",
+        "sandpaper": "Feuilles abrasives (grains 80 et 120)",
+        "varnish": "Vernis à l’eau ou lasure",
+        "glassTop": "Verre trempé de 8 mm, 120 × 80 cm",
+        "pads": "Patins transparents en silicone",
+        "screws6x140": "Vis de charpente 6 × 140 mm",
+        "screws6x100": "Vis d’extérieur 6 × 100 mm",
+        "screws6x80": "Vis 6 × 80 mm",
+        "rubberFeet": "Patins en caoutchouc pour les pieds",
+        "geotextile": "Géotextile",
+        "staples": "Boîte d’agrafes galvanisées",
+        "gravel": "Gravier",
+        "soilMix": "Mélange de terre végétale et de compost",
+        "angles": "Équerres métalliques",
+        "plugs": "Chevilles et vis adaptées à ton mur",
+        "battenSmall": "Tasseaux 40 × 40 mm de 2,4 m pour les angles",
+        "felt": "Feutre bitumé",
+        "feltNails": "Clous à tête large de 15 mm",
+        "hinges": "Charnières inox",
+        "slabs40": "Dalles de 40 × 40 × 4 cm",
+        "kerbs": "Bordures de jardin de 1 m",
+        "gravelSub": "Gravier ou grave pour la base",
+        "sandBed": "Sable lavé pour le lit de pose",
+        "jointSand": "Sable fin et sec pour joints",
+        "skip": "Terre à évacuer",
+        "brickSolid": "Briques pleines en terre cuite 24 × 11,5 × 7 cm",
+        "brickPerf": "Briques perforées 24 × 11,5 × 7 cm",
+        "mesh": "Treillis soudé 15 × 15 cm, 6 mm",
+        "formwork": "Planche de coffrage",
+        "tray": "Bac en acier pour le charbon",
+        "grill": "Grille en acier inoxydable",
+        "blocks20": "Blocs de béton pleins 20 × 20 cm",
+        "claddingBoard": "Planches à rainure et languette 20 mm, 11,5 cm utiles, 2,4 m",
+        "shingles": "Bardeaux bitumés",
+        "paintToy": "Peinture d’extérieur à l’eau, adaptée aux jouets",
+        "dpm": "Film polyéthylène épais",
+        "spacers": "Cales pour le treillis",
+        "lintelDoor": "Linteau en béton de 120 cm",
+        "lintelWindow": "Linteau en béton de 90 cm",
+        "doorSet": "Porte extérieure avec cadre pour ouverture de 80 × 200 cm",
+        "windowSet": "Fenêtre pour ouverture de 60 × 64 cm",
+        "roofPanel": "Panneau sandwich de toiture de 30 mm",
+        "roofScrews": "Vis de toiture à rondelle caoutchouc",
+        "anchors": "Chevilles métalliques pour brique"
+      },
+      "pieces": {
+        "back": "Dos",
+        "side": "Côté",
+        "floor": "Fond",
+        "front": "Façade",
+        "frontDoor": "Façade avec la porte",
+        "roof": "Toit",
+        "leg": "Pied",
+        "crossbar": "Traverse",
+        "brace": "Renfort",
+        "seat": "Assise",
+        "post": "Poteau",
+        "sideLong": "Grand côté",
+        "sideShort": "Petit côté",
+        "upright": "Montant",
+        "sideRail": "Traverse latérale",
+        "beam": "Longeron",
+        "shelf": "Tablette",
+        "frameLong": "Cadre, grand côté",
+        "frameShort": "Cadre, traverse",
+        "joist": "Solive",
+        "stud": "Montant de mur",
+        "plate": "Lisse du grand mur",
+        "plateSide": "Lisse du petit mur",
+        "header": "Linteau de porte ou fenêtre",
+        "ridge": "Faîtière",
+        "rafter": "Chevron",
+        "blocking": "Cale entre chevrons"
+      },
+      "items": {
+        "birdHouse": {
+          "title": "Nichoir à oiseaux",
+          "summary": "Avec une seule planche. Un bon premier projet à faire avec des enfants."
+        },
+        "palletTable": {
+          "title": "Table en palettes",
+          "summary": "Table basse à roulettes pour le salon ou la terrasse."
+        },
+        "raisedBed": {
+          "title": "Bac potager surélevé",
+          "summary": "Un bac en bois pour cultiver sans trop se baisser."
+        },
+        "bench": {
+          "title": "Banc de jardin",
+          "summary": "Banc massif sans dossier, à hauteur de chaise."
+        },
+        "shelf": {
+          "title": "Étagère d’atelier",
+          "summary": "Étagère robuste en tasseaux et contreplaqué pour garage ou débarras."
+        },
+        "dogHouse": {
+          "title": "Niche pour chien",
+          "summary": "Niche surélevée, avec un toit qui s’ouvre pour le nettoyage."
+        },
+        "path": {
+          "title": "Allée en dalles",
+          "summary": "Allée solide sur gravier et sable, sans ciment sous les dalles."
+        },
+        "barbecue": {
+          "title": "Barbecue en brique",
+          "summary": "Pour apprendre à maçonner : trois murets, une grille et un bac."
+        },
+        "woodHouse": {
+          "title": "Cabane en bois",
+          "summary": "Cabane de jeu pour le jardin, avec plancher, fenêtre et toit à deux pans."
+        },
+        "brickHouse": {
+          "title": "Petit abri en brique",
+          "summary": "Abri à outils avec dalle, porte, fenêtre et toit en pente."
+        }
+      },
+      "source": {
+        "ispm": "Marques des palettes : norme NIMP 15 (ministère espagnol de l’Agriculture, en espagnol)",
+        "nest": "Dimensions du nichoir (Consumer, Fundación Eroski, en espagnol)",
+        "nestPlace": "Hauteur, orientation et nettoyage du nichoir (Ville de Madrid, en espagnol)",
+        "slab": "Épaisseur et cure de la dalle (Heidelberg Materials, en anglais)",
+        "bbq": "Rangs du barbecue (Homebuilding, en anglais)"
+      }
     }
   },
   "contact": {

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { copyText } from '../../../lib/copyText';
-import { MIX, mixItems } from '../../../lib/building/diy/mix';
+import { MIX, mixItems, mixLitres } from '../../../lib/building/diy/mix';
 import { defaults, letterPieces, plan as planOf } from '../../../lib/building/diy/projects';
 import Buckets from './Buckets';
 import CutPlan from './CutPlan';
@@ -59,7 +59,7 @@ const Project = ({ project, lang, d, f, onBack }) => {
 
   const picture = (kind, i, heading) => {
     if (kind === 'cuts') return <CutPlan plan={plan} rows={rows} d={d} f={f} />;
-    if (MIX[kind]) return <Buckets parts={MIX[kind]} d={d} />;
+    if (MIX[kind]) return <><Buckets parts={MIX[kind]} d={d} /><p className="dy-note dy-total">{d('mixTotal', { n: f.int(Math.ceil(mixLitres(plan.mix, kind) / 5) * 5) })}</p></>;
     return <Scene model={model} stage={kind} mark label={d('stepDrawing', { n: i + 1, title: heading })} />;
   };
 

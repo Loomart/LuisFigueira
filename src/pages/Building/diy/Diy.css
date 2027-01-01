@@ -73,6 +73,7 @@
 .dy-tip { margin-top: 0.7rem; color: var(--text-muted); }
 .dy-buckets { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; justify-content: center; text-align: center; font-size: 0.92rem; }
 .dy-buckets span { display: flex; justify-content: center; gap: 0.25rem; margin-bottom: 0.35rem; }
+.dy-total { text-align: center; }
 .dy-bucket { width: 42px; }
 .dy-handle { fill: none; stroke: var(--text-muted); stroke-width: 2; }
 .dy-pail { fill: #5b6b7d; }

@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next';
 import useDocumentTitle from '../../hooks/useDocumentTitle';
 import { GROUPS, GUIDES } from '../../data/building/guides';
 import { MIXES } from '../../lib/building/mixes';
+import DiyProjects from './diy';
 import Guide from './Guide';
 import MixCalc from './MixCalc';
 import { ConcreteCalc, RenderCalc, StairsCalc, TilesCalc, WallCalc, WeldCalc } from './WorkCalcs';
@@ -136,6 +137,11 @@ const Building = () => {
             ))}
           </>
         )}
+      </section>
+
+      <section aria-labelledby="bd-diy">
+        <h2 id="bd-diy">{b('diy.title')}</h2>
+        <DiyProjects />
       </section>
 
       <section aria-labelledby="bd-safety">
