@@ -20,6 +20,7 @@
     "verify:nativity": "node scripts/nativity/verify.mjs",
     "verify:stories": "node scripts/stories/verify.mjs",
     "verify:beat-maker": "node scripts/music/verify.mjs",
+    "verify:ai-projects": "node scripts/ai/verify.mjs",
     "voice:inventory": "node scripts/voice/inventory.mjs",
     "voice:check": "node scripts/voice/inventory.mjs --check",
     "voice:missing": "node scripts/voice/missing.mjs"

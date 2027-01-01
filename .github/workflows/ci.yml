@@ -75,5 +75,8 @@ jobs:
       - name: Beat maker (sounds, timeline, WAV, texts)
         run: npm run verify:beat-maker
 
+      - name: Mini proyectos de IA (150 skills en 4 idiomas, scripts y datos)
+        run: npm run verify:ai-projects
+
       - name: Voice phrase list is up to date
         run: npm run voice:check

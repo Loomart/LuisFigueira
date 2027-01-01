@@ -1,0 +1,682 @@
+[
+ {
+  "skill": "garden-week",
+  "icon": "🌱",
+  "cron": "0 8 * * 1",
+  "files": [
+   "data/garden.md"
+  ],
+  "es": {
+   "title": "Tareas de la semana",
+   "text": "Dice qué toca esta semana en el huerto o jardín según el mes, el clima y lo plantado.",
+   "use": "Úsala cuando se pregunte qué toca hacer en el huerto o jardín.",
+   "steps": [
+    "Lee data/garden.md: clima, plantas y últimas tareas. Mira la fecha.",
+    "Propón como mucho seis tareas, por urgencia y con minutos.",
+    "Ten en cuenta heladas y lluvia si te digo la previsión.",
+    "Si no conoces una planta, dilo en vez de adivinar."
+   ],
+   "result": "1. Podar los rosales (40 min)\n2. Proteger el limonero de la helada (15 min)\n3. Sembrar ajos (20 min)\n\nPuede esperar: abonar",
+   "data": {
+    "garden.md": "- Clima: interior, heladas hasta marzo\n- Plantas: rosales, limonero, bancal vacío\n- Hecho: abono en noviembre"
+   }
+  },
+  "en": {
+   "title": "This week's jobs",
+   "text": "Says what to do this week in the vegetable plot or garden by month, climate and plants.",
+   "use": "Use it when asked what needs doing in the garden.",
+   "steps": [
+    "Read data/garden.md: climate, plants and recent jobs. Check the date.",
+    "Suggest six jobs at most, by urgency and with minutes.",
+    "Allow for frost and rain if I give you the forecast.",
+    "If you do not know a plant, say so instead of guessing."
+   ],
+   "result": "1. Prune the roses (40 min)\n2. Protect the lemon tree from frost (15 min)\n3. Plant garlic (20 min)\n\nCan wait: feeding",
+   "data": {
+    "garden.md": "- Climate: inland, frost until March\n- Plants: roses, lemon tree, empty bed\n- Done: fed in November"
+   }
+  },
+  "pt": {
+   "title": "Tarefas da semana",
+   "text": "Diz o que fazer esta semana na horta ou jardim conforme o mês, o clima e o plantado.",
+   "use": "Usar quando se perguntar o que fazer na horta ou jardim.",
+   "steps": [
+    "Lê data/garden.md: clima, plantas e últimas tarefas. Vê a data.",
+    "Propõe no máximo seis tarefas, por urgência e com minutos.",
+    "Tem em conta geadas e chuva se te disser a previsão.",
+    "Se não conheceres uma planta, diz em vez de adivinhar."
+   ],
+   "result": "1. Podar as roseiras (40 min)\n2. Proteger o limoeiro da geada (15 min)\n3. Plantar alhos (20 min)\n\nPode esperar: adubar",
+   "data": {
+    "garden.md": "- Clima: interior, geadas até março\n- Plantas: roseiras, limoeiro, canteiro vazio\n- Feito: adubo em novembro"
+   }
+  },
+  "fr": {
+   "title": "Travaux de la semaine",
+   "text": "Dit quoi faire cette semaine au potager ou au jardin selon le mois, le climat et les plantes.",
+   "use": "À utiliser quand on demande quoi faire au potager ou au jardin.",
+   "steps": [
+    "Lis data/garden.md : climat, plantes et derniers travaux. Regarde la date.",
+    "Propose six tâches maximum, par urgence et avec les minutes.",
+    "Tiens compte du gel et de la pluie si je donne la météo.",
+    "Si tu ne connais pas une plante, dis-le au lieu de deviner."
+   ],
+   "result": "1. Tailler les rosiers (40 min)\n2. Protéger le citronnier du gel (15 min)\n3. Planter l’ail (20 min)\n\nPeut attendre : l’engrais",
+   "data": {
+    "garden.md": "- Climat : intérieur, gel jusqu’en mars\n- Plantes : rosiers, citronnier, carré vide\n- Fait : engrais en novembre"
+   }
+  }
+ },
+ {
+  "skill": "planting-plan",
+  "icon": "🗺️",
+  "files": [],
+  "es": {
+   "title": "Plan de siembra",
+   "text": "Reparte los cultivos por bancales con rotación, distancias y fechas.",
+   "use": "Úsala cuando se planee el huerto.",
+   "steps": [
+    "Espacio, época y personas: $ARGUMENTS. Lee data/garden.md si existe.",
+    "No repitas familia en el bancal donde estuvo el año pasado.",
+    "Da distancias, número de plantas y cuándo sembrar y recoger.",
+    "Propón siembras escalonadas para no recoger todo a la vez.",
+    "Recuerda comprobar las fechas con el clima de la zona."
+   ],
+   "result": "Bancal 1: 8 tomates a 50 cm, albahaca\nBancal 2: judías (antes hubo tomate)\nBancal 3: lechugas, 6 cada dos semanas",
+   "args": "3 bancales de 2 x 1 m, primavera, 4 personas"
+  },
+  "en": {
+   "title": "Planting plan",
+   "text": "Shares crops between beds with rotation, spacing and dates.",
+   "use": "Use it when planning the vegetable plot.",
+   "steps": [
+    "Space, season and people: $ARGUMENTS. Read data/garden.md if it exists.",
+    "Do not repeat a plant family in the bed it was in last year.",
+    "Give spacing, number of plants and when to sow and harvest.",
+    "Suggest staggered sowing so not everything is ready at once.",
+    "Remind me to check dates against the local climate."
+   ],
+   "result": "Bed 1: 8 tomatoes at 50 cm, basil\nBed 2: beans (tomatoes were here)\nBed 3: lettuce, 6 every two weeks",
+   "args": "3 beds of 2 x 1 m, spring, 4 people"
+  },
+  "pt": {
+   "title": "Plano de sementeira",
+   "text": "Reparte as culturas por canteiros com rotação, distâncias e datas.",
+   "use": "Usar quando se planear a horta.",
+   "steps": [
+    "Espaço, época e pessoas: $ARGUMENTS. Lê data/garden.md se existir.",
+    "Não repitas a família no canteiro onde esteve no ano passado.",
+    "Dá distâncias, número de plantas e quando semear e colher.",
+    "Propõe sementeiras escalonadas para não colher tudo ao mesmo tempo.",
+    "Lembra de confirmar as datas com o clima da zona."
+   ],
+   "result": "Canteiro 1: 8 tomateiros a 50 cm, manjericão\nCanteiro 2: feijão-verde (antes houve tomate)\nCanteiro 3: alfaces, 6 a cada duas semanas",
+   "args": "3 canteiros de 2 x 1 m, primavera, 4 pessoas"
+  },
+  "fr": {
+   "title": "Plan de culture",
+   "text": "Répartit les cultures par carré avec rotation, distances et dates.",
+   "use": "À utiliser quand on planifie le potager.",
+   "steps": [
+    "Espace, saison et personnes : $ARGUMENTS. Lis data/garden.md s’il existe.",
+    "Ne remets pas une famille dans le carré de l’an dernier.",
+    "Donne les distances, le nombre de plants et quand semer et récolter.",
+    "Propose des semis échelonnés pour ne pas tout récolter d’un coup.",
+    "Rappelle de vérifier les dates selon le climat local."
+   ],
+   "result": "Carré 1 : 8 tomates à 50 cm, basilic\nCarré 2 : haricots (tomates l’an dernier)\nCarré 3 : laitues, 6 toutes les deux semaines",
+   "args": "3 carrés de 2 x 1 m, printemps, 4 personnes"
+  }
+ },
+ {
+  "skill": "watering-plan",
+  "icon": "💧",
+  "cron": "0 7 * * 1",
+  "files": [
+   "data/watering.md"
+  ],
+  "es": {
+   "title": "Plan de riego",
+   "text": "Calcula qué regar y cuándo según el tipo de planta, la maceta y la previsión que le des.",
+   "use": "Úsala cuando se pregunte cuándo regar.",
+   "steps": [
+    "Lee data/watering.md: zonas, plantas y último riego.",
+    "Propón días y cantidad por zona, al amanecer o al atardecer.",
+    "Si te digo que va a llover, quita esos riegos.",
+    "Di cómo comprobarlo con el dedo antes de regar."
+   ],
+   "result": "Macetas: lunes y jueves, 1 litro cada una\nBancal: miércoles, riego lento de 30 min\nCactus: nada este mes",
+   "data": {
+    "watering.md": "- Macetas al sol: 6, regadas el viernes\n- Bancal: goteo\n- Cactus: interior"
+   }
+  },
+  "en": {
+   "title": "Watering plan",
+   "text": "Works out what to water and when by type of plant, pot and the forecast you give it.",
+   "use": "Use it when asked when to water.",
+   "steps": [
+    "Read data/watering.md: zones, plants and last watering.",
+    "Suggest days and amount per zone, at dawn or dusk.",
+    "If I say it will rain, remove those waterings.",
+    "Say how to check with a finger before watering."
+   ],
+   "result": "Pots: Monday and Thursday, 1 litre each\nBed: Wednesday, slow watering for 30 min\nCactus: nothing this month",
+   "data": {
+    "watering.md": "- Pots in the sun: 6, watered on Friday\n- Bed: drip\n- Cactus: indoors"
+   }
+  },
+  "pt": {
+   "title": "Plano de rega",
+   "text": "Calcula o que regar e quando conforme o tipo de planta, o vaso e a previsão que lhe der.",
+   "use": "Usar quando se perguntar quando regar.",
+   "steps": [
+    "Lê data/watering.md: zonas, plantas e última rega.",
+    "Propõe dias e quantidade por zona, ao amanhecer ou ao fim do dia.",
+    "Se te disser que vai chover, retira essas regas.",
+    "Diz como confirmar com o dedo antes de regar."
+   ],
+   "result": "Vasos: segunda e quinta, 1 litro cada\nCanteiro: quarta, rega lenta de 30 min\nCato: nada este mês",
+   "data": {
+    "watering.md": "- Vasos ao sol: 6, regados na sexta\n- Canteiro: gota a gota\n- Cato: interior"
+   }
+  },
+  "fr": {
+   "title": "Plan d’arrosage",
+   "text": "Calcule quoi arroser et quand selon la plante, le pot et la météo que vous donnez.",
+   "use": "À utiliser quand on demande quand arroser.",
+   "steps": [
+    "Lis data/watering.md : zones, plantes et dernier arrosage.",
+    "Propose jours et quantité par zone, à l’aube ou au soir.",
+    "Si j’annonce de la pluie, retire ces arrosages.",
+    "Dis comment vérifier avec le doigt avant d’arroser."
+   ],
+   "result": "Pots : lundi et jeudi, 1 litre chacun\nCarré : mercredi, arrosage lent de 30 min\nCactus : rien ce mois-ci",
+   "data": {
+    "watering.md": "- Pots au soleil : 6, arrosés vendredi\n- Carré : goutte-à-goutte\n- Cactus : intérieur"
+   }
+  }
+ },
+ {
+  "skill": "plant-problems",
+  "icon": "🐛",
+  "args": "photos/tomato-leaf.jpg",
+  "files": [],
+  "es": {
+   "title": "Qué le pasa a mi planta",
+   "text": "Mira la foto, da las causas más probables y empieza por el remedio más suave.",
+   "use": "Úsala cuando una planta tenga mal aspecto.",
+   "steps": [
+    "Mira la foto $ARGUMENTS y describe lo que ves.",
+    "Pregunta riego, sol y desde cuándo antes de decidir.",
+    "Da hasta tres causas con su probabilidad y cómo distinguirlas.",
+    "Empieza por remedios sin productos. Si hace falta uno, di que se lea la etiqueta.",
+    "Avisa de que una foto no basta para estar seguro."
+   ],
+   "result": "Veo: manchas marrones con borde amarillo en hojas bajas\nProbable: hongo por humedad (alta), falta de potasio (baja)\nPrimero: quitar esas hojas y no mojar las demás"
+  },
+  "en": {
+   "title": "What is wrong with my plant",
+   "text": "Looks at the photo, gives the most likely causes and starts with the gentlest remedy.",
+   "use": "Use it when a plant looks unwell.",
+   "steps": [
+    "Look at the photo $ARGUMENTS and describe what you see.",
+    "Ask about watering, sun and since when before deciding.",
+    "Give up to three causes with their likelihood and how to tell them apart.",
+    "Start with remedies without products. If one is needed, say to read the label.",
+    "Warn that a photo is not enough to be sure."
+   ],
+   "result": "I see: brown spots with yellow edges on lower leaves\nLikely: fungus from damp (high), lack of potassium (low)\nFirst: remove those leaves and keep the rest dry"
+  },
+  "pt": {
+   "title": "O que tem a minha planta",
+   "text": "Vê a foto, dá as causas mais prováveis e começa pelo remédio mais suave.",
+   "use": "Usar quando uma planta tiver mau aspeto.",
+   "steps": [
+    "Vê a foto $ARGUMENTS e descreve o que vês.",
+    "Pergunta rega, sol e desde quando antes de decidir.",
+    "Dá até três causas com a probabilidade e como distingui-las.",
+    "Começa por remédios sem produtos. Se for preciso um, diz para ler o rótulo.",
+    "Avisa que uma foto não chega para ter a certeza."
+   ],
+   "result": "Vejo: manchas castanhas com borda amarela nas folhas de baixo\nProvável: fungo por humidade (alta), falta de potássio (baixa)\nPrimeiro: retirar essas folhas e não molhar as outras"
+  },
+  "fr": {
+   "title": "Qu’a donc ma plante",
+   "text": "Regarde la photo, donne les causes probables et commence par le remède le plus doux.",
+   "use": "À utiliser quand une plante a mauvaise mine.",
+   "steps": [
+    "Regarde la photo $ARGUMENTS et décris ce que tu vois.",
+    "Demande arrosage, soleil et depuis quand avant de conclure.",
+    "Donne jusqu’à trois causes avec leur probabilité et comment les distinguer.",
+    "Commence par des remèdes sans produit. S’il en faut un, dis de lire l’étiquette.",
+    "Précise qu’une photo ne suffit pas pour être sûr."
+   ],
+   "result": "Je vois : taches brunes au bord jaune sur les feuilles du bas\nProbable : champignon dû à l’humidité (forte), manque de potassium (faible)\nD’abord : retirer ces feuilles et garder les autres au sec"
+  }
+ },
+ {
+  "skill": "harvest-log",
+  "icon": "🧺",
+  "cron": "0 9 1 * *",
+  "front": [
+   "allowed-tools: Bash(python3 \"${CLAUDE_SKILL_DIR}/scripts/total.py\" *)"
+  ],
+  "files": [
+   "scripts/total.py",
+   "data/harvest.csv"
+  ],
+  "es": {
+   "title": "Registro de cosecha",
+   "text": "Suma lo recogido por cultivo y dice qué conviene repetir el año que viene.",
+   "use": "Úsala cuando se pregunte cuánto se ha recogido.",
+   "steps": [
+    "Ejecuta: python3 \"${CLAUDE_SKILL_DIR}/scripts/total.py\" data/harvest.csv crop kg",
+    "Usa las cifras y fechas del script tal cual. No calcules nada por tu cuenta.",
+    "Compara con el espacio de cada cultivo si está en data/garden.md.",
+    "Di qué repetir, qué reducir y una receta o conserva para lo que sobra."
+   ],
+   "result": "Tomate 11,50 kg · Calabacín 6,00 kg · Judía 1,80 kg\nTotal: 19,30 kg\n\nReducir calabacín: sobró casi la mitad",
+   "data": {
+    "harvest.csv": "date,crop,kg,note\n2026-08-02,Tomate,4.5,\n2026-08-09,Tomate,7,\n2026-08-09,Calabacín,6,sobró la mitad\n2026-08-15,Judía,1.8,"
+   }
+  },
+  "en": {
+   "title": "Harvest log",
+   "text": "Adds up what was picked by crop and says what to repeat next year.",
+   "use": "Use it when asked how much was harvested.",
+   "steps": [
+    "Run: python3 \"${CLAUDE_SKILL_DIR}/scripts/total.py\" data/harvest.csv crop kg",
+    "Use the script's figures and dates as they are. Do not work anything out yourself.",
+    "Compare with the space each crop takes if it is in data/garden.md.",
+    "Say what to repeat, what to reduce and one recipe or preserve for what is left over."
+   ],
+   "result": "Tomato 11.50 kg · Courgette 6.00 kg · Bean 1.80 kg\nTotal: 19.30 kg\n\nReduce courgettes: almost half was left over",
+   "data": {
+    "harvest.csv": "date,crop,kg,note\n2026-08-02,Tomato,4.5,\n2026-08-09,Tomato,7,\n2026-08-09,Courgette,6,half left over\n2026-08-15,Bean,1.8,"
+   }
+  },
+  "pt": {
+   "title": "Registo de colheita",
+   "text": "Soma o que se colheu por cultura e diz o que convém repetir no próximo ano.",
+   "use": "Usar quando se perguntar quanto se colheu.",
+   "steps": [
+    "Executa: python3 \"${CLAUDE_SKILL_DIR}/scripts/total.py\" data/harvest.csv crop kg",
+    "Usa os números e as datas do script tal como estão. Não calcules nada por ti.",
+    "Compara com o espaço de cada cultura se estiver em data/garden.md.",
+    "Diz o que repetir, o que reduzir e uma receita ou conserva para o que sobra."
+   ],
+   "result": "Tomate 11,50 kg · Curgete 6,00 kg · Feijão-verde 1,80 kg\nTotal: 19,30 kg\n\nReduzir curgete: sobrou quase metade",
+   "data": {
+    "harvest.csv": "date,crop,kg,note\n2026-08-02,Tomate,4.5,\n2026-08-09,Tomate,7,\n2026-08-09,Curgete,6,sobrou metade\n2026-08-15,Feijão-verde,1.8,"
+   }
+  },
+  "fr": {
+   "title": "Carnet de récolte",
+   "text": "Additionne la récolte par culture et dit quoi refaire l’an prochain.",
+   "use": "À utiliser quand on demande combien on a récolté.",
+   "steps": [
+    "Exécute : python3 \"${CLAUDE_SKILL_DIR}/scripts/total.py\" data/harvest.csv crop kg",
+    "Utilise les chiffres et les dates du script tels quels. Ne calcule rien toi-même.",
+    "Compare à la place occupée si elle est dans data/garden.md.",
+    "Dis quoi refaire, quoi réduire et une recette ou conserve pour le surplus."
+   ],
+   "result": "Tomate 11,50 kg · Courgette 6,00 kg · Haricot 1,80 kg\nTotal : 19,30 kg\n\nRéduire les courgettes : presque la moitié en trop",
+   "data": {
+    "harvest.csv": "date,crop,kg,note\n2026-08-02,Tomate,4.5,\n2026-08-09,Tomate,7,\n2026-08-09,Courgette,6,moitié en trop\n2026-08-15,Haricot,1.8,"
+   }
+  }
+ },
+ {
+  "skill": "farm-supplies",
+  "icon": "🌾",
+  "cron": "0 7 * * 1",
+  "front": [
+   "allowed-tools: Bash(python3 \"${CLAUDE_SKILL_DIR}/scripts/stock.py\" *)"
+  ],
+  "files": [
+   "scripts/stock.py",
+   "data/supplies.csv"
+  ],
+  "es": {
+   "title": "Semillas, pienso y abonos",
+   "text": "Avisa de lo que se acaba en el almacén y prepara el pedido antes de quedarte sin nada.",
+   "use": "Úsala cuando se pregunte qué falta en el almacén.",
+   "steps": [
+    "Ejecuta: python3 \"${CLAUDE_SKILL_DIR}/scripts/stock.py\" data/supplies.csv 30",
+    "Usa las cifras y fechas del script tal cual. No calcules nada por tu cuenta.",
+    "Pon primero el pienso de los animales.",
+    "Señala lo que caduca o no se usa hace un mes.",
+    "No envíes ni publiques nada: deja el texto listo para revisar."
+   ],
+   "result": "Pienso (sacos): quedan 7 días, pedir 21\n\nSin uso este mes: abono, 10 sacos",
+   "data": {
+    "supplies.csv": "product,units,sold_30_days,delivery_days\nPienso (sacos),5,20,8\nPaja (pacas),60,30,5\nAbono (sacos),10,0,7"
+   }
+  },
+  "en": {
+   "title": "Seeds, feed and fertiliser",
+   "text": "Warns about what is running out in the store and prepares the order in time.",
+   "use": "Use it when asked what the store is missing.",
+   "steps": [
+    "Run: python3 \"${CLAUDE_SKILL_DIR}/scripts/stock.py\" data/supplies.csv 30",
+    "Use the script's figures and dates as they are. Do not work anything out yourself.",
+    "Put the animals' feed first.",
+    "Point out anything expiring or unused for a month.",
+    "Do not send or publish anything: leave the text ready to review."
+   ],
+   "result": "Feed (sacks): 7 days left, order 21\n\nUnused this month: fertiliser, 10 sacks",
+   "data": {
+    "supplies.csv": "product,units,sold_30_days,delivery_days\nFeed (sacks),5,20,8\nStraw (bales),60,30,5\nFertiliser (sacks),10,0,7"
+   }
+  },
+  "pt": {
+   "title": "Sementes, ração e adubos",
+   "text": "Avisa do que está a acabar no armazém e prepara a encomenda a tempo.",
+   "use": "Usar quando se perguntar o que falta no armazém.",
+   "steps": [
+    "Executa: python3 \"${CLAUDE_SKILL_DIR}/scripts/stock.py\" data/supplies.csv 30",
+    "Usa os números e as datas do script tal como estão. Não calcules nada por ti.",
+    "Põe primeiro a ração dos animais.",
+    "Assinala o que acaba o prazo ou não se usa há um mês.",
+    "Não envies nem publiques nada: deixa o texto pronto para rever."
+   ],
+   "result": "Ração (sacos): restam 7 dias, encomendar 21\n\nSem uso este mês: adubo, 10 sacos",
+   "data": {
+    "supplies.csv": "product,units,sold_30_days,delivery_days\nRação (sacos),5,20,8\nPalha (fardos),60,30,5\nAdubo (sacos),10,0,7"
+   }
+  },
+  "fr": {
+   "title": "Semences, aliments et engrais",
+   "text": "Prévient de ce qui va manquer en réserve et prépare la commande à temps.",
+   "use": "À utiliser quand on demande ce qui manque en réserve.",
+   "steps": [
+    "Exécute : python3 \"${CLAUDE_SKILL_DIR}/scripts/stock.py\" data/supplies.csv 30",
+    "Utilise les chiffres et les dates du script tels quels. Ne calcule rien toi-même.",
+    "Mets d’abord l’aliment des animaux.",
+    "Signale ce qui périme ou ne sert plus depuis un mois.",
+    "N’envoie et ne publie rien : laisse le texte prêt à relire."
+   ],
+   "result": "Aliment (sacs) : 7 jours restants, commander 21\n\nInutilisé ce mois-ci : engrais, 10 sacs",
+   "data": {
+    "supplies.csv": "product,units,sold_30_days,delivery_days\nAliment (sacs),5,20,8\nPaille (bottes),60,30,5\nEngrais (sacs),10,0,7"
+   }
+  }
+ },
+ {
+  "skill": "machine-care",
+  "icon": "🚜",
+  "cron": "0 8 1 * *",
+  "front": [
+   "allowed-tools: Bash(python3 \"${CLAUDE_SKILL_DIR}/scripts/due.py\" *)"
+  ],
+  "files": [
+   "scripts/due.py",
+   "data/machines.csv"
+  ],
+  "es": {
+   "title": "Mantenimiento de máquinas",
+   "text": "Recuerda aceite, filtros, cuchillas e inspecciones del tractor, el cortacésped o la bomba.",
+   "use": "Úsala cuando se pregunte qué máquina toca revisar.",
+   "steps": [
+    "Ejecuta: python3 \"${CLAUDE_SKILL_DIR}/scripts/due.py\" data/machines.csv 45",
+    "Usa las cifras y fechas del script tal cual. No calcules nada por tu cuenta.",
+    "Agrupa lo que se puede hacer el mismo día y lista los recambios.",
+    "Pon primero las inspecciones obligatorias y lo que se usa en la próxima campaña."
+   ],
+   "result": "20 de enero: aceite del tractor. Comprar filtro.\n10 de febrero: cuchillas del cortacésped. Llevar a afilar.",
+   "data": {
+    "machines.csv": "date,what,repeat\n2026-01-20,Aceite del tractor,year\n2026-02-10,Cuchillas del cortacésped,year\n2027-10-05,Inspección del tractor,"
+   }
+  },
+  "en": {
+   "title": "Machine maintenance",
+   "text": "Reminds you of oil, filters, blades and inspections for the tractor, mower or pump.",
+   "use": "Use it when asked which machine needs attention.",
+   "steps": [
+    "Run: python3 \"${CLAUDE_SKILL_DIR}/scripts/due.py\" data/machines.csv 45",
+    "Use the script's figures and dates as they are. Do not work anything out yourself.",
+    "Group what can be done on the same day and list the spare parts.",
+    "Put first compulsory inspections and whatever is used next season."
+   ],
+   "result": "20 January: tractor oil. Buy a filter.\n10 February: mower blades. Take them to be sharpened.",
+   "data": {
+    "machines.csv": "date,what,repeat\n2026-01-20,Tractor oil,year\n2026-02-10,Mower blades,year\n2027-10-05,Tractor inspection,"
+   }
+  },
+  "pt": {
+   "title": "Manutenção de máquinas",
+   "text": "Lembra óleo, filtros, lâminas e inspeções do trator, do corta-relva ou da bomba.",
+   "use": "Usar quando se perguntar que máquina é preciso rever.",
+   "steps": [
+    "Executa: python3 \"${CLAUDE_SKILL_DIR}/scripts/due.py\" data/machines.csv 45",
+    "Usa os números e as datas do script tal como estão. Não calcules nada por ti.",
+    "Agrupa o que se pode fazer no mesmo dia e lista as peças.",
+    "Põe primeiro as inspeções obrigatórias e o que se usa na próxima campanha."
+   ],
+   "result": "20 de janeiro: óleo do trator. Comprar filtro.\n10 de fevereiro: lâminas do corta-relva. Levar a afiar.",
+   "data": {
+    "machines.csv": "date,what,repeat\n2026-01-20,Óleo do trator,year\n2026-02-10,Lâminas do corta-relva,year\n2027-10-05,Inspeção do trator,"
+   }
+  },
+  "fr": {
+   "title": "Entretien des machines",
+   "text": "Rappelle huile, filtres, lames et contrôles du tracteur, de la tondeuse ou de la pompe.",
+   "use": "À utiliser quand on demande quelle machine entretenir.",
+   "steps": [
+    "Exécute : python3 \"${CLAUDE_SKILL_DIR}/scripts/due.py\" data/machines.csv 45",
+    "Utilise les chiffres et les dates du script tels quels. Ne calcule rien toi-même.",
+    "Regroupe ce qui peut se faire le même jour et liste les pièces.",
+    "Mets d’abord les contrôles obligatoires et ce qui servira la prochaine saison."
+   ],
+   "result": "20 janvier : huile du tracteur. Acheter un filtre.\n10 février : lames de la tondeuse. À faire affûter.",
+   "data": {
+    "machines.csv": "date,what,repeat\n2026-01-20,Huile du tracteur,year\n2026-02-10,Lames de la tondeuse,year\n2027-10-05,Contrôle du tracteur,"
+   }
+  }
+ },
+ {
+  "skill": "garden-quote",
+  "icon": "📐",
+  "front": [
+   "allowed-tools: Bash(python3 \"${CLAUDE_SKILL_DIR}/scripts/quote.py\" *)"
+  ],
+  "files": [
+   "scripts/quote.py",
+   "data/garden-job.csv",
+   "data/garden-prices.csv"
+  ],
+  "es": {
+   "title": "Presupuesto de jardinería",
+   "text": "Calcula un presupuesto de mantenimiento o plantación con horas, plantas y retirada de restos.",
+   "use": "Úsala cuando un cliente pida presupuesto de jardín.",
+   "steps": [
+    "Confirma metros, acceso y frecuencia, y ponlos en data/garden-job.csv.",
+    "Ejecuta: python3 \"${CLAUDE_SKILL_DIR}/scripts/quote.py\" data/garden-job.csv data/garden-prices.csv 21",
+    "Usa las cifras y fechas del script tal cual. No calcules nada por tu cuenta.",
+    "Redacta el presupuesto: trabajos, total, qué no incluye y cuándo se puede empezar. Cambia el impuesto si no es el 21 %."
+   ],
+   "result": "6 horas          150,00\n12 lavandas       54,00\n1 retirada        40,00\nBase             244,00\nIVA 21 %          51,24\nTotal            295,24 €",
+   "data": {
+    "garden-job.csv": "code,quantity\nHOUR,6\nLAV,12\nWASTE,1",
+    "garden-prices.csv": "code,what,unit,price\nHOUR,Jardinero,h,25.00\nLAV,Lavanda,ud,4.50\nWASTE,Retirada de restos,viaje,40.00"
+   }
+  },
+  "en": {
+   "title": "Gardening quote",
+   "text": "Works out a quote for maintenance or planting with hours, plants and waste removal.",
+   "use": "Use it when a client asks for a garden quote.",
+   "steps": [
+    "Confirm size, access and frequency, and enter them in data/garden-job.csv.",
+    "Run: python3 \"${CLAUDE_SKILL_DIR}/scripts/quote.py\" data/garden-job.csv data/garden-prices.csv 21",
+    "Use the script's figures and dates as they are. Do not work anything out yourself.",
+    "Write the quote: work, total, what is not included and when it can start. Change the tax if it is not 21%."
+   ],
+   "result": "6 hours          150.00\n12 lavenders      54.00\n1 waste removal   40.00\nSubtotal         244.00\nTax 21%           51.24\nTotal           €295.24",
+   "data": {
+    "garden-job.csv": "code,quantity\nHOUR,6\nLAV,12\nWASTE,1",
+    "garden-prices.csv": "code,what,unit,price\nHOUR,Gardener,h,25.00\nLAV,Lavender,unit,4.50\nWASTE,Waste removal,trip,40.00"
+   }
+  },
+  "pt": {
+   "title": "Orçamento de jardinagem",
+   "text": "Calcula um orçamento de manutenção ou plantação com horas, plantas e recolha de restos.",
+   "use": "Usar quando um cliente pedir orçamento de jardim.",
+   "steps": [
+    "Confirma metros, acesso e frequência, e põe-nos em data/garden-job.csv.",
+    "Executa: python3 \"${CLAUDE_SKILL_DIR}/scripts/quote.py\" data/garden-job.csv data/garden-prices.csv 21",
+    "Usa os números e as datas do script tal como estão. Não calcules nada por ti.",
+    "Redige o orçamento: trabalhos, total, o que não inclui e quando pode começar. Muda o imposto se não for 21%."
+   ],
+   "result": "6 horas          150,00\n12 alfazemas      54,00\n1 recolha         40,00\nBase             244,00\nImposto 21%       51,24\nTotal            295,24 €",
+   "data": {
+    "garden-job.csv": "code,quantity\nHOUR,6\nLAV,12\nWASTE,1",
+    "garden-prices.csv": "code,what,unit,price\nHOUR,Jardineiro,h,25.00\nLAV,Alfazema,un,4.50\nWASTE,Recolha de restos,viagem,40.00"
+   }
+  },
+  "fr": {
+   "title": "Devis de jardinage",
+   "text": "Calcule un devis d’entretien ou de plantation : heures, plantes et évacuation des déchets.",
+   "use": "À utiliser quand un client demande un devis de jardin.",
+   "steps": [
+    "Confirme surface, accès et fréquence, et note-les dans data/garden-job.csv.",
+    "Exécute : python3 \"${CLAUDE_SKILL_DIR}/scripts/quote.py\" data/garden-job.csv data/garden-prices.csv 21",
+    "Utilise les chiffres et les dates du script tels quels. Ne calcule rien toi-même.",
+    "Rédige le devis : travaux, total, ce qui n’est pas inclus et date de début. Change la taxe si ce n’est pas 21 %."
+   ],
+   "result": "6 heures         150,00\n12 lavandes       54,00\n1 évacuation      40,00\nTotal HT         244,00\nTaxe 21 %         51,24\nTotal TTC        295,24 €",
+   "data": {
+    "garden-job.csv": "code,quantity\nHOUR,6\nLAV,12\nWASTE,1",
+    "garden-prices.csv": "code,what,unit,price\nHOUR,Jardinier,h,25.00\nLAV,Lavande,u,4.50\nWASTE,Évacuation des déchets,voyage,40.00"
+   }
+  }
+ },
+ {
+  "skill": "veg-box",
+  "icon": "🥕",
+  "cron": "0 17 * * 4",
+  "files": [
+   "data/available.md"
+  ],
+  "es": {
+   "title": "Cesta de la semana",
+   "text": "Reparte la cosecha en cestas iguales y escribe la nota con recetas para tus clientes.",
+   "use": "Úsala cuando se preparen cestas de verdura.",
+   "steps": [
+    "Lee data/available.md: kilos por producto y número de cestas.",
+    "Divide con un comando y redondea hacia abajo. Di lo que sobra.",
+    "Comprueba que cada cesta lleva algo para ensalada, para cocinar y fruta.",
+    "Escribe la nota: qué hay, cómo guardarlo y una receta rápida.",
+    "No envíes ni publiques nada: deja el texto listo para revisar."
+   ],
+   "result": "20 cestas: 1 kg de naranjas, 0,5 kg de acelgas, 1 lechuga\nSobra: 2 kg de naranjas\nReceta: acelgas con ajo, 10 minutos",
+   "data": {
+    "available.md": "- Cestas: 20\n- Naranjas: 22 kg\n- Acelgas: 10 kg\n- Lechugas: 20 unidades"
+   }
+  },
+  "en": {
+   "title": "This week's box",
+   "text": "Splits the harvest into equal boxes and writes the note with recipes for your customers.",
+   "use": "Use it when preparing vegetable boxes.",
+   "steps": [
+    "Read data/available.md: kilos per product and number of boxes.",
+    "Divide with a command and round down. Say what is left over.",
+    "Check that each box has something for salad, something to cook and fruit.",
+    "Write the note: what is in it, how to store it and a quick recipe.",
+    "Do not send or publish anything: leave the text ready to review."
+   ],
+   "result": "20 boxes: 1 kg oranges, 0.5 kg chard, 1 lettuce\nLeft over: 2 kg oranges\nRecipe: chard with garlic, 10 minutes",
+   "data": {
+    "available.md": "- Boxes: 20\n- Oranges: 22 kg\n- Chard: 10 kg\n- Lettuces: 20 units"
+   }
+  },
+  "pt": {
+   "title": "Cabaz da semana",
+   "text": "Reparte a colheita em cabazes iguais e escreve a nota com receitas para os clientes.",
+   "use": "Usar quando se prepararem cabazes de legumes.",
+   "steps": [
+    "Lê data/available.md: quilos por produto e número de cabazes.",
+    "Divide com um comando e arredonda para baixo. Diz o que sobra.",
+    "Confirma que cada cabaz leva algo para salada, para cozinhar e fruta.",
+    "Escreve a nota: o que leva, como guardar e uma receita rápida.",
+    "Não envies nem publiques nada: deixa o texto pronto para rever."
+   ],
+   "result": "20 cabazes: 1 kg de laranjas, 0,5 kg de acelgas, 1 alface\nSobra: 2 kg de laranjas\nReceita: acelgas com alho, 10 minutos",
+   "data": {
+    "available.md": "- Cabazes: 20\n- Laranjas: 22 kg\n- Acelgas: 10 kg\n- Alfaces: 20 unidades"
+   }
+  },
+  "fr": {
+   "title": "Panier de la semaine",
+   "text": "Répartit la récolte en paniers égaux et écrit la note avec recettes pour vos clients.",
+   "use": "À utiliser quand on prépare des paniers de légumes.",
+   "steps": [
+    "Lis data/available.md : kilos par produit et nombre de paniers.",
+    "Divise avec une commande et arrondis vers le bas. Dis ce qui reste.",
+    "Vérifie que chaque panier contient de quoi faire une salade, cuisiner et un fruit.",
+    "Écris la note : contenu, conservation et une recette rapide.",
+    "N’envoie et ne publie rien : laisse le texte prêt à relire."
+   ],
+   "result": "20 paniers : 1 kg d’oranges, 0,5 kg de blettes, 1 laitue\nReste : 2 kg d’oranges\nRecette : blettes à l’ail, 10 minutes",
+   "data": {
+    "available.md": "- Paniers : 20\n- Oranges : 22 kg\n- Blettes : 10 kg\n- Laitues : 20 unités"
+   }
+  }
+ },
+ {
+  "skill": "field-log",
+  "icon": "📓",
+  "files": [],
+  "es": {
+   "title": "Cuaderno de campo",
+   "text": "Pasa tus notas de voz o papel a un registro ordenado de labores y tratamientos.",
+   "use": "Úsala cuando haya que poner al día el cuaderno de campo.",
+   "steps": [
+    "Lee las notas de notes/.",
+    "Añade una fila por labor a field-log.csv: fecha, parcela, labor, producto, dosis y persona (con número).",
+    "Si falta la dosis o el plazo de seguridad, márcalo. Nunca lo supongas.",
+    "Avisa si se va a recoger antes de que acabe un plazo de seguridad escrito en las notas.",
+    "Recuerda que el registro oficial lo revisa la persona responsable."
+   ],
+   "result": "Añadidas: 6 labores\nFalta la dosis: parcela 2, día 4\nAviso: parcela 3 no se puede recoger hasta el día 18"
+  },
+  "en": {
+   "title": "Field log",
+   "text": "Turns your voice or paper notes into an orderly record of work and treatments.",
+   "use": "Use it when the field log needs updating.",
+   "steps": [
+    "Read the notes in notes/.",
+    "Add one row per job to field-log.csv: date, plot, job, product, dose and person (by number).",
+    "If the dose or waiting period is missing, mark it. Never assume it.",
+    "Warn if harvest is planned before a waiting period in the notes ends.",
+    "Remind me that the person in charge checks the official record."
+   ],
+   "result": "Added: 6 jobs\nDose missing: plot 2, day 4\nWarning: plot 3 cannot be harvested until the 18th"
+  },
+  "pt": {
+   "title": "Caderno de campo",
+   "text": "Passa as suas notas de voz ou papel para um registo ordenado de trabalhos e tratamentos.",
+   "use": "Usar quando for preciso atualizar o caderno de campo.",
+   "steps": [
+    "Lê as notas de notes/.",
+    "Acrescenta uma linha por trabalho a field-log.csv: data, parcela, trabalho, produto, dose e pessoa (com número).",
+    "Se faltar a dose ou o intervalo de segurança, assinala. Nunca o suponhas.",
+    "Avisa se se for colher antes de acabar um intervalo de segurança escrito nas notas.",
+    "Lembra que o registo oficial é revisto pela pessoa responsável."
+   ],
+   "result": "Acrescentados: 6 trabalhos\nFalta a dose: parcela 2, dia 4\nAviso: a parcela 3 não se pode colher até ao dia 18"
+  },
+  "fr": {
+   "title": "Carnet de champ",
+   "text": "Transforme vos notes vocales ou papier en registre ordonné des travaux et traitements.",
+   "use": "À utiliser quand il faut mettre à jour le carnet de champ.",
+   "steps": [
+    "Lis les notes de notes/.",
+    "Ajoute une ligne par travail à field-log.csv : date, parcelle, travail, produit, dose et personne (par numéro).",
+    "S’il manque la dose ou le délai avant récolte, signale-le. Ne le suppose jamais.",
+    "Préviens si une récolte est prévue avant la fin d’un délai noté.",
+    "Rappelle que la personne responsable vérifie le registre officiel."
+   ],
+   "result": "Ajoutés : 6 travaux\nDose manquante : parcelle 2, jour 4\nAttention : parcelle 3, pas de récolte avant le 18"
+  }
+ }
+]

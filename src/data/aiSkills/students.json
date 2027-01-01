@@ -1,0 +1,590 @@
+[
+ {
+  "skill": "study-plan",
+  "icon": "🗂️",
+  "cron": "0 18 * * 0",
+  "files": [
+   "data/exams.md"
+  ],
+  "es": {
+   "title": "Plan de estudio",
+   "text": "Reparte los temas hasta el examen con repasos espaciados y días de descanso.",
+   "use": "Úsala cuando se prepare un examen.",
+   "steps": [
+    "Lee data/exams.md: fechas, temas, dificultad y horas libres.",
+    "Reparte primero lo difícil y repasa cada tema al día siguiente, a la semana y antes del examen.",
+    "Deja un día libre a la semana y los dos últimos días solo para repasar.",
+    "Si no caben las horas, dilo y propón qué recortar."
+   ],
+   "result": "Lunes: tema 3 (60 min) + repaso tema 2 (15 min)\nMartes: tema 4 (60 min) + repaso tema 3\nDomingo: libre\n\nCaben 11 de 12 horas: recortar el tema 1",
+   "data": {
+    "exams.md": "- Historia: 2027-01-22, temas 1 a 6, difíciles 3 y 4\n- Libre: 75 min al día, domingos no"
+   }
+  },
+  "en": {
+   "title": "Study plan",
+   "text": "Shares out the topics until the exam with spaced reviews and rest days.",
+   "use": "Use it when preparing for an exam.",
+   "steps": [
+    "Read data/exams.md: dates, topics, difficulty and free hours.",
+    "Start with the hard ones and review each topic the next day, a week later and before the exam.",
+    "Leave one free day a week and the last two days only for review.",
+    "If the hours do not fit, say so and suggest what to cut."
+   ],
+   "result": "Monday: topic 3 (60 min) + review topic 2 (15 min)\nTuesday: topic 4 (60 min) + review topic 3\nSunday: free\n\n11 of 12 hours fit: cut topic 1",
+   "data": {
+    "exams.md": "- History: 2027-01-22, topics 1 to 6, hard ones 3 and 4\n- Free: 75 min a day, not Sundays"
+   }
+  },
+  "pt": {
+   "title": "Plano de estudo",
+   "text": "Reparte os temas até ao exame com revisões espaçadas e dias de descanso.",
+   "use": "Usar quando se preparar um exame.",
+   "steps": [
+    "Lê data/exams.md: datas, temas, dificuldade e horas livres.",
+    "Reparte primeiro o difícil e revê cada tema no dia seguinte, uma semana depois e antes do exame.",
+    "Deixa um dia livre por semana e os dois últimos dias só para rever.",
+    "Se as horas não chegarem, diz e propõe o que cortar."
+   ],
+   "result": "Segunda: tema 3 (60 min) + rever tema 2 (15 min)\nTerça: tema 4 (60 min) + rever tema 3\nDomingo: livre\n\nCabem 11 de 12 horas: cortar o tema 1",
+   "data": {
+    "exams.md": "- História: 2027-01-22, temas 1 a 6, difíceis 3 e 4\n- Livre: 75 min por dia, domingos não"
+   }
+  },
+  "fr": {
+   "title": "Plan de révision",
+   "text": "Répartit les chapitres jusqu’à l’examen avec révisions espacées et jours de repos.",
+   "use": "À utiliser quand on prépare un examen.",
+   "steps": [
+    "Lis data/exams.md : dates, chapitres, difficulté et heures libres.",
+    "Commence par le plus difficile et revois chaque chapitre le lendemain, une semaine après et avant l’examen.",
+    "Laisse un jour libre par semaine et les deux derniers jours pour réviser.",
+    "Si les heures ne suffisent pas, dis-le et propose quoi réduire."
+   ],
+   "result": "Lundi : chapitre 3 (60 min) + revoir le 2 (15 min)\nMardi : chapitre 4 (60 min) + revoir le 3\nDimanche : libre\n\n11 heures sur 12 tiennent : réduire le chapitre 1",
+   "data": {
+    "exams.md": "- Histoire : 2027-01-22, chapitres 1 à 6, difficiles 3 et 4\n- Libre : 75 min par jour, sauf dimanche"
+   }
+  }
+ },
+ {
+  "skill": "flashcards",
+  "icon": "🃏",
+  "args": "notes/topic-3.md",
+  "files": [],
+  "es": {
+   "title": "Tarjetas de memoria",
+   "text": "Convierte tus apuntes en tarjetas de pregunta y respuesta para importar en tu app.",
+   "use": "Úsala cuando se pidan tarjetas para memorizar.",
+   "steps": [
+    "Lee $ARGUMENTS.",
+    "Crea una tarjeta por idea, con pregunta concreta y respuesta de menos de 20 palabras.",
+    "Evita preguntas de sí o no. Añade un ejemplo cuando ayude.",
+    "Guarda cards.csv con columnas pregunta y respuesta, y el apartado de donde sale."
+   ],
+   "result": "cards.csv: 24 tarjetas\n\n¿Qué desencadenó la huelga? | La bajada de salarios en las minas | Apartado 3.2"
+  },
+  "en": {
+   "title": "Flashcards",
+   "text": "Turns your notes into question and answer cards to import into your app.",
+   "use": "Use it when asked for cards to memorise.",
+   "steps": [
+    "Read $ARGUMENTS.",
+    "Create one card per idea, with a specific question and an answer under 20 words.",
+    "Avoid yes or no questions. Add an example when it helps.",
+    "Save cards.csv with question, answer and the section it comes from."
+   ],
+   "result": "cards.csv: 24 cards\n\nWhat triggered the strike? | The wage cut in the mines | Section 3.2"
+  },
+  "pt": {
+   "title": "Cartões de memória",
+   "text": "Transforma os seus apontamentos em cartões de pergunta e resposta para importar na sua app.",
+   "use": "Usar quando se pedirem cartões para memorizar.",
+   "steps": [
+    "Lê $ARGUMENTS.",
+    "Cria um cartão por ideia, com pergunta concreta e resposta com menos de 20 palavras.",
+    "Evita perguntas de sim ou não. Acrescenta um exemplo quando ajudar.",
+    "Guarda cards.csv com pergunta, resposta e a secção de onde vem."
+   ],
+   "result": "cards.csv: 24 cartões\n\nO que desencadeou a greve? | A descida de salários nas minas | Secção 3.2"
+  },
+  "fr": {
+   "title": "Cartes mémoire",
+   "text": "Transforme vos notes en cartes question-réponse à importer dans votre application.",
+   "use": "À utiliser quand on demande des cartes à mémoriser.",
+   "steps": [
+    "Lis $ARGUMENTS.",
+    "Crée une carte par idée, avec une question précise et une réponse de moins de 20 mots.",
+    "Évite les questions oui/non. Ajoute un exemple si cela aide.",
+    "Enregistre cards.csv avec question, réponse et section d’origine."
+   ],
+   "result": "cards.csv : 24 cartes\n\nQu’est-ce qui a déclenché la grève ? | La baisse des salaires dans les mines | Section 3.2"
+  }
+ },
+ {
+  "skill": "topic-summary",
+  "icon": "📄",
+  "args": "notes/topic-3.pdf",
+  "files": [],
+  "es": {
+   "title": "Resumen de un tema",
+   "text": "Resume un tema en una página con ideas clave, esquema y lo que suele caer.",
+   "use": "Úsala cuando se pida resumir un tema.",
+   "steps": [
+    "Lee $ARGUMENTS completo.",
+    "Escribe: idea central, cinco claves, esquema y vocabulario.",
+    "Indica la página de cada clave para poder comprobarla.",
+    "Señala lo que no se entiende bien en los apuntes en vez de rellenarlo."
+   ],
+   "result": "Idea central: la huelga cambió las leyes laborales\nClave 1 (pág. 4): causas económicas\n…\n\nPoco claro: la fecha de la pág. 7"
+  },
+  "en": {
+   "title": "Topic summary",
+   "text": "Sums up a topic on one page with key ideas, an outline and likely questions.",
+   "use": "Use it when asked to summarise a topic.",
+   "steps": [
+    "Read $ARGUMENTS in full.",
+    "Write: central idea, five key points, outline and vocabulary.",
+    "Give the page for each key point so it can be checked.",
+    "Point out anything unclear in the notes instead of filling it in."
+   ],
+   "result": "Central idea: the strike changed labour law\nKey 1 (p. 4): economic causes\n…\n\nUnclear: the date on p. 7"
+  },
+  "pt": {
+   "title": "Resumo de um tema",
+   "text": "Resume um tema numa página com ideias-chave, esquema e o que costuma sair.",
+   "use": "Usar quando se pedir para resumir um tema.",
+   "steps": [
+    "Lê $ARGUMENTS por inteiro.",
+    "Escreve: ideia central, cinco pontos-chave, esquema e vocabulário.",
+    "Indica a página de cada ponto para se poder confirmar.",
+    "Assinala o que não se percebe bem nos apontamentos em vez de o inventar."
+   ],
+   "result": "Ideia central: a greve mudou as leis laborais\nPonto 1 (pág. 4): causas económicas\n…\n\nPouco claro: a data da pág. 7"
+  },
+  "fr": {
+   "title": "Résumé d’un chapitre",
+   "text": "Résume un chapitre en une page : idées clés, plan et questions probables.",
+   "use": "À utiliser quand on demande de résumer un chapitre.",
+   "steps": [
+    "Lis $ARGUMENTS en entier.",
+    "Écris : idée centrale, cinq points clés, plan et vocabulaire.",
+    "Indique la page de chaque point pour pouvoir vérifier.",
+    "Signale ce qui n’est pas clair dans les notes au lieu de compléter."
+   ],
+   "result": "Idée centrale : la grève a changé le droit du travail\nPoint 1 (p. 4) : causes économiques\n…\n\nPeu clair : la date de la p. 7"
+  }
+ },
+ {
+  "skill": "mock-exam",
+  "icon": "📝",
+  "files": [],
+  "es": {
+   "title": "Simulacro de examen",
+   "text": "Crea un examen como el real, te deja hacerlo y luego lo corrige explicando los fallos.",
+   "use": "Úsala cuando se quiera practicar un examen.",
+   "steps": [
+    "Temas y tiempo: $ARGUMENTS. Usa solo notes/ y los exámenes viejos de past/.",
+    "Imita el tipo de preguntas y los puntos. No enseñes las respuestas todavía.",
+    "Cuando entregue las respuestas, corrige con puntos y di la página que hay que repasar.",
+    "Acaba con los dos temas más flojos."
+   ],
+   "result": "Nota: 6,5 de 10\nPregunta 3: falta una causa (pág. 4)\n\nRepasar: temas 2 y 4",
+   "args": "temas 1 a 4, 45 minutos"
+  },
+  "en": {
+   "title": "Mock exam",
+   "text": "Creates an exam like the real one, lets you do it and then marks it, explaining mistakes.",
+   "use": "Use it when practising for an exam.",
+   "steps": [
+    "Topics and time: $ARGUMENTS. Use only notes/ and old exams in past/.",
+    "Copy the type of questions and points. Do not show the answers yet.",
+    "When I hand in my answers, mark them with points and name the page to review.",
+    "End with the two weakest topics."
+   ],
+   "result": "Mark: 6.5 out of 10\nQuestion 3: one cause missing (p. 4)\n\nReview: topics 2 and 4",
+   "args": "topics 1 to 4, 45 minutes"
+  },
+  "pt": {
+   "title": "Simulação de exame",
+   "text": "Cria um exame como o real, deixa-o fazer e depois corrige explicando os erros.",
+   "use": "Usar quando se quiser praticar um exame.",
+   "steps": [
+    "Temas e tempo: $ARGUMENTS. Usa só notes/ e os exames antigos de past/.",
+    "Imita o tipo de perguntas e os pontos. Não mostres ainda as respostas.",
+    "Quando eu entregar as respostas, corrige com pontos e diz a página a rever.",
+    "Termina com os dois temas mais fracos."
+   ],
+   "result": "Nota: 6,5 em 10\nPergunta 3: falta uma causa (pág. 4)\n\nRever: temas 2 e 4",
+   "args": "temas 1 a 4, 45 minutos"
+  },
+  "fr": {
+   "title": "Examen blanc",
+   "text": "Crée un examen comme le vrai, vous laisse le faire puis le corrige en expliquant les erreurs.",
+   "use": "À utiliser quand on veut s’entraîner à un examen.",
+   "steps": [
+    "Chapitres et durée : $ARGUMENTS. Utilise seulement notes/ et les anciens sujets de past/.",
+    "Imite le type de questions et le barème. Ne montre pas encore les réponses.",
+    "Quand je rends mes réponses, corrige avec des points et indique la page à revoir.",
+    "Termine par les deux chapitres les plus faibles."
+   ],
+   "result": "Note : 6,5 sur 10\nQuestion 3 : il manque une cause (p. 4)\n\nÀ revoir : chapitres 2 et 4",
+   "args": "chapitres 1 à 4, 45 minutes"
+  }
+ },
+ {
+  "skill": "essay-feedback",
+  "icon": "✍️",
+  "args": "essay.md",
+  "files": [],
+  "es": {
+   "title": "Revisar un trabajo",
+   "text": "Comenta tu trabajo como lo haría un profesor, sin escribirlo por ti.",
+   "use": "Úsala cuando se pida opinión sobre un trabajo o redacción.",
+   "steps": [
+    "Lee $ARGUMENTS y el enunciado si está en brief.md.",
+    "Di si responde a lo que se pide y cuál es la tesis, con tus palabras.",
+    "Señala tres puntos fuertes y tres que mejorar, citando la frase.",
+    "Haz preguntas que ayuden a mejorar. No reescribas párrafos."
+   ],
+   "result": "Responde al enunciado: en parte, falta comparar\nFuerte: la introducción\nMejorar: el párrafo 3 afirma sin dar pruebas. ¿Qué fuente lo apoya?"
+  },
+  "en": {
+   "title": "Essay feedback",
+   "text": "Comments on your work as a teacher would, without writing it for you.",
+   "use": "Use it when asked for an opinion on an essay or assignment.",
+   "steps": [
+    "Read $ARGUMENTS and the instructions if they are in brief.md.",
+    "Say whether it answers the question and what the main argument is, in your words.",
+    "Point out three strengths and three things to improve, quoting the sentence.",
+    "Ask questions that help improve it. Do not rewrite paragraphs."
+   ],
+   "result": "Answers the question: partly, the comparison is missing\nStrong: the introduction\nImprove: paragraph 3 makes a claim without evidence. Which source supports it?"
+  },
+  "pt": {
+   "title": "Rever um trabalho",
+   "text": "Comenta o seu trabalho como faria um professor, sem o escrever por si.",
+   "use": "Usar quando se pedir opinião sobre um trabalho ou texto.",
+   "steps": [
+    "Lê $ARGUMENTS e o enunciado se estiver em brief.md.",
+    "Diz se responde ao que se pede e qual é a tese, pelas tuas palavras.",
+    "Assinala três pontos fortes e três a melhorar, citando a frase.",
+    "Faz perguntas que ajudem a melhorar. Não reescrevas parágrafos."
+   ],
+   "result": "Responde ao enunciado: em parte, falta comparar\nForte: a introdução\nMelhorar: o parágrafo 3 afirma sem dar provas. Que fonte o apoia?"
+  },
+  "fr": {
+   "title": "Relire un devoir",
+   "text": "Commente votre travail comme un professeur, sans l’écrire à votre place.",
+   "use": "À utiliser quand on demande un avis sur un devoir ou une rédaction.",
+   "steps": [
+    "Lis $ARGUMENTS et la consigne si elle est dans brief.md.",
+    "Dis s’il répond à la question et quelle est la thèse, avec tes mots.",
+    "Relève trois points forts et trois à améliorer, en citant la phrase.",
+    "Pose des questions qui aident à progresser. Ne réécris pas les paragraphes."
+   ],
+   "result": "Répond à la consigne : en partie, il manque la comparaison\nFort : l’introduction\nÀ améliorer : le paragraphe 3 affirme sans preuve. Quelle source l’appuie ?"
+  }
+ },
+ {
+  "skill": "bibliography",
+  "icon": "📖",
+  "args": "APA",
+  "files": [],
+  "es": {
+   "title": "Bibliografía",
+   "text": "Ordena tus fuentes en el formato que pidan y avisa de los datos que faltan.",
+   "use": "Úsala cuando haya que hacer la bibliografía.",
+   "steps": [
+    "Formato: $ARGUMENTS. Lee las fuentes de sources/.",
+    "Escribe cada referencia en ese formato, por orden alfabético.",
+    "Si falta autor, fecha o página, márcalo. Nunca inventes una referencia.",
+    "Comprueba que cada cita del trabajo está en la lista y al revés."
+   ],
+   "result": "9 referencias listas\nFalta la fecha: fuente 4\nCitada y no listada: capítulo 2, segunda cita"
+  },
+  "en": {
+   "title": "Bibliography",
+   "text": "Formats your sources in the style required and flags missing details.",
+   "use": "Use it when the bibliography has to be written.",
+   "steps": [
+    "Style: $ARGUMENTS. Read the sources in sources/.",
+    "Write each reference in that style, in alphabetical order.",
+    "If the author, date or page is missing, mark it. Never make up a reference.",
+    "Check that every citation is in the list and the other way round."
+   ],
+   "result": "9 references ready\nDate missing: source 4\nCited but not listed: chapter 2, second citation"
+  },
+  "pt": {
+   "title": "Bibliografia",
+   "text": "Organiza as suas fontes no formato pedido e avisa dos dados em falta.",
+   "use": "Usar quando for preciso fazer a bibliografia.",
+   "steps": [
+    "Formato: $ARGUMENTS. Lê as fontes de sources/.",
+    "Escreve cada referência nesse formato, por ordem alfabética.",
+    "Se faltar autor, data ou página, assinala. Nunca inventes uma referência.",
+    "Confirma que cada citação do trabalho está na lista e vice-versa."
+   ],
+   "result": "9 referências prontas\nFalta a data: fonte 4\nCitada e não listada: capítulo 2, segunda citação"
+  },
+  "fr": {
+   "title": "Bibliographie",
+   "text": "Met vos sources au format demandé et signale les informations manquantes.",
+   "use": "À utiliser quand il faut rédiger la bibliographie.",
+   "steps": [
+    "Format : $ARGUMENTS. Lis les sources de sources/.",
+    "Rédige chaque référence dans ce format, par ordre alphabétique.",
+    "S’il manque l’auteur, la date ou la page, signale-le. N’invente jamais de référence.",
+    "Vérifie que chaque citation figure dans la liste et inversement."
+   ],
+   "result": "9 références prêtes\nDate manquante : source 4\nCitée mais absente : chapitre 2, deuxième citation"
+  }
+ },
+ {
+  "skill": "exam-dates",
+  "icon": "⏰",
+  "cron": "0 8 * * 1",
+  "front": [
+   "allowed-tools: Bash(python3 \"${CLAUDE_SKILL_DIR}/scripts/due.py\" *)"
+  ],
+  "files": [
+   "scripts/due.py",
+   "data/dates.csv"
+  ],
+  "es": {
+   "title": "Exámenes y entregas",
+   "text": "Recuerda exámenes, entregas, becas y matrículas con tiempo para prepararlos.",
+   "use": "Úsala cuando se pregunte qué entregas o exámenes se acercan.",
+   "steps": [
+    "Ejecuta: python3 \"${CLAUDE_SKILL_DIR}/scripts/due.py\" data/dates.csv 30",
+    "Usa las cifras y fechas del script tal cual. No calcules nada por tu cuenta.",
+    "Para cada fecha, di el primer paso y cuándo empezar.",
+    "Avisa si dos caen en la misma semana."
+   ],
+   "result": "15 de enero: entrega de Lengua. Empezar hoy.\n22 de enero: examen de Historia. Repasar desde el 11.",
+   "data": {
+    "dates.csv": "date,what,repeat\n2027-01-15,Entrega de Lengua,\n2027-01-22,Examen de Historia,\n2027-03-31,Solicitud de beca,"
+   }
+  },
+  "en": {
+   "title": "Exams and deadlines",
+   "text": "Reminds you of exams, assignments, grants and enrolments with time to prepare.",
+   "use": "Use it when asked which assignments or exams are coming up.",
+   "steps": [
+    "Run: python3 \"${CLAUDE_SKILL_DIR}/scripts/due.py\" data/dates.csv 30",
+    "Use the script's figures and dates as they are. Do not work anything out yourself.",
+    "For each date, give the first step and when to start.",
+    "Warn if two fall in the same week."
+   ],
+   "result": "15 January: English assignment. Start today.\n22 January: History exam. Review from the 11th.",
+   "data": {
+    "dates.csv": "date,what,repeat\n2027-01-15,English assignment,\n2027-01-22,History exam,\n2027-03-31,Grant application,"
+   }
+  },
+  "pt": {
+   "title": "Exames e entregas",
+   "text": "Lembra exames, entregas, bolsas e matrículas com tempo para os preparar.",
+   "use": "Usar quando se perguntar que entregas ou exames se aproximam.",
+   "steps": [
+    "Executa: python3 \"${CLAUDE_SKILL_DIR}/scripts/due.py\" data/dates.csv 30",
+    "Usa os números e as datas do script tal como estão. Não calcules nada por ti.",
+    "Para cada data, diz o primeiro passo e quando começar.",
+    "Avisa se duas calharem na mesma semana."
+   ],
+   "result": "15 de janeiro: entrega de Português. Começar hoje.\n22 de janeiro: exame de História. Rever desde o dia 11.",
+   "data": {
+    "dates.csv": "date,what,repeat\n2027-01-15,Entrega de Português,\n2027-01-22,Exame de História,\n2027-03-31,Candidatura a bolsa,"
+   }
+  },
+  "fr": {
+   "title": "Examens et rendus",
+   "text": "Rappelle examens, devoirs, bourses et inscriptions avec le temps de s’y préparer.",
+   "use": "À utiliser quand on demande quels rendus ou examens approchent.",
+   "steps": [
+    "Exécute : python3 \"${CLAUDE_SKILL_DIR}/scripts/due.py\" data/dates.csv 30",
+    "Utilise les chiffres et les dates du script tels quels. Ne calcule rien toi-même.",
+    "Pour chaque date, donne la première étape et quand commencer.",
+    "Préviens si deux tombent la même semaine."
+   ],
+   "result": "15 janvier : devoir de français. Commencer aujourd’hui.\n22 janvier : examen d’histoire. Réviser dès le 11.",
+   "data": {
+    "dates.csv": "date,what,repeat\n2027-01-15,Devoir de français,\n2027-01-22,Examen d’histoire,\n2027-03-31,Demande de bourse,"
+   }
+  }
+ },
+ {
+  "skill": "explain-it",
+  "icon": "💡",
+  "files": [],
+  "es": {
+   "title": "Explícamelo fácil",
+   "text": "Explica un concepto en tres niveles y comprueba que lo has entendido.",
+   "use": "Úsala cuando no se entienda un concepto.",
+   "steps": [
+    "Concepto: $ARGUMENTS.",
+    "Explícalo en tres niveles: con un ejemplo de casa, con palabras de clase y con precisión técnica.",
+    "Di en qué falla el ejemplo.",
+    "Hazme dos preguntas y espera mi respuesta antes de corregir."
+   ],
+   "result": "Nivel 1: el mismo carro de la compra cuesta más cada año\nDónde falla: no todos los precios suben igual\n\n¿Qué pasa con tus ahorros si no suben?",
+   "args": "la inflación"
+  },
+  "en": {
+   "title": "Explain it simply",
+   "text": "Explains a concept at three levels and checks that you understood it.",
+   "use": "Use it when a concept is hard to understand.",
+   "steps": [
+    "Concept: $ARGUMENTS.",
+    "Explain it at three levels: with a household example, in classroom words and with technical precision.",
+    "Say where the example breaks down.",
+    "Ask me two questions and wait for my answer before correcting."
+   ],
+   "result": "Level 1: the same shopping basket costs more each year\nWhere it breaks down: not all prices rise equally\n\nWhat happens to your savings if they do not grow?",
+   "args": "inflation"
+  },
+  "pt": {
+   "title": "Explica-me de forma simples",
+   "text": "Explica um conceito em três níveis e confirma que o percebeu.",
+   "use": "Usar quando não se perceber um conceito.",
+   "steps": [
+    "Conceito: $ARGUMENTS.",
+    "Explica-o em três níveis: com um exemplo de casa, com palavras da aula e com precisão técnica.",
+    "Diz onde falha o exemplo.",
+    "Faz-me duas perguntas e espera a minha resposta antes de corrigir."
+   ],
+   "result": "Nível 1: o mesmo carrinho de compras custa mais todos os anos\nOnde falha: nem todos os preços sobem igual\n\nO que acontece às poupanças se não crescerem?",
+   "args": "a inflação"
+  },
+  "fr": {
+   "title": "Explique-moi simplement",
+   "text": "Explique une notion sur trois niveaux et vérifie que vous l’avez comprise.",
+   "use": "À utiliser quand une notion est difficile à comprendre.",
+   "steps": [
+    "Notion : $ARGUMENTS.",
+    "Explique-la sur trois niveaux : exemple de la maison, mots de la classe et précision technique.",
+    "Dis où l’exemple ne marche plus.",
+    "Pose-moi deux questions et attends ma réponse avant de corriger."
+   ],
+   "result": "Niveau 1 : le même panier de courses coûte plus cher chaque année\nLimite : tous les prix ne montent pas pareil\n\nQue deviennent vos économies si elles n’augmentent pas ?",
+   "args": "l’inflation"
+  }
+ },
+ {
+  "skill": "group-project",
+  "icon": "👥",
+  "files": [],
+  "es": {
+   "title": "Trabajo en grupo",
+   "text": "Divide el trabajo en partes justas, con fechas intermedias y quién revisa qué.",
+   "use": "Úsala cuando se organice un trabajo en grupo.",
+   "steps": [
+    "Trabajo: $ARGUMENTS.",
+    "Divide en partes de esfuerzo parecido y asigna «Persona 1», «Persona 2»…",
+    "Pon una fecha intermedia y deja dos días para juntar y ensayar.",
+    "Haz que cada parte la revise otra persona.",
+    "Escribe el mensaje para el grupo."
+   ],
+   "result": "Persona 1: solar · Persona 2: eólica\nPersona 3: datos y gráficos · Persona 4: conclusión y diapositivas\n\nDía 7: borradores · Día 12: ensayo",
+   "args": "presentación sobre energías renovables, 4 personas, 2 semanas"
+  },
+  "en": {
+   "title": "Group project",
+   "text": "Splits the work fairly, with milestones and who checks what.",
+   "use": "Use it when organising a group project.",
+   "steps": [
+    "Project: $ARGUMENTS.",
+    "Split it into parts of similar effort and assign “Person 1”, “Person 2”…",
+    "Set a halfway date and leave two days to combine and rehearse.",
+    "Have each part checked by someone else.",
+    "Write the message for the group."
+   ],
+   "result": "Person 1: solar · Person 2: wind\nPerson 3: data and charts · Person 4: conclusion and slides\n\nDay 7: drafts · Day 12: rehearsal",
+   "args": "presentation on renewable energy, 4 people, 2 weeks"
+  },
+  "pt": {
+   "title": "Trabalho de grupo",
+   "text": "Divide o trabalho em partes justas, com datas intermédias e quem revê o quê.",
+   "use": "Usar quando se organizar um trabalho de grupo.",
+   "steps": [
+    "Trabalho: $ARGUMENTS.",
+    "Divide em partes de esforço parecido e atribui «Pessoa 1», «Pessoa 2»…",
+    "Põe uma data intermédia e deixa dois dias para juntar e ensaiar.",
+    "Faz com que cada parte seja revista por outra pessoa.",
+    "Escreve a mensagem para o grupo."
+   ],
+   "result": "Pessoa 1: solar · Pessoa 2: eólica\nPessoa 3: dados e gráficos · Pessoa 4: conclusão e diapositivos\n\nDia 7: rascunhos · Dia 12: ensaio",
+   "args": "apresentação sobre energias renováveis, 4 pessoas, 2 semanas"
+  },
+  "fr": {
+   "title": "Travail de groupe",
+   "text": "Répartit le travail équitablement, avec des étapes et qui relit quoi.",
+   "use": "À utiliser quand on organise un travail de groupe.",
+   "steps": [
+    "Travail : $ARGUMENTS.",
+    "Divise en parts d’effort semblable et attribue « Personne 1 », « Personne 2 »…",
+    "Fixe une date intermédiaire et garde deux jours pour assembler et répéter.",
+    "Fais relire chaque partie par quelqu’un d’autre.",
+    "Écris le message au groupe."
+   ],
+   "result": "Personne 1 : solaire · Personne 2 : éolien\nPersonne 3 : données et graphiques · Personne 4 : conclusion et diapositives\n\nJour 7 : brouillons · Jour 12 : répétition",
+   "args": "exposé sur les énergies renouvelables, 4 personnes, 2 semaines"
+  }
+ },
+ {
+  "skill": "language-practice",
+  "icon": "🗣️",
+  "files": [],
+  "es": {
+   "title": "Practicar un idioma",
+   "text": "Conversa contigo en otro idioma y corrige al final, no en cada frase.",
+   "use": "Úsala cuando se quiera practicar un idioma.",
+   "steps": [
+    "Idioma, nivel, situación y turnos: $ARGUMENTS.",
+    "Conversa por turnos con frases de ese nivel. Espera siempre mi respuesta.",
+    "No corrijas durante la charla, salvo que no se entienda.",
+    "Al final, da mis cinco errores más útiles, la frase corregida y tres expresiones nuevas."
+   ],
+   "result": "Dijiste: «I am agree»\nMejor: «I agree»\n\nExpresión nueva: «Could we have the bill, please?»",
+   "args": "inglés, B1, en el restaurante, 10 turnos"
+  },
+  "en": {
+   "title": "Practise a language",
+   "text": "Chats with you in another language and corrects at the end, not in every sentence.",
+   "use": "Use it when practising a language.",
+   "steps": [
+    "Language, level, situation and turns: $ARGUMENTS.",
+    "Talk in turns using sentences at that level. Always wait for my reply.",
+    "Do not correct during the chat unless it cannot be understood.",
+    "At the end, give my five most useful mistakes, the corrected sentence and three new expressions."
+   ],
+   "result": "You said: “I am agree”\nBetter: “I agree”\n\nNew expression: “Could we have the bill, please?”",
+   "args": "English, B1, at the restaurant, 10 turns"
+  },
+  "pt": {
+   "title": "Praticar uma língua",
+   "text": "Conversa consigo noutra língua e corrige no fim, não em cada frase.",
+   "use": "Usar quando se quiser praticar uma língua.",
+   "steps": [
+    "Língua, nível, situação e turnos: $ARGUMENTS.",
+    "Conversa por turnos com frases desse nível. Espera sempre pela minha resposta.",
+    "Não corrijas durante a conversa, salvo se não se perceber.",
+    "No fim, dá os meus cinco erros mais úteis, a frase corrigida e três expressões novas."
+   ],
+   "result": "Disse: «I am agree»\nMelhor: «I agree»\n\nExpressão nova: «Could we have the bill, please?»",
+   "args": "inglês, B1, no restaurante, 10 turnos"
+  },
+  "fr": {
+   "title": "Pratiquer une langue",
+   "text": "Discute avec vous dans une autre langue et corrige à la fin, pas à chaque phrase.",
+   "use": "À utiliser quand on veut pratiquer une langue.",
+   "steps": [
+    "Langue, niveau, situation et échanges : $ARGUMENTS.",
+    "Discute tour à tour avec des phrases de ce niveau. Attends toujours ma réponse.",
+    "Ne corrige pas pendant la conversation, sauf si c’est incompréhensible.",
+    "À la fin, donne mes cinq erreurs les plus utiles, la phrase corrigée et trois nouvelles expressions."
+   ],
+   "result": "Vous avez dit : « I am agree »\nMieux : « I agree »\n\nNouvelle expression : « Could we have the bill, please? »",
+   "args": "anglais, B1, au restaurant, 10 échanges"
+  }
+ }
+]

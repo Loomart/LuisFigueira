@@ -1,0 +1,616 @@
+[
+ {
+  "skill": "lesson-plan",
+  "icon": "🍎",
+  "cron": "0 16 * * 5",
+  "front": [
+   "argument-hint: \"[topic]\""
+  ],
+  "files": [
+   "data/course.md"
+  ],
+  "es": {
+   "title": "Preparar una clase",
+   "text": "Monta una sesión con tiempos, materiales y una actividad para comprobar qué se ha entendido.",
+   "use": "Úsala cuando se pida planificar una clase o lección.",
+   "steps": [
+    "Tema: $ARGUMENTS. Si está vacío, toma el siguiente sin marcar de data/course.md.",
+    "Lee en data/course.md la edad, la duración y lo ya visto.",
+    "Reparte el tiempo: repaso, explicación, práctica y cierre. La suma debe dar la duración exacta.",
+    "Añade una versión más fácil y otra más difícil de la práctica.",
+    "Acaba con tres preguntas para comprobar lo aprendido y los datos que conviene verificar."
+   ],
+   "result": "Las fracciones, 50 min\n0-5   repaso: partes iguales\n5-20  explicación con una pizza de papel\n20-40 práctica por parejas\n40-50 tres preguntas de cierre\n\nMás fácil: solo mitades y cuartos",
+   "data": {
+    "course.md": "- Grupo: 9-10 años, 24 alumnos\n- Duración: 50 minutos\n- Materiales: pizarra, papel, tijeras\n\n# Temas\n- [x] Multiplicar por dos cifras\n- [ ] Las fracciones\n- [ ] Los decimales"
+   }
+  },
+  "en": {
+   "title": "Prepare a lesson",
+   "text": "Puts together a session with timings, materials and an activity to check what was understood.",
+   "use": "Use it when asked to plan a class or lesson.",
+   "steps": [
+    "Topic: $ARGUMENTS. If empty, take the next unticked one in data/course.md.",
+    "Read the age, length and what has been covered in data/course.md.",
+    "Split the time: review, explanation, practice and wrap-up. It must add up to the exact length.",
+    "Add an easier and a harder version of the practice.",
+    "End with three questions to check learning and any facts worth verifying."
+   ],
+   "result": "Fractions, 50 min\n0-5   review: equal parts\n5-20  explanation with a paper pizza\n20-40 practice in pairs\n40-50 three closing questions\n\nEasier: halves and quarters only",
+   "data": {
+    "course.md": "- Group: ages 9-10, 24 pupils\n- Length: 50 minutes\n- Materials: board, paper, scissors\n\n# Topics\n- [x] Multiplying by two digits\n- [ ] Fractions\n- [ ] Decimals"
+   }
+  },
+  "pt": {
+   "title": "Preparar uma aula",
+   "text": "Monta uma sessão com tempos, materiais e uma atividade para verificar o que se percebeu.",
+   "use": "Usar quando se pedir para planear uma aula ou lição.",
+   "steps": [
+    "Tema: $ARGUMENTS. Se estiver vazio, usa o próximo por assinalar de data/course.md.",
+    "Lê em data/course.md a idade, a duração e o que já foi dado.",
+    "Reparte o tempo: revisão, explicação, prática e fecho. A soma tem de dar a duração exata.",
+    "Acrescenta uma versão mais fácil e outra mais difícil da prática.",
+    "Termina com três perguntas para verificar o que se aprendeu e os dados que convém confirmar."
+   ],
+   "result": "As frações, 50 min\n0-5   revisão: partes iguais\n5-20  explicação com uma piza de papel\n20-40 prática a pares\n40-50 três perguntas finais\n\nMais fácil: só metades e quartos",
+   "data": {
+    "course.md": "- Turma: 9-10 anos, 24 alunos\n- Duração: 50 minutos\n- Materiais: quadro, papel, tesouras\n\n# Temas\n- [x] Multiplicar por dois algarismos\n- [ ] As frações\n- [ ] Os decimais"
+   }
+  },
+  "fr": {
+   "title": "Préparer un cours",
+   "text": "Construit une séance avec les durées, le matériel et une activité pour vérifier ce qui est compris.",
+   "use": "À utiliser quand on demande de planifier un cours ou une leçon.",
+   "steps": [
+    "Thème : $ARGUMENTS. S’il est vide, prends le prochain non coché de data/course.md.",
+    "Lis dans data/course.md l’âge, la durée et ce qui a déjà été vu.",
+    "Répartis le temps : rappel, explication, pratique et bilan. Le total doit faire exactement la durée.",
+    "Ajoute une version plus facile et une plus difficile de la pratique.",
+    "Termine par trois questions pour vérifier les acquis et les données à contrôler."
+   ],
+   "result": "Les fractions, 50 min\n0-5   rappel : parts égales\n5-20  explication avec une pizza en papier\n20-40 pratique à deux\n40-50 trois questions de bilan\n\nPlus facile : seulement moitiés et quarts",
+   "data": {
+    "course.md": "- Groupe : 9-10 ans, 24 élèves\n- Durée : 50 minutes\n- Matériel : tableau, papier, ciseaux\n\n# Thèmes\n- [x] Multiplier par deux chiffres\n- [ ] Les fractions\n- [ ] Les décimaux"
+   }
+  }
+ },
+ {
+  "skill": "worksheet",
+  "icon": "✏️",
+  "front": [
+   "argument-hint: \"[topic]\""
+  ],
+  "files": [],
+  "es": {
+   "title": "Fichas de ejercicios",
+   "text": "Crea ejercicios en tres niveles, con las soluciones en una hoja aparte.",
+   "use": "Úsala cuando se pidan ejercicios para clase o deberes.",
+   "steps": [
+    "Tema y edad: $ARGUMENTS. Si falta la edad, pregúntala.",
+    "Escribe cuatro ejercicios fáciles, cuatro medios y dos de reto, con enunciados cortos.",
+    "Resuelve cada ejercicio dos veces por caminos distintos. Si no coincide, cámbialo.",
+    "Guarda la ficha en worksheets/ y las soluciones en otro fichero.",
+    "Avisa de que las soluciones deben revisarse antes de repartir la ficha."
+   ],
+   "result": "worksheets/fracciones.md\nFácil 1: colorea la mitad de 8 círculos\nReto 2: ¿qué es mayor, 2/3 o 3/5?\n\nworksheets/fracciones-soluciones.md\nFácil 1: 4 círculos\nReto 2: 2/3",
+   "args": "fracciones, 9"
+  },
+  "en": {
+   "title": "Exercise sheets",
+   "text": "Creates exercises at three levels, with the answers on a separate sheet.",
+   "use": "Use it when asked for class exercises or homework.",
+   "steps": [
+    "Topic and age: $ARGUMENTS. If the age is missing, ask for it.",
+    "Write four easy exercises, four medium ones and two challenges, with short instructions.",
+    "Solve each exercise twice in different ways. If the answers differ, change it.",
+    "Save the sheet in worksheets/ and the answers in another file.",
+    "Point out that the answers must be checked before handing out the sheet."
+   ],
+   "result": "worksheets/fractions.md\nEasy 1: colour half of 8 circles\nChallenge 2: which is bigger, 2/3 or 3/5?\n\nworksheets/fractions-answers.md\nEasy 1: 4 circles\nChallenge 2: 2/3",
+   "args": "fractions, 9"
+  },
+  "pt": {
+   "title": "Fichas de exercícios",
+   "text": "Cria exercícios em três níveis, com as soluções numa folha à parte.",
+   "use": "Usar quando se pedirem exercícios para a aula ou trabalhos de casa.",
+   "steps": [
+    "Tema e idade: $ARGUMENTS. Se faltar a idade, pergunta.",
+    "Escreve quatro exercícios fáceis, quatro médios e dois desafios, com enunciados curtos.",
+    "Resolve cada exercício duas vezes por caminhos diferentes. Se não coincidir, muda-o.",
+    "Guarda a ficha em worksheets/ e as soluções noutro ficheiro.",
+    "Avisa que as soluções devem ser revistas antes de distribuir a ficha."
+   ],
+   "result": "worksheets/fracoes.md\nFácil 1: pinta metade de 8 círculos\nDesafio 2: qual é maior, 2/3 ou 3/5?\n\nworksheets/fracoes-solucoes.md\nFácil 1: 4 círculos\nDesafio 2: 2/3",
+   "args": "frações, 9"
+  },
+  "fr": {
+   "title": "Fiches d’exercices",
+   "text": "Crée des exercices sur trois niveaux, avec les corrigés sur une feuille à part.",
+   "use": "À utiliser quand on demande des exercices pour la classe ou des devoirs.",
+   "steps": [
+    "Thème et âge : $ARGUMENTS. Si l’âge manque, demande-le.",
+    "Rédige quatre exercices faciles, quatre moyens et deux défis, avec des consignes courtes.",
+    "Résous chaque exercice deux fois par des chemins différents. Si les réponses diffèrent, change-le.",
+    "Enregistre la fiche dans worksheets/ et les corrigés dans un autre fichier.",
+    "Rappelle que les corrigés doivent être relus avant de distribuer la fiche."
+   ],
+   "result": "worksheets/fractions.md\nFacile 1 : colorie la moitié de 8 cercles\nDéfi 2 : lequel est le plus grand, 2/3 ou 3/5 ?\n\nworksheets/fractions-corriges.md\nFacile 1 : 4 cercles\nDéfi 2 : 2/3",
+   "args": "fractions, 9"
+  }
+ },
+ {
+  "skill": "quiz-maker",
+  "icon": "✅",
+  "files": [],
+  "es": {
+   "title": "Cuestionarios",
+   "text": "Crea un test con respuestas razonadas y distractores que detectan errores típicos.",
+   "use": "Úsala cuando se pida un test o examen corto.",
+   "steps": [
+    "Tema, edad y número: $ARGUMENTS.",
+    "Si hay apuntes en notes/, pregunta solo lo que aparece en ellos.",
+    "Escribe cuatro opciones por pregunta, una sola correcta, y varía su posición.",
+    "Haz la hoja de respuestas aparte, con el porqué y el error que revela cada opción."
+   ],
+   "result": "3. ¿Cómo se llama el paso de líquido a gas?\na) Condensación b) Evaporación c) Lluvia d) Fusión\n\nRespuesta: b. Quien elige a confunde los dos sentidos.",
+   "args": "el ciclo del agua, 10 años, 8 preguntas"
+  },
+  "en": {
+   "title": "Quizzes",
+   "text": "Creates a quiz with explained answers and wrong options that reveal common mistakes.",
+   "use": "Use it when asked for a quiz or short test.",
+   "steps": [
+    "Topic, age and number: $ARGUMENTS.",
+    "If there are notes in notes/, ask only about what is in them.",
+    "Write four options per question, only one correct, and vary its position.",
+    "Make a separate answer sheet with the reason and the mistake each option reveals."
+   ],
+   "result": "3. What is the change from liquid to gas called?\na) Condensation b) Evaporation c) Rain d) Melting\n\nAnswer: b. Choosing a means mixing up the two directions.",
+   "args": "the water cycle, 10 years, 8 questions"
+  },
+  "pt": {
+   "title": "Questionários",
+   "text": "Cria um teste com respostas explicadas e opções erradas que detetam erros típicos.",
+   "use": "Usar quando se pedir um teste ou questionário curto.",
+   "steps": [
+    "Tema, idade e número: $ARGUMENTS.",
+    "Se houver apontamentos em notes/, pergunta só o que lá está.",
+    "Escreve quatro opções por pergunta, só uma correta, e varia a posição.",
+    "Faz a folha de respostas à parte, com o porquê e o erro que cada opção revela."
+   ],
+   "result": "3. Como se chama a passagem de líquido a gás?\na) Condensação b) Evaporação c) Chuva d) Fusão\n\nResposta: b. Quem escolhe a confunde os dois sentidos.",
+   "args": "o ciclo da água, 10 anos, 8 perguntas"
+  },
+  "fr": {
+   "title": "Questionnaires",
+   "text": "Crée un quiz avec réponses expliquées et mauvaises options qui révèlent les erreurs courantes.",
+   "use": "À utiliser quand on demande un quiz ou une petite évaluation.",
+   "steps": [
+    "Thème, âge et nombre : $ARGUMENTS.",
+    "S’il y a des cours dans notes/, interroge seulement sur leur contenu.",
+    "Rédige quatre options par question, une seule correcte, et varie sa position.",
+    "Fais un corrigé à part, avec l’explication et l’erreur que révèle chaque option."
+   ],
+   "result": "3. Comment s’appelle le passage de liquide à gaz ?\na) Condensation b) Évaporation c) Pluie d) Fusion\n\nRéponse : b. Choisir a, c’est confondre les deux sens.",
+   "args": "le cycle de l’eau, 10 ans, 8 questions"
+  }
+ },
+ {
+  "skill": "rubric",
+  "icon": "📐",
+  "files": [],
+  "es": {
+   "title": "Rúbricas de evaluación",
+   "text": "Crea una tabla de evaluación con criterios claros que el alumnado también entienda.",
+   "use": "Úsala cuando se pida una rúbrica o criterios para evaluar.",
+   "steps": [
+    "Tarea y edad: $ARGUMENTS.",
+    "Elige cuatro o cinco criterios que se puedan observar.",
+    "Describe cuatro niveles por criterio con hechos, no con «bien» o «regular».",
+    "Añade una versión para el alumnado en primera persona."
+   ],
+   "result": "Criterio: volumen y ritmo\n4: se oye al fondo y hace pausas\n3: se oye, pero va deprisa\n2: hay que pedirle que repita\n1: no se oye\n\nAlumnado: «Me oyen desde la última fila»",
+   "args": "exposición oral, 12 años"
+  },
+  "en": {
+   "title": "Assessment rubrics",
+   "text": "Creates an assessment table with clear criteria that pupils understand too.",
+   "use": "Use it when asked for a rubric or assessment criteria.",
+   "steps": [
+    "Task and age: $ARGUMENTS.",
+    "Choose four or five criteria that can be observed.",
+    "Describe four levels per criterion with facts, not with “good” or “fair”.",
+    "Add a version for pupils written in the first person."
+   ],
+   "result": "Criterion: volume and pace\n4: heard at the back, with pauses\n3: heard, but rushed\n2: has to be asked to repeat\n1: cannot be heard\n\nPupils: “They can hear me in the last row”",
+   "args": "oral presentation, 12 years"
+  },
+  "pt": {
+   "title": "Grelhas de avaliação",
+   "text": "Cria uma tabela de avaliação com critérios claros que os alunos também entendam.",
+   "use": "Usar quando se pedir uma grelha ou critérios de avaliação.",
+   "steps": [
+    "Tarefa e idade: $ARGUMENTS.",
+    "Escolhe quatro ou cinco critérios que se possam observar.",
+    "Descreve quatro níveis por critério com factos, não com «bom» ou «razoável».",
+    "Acrescenta uma versão para os alunos na primeira pessoa."
+   ],
+   "result": "Critério: volume e ritmo\n4: ouve-se ao fundo e faz pausas\n3: ouve-se, mas vai depressa\n2: é preciso pedir que repita\n1: não se ouve\n\nAlunos: «Ouvem-me na última fila»",
+   "args": "apresentação oral, 12 anos"
+  },
+  "fr": {
+   "title": "Grilles d’évaluation",
+   "text": "Crée une grille avec des critères clairs que les élèves comprennent aussi.",
+   "use": "À utiliser quand on demande une grille ou des critères d’évaluation.",
+   "steps": [
+    "Travail et âge : $ARGUMENTS.",
+    "Choisis quatre ou cinq critères observables.",
+    "Décris quatre niveaux par critère avec des faits, pas avec « bien » ou « moyen ».",
+    "Ajoute une version pour les élèves à la première personne."
+   ],
+   "result": "Critère : volume et rythme\n4 : on entend au fond, avec des pauses\n3 : on entend, mais trop vite\n2 : il faut demander de répéter\n1 : on n’entend pas\n\nÉlèves : « On m’entend au dernier rang »",
+   "args": "exposé oral, 12 ans"
+  }
+ },
+ {
+  "skill": "report-comments",
+  "icon": "📝",
+  "files": [],
+  "es": {
+   "title": "Comentarios de boletín",
+   "text": "Redacta comentarios de evaluación a partir de tus observaciones, con un logro y un paso siguiente.",
+   "use": "Úsala cuando haya que escribir comentarios de evaluación.",
+   "steps": [
+    "Lee las observaciones de reports/, identificadas con número, sin nombres.",
+    "Escribe tres frases por alumno: un logro concreto, qué mejorar y cómo puede ayudar la familia.",
+    "No compares entre alumnos ni hagas diagnósticos.",
+    "Marca los que tengan pocas observaciones para que las completes. Tú decides el texto final."
+   ],
+   "result": "Alumno 7\nExplica muy bien sus ideas en voz alta. Le cuesta revisar lo que escribe. En casa puede leer el texto en alto antes de entregarlo.\n\nFaltan datos: alumno 12"
+  },
+  "en": {
+   "title": "Report comments",
+   "text": "Writes report comments from your observations, with an achievement and a next step.",
+   "use": "Use it when report comments have to be written.",
+   "steps": [
+    "Read the observations in reports/, identified by number, without names.",
+    "Write three sentences per pupil: a specific achievement, what to improve and how the family can help.",
+    "Do not compare pupils or make diagnoses.",
+    "Mark those with few observations so you can complete them. You decide the final text."
+   ],
+   "result": "Pupil 7\nExplains ideas very well out loud. Finds it hard to check written work. At home, reading the text aloud before handing it in will help.\n\nNot enough notes: pupil 12"
+  },
+  "pt": {
+   "title": "Comentários de avaliação",
+   "text": "Redige comentários de avaliação a partir das suas observações, com uma conquista e um próximo passo.",
+   "use": "Usar quando for preciso escrever comentários de avaliação.",
+   "steps": [
+    "Lê as observações de reports/, identificadas por número, sem nomes.",
+    "Escreve três frases por aluno: uma conquista concreta, o que melhorar e como pode ajudar a família.",
+    "Não compares alunos nem faças diagnósticos.",
+    "Assinala os que têm poucas observações para as completares. O texto final é decisão do docente."
+   ],
+   "result": "Aluno 7\nExplica muito bem as ideias em voz alta. Tem dificuldade em rever o que escreve. Em casa pode ler o texto em voz alta antes de o entregar.\n\nFaltam dados: aluno 12"
+  },
+  "fr": {
+   "title": "Appréciations de bulletin",
+   "text": "Rédige des appréciations à partir de vos observations, avec une réussite et une étape suivante.",
+   "use": "À utiliser quand il faut écrire des appréciations.",
+   "steps": [
+    "Lis les observations de reports/, identifiées par numéro, sans noms.",
+    "Écris trois phrases par élève : une réussite précise, un point à améliorer et comment la famille peut aider.",
+    "Ne compare pas les élèves et ne pose aucun diagnostic.",
+    "Signale ceux qui ont peu d’observations pour que l’enseignant les complète. Le texte final lui revient."
+   ],
+   "result": "Élève 7\nExplique très bien ses idées à l’oral. A du mal à relire ses écrits. À la maison, lire le texte à voix haute avant de le rendre aidera.\n\nPas assez de notes : élève 12"
+  }
+ },
+ {
+  "skill": "parent-note",
+  "icon": "📨",
+  "files": [],
+  "es": {
+   "title": "Avisos a familias",
+   "text": "Escribe avisos cortos y claros, en varios idiomas si hace falta, con lo que hay que hacer y cuándo.",
+   "use": "Úsala cuando haya que avisar a las familias.",
+   "steps": [
+    "Aviso: $ARGUMENTS.",
+    "Empieza por lo que tiene que hacer la familia y la fecha límite.",
+    "Usa frases cortas y evita siglas. No pases de 80 palabras.",
+    "Pregunta si se necesita en otro idioma y marca las traducciones para revisar.",
+    "No envíes ni publiques nada: deja el texto listo para revisar."
+   ],
+   "result": "Firma y devuelve la autorización antes del martes 12.\nEl viernes 15 vamos al museo. Cuesta 12 €. Trae comida y agua.\nSalida 9:00, vuelta 14:00.",
+   "args": "visita al museo el día 15, 12 euros, comida de casa"
+  },
+  "en": {
+   "title": "Notes to families",
+   "text": "Writes short, clear notes, in several languages if needed, with what to do and when.",
+   "use": "Use it when families need to be told something.",
+   "steps": [
+    "Note: $ARGUMENTS.",
+    "Start with what the family has to do and the deadline.",
+    "Use short sentences and avoid initials. Keep it under 80 words.",
+    "Ask whether another language is needed and mark translations for review.",
+    "Do not send or publish anything: leave the text ready to review."
+   ],
+   "result": "Please sign and return the form by Tuesday 12th.\nOn Friday 15th we are going to the museum. It costs €12. Bring lunch and water.\nLeaving 9:00, back 14:00.",
+   "args": "museum trip on the 15th, 12 euros, packed lunch"
+  },
+  "pt": {
+   "title": "Avisos às famílias",
+   "text": "Escreve avisos curtos e claros, em várias línguas se for preciso, com o que fazer e quando.",
+   "use": "Usar quando for preciso avisar as famílias.",
+   "steps": [
+    "Aviso: $ARGUMENTS.",
+    "Começa pelo que a família tem de fazer e a data limite.",
+    "Usa frases curtas e evita siglas. Não passes de 80 palavras.",
+    "Pergunta se é preciso noutra língua e assinala as traduções para rever.",
+    "Não envies nem publiques nada: deixa o texto pronto para rever."
+   ],
+   "result": "Assine e devolva a autorização até terça, dia 12.\nNa sexta, dia 15, vamos ao museu. Custa 12 €. Traga almoço e água.\nSaída 9:00, regresso 14:00.",
+   "args": "visita ao museu no dia 15, 12 euros, almoço de casa"
+  },
+  "fr": {
+   "title": "Mots aux familles",
+   "text": "Rédige des mots courts et clairs, en plusieurs langues si besoin, avec quoi faire et quand.",
+   "use": "À utiliser quand il faut prévenir les familles.",
+   "steps": [
+    "Mot : $ARGUMENTS.",
+    "Commence par ce que la famille doit faire et la date limite.",
+    "Utilise des phrases courtes et évite les sigles. Pas plus de 80 mots.",
+    "Demande s’il faut une autre langue et marque les traductions à relire.",
+    "N’envoie et ne publie rien : laisse le texte prêt à relire."
+   ],
+   "result": "Merci de signer et rendre l’autorisation avant le mardi 12.\nLe vendredi 15, nous allons au musée. Prix : 12 €. Prévoir repas et eau.\nDépart 9 h, retour 14 h.",
+   "args": "sortie au musée le 15, 12 euros, pique-nique"
+  }
+ },
+ {
+  "skill": "adapt-text",
+  "icon": "🔤",
+  "files": [],
+  "es": {
+   "title": "Adaptar un texto",
+   "text": "Reescribe un texto en varios niveles de lectura sin perder las ideas importantes.",
+   "use": "Úsala cuando haya que adaptar un texto o lectura.",
+   "steps": [
+    "Fichero y niveles: $ARGUMENTS.",
+    "Lista primero las ideas que no se pueden perder.",
+    "Escribe cada nivel con frases más cortas y vocabulario más común, no con menos contenido.",
+    "Añade un glosario de cinco palabras y dos preguntas por nivel.",
+    "Comprueba que las ideas de la lista siguen en todos los niveles."
+   ],
+   "result": "Nivel 1: 90 palabras, frases de 8 palabras\nNivel 2: 160 palabras\nNivel 3: original\n\nIdeas conservadas: 4 de 4",
+   "args": "text.md, 3 niveles"
+  },
+  "en": {
+   "title": "Adapt a text",
+   "text": "Rewrites a text at several reading levels without losing the important ideas.",
+   "use": "Use it when a text or reading needs adapting.",
+   "steps": [
+    "File and levels: $ARGUMENTS.",
+    "First list the ideas that must not be lost.",
+    "Write each level with shorter sentences and more common words, not with less content.",
+    "Add a five-word glossary and two questions per level.",
+    "Check that the listed ideas are still in every level."
+   ],
+   "result": "Level 1: 90 words, 8-word sentences\nLevel 2: 160 words\nLevel 3: original\n\nIdeas kept: 4 of 4",
+   "args": "text.md, 3 levels"
+  },
+  "pt": {
+   "title": "Adaptar um texto",
+   "text": "Reescreve um texto em vários níveis de leitura sem perder as ideias importantes.",
+   "use": "Usar quando for preciso adaptar um texto ou leitura.",
+   "steps": [
+    "Ficheiro e níveis: $ARGUMENTS.",
+    "Lista primeiro as ideias que não se podem perder.",
+    "Escreve cada nível com frases mais curtas e vocabulário mais comum, não com menos conteúdo.",
+    "Acrescenta um glossário de cinco palavras e duas perguntas por nível.",
+    "Confirma que as ideias da lista continuam em todos os níveis."
+   ],
+   "result": "Nível 1: 90 palavras, frases de 8 palavras\nNível 2: 160 palavras\nNível 3: original\n\nIdeias mantidas: 4 de 4",
+   "args": "text.md, 3 níveis"
+  },
+  "fr": {
+   "title": "Adapter un texte",
+   "text": "Réécrit un texte sur plusieurs niveaux de lecture sans perdre les idées importantes.",
+   "use": "À utiliser quand il faut adapter un texte ou une lecture.",
+   "steps": [
+    "Fichier et niveaux : $ARGUMENTS.",
+    "Liste d’abord les idées à ne pas perdre.",
+    "Rédige chaque niveau avec des phrases plus courtes et des mots plus courants, pas avec moins de contenu.",
+    "Ajoute un glossaire de cinq mots et deux questions par niveau.",
+    "Vérifie que les idées listées restent à tous les niveaux."
+   ],
+   "result": "Niveau 1 : 90 mots, phrases de 8 mots\nNiveau 2 : 160 mots\nNiveau 3 : original\n\nIdées gardées : 4 sur 4",
+   "args": "text.md, 3 niveaux"
+  }
+ },
+ {
+  "skill": "trip-plan",
+  "icon": "🚌",
+  "files": [],
+  "es": {
+   "title": "Preparar una excursión",
+   "text": "Organiza la salida: horario, grupos, autorizaciones, material y qué hacer si algo falla.",
+   "use": "Úsala cuando se prepare una salida escolar.",
+   "steps": [
+    "Salida: $ARGUMENTS.",
+    "Haz el horario con margen para el transporte y los baños.",
+    "Propón grupos y número de acompañantes, y recuerda comprobar la norma del centro.",
+    "Lista lo pendiente con fecha: permiso, autocar, entradas, alergias y botiquín.",
+    "Añade una actividad para antes y otra para después."
+   ],
+   "result": "8:45 pasar lista · 9:00 salida · 9:45 museo\n4 grupos de 6\n\nPendiente: autocar (esta semana), autorizaciones (día 12)",
+   "args": "museo de ciencias, 24 alumnos, 9 años"
+  },
+  "en": {
+   "title": "Prepare a school trip",
+   "text": "Organises the outing: timetable, groups, forms, materials and what to do if something goes wrong.",
+   "use": "Use it when preparing a school trip.",
+   "steps": [
+    "Trip: $ARGUMENTS.",
+    "Make the timetable with time to spare for transport and toilets.",
+    "Suggest groups and number of adults, and remind me to check the school's rules.",
+    "List what is pending with dates: permission, coach, tickets, allergies and first-aid kit.",
+    "Add one activity for before and one for after."
+   ],
+   "result": "8:45 register · 9:00 leave · 9:45 museum\n4 groups of 6\n\nPending: coach (this week), forms (12th)",
+   "args": "science museum, 24 pupils, 9 years"
+  },
+  "pt": {
+   "title": "Preparar uma visita de estudo",
+   "text": "Organiza a saída: horário, grupos, autorizações, material e o que fazer se algo falhar.",
+   "use": "Usar quando se preparar uma visita de estudo.",
+   "steps": [
+    "Saída: $ARGUMENTS.",
+    "Faz o horário com margem para o transporte e as casas de banho.",
+    "Propõe grupos e número de acompanhantes, e lembra de confirmar a regra da escola.",
+    "Lista o pendente com data: autorização, autocarro, bilhetes, alergias e primeiros socorros.",
+    "Acrescenta uma atividade para antes e outra para depois."
+   ],
+   "result": "8:45 chamada · 9:00 saída · 9:45 museu\n4 grupos de 6\n\nPendente: autocarro (esta semana), autorizações (dia 12)",
+   "args": "museu de ciências, 24 alunos, 9 anos"
+  },
+  "fr": {
+   "title": "Préparer une sortie",
+   "text": "Organise la sortie : horaires, groupes, autorisations, matériel et que faire en cas d’imprévu.",
+   "use": "À utiliser quand on prépare une sortie scolaire.",
+   "steps": [
+    "Sortie : $ARGUMENTS.",
+    "Fais les horaires avec une marge pour le transport et les toilettes.",
+    "Propose les groupes et le nombre d’accompagnateurs, et rappelle de vérifier la règle de l’établissement.",
+    "Liste ce qui reste à faire avec les dates : autorisation, car, billets, allergies et trousse de secours.",
+    "Ajoute une activité avant et une après."
+   ],
+   "result": "8 h 45 appel · 9 h départ · 9 h 45 musée\n4 groupes de 6\n\nÀ faire : car (cette semaine), autorisations (le 12)",
+   "args": "musée des sciences, 24 élèves, 9 ans"
+  }
+ },
+ {
+  "skill": "substitute-plan",
+  "icon": "🪑",
+  "files": [],
+  "es": {
+   "title": "Dejar trabajo para una sustitución",
+   "text": "Prepara una hoja para que cualquier persona pueda dar tu clase mañana.",
+   "use": "Úsala cuando un docente vaya a faltar.",
+   "steps": [
+    "Lee data/course.md si existe y pregunta qué grupo y horas hay que cubrir.",
+    "Escribe una hoja por hora: qué hacer, minuto a minuto, y dónde está el material.",
+    "Elige tareas que no necesiten explicación nueva.",
+    "Añade una actividad de reserva y las rutinas del grupo. No pongas nombres ni datos del alumnado."
+   ],
+   "result": "10:00, 4.º de primaria\n0-10 lectura en silencio\n10-35 ficha de repaso (bandeja azul)\n35-50 corrección en parejas\n\nSi sobra tiempo: juego de palabras"
+  },
+  "en": {
+   "title": "Leave work for a cover teacher",
+   "text": "Prepares a sheet so that anyone can take your class tomorrow.",
+   "use": "Use it when a teacher is going to be away.",
+   "steps": [
+    "Read data/course.md if it exists and ask which group and hours need covering.",
+    "Write one sheet per hour: what to do, minute by minute, and where the materials are.",
+    "Choose tasks that need no new explanation.",
+    "Add a spare activity and the group's routines. Do not include names or pupils' details."
+   ],
+   "result": "10:00, Year 5\n0-10 silent reading\n10-35 revision sheet (blue tray)\n35-50 correct in pairs\n\nIf there is time left: word game"
+  },
+  "pt": {
+   "title": "Deixar trabalho para uma substituição",
+   "text": "Prepara uma folha para que qualquer pessoa possa dar a sua aula amanhã.",
+   "use": "Usar quando um docente for faltar.",
+   "steps": [
+    "Lê data/course.md se existir e pergunta que turma e horas é preciso cobrir.",
+    "Escreve uma folha por hora: o que fazer, minuto a minuto, e onde está o material.",
+    "Escolhe tarefas que não precisem de explicação nova.",
+    "Acrescenta uma atividade de reserva e as rotinas da turma. Não ponhas nomes nem dados dos alunos."
+   ],
+   "result": "10:00, 4.º ano\n0-10 leitura em silêncio\n10-35 ficha de revisão (tabuleiro azul)\n35-50 correção a pares\n\nSe sobrar tempo: jogo de palavras"
+  },
+  "fr": {
+   "title": "Préparer un remplacement",
+   "text": "Prépare une fiche pour que n’importe qui puisse assurer votre cours demain.",
+   "use": "À utiliser quand un enseignant va s’absenter.",
+   "steps": [
+    "Lis data/course.md s’il existe et demande quel groupe et quelles heures couvrir.",
+    "Rédige une fiche par heure : quoi faire, minute par minute, et où est le matériel.",
+    "Choisis des tâches sans explication nouvelle.",
+    "Ajoute une activité de réserve et les habitudes du groupe. Ni noms ni données d’élèves."
+   ],
+   "result": "10 h, CM1\n0-10 lecture silencieuse\n10-35 fiche de révision (bac bleu)\n35-50 correction à deux\n\nS’il reste du temps : jeu de mots"
+  }
+ },
+ {
+  "skill": "term-calendar",
+  "icon": "🗓️",
+  "cron": "0 8 * * 1",
+  "front": [
+   "allowed-tools: Bash(python3 \"${CLAUDE_SKILL_DIR}/scripts/due.py\" *)"
+  ],
+  "files": [
+   "scripts/due.py",
+   "data/term.csv"
+  ],
+  "es": {
+   "title": "Calendario del trimestre",
+   "text": "Recuerda evaluaciones, reuniones y entregas de las próximas tres semanas y qué preparar antes.",
+   "use": "Úsala cuando se pregunte qué viene en el trimestre.",
+   "steps": [
+    "Ejecuta: python3 \"${CLAUDE_SKILL_DIR}/scripts/due.py\" data/term.csv 21",
+    "Usa las cifras y fechas del script tal cual. No calcules nada por tu cuenta.",
+    "Para cada fecha, di qué hay que tener listo y con cuántos días de margen.",
+    "Si una semana junta más de tres cosas, propón qué adelantar."
+   ],
+   "result": "12 de enero: reunión con familias. Tener listo el orden del día el viernes 8.\n19 de enero: examen de fracciones. Fotocopias el 15.",
+   "data": {
+    "term.csv": "date,what,repeat\n2027-01-12,Reunión con familias,\n2027-01-19,Examen de fracciones,\n2027-03-19,Fin de trimestre,"
+   }
+  },
+  "en": {
+   "title": "Term calendar",
+   "text": "Reminds you of tests, meetings and deadlines in the next three weeks and what to prepare.",
+   "use": "Use it when asked what is coming up this term.",
+   "steps": [
+    "Run: python3 \"${CLAUDE_SKILL_DIR}/scripts/due.py\" data/term.csv 21",
+    "Use the script's figures and dates as they are. Do not work anything out yourself.",
+    "For each date, say what must be ready and how many days before.",
+    "If one week has more than three things, suggest what to do early."
+   ],
+   "result": "12 January: meeting with families. Agenda ready by Friday 8th.\n19 January: fractions test. Photocopies on the 15th.",
+   "data": {
+    "term.csv": "date,what,repeat\n2027-01-12,Meeting with families,\n2027-01-19,Fractions test,\n2027-03-19,End of term,"
+   }
+  },
+  "pt": {
+   "title": "Calendário do período",
+   "text": "Lembra avaliações, reuniões e entregas das próximas três semanas e o que preparar antes.",
+   "use": "Usar quando se perguntar o que vem aí neste período.",
+   "steps": [
+    "Executa: python3 \"${CLAUDE_SKILL_DIR}/scripts/due.py\" data/term.csv 21",
+    "Usa os números e as datas do script tal como estão. Não calcules nada por ti.",
+    "Para cada data, diz o que é preciso ter pronto e com quantos dias de margem.",
+    "Se uma semana juntar mais de três coisas, propõe o que adiantar."
+   ],
+   "result": "12 de janeiro: reunião com famílias. Ordem de trabalhos pronta na sexta, dia 8.\n19 de janeiro: teste de frações. Fotocópias no dia 15.",
+   "data": {
+    "term.csv": "date,what,repeat\n2027-01-12,Reunião com famílias,\n2027-01-19,Teste de frações,\n2027-03-19,Fim do período,"
+   }
+  },
+  "fr": {
+   "title": "Calendrier du trimestre",
+   "text": "Rappelle évaluations, réunions et échéances des trois prochaines semaines et quoi préparer.",
+   "use": "À utiliser quand on demande ce qui arrive ce trimestre.",
+   "steps": [
+    "Exécute : python3 \"${CLAUDE_SKILL_DIR}/scripts/due.py\" data/term.csv 21",
+    "Utilise les chiffres et les dates du script tels quels. Ne calcule rien toi-même.",
+    "Pour chaque date, dis ce qui doit être prêt et combien de jours avant.",
+    "Si une semaine cumule plus de trois choses, propose quoi avancer."
+   ],
+   "result": "12 janvier : réunion avec les familles. Ordre du jour prêt le vendredi 8.\n19 janvier : contrôle sur les fractions. Photocopies le 15.",
+   "data": {
+    "term.csv": "date,what,repeat\n2027-01-12,Réunion avec les familles,\n2027-01-19,Contrôle sur les fractions,\n2027-03-19,Fin du trimestre,"
+   }
+  }
+ }
+]
