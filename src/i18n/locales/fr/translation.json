@@ -6554,6 +6554,13 @@
       "open": "Ouvrir au public",
       "saved": "Enregistré. Visible après rechargement de la page.",
       "saveError": "Échec de l'enregistrement. As-tu exécuté supabase/site_flags_construction.sql et es-tu admin ?",
+      "gamesTitle": "Jeux masqués",
+      "gamesSubtitle": "Masque des jeux au public. Ils sont masqués par défaut jusqu'à ce que tu les montres ici.",
+      "hidden": "Masqué pour le public",
+      "shown": "Visible pour tous",
+      "showGames": "Afficher les jeux",
+      "hideGames": "Masquer les jeux",
+      "hideable": { "penguins": "Pingouins (Polar Gangsters : Aventure et partie rapide)" },
       "pages": {
         "home": "Accueil",
         "portfolio": "Portfolio",

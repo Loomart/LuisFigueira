@@ -6543,6 +6543,13 @@
       "open": "Open to the public",
       "saved": "Saved. It shows after reloading the page.",
       "saveError": "Could not save. Did you run supabase/site_flags_construction.sql, and are you an admin?",
+      "gamesTitle": "Hidden games",
+      "gamesSubtitle": "Hide games from the public. They start hidden until you show them here.",
+      "hidden": "Hidden from the public",
+      "shown": "Visible to everyone",
+      "showGames": "Show games",
+      "hideGames": "Hide games",
+      "hideable": { "penguins": "Penguins (Polar Gangsters: Adventure and quick play)" },
       "pages": {
         "home": "Home",
         "portfolio": "Portfolio",

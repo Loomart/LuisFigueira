@@ -6548,6 +6548,13 @@
       "open": "Abrir ao público",
       "saved": "Guardado. Nota-se ao recarregar a página.",
       "saveError": "Não foi possível guardar. Executaste supabase/site_flags_construction.sql e és admin?",
+      "gamesTitle": "Jogos escondidos",
+      "gamesSubtitle": "Esconde jogos do público. Começam escondidos até os mostrares aqui.",
+      "hidden": "Escondido do público",
+      "shown": "Visível para todos",
+      "showGames": "Mostrar jogos",
+      "hideGames": "Esconder jogos",
+      "hideable": { "penguins": "Pinguins (Polar Gangsters: Aventura e jogo rápido)" },
       "pages": {
         "home": "Início",
         "portfolio": "Portfólio",

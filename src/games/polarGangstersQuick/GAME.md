@@ -46,3 +46,5 @@ Todo bajo `games.polarGangsters.*` en los 4 idiomas (incluida `legend.<coin|shie
 - 2026-12-20 — Confirmado como excepción a «seguir donde lo dejé»: es una carrera corta (≈ 15-40 s) y los juegos con tiempo se terminan (regla del dueño). Se guardan el mejor tiempo y el silencio.
 
 - 2026-12-18 — Rehecho: oso que lanza las sierras, poderes (escudo, corazón, imán), dificultad creciente, «¿Listo? ¡Ya!», monedas giratorias, nieve y rayas que se deslizan, música y efectos, arrastrar para mover, estrellas y mejor tiempo, botones «Jugar otra vez» y «Cambiar pingüino». La lógica pasa a `engine.js`.
+
+- 2026-12-31 — Oculto al público por defecto: el admin lo muestra desde panel → Construcción → «Juegos ocultos» (`HIDEABLE_GAMES`, flag `build_penguins`). Motivo: licencia de los sprites pendiente de confirmar.
