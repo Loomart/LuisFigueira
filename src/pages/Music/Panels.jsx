@@ -1,8 +1,26 @@
 import { useTranslation } from 'react-i18next';
 import { BUILTIN, EVERY } from '../../music/beatMaker/model';
+import Icon from './Icon';
 import { groupOf, nameOf } from './soundInfo';
 
 const GROUPS = ['drums', 'perc', 'bass', 'keys', 'fx'];
+
+/** Ventana de ajustes dentro del creador: abajo en el móvil, arriba a la derecha en pantallas grandes. */
+export const Sheet = ({ title, onClose, children }) => {
+  const { t } = useTranslation();
+  return (
+    <>
+      <div className="bm-backdrop" onClick={onClose} />
+      <div className="bm-sheet" role="dialog" aria-label={title}>
+        <div className="bm-sheet-head">
+          <h3>{title}</h3>
+          <button type="button" className="bm-btn" onClick={onClose} aria-label={t('musicPage.notice.close')} autoFocus><Icon name="close" /></button>
+        </div>
+        {children}
+      </div>
+    </>
+  );
+};
 
 export const Slider = ({ label, value, onChange, min = 0, max = 1, step = 0.05, text }) => (
   <label className="bm-field">
@@ -38,8 +56,10 @@ export const PadPanel = ({ pad, samples, onChange, onUpload, onAdd }) => {
           </button>
         ))}
       </div>
-      {pad.mode === 'loop' && <EverySelect auto value={pad.every} onChange={(every) => onChange({ every }, 'every')} />}
-      <Slider label={t('musicPage.volume')} value={pad.vol} onChange={(vol) => onChange({ vol }, 'vol')} />
+      <div className="bm-pair">
+        <Slider label={t('musicPage.volume')} value={pad.vol} onChange={(vol) => onChange({ vol }, 'vol')} />
+        {pad.mode === 'loop' && <EverySelect auto value={pad.every} onChange={(every) => onChange({ every }, 'every')} />}
+      </div>
       <label className="bm-field">
         <span>{t('musicPage.pads.sound')}</span>
         <select value={pad.sound} onChange={(e) => onChange({ sound: e.target.value })}>
@@ -68,15 +88,19 @@ export const PadPanel = ({ pad, samples, onChange, onUpload, onAdd }) => {
 export const ClipPanel = ({ clip, onChange, onDuplicate, onDelete }) => {
   const { t } = useTranslation();
   return (
-    <div className="bm-clip-panel">
-      <strong className={`bm-tag bm-${groupOf(clip.sound)}`}>{nameOf(clip.sound, t)}</strong>
+    <div className="bm-panel">
+      <h3 className={`bm-tag bm-${groupOf(clip.sound)}`}>{nameOf(clip.sound, t)}</h3>
       <label className="bm-check">
         <input type="checkbox" checked={clip.loop} onChange={(e) => onChange({ loop: e.target.checked })} /> {t('musicPage.clip.loop')}
       </label>
-      {clip.loop && <EverySelect value={clip.every} onChange={(every) => onChange({ every })} />}
-      <Slider label={t('musicPage.volume')} value={clip.vol} onChange={(vol) => onChange({ vol }, 'vol')} />
-      <button type="button" className="bm-btn" onClick={onDuplicate}>{t('musicPage.clip.duplicate')}</button>
-      <button type="button" className="bm-btn" onClick={onDelete}>{t('musicPage.clip.delete')}</button>
+      <div className="bm-pair">
+        <Slider label={t('musicPage.volume')} value={clip.vol} onChange={(vol) => onChange({ vol }, 'vol')} />
+        {clip.loop && <EverySelect value={clip.every} onChange={(every) => onChange({ every: every ?? 1 })} />}
+      </div>
+      <div className="bm-actions">
+        <button type="button" className="bm-btn" onClick={onDuplicate}>{t('musicPage.clip.duplicate')}</button>
+        <button type="button" className="bm-btn" onClick={onDelete}>{t('musicPage.clip.delete')}</button>
+      </div>
     </div>
   );
 };

@@ -460,7 +460,9 @@
       "pause": "Pausar",
       "stop": "Parar",
       "record": "Gravar",
-      "undo": "Desfazer"
+      "undo": "Desfazer",
+      "full": "Ecrã inteiro",
+      "exitFull": "Sair do ecrã inteiro"
     },
     "pads": {
       "title": "Tabuleiro de sons",
@@ -470,7 +472,8 @@
       "sound": "Som do botão",
       "upload": "Carregar sons",
       "add": "Pôr na linha do tempo",
-      "uploadHint": "MP3, WAV, OGG ou M4A até 20 MB (usa-se o primeiro minuto). Se carregares vários, ocupam este botão e os seguintes. Também os podes largar em cima de um botão. Não saem do teu dispositivo."
+      "uploadHint": "MP3, WAV, OGG ou M4A até 20 MB (usa-se o primeiro minuto). Se carregares vários, ocupam este botão e os seguintes. Também os podes largar em cima de um botão. Não saem do teu dispositivo.",
+      "settings": "Ajustes"
     },
     "groups": {
       "own": "Os meus sons",
@@ -500,24 +503,25 @@
       "b0": "Livre"
     },
     "timeline": {
-      "title": "Linha do tempo",
       "duration": "Duração",
       "tempo": "Andamento",
-      "zoom": "Zoom",
       "repeat": "Repetir a música",
       "metronome": "Metrónomo",
-      "hint": "Toca numa pista para pôr «{{name}}». Arrasta um som para o mover e estica a borda direita para que se repita. Com «Gravar», o que tocares no tabuleiro fica aqui.",
+      "hint": "Toca numa pista para pôr o som escolhido. Para mover um som, arrasta-o; com o dedo, mantém-no premido primeiro. Estica a borda direita para que se repita. Com «Gravar», o que tocares no tabuleiro fica na linha.",
       "example": "Carregar um ritmo de exemplo",
       "hidden_one": "Há {{count}} som depois do fim. Aumenta a duração para o ver.",
       "hidden_other": "Há {{count}} sons depois do fim. Aumenta a duração para os ver.",
       "position": "Posição em segundos",
       "track": "Pista {{n}}",
       "mute": "Silenciar pista",
-      "solo": "Ouvir só esta pista"
+      "solo": "Ouvir só esta pista",
+      "settings": "Música",
+      "zoomIn": "Aproximar",
+      "zoomOut": "Afastar",
+      "empty": "Toca num botão para escolher um som e depois numa pista para o pôr."
     },
     "clip": {
       "label": "{{name}}, pista {{track}}, segundo {{time}}",
-      "none": "Escolhe um som da linha do tempo para o mudar.",
       "loop": "Repetir",
       "duplicate": "Duplicar",
       "delete": "Tirar"
@@ -535,7 +539,8 @@
       "failed": "Não foi possível guardar neste navegador. Usa «Guardar projeto» para não o perderes.",
       "older": "Tens um projeto guardado de outro dia.",
       "olderOpen": "Abrir o guardado",
-      "olderDrop": "Continuar com este"
+      "olderDrop": "Continuar com este",
+      "button": "Guardar"
     },
     "notice": {
       "close": "Fechar",

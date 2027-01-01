@@ -25,6 +25,7 @@ const PadBoard = ({ pads, selected, loops, onPress, onUnlock, onDropFiles, padRe
           <button
             key={i}
             type="button"
+            draggable={false}
             ref={(el) => { padRefs.current[i] = el; }}
             className={`bm-pad bm-${groupOf(pad.sound)} ${on ? 'is-on' : ''} ${selected === i ? 'is-selected' : ''} ${over === i ? 'is-over' : ''}`}
             aria-pressed={pad.mode === 'loop' ? on : undefined}

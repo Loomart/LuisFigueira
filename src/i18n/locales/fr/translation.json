@@ -460,7 +460,9 @@
       "pause": "Pause",
       "stop": "Arrêter",
       "record": "Enregistrer",
-      "undo": "Annuler"
+      "undo": "Annuler",
+      "full": "Plein écran",
+      "exitFull": "Quitter le plein écran"
     },
     "pads": {
       "title": "Pavé de sons",
@@ -470,7 +472,8 @@
       "sound": "Son de la touche",
       "upload": "Ajouter des sons",
       "add": "Mettre sur la ligne de temps",
-      "uploadHint": "MP3, WAV, OGG ou M4A jusqu'à 20 Mo (seule la première minute est utilisée). Plusieurs fichiers remplissent cette touche et les suivantes. Tu peux aussi les déposer sur une touche. Ils ne quittent pas ton appareil."
+      "uploadHint": "MP3, WAV, OGG ou M4A jusqu'à 20 Mo (seule la première minute est utilisée). Plusieurs fichiers remplissent cette touche et les suivantes. Tu peux aussi les déposer sur une touche. Ils ne quittent pas ton appareil.",
+      "settings": "Réglages"
     },
     "groups": {
       "own": "Mes sons",
@@ -500,24 +503,25 @@
       "b0": "Libre"
     },
     "timeline": {
-      "title": "Ligne de temps",
       "duration": "Durée",
       "tempo": "Tempo",
-      "zoom": "Zoom",
       "repeat": "Répéter le morceau",
       "metronome": "Métronome",
-      "hint": "Touche une piste pour placer « {{name}} ». Fais glisser un son pour le déplacer et étire son bord droit pour qu'il se répète. Avec « Enregistrer », ce que tu joues sur le pavé s'écrit ici.",
+      "hint": "Appuie sur une piste pour placer le son choisi. Pour déplacer un son, fais-le glisser ; avec le doigt, maintiens-le d'abord appuyé. Étire son bord droit pour qu'il se répète. Avec « Enregistrer », ce que tu joues sur le pavé s'écrit sur la ligne.",
       "example": "Charger un rythme d'exemple",
       "hidden_one": "{{count}} son se trouve après la fin. Allonge la durée pour le voir.",
       "hidden_other": "{{count}} sons se trouvent après la fin. Allonge la durée pour les voir.",
       "position": "Position en secondes",
       "track": "Piste {{n}}",
       "mute": "Couper la piste",
-      "solo": "Écouter seulement cette piste"
+      "solo": "Écouter seulement cette piste",
+      "settings": "Morceau",
+      "zoomIn": "Agrandir",
+      "zoomOut": "Réduire",
+      "empty": "Appuie sur une touche pour choisir un son, puis sur une piste pour le placer."
     },
     "clip": {
       "label": "{{name}}, piste {{track}}, seconde {{time}}",
-      "none": "Choisis un son sur la ligne de temps pour le modifier.",
       "loop": "Répéter",
       "duplicate": "Dupliquer",
       "delete": "Retirer"
@@ -535,7 +539,8 @@
       "failed": "Impossible de sauvegarder dans ce navigateur. Utilise « Sauvegarder le projet » pour ne pas le perdre.",
       "older": "Tu as un projet sauvegardé d'un autre jour.",
       "olderOpen": "Ouvrir le projet sauvegardé",
-      "olderDrop": "Garder celui-ci"
+      "olderDrop": "Garder celui-ci",
+      "button": "Sauver"
     },
     "notice": {
       "close": "Fermer",
