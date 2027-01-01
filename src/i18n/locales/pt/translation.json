@@ -257,7 +257,8 @@
         "Web App Manifest (PWA instalável)",
         "Claude Code (assistente de IA)",
         "Three.js (WebGL, 3D no navegador)",
-        "Blender (scripts de Python com bpy) e modelos 3D glTF comprimidos com meshopt"
+        "Blender (scripts de Python com bpy) e modelos 3D glTF comprimidos com meshopt",
+        "Open-Meteo (previsão do tempo, API aberta)"
       ]
     },
     "export": {
@@ -565,6 +566,638 @@
       "chordBb": "Acorde Si♭",
       "crash": "Prato",
       "riser": "Subida"
+    }
+  },
+  "agriculture": {
+    "title": "Agricultura",
+    "intro": "Escolha uma cultura e o tamanho da parcela. Verá quando semear, regar e podar, quanto trabalho dá, o que pode ganhar ou perder e como a proteger do calor e das geadas.",
+    "plotTitle": "A sua parcela",
+    "groups": {
+      "veg": "Horta",
+      "field": "Extensivas",
+      "tree": "Fruteiras, oliveira e vinha"
+    },
+    "zones": {
+      "mediterranean": "Litoral mediterrânico",
+      "south": "Sul interior, verão muito quente",
+      "plateau": "Planalto, inverno frio",
+      "mountain": "Interior alto, geadas fortes",
+      "atlantic": "Costa atlântica, amena e húmida",
+      "subtropical": "Costa subtropical, quase sem geadas"
+    },
+    "form": {
+      "crop": "Cultura",
+      "type": "Tipo de planta",
+      "area": "Tamanho da cultura",
+      "areaUnit": "Unidade",
+      "areaHelp": "1 hectare (ha) são 10 000 m².",
+      "zone": "Clima",
+      "zoneHelp": "Com os dados de {{place}}.",
+      "water": "Água",
+      "waters": {
+        "irrigated": "Regadio",
+        "rainfed": "Sequeiro, só chuva"
+      },
+      "noRainfed": "Com esta chuva, esta cultura precisa de rega.",
+      "system": "Sistema de rega",
+      "systems": {
+        "drip": "Gota a gota",
+        "sprinkler": "Aspersão",
+        "furrow": "Sulcos ou alagamento"
+      },
+      "soil": "Solo",
+      "soils": {
+        "sandy": "Arenoso",
+        "loam": "Franco",
+        "clay": "Argiloso"
+      },
+      "channel": "Como vende",
+      "channels": {
+        "wholesale": "A armazém ou cooperativa",
+        "direct": "Direto ao consumidor"
+      },
+      "frostGuard": "Protegê-la das geadas",
+      "frostGuardHelp": "Manta térmica ou rega antigeada. Sobe cerca de 2,5 °C e soma o custo.",
+      "heatGuard": "Protegê-la do calor",
+      "heatGuardHelp": "Rede de sombra ou caulino. Baixa cerca de 3 °C e soma o custo.",
+      "ownLabour": "O trabalho faço-o eu",
+      "ownLabourHelp": "Não conta jornas e diz quanto ganha por hora.",
+      "adjust": "Ajustar preço, colheita e custos",
+      "adjustHelp": "Se conhece os seus números, escreva-os: o resultado será mais fiável do que com as médias.",
+      "price": "Preço de venda",
+      "yield": "Colheita esperada",
+      "wage": "Custo da hora de trabalho",
+      "waterPrice": "Preço da água",
+      "rent": "Renda da terra por ano"
+    },
+    "fit": {
+      "good": "Dá-se bem",
+      "fair": "Com risco",
+      "poor": "Não recomendado"
+    },
+    "fitText": {
+      "good": "neste clima: {{zone}}.",
+      "fair": "neste clima: {{zone}}.",
+      "poor": "neste clima: {{zone}}."
+    },
+    "reasons": {
+      "chill": "O inverno tem pouco frio e florirá mal.",
+      "cool": "Falta calor no verão para amadurecer bem.",
+      "frost": "As geadas costumam levar parte da colheita.",
+      "heat": "O calor do verão costuma tirar colheita."
+    },
+    "tiles": {
+      "plants": "Plantas",
+      "spacing": "{{row}} m entre linhas × {{plant}} m",
+      "seed": "de semente",
+      "harvest": "Colheita por ano",
+      "between": "8 em cada 10 anos, entre {{a}} e {{b}}",
+      "margin": "Lucro num ano normal",
+      "lossProb": "Probabilidade de perder dinheiro: {{p}}",
+      "hours": "Trabalho por ano",
+      "workdays_one": "{{count}} jornada de 8 h",
+      "workdays_other": "{{count}} jornadas de 8 h",
+      "water": "Rega por ano",
+      "rainfed": "Só chuva",
+      "first": "Até à primeira colheita",
+      "full": "Plena produção no ano {{n}}",
+      "last": "Termina por volta do dia {{n}}"
+    },
+    "days_one": "{{count}} dia",
+    "days_other": "{{count}} dias",
+    "years_one": "{{count}} ano",
+    "years_other": "{{count}} anos",
+    "calendar": {
+      "title": "Calendário do ano",
+      "soil": "Preparar a terra",
+      "planting": "Plantação",
+      "sowing": "Sementeira",
+      "bloom": "Floração",
+      "water": "Rega",
+      "harvest": "Colheita",
+      "frost": "Risco de geada",
+      "heat": "Risco de onda de calor",
+      "note": "A linha vertical é hoje. As datas são as habituais da zona: ajuste-as uma ou duas semanas conforme o ano."
+    },
+    "water": {
+      "title": "Rega mês a mês",
+      "rainfed": "Em sequeiro a cultura vive da chuva. Guarde a humidade: tire ervas, lavre pouco e cubra o solo com palha ou restos de poda.",
+      "text": "Calculado com o que a planta gasta por mês e a chuva média de {{rain}}. São valores de planta adulta: se chover, desconte; em onda de calor, regue mais vezes.",
+      "chart": "Metros cúbicos por mês na sua parcela",
+      "month": "Mês",
+      "every": "Regar a cada",
+      "dosePlant": "Por planta e rega",
+      "dose": "Por rega",
+      "plot": "Parcela por mês",
+      "rain": "Chuva útil",
+      "none": "Não é preciso"
+    },
+    "pruning": {
+      "title": "Podas",
+      "none": "Esta cultura não se poda. Dedique esse tempo a tirar ervas daninhas, sobretudo nas primeiras semanas."
+    },
+    "money": {
+      "title": "Rentabilidade provável",
+      "text": "Simulámos 2000 campanhas com colheitas, preços, geadas e ondas de calor diferentes. Ganha dinheiro em {{p}} delas.",
+      "textTree": "Simulámos 2000 anos de uma plantação adulta com colheitas, preços, geadas e ondas de calor diferentes. Ganha dinheiro em {{p}} deles, sem contar o investimento inicial.",
+      "chart": "Distribuição do lucro nas campanhas simuladas",
+      "median": "Ano normal",
+      "loss": "Perde dinheiro",
+      "gain": "Ganha dinheiro",
+      "bad": "Ano mau",
+      "badNote": "1 em cada 10 é pior",
+      "normal": "Ano normal",
+      "normalNote": "Metade sai melhor e metade pior",
+      "great": "Ano bom",
+      "greatNote": "1 em cada 10 é melhor",
+      "breakEven": "Preço para não perder",
+      "breakEvenNote": "Usamos {{price}}/kg em média",
+      "perHour": "O que ganha por hora",
+      "perHourNote": "Lucro dividido pelas suas horas",
+      "costs": "Para onde vai o dinheiro em cada ano",
+      "cost": {
+        "labour": "Mão de obra",
+        "inputs": "Plantas, adubo e tratamentos",
+        "machine": "Maquinaria",
+        "water": "Água",
+        "protection": "Proteção contra o clima",
+        "rent": "Renda da terra",
+        "overhead": "Seguros e despesas gerais"
+      },
+      "total": "Total",
+      "orchard": "Quando recupera o investimento?",
+      "orchardText": "Plantar e montar a rega custa cerca de {{invest}}. Uma plantação dura uns {{life}} anos e em {{p}} dos casos acaba por se pagar.",
+      "payback_one": "O normal é consegui-lo em {{count}} ano.",
+      "payback_other": "O normal é consegui-lo em {{count}} anos.",
+      "noPayback": "O normal é não o recuperar nesses {{life}} anos.",
+      "year": "Ano",
+      "medianLine": "Caso normal, dinheiro acumulado",
+      "band": "8 em cada 10 casos",
+      "note": "Não inclui ajudas da PAC, impostos nem inflação. É uma orientação, não um conselho de investimento: peça orçamentos antes de gastar."
+    },
+    "time": {
+      "title": "Tempo de trabalho",
+      "text": "Cerca de {{total}} horas por ano: {{care}} de cuidados e {{harvest}} de colheita e venda. Em parcelas pequenas demora-se mais por metro, porque quase tudo é à mão.",
+      "chart": "Horas de trabalho por mês"
+    },
+    "climate": {
+      "title": "Ondas de calor e geadas",
+      "text": "Veja primeiro o tempo que vem na sua zona. Abaixo tem os meses de maior perigo e o que fazer em cada momento.",
+      "before": "Com tempo",
+      "during": "Quando há aviso",
+      "after": "Depois",
+      "loss": "Em média, leva {{p}} da colheita por ano.",
+      "frost": {
+        "title": "Geadas de inverno e primavera",
+        "limit": "No momento mais delicado, esta cultura começa a sofrer danos a {{temp}}.",
+        "none": "Nesta zona e com estas datas, o risco de geada é quase nulo.",
+        "months": "Probabilidade de uma geada que faça dano",
+        "before": {
+          "veg": [
+            "Não plante em baixas: o ar frio desce e fica lá.",
+            "Espere pela última geada ou plante sob túnel ou manta térmica.",
+            "Guarde plantas de reserva para repor."
+          ],
+          "field": [
+            "Escolha variedade e data de sementeira para não florir em época de geadas.",
+            "Não abuse do azoto no inverno: a planta tenra gela mais cedo.",
+            "Veja o seguro agrícola: costuma fechar meses antes."
+          ],
+          "tree": [
+            "Plante em encosta ou zona alta, nunca no fundo do vale, e escolha variedades de floração tardia.",
+            "Atrase a poda e não adube com azoto no fim do verão.",
+            "Envolva o tronco das árvores jovens e veja o seguro agrícola."
+          ]
+        },
+        "during": {
+          "veg": [
+            "Regue na véspera: a terra húmida guarda mais calor do que a seca.",
+            "Cubra antes do pôr do sol, até ao chão e sem o tecido tocar nas folhas.",
+            "Destape de manhã, quando passar dos 0 °C."
+          ],
+          "field": [
+            "Se puder, regue na véspera para o solo guardar calor.",
+            "Não lavre nem mexa na terra nesses dias: solta arrefece mais."
+          ],
+          "tree": [
+            "Regue na véspera e tenha a erva cortada: o solo limpo e húmido liberta calor à noite.",
+            "Com aspersão antigeada, comece antes dos 0 °C e não pare até o gelo derreter. Parar antes faz mais dano do que não regar.",
+            "Os ventiladores ajudam se não houver vento e o ar for mais quente em cima."
+          ]
+        },
+        "after": {
+          "veg": [
+            "Não corte logo: espere uns dias para ver o que rebenta.",
+            "Substitua as plantas com o caule negro ou mole."
+          ],
+          "field": [
+            "Espere uma semana e conte as plantas vivas antes de decidir ressemear.",
+            "Participe ao seguro e tire fotografias."
+          ],
+          "tree": [
+            "Abra flores no dia seguinte: se o centro estiver negro, não darão fruto.",
+            "Não faça monda até saber quantos frutos restam.",
+            "Pode a madeira gelada na primavera, quando se vir até onde chegou, e avise o seguro."
+          ]
+        }
+      },
+      "heat": {
+        "title": "Ondas de calor de verão",
+        "limit": "Com máximas acima de {{temp}}, esta cultura começa a perder colheita.",
+        "none": "Nesta zona, esta cultura quase nunca sofre ondas de calor na época delicada.",
+        "months": "Probabilidade de 3 ou mais dias acima",
+        "before": {
+          "veg": [
+            "Cubra o solo com palha: perde menos água e as raízes sofrem menos.",
+            "Tenha pronta uma rede de sombra de 30 a 40 %.",
+            "Antecipe a plantação para o vingamento não cair no pior do verão."
+          ],
+          "field": [
+            "Semeie mais cedo ou com ciclo mais curto para florir antes do calor forte.",
+            "Deixe restolho no solo para guardar humidade."
+          ],
+          "tree": [
+            "Aplique caulino antes da onda, não durante: reflete o sol e evita queimaduras.",
+            "Não desfolhe nem pode forte no verão: as folhas dão sombra à fruta.",
+            "Pinte de branco os troncos jovens e cubra o solo com restos de poda."
+          ]
+        },
+        "during": {
+          "veg": [
+            "Regue antes de chegar e depois mais vezes, de madrugada ou ao anoitecer.",
+            "Não adube, não transplante nem trate em pleno sol.",
+            "Trabalhe cedo, com água e sombra: o golpe de calor também é para si."
+          ],
+          "field": [
+            "Se houver água, regue à noite para não a perder por evaporação.",
+            "Não colha nas horas centrais: há risco de incêndio e costuma ser proibido com aviso.",
+            "Trabalhe cedo, com água e sombra."
+          ],
+          "tree": [
+            "Chegue com o solo húmido e divida a rega em mais vezes, à noite.",
+            "Antecipe a colheita da fruta que já esteja pronta.",
+            "Não trate com enxofre nem óleos acima de 30 °C: queimam. E trabalhe cedo."
+          ]
+        },
+        "after": {
+          "veg": [
+            "Volte aos poucos à rega normal: um excesso racha os frutos.",
+            "Retire frutos queimados e vigie a aranha-vermelha, que dispara com o calor."
+          ],
+          "field": [
+            "Veja se a espiga ou maçaroca vingou antes de gastar mais água ou adubo.",
+            "Participe ao seguro se houver dano."
+          ],
+          "tree": [
+            "Não corte logo os ramos queimados: dão sombra aos outros.",
+            "Tire a fruta danificada e vigie a aranha-vermelha."
+          ]
+        }
+      }
+    },
+    "forecast": {
+      "title": "Previsão de 16 dias para a sua cultura",
+      "text": "Procure a sua localidade e diremos se vem uma geada ou onda de calor que afete o que escolheu, e quanto regar esta semana.",
+      "place": "Localidade",
+      "placeholder": "Por exemplo, Évora",
+      "search": "Procurar",
+      "loading": "A procurar…",
+      "error": "Não foi possível carregar a previsão. Tente de novo daqui a pouco.",
+      "none": "Não encontrámos esse lugar. Tente a localidade mais próxima.",
+      "frostHigh": "Geada que faz dano desde {{date}}: mínima de {{temp}}, e a cultura agora sofre a partir de {{limit}}. Proteja antes dessa noite.",
+      "frostWatch": "Perto do limite a {{date}}: mínima de {{temp}} e dano desde {{limit}}. Em baixas pode descer mais 2 °C.",
+      "wave": "Onda de calor de {{from}} a {{to}}: {{days}} dias seguidos acima de {{limit}}. Regue antes de começar.",
+      "hot_one": "{{count}} dia acima de {{limit}}, sem chegar a onda de calor.",
+      "hot_other": "{{count}} dias acima de {{limit}}, sem chegar a onda de calor.",
+      "calm": "Sem geadas nem ondas de calor que afetem a cultura nestes 16 dias.",
+      "resting": "Nestes 16 dias a cultura não está no campo ou está em repouso, por isso não há nada a proteger.",
+      "water": "Rega dos próximos 7 dias: {{m3}} m³ na sua parcela ({{mm}} L/m²), descontando {{rain}} mm de chuva prevista.",
+      "noWater": "Não é preciso regar nos próximos 7 dias: esperam-se {{rain}} mm de chuva e a cultura gasta pouco.",
+      "day": "Dia",
+      "min": "Mínima",
+      "max": "Máxima",
+      "rain": "Chuva",
+      "warning": "Aviso",
+      "tagFrost": "Geada",
+      "tagWatch": "Perto",
+      "tagHeat": "Calor",
+      "credit": "Previsão de",
+      "privacy": "Só lhe é enviado o lugar que procura, e aqui não se guarda nada."
+    },
+    "compare": {
+      "title": "O que rende mais na sua parcela",
+      "text": "As 20 culturas com o seu tamanho, clima e forma de trabalhar, cada uma com o melhor tipo de planta. Primeiro as que se dão bem no seu clima. Em fruteiras, oliveira e vinha, o lucro é a média anual já com o investimento descontado.",
+      "crop": "Cultura",
+      "fit": "No seu clima",
+      "margin": "Lucro por ano",
+      "risk": "Risco de perder",
+      "hours": "Trabalho",
+      "water": "Rega",
+      "first": "Primeira colheita"
+    },
+    "sources": {
+      "title": "De onde vêm os números",
+      "text": "Os consumos de água, os limites de geada, o clima e as colheitas médias partem de fontes públicas:",
+      "fao56": "FAO 56: água que gasta cada cultura",
+      "faoFrost": "FAO: proteção contra as geadas",
+      "aemet": "AEMET: clima médio de seis estações, sobretudo de 1981 a 2010",
+      "esyrce": "Ministério da Agricultura de Espanha (ESYRCE): colheitas médias",
+      "imida": "IMIDA, Múrcia: investimento e compassos de fruteiras",
+      "aemo": "AEMO 2026: custos do olival",
+      "estimates": "Os preços, as horas, as despesas e os limites de calor são estimativas. O clima é o de anos passados e os verões já são mais quentes, por isso o risco real de calor pode ser maior. Para decidir, confirme com um técnico ou cooperativa da sua zona."
+    },
+    "crops": {
+      "tomato": {
+        "name": "Tomate",
+        "types": {
+          "salad": "De salada, tutorado",
+          "cherry": "Cereja",
+          "industry": "De indústria, sem tutor"
+        },
+        "water": "Regue sempre por igual: mudanças bruscas de humidade racham o fruto e causam podridão apical.",
+        "pruning": {
+          "suckers": {
+            "title": "Desladroamento",
+            "text": "Retire todas as semanas os rebentos entre o caule e as folhas, com menos de 5 cm. Deixe um ou dois caules e ate-os ao tutor."
+          },
+          "topping": {
+            "title": "Desponta",
+            "text": "Corte a ponta duas folhas acima do último cacho para amadurecerem os frutos já formados."
+          }
+        }
+      },
+      "pepper": {
+        "name": "Pimento",
+        "types": {
+          "italian": "Italiano",
+          "bell": "Quadrado (Califórnia)",
+          "padron": "De Padrón"
+        },
+        "water": "Tem raízes superficiais: melhor regas curtas e frequentes. Não deixe encharcar.",
+        "pruning": {
+          "firstFlower": {
+            "title": "Tirar a primeira flor",
+            "text": "Elimine a flor da primeira cruz e os rebentos abaixo: a planta ganha força antes de vingar."
+          }
+        }
+      },
+      "zucchini": {
+        "name": "Curgete",
+        "types": {
+          "green": "Verde comprido",
+          "round": "Redonda"
+        },
+        "water": "Gasta muita água em plena colheita. Molhe o solo e não as folhas, para evitar o oídio.",
+        "pruning": {
+          "oldLeaves": {
+            "title": "Tirar folhas velhas",
+            "text": "Corte as folhas velhas ou doentes abaixo dos frutos. Entra mais ar e luz."
+          }
+        }
+      },
+      "melon": {
+        "name": "Melão",
+        "types": {
+          "toad": "Pele de sapo",
+          "galia": "Gália",
+          "cantaloupe": "Cantalupo"
+        },
+        "water": "Reduza a rega nos últimos 10 dias: o fruto fica mais doce e racha menos.",
+        "pruning": {
+          "pinching": {
+            "title": "Desponta das guias",
+            "text": "Na horta, corte a guia principal acima da quarta ou quinta folha para saírem as laterais, que dão fruto. Em grandes áreas não se faz."
+          }
+        }
+      },
+      "potato": {
+        "name": "Batata",
+        "types": {
+          "mid": "De meia estação",
+          "early": "Temporã",
+          "late": "Tardia"
+        },
+        "water": "Não pode passar sede quando o tubérculo engorda. Corte a rega duas semanas antes de arrancar."
+      },
+      "onion": {
+        "name": "Cebola",
+        "types": {
+          "grano": "De guardar",
+          "sweet": "Doce"
+        },
+        "water": "Deixe de regar quando as folhas dobrarem, duas ou três semanas antes de colher."
+      },
+      "garlic": {
+        "name": "Alho",
+        "types": {
+          "purple": "Roxo",
+          "white": "Branco"
+        },
+        "water": "Precisa de pouca água no inverno. Regue na primavera e pare três semanas antes de arrancar.",
+        "pruning": {
+          "scapes": {
+            "title": "Cortar as hastes florais",
+            "text": "Retire as hastes florais do alho roxo assim que surjam: a cabeça engorda mais e podem comer-se."
+          }
+        }
+      },
+      "lettuce": {
+        "name": "Alface",
+        "types": {
+          "spring": "De primavera",
+          "autumn": "De outono"
+        },
+        "water": "Regas curtas e frequentes. Com sede ou calor, espiga e fica amarga."
+      },
+      "wheat": {
+        "name": "Trigo",
+        "types": {
+          "soft": "Mole",
+          "durum": "Duro"
+        },
+        "water": "O cálculo é de rega de apoio. O momento-chave vai do espigamento ao enchimento do grão."
+      },
+      "maize": {
+        "name": "Milho",
+        "types": {
+          "long": "Ciclo longo, grão",
+          "short": "Ciclo curto, grão"
+        },
+        "water": "A falta de água na floração, cerca de três semanas, é o que mais colheita tira."
+      },
+      "sunflower": {
+        "name": "Girassol",
+        "types": {
+          "oleic": "Alto oleico",
+          "linoleic": "Convencional"
+        },
+        "water": "Aguenta a seca. Se só houver água para uma rega, dê-a no início da floração."
+      },
+      "chickpea": {
+        "name": "Grão-de-bico",
+        "types": {
+          "castilian": "Castelhano",
+          "pedrosillano": "Pedrosillano"
+        },
+        "water": "Cultura de sequeiro. O excesso de água traz fungos (raiva)."
+      },
+      "olive": {
+        "name": "Oliveira",
+        "types": {
+          "traditional": "Tradicional",
+          "intensive": "Intensivo",
+          "hedge": "Em sebe"
+        },
+        "water": "Com pouca água, dê prioridade à floração e ao fim do verão; em julho aguenta um corte.",
+        "pruning": {
+          "main": {
+            "title": "Poda principal",
+            "text": "Depois da colheita e passado o risco de geadas fortes. Abra o centro para entrar luz e tire madeira velha, sem cortar mais de um quarto da copa."
+          },
+          "suckers": {
+            "title": "Tirar ladrões",
+            "text": "Corte os rebentos do pé e os verticais do interior: gastam água e não dão azeitona."
+          }
+        }
+      },
+      "almond": {
+        "name": "Amendoeira",
+        "types": {
+          "late": "Floração tardia",
+          "extraLate": "Floração extratardia",
+          "early": "Floração precoce"
+        },
+        "water": "Não corte a rega após a colheita: é então que prepara as flores do ano seguinte.",
+        "pruning": {
+          "main": {
+            "title": "Poda principal",
+            "text": "Com a folha caída e tempo seco. Mantenha três ou quatro pernadas e renove madeira. Em zonas de geadas tardias, atrase-a o mais possível."
+          },
+          "green": {
+            "title": "Poda em verde",
+            "text": "Tire ladrões do interior e rebentos do tronco, sobretudo em árvores jovens."
+          }
+        }
+      },
+      "vine": {
+        "name": "Vinha",
+        "types": {
+          "trellis": "Espaldeira, vinho",
+          "bush": "Em taça, vinho"
+        },
+        "water": "O cálculo é de rega deficitária, a habitual para vinho. Água a mais baixa a qualidade. Veja se a sua denominação de origem permite regar.",
+        "pruning": {
+          "main": {
+            "title": "Poda principal",
+            "text": "Em repouso de inverno, deixando dois olhos por talão. Quanto mais tarde podar, mais tarde rebenta e menos a apanham as geadas de abril."
+          },
+          "green": {
+            "title": "Poda em verde",
+            "text": "Tire rebentos a mais e desfolhe só o lado do sol da manhã, para o cacho não queimar à tarde."
+          }
+        }
+      },
+      "orange": {
+        "name": "Laranjeira",
+        "types": {
+          "navelina": "Navelina, de outono e inverno",
+          "valencia": "Valência, de primavera"
+        },
+        "water": "Cuide da rega no vingamento e em junho, quando a árvore larga fruta se tiver sede.",
+        "pruning": {
+          "main": {
+            "title": "Poda principal",
+            "text": "Ao acabar o frio e antes de florir. Abra clareiras para entrar luz, tire ramos secos e cruzados. Na Valência, espere pela colheita."
+          },
+          "suckers": {
+            "title": "Tirar ladrões",
+            "text": "Tire à mão os ladrões tenros. Não exponha ramos ao sol de repente em plena onda de calor."
+          }
+        }
+      },
+      "cherry": {
+        "name": "Cerejeira",
+        "types": {
+          "mid": "De meia estação",
+          "early": "Temporã",
+          "late": "Tardia"
+        },
+        "water": "Evite regas fortes perto da colheita, porque racham a cereja. Continue a regar depois de colher.",
+        "pruning": {
+          "main": {
+            "title": "Poda principal",
+            "text": "Depois da colheita, no verão e com tempo seco. No inverno cicatriza mal e entram fungos e gomose."
+          },
+          "green": {
+            "title": "Poda em verde",
+            "text": "Em árvores jovens, desponte os rebentos vigorosos para ramificarem."
+          }
+        }
+      },
+      "peach": {
+        "name": "Pessegueiro",
+        "types": {
+          "mid": "De meia estação",
+          "early": "Temporão, pouco frio",
+          "late": "Tardio"
+        },
+        "water": "O mês antes da colheita é quando o fruto mais engorda: não o deixe sem água.",
+        "pruning": {
+          "main": {
+            "title": "Poda principal",
+            "text": "Em repouso de inverno. Só dá fruta nos ramos do ano anterior, por isso renove-os: corte os que já deram e deixe novos."
+          },
+          "thinning": {
+            "title": "Monda de frutos",
+            "text": "Passado o risco de geada, deixe um fruto a cada 15 ou 20 cm. Mondar antes é arriscar se gelar depois."
+          },
+          "green": {
+            "title": "Poda em verde",
+            "text": "Tire ladrões do centro para a fruta ganhar cor."
+          }
+        }
+      },
+      "apple": {
+        "name": "Macieira",
+        "types": {
+          "golden": "Golden",
+          "gala": "Gala, temporã",
+          "fuji": "Fuji, tardia"
+        },
+        "water": "Com mais de 35 °C a fruta queima. Uma rega curta por aspersão ao meio-dia refresca-a.",
+        "pruning": {
+          "main": {
+            "title": "Poda principal",
+            "text": "Em repouso de inverno, num dia sem geada forte. Conserve os esporões curtos, que dão fruta, e tire madeira vertical."
+          },
+          "thinning": {
+            "title": "Monda de frutos",
+            "text": "Deixe um ou dois frutos por cacho. Evita que um ano dê muito e o seguinte nada."
+          },
+          "green": {
+            "title": "Poda em verde",
+            "text": "Tire rebentos verticais do ano. Deixe folhas que deem sombra à fruta."
+          }
+        }
+      },
+      "avocado": {
+        "name": "Abacateiro",
+        "types": {
+          "hass": "Hass",
+          "bacon": "Bacon, aguenta mais frio"
+        },
+        "water": "Raízes muito superficiais: regas curtas e frequentes, e solo que drene. A água salina queima as folhas.",
+        "pruning": {
+          "main": {
+            "title": "Poda principal",
+            "text": "Depois da colheita. Baixe a altura e abra espaços de luz, sem expor o tronco ao sol: queima."
+          },
+          "green": {
+            "title": "Poda em verde",
+            "text": "Desponte os rebentos mais fortes. Não pode em plena onda de calor."
+          }
+        }
+      }
     }
   },
   "contact": {
@@ -5871,7 +6504,8 @@
         "genealogy": "Genealogia",
         "privacy": "Privacidade",
         "other": "Outras páginas",
-        "ai": "Inteligência Artificial"
+        "ai": "Inteligência Artificial",
+        "agriculture": "Agricultura"
       }
     },
     "sponsors": {
@@ -5933,7 +6567,8 @@
         "stories": "Histórias",
         "crypto": "Crypto",
         "genealogy": "Genealogia",
-        "privacy": "Privacidade"
+        "privacy": "Privacidade",
+        "agriculture": "Agricultura"
       }
     }
   },
@@ -6340,7 +6975,7 @@
   },
   "privacy": {
     "title": "Política de privacidade",
-    "updated": "Última atualização: 31 de dezembro de 2026",
+    "updated": "Última atualização: 1 de janeiro de 2027",
     "intro": "Esta página explica que dados pessoais o luis-figueira.net recolhe, para quê e o que podes fazer com eles. O site é um portefólio pessoal com jogos gratuitos para crianças. Não tem anúncios nem rastreio, apenas um contador de visitas e uma medição do tempo por secção, ambos sem cookies, e nunca vende dados.",
     "contactText": "Tens dúvidas ou queres ver, corrigir ou apagar os teus dados? Escreve através do",
     "contactLink": "formulário de contacto",
@@ -6409,7 +7044,7 @@
       {
         "title": "Serviços que usamos",
         "paragraphs": [
-          "O Supabase guarda as mensagens de contacto, as contas e as pontuações, e gere o início de sessão. O site está alojado no GitHub Pages, cujos servidores veem o teu endereço IP ao entregar as páginas. Se escolheres um serviço para iniciar sessão, nesse passo aplica-se a política de privacidade dele. A página Crypto carrega preços e notícias diretamente do CoinGecko e do cryptocurrency.cv, que também veem o teu endereço IP. A página Genealogia envia o que procuras (nome, apelido e local) ao nosso serviço de pesquisa, alojado no Render, e este ao WikiTree; nenhum dos dois o guarda em nosso nome e ambos veem o endereço IP de quem faz o pedido."
+          "O Supabase guarda as mensagens de contacto, as contas e as pontuações, e gere o início de sessão. O site está alojado no GitHub Pages, cujos servidores veem o teu endereço IP ao entregar as páginas. Se escolheres um serviço para iniciar sessão, nesse passo aplica-se a política de privacidade dele. A página Crypto carrega preços e notícias diretamente do CoinGecko e do cryptocurrency.cv, que também veem o teu endereço IP. A página Genealogia envia o que procuras (nome, apelido e local) ao nosso serviço de pesquisa, alojado no Render, e este ao WikiTree; nenhum dos dois o guarda em nosso nome e ambos veem o endereço IP de quem faz o pedido. A página Agricultura só pede a previsão do tempo se procurar um lugar: são enviados à Open-Meteo o lugar escrito e as coordenadas aproximadas, e esse serviço vê o seu endereço IP. Os dados da parcela ficam no endereço da página, não são guardados."
         ]
       },
       {
