@@ -882,7 +882,9 @@
       "tagWatch": "Perto",
       "tagHeat": "Calor",
       "credit": "Previsão de",
-      "privacy": "Só lhe é enviado o lugar que procura, e aqui não se guarda nada."
+      "privacy": "Só lhe é enviado o lugar que procura, e aqui não se guarda nada.",
+      "groundReady": "A terra estará a cerca de {{temp}} a 6 cm de fundo esta semana: já pode semear ou plantar (mínimo, {{limit}}).",
+      "groundCold": "A terra estará a cerca de {{temp}} a 6 cm de fundo esta semana: espere que passe de {{limit}} para semear ou plantar."
     },
     "compare": {
       "title": "O que rende mais na sua parcela",
@@ -904,7 +906,9 @@
       "esyrce": "Ministério da Agricultura de Espanha (ESYRCE): colheitas médias",
       "imida": "IMIDA, Múrcia: investimento e compassos de fruteiras",
       "aemo": "AEMO 2026: custos do olival",
-      "estimates": "Os preços, as horas, as despesas e os limites de calor são estimativas. O clima é o de anos passados e os verões já são mais quentes, por isso o risco real de calor pode ser maior. Para decidir, confirme com um técnico ou cooperativa da sua zona."
+      "estimates": "Os preços, as horas, as despesas e os limites de calor são estimativas. O clima é o de anos passados e os verões já são mais quentes, por isso o risco real de calor pode ser maior. Para decidir, confirme com um técnico ou cooperativa da sua zona. Também são estimativas os dias de viveiro, a quantidade de semente, a cura, a rotação e o que sai ao transformar a colheita.",
+      "germination": "Universidade da Califórnia: temperatura do solo para a semente nascer",
+      "oilYield": "Junta de Andalucía: azeite que a azeitona dá, campanha 2025/26"
     },
     "crops": {
       "tomato": {
@@ -1198,6 +1202,47 @@
           }
         }
       }
+    },
+    "process": {
+      "title": "Da semente ao produto final",
+      "text": "Todos os passos desta cultura, por ordem e com as datas do seu clima. Em baixo tem o detalhe da rega, das podas e da proteção.",
+      "loading": "A carregar os passos…",
+      "error": "Não foi possível carregar os passos. Recarregue a página.",
+      "now": "É agora",
+      "when": {
+        "nursery": "No viveiro, um ou dois anos antes de plantar",
+        "young": "Anos 1 a {{n}}"
+      },
+      "tiles": {
+        "seed": "Semente para a sua parcela",
+        "tuber": "Batata-semente",
+        "clove": "Dentes para plantar",
+        "trays": "Tabuleiros de viveiro",
+        "depth": "Profundidade",
+        "soil": "Temperatura ideal da terra",
+        "trees": "Plantas a encomendar"
+      },
+      "treesNote": "Mais 3 % para o caso de falhar alguma. Encomende-as um ano antes.",
+      "seeds": "{{n}} sementes, a contar com as que falham",
+      "seedNote": "A contar com as perdas",
+      "traysNote": "De 104 alvéolos",
+      "depthTray": "No tabuleiro",
+      "depthField": "No campo",
+      "soilNote": "Abaixo de {{min}} não nasce",
+      "made": {
+        "oliveOil": "Azeite",
+        "sunOil": "Óleo de girassol",
+        "wine": "Vinho",
+        "flour": "Farinha",
+        "semolina": "Sêmola",
+        "kernel": "Miolo de amêndoa",
+        "paste": "Concentrado de tomate",
+        "juice": "Sumo, se tudo for espremido"
+      },
+      "madeNote": "O que sai da colheita de um ano normal",
+      "pestsNote": "Use só produtos autorizados para a sua cultura e respeite o intervalo de segurança antes de colher.",
+      "register": "Registo oficial de Espanha",
+      "note": "A rentabilidade desta página é a de vender a colheita sem transformar. Fazer azeite, vinho ou farinha tem outros custos, licenças e preços."
     }
   },
   "contact": {
@@ -6554,7 +6599,9 @@
       "shown": "Visível para todos",
       "showGames": "Mostrar jogos",
       "hideGames": "Esconder jogos",
-      "hideable": { "penguins": "Pinguins (Polar Gangsters: Aventura e jogo rápido)" },
+      "hideable": {
+        "penguins": "Pinguins (Polar Gangsters: Aventura e jogo rápido)"
+      },
       "pages": {
         "home": "Início",
         "portfolio": "Portfólio",

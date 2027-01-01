@@ -882,7 +882,9 @@
       "tagWatch": "Proche",
       "tagHeat": "Chaleur",
       "credit": "Prévisions de",
-      "privacy": "Seul le lieu recherché lui est envoyé ; rien n'est enregistré ici."
+      "privacy": "Seul le lieu recherché lui est envoyé ; rien n'est enregistré ici.",
+      "groundReady": "Le sol sera à environ {{temp}} à 6 cm de profondeur cette semaine : vous pouvez semer ou planter (minimum {{limit}}).",
+      "groundCold": "Le sol sera à environ {{temp}} à 6 cm de profondeur cette semaine : attendez qu'il dépasse {{limit}} pour semer ou planter."
     },
     "compare": {
       "title": "Ce qui rapporte le plus sur votre parcelle",
@@ -904,7 +906,9 @@
       "esyrce": "Ministère espagnol de l'Agriculture (ESYRCE) : rendements moyens",
       "imida": "IMIDA, Murcie : investissement et densités des vergers",
       "aemo": "AEMO 2026 : coûts de l'oliveraie",
-      "estimates": "Prix, heures, dépenses et seuils de chaleur sont des estimations. Le climat est celui des années passées et les étés sont déjà plus chauds : le risque réel peut être supérieur. Avant de décider, consultez un technicien ou une coopérative locale."
+      "estimates": "Prix, heures, dépenses et seuils de chaleur sont des estimations. Le climat est celui des années passées et les étés sont déjà plus chauds : le risque réel peut être supérieur. Avant de décider, consultez un technicien ou une coopérative locale. Les jours de pépinière, les quantités de semence, le séchage, la rotation et les rendements de transformation sont aussi des estimations.",
+      "germination": "Université de Californie : température du sol pour la levée",
+      "oilYield": "Junta de Andalucía : rendement en huile des olives, campagne 2025/26"
     },
     "crops": {
       "tomato": {
@@ -1198,6 +1202,47 @@
           }
         }
       }
+    },
+    "process": {
+      "title": "De la semence au produit final",
+      "text": "Toutes les étapes de cette culture, dans l'ordre et aux dates de votre climat. L'irrigation, la taille et la protection sont détaillées plus bas.",
+      "loading": "Chargement des étapes…",
+      "error": "Impossible de charger les étapes. Rechargez la page.",
+      "now": "C'est le moment",
+      "when": {
+        "nursery": "En pépinière, un à deux ans avant la plantation",
+        "young": "Années 1 à {{n}}"
+      },
+      "tiles": {
+        "seed": "Semence pour votre parcelle",
+        "tuber": "Plants de pomme de terre",
+        "clove": "Caïeux à planter",
+        "trays": "Plaques de semis",
+        "depth": "Profondeur",
+        "soil": "Température idéale du sol",
+        "trees": "Plants à commander"
+      },
+      "treesNote": "3 % de plus en cas de perte. Commandez-les un an à l'avance.",
+      "seeds": "{{n}} graines, pertes comprises",
+      "seedNote": "Pertes comprises",
+      "traysNote": "De 104 alvéoles",
+      "depthTray": "Dans la plaque",
+      "depthField": "Au champ",
+      "soilNote": "Sous {{min}}, rien ne lève",
+      "made": {
+        "oliveOil": "Huile d'olive",
+        "sunOil": "Huile de tournesol",
+        "wine": "Vin",
+        "flour": "Farine",
+        "semolina": "Semoule",
+        "kernel": "Amandes décortiquées",
+        "paste": "Concentré de tomate",
+        "juice": "Jus, si tout est pressé"
+      },
+      "madeNote": "Issu de la récolte d'une année normale",
+      "pestsNote": "N'utilisez que des produits autorisés pour votre culture et respectez le délai avant récolte.",
+      "register": "Registre officiel espagnol",
+      "note": "La rentabilité de cette page correspond à la vente de la récolte brute. Faire de l'huile, du vin ou de la farine a d'autres coûts, permis et prix."
     }
   },
   "contact": {
@@ -6560,7 +6605,9 @@
       "shown": "Visible pour tous",
       "showGames": "Afficher les jeux",
       "hideGames": "Masquer les jeux",
-      "hideable": { "penguins": "Pingouins (Polar Gangsters : Aventure et partie rapide)" },
+      "hideable": {
+        "penguins": "Pingouins (Polar Gangsters : Aventure et partie rapide)"
+      },
       "pages": {
         "home": "Accueil",
         "portfolio": "Portfolio",

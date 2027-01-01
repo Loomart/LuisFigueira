@@ -7,7 +7,8 @@ import { readFileSync } from 'node:fs';
 import { CROPS, GROUPS } from '../../src/lib/agriculture/crops.js';
 import { MONTH_DAYS, ZONES, daily, monthOf, normalCdf, wrapDay } from '../../src/lib/agriculture/climate.js';
 import { AREA, buildPlan, canRainfed, frostDamage, histogram, normalize } from '../../src/lib/agriculture/model.js';
-import { dayOfYear, readForecast } from '../../src/lib/agriculture/weather.js';
+import { PHASES, PROCESS, buildProcess, finalProduct, monthRuns, seedNeeds } from '../../src/lib/agriculture/process.js';
+import { dayOfYear, readForecast, soilByDay } from '../../src/lib/agriculture/weather.js';
 
 const errors = [];
 const check = (ok, msg) => { if (!ok) errors.push(msg); };
@@ -31,6 +32,52 @@ for (const [lang, tree] of Object.entries(texts)) {
   }
   ZONES.forEach((z) => check(tree.zones[z.id], `${lang}: falta la zona ${z.id}`));
   ['frost', 'heat'].forEach((h) => ['before', 'during', 'after'].forEach((w) => GROUPS.forEach((g) => check(tree.climate[h][w][g]?.length >= 2, `${lang}: faltan medidas ${h}.${w}.${g}`))));
+}
+
+// De la semilla al producto: los mismos textos en cada idioma, y ningún cultivo sin alguno de sus pasos.
+const process_ = Object.fromEntries(['es', 'en', 'pt', 'fr'].map((l) => [l, JSON.parse(readFileSync(`src/lib/agriculture/process/${l}.json`, 'utf8'))]));
+const CROP_TEXTS = ['seed', 'plant', 'care', 'form', 'pests', 'harvest', 'store', 'product'];
+const varsIn = (v) => JSON.stringify((v?.match(/{{\w+}}/g) || []).sort());
+const esProcess = Object.fromEntries(flat(process_.es));
+for (const [lang, tree] of Object.entries(process_)) {
+  const rows = flat(tree);
+  check(JSON.stringify(rows.map(([k]) => k).sort()) === JSON.stringify(Object.keys(esProcess).sort()), `proceso ${lang}: claves distintas del español`);
+  rows.forEach(([k, v]) => check(typeof v === 'string' && v.trim() === v && v.length > 1 && varsIn(v) === varsIn(esProcess[k]), `proceso ${lang}: texto mal en ${k}`));
+  CROPS.forEach((c) => check(CROP_TEXTS.every((k) => tree.crops[c.id]?.[k]), `proceso ${lang}: faltan pasos de ${c.id}`));
+}
+const ALWAYS = ['seed', 'soil', 'plant', 'care', 'form', 'pests', 'harvest', 'store', 'product', 'next'];
+for (const c of CROPS) for (const type of c.types) for (const z of ZONES) for (const water of ['irrigated', 'rainfed']) {
+  const r = buildPlan({ crop: c.id, type: type.id, zone: z.id, water, area: 10000 }, 50);
+  const steps = buildProcess(r);
+  const ids = steps.map((x) => x.id);
+  const name = `proceso ${c.id}/${type.id}/${z.id}/${water}`;
+  check([...ALWAYS, ...(c.group === 'tree' ? ['train'] : ['emerge'])].every((x) => ids.includes(x)), `${name}: falta un paso (${ids})`);
+  check(new Set(ids).size === ids.length && ids[0] === 'seed' && ids.at(-1) === 'next', `${name}: pasos repetidos o mal empezados`);
+  check(ids.includes('water') || r.water.m3 < 1, `${name}: riega y no lo cuenta`);
+  check(ids.includes('prune') === r.plan.pruning.length > 0, `${name}: podas sin paso`);
+  const order = steps.map((x) => PHASES.indexOf(x.phase));
+  check(order.every((n, i) => n >= 0 && (i === 0 || n >= order[i - 1])), `${name}: fases desordenadas`);
+  steps.forEach((x) => {
+    check(process_.es.titles[x.title], `${name}: sin título ${x.title}`);
+    x.text.forEach((k) => check(k.startsWith('crop.') ? process_.es.crops[c.id][k.slice(5)] : process_.es.shared[k], `${name}: sin texto ${k}`));
+    check(x.from === undefined || (Number.isFinite(x.from) && x.to >= x.from), `${name}: fechas mal en ${x.id}`);
+  });
+  if (c.group !== 'tree') {
+    const day = (id) => steps.find((x) => x.id === id).from;
+    const line = PROCESS[c.id].sow.how === 'tray' ? ['seed', 'emerge', 'harden', 'plant', 'form', 'harvest'] : ['seed', 'soil', 'plant', 'emerge', 'form', 'harvest'];
+    line.forEach((id, i) => check(i === 0 || day(id) > day(line[i - 1]), `${name}: ${id} va antes que ${line[i - 1]}`));
+  }
+  const need = seedNeeds(r);
+  check(need.trees ? need.trees >= r.plants : need.kg > 0, `${name}: cantidad de semilla imposible`);
+  const made = finalProduct(r);
+  check(!made || (made.amount > 0 && made.amount < r.tonnes.p50 * 1000 && texts.es.process.made[made.id]), `${name}: producto final imposible`);
+}
+check(JSON.stringify([monthRuns([0, 1, 10, 11]), monthRuns([3, 4, 6]), monthRuns([...Array(12).keys()])]) === '[[[10,1]],[[3,4],[6,6]],[[0,11]]]', 'Tramos de meses');
+// Dosis de siembra habituales por hectárea (kg).
+const DOSE = { tomato: [0.05, 0.3], onion: [1, 3], potato: [1800, 3000], garlic: [700, 1300], maize: [20, 35], sunflower: [3, 6], chickpea: [80, 180], wheat: [150, 220], lettuce: [0.04, 0.15] };
+for (const [id, [lo, hi]] of Object.entries(DOSE)) {
+  const { kg } = seedNeeds(buildPlan({ crop: id, area: 10000 }, 50));
+  check(kg >= lo && kg <= hi, `Semilla de ${id}: ${kg.toFixed(2)} kg/ha, lo habitual es ${lo}-${hi}`);
 }
 
 // Clima: la variación diaria de mínimas debe dar los días de helada medidos.
@@ -100,8 +147,14 @@ check(!winter.growing && !winter.frostHigh.length && winter.week.m3 === 0, 'El t
 const wrap = readForecast(buildPlan({ crop: 'orange', area: 1000 }), week('2027-01-02', [[-4, 9]]));
 check(wrap.frostHigh.length === 1, 'La naranja en el árbol sufre en enero');
 
+const soil = (temp) => week('2027-04-05', Array(7).fill([9, 20])).map((d) => ({ ...d, soil: temp }));
+const garden = buildPlan({ crop: 'tomato', area: 1000 });
+check(readForecast(garden, soil(10)).ground?.ready === false && readForecast(garden, soil(15)).ground?.ready === true, 'Aviso de tierra fría o a punto');
+check(readForecast(garden, summer.map((d) => ({ ...d, soil: 25 }))).ground === null && readForecast(garden, week('2027-04-05', [[9, 20]])).ground === null, 'Aviso de tierra fuera de fecha o sin datos');
+check(soilByDay({ time: ['2027-04-05T00:00', '2027-04-05T01:00', '2027-04-06T00:00'], soil_temperature_6cm: [10, 12, null] })['2027-04-05'] === 11 && Object.keys(soilByDay(undefined)).length === 0, 'Media diaria del suelo');
+
 if (errors.length) {
   console.error(`✗ ${errors.length} problemas:\n- ${errors.slice(0, 40).join('\n- ')}`);
   process.exit(1);
 }
-console.log(`✓ Agricultura: ${CROPS.length} cultivos, ${ZONES.length} climas, ${plans} planes, riego, heladas, calor y textos en 4 idiomas.`);
+console.log(`✓ Agricultura: ${CROPS.length} cultivos, ${ZONES.length} climas, ${plans} planes, pasos de la semilla al producto, riego, heladas, calor y textos en 4 idiomas.`);

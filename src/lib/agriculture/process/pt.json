@@ -1,0 +1,256 @@
+{
+ "phases": {
+  "seed": "Semente e viveiro",
+  "plant": "Terra e plantação",
+  "grow": "Crescimento",
+  "product": "Da colheita ao produto"
+ },
+ "titles": {
+  "tray": "Semear em viveiro",
+  "direct": "Escolher e preparar a semente",
+  "clove": "Escolher e preparar os dentes",
+  "tuber": "Escolher e pré-brotar a batata-semente",
+  "stock": "A origem: a raiz da árvore",
+  "cutting": "A origem: uma estaca",
+  "graft": "Enxertar a variedade",
+  "emerge": "Nascem as plantas",
+  "harden": "Habituar a planta ao exterior",
+  "soil": "Preparar a terra",
+  "plant": "Transplantar para o campo",
+  "plantTree": "Plantar a árvore",
+  "sow": "Semear no campo",
+  "set": "Plantar no campo",
+  "train": "Formar a árvore jovem",
+  "care": "Adubar e cuidar",
+  "water": "Regar",
+  "prune": "Podar",
+  "bloom": "Flor e vingamento",
+  "tuberForm": "Formam-se os tubérculos",
+  "bulb": "Engrossa a cabeça",
+  "head": "Fecha o repolho",
+  "pests": "Vigiar pragas e doenças",
+  "harvest": "Colher no ponto",
+  "store": "Curar, arrefecer ou guardar",
+  "product": "O produto final",
+  "next": "Fechar o ciclo"
+ },
+ "shared": {
+  "harden": "Dez dias antes de plantar, leve-a para o ar um pouco mais cada dia e regue um pouco menos. Assim não se queima nem para ao transplantar.",
+  "soilVeg": "Misture estrume bem curtido ou composto, uns 3 kg por metro quadrado. Trabalhe a terra quando estiver húmida mas não pegajosa, e monte a rega antes de plantar.",
+  "soilField": "Analise o solo a cada quatro ou cinco anos e adube conforme o resultado. Deixe terra fina em cima e firme em baixo. Em encosta ou com pouca chuva, a sementeira direta guarda mais água.",
+  "soilTree": "Faça antes uma análise de solo e de água: a árvore estará aí muitos anos. Quebre a camada dura no verão com a terra seca, junte matéria orgânica, marque as filas e ponha a rega.",
+  "graft": "Uma árvore nascida de semente não sai igual à mãe e demora anos a dar fruta. Por isso enxerta-se nessa raiz um gomo da variedade que quer. Compre planta certificada, com etiqueta.",
+  "train": "Nos primeiros anos não se procura fruta, mas uma árvore forte: escolha os ramos principais, tire os que sobram, ate ao tutor e regue sem falta no verão.",
+  "emerge": "Mantenha a terra húmida, sem encharcar. Nasce em cerca de {{a}} dias com a terra morna e em cerca de {{b}} se estiver fresca. Se falharem muitas, volte a semear cedo.",
+  "water": "Meses de rega: {{months}}. No total, uns {{m3}} m³ por ano na sua parcela. Veja de quantos em quantos dias e quanto em «Rega mês a mês».",
+  "rain": "Em sequeiro não se rega: guarde a chuva tirando ervas, lavrando pouco e deixando restos sobre o solo.",
+  "prune": "{{list}}. Como se faz, em «Podas».",
+  "next": "Triture ou retire os restos sãos e destrua os doentes. Espere {{n}} anos antes de repetir na mesma terra e ponha depois uma cultura de outra família.",
+  "saveSelf": "Pode guardar semente das melhores plantas: poliniza-se sozinha e sai quase igual. Se for híbrida (F1), não.",
+  "saveCross": "Guardar semente é difícil, porque se cruza com plantas vizinhas da mesma espécie. Se for híbrida (F1), compre-a todos os anos.",
+  "saveClone": "Pode guardar parte da colheita para plantar, mas acumula vírus: renove com material certificado a cada poucos anos.",
+  "renew": "Depois da colheita a árvore guarda reservas para o ano seguinte: não a abandone. Uma plantação dura uns {{life}} anos. Ao arrancá-la, triture a madeira sã e deixe descansar a terra antes de repetir."
+ },
+ "crops": {
+  "tomato": {
+   "seed": "Semeie uma semente por alvéolo em tabuleiro, sob abrigo e com luz. Compre semente sã e escolha variedades resistentes aos vírus da sua zona.",
+   "plant": "Transplante quando tiver 5 ou 6 folhas. Enterre o caule até às primeiras folhas, porque aí cria raízes, e regue logo.",
+   "care": "Coloque os tutores nas duas primeiras semanas e ate a planta à medida que cresce. Adube pouco e muitas vezes, com mais potássio após o vingamento. O de indústria não leva tutor.",
+   "form": "Poliniza-se sozinho com o vento e os abelhões. Acima de uns 35 °C ou com noites frias, a flor cai sem dar fruto.",
+   "pests": "Veja a página inferior das folhas todas as semanas: traça-do-tomateiro (galerias), mosca-branca e aranhiço-vermelho. Com humidade e folhas molhadas chega o míldio.",
+   "harvest": "Colha duas vezes por semana, quando começa a ganhar cor se vai para longe, ou vermelho se é para comer já. O de indústria colhe-se de uma vez com máquina.",
+   "store": "Ponha-o à sombra de imediato. Guarda-se cerca de duas semanas entre 10 e 13 °C; no frigorífico perde sabor.",
+   "product": "Tomate fresco separado por tamanho e cor, em caixa. O de indústria vai para a fábrica no mesmo dia para polpa, molho ou concentrado."
+  },
+  "pepper": {
+   "seed": "Semeie em tabuleiro com calor: é das sementes mais lentas. Se puder, aqueça a base com uma manta elétrica de viveiro.",
+   "plant": "Transplante com 8 a 10 folhas e a terra já quente. Não enterre o caule: apodrece.",
+   "care": "Segure as plantas com fios dos lados, porque os ramos partem com o peso. Adube pouco e muitas vezes e junte cálcio para evitar manchas no fruto.",
+   "form": "Poliniza-se sozinho. Com mais de 34 °C ou falta de água, deixa cair flores e frutos pequenos.",
+   "pests": "Vigie tripes, afídeos e aranhiço-vermelho: os dois primeiros trazem vírus. Se o colo fica negro e a planta seca, é um fungo do solo por excesso de água.",
+   "harvest": "Corte com tesoura e deixe o pedúnculo. Em verde colhe antes e a planta dá mais; em vermelho pesa mais e é mais doce. O de Padrón, com 3 a 5 cm.",
+   "store": "Aguenta de duas a cinco semanas a uns 7 °C com muita humidade. Com mais frio surgem manchas afundadas.",
+   "product": "Pimento fresco calibrado. O vermelho também se vende assado em conserva ou seco e moído como colorau."
+  },
+  "zucchini": {
+   "seed": "Semeie uma semente por vaso, deitada ou de lado. Cresce muito depressa: não antecipe a sementeira ou passa do ponto antes de plantar.",
+   "plant": "Transplante com 2 ou 3 folhas e sem partir o torrão. Também pode semear direto, duas sementes por cova, quando a terra passar dos 16 °C.",
+   "care": "Cubra o solo com palha ou plástico para o fruto não tocar na terra. Adube bem: cresce e produz ao mesmo tempo.",
+   "form": "Há flores macho e fêmea: precisa de abelhas. Se o fruto fica pequeno e apodrece na ponta, faltou pólen. Não trate com as flores abertas.",
+   "pests": "O pó branco nas folhas é oídio. A mosca-branca e os afídeos trazem vírus que deformam o fruto: arranque a planta doente.",
+   "harvest": "Colha a cada um ou dois dias, com 14 a 20 cm. Se deixar crescer um, a planta deixa de dar.",
+   "store": "A pele marca-se com facilidade: use luvas e não empilhe. Dura uma a duas semanas entre 5 e 10 °C.",
+   "product": "Curgete fresca em caixa, separada por calibre. A flor também se vende, colhida logo de manhã."
+  },
+  "melon": {
+   "seed": "Semeie uma semente por vaso com calor constante. Muitos produtores compram planta enxertada em abóbora, que resiste melhor aos fungos do solo.",
+   "plant": "Transplante com 2 ou 3 folhas, sobre cobertura do solo e sem enterrar o colo. Em zonas frescas, cubra com manta ou túnel até florir.",
+   "care": "Tire as ervas antes de as guias cobrirem a entrelinha e não as mexa depois. Dê mais potássio quando o fruto engorda.",
+   "form": "Precisa de abelhas: o habitual é pôr uma ou duas colmeias por hectare. Retire a manta assim que houver flores.",
+   "pests": "Vigie afídeos, aranhiço-vermelho e oídio. Se a planta seca de repente com o fruto já feito, o problema está no solo: não repita melão aí.",
+   "harvest": "O gália e o cantalupo soltam-se quase sozinhos. O pele-de-sapo não: corte-o quando a folha ao lado secar e a base estiver amarela.",
+   "store": "Ponha-o à sombra e arrefeça-o. O cantalupo dura umas duas semanas; o pele-de-sapo, um ou dois meses em local fresco e seco, a uns 10 °C.",
+   "product": "Melão fresco à peça, separado por peso e doçura. Com 12 graus Brix ou mais vende-se como doce."
+  },
+  "potato": {
+   "seed": "Não se semeia semente, mas tubérculo certificado, livre de vírus. Ponha-o um mês com luz e ao fresco para criar rebentos curtos e fortes. Corte os grandes com dois olhos por pedaço e deixe secar o corte.",
+   "plant": "Plante com os rebentos para cima, em regos de terra solta e húmida, sem encharcar.",
+   "care": "Faça a amontoa: chegue terra ao caule quando medir uns 20 cm e outra vez duas ou três semanas depois. Assim há mais batatas e não ficam verdes.",
+   "form": "Quando surgem as flores, debaixo da terra formam-se os tubérculos. É quando menos perdoa a sede e o calor.",
+   "pests": "Escaravelho: tire posturas e larvas à mão se forem poucas. Com chuva e uns 15 a 20 °C, o míldio acaba com o campo em dias: siga os avisos da sua zona.",
+   "harvest": "Quando a rama seca, espere duas semanas para a pele ficar firme. Arranque com a terra seca e sem pancadas.",
+   "store": "Cure umas duas semanas às escuras, entre 12 e 18 °C e com ar, para fechar feridas. Depois guarde às escuras entre 7 e 10 °C: dura meses. Não coma as partes verdes.",
+   "product": "Batata escovada ou lavada, calibrada e em saco. Conforme a variedade, vai para cozer, fritar ou para a indústria."
+  },
+  "onion": {
+   "seed": "Semeie basto em alfobre ou tabuleiro. A semente perde força num ano: use a desta época.",
+   "plant": "Transplante com a grossura de um lápis, uns 15 a 20 cm de altura. Enterre só a raiz: muito funda não faz boa cabeça.",
+   "care": "Dá pouca sombra e as ervas vencem-na: sache três ou quatro vezes. Dê azoto no início e pare quando começar a engrossar.",
+   "form": "A cabeça engorda quando os dias crescem. Cada variedade pede certas horas de luz: escolha a certa para a sua data. Se espigar, colha-a e coma-a cedo.",
+   "pests": "Os tripes deixam as folhas prateadas. Com humidade surge o míldio. A mosca ataca a raiz: mude de parcela todos os anos.",
+   "harvest": "Colha quando mais de metade das folhas tiver dobrado, com tempo seco.",
+   "store": "Cure 10 a 15 dias com ar, tapando a cabeça do sol com as folhas, até o pescoço estalar. A de guardar dura 6 a 9 meses a 0 °C e em seco; a doce, apenas um mês.",
+   "product": "Cebola limpa, sem folhas nem raízes, em rede ou em réstia. Também vai para a indústria, picada ou desidratada."
+  },
+  "garlic": {
+   "seed": "Não se usa semente, mas dentes. Debulhe as cabeças mesmo antes de plantar e fique com os dentes grandes, sãos e de fora.",
+   "plant": "Espete cada dente com a ponta para cima. Precisa do frio do inverno para formar a cabeça.",
+   "care": "Sache no inverno, quando cresce devagar. Dê azoto no fim do inverno e não depois de abril.",
+   "form": "Na primavera, com dias longos e calor suave, o bolbo divide-se em dentes e engorda.",
+   "pests": "Os pontos laranja na folha são ferrugem, típica de primaveras húmidas. Se a base apodrece com bolor branco, não plante alho nem cebola aí durante muitos anos.",
+   "harvest": "Arranque quando metade das folhas tiver secado. Se esperar mais, a cabeça abre.",
+   "store": "Seque duas a três semanas à sombra e com ar, em molhos pendurados. Dura uns 6 meses em seco e a 0 °C; em casa, vários meses em local arejado.",
+   "product": "Alho seco e limpo, em rede, caixa ou réstia. Também verde, descascado, em pó ou como alho negro."
+  },
+  "lettuce": {
+   "seed": "Semeie quase à superfície: precisa de luz para nascer. Com mais de 27 °C fica dormente, por isso no verão semeie à tarde e em local fresco.",
+   "plant": "Transplante com 4 ou 5 folhas, com o torrão à superfície. Se o enterrar, o colo apodrece.",
+   "care": "Plante uma leva de duas em duas semanas para ter sempre. Adube com moderação: com excesso de azoto acumula nitratos e estraga-se antes.",
+   "form": "O repolho fecha nas últimas semanas. Com calor ou dias muito longos, em vez de fechar espiga e amarga.",
+   "pests": "Procure afídeos dentro do repolho, e lesmas e caracóis depois da chuva. O míldio deixa manchas amarelas em cima e bolor branco por baixo.",
+   "harvest": "Corte logo de manhã, com o repolho firme ao apertar. Não a deixe ao sol nem um bocado.",
+   "store": "Arrefeça-a quanto antes. Dura umas duas semanas entre 0 e 5 °C com muita humidade, longe de maçãs e tomates.",
+   "product": "Alface inteira em saco ou caixa. Também cortada, lavada e embalada, pronta a comer."
+  },
+  "wheat": {
+   "seed": "Use semente certificada ou limpe a sua e trate-a contra a cárie. Conte com mais semente se semear tarde ou em solo com torrões.",
+   "plant": "Semeie à máquina em linhas de 12 a 17 cm e passe o rolo se o solo ficar fofo.",
+   "care": "No inverno afilha: de cada semente saem vários caules. Reparta o azoto entre o afilhamento e o início do encanamento, e trate das ervas antes de encanar.",
+   "form": "Espiga e poliniza-se sozinho em poucos dias. Depois enche o grão: uma geada no espigamento ou um golpe de calor no enchimento tiram muita colheita.",
+   "pests": "Veja as duas folhas de cima em abril e maio: ferrugem amarela ou castanha e septoriose. São as folhas que enchem o grão.",
+   "harvest": "Colha com o grão duro, com menos de 13 ou 14 % de humidade. Cuidado com os incêndios: leve extintor e evite as horas de mais calor.",
+   "store": "Limpe o grão e guarde-o seco, fresco e ventilado, num celeiro sem restos do ano anterior. Vigie gorgulhos e a temperatura do monte.",
+   "product": "O mole é moído para farinha e pão; o duro dá sêmola para massa. O farelo e a palha também se vendem."
+  },
+  "maize": {
+   "seed": "Compre semente híbrida todos os anos e escolha o ciclo conforme a sua zona: os longos produzem mais, mas precisam de mais dias de calor.",
+   "plant": "Semeie com semeador de precisão, grão a grão, em terra morna e húmida. Na horta, em blocos de várias linhas.",
+   "care": "As primeiras seis semanas sem ervas decidem a colheita. Dê quase todo o azoto quando chegar ao joelho.",
+   "form": "A bandeira solta o pólen e o vento leva-o às barbas da maçaroca: cada fio é um grão. Por isso se semeia em bloco e não numa só linha.",
+   "pests": "A broca faz galerias na cana e deita-a abaixo: triture os restos no inverno. O aranhiço-vermelho surge com calor seco.",
+   "harvest": "O grão está maduro quando aparece um ponto preto na base. Deixe-o secar na planta até 18 ou 20 % de humidade e colha.",
+   "store": "Seque-o de imediato até 14 % de humidade. Húmido cria bolores que produzem toxinas.",
+   "product": "Grão seco, sobretudo para ração, e também para farinha, sêmola, amido ou óleo."
+  },
+  "sunflower": {
+   "seed": "Escolha híbridos resistentes à orobanca, a planta parasita que se agarra às raízes, e ao míldio. Veja que raças há na sua zona.",
+   "plant": "Semeie com semeador de precisão. Antecipar a sementeira aproveita a chuva da primavera, se a terra já estiver morna.",
+   "care": "Passe o cultivador entre linhas uma ou duas vezes, até tapar o solo. Pede pouco adubo: a raiz vai muito fundo.",
+   "form": "O capítulo abre de fora para dentro em cerca de dez dias. As abelhas melhoram o enchimento das sementes.",
+   "pests": "Os pássaros comem a sementeira e as sementes maduras. Arranque a orobanca antes de dar semente: dura anos no solo.",
+   "harvest": "Colha com as costas do capítulo castanhas e a semente perto dos 9 % de humidade.",
+   "store": "Limpe-a de restos e guarde-a seca e ventilada: a semente húmida aquece e o óleo fica ácido.",
+   "product": "A fábrica extrai o óleo. O que sobra é bagaço para ração. O alto oleico aguenta melhor a fritura e paga-se mais."
+  },
+  "chickpea": {
+   "seed": "Use semente sã e inteira: a raiva transmite-se no grão. Se nunca houve grão-de-bico nessa terra, misture-a com a sua bactéria (inóculo) para fixar azoto.",
+   "plant": "Semeie em linhas, em terra solta que não encharque. Se semear antes, aproveita mais chuva, mas sobe o risco de raiva.",
+   "care": "Não lhe dê azoto: fabrica-o na raiz. Tire as ervas cedo, porque cobre pouco o solo e há poucos produtos autorizados.",
+   "form": "Poliniza-se sozinho e forma vagens de um ou dois grãos. Com frio ou muito calor, as flores não vingam.",
+   "pests": "A raiva seca caules e vagens depois das chuvas de primavera. A heliothis é uma lagarta que fura as vagens.",
+   "harvest": "Colha com a planta amarela e seca, logo de manhã para as vagens não abrirem nem o grão partir.",
+   "store": "Limpe-o, crive-o por tamanho e guarde-o seco. Uns dias no congelador matam o gorgulho em quantidades caseiras.",
+   "product": "Grão-de-bico seco em saco ou pacote, pago conforme o tamanho e se coze tenro. Também cozido em frasco ou em farinha."
+  },
+  "olive": {
+   "seed": "A oliveira não se semeia: faz-se por estaca. No viveiro enraízam raminhos da variedade escolhida com humidade e calor, e crescem em vaso até terem um tronco direito. Não é preciso enxertar.",
+   "plant": "Plante passado o frio forte, em solo que drene. Ponha tutor e protetor de tronco, e regue logo.",
+   "care": "Adube na primavera segundo uma análise de folhas de julho. Deixe erva nas entrelinhas no inverno e corte-a na primavera: trava a erosão.",
+   "form": "O vento leva o pólen. De cada cem flores vingam uma ou duas, e chega. Depois de um ano de muita azeitona costuma vir outro de pouca.",
+   "pests": "A mosca pica a azeitona desde o verão: ponha armadilhas. O olho-de-pavão mancha e deita folhas em outonos e primaveras húmidos. Vigie a traça na floração.",
+   "harvest": "Colha quando a azeitona passa de verde a roxa: dá menos azeite, mas melhor. Use vibrador ou varejo suave, ou máquina em sebe, e não misture a do chão.",
+   "store": "Leve-a ao lagar no mesmo dia, em caixas ou reboque com pouca altura. Se se amontoa, fermenta e o azeite deixa de ser virgem extra.",
+   "product": "No lagar mói-se, bate-se a menos de 27 °C e separa-se o azeite por centrifugação. Guarda-se às escuras e sem ar. A de mesa cura-se em salmoura durante semanas ou meses."
+  },
+  "almond": {
+   "seed": "O viveiro faz a raiz com semente de amendoeira ou pessegueiro, ou com estacas de um híbrido. Peça um porta-enxerto adequado ao seu solo: sequeiro calcário não é o mesmo que regadio.",
+   "plant": "Plante em repouso, com o enxerto um palmo acima do solo. Se a variedade não se poliniza sozinha, alterne filas com outra que floresça ao mesmo tempo.",
+   "care": "Adube desde a rebentação até junho e outra vez, pouco, após a colheita. Mantenha limpa a linha de árvores e corte a erva nas entrelinhas.",
+   "form": "Floresce antes de dar folha, às vezes ainda no inverno. Ponha umas 4 a 6 colmeias por hectare. As de floração tardia livram-se de mais geadas.",
+   "pests": "Com chuva na primavera chegam moniliose, crivado e mancha-ocre. A vespinha deixa amêndoas secas na árvore: retire-as no inverno e destrua-as.",
+   "harvest": "Vibre quando a casca verde tiver aberto, também no centro da árvore. O guarda-chuva apanha a amêndoa sem tocar no solo.",
+   "store": "Descasque-a de imediato e seque-a ao sol ou com ar até 6 % de humidade no miolo. Com casca e em seco dura mais de um ano.",
+   "product": "A descascadora parte a casca e separa o miolo por calibre. Vende-se crua, pelada, torrada, em farinha ou para torrão. A casca serve de combustível."
+  },
+  "vine": {
+   "seed": "Não se semeia. O viveiro une uma estaca de videira americana, que resiste à filoxera, a um gomo da casta. Esse enxerto enraíza um ano antes de se vender.",
+   "plant": "Plante em repouso, com o enxerto fora da terra. Antes trate da licença: para plantar vinha de vinho é preciso autorização.",
+   "care": "Adube pouco: vigor a mais dá uva pior. Em espaldeira, suba os arames à medida que os rebentos crescem. Lavre ou corte a erva na primavera.",
+   "form": "Poliniza-se sozinha numa ou duas semanas. Com frio ou chuva o cacho fica com poucos bagos. No verão a uva muda de cor: é o pintor.",
+   "pests": "Míldio com chuva e calor, oídio com tempo suave e seco, e botrítis em cachos apertados. A traça abre a porta à podridão: use armadilhas ou confusão sexual.",
+   "harvest": "Meça o açúcar e a acidez, e prove a uva e a grainha. Vindime de noite ou logo de manhã para chegar fresca.",
+   "store": "Não se guarda: entra na adega em poucas horas, em caixas ou reboque pouco carregado, para não se pisar nem fermentar antes.",
+   "product": "A uva é desengaçada e fermenta uma ou duas semanas: o tinto com a película, o branco só o mosto. Depois trasfega-se, repousa meses em depósito ou barrica e engarrafa-se."
+  },
+  "orange": {
+   "seed": "A raiz vem de semente de um citrino resistente à tristeza, como a citranja. Cresce em viveiro protegido e enxerta-se com uma borbulha certificada.",
+   "plant": "Plante na primavera em camalhões, para não encharcar, com o enxerto bem alto. Proteja o tronco do sol.",
+   "care": "Adube pouco e seguido de março a setembro. As folhas amarelas com nervuras verdes pedem ferro, sobretudo em solo calcário.",
+   "form": "Floresce na primavera e não precisa de pólen. Em junho a árvore deita a fruta que não consegue manter: é normal se não passar sede.",
+   "pests": "Mosca-da-fruta desde o fim do verão, cochonilhas, afídeos na rebentação e aranhiço-vermelho. Cuide dos insetos que os comem e evite que as formigas subam.",
+   "harvest": "A cor não chega: prove se é doce. Corte com alicate, sem puxar, com a fruta seca, sem orvalho nem chuva.",
+   "store": "Aguenta madura na árvore várias semanas. Depois de colhida, dura um a três meses entre 3 e 8 °C.",
+   "product": "No armazém lava-se, encera-se ou não, e separa-se por calibre para mesa. A pequena ou marcada vai para sumo."
+  },
+  "cherry": {
+   "seed": "O pé vem de semente de cerejeira-brava ou de Santa Lúcia, ou de estacas de pés ananicantes. Estes dão árvores baixas, fáceis de colher.",
+   "plant": "Plante em repouso e em solo que drene muito bem: com as raízes encharcadas morre. Quase todas as variedades precisam de outra ao lado para se polinizarem.",
+   "care": "Adube na primavera e após a colheita, quando prepara as flores do ano seguinte. Corte a erva e deixe limpa a linha.",
+   "form": "Só há uns dias para polinizar: ponha colmeias e variedades que floresçam ao mesmo tempo. Com chuva ou frio vinga pouca fruta.",
+   "pests": "A drosófila-de-asa-manchada põe ovos na fruta que amadurece: colha tudo e não deixe cerejas caídas. Com chuva, moniliose. Uma rede trava os pássaros.",
+   "harvest": "Colha à mão, com pedúnculo e por cor, em duas ou três passagens. Não amadurece depois de colhida.",
+   "store": "Arrefeça-a em menos de quatro horas. Dura duas a quatro semanas a 0 °C; fora do frigorífico, um par de dias.",
+   "product": "Cereja fresca por calibre: quanto maior, mais se paga. O resto vai para compota, licor, calda ou congelado."
+  },
+  "peach": {
+   "seed": "O pé vem de semente de pessegueiro ou de estacas de um híbrido com amendoeira, que aguenta melhor o calcário e a replantação.",
+   "plant": "Plante em repouso. Se antes houve prunóideas, deixe descansar a terra um par de anos ou use um pé resistente.",
+   "care": "É exigente: adube pouco e seguido desde o vingamento e junte potássio antes da colheita. Corte o azoto no fim ou a fruta sai mole.",
+   "form": "Poliniza-se sozinho e vinga a mais. Por isso depois se monda à mão: menos frutos, mas grandes.",
+   "pests": "A lepra enruga e avermelha as folhas: previne-se no inverno, antes de abrirem os gomos. Depois, afídeos, mosca-da-fruta e moniliose.",
+   "harvest": "Colha em três ou quatro passagens, quando o fundo passa de verde a amarelo ou creme e ainda está firme. Rode o fruto, não aperte.",
+   "store": "Arrefeça-o no mesmo dia e guarde-o a 0 °C, duas a quatro semanas. Entre 3 e 7 °C fica farinhento.",
+   "product": "Pêssego fresco por calibre. O de polpa dura vai para calda; o maduro, para sumo, compota ou secagem."
+  },
+  "apple": {
+   "seed": "O pé não costuma vir de semente: multiplica-se enterrando rebentos de um pé ananicante, como o M9, até criarem raiz. É ele que decide o tamanho da árvore.",
+   "plant": "Plante em repouso, com arames de apoio se o pé for ananicante e o enxerto um palmo fora da terra. Ponha outra variedade a cada poucas filas para polinizar.",
+   "care": "Adube desde a rebentação e dê cálcio às folhas no verão para evitar manchas amargas na fruta. Corte a erva nas entrelinhas.",
+   "form": "Precisa de pólen de outra variedade e de abelhas: ponha uma a três colmeias por hectare quando abrirem as primeiras flores.",
+   "pests": "O bichado é a lagarta da maçã: use armadilhas e confusão sexual. O pedrado mancha folhas e fruta em primaveras chuvosas.",
+   "harvest": "Está pronta quando se solta ao levantar e rodar e as pevides são castanhas. Trate-a como um ovo: cada pancada é uma mancha.",
+   "store": "Em câmara, entre 0 e 4 °C, dura um a sete meses conforme a variedade. Guarde-a longe de alfaces e outras folhas: liberta um gás que as estraga.",
+   "product": "Maçã de mesa separada por cor e calibre. A que não serve vai para sumo, sidra, puré ou vinagre."
+  },
+  "avocado": {
+   "seed": "O caroço de um abacateiro resistente semeia-se em vaso com calor e nasce em um ou dois meses. Com o caule como um lápis enxerta-se a variedade, por exemplo Hass.",
+   "plant": "Plante na primavera, em camalhão e em solo solto: dois dias encharcado podem matá-lo. Dê sombra no primeiro verão e proteja do vento.",
+   "care": "Deixe as folhas caídas debaixo da árvore e junte restos triturados: as raízes vivem nessa camada. Adube pouco e seguido, sem cloretos.",
+   "form": "Cada flor abre duas vezes: um dia como fêmea e outro como macho. Por isso se misturam variedades como Hass e Bacon e se põem colmeias. Vinga uma em cada mil.",
+   "pests": "O maior inimigo é a podridão da raiz, um fungo do solo encharcado. Também o ácaro-cristalino, que mancha as folhas e as faz cair.",
+   "harvest": "Na árvore não amolece: decide-se pela matéria seca, a partir de 21 a 23 % em Hass. Corte com tesoura e deixe um bocadinho de pedúnculo.",
+   "store": "Acabado de colher dura duas a quatro semanas entre 5 e 7 °C. Fora amadurece numa ou duas semanas; junto de maçãs ou bananas, antes.",
+   "product": "Abacate fresco por calibre, duro ou amadurecido em câmara e pronto a comer. Os que têm marcas vão para guacamole ou óleo."
+  }
+ }
+}

@@ -882,7 +882,9 @@
       "tagWatch": "Cerca",
       "tagHeat": "Calor",
       "credit": "Previsión de",
-      "privacy": "Solo se le envía el lugar que buscas, y aquí no se guarda."
+      "privacy": "Solo se le envía el lugar que buscas, y aquí no se guarda.",
+      "groundReady": "La tierra estará a unos {{temp}} a 6 cm de hondo esta semana: ya puedes sembrar o plantar (mínimo, {{limit}}).",
+      "groundCold": "La tierra estará a unos {{temp}} a 6 cm de hondo esta semana: espera a que pase de {{limit}} para sembrar o plantar."
     },
     "compare": {
       "title": "Qué rinde más en tu parcela",
@@ -904,7 +906,9 @@
       "esyrce": "Ministerio de Agricultura (ESYRCE): cosechas medias en España",
       "imida": "IMIDA, Murcia: inversión y marcos de frutales",
       "aemo": "AEMO 2026: costes del olivar",
-      "estimates": "Los precios, las horas, los gastos y los umbrales de calor son estimaciones orientativas. El clima es el de años pasados y los veranos ya son más calurosos, así que el riesgo de calor real puede ser mayor. Para decidir, contrasta con un técnico o cooperativa de tu zona."
+      "estimates": "Los precios, las horas, los gastos y los umbrales de calor son estimaciones orientativas. El clima es el de años pasados y los veranos ya son más calurosos, así que el riesgo de calor real puede ser mayor. Para decidir, contrasta con un técnico o cooperativa de tu zona. También son estimaciones los días de semillero, la cantidad de semilla, el curado, la rotación y lo que sale al transformar la cosecha.",
+      "germination": "Universidad de California: temperatura del suelo para que nazca la semilla",
+      "oilYield": "Junta de Andalucía: aceite que da la aceituna, campaña 2025/26"
     },
     "crops": {
       "tomato": {
@@ -1198,6 +1202,47 @@
           }
         }
       }
+    },
+    "process": {
+      "title": "De la semilla al producto final",
+      "text": "Todos los pasos de este cultivo, en orden y con las fechas de tu clima. Abajo tienes el detalle del riego, las podas y la protección.",
+      "loading": "Cargando los pasos…",
+      "error": "No hemos podido cargar los pasos. Recarga la página.",
+      "now": "Toca ahora",
+      "when": {
+        "nursery": "En el vivero, uno o dos años antes de plantar",
+        "young": "Años 1 a {{n}}"
+      },
+      "tiles": {
+        "seed": "Semilla para tu parcela",
+        "tuber": "Patata de siembra",
+        "clove": "Dientes para plantar",
+        "trays": "Bandejas de semillero",
+        "depth": "Profundidad",
+        "soil": "Temperatura ideal de la tierra",
+        "trees": "Plantas que encargar"
+      },
+      "treesNote": "Un 3 % más por si falla alguna. Encárgalas un año antes.",
+      "seeds": "{{n}} semillas, contando las que fallan",
+      "seedNote": "Contando lo que se pierde",
+      "traysNote": "De 104 huecos",
+      "depthTray": "En la bandeja",
+      "depthField": "En el campo",
+      "soilNote": "Por debajo de {{min}} no nace",
+      "made": {
+        "oliveOil": "Aceite de oliva",
+        "sunOil": "Aceite de girasol",
+        "wine": "Vino",
+        "flour": "Harina",
+        "semolina": "Sémola",
+        "kernel": "Almendra en grano",
+        "paste": "Concentrado de tomate",
+        "juice": "Zumo, si todo se exprime"
+      },
+      "madeNote": "Lo que sale de la cosecha de un año normal",
+      "pestsNote": "Usa solo productos autorizados para tu cultivo y respeta el plazo de seguridad antes de cosechar.",
+      "register": "Registro oficial de España",
+      "note": "La rentabilidad de esta página es la de vender la cosecha sin transformar. Hacer aceite, vino o harina tiene otros costes, permisos y precios."
     }
   },
   "contact": {
@@ -6570,7 +6615,9 @@
       "shown": "Visible para todos",
       "showGames": "Mostrar juegos",
       "hideGames": "Ocultar juegos",
-      "hideable": { "penguins": "Pingüinos (Polar Gangsters: Aventura y partida rápida)" },
+      "hideable": {
+        "penguins": "Pingüinos (Polar Gangsters: Aventura y partida rápida)"
+      },
       "pages": {
         "home": "Inicio",
         "portfolio": "Portfolio",

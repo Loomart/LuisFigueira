@@ -1,0 +1,256 @@
+{
+ "phases": {
+  "seed": "Seed and nursery",
+  "plant": "Soil and planting",
+  "grow": "Growth",
+  "product": "From harvest to product"
+ },
+ "titles": {
+  "tray": "Sow in trays",
+  "direct": "Choose and prepare the seed",
+  "clove": "Choose and prepare the cloves",
+  "tuber": "Choose and sprout the seed potatoes",
+  "stock": "The start: the tree's root",
+  "cutting": "The start: a cutting",
+  "graft": "Graft the variety",
+  "emerge": "Seedlings emerge",
+  "harden": "Harden off the plants",
+  "soil": "Prepare the soil",
+  "plant": "Plant out",
+  "plantTree": "Plant the tree",
+  "sow": "Sow in the field",
+  "set": "Plant in the field",
+  "train": "Shape the young tree",
+  "care": "Feed and tend",
+  "water": "Water",
+  "prune": "Prune",
+  "bloom": "Flowering and fruit set",
+  "tuberForm": "Tubers form",
+  "bulb": "The bulb swells",
+  "head": "The heart closes",
+  "pests": "Watch for pests and diseases",
+  "harvest": "Harvest at the right time",
+  "store": "Cure, cool or store",
+  "product": "The final product",
+  "next": "Close the cycle"
+ },
+ "shared": {
+  "harden": "Ten days before planting, put the plants outdoors a little longer each day and water slightly less. They will not scorch or stall when moved.",
+  "soilVeg": "Mix in well-rotted manure or compost, about 3 kg per square metre. Work the soil when it is moist but not sticky, and lay the irrigation before planting.",
+  "soilField": "Test the soil every four or five years and fertilise to match. Leave fine soil on top and firm soil below. On slopes or in dry areas, no-till sowing saves water.",
+  "soilTree": "First test the soil and the water: the tree will be there for many years. Break the hard layer in summer when the soil is dry, add organic matter, mark the rows and lay the irrigation.",
+  "graft": "A fruit tree grown from seed is not the same as its parent and takes years to crop. So a bud of the variety you want is grafted onto that root. Buy certified, labelled plants.",
+  "train": "The first years are for building a strong tree, not for fruit: choose the main branches, remove the rest, tie to the stake and never miss summer watering.",
+  "emerge": "Keep the soil moist, not soaked. Seedlings show in about {{a}} days in warm soil and about {{b}} in cool soil. If many fail, resow soon.",
+  "water": "Watering months: {{months}}. In total, about {{m3}} m³ a year on your plot. See “Watering month by month” for how often and how much.",
+  "rain": "On rainfed land there is no irrigation: save the rain by weeding, tilling little and leaving residue on the soil.",
+  "prune": "{{list}}. See “Pruning” for how to do it.",
+  "next": "Shred or remove healthy residue and destroy any diseased plants. Wait {{n}} years before growing it on the same land, and follow with a crop from another family.",
+  "saveSelf": "You can save seed from the best plants: it self-pollinates and comes nearly true. Not if it is a hybrid (F1).",
+  "saveCross": "Saving seed is hard because it crosses with nearby plants of the same species. If it is a hybrid (F1), buy it every year.",
+  "saveClone": "You can keep part of the crop for planting, but viruses build up, so renew with certified stock every few years.",
+  "renew": "After harvest the tree stores reserves for next year, so keep caring for it. A plantation lasts about {{life}} years. When you remove it, shred healthy wood and rest the land before replanting."
+ },
+ "crops": {
+  "tomato": {
+   "seed": "Sow one seed per cell in trays, under cover and with plenty of light. Buy healthy seed and choose varieties that resist the viruses in your area.",
+   "plant": "Plant out when it has 5 or 6 leaves. Bury the stem up to the first leaves, because it roots there, and water straight away.",
+   "care": "Put the stakes in during the first two weeks and tie the plant as it grows. Feed little and often, with more potassium once fruit sets. Processing tomatoes need no stakes.",
+   "form": "It pollinates itself with help from wind and bumblebees. Above about 35 °C, or on cold nights, flowers drop without setting fruit.",
+   "pests": "Check under the leaves every week for tomato leafminer (tunnels), whitefly and spider mites. Damp weather and wet leaves bring late blight.",
+   "harvest": "Pick twice a week: when it starts to colour if it will travel, or red if it will be eaten now. Processing tomatoes are machine-harvested in one go.",
+   "store": "Move it into the shade at once. It keeps about two weeks at 10 to 13 °C; a fridge spoils its flavour.",
+   "product": "Fresh tomatoes graded by size and colour and boxed. Processing tomatoes go to the factory the same day for passata, sauce or paste."
+  },
+  "pepper": {
+   "seed": "Sow in trays with warmth: it is one of the slowest seeds. If you can, warm the base with a propagation mat.",
+   "plant": "Plant out with 8 to 10 leaves, once the soil is warm. Do not bury the stem: it rots.",
+   "care": "Support the plants with strings on both sides, as branches snap under the weight. Feed little and often, and add calcium to avoid blotches on the fruit.",
+   "form": "It pollinates itself. Above 34 °C or when short of water, it drops flowers and small fruit.",
+   "pests": "Watch for thrips, aphids and spider mites; the first two spread viruses. If the base turns black and the plant wilts, it is a soil fungus caused by too much water.",
+   "harvest": "Cut with scissors and leave the stalk on. Picked green you harvest sooner and the plant yields more; red ones are heavier and sweeter. Padrón peppers, at 3 to 5 cm.",
+   "store": "It keeps two to five weeks at about 7 °C in very humid air. Colder than that, sunken spots appear.",
+   "product": "Graded fresh peppers. Red ones are also sold roasted in jars, or dried and ground as paprika."
+  },
+  "zucchini": {
+   "seed": "Sow one seed per pot, flat or on its edge. It grows very fast, so do not start early or it will outgrow the pot.",
+   "plant": "Plant out with 2 or 3 leaves, keeping the root ball whole. You can also sow direct, two seeds per spot, once the soil is above 16 °C.",
+   "care": "Mulch with straw or plastic so the fruit stays off the soil. Feed it well, as it grows and crops at the same time.",
+   "form": "It has male and female flowers, so it needs bees. If fruit stays small and rots at the tip, pollen was lacking. Never spray while flowers are open.",
+   "pests": "White powder on the leaves is powdery mildew. Whitefly and aphids carry viruses that deform the fruit: pull up any sick plant.",
+   "harvest": "Pick every day or two, at 14 to 20 cm. If you let one grow big, the plant stops producing.",
+   "store": "The skin marks very easily: wear gloves and do not stack it. It keeps one to two weeks at 5 to 10 °C.",
+   "product": "Fresh courgettes graded by size and boxed. The flowers sell too, picked first thing in the morning."
+  },
+  "melon": {
+   "seed": "Sow one seed per pot in steady warmth. Many growers buy plants grafted onto squash, which stands up better to soil fungi.",
+   "plant": "Plant out with 2 or 3 leaves, through mulch and without burying the neck. In cool areas, cover it with fleece or a tunnel until it flowers.",
+   "care": "Weed before the vines cover the row, and do not move them afterwards. Give more potassium while the fruit swells.",
+   "form": "It needs bees: one or two hives per hectare is usual. Take the fleece off as soon as flowers open.",
+   "pests": "Watch for aphids, spider mites and powdery mildew. If the plant collapses suddenly with full-size fruit, the cause is in the soil: do not grow melon there again.",
+   "harvest": "Galia and cantaloupe come away almost by themselves. Piel de sapo does not: cut it when the nearest leaf dries and the underside turns yellow.",
+   "store": "Shade it and cool it. Cantaloupe keeps about two weeks; piel de sapo one or two months somewhere cool and dry, at about 10 °C.",
+   "product": "Fresh whole melons graded by weight and sweetness. At 12 degrees Brix or more they sell as sweet."
+  },
+  "potato": {
+   "seed": "You plant certified, virus-free tubers, not true seed. Keep them cool and in the light for a month so they grow short, strong shoots. Cut large ones with two eyes per piece and let the cut dry.",
+   "plant": "Plant with the shoots facing up, in furrows of loose, moist soil that does not get waterlogged.",
+   "care": "Earth up: pull soil around the stem when it is about 20 cm tall, and again two or three weeks later. You get more potatoes and they do not turn green.",
+   "form": "When the flowers appear, tubers are forming underground. This is when thirst and heat do most harm.",
+   "pests": "Colorado beetle: remove eggs and larvae by hand if there are few. In rain at around 15 to 20 °C, late blight destroys a field in days: follow your local alerts.",
+   "harvest": "Once the tops die back, wait two weeks for the skin to set. Lift in dry soil and avoid knocks.",
+   "store": "Cure for about two weeks in the dark, at 12 to 18 °C with air flow, to heal wounds. Then store in the dark at 7 to 10 °C: it keeps for months. Do not eat green parts.",
+   "product": "Brushed or washed potatoes, graded and bagged. Depending on the variety they go for boiling, frying or crisps."
+  },
+  "onion": {
+   "seed": "Sow thickly in a seedbed or trays. The seed loses vigour within a year, so use this season's.",
+   "plant": "Plant out at pencil thickness, about 15 to 20 cm tall. Bury only the roots: planted deep, it bulbs badly.",
+   "care": "It casts little shade and weeds beat it, so weed three or four times. Give nitrogen early and stop once bulbs start to swell.",
+   "form": "Bulbs swell as days get longer. Each variety needs a set day length, so choose the right one for your date. If one bolts, pull it and eat it soon.",
+   "pests": "Thrips turn leaves silvery. Downy mildew comes with damp. Onion fly attacks the roots: move to another plot each year.",
+   "harvest": "Harvest when more than half the tops have fallen over, in dry weather.",
+   "store": "Cure for 10 to 15 days with air flow, shading the bulbs with the leaves, until the neck is crisp. Storage onions keep 6 to 9 months at 0 °C in dry air; sweet ones barely a month.",
+   "product": "Clean onions, trimmed of tops and roots, in nets or plaits. Some go to industry, chopped or dried."
+  },
+  "garlic": {
+   "seed": "You plant cloves, not seed. Break up the heads just before planting and keep the large, healthy outer cloves.",
+   "plant": "Push each clove in with the tip up. It needs winter cold to form a head.",
+   "care": "Weed in winter while it grows slowly. Give nitrogen in late winter, not after April.",
+   "form": "In spring, with longer days and mild warmth, the bulb splits into cloves and swells.",
+   "pests": "Orange spots on the leaves are rust, common in damp springs. If the base rots with white mould, keep garlic and onions off that plot for many years.",
+   "harvest": "Lift when half the leaves have dried. If you wait longer, the heads split open.",
+   "store": "Dry for two to three weeks in airy shade, hung in bunches. It keeps about 6 months dry at 0 °C; at home, several months somewhere airy.",
+   "product": "Dry, clean garlic in nets, boxes or plaits. Also sold green, peeled, powdered or as black garlic."
+  },
+  "lettuce": {
+   "seed": "Sow almost on the surface: it needs light to sprout. Above 27 °C it goes dormant, so in summer sow in the evening somewhere cool.",
+   "plant": "Plant out with 4 or 5 leaves, with the plug level with the soil. Buried deeper, the neck rots.",
+   "care": "Plant a batch every two weeks for a steady supply. Feed moderately: too much nitrogen builds up nitrates and shortens its life.",
+   "form": "The heart closes in the last few weeks. In heat or very long days it bolts and turns bitter instead.",
+   "pests": "Look for aphids inside the heart, and for slugs and snails after rain. Downy mildew shows as yellow spots above and white mould below.",
+   "harvest": "Cut early in the morning when the heart feels firm. Do not leave it in the sun even briefly.",
+   "store": "Cool it as soon as you can. It keeps about two weeks at 0 to 5 °C in very humid air, away from apples and tomatoes.",
+   "product": "Whole lettuce, bagged or boxed. Also cut, washed and packed, ready to eat."
+  },
+  "wheat": {
+   "seed": "Use certified seed, or clean your own and treat it against bunt. Use more seed if you sow late or in cloddy soil.",
+   "plant": "Drill in rows 12 to 17 cm apart, and roll if the soil is left loose.",
+   "care": "In winter it tillers: several stems grow from each seed. Split the nitrogen between tillering and early stem growth, and deal with weeds before stems rise.",
+   "form": "It heads and pollinates itself within days. Then the grain fills: frost at heading or a hot spell during filling costs a lot of yield.",
+   "pests": "Check the top two leaves in April and May for yellow or brown rust and septoria. Those leaves fill the grain.",
+   "harvest": "Combine when the grain is hard and below 13 to 14 % moisture. Beware of fire: carry an extinguisher and avoid the hottest hours.",
+   "store": "Clean the grain and store it dry, cool and ventilated, in a barn free of last year's residue. Watch for weevils and the heap's temperature.",
+   "product": "Soft wheat is milled into flour for bread; durum gives semolina for pasta. Bran and straw sell too."
+  },
+  "maize": {
+   "seed": "Buy hybrid seed every year and match the maturity to your area: long-season types yield more but need more warm days.",
+   "plant": "Use a precision drill, seed by seed, into warm, moist soil. In a garden, sow in blocks of several rows.",
+   "care": "The first six weeks free of weeds decide the yield. Give most of the nitrogen when it is knee-high.",
+   "form": "The tassel sheds pollen and the wind takes it to the silks: each thread becomes one kernel. That is why it is sown in blocks, not in a single row.",
+   "pests": "Corn borers tunnel into the stalk until it falls: shred the residue in winter. Spider mites come with dry heat.",
+   "harvest": "Kernels are ripe when a black dot shows at the base. Let them dry on the plant to 18 or 20 % moisture, then harvest.",
+   "store": "Dry it straight away to 14 % moisture. Damp grain grows moulds that make toxins.",
+   "product": "Dry grain, mostly for animal feed, and also for flour, grits, starch or oil."
+  },
+  "sunflower": {
+   "seed": "Choose hybrids resistant to broomrape, the parasite that latches onto the roots, and to downy mildew. Ask which races are in your area.",
+   "plant": "Use a precision drill. Sowing early makes use of spring rain, provided the soil is already warm enough.",
+   "care": "Hoe between the rows once or twice until it covers the ground. It needs little fertiliser because its roots go very deep.",
+   "form": "The head opens from the edge inwards over about ten days. Bees improve seed filling.",
+   "pests": "Birds eat both the seedlings and the ripe seed. Pull up broomrape before it seeds: it lasts for years in the soil.",
+   "harvest": "Harvest when the back of the head is brown and the seed is near 9 % moisture.",
+   "store": "Clean out the debris and store it dry and ventilated: damp seed heats up and the oil turns acid.",
+   "product": "The mill extracts the oil and the remaining cake feeds animals. High-oleic oil stands up better to frying and pays more."
+  },
+  "chickpea": {
+   "seed": "Use sound, whole seed: ascochyta blight travels in the grain. If chickpeas were never grown there, coat it with its bacteria (inoculant) so it can fix nitrogen.",
+   "plant": "Sow in rows, in loose soil that never floods. Sowing earlier catches more rain but raises the risk of blight.",
+   "care": "Give no nitrogen: it makes its own in the roots. Weed early, as it covers the ground poorly and few products are authorised.",
+   "form": "It pollinates itself and forms pods with one or two seeds. In cold or great heat, flowers do not set.",
+   "pests": "Ascochyta blight withers stems and pods after spring rain. The pod borer is a caterpillar that drills into the pods.",
+   "harvest": "Harvest when the plant is yellow and dry, early in the day so pods do not open and seed does not crack.",
+   "store": "Clean it, sieve it by size and keep it dry. For household amounts, a few days in the freezer kill weevils.",
+   "product": "Dry chickpeas in sacks or packs, priced by size and how tender they cook. Also sold cooked in jars or as flour."
+  },
+  "olive": {
+   "seed": "Olives are not sown but grown from cuttings. The nursery roots twigs of the chosen variety in warmth and humidity, then grows them in pots until the trunk is straight. No grafting is needed.",
+   "plant": "Plant after the hard cold, in soil that drains. Add a stake and a trunk guard, and water straight away.",
+   "care": "Feed in spring based on a leaf analysis taken in July. Leave grass between rows in winter and mow it in spring: it stops erosion.",
+   "form": "Wind carries the pollen. Only one or two flowers in a hundred set, and that is enough. A heavy crop is often followed by a light one.",
+   "pests": "Olive fly stings the fruit from summer on: set traps. Peacock spot marks and drops leaves in damp autumns and springs. Watch for olive moth at flowering.",
+   "harvest": "Pick as olives turn from green to purple: less oil, but better. Use a shaker or gentle beating, or a harvester in hedgerows, and keep fallen olives apart.",
+   "store": "Take them to the mill the same day, in crates or a shallow trailer. Piled up they ferment and the oil is no longer extra virgin.",
+   "product": "The mill crushes the olives, stirs the paste below 27 °C and spins out the oil, which is kept dark and airtight. Table olives are cured in brine for weeks or months."
+  },
+  "almond": {
+   "seed": "The nursery makes the root from almond or peach seed, or from hybrid cuttings. Ask for a rootstock that suits your soil: dry limestone is not the same as irrigated land.",
+   "plant": "Plant while dormant, with the graft a hand's width above the soil. If the variety is not self-fertile, alternate rows with one that flowers at the same time.",
+   "care": "Feed from bud break to June, and lightly again after harvest. Keep the tree row clean and mow the alleys.",
+   "form": "It flowers before leafing, sometimes still in winter. Place about 4 to 6 hives per hectare. Late-flowering types escape more frosts.",
+   "pests": "Spring rain brings blossom blight, shot hole and red leaf blotch. Almond wasp leaves dried nuts on the tree: remove and destroy them in winter.",
+   "harvest": "Shake when the green hulls have split, even in the middle of the tree. An umbrella catcher keeps the nuts off the ground.",
+   "store": "Hull it at once and dry it in the sun or with air until the kernel is at about 6 % moisture. In the shell and kept dry, it lasts over a year.",
+   "product": "The sheller cracks the shell and sorts kernels by size. They sell raw, blanched, roasted, ground or for nougat. Shells are burned as fuel."
+  },
+  "vine": {
+   "seed": "It is not sown. The nursery joins a cutting of American vine, which resists phylloxera, to a bud of the grape variety. That graft roots for a year before sale.",
+   "plant": "Plant while dormant, with the graft above the soil. Get permission first: planting wine grapes requires an authorisation.",
+   "care": "Feed little: too much vigour gives poorer grapes. On a trellis, raise the wires as shoots grow. Till or mow the alleys in spring.",
+   "form": "It pollinates itself in a week or two. Cold or rain leaves thin bunches. In summer the grapes change colour: this is veraison.",
+   "pests": "Downy mildew in warm rain, powdery mildew in mild dry weather, and grey mould in tight bunches. Grape moth lets rot in: use traps or mating disruption.",
+   "harvest": "Measure sugar and acidity, and taste the grapes and seeds. Harvest at night or early so they arrive cool.",
+   "store": "It is not stored: it reaches the winery within hours, in crates or a lightly loaded trailer, so it is not crushed or fermenting early.",
+   "product": "Grapes are destemmed and ferment for one or two weeks: reds with the skins, whites as juice only. Then the wine is racked, rests for months in tank or barrel, and is bottled."
+  },
+  "orange": {
+   "seed": "The root grows from seed of a citrus that resists tristeza virus, such as citrange. It grows in a protected nursery and is budded with certified wood.",
+   "plant": "Plant in spring on ridges, so it never stands in water, with the graft well above ground. Shield the trunk from the sun.",
+   "care": "Feed little and often from March to September. Yellow leaves with green veins need iron, mostly on limestone soil.",
+   "form": "It flowers in spring and needs no pollen. In June the tree drops fruit it cannot carry, which is normal if it is not thirsty.",
+   "pests": "Fruit fly from late summer, scale insects, aphids on new shoots, and spider mites. Protect the insects that eat them and keep ants off the trees.",
+   "harvest": "Colour is not enough: taste for sweetness. Clip it, do not pull, and pick when the fruit is dry, with no dew or rain.",
+   "store": "Ripe fruit holds on the tree for several weeks. Once picked, it keeps one to three months at 3 to 8 °C.",
+   "product": "The packhouse washes it, waxes it or not, and grades it for the table. Small or marked fruit goes for juice."
+  },
+  "cherry": {
+   "seed": "The root comes from wild cherry or mahaleb seed, or from cuttings of dwarfing stocks. Dwarfing stocks give low trees that are easy to pick.",
+   "plant": "Plant while dormant in soil that drains very well: waterlogged roots kill it. Most varieties need another one nearby for pollination.",
+   "care": "Feed in spring and after harvest, when it prepares next year's flowers. Mow the alleys and keep the row clean.",
+   "form": "There are only a few days to pollinate: bring in hives and varieties that flower together. Rain or cold means little fruit.",
+   "pests": "Spotted wing drosophila lays eggs in ripening fruit: pick everything and leave no fallen cherries. Rain brings brown rot. Netting stops birds.",
+   "harvest": "Pick by hand, with stalks, by colour, in two or three rounds. It does not ripen after picking.",
+   "store": "Cool it within four hours. It keeps two to four weeks at 0 °C; out of the fridge, a couple of days.",
+   "product": "Fresh cherries by size: the bigger, the better paid. The rest goes to jam, liqueur, syrup or the freezer."
+  },
+  "peach": {
+   "seed": "The root comes from peach seed or from cuttings of a peach-almond hybrid, which copes better with lime and replanting.",
+   "plant": "Plant while dormant. If stone fruit grew there before, rest the land for a couple of years or use a resistant rootstock.",
+   "care": "It is demanding: feed little and often from fruit set and add potassium before harvest. Stop nitrogen near the end or the fruit turns soft.",
+   "form": "It pollinates itself and sets too much fruit. That is why it is thinned by hand later: fewer fruit, but big ones.",
+   "pests": "Peach leaf curl puckers and reddens leaves: prevent it in winter, before buds open. Later come aphids, fruit fly and brown rot.",
+   "harvest": "Pick in three or four rounds, when the background turns from green to yellow or cream and it is still firm. Twist, do not squeeze.",
+   "store": "Cool it the same day and keep it at 0 °C for two to four weeks. Between 3 and 7 °C it turns mealy.",
+   "product": "Fresh peaches by size. Firm-fleshed ones are canned in syrup; ripe ones go to juice, jam or drying."
+  },
+  "apple": {
+   "seed": "The root rarely comes from seed: shoots of a dwarfing stock such as M9 are earthed up until they root. It decides the size of the tree.",
+   "plant": "Plant while dormant, with support wires for dwarfing stocks and the graft a hand's width above ground. Add another variety every few rows as a pollinator.",
+   "care": "Feed from bud break, and spray calcium on the leaves in summer to prevent bitter pit. Mow the alleys.",
+   "form": "It needs pollen from another variety, and bees: bring one to three hives per hectare as the first flowers open.",
+   "pests": "Codling moth is the worm in the apple: use traps and mating disruption. Scab spots leaves and fruit in rainy springs.",
+   "harvest": "It is ready when it comes off with a lift and twist and the pips are brown. Handle it like an egg: every knock leaves a bruise.",
+   "store": "In cold storage at 0 to 4 °C it keeps one to seven months, depending on the variety. Keep it away from lettuce and other leaves: it gives off a gas that spoils them.",
+   "product": "Table apples graded by colour and size. The rest goes to juice, cider, purée or vinegar."
+  },
+  "avocado": {
+   "seed": "The stone of a hardy avocado is sown in a warm pot and sprouts in one to two months. Once the stem is pencil-thick, the variety is grafted on, such as Hass.",
+   "plant": "Plant in spring on a ridge in loose soil: two days of standing water can kill it. Shade it during the first summer and shelter it from wind.",
+   "care": "Leave fallen leaves under the tree and add shredded prunings: its roots live in that layer. Feed little and often, without chlorides.",
+   "form": "Each flower opens twice: one day as female, the next as male. That is why types such as Hass and Bacon are mixed and hives brought in. About one in a thousand sets.",
+   "pests": "The worst enemy is root rot, a fungus of waterlogged soil. Persea mite also spots the leaves and makes them drop.",
+   "harvest": "It does not soften on the tree: the sign is dry matter, from 21 to 23 % in Hass. Cut with clippers and leave a short stub of stalk.",
+   "store": "Freshly cut it keeps two to four weeks at 5 to 7 °C. At room temperature it ripens in one to two weeks, sooner next to apples or bananas.",
+   "product": "Fresh avocados by size, sold hard or ripened in chambers and ready to eat. Marked ones go to guacamole or oil."
+  }
+ }
+}

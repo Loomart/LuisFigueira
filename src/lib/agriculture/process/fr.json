@@ -1,0 +1,256 @@
+{
+ "phases": {
+  "seed": "Semence et pépinière",
+  "plant": "Terre et plantation",
+  "grow": "Croissance",
+  "product": "De la récolte au produit"
+ },
+ "titles": {
+  "tray": "Semer en pépinière",
+  "direct": "Choisir et préparer la semence",
+  "clove": "Choisir et préparer les caïeux",
+  "tuber": "Choisir et faire germer les plants",
+  "stock": "L'origine : la racine de l'arbre",
+  "cutting": "L'origine : une bouture",
+  "graft": "Greffer la variété",
+  "emerge": "Les plantes lèvent",
+  "harden": "Endurcir les plants",
+  "soil": "Préparer la terre",
+  "plant": "Repiquer au champ",
+  "plantTree": "Planter l'arbre",
+  "sow": "Semer au champ",
+  "set": "Planter au champ",
+  "train": "Former le jeune arbre",
+  "care": "Fertiliser et entretenir",
+  "water": "Arroser",
+  "prune": "Tailler",
+  "bloom": "Floraison et nouaison",
+  "tuberForm": "Les tubercules se forment",
+  "bulb": "Le bulbe grossit",
+  "head": "La pomme se ferme",
+  "pests": "Surveiller ravageurs et maladies",
+  "harvest": "Récolter à point",
+  "store": "Sécher, refroidir ou stocker",
+  "product": "Le produit final",
+  "next": "Boucler le cycle"
+ },
+ "shared": {
+  "harden": "Dix jours avant de planter, sortez les plants un peu plus chaque jour et arrosez un peu moins. Ils ne brûleront pas et reprendront vite.",
+  "soilVeg": "Mélangez du fumier bien décomposé ou du compost, environ 3 kg par mètre carré. Travaillez la terre humide mais pas collante, et installez l'arrosage avant de planter.",
+  "soilField": "Analysez le sol tous les quatre ou cinq ans et fertilisez en conséquence. Gardez une terre fine dessus et ferme dessous. En pente ou en zone sèche, le semis direct garde l'eau.",
+  "soilTree": "Faites d'abord analyser le sol et l'eau : l'arbre restera là longtemps. Cassez la couche dure en été sur sol sec, ajoutez de la matière organique, tracez les rangs et posez l'arrosage.",
+  "graft": "Un fruitier issu de graine n'est pas identique à sa mère et met des années à produire. On greffe donc sur cette racine un œil de la variété voulue. Achetez des plants certifiés et étiquetés.",
+  "train": "Les premières années, on cherche un arbre solide, pas des fruits : choisissez les branches principales, ôtez les autres, attachez au tuteur et arrosez toujours en été.",
+  "emerge": "Gardez la terre humide, sans excès. La levée prend environ {{a}} jours en terre tiède et {{b}} en terre fraîche. S'il y a beaucoup de manques, ressemez vite.",
+  "water": "Mois d'arrosage : {{months}}. Au total, environ {{m3}} m³ par an sur votre parcelle. La fréquence et les doses sont dans « Irrigation mois par mois ».",
+  "rain": "En culture pluviale on n'arrose pas : gardez la pluie en désherbant, en travaillant peu le sol et en laissant les résidus.",
+  "prune": "{{list}}. La méthode est dans « Taille ».",
+  "next": "Broyez ou retirez les résidus sains et détruisez les malades. Attendez {{n}} ans avant d'en remettre au même endroit et enchaînez avec une autre famille.",
+  "saveSelf": "Vous pouvez garder la graine des meilleures plantes : elle s'autopollinise et reste presque identique. Pas si c'est un hybride (F1).",
+  "saveCross": "Garder la graine est difficile, car elle se croise avec les plantes voisines de la même espèce. Si c'est un hybride (F1), rachetez-la chaque année.",
+  "saveClone": "Vous pouvez garder une partie de la récolte pour replanter, mais les virus s'accumulent : renouvelez avec du plant certifié tous les quelques ans.",
+  "renew": "Après la récolte l'arbre fait ses réserves pour l'année suivante : ne l'abandonnez pas. Une plantation dure environ {{life}} ans. À l'arrachage, broyez le bois sain et laissez reposer la terre avant de replanter."
+ },
+ "crops": {
+  "tomato": {
+   "seed": "Semez une graine par alvéole, sous abri et à la lumière. Achetez des semences saines et choisissez des variétés résistantes aux virus de votre région.",
+   "plant": "Repiquez quand le plant a 5 ou 6 feuilles. Enterrez la tige jusqu'aux premières feuilles, car elle s'y enracine, et arrosez aussitôt.",
+   "care": "Posez les tuteurs dans les deux premières semaines et attachez la plante au fil de sa croissance. Fertilisez peu et souvent, avec plus de potassium dès la nouaison. La tomate d'industrie n'a pas besoin de tuteur.",
+   "form": "Elle se pollinise seule, aidée par le vent et les bourdons. Au-dessus de 35 °C environ, ou par nuits froides, la fleur tombe sans donner de fruit.",
+   "pests": "Regardez sous les feuilles chaque semaine : mineuse (galeries), aleurode et araignée rouge. L'humidité et les feuilles mouillées amènent le mildiou.",
+   "harvest": "Récoltez deux fois par semaine : au début de la coloration s'il voyage, rouge s'il se mange tout de suite. La tomate d'industrie se récolte en une fois à la machine.",
+   "store": "Mettez-la vite à l'ombre. Elle se garde environ deux semaines entre 10 et 13 °C ; au réfrigérateur, elle perd son goût.",
+   "product": "Tomates fraîches triées par taille et couleur, en caisse. Celles d'industrie partent le jour même à l'usine pour la purée, la sauce ou le concentré."
+  },
+  "pepper": {
+   "seed": "Semez en plaque au chaud : c'est une des graines les plus lentes. Si possible, chauffez le fond avec un tapis chauffant.",
+   "plant": "Repiquez avec 8 à 10 feuilles, dans une terre déjà chaude. N'enterrez pas la tige : elle pourrit.",
+   "care": "Soutenez les plantes avec des ficelles de chaque côté, car les branches cassent sous le poids. Fertilisez peu et souvent et ajoutez du calcium pour éviter les taches sur le fruit.",
+   "form": "Il se pollinise seul. Au-dessus de 34 °C ou par manque d'eau, il perd fleurs et petits fruits.",
+   "pests": "Surveillez thrips, pucerons et araignées rouges : les deux premiers apportent des virus. Si le collet noircit et que la plante flétrit, c'est un champignon du sol dû à l'excès d'eau.",
+   "harvest": "Coupez aux ciseaux en gardant le pédoncule. Vert, on récolte plus tôt et la plante produit plus ; rouge, il est plus lourd et plus doux. Le Padrón se cueille à 3-5 cm.",
+   "store": "Il tient deux à cinq semaines vers 7 °C avec beaucoup d'humidité. Plus froid, des taches creuses apparaissent.",
+   "product": "Poivrons frais calibrés. Les rouges se vendent aussi grillés en conserve, ou séchés et moulus en paprika."
+  },
+  "zucchini": {
+   "seed": "Semez une graine par godet, à plat ou sur la tranche. Elle pousse très vite : ne semez pas trop tôt, sinon le plant sera trop grand.",
+   "plant": "Repiquez avec 2 ou 3 feuilles sans casser la motte. Vous pouvez aussi semer en place, deux graines par trou, quand la terre dépasse 16 °C.",
+   "care": "Paillez avec de la paille ou du plastique pour que le fruit ne touche pas la terre. Nourrissez bien : elle pousse et produit en même temps.",
+   "form": "Elle a des fleurs mâles et femelles : il lui faut des abeilles. Si le fruit reste petit et pourrit au bout, le pollen a manqué. Ne traitez pas fleurs ouvertes.",
+   "pests": "La poudre blanche sur les feuilles est l'oïdium. Aleurodes et pucerons portent des virus qui déforment le fruit : arrachez la plante malade.",
+   "harvest": "Récoltez tous les jours ou tous les deux jours, à 14-20 cm. Si vous en laissez grossir une, la plante cesse de produire.",
+   "store": "La peau se marque très vite : portez des gants et n'empilez pas. Elle tient une à deux semaines entre 5 et 10 °C.",
+   "product": "Courgettes fraîches en caisse, triées par calibre. La fleur se vend aussi, cueillie tôt le matin."
+  },
+  "melon": {
+   "seed": "Semez une graine par godet, à chaleur constante. Beaucoup de producteurs achètent des plants greffés sur courge, plus résistants aux champignons du sol.",
+   "plant": "Repiquez avec 2 ou 3 feuilles, sur paillage et sans enterrer le collet. En zone fraîche, couvrez d'un voile ou d'un tunnel jusqu'à la floraison.",
+   "care": "Désherbez avant que les tiges couvrent l'allée, puis ne les déplacez plus. Donnez plus de potassium quand le fruit grossit.",
+   "form": "Il lui faut des abeilles : on place d'ordinaire une ou deux ruches par hectare. Retirez le voile dès les premières fleurs.",
+   "pests": "Surveillez pucerons, araignées rouges et oïdium. Si la plante se dessèche d'un coup avec des fruits formés, le problème vient du sol : ne remettez pas de melon là.",
+   "harvest": "Le galia et le cantaloup se détachent presque seuls. Le piel de sapo, non : coupez-le quand la feuille voisine sèche et que le dessous jaunit.",
+   "store": "Mettez-le à l'ombre et au frais. Le cantaloup tient environ deux semaines ; le piel de sapo, un à deux mois au frais et au sec, vers 10 °C.",
+   "product": "Melons frais à la pièce, triés par poids et teneur en sucre. À partir de 12 degrés Brix, ils se vendent comme sucrés."
+  },
+  "potato": {
+   "seed": "On ne sème pas de graine : on plante un tubercule certifié, sans virus. Laissez-le un mois à la lumière et au frais pour obtenir des germes courts et forts. Coupez les gros avec deux yeux par morceau et laissez sécher la coupe.",
+   "plant": "Plantez germes vers le haut, en sillons de terre meuble et humide, sans excès d'eau.",
+   "care": "Buttez : ramenez la terre autour de la tige à 20 cm de haut, puis de nouveau deux ou trois semaines après. Vous aurez plus de tubercules et ils ne verdiront pas.",
+   "form": "Quand les fleurs apparaissent, les tubercules se forment sous terre. C'est là que la soif et la chaleur font le plus de dégâts.",
+   "pests": "Doryphore : enlevez œufs et larves à la main s'il y en a peu. Avec de la pluie et 15 à 20 °C, le mildiou détruit un champ en quelques jours : suivez les alertes locales.",
+   "harvest": "Quand le feuillage sèche, attendez deux semaines que la peau s'affermisse. Arrachez en terre sèche et sans chocs.",
+   "store": "Laissez cicatriser environ deux semaines dans le noir, entre 12 et 18 °C et à l'air. Puis conservez dans le noir entre 7 et 10 °C : elle tient des mois. Ne mangez pas les parties vertes.",
+   "product": "Pommes de terre brossées ou lavées, calibrées et en sac. Selon la variété : à l'eau, à frire ou pour l'industrie."
+  },
+  "onion": {
+   "seed": "Semez serré en pépinière ou en plaque. La graine perd sa vigueur en un an : utilisez celle de la saison.",
+   "plant": "Repiquez à l'épaisseur d'un crayon, vers 15 à 20 cm de haut. N'enterrez que les racines : trop profond, le bulbe se forme mal.",
+   "care": "Elle fait peu d'ombre et les herbes la dominent : désherbez trois ou quatre fois. Donnez l'azote au début et arrêtez quand le bulbe grossit.",
+   "form": "Le bulbe grossit quand les jours s'allongent. Chaque variété exige une durée du jour : choisissez la bonne pour votre date. Si l'une monte en fleur, arrachez-la et mangez-la vite.",
+   "pests": "Les thrips rendent les feuilles argentées. Le mildiou vient avec l'humidité. La mouche attaque les racines : changez de parcelle chaque année.",
+   "harvest": "Récoltez quand plus de la moitié des feuilles est couchée, par temps sec.",
+   "store": "Séchez 10 à 15 jours à l'air, bulbes protégés du soleil par les feuilles, jusqu'à ce que le collet craque. Celle de garde tient 6 à 9 mois à 0 °C au sec ; la douce, à peine un mois.",
+   "product": "Oignons propres, sans feuilles ni racines, en filet ou en tresse. Une partie va à l'industrie, hachée ou déshydratée."
+  },
+  "garlic": {
+   "seed": "On ne sème pas de graine, on plante des caïeux. Séparez les têtes juste avant de planter et gardez les gros caïeux sains de l'extérieur.",
+   "plant": "Enfoncez chaque caïeu pointe vers le haut. Il a besoin du froid de l'hiver pour former la tête.",
+   "care": "Désherbez en hiver, quand il pousse lentement. Apportez l'azote en fin d'hiver, pas après avril.",
+   "form": "Au printemps, avec des jours plus longs et une douce chaleur, le bulbe se divise en caïeux et grossit.",
+   "pests": "Les points orange sur la feuille sont la rouille, fréquente aux printemps humides. Si la base pourrit avec une moisissure blanche, n'y remettez ni ail ni oignon pendant de longues années.",
+   "harvest": "Arrachez quand la moitié des feuilles est sèche. Si vous attendez, la tête s'ouvre.",
+   "store": "Séchez deux à trois semaines à l'ombre et à l'air, en bottes suspendues. Il tient environ 6 mois au sec à 0 °C ; à la maison, plusieurs mois dans un lieu aéré.",
+   "product": "Ail sec et propre, en filet, caisse ou tresse. Aussi frais, épluché, en poudre ou en ail noir."
+  },
+  "lettuce": {
+   "seed": "Semez presque en surface : elle a besoin de lumière pour germer. Au-dessus de 27 °C elle reste dormante ; en été, semez le soir et au frais.",
+   "plant": "Repiquez avec 4 ou 5 feuilles, motte au ras du sol. Enterrée, elle pourrit au collet.",
+   "care": "Plantez une série toutes les deux semaines pour en avoir toujours. Fertilisez avec modération : trop d'azote accumule des nitrates et réduit sa conservation.",
+   "form": "La pomme se ferme dans les dernières semaines. Avec la chaleur ou des jours très longs, elle monte et devient amère.",
+   "pests": "Cherchez les pucerons dans le cœur, et limaces et escargots après la pluie. Le mildiou fait des taches jaunes dessus et un duvet blanc dessous.",
+   "harvest": "Coupez tôt le matin, quand la pomme est ferme. Ne la laissez pas au soleil, même un instant.",
+   "store": "Refroidissez-la au plus vite. Elle tient environ deux semaines entre 0 et 5 °C avec beaucoup d'humidité, loin des pommes et des tomates.",
+   "product": "Laitue entière en sachet ou en caisse. Aussi coupée, lavée et emballée, prête à manger."
+  },
+  "wheat": {
+   "seed": "Utilisez une semence certifiée, ou nettoyez la vôtre et traitez-la contre la carie. Augmentez la dose si vous semez tard ou en sol motteux.",
+   "plant": "Semez en lignes espacées de 12 à 17 cm et roulez si le sol reste creux.",
+   "care": "En hiver il talle : chaque graine donne plusieurs tiges. Fractionnez l'azote entre tallage et début de montaison, et désherbez avant la montaison.",
+   "form": "Il épie et se pollinise seul en quelques jours. Puis le grain se remplit : un gel à l'épiaison ou un coup de chaud au remplissage coûtent cher.",
+   "pests": "Regardez les deux feuilles du haut en avril et mai : rouille jaune ou brune et septoriose. Ce sont elles qui remplissent le grain.",
+   "harvest": "Moissonnez quand le grain est dur, sous 13 à 14 % d'humidité. Attention au feu : ayez un extincteur et évitez les heures les plus chaudes.",
+   "store": "Nettoyez le grain et stockez-le sec, frais et ventilé, dans un local sans restes de l'an passé. Surveillez charançons et température du tas.",
+   "product": "Le blé tendre se moud en farine pour le pain ; le dur donne la semoule pour les pâtes. Le son et la paille se vendent aussi."
+  },
+  "maize": {
+   "seed": "Achetez une semence hybride chaque année et choisissez la précocité selon votre zone : les tardifs produisent plus mais demandent plus de jours chauds.",
+   "plant": "Semez au semoir de précision, grain à grain, en terre tiède et humide. Au potager, en blocs de plusieurs rangs.",
+   "care": "Les six premières semaines sans herbes décident du rendement. Donnez l'essentiel de l'azote quand il arrive au genou.",
+   "form": "La panicule libère le pollen et le vent le porte aux soies : chaque fil devient un grain. C'est pourquoi on sème en bloc et non sur un seul rang.",
+   "pests": "La pyrale creuse la tige et la fait tomber : broyez les résidus en hiver. L'araignée rouge vient avec la chaleur sèche.",
+   "harvest": "Le grain est mûr quand un point noir apparaît à sa base. Laissez-le sécher sur pied jusqu'à 18 ou 20 % d'humidité, puis récoltez.",
+   "store": "Séchez-le aussitôt jusqu'à 14 % d'humidité. Humide, il développe des moisissures toxiques.",
+   "product": "Grain sec, surtout pour l'alimentation animale, mais aussi pour la farine, la semoule, l'amidon ou l'huile."
+  },
+  "sunflower": {
+   "seed": "Choisissez des hybrides résistants à l'orobanche, la plante parasite fixée aux racines, et au mildiou. Vérifiez les races présentes chez vous.",
+   "plant": "Semez au semoir de précision. Un semis précoce profite des pluies de printemps, si la terre est déjà tiède.",
+   "care": "Binez entre les rangs une ou deux fois, jusqu'à ce qu'il couvre le sol. Il demande peu d'engrais : sa racine descend très bas.",
+   "form": "Le capitule s'ouvre de l'extérieur vers le centre en dix jours environ. Les abeilles améliorent le remplissage.",
+   "pests": "Les oiseaux mangent le semis et les graines mûres. Arrachez l'orobanche avant qu'elle graine : elle reste des années dans le sol.",
+   "harvest": "Récoltez quand le dos du capitule est brun et la graine proche de 9 % d'humidité.",
+   "store": "Enlevez les débris et stockez au sec, ventilé : une graine humide chauffe et l'huile devient acide.",
+   "product": "L'huilerie extrait l'huile ; le tourteau restant nourrit le bétail. L'oléique résiste mieux à la friture et se paie plus."
+  },
+  "chickpea": {
+   "seed": "Utilisez une semence saine et entière : l'anthracnose se transmet par le grain. Si la terre n'a jamais porté de pois chiche, enrobez-la de sa bactérie (inoculum) pour fixer l'azote.",
+   "plant": "Semez en lignes, en terre meuble qui ne s'inonde pas. Semer plus tôt profite de la pluie mais augmente le risque d'anthracnose.",
+   "care": "Ne donnez pas d'azote : il le fabrique dans ses racines. Désherbez tôt, car il couvre peu le sol et peu de produits sont autorisés.",
+   "form": "Il se pollinise seul et forme des gousses d'un ou deux grains. Par froid ou forte chaleur, les fleurs ne nouent pas.",
+   "pests": "L'anthracnose dessèche tiges et gousses après les pluies de printemps. L'héliothis est une chenille qui perce les gousses.",
+   "harvest": "Récoltez quand la plante est jaune et sèche, tôt le matin pour éviter l'ouverture des gousses et la casse.",
+   "store": "Nettoyez, triez par taille et gardez au sec. Pour de petites quantités, quelques jours au congélateur tuent les bruches.",
+   "product": "Pois chiches secs en sac ou paquet, payés selon la taille et la cuisson. Aussi cuits en bocal ou en farine."
+  },
+  "olive": {
+   "seed": "L'olivier ne se sème pas : il se bouture. La pépinière enracine des rameaux de la variété choisie à la chaleur et à l'humidité, puis les élève en pot jusqu'à obtenir un tronc droit. Pas besoin de greffe.",
+   "plant": "Plantez après les grands froids, en sol drainant. Posez tuteur et protège-tronc, et arrosez aussitôt.",
+   "care": "Fertilisez au printemps selon une analyse de feuilles faite en juillet. Gardez l'herbe entre les rangs en hiver et fauchez-la au printemps : elle freine l'érosion.",
+   "form": "Le vent porte le pollen. Une ou deux fleurs sur cent nouent, et cela suffit. Une grosse récolte est souvent suivie d'une petite.",
+   "pests": "La mouche pique l'olive dès l'été : posez des pièges. L'œil de paon tache et fait tomber les feuilles aux saisons humides. Surveillez la teigne à la floraison.",
+   "harvest": "Récoltez quand l'olive passe du vert au violet : moins d'huile, mais meilleure. Vibreur ou gaulage doux, ou machine en haie, et gardez à part celles du sol.",
+   "store": "Portez-les au moulin le jour même, en caisses ou remorque peu chargée. En tas, elles fermentent et l'huile n'est plus vierge extra.",
+   "product": "Au moulin, on broie, on malaxe à moins de 27 °C et on sépare l'huile par centrifugation. Elle se garde à l'abri de la lumière et de l'air. L'olive de table se prépare en saumure pendant des semaines ou des mois."
+  },
+  "almond": {
+   "seed": "La pépinière fait la racine à partir de graines d'amandier ou de pêcher, ou de boutures d'hybride. Demandez un porte-greffe adapté à votre sol : le sec calcaire n'est pas l'irrigué.",
+   "plant": "Plantez au repos, greffe à une main au-dessus du sol. Si la variété n'est pas autofertile, alternez les rangs avec une autre qui fleurit en même temps.",
+   "care": "Fertilisez du débourrement à juin, puis légèrement après la récolte. Gardez le rang propre et fauchez les allées.",
+   "form": "Il fleurit avant les feuilles, parfois encore en hiver. Placez 4 à 6 ruches par hectare. Les variétés tardives échappent à plus de gelées.",
+   "pests": "Les pluies de printemps amènent moniliose, criblure et taches ocre. La guêpe de l'amande laisse des fruits secs sur l'arbre : retirez-les et détruisez-les en hiver.",
+   "harvest": "Secouez quand l'enveloppe verte est ouverte, même au centre de l'arbre. Le parapluie récolte l'amande sans contact avec le sol.",
+   "store": "Écalez-la aussitôt et séchez-la au soleil ou à l'air jusqu'à 6 % d'humidité dans l'amandon. En coque et au sec, elle tient plus d'un an.",
+   "product": "La casserie brise la coque et trie l'amandon par calibre. Il se vend cru, mondé, grillé, en poudre ou pour le nougat. La coque sert de combustible."
+  },
+  "vine": {
+   "seed": "Elle ne se sème pas. La pépinière unit une bouture de vigne américaine, résistante au phylloxéra, à un œil du cépage. Ce plant greffé s'enracine un an avant la vente.",
+   "plant": "Plantez au repos, greffe hors de terre. Demandez d'abord l'autorisation : elle est obligatoire pour planter de la vigne à vin.",
+   "care": "Fertilisez peu : trop de vigueur donne un raisin moins bon. Sur palissage, relevez les fils au fil de la pousse. Travaillez ou fauchez les allées au printemps.",
+   "form": "Elle se pollinise seule en une ou deux semaines. Froid ou pluie donnent des grappes clairsemées. En été le raisin change de couleur : c'est la véraison.",
+   "pests": "Mildiou par pluie et chaleur, oïdium par temps doux et sec, botrytis dans les grappes serrées. L'eudémis ouvre la porte à la pourriture : pièges ou confusion sexuelle.",
+   "harvest": "Mesurez sucre et acidité, et goûtez la baie et les pépins. Vendangez de nuit ou tôt le matin pour qu'il arrive frais.",
+   "store": "Il ne se garde pas : il entre en cave en quelques heures, en caisses ou remorque peu chargée, pour éviter écrasement et fermentation.",
+   "product": "Le raisin est égrappé et fermente une à deux semaines : le rouge avec les peaux, le blanc en jus seul. Puis on soutire, le vin repose des mois en cuve ou en barrique, et on l'embouteille."
+  },
+  "orange": {
+   "seed": "La racine vient d'une graine d'agrume résistant à la tristeza, comme le citrange. Elle pousse en pépinière protégée et reçoit un œil certifié.",
+   "plant": "Plantez au printemps sur billons, pour éviter l'eau stagnante, greffe bien haute. Protégez le tronc du soleil.",
+   "care": "Fertilisez peu et souvent de mars à septembre. Des feuilles jaunes à nervures vertes manquent de fer, surtout en sol calcaire.",
+   "form": "Il fleurit au printemps et n'a pas besoin de pollen. En juin l'arbre perd les fruits qu'il ne peut nourrir : c'est normal s'il n'a pas soif.",
+   "pests": "Mouche des fruits dès la fin de l'été, cochenilles, pucerons sur jeunes pousses et araignée rouge. Protégez leurs prédateurs et empêchez les fourmis de monter.",
+   "harvest": "La couleur ne suffit pas : goûtez. Coupez à la pince, sans tirer, sur fruit sec, sans rosée ni pluie.",
+   "store": "Mûre, elle tient plusieurs semaines sur l'arbre. Cueillie, elle se garde un à trois mois entre 3 et 8 °C.",
+   "product": "À la station, elle est lavée, cirée ou non, et calibrée pour la table. La petite ou marquée part en jus."
+  },
+  "cherry": {
+   "seed": "Le pied vient de graines de merisier ou de Sainte-Lucie, ou de boutures de porte-greffes nains. Ces derniers donnent des arbres bas, faciles à cueillir.",
+   "plant": "Plantez au repos en sol très drainant : les racines noyées le tuent. Presque toutes les variétés ont besoin d'une autre à côté pour se polliniser.",
+   "care": "Fertilisez au printemps et après la récolte, quand il prépare les fleurs suivantes. Fauchez les allées et gardez le rang propre.",
+   "form": "On n'a que quelques jours pour polliniser : mettez des ruches et des variétés qui fleurissent ensemble. Pluie ou froid donnent peu de fruits.",
+   "pests": "La drosophile à ailes tachetées pond dans les fruits mûrissants : récoltez tout et ne laissez rien au sol. Avec la pluie, moniliose. Un filet arrête les oiseaux.",
+   "harvest": "Cueillez à la main, avec la queue, selon la couleur, en deux ou trois passages. Elle ne mûrit plus une fois cueillie.",
+   "store": "Refroidissez-la en moins de quatre heures. Elle tient deux à quatre semaines à 0 °C ; hors du réfrigérateur, deux jours.",
+   "product": "Cerises fraîches par calibre : plus elles sont grosses, mieux elles se paient. Le reste va en confiture, liqueur, sirop ou surgelé."
+  },
+  "peach": {
+   "seed": "Le pied vient de graines de pêcher ou de boutures d'un hybride avec l'amandier, qui supporte mieux le calcaire et la replantation.",
+   "plant": "Plantez au repos. S'il y avait déjà des fruits à noyau, laissez reposer la terre deux ans ou prenez un porte-greffe résistant.",
+   "care": "Il est exigeant : fertilisez peu et souvent dès la nouaison et ajoutez du potassium avant la récolte. Arrêtez l'azote à la fin, sinon le fruit est mou.",
+   "form": "Il se pollinise seul et noue trop. On éclaircit donc ensuite à la main : moins de fruits, mais gros.",
+   "pests": "La cloque gaufre et rougit les feuilles : elle se prévient en hiver, avant l'ouverture des bourgeons. Ensuite, pucerons, mouche des fruits et moniliose.",
+   "harvest": "Récoltez en trois ou quatre passages, quand le fond passe du vert au jaune ou crème et que le fruit est ferme. Tournez, sans serrer.",
+   "store": "Refroidissez-le le jour même et gardez-le à 0 °C, deux à quatre semaines. Entre 3 et 7 °C, il devient farineux.",
+   "product": "Pêches fraîches par calibre. Celles à chair ferme vont au sirop ; les mûres, au jus, à la confiture ou au séchage."
+  },
+  "apple": {
+   "seed": "Le pied vient rarement d'une graine : on butte des pousses d'un porte-greffe nain, comme le M9, jusqu'à ce qu'elles s'enracinent. C'est lui qui fixe la taille de l'arbre.",
+   "plant": "Plantez au repos, avec fils de soutien si le pied est nain et greffe à une main au-dessus du sol. Ajoutez une autre variété tous les quelques rangs pour polliniser.",
+   "care": "Fertilisez dès le débourrement et apportez du calcium sur les feuilles en été contre les taches amères. Fauchez les allées.",
+   "form": "Il lui faut le pollen d'une autre variété et des abeilles : placez une à trois ruches par hectare dès les premières fleurs.",
+   "pests": "Le carpocapse est le ver de la pomme : pièges et confusion sexuelle. La tavelure tache feuilles et fruits aux printemps pluvieux.",
+   "harvest": "Elle est prête quand elle se détache en la soulevant et la tournant et que les pépins sont bruns. Maniez-la comme un œuf : chaque choc fait une tache.",
+   "store": "En chambre froide, entre 0 et 4 °C, elle tient un à sept mois selon la variété. Gardez-la loin des salades : elle dégage un gaz qui les abîme.",
+   "product": "Pommes de table triées par couleur et calibre. Les autres vont en jus, cidre, compote ou vinaigre."
+  },
+  "avocado": {
+   "seed": "Le noyau d'un avocatier résistant se sème en pot au chaud et lève en un à deux mois. Quand la tige a l'épaisseur d'un crayon, on y greffe la variété, par exemple Hass.",
+   "plant": "Plantez au printemps, sur billon et en sol meuble : deux jours d'eau stagnante peuvent le tuer. Ombrez le premier été et protégez du vent.",
+   "care": "Laissez ses feuilles mortes au pied et ajoutez du broyat : ses racines vivent dans cette couche. Fertilisez peu et souvent, sans chlorures.",
+   "form": "Chaque fleur s'ouvre deux fois : un jour femelle, le lendemain mâle. On mélange donc des variétés comme Hass et Bacon et on met des ruches. Une sur mille noue.",
+   "pests": "Le pire ennemi est la pourriture des racines, due à un sol gorgé d'eau. L'acarien cristallin tache aussi les feuilles et les fait tomber.",
+   "harvest": "Il ne ramollit pas sur l'arbre : on se fie à la matière sèche, dès 21 à 23 % pour Hass. Coupez au sécateur en gardant un bout de pédoncule.",
+   "store": "Fraîchement cueilli, il tient deux à quatre semaines entre 5 et 7 °C. À température ambiante il mûrit en une à deux semaines, plus vite près de pommes ou bananes.",
+   "product": "Avocats frais par calibre, durs ou affinés en chambre et prêts à manger. Ceux qui sont marqués vont au guacamole ou à l'huile."
+  }
+ }
+}
