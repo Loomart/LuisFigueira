@@ -46,7 +46,7 @@ const Process = ({ result, f }) => {
   };
 
   const tiles = need.trees
-    ? [['trees', f.int(need.trees), a('treesNote')]]
+    ? [['trees', f.int(need.trees), a(need.how === 'runner' ? 'runnersNote' : 'treesNote')]]
     : [
       [need.how === 'tuber' || need.how === 'clove' ? need.how : 'seed', weight(need.kg), need.seeds ? a('seeds', { n: f.int(need.seeds) }) : a('seedNote')],
       need.trays && ['trays', f.int(need.trays), a('traysNote')],
