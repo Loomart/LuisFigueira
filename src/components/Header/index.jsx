@@ -35,7 +35,7 @@ const Header = () => {
   const [moreOpen, setMoreOpen] = useState(false);
   const moreRef = useRef(null);
   const { pathname } = useLocation();
-  const moreActive = ['/games', '/cuentos'].some((p) => pathname.startsWith(p)) || pathname.startsWith('/crypto') || pathname.startsWith('/genealogia');
+  const moreActive = ['/games', '/cuentos', '/agricultura'].some((p) => pathname.startsWith(p)) || pathname.startsWith('/crypto') || pathname.startsWith('/genealogia');
 
   useEffect(() => {
     if (!moreOpen) return undefined;
@@ -92,6 +92,7 @@ const Header = () => {
                   {t('nav.more')}<span className="nav-more-caret" aria-hidden="true" />
                 </button>
                 <ul className="nav-more-list">
+                  <li><NavLink to="/agricultura" onClick={handleClose}>{t('agriculture.title')}</NavLink></li>
                   <li><NavLink to="/games" onClick={handleClose}>{t('games.title')}{lock}</NavLink></li>
                   <li><NavLink to="/cuentos" onClick={handleClose}>{t('stories.title')}{lock}</NavLink></li>
                   <li><NavLink to="/crypto" onClick={handleClose}>{t('crypto.title')}{lock}</NavLink></li>
