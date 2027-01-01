@@ -7,6 +7,7 @@ import Calendar from './Calendar';
 import Compare from './Compare';
 import Forecast from './Forecast';
 import PlotForm from './PlotForm';
+import Process from './Process';
 import { Histogram, MonthBars, PathChart } from './Charts';
 import { makeFormat } from './format';
 import { readParams, writeParams } from './params';
@@ -16,6 +17,8 @@ const SOURCES = [
   ['fao56', 'https://www.fao.org/4/X0490e/x0490e0b.htm'],
   ['faoFrost', 'https://www.fao.org/4/y7223e/y7223e00.htm'],
   ['aemet', 'https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos'],
+  ['germination', 'https://ucanr.edu/program/uc-master-gardener-program/seed-germination-temperature-and-timing'],
+  ['oilYield', 'https://cdn.juntadeandalucia.es/sites/default/files/inline-files/2025/10/Estimacion_ACEITE_MESA_2025_26.pdf'],
   ['esyrce', 'https://www.mapa.gob.es/va/estadistica/temas/estadisticas-agrarias/agricultura/esyrce/informes-sectoriales'],
   ['imida', 'https://mapa.gob.es/en/alimentacion/temas/observatorio-cadena/estructuradecostesdelasorientacionesproductivasagricolasdelaregiondemurciafrutalesdehuesoycitricos_tcm38-690249.pdf'],
   ['aemo', 'https://www.aemo.es/slides/slide/estudio-aemo-2026-294/download'],
@@ -75,6 +78,12 @@ const Agriculture = () => {
             ? <Tile label={a('tiles.first')} value={a('years', { count: orchard.firstHarvest })} note={a('tiles.full', { n: orchard.fullHarvest })} />
             : <Tile label={a('tiles.first')} value={a('days', { count: result.days.first })} note={a('tiles.last', { n: result.days.last })} />}
         </div>
+      </section>
+
+      <section aria-labelledby="ag-process">
+        <h2 id="ag-process">{a('process.title')}</h2>
+        <p>{a('process.text')}</p>
+        <Process result={result} f={f} />
       </section>
 
       <section aria-labelledby="ag-cal">

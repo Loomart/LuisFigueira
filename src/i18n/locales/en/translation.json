@@ -882,7 +882,9 @@
       "tagWatch": "Close",
       "tagHeat": "Heat",
       "credit": "Forecast by",
-      "privacy": "Only the place you search for is sent to it, and nothing is saved here."
+      "privacy": "Only the place you search for is sent to it, and nothing is saved here.",
+      "groundReady": "Soil will be about {{temp}} at 6 cm deep this week: you can sow or plant now (minimum {{limit}}).",
+      "groundCold": "Soil will be about {{temp}} at 6 cm deep this week: wait until it is above {{limit}} to sow or plant."
     },
     "compare": {
       "title": "What pays best on your plot",
@@ -904,7 +906,9 @@
       "esyrce": "Spanish Ministry of Agriculture (ESYRCE): average yields in Spain",
       "imida": "IMIDA, Murcia: orchard investment and spacing",
       "aemo": "AEMO 2026: olive growing costs",
-      "estimates": "Prices, hours, expenses and heat limits are rough estimates. The climate data is from past years and summers are already hotter, so the real heat risk may be higher. Before deciding, check with a local adviser or co-op."
+      "estimates": "Prices, hours, expenses and heat limits are rough estimates. The climate data is from past years and summers are already hotter, so the real heat risk may be higher. Before deciding, check with a local adviser or co-op. Nursery days, seed quantities, curing, rotation and processing yields are estimates too.",
+      "germination": "University of California: soil temperature for seed germination",
+      "oilYield": "Junta de Andalucía: oil yield of olives, 2025/26 season"
     },
     "crops": {
       "tomato": {
@@ -1198,6 +1202,47 @@
           }
         }
       }
+    },
+    "process": {
+      "title": "From seed to final product",
+      "text": "Every step for this crop, in order and dated for your climate. Watering, pruning and protection are covered in detail below.",
+      "loading": "Loading the steps…",
+      "error": "We could not load the steps. Reload the page.",
+      "now": "Due now",
+      "when": {
+        "nursery": "At the nursery, one or two years before planting",
+        "young": "Years 1 to {{n}}"
+      },
+      "tiles": {
+        "seed": "Seed for your plot",
+        "tuber": "Seed potatoes",
+        "clove": "Cloves to plant",
+        "trays": "Seed trays",
+        "depth": "Depth",
+        "soil": "Ideal soil temperature",
+        "trees": "Plants to order"
+      },
+      "treesNote": "3 % extra in case some fail. Order them a year ahead.",
+      "seeds": "{{n}} seeds, allowing for failures",
+      "seedNote": "Allowing for losses",
+      "traysNote": "With 104 cells",
+      "depthTray": "In the tray",
+      "depthField": "In the field",
+      "soilNote": "Below {{min}} it will not sprout",
+      "made": {
+        "oliveOil": "Olive oil",
+        "sunOil": "Sunflower oil",
+        "wine": "Wine",
+        "flour": "Flour",
+        "semolina": "Semolina",
+        "kernel": "Shelled almonds",
+        "paste": "Tomato paste",
+        "juice": "Juice, if all is squeezed"
+      },
+      "madeNote": "From a normal year's harvest",
+      "pestsNote": "Use only products authorised for your crop and respect the waiting period before harvest.",
+      "register": "Spain's official register",
+      "note": "The profit on this page is for selling the harvest unprocessed. Making oil, wine or flour has its own costs, permits and prices."
     }
   },
   "contact": {
@@ -6549,7 +6594,9 @@
       "shown": "Visible to everyone",
       "showGames": "Show games",
       "hideGames": "Hide games",
-      "hideable": { "penguins": "Penguins (Polar Gangsters: Adventure and quick play)" },
+      "hideable": {
+        "penguins": "Penguins (Polar Gangsters: Adventure and quick play)"
+      },
       "pages": {
         "home": "Home",
         "portfolio": "Portfolio",

@@ -95,6 +95,7 @@ export const schedule = (crop, zone) => {
   const [hf, ht] = at(...crop.harvest);
   return {
     plant,
+    at,
     harvest: [hf, ht],
     pruning: crop.pruning.map((p) => ({ id: p.id, from: at(p.from, p.to)[0], to: at(p.from, p.to)[1] })),
     frost: crop.frost.map(([a, b, t10, t90]) => ({ from: at(a, b)[0], to: at(a, b)[1], t10, t90 })),

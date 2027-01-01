@@ -59,6 +59,7 @@ const Forecast = ({ result, f }) => {
             {read.wave && <li className="ag-alert ag-alert-bad">☀️ {a('wave', { from: f.date(read.wave.from), to: f.date(read.wave.to), days: read.wave.days, limit: f.temp(result.plan.heat.t) })}</li>}
             {!read.wave && read.hotDays > 0 && <li className="ag-alert ag-alert-warn">☀️ {a('hot', { count: read.hotDays, limit: f.temp(result.plan.heat.t) })}</li>}
             {!read.frostHigh.length && !read.frostWatch.length && !read.hotDays && <li className="ag-alert ag-alert-ok">✓ {a(read.growing ? 'calm' : 'resting')}</li>}
+            {read.ground && <li className={`ag-alert ${read.ground.ready ? 'ag-alert-ok' : 'ag-alert-warn'}`}>🌱 {a(read.ground.ready ? 'groundReady' : 'groundCold', { temp: f.temp(read.ground.temp), limit: f.temp(read.ground.limit) })}</li>}
             {read.growing && result.input.water === 'irrigated' && <li className="ag-alert">💧 {a(read.week.mm < 1 ? 'noWater' : 'water', { m3: f.num(read.week.m3), mm: f.num(read.week.mm), rain: f.num(read.week.rain) })}</li>}
           </ul>
           <div className="ag-scroll" tabIndex={0} role="region" aria-label={a('title')}>

@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next';
 import { MONTH_DAYS } from '../../lib/agriculture/climate';
-import { dayOfYear } from '../../lib/agriculture/weather';
+import { treePlanting } from '../../lib/agriculture/process';
+import { todayOfYear } from '../../lib/agriculture/weather';
 
 /** Trozos (en % del año) de un periodo que puede cruzar el fin de año. */
 const pieces = (from, to) => {
@@ -30,7 +31,7 @@ const Calendar = ({ result, f }) => {
   const range = (a, b) => `${f.day(a)} – ${f.day(b)}`;
   const rows = [];
   if (crop.group === 'tree') {
-    rows.push({ id: 'planting', cls: 'plant', label: t('agriculture.calendar.planting'), parts: pieces(crop.evergreen ? 75 : 330, crop.evergreen ? 130 : 425), text: crop.evergreen ? range(75, 130) : range(330, 425) });
+    rows.push({ id: 'planting', cls: 'plant', label: t('agriculture.calendar.planting'), parts: pieces(...treePlanting(crop)), text: range(...treePlanting(crop)) });
     rows.push({ id: 'bloom', cls: 'bloom', label: t('agriculture.calendar.bloom'), parts: pieces(plan.bloom - 8, plan.bloom + 12), text: range(plan.bloom - 8, plan.bloom + 12) });
   } else {
     rows.push({ id: 'soil', cls: 'soil', label: t('agriculture.calendar.soil'), parts: pieces(plan.plant - 30, plan.plant - 8), text: range(plan.plant - 30, plan.plant - 8) });
@@ -44,8 +45,7 @@ const Calendar = ({ result, f }) => {
     const risky = list.map((v) => v >= 0.1);
     if (risky.some(Boolean)) rows.push({ id, cls: id, label: t(`agriculture.calendar.${id}`), parts: monthPieces(risky), text: risky.flatMap((on, m) => (on ? [f.month(m)] : [])).join(', ') });
   });
-  const now = new Date();
-  const today = ((dayOfYear(`${now.getFullYear()}-${now.getMonth() + 1}-${now.getDate()}`) - 0.5) / 365) * 100;
+  const today = ((todayOfYear() - 0.5) / 365) * 100;
 
   return (
     <div className="ag-cal">
