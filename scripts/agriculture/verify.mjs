@@ -8,6 +8,11 @@ import { CROPS, GROUPS } from '../../src/lib/agriculture/crops.js';
 import { MONTH_DAYS, ZONES, daily, monthOf, normalCdf, wrapDay } from '../../src/lib/agriculture/climate.js';
 import { AREA, buildPlan, canRainfed, frostDamage, histogram, normalize } from '../../src/lib/agriculture/model.js';
 import { PHASES, PROCESS, buildProcess, finalProduct, monthRuns, seedNeeds } from '../../src/lib/agriculture/process.js';
+import { nearestZone, summarize, toZone } from '../../src/lib/agriculture/localClimate.js';
+import { SERIES, marketFor, seriesOf } from '../../src/lib/agriculture/market.js';
+import { parseParcel, readParcel } from '../../src/lib/agriculture/sigpac.js';
+import { inPolygon, warningsAt } from '../../src/lib/agriculture/warnings.js';
+import { buildPrices, buildWarnings, readPrice, readTar } from './data/parse.mjs';
 import { dayOfYear, readForecast, soilByDay } from '../../src/lib/agriculture/weather.js';
 
 const errors = [];
@@ -153,8 +158,72 @@ check(readForecast(garden, soil(10)).ground?.ready === false && readForecast(gar
 check(readForecast(garden, summer.map((d) => ({ ...d, soil: 25 }))).ground === null && readForecast(garden, week('2027-04-05', [[9, 20]])).ground === null, 'Aviso de tierra fuera de fecha o sin datos');
 check(soilByDay({ time: ['2027-04-05T00:00', '2027-04-05T01:00', '2027-04-06T00:00'], soil_temperature_6cm: [10, 12, null] })['2027-04-05'] === 11 && Object.keys(soilByDay(undefined)).length === 0, 'Media diaria del suelo');
 
+// Clima del pueblo: diez años inventados a partir de cada zona tienen que dar otra vez esa zona.
+for (const zone of ZONES) {
+  const days = { time: [], temperature_2m_max: [], temperature_2m_min: [], precipitation_sum: [] };
+  for (let d = Date.UTC(2017, 0, 1), i = 0; d < Date.UTC(2027, 0, 1); d += 864e5, i++) {
+    const time = new Date(d).toISOString().slice(0, 10); const m = Number(time.slice(5, 7)) - 1;
+    const z = [-1.5, -0.5, 0.5, 1.5][i % 4] / Math.sqrt(1.25);
+    days.time.push(time); days.temperature_2m_max.push(zone.TM[m] + z * zone.sdMax); days.temperature_2m_min.push(zone.Tm[m] + z * zone.sdMin);
+    days.precipitation_sum.push(zone.R[m] / MONTH_DAYS[m]);
+  }
+  const local = toZone(summarize(days, zone.lat), 'Ejemplo');
+  check(local.id === zone.id && local.local && !local.far && local.station === 'Ejemplo', `${zone.id}: el clima local no reconoce su zona`);
+  check(local.TM.every((v, m) => near(v, zone.TM[m], 0.15)) && local.R.every((v, m) => near(v, zone.R[m], 1)) && near(local.sdMin, zone.sdMin, 0.15), `${zone.id}: resumen del clima local`);
+  const input = { crop: 'almond', type: 'early', area: 10000, zone: zone.id };
+  check(near(buildPlan(input, 300, { local }).tonnes.mean, buildPlan(input, 300).tonnes.mean, 0.35), `${zone.id}: el clima local da otra cosecha`);
+}
+check(summarize({ time: ['2026-01-01'], temperature_2m_max: [1], temperature_2m_min: [0], precipitation_sum: [0] }, 40) === null && summarize(undefined, 40) === null, 'Clima local con pocos datos');
+check(nearestZone({ TM: Array(12).fill(33), Tm: Array(12).fill(25) }).gap > 4, 'Un clima tropical no se marca como lejano');
+
+// Precios de la UE.
+check(readPrice('€204.12') === 204.12 && readPrice('€238,40') === 238.4 && readPrice('€1.204,50') === 1204.5 && readPrice('€1371.75') === 1371.75 && readPrice('') === null && readPrice('n.a.') === null, 'Lectura de precios');
+const fruit = (date, price, productStage = 'Farmgate price', periodType = 'Week') => ({ beginDate: date, price, unit: '€/100Kg', periodType, variety: 'Tomatoes - Round', productStage });
+const oil = (date, price) => ({ beginDate: date, price, unit: '€/100kg', product: 'Virgin olive oil (up to 2%)', market: 'x' });
+const seed = (productType, price) => ({ beginDate: '22/12/2026', price, unit: 'national currency/ton', product: 'Sunflower seed', productType });
+const series = buildPrices({
+  fruit: [fruit('06/07/2026', '€50.00'), fruit('13/07/2026', '€70.00'), fruit('13/07/2026', '€999.00', 'Retail buying price'), fruit('01/07/2026', '€999.00', 'Farmgate price', 'Month')],
+  cereal: [{ beginDate: '06/07/2026', price: '€238,40', unit: 'TONNES', productName: 'Milling wheat' }],
+  olive: [oil('02/01/2024', '€800.00'), oil('01/06/2026', '€300.00'), oil('01/12/2026', '€400.00')],
+  oilseed: [seed('High-oleic', '€558.69'), seed('Standard', '€452.95')],
+});
+check(series.tomatoRound?.months[6] === 0.6 && series.tomatoRound.months[0] === null && series.tomatoRound.last.price === 0.7, 'Serie del tomate');
+check(series.wheatSoft?.year === 0.238 && series.virginOil?.year === 3.5 && series.sunflowerOleic?.year === 0.559 && series.sunflower?.year === 0.453 && !series.maize, 'Series de grano y aceite');
+const market = { series };
+const salad = { crop: 'tomato', type: 'salad', area: 1000 };
+check(near(buildPlan(salad, 100, { market }).price, 0.6, 1e-9) && near(buildPlan({ ...salad, channel: 'direct' }, 100, { market }).price, 1.02, 1e-9), 'El precio de mercado no se usa');
+check(buildPlan({ ...salad, price: 0.9 }, 100, { market }).price === 0.9 && buildPlan(salad, 100).price === 0.45 && buildPlan({ ...salad, type: 'industry' }, 100, { market }).quote === null, 'Mandan el precio propio y la estimación');
+check(near(buildPlan({ crop: 'olive', area: 10000 }, 100, { market }).price, 3.5 * 0.19 - 0.05, 1e-9), 'Precio de la aceituna');
+check(marketFor({ series: { pepper: { months: Array(12).fill(1), last: { date: '2026-12-21', price: 1 } } } }, { id: 'pepper', typeId: 'bell' }, [200, 220], 0.65).usable === false, 'El precio de almacén no es el del agricultor');
+check(marketFor({ series: { tomatoRound: { months: Array(12).fill(60), last: {} } } }, { id: 'tomato', typeId: 'salad' }, [200, 220], 0.45).usable === false, 'Un precio disparatado se usa');
+CROPS.forEach((c) => c.types.forEach((x) => { const id = seriesOf(c.id, x.id); check(!id || SERIES[id], `${c.id}.${x.id}: serie desconocida`); }));
+
+// Avisos de AEMET: un fichero CAP dentro de un tar, como los publica.
+const now = Date.parse('2027-01-01T12:00:00+01:00');
+const cap = (level, expires, language = 'es-ES') => `<alert><status>Actual</status><msgType>Alert</msgType><info><language>${language}</language><eventCode><valueName>AEMET-Meteoalerta fenomeno</valueName><value>BT;Temperaturas mínimas</value></eventCode><onset>2027-01-02T00:00:00+01:00</onset><expires>${expires}</expires><parameter><valueName>AEMET-Meteoalerta nivel</valueName><value>${level}</value></parameter><parameter><valueName>AEMET-Meteoalerta parametro</valueName><value>BT;Temperatura mínima;-6 ºC</value></parameter><area><areaDesc>Zona de ejemplo</areaDesc><polygon>40,-2 40,-1 39,-1 39,-2 40,-2</polygon><geocode><valueName>AEMET-Meteoalerta zona</valueName><value>000001</value></geocode></area></info></alert>`;
+const tar = (texts2) => Buffer.concat([...texts2.flatMap((x) => {
+  const body = Buffer.from(x); const head = Buffer.alloc(512);
+  head.write('a.xml', 0); head.write(body.length.toString(8).padStart(11, '0'), 124); head.write('0', 156);
+  return [head, body, Buffer.alloc((512 - (body.length % 512)) % 512)];
+}), Buffer.alloc(1024)]);
+const good = cap('naranja', '2027-01-02T09:00:00+01:00');
+const files = readTar(tar([good, good, cap('verde', '2027-01-02T09:00:00+01:00'), cap('rojo', '2027-01-01T09:00:00+01:00'), cap('rojo', '2027-01-02T09:00:00+01:00', 'en-GB')]));
+check(files.length === 5 && files[0] === good, 'Lectura del tar');
+const official = { updated: new Date(now).toISOString(), ...buildWarnings(files, now) };
+check(official.alerts.length === 1 && official.alerts[0].value === 'Temperatura mínima: -6 ºC' && official.alerts[0].code === 'BT', 'Lectura de los avisos CAP');
+check(warningsAt(official, { lat: 39.5, lon: -1.5 }, now).list[0]?.rank === 2 && warningsAt(official, { lat: 38, lon: -1.5 }, now).list.length === 0, 'Aviso del lugar');
+check(warningsAt(official, { lat: 39.5, lon: -1.5 }, now + 7 * 36e5).stale && warningsAt(official, { lat: 39.5, lon: -1.5 }, now + 25 * 36e5).old, 'Copia vieja de los avisos');
+check(inPolygon(0.5, 0.5, [[0, 0], [0, 1], [1, 1], [1, 0]]) && !inPolygon(1.5, 0.5, [[0, 0], [0, 1], [1, 1], [1, 0]]), 'Punto en polígono');
+
+// SIGPAC.
+check(JSON.stringify(parseParcel('39.12, -1.45')) === '{"lat":39.12,"lon":-1.45}' && parseParcel('39,12 -1,45')?.lon === -1.45, 'Coordenadas');
+check(parseParcel('12:34:0:0:5:67:1')?.ref.recinto === 1 && parseParcel('12-34-5-67-1')?.ref.poligono === 5 && parseParcel('hola') === null && parseParcel('12:34') === null && parseParcel('95.1, 2.1') === null, 'Referencia del SIGPAC');
+const square = (x, y, s) => [[x, y], [x + s, y], [x + s, y + s], [x, y + s], [x, y]];
+const plot = readParcel({ properties: { provincia: 1, recinto: 2, altitud: 9 }, geometry: { type: 'Polygon', coordinates: [square(-1, 40, 0.001), square(-0.9995, 40.0002, 0.0005)] } });
+check(near(plot.area, 111.04 * 85.39 * 0.75, 15) && plot.altitude === 9 && plot.ref === '1:0:0:0:0:0:2' && readParcel({}) === null, 'Superficie de la parcela');
+
 if (errors.length) {
   console.error(`✗ ${errors.length} problemas:\n- ${errors.slice(0, 40).join('\n- ')}`);
   process.exit(1);
 }
-console.log(`✓ Agricultura: ${CROPS.length} cultivos, ${ZONES.length} climas, ${plans} planes, pasos de la semilla al producto, riego, heladas, calor y textos en 4 idiomas.`);
+console.log(`✓ Agricultura: ${CROPS.length} cultivos, ${ZONES.length} climas, ${plans} planes, pasos de la semilla al producto, riego, heladas, calor, clima local, precios de la UE, avisos de AEMET, SIGPAC y textos en 4 idiomas.`);

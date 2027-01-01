@@ -61,7 +61,7 @@ export const fetchLocalZone = async ({ lat, lon, name }, canPersist) => {
   const store = canPersist ? readStore() : {};
   let hit = memory.get(key) || store[key];
   if (!hit || Date.now() - hit.at > KEEP) {
-    const last = new Date().getFullYear() - 1;
+    const last = new Date(Date.now() - 10 * 864e5).getFullYear() - 1; // los últimos días del año tardan en publicarse
     const q = new URLSearchParams({
       latitude: String(lat), longitude: String(lon), timezone: 'auto',
       start_date: `${last - YEARS + 1}-01-01`, end_date: `${last}-12-31`,

@@ -19,7 +19,7 @@ const matches = (serie, row) => {
   return name.startsWith(serie.product) && (serie.oleic === undefined || serie.oleic === /oleic/i.test(text));
 };
 
-/** Una serie: media de cada mes del año (€/kg, null sin datos) y la última semana publicada. */
+/** Una serie: media de cada mes del año (€/kg, null sin datos), media de los últimos doce meses y última semana publicada. */
 export const buildSerie = (serie, rows) => {
   const weeks = new Map();
   for (const row of rows) {
@@ -37,7 +37,9 @@ export const buildSerie = (serie, rows) => {
     return own.length ? Math.round((own.reduce((a, b) => a + b, 0) / own.length) * 1000) / 1000 : null;
   });
   const [date, price] = list.at(-1);
-  return { months, last: { date, price: Math.round(price * 1000) / 1000 } };
+  const from = new Date(Date.parse(date) - 365 * 864e5).toISOString().slice(0, 10);
+  const year = list.filter(([d]) => d > from).map((x) => x[1]);
+  return { months, year: Math.round((year.reduce((a, b) => a + b, 0) / year.length) * 1000) / 1000, last: { date, price: Math.round(price * 1000) / 1000 } };
 };
 export const buildPrices = (bySource) => Object.fromEntries(Object.entries(SERIES)
   .map(([id, s]) => [id, buildSerie(s, bySource[s.source] || [])]).filter(([, s]) => s));

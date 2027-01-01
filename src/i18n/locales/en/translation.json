@@ -258,7 +258,11 @@
         "Claude Code (AI)",
         "Three.js (WebGL, 3D in the browser)",
         "Blender (Python scripting with bpy) and glTF 3D models compressed with meshopt",
-        "Open-Meteo (open weather forecast API)"
+        "Open-Meteo (weather forecast and climate history, open API)",
+        "European Commission agri-food API (prices)",
+        "AEMET CAP warnings (XML alert protocol)",
+        "SIGPAC (OGC API, farm plots as GeoJSON)",
+        "Browser Geolocation API"
       ]
     },
     "export": {
@@ -628,7 +632,9 @@
       "yield": "Expected yield",
       "wage": "Labour cost per hour",
       "waterPrice": "Water price",
-      "rent": "Land rent per year"
+      "rent": "Land rent per year",
+      "zoneLocal": "Sowing dates follow the most similar area: {{zone}}.",
+      "priceMarket": "Actual Spanish market price. Enter your own if you know it."
     },
     "fit": {
       "good": "Good fit",
@@ -857,13 +863,9 @@
     },
     "forecast": {
       "title": "16-day forecast for your crop",
-      "text": "Search for your town and we'll tell you if a frost or heatwave that affects your crop is coming, and how much to water this week.",
-      "place": "Town or city",
-      "placeholder": "For example, Lorca",
-      "search": "Search",
-      "loading": "Searching…",
+      "text": "Choose your town above and we will tell you whether a frost or heatwave is coming that affects your crop, and how much to water this week.",
+      "loading": "Loading the forecast…",
       "error": "We couldn't load the forecast. Try again in a moment.",
-      "none": "We couldn't find that place. Try the nearest town.",
       "frostHigh": "Damaging frost from {{date}}: low of {{temp}}, and your crop is now harmed from {{limit}}. Protect it before that night.",
       "frostWatch": "Close to the limit on {{date}}: low of {{temp}}, with damage from {{limit}}. Hollows can be 2 °C colder.",
       "wave": "Heatwave from {{from}} to {{to}}: {{days}} days in a row above {{limit}}. Water before it starts.",
@@ -882,9 +884,21 @@
       "tagWatch": "Close",
       "tagHeat": "Heat",
       "credit": "Forecast by",
-      "privacy": "Only the place you search for is sent to it, and nothing is saved here.",
       "groundReady": "Soil will be about {{temp}} at 6 cm deep this week: you can sow or plant now (minimum {{limit}}).",
-      "groundCold": "Soil will be about {{temp}} at 6 cm deep this week: wait until it is above {{limit}} to sow or plant."
+      "groundCold": "Soil will be about {{temp}} at 6 cm deep this week: wait until it is above {{limit}} to sow or plant.",
+      "choose": "Choose a place",
+      "official": "Official AEMET warnings for {{place}}",
+      "officialNone": "There are no official warnings for the next few days.",
+      "officialFailed": "Our copy of the warnings is not up to date. Check the AEMET website.",
+      "officialWhen": "From {{from}} to {{to}} in {{area}}.",
+      "officialAt": "Copy from {{date}}. It is renewed every hour.",
+      "officialStale": "This copy is from {{date}} and may be out of date. Check with AEMET.",
+      "officialLink": "See the warnings at AEMET",
+      "level": {
+        "1": "Yellow warning",
+        "2": "Orange warning",
+        "3": "Red warning"
+      }
     },
     "compare": {
       "title": "What pays best on your plot",
@@ -906,9 +920,13 @@
       "esyrce": "Spanish Ministry of Agriculture (ESYRCE): average yields in Spain",
       "imida": "IMIDA, Murcia: orchard investment and spacing",
       "aemo": "AEMO 2026: olive growing costs",
-      "estimates": "Prices, hours, expenses and heat limits are rough estimates. The climate data is from past years and summers are already hotter, so the real heat risk may be higher. Before deciding, check with a local adviser or co-op. Nursery days, seed quantities, curing, rotation and processing yields are estimates too.",
+      "estimates": "Except for prices we mark as market prices, prices, hours, expenses and heat limits are rough estimates. The climate data is from past years and summers are already hotter, so the real heat risk may be higher. Before deciding, check with a local adviser or co-op. Nursery days, seed quantities, curing, rotation and processing yields are estimates too. Your town's climate comes from a model, not a thermometer: hollows can get more frost.",
       "germination": "University of California: soil temperature for seed germination",
-      "oilYield": "Junta de Andalucía: oil yield of olives, 2025/26 season"
+      "oilYield": "Junta de Andalucía: oil yield of olives, 2025/26 season",
+      "openMeteo": "Open-Meteo: forecast and ten years of climate for your town (CC BY 4.0)",
+      "euPrices": "European Commission: Spanish farm prices, refreshed daily",
+      "aemetWarnings": "AEMET: official warnings, refreshed hourly",
+      "sigpac": "SIGPAC, FEGA: farm plots (CC BY 4.0)"
     },
     "crops": {
       "tomato": {
@@ -1243,6 +1261,43 @@
       "pestsNote": "Use only products authorised for your crop and respect the waiting period before harvest.",
       "register": "Spain's official register",
       "note": "The profit on this page is for selling the harvest unprocessed. Making oil, wine or flour has its own costs, permits and prices."
+    },
+    "place": {
+      "town": "Your town or city",
+      "placeholder": "For example, Lorca",
+      "search": "Search",
+      "searching": "Searching…",
+      "error": "We could not search. Try again in a moment.",
+      "none": "We could not find that place. Try the nearest town.",
+      "loading": "Loading climate and forecast for {{place}}…",
+      "climateReady": "We are using the climate of {{place}} over the last ten years: average lows of {{min}} in winter, highs of {{max}} in summer, {{rain}} mm of rain and {{frost}} frost days a year.",
+      "climateOff": "Forecast for {{place}} loaded. The figures use the area you chose below.",
+      "climateFailed": "We could not use that place's climate. The figures still use the area chosen below.",
+      "far": "This climate is very different from the ones on this page, so dates are approximate.",
+      "parcel": "Find my plot in SIGPAC (Spain)",
+      "parcelText": "Enter the reference (province:municipality:aggregate:zone:polygon:plot:enclosure) or the coordinates, such as 39.1234, -1.2345.",
+      "parcelField": "Reference or coordinates",
+      "locate": "I am on the plot: use my location",
+      "parcel_format": "That does not look like a reference or coordinates. Check the format.",
+      "parcel_none": "There is no SIGPAC plot at that point or with that reference.",
+      "parcel_denied": "We could not read your location. Allow it in the browser or type the coordinates.",
+      "parcel_error": "SIGPAC is not responding right now.",
+      "viewer": "Open the official viewer",
+      "outline": "Plot outline, north at the top",
+      "parcelFound": "Enclosure {{ref}}",
+      "parcelArea": "{{m2}} m² ({{ha}} ha), measured from the official outline.",
+      "parcelAltitude": "Altitude: {{m}} m.",
+      "useParcel": "Use its size and climate",
+      "parcelName": "your plot",
+      "privacy": "The place is sent to Open-Meteo and, if you look up a plot, its position or reference to SIGPAC. If you accepted preference cookies, the climate of your last places is kept in this browser."
+    },
+    "market": {
+      "used": "The price is what farmers are paid in Spain in your harvest months, averaged over the last three years: {{price}}/kg.",
+      "usedYear": "The price comes from the Spanish market average over the last twelve months: {{price}}/kg.",
+      "known": "For reference, the Spanish market.",
+      "packed": "The farmer's price is an estimate: only the packed price leaving the warehouse is published, which is usually higher.",
+      "last": "Latest figure: {{price}}/kg (week of {{date}}). Source: European Commission.",
+      "lastOil": "It is worked out from virgin olive oil: 19 % yield and 5 cents per kilo for milling. Latest oil price: {{price}}/kg (week of {{date}}). Source: European Commission."
     }
   },
   "contact": {
@@ -7086,7 +7141,7 @@
       {
         "title": "Services we use",
         "paragraphs": [
-          "Supabase stores the contact messages, accounts and scores, and handles sign-in. The site is hosted on GitHub Pages, whose servers see your IP address when they deliver the pages. If you choose a sign-in service, its own privacy policy applies to that step. The Crypto page loads prices and news directly from CoinGecko and cryptocurrency.cv, which also see your IP address. The Genealogy page sends what you search for (first name, last name and place) to our search service, hosted on Render, which passes it to WikiTree; neither stores it on our behalf and both see the IP address of whoever makes the request. The Farming page only asks for a weather forecast if you search for a place: the place you typed and its approximate coordinates go to Open-Meteo, which sees your IP address. Your plot details stay in the page address and are not saved."
+          "Supabase stores the contact messages, accounts and scores, and handles sign-in. The site is hosted on GitHub Pages, whose servers see your IP address when they deliver the pages. If you choose a sign-in service, its own privacy policy applies to that step. The Crypto page loads prices and news directly from CoinGecko and cryptocurrency.cv, which also see your IP address. The Genealogy page sends what you search for (first name, last name and place) to our search service, hosted on Render, which passes it to WikiTree; neither stores it on our behalf and both see the IP address of whoever makes the request. The Farming page only looks up a place if you ask: the place you typed and its approximate coordinates go to Open-Meteo and, if you look up a plot or use your location, that exact position or the reference goes to SIGPAC (FEGA). Those services see your IP address. Prices and official warnings load from GitHub, which sees it too. If you accept preference cookies or are signed in, the climate of your last places is kept in your browser. Plot details stay in the page address and are not saved."
         ]
       },
       {

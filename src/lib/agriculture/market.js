@@ -36,7 +36,8 @@ export const seriesOf = (cropId, typeId) => { const s = BY_CROP[cropId]; return 
 const toCropPrice = (cropId, price) => (cropId === 'olive' ? Math.max(0, price * 0.19 - 0.05) : price);
 
 /**
- * Precio de mercado del cultivo: media de los meses en que se cosecha (€/kg), y el último dato.
+ * Precio de mercado del cultivo (€/kg) y el último dato. Fruta y hortaliza: media de los meses en que se
+ * cosecha, de los últimos tres años. Lo que se almacena (grano, aceite): media de los últimos doce meses.
  * `usable` si puede sustituir a `estimate`; un valor muy lejos de ella se toma por error de la fuente.
  */
 export const marketFor = (data, crop, harvest, estimate) => {
@@ -47,9 +48,11 @@ export const marketFor = (data, crop, harvest, estimate) => {
   for (let d = harvest[0]; d <= harvest[1]; d += 5) months.add(monthOf(d));
   months.add(monthOf(harvest[1]));
   const list = [...months].map((m) => s.months[m]).filter((v) => v > 0);
-  const price = list.length ? toCropPrice(crop.id, list.reduce((a, b) => a + b, 0) / list.length) : null;
+  const stored = SERIES[id].source !== 'fruit';
+  const raw = stored ? s.year : list.length ? list.reduce((a, b) => a + b, 0) / list.length : null;
+  const price = raw > 0 ? toCropPrice(crop.id, raw) : null;
   const sane = price !== null && price > estimate * 0.3 && price < estimate * 3.5;
-  return { id, price, last: s.last, usable: SERIES[id].price && sane };
+  return { id, price, stored, last: s.last, usable: SERIES[id].price && sane };
 };
 
 let pending = null;

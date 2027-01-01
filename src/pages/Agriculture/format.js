@@ -10,6 +10,7 @@ export const makeFormat = (lang) => {
   const monthLong = new Intl.DateTimeFormat(lang, { month: 'long', timeZone: 'UTC' });
   const dayMonth = new Intl.DateTimeFormat(lang, { day: 'numeric', month: 'short', timeZone: 'UTC' });
   const weekday = new Intl.DateTimeFormat(lang, { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' });
+  const moment = new Intl.DateTimeFormat(lang, { weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
   const ofDay = (d) => new Date(Date.UTC(2001, 0, Math.round(d)));
   return {
     num: (v) => (Math.abs(v) < 10 ? two : Math.abs(v) < 100 ? one : int).format(v),
@@ -22,6 +23,7 @@ export const makeFormat = (lang) => {
     monthLong: (m) => monthLong.format(new Date(Date.UTC(2001, m, 15))),
     day: (d) => dayMonth.format(ofDay(d)),
     date: (iso) => weekday.format(new Date(`${iso}T12:00:00Z`)),
+    moment: (iso) => moment.format(new Date(iso)),
     kg: (t) => (t >= 1 ? `${(t < 10 ? two : one).format(t)} t` : `${(t * 1000 < 10 ? one : int).format(t * 1000)} kg`),
   };
 };

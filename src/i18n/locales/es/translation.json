@@ -258,7 +258,11 @@
         "Claude Code (asistente de IA)",
         "Three.js (WebGL, 3D en el navegador)",
         "Blender (scripts de Python con bpy) y modelos 3D glTF comprimidos con meshopt",
-        "Open-Meteo (previsión del tiempo, API abierta)"
+        "Open-Meteo (previsión e histórico del clima, API abierta)",
+        "API agroalimentaria de la Comisión Europea (precios)",
+        "Avisos CAP de AEMET (protocolo de alertas en XML)",
+        "SIGPAC (OGC API, parcelas agrícolas en GeoJSON)",
+        "API de geolocalización del navegador"
       ]
     },
     "export": {
@@ -628,7 +632,9 @@
       "yield": "Cosecha esperada",
       "wage": "Coste de la hora de trabajo",
       "waterPrice": "Precio del agua",
-      "rent": "Alquiler de la tierra al año"
+      "rent": "Alquiler de la tierra al año",
+      "zoneLocal": "Fechas de siembra según la zona más parecida: {{zone}}.",
+      "priceMarket": "Precio real del mercado español. Escribe el tuyo si lo sabes."
     },
     "fit": {
       "good": "Va bien",
@@ -857,13 +863,9 @@
     },
     "forecast": {
       "title": "Previsión de 16 días para tu cultivo",
-      "text": "Busca tu pueblo y te diremos si viene una helada o una ola de calor que afecte a lo que has elegido, y cuánto regar esta semana.",
-      "place": "Pueblo o ciudad",
-      "placeholder": "Por ejemplo, Lorca",
-      "search": "Buscar",
-      "loading": "Buscando…",
+      "text": "Elige tu pueblo arriba y te diremos si viene una helada o una ola de calor que afecte a tu cultivo, y cuánto regar esta semana.",
+      "loading": "Cargando la previsión…",
       "error": "No hemos podido cargar la previsión. Inténtalo de nuevo en un momento.",
-      "none": "No encontramos ese lugar. Prueba con el municipio más cercano.",
       "frostHigh": "Helada que hace daño desde el {{date}}: mínima de {{temp}}, y tu cultivo ahora sufre a partir de {{limit}}. Protégelo antes de esa noche.",
       "frostWatch": "Cerca del límite el {{date}}: mínima de {{temp}} y daño desde {{limit}}. En hondonadas puede bajar 2 °C más.",
       "wave": "Ola de calor del {{from}} al {{to}}: {{days}} días seguidos por encima de {{limit}}. Riega antes de que empiece.",
@@ -882,9 +884,21 @@
       "tagWatch": "Cerca",
       "tagHeat": "Calor",
       "credit": "Previsión de",
-      "privacy": "Solo se le envía el lugar que buscas, y aquí no se guarda.",
       "groundReady": "La tierra estará a unos {{temp}} a 6 cm de hondo esta semana: ya puedes sembrar o plantar (mínimo, {{limit}}).",
-      "groundCold": "La tierra estará a unos {{temp}} a 6 cm de hondo esta semana: espera a que pase de {{limit}} para sembrar o plantar."
+      "groundCold": "La tierra estará a unos {{temp}} a 6 cm de hondo esta semana: espera a que pase de {{limit}} para sembrar o plantar.",
+      "choose": "Elegir lugar",
+      "official": "Avisos oficiales de AEMET en {{place}}",
+      "officialNone": "No hay avisos oficiales para los próximos días.",
+      "officialFailed": "No tenemos los avisos al día. Consúltalos en la web de AEMET.",
+      "officialWhen": "Del {{from}} al {{to}} en {{area}}.",
+      "officialAt": "Copia del {{date}}. Se renueva cada hora.",
+      "officialStale": "Esta copia es del {{date}} y puede estar anticuada. Confírmalo en AEMET.",
+      "officialLink": "Ver los avisos en AEMET",
+      "level": {
+        "1": "Aviso amarillo",
+        "2": "Aviso naranja",
+        "3": "Aviso rojo"
+      }
     },
     "compare": {
       "title": "Qué rinde más en tu parcela",
@@ -906,9 +920,13 @@
       "esyrce": "Ministerio de Agricultura (ESYRCE): cosechas medias en España",
       "imida": "IMIDA, Murcia: inversión y marcos de frutales",
       "aemo": "AEMO 2026: costes del olivar",
-      "estimates": "Los precios, las horas, los gastos y los umbrales de calor son estimaciones orientativas. El clima es el de años pasados y los veranos ya son más calurosos, así que el riesgo de calor real puede ser mayor. Para decidir, contrasta con un técnico o cooperativa de tu zona. También son estimaciones los días de semillero, la cantidad de semilla, el curado, la rotación y lo que sale al transformar la cosecha.",
+      "estimates": "Salvo los precios que indicamos como de mercado, los precios, las horas, los gastos y los umbrales de calor son estimaciones orientativas. El clima es el de años pasados y los veranos ya son más calurosos, así que el riesgo de calor real puede ser mayor. Para decidir, contrasta con un técnico o cooperativa de tu zona. También son estimaciones los días de semillero, la cantidad de semilla, el curado, la rotación y lo que sale al transformar la cosecha. El clima de tu pueblo sale de un modelo, no de un termómetro: en las hondonadas puede helar más.",
       "germination": "Universidad de California: temperatura del suelo para que nazca la semilla",
-      "oilYield": "Junta de Andalucía: aceite que da la aceituna, campaña 2025/26"
+      "oilYield": "Junta de Andalucía: aceite que da la aceituna, campaña 2025/26",
+      "openMeteo": "Open-Meteo: previsión y clima de tu pueblo, diez años (CC BY 4.0)",
+      "euPrices": "Comisión Europea: precios agrícolas de España, renovados cada día",
+      "aemetWarnings": "AEMET: avisos oficiales, renovados cada hora",
+      "sigpac": "SIGPAC, FEGA: parcelas agrícolas (CC BY 4.0)"
     },
     "crops": {
       "tomato": {
@@ -1243,6 +1261,43 @@
       "pestsNote": "Usa solo productos autorizados para tu cultivo y respeta el plazo de seguridad antes de cosechar.",
       "register": "Registro oficial de España",
       "note": "La rentabilidad de esta página es la de vender la cosecha sin transformar. Hacer aceite, vino o harina tiene otros costes, permisos y precios."
+    },
+    "place": {
+      "town": "Tu pueblo o ciudad",
+      "placeholder": "Por ejemplo, Lorca",
+      "search": "Buscar",
+      "searching": "Buscando…",
+      "error": "No hemos podido buscar. Inténtalo de nuevo en un momento.",
+      "none": "No encontramos ese lugar. Prueba con el municipio más cercano.",
+      "loading": "Cargando el clima y la previsión de {{place}}…",
+      "climateReady": "Usamos el clima de {{place}} de los últimos diez años: mínimas medias de {{min}} en invierno, máximas de {{max}} en verano, {{rain}} mm de lluvia y {{frost}} días de helada al año.",
+      "climateOff": "Previsión de {{place}} cargada. Los cálculos usan la zona que has elegido abajo.",
+      "climateFailed": "No hemos podido usar el clima de ese lugar. Los cálculos siguen con la zona elegida abajo.",
+      "far": "Es un clima muy distinto de los de esta página, así que las fechas son aproximadas.",
+      "parcel": "Buscar mi parcela en el SIGPAC (España)",
+      "parcelText": "Escribe la referencia (provincia:municipio:agregado:zona:polígono:parcela:recinto) o las coordenadas, como 39.1234, -1.2345.",
+      "parcelField": "Referencia o coordenadas",
+      "locate": "Estoy en la parcela: usar mi ubicación",
+      "parcel_format": "No parece una referencia ni unas coordenadas. Revisa el formato.",
+      "parcel_none": "No hay ninguna parcela del SIGPAC en ese punto o con esa referencia.",
+      "parcel_denied": "No hemos podido leer tu ubicación. Dale permiso al navegador o escribe las coordenadas.",
+      "parcel_error": "El SIGPAC no responde ahora.",
+      "viewer": "Abrir el visor oficial",
+      "outline": "Contorno de la parcela, con el norte arriba",
+      "parcelFound": "Recinto {{ref}}",
+      "parcelArea": "{{m2}} m² ({{ha}} ha), medidos sobre el contorno oficial.",
+      "parcelAltitude": "Altitud: {{m}} m.",
+      "useParcel": "Usar su tamaño y su clima",
+      "parcelName": "tu parcela",
+      "privacy": "El lugar se envía a Open-Meteo y, si buscas una parcela, su posición o referencia al SIGPAC. Si aceptaste las cookies de preferencias, el clima de tus últimos lugares se guarda en este navegador."
+    },
+    "market": {
+      "used": "El precio es el que se paga al agricultor en España en los meses de tu cosecha, media de los últimos tres años: {{price}}/kg.",
+      "usedYear": "El precio sale de la media del mercado español en los últimos doce meses: {{price}}/kg.",
+      "known": "Como referencia, el mercado español.",
+      "packed": "El precio del agricultor es una estimación: aquí solo se publica el de salida del almacén, ya envasado, que suele ser mayor.",
+      "last": "Último dato: {{price}}/kg (semana del {{date}}). Fuente: Comisión Europea.",
+      "lastOil": "Se calcula a partir del aceite de oliva virgen: 19 % de rendimiento y 5 céntimos por kilo de molturación. Último dato del aceite: {{price}}/kg (semana del {{date}}). Fuente: Comisión Europea."
     }
   },
   "contact": {
@@ -7107,7 +7162,7 @@
       {
         "title": "Servicios que usamos",
         "paragraphs": [
-          "Supabase guarda los mensajes de contacto, las cuentas y las puntuaciones, y gestiona el inicio de sesión. La web está alojada en GitHub Pages, cuyos servidores ven tu dirección IP al entregar las páginas. Si eliges un servicio para iniciar sesión, en ese paso se aplica su propia política de privacidad. La página Crypto carga precios y noticias directamente de CoinGecko y cryptocurrency.cv, que también ven tu dirección IP. La página Genealogía envía lo que buscas (nombre, apellido y lugar) a nuestro servicio de búsqueda, alojado en Render, y este a WikiTree; ninguno de los dos lo guarda en nuestro nombre y ambos ven la dirección IP de quien hace la petición. La página Agricultura solo pide la previsión del tiempo si buscas un lugar: se envían a Open-Meteo el lugar escrito y sus coordenadas aproximadas, y ese servicio ve tu dirección IP. Los datos de la parcela van en la dirección de la página, no se guardan."
+          "Supabase guarda los mensajes de contacto, las cuentas y las puntuaciones, y gestiona el inicio de sesión. La web está alojada en GitHub Pages, cuyos servidores ven tu dirección IP al entregar las páginas. Si eliges un servicio para iniciar sesión, en ese paso se aplica su propia política de privacidad. La página Crypto carga precios y noticias directamente de CoinGecko y cryptocurrency.cv, que también ven tu dirección IP. La página Genealogía envía lo que buscas (nombre, apellido y lugar) a nuestro servicio de búsqueda, alojado en Render, y este a WikiTree; ninguno de los dos lo guarda en nuestro nombre y ambos ven la dirección IP de quien hace la petición. La página Agricultura solo busca un lugar si tú lo pides: se envían a Open-Meteo el lugar escrito y sus coordenadas aproximadas y, si buscas una parcela o usas tu ubicación, esa posición exacta o la referencia al SIGPAC (FEGA). Esos servicios ven tu dirección IP. Los precios y avisos oficiales se cargan de GitHub, que también la ve. Si aceptas las cookies de preferencias o tienes la sesión iniciada, el clima de tus últimos lugares se guarda en tu navegador. Los datos de la parcela van en la dirección de la página, no se guardan."
         ]
       },
       {

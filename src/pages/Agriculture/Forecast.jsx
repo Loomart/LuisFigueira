@@ -1,55 +1,40 @@
-import { useMemo, useState } from 'react';
+import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
-import { fetchForecast, readForecast, searchPlaces } from '../../lib/agriculture/weather';
+import { readForecast } from '../../lib/agriculture/weather';
 
-/** Previsión real de un lugar, leída para el cultivo elegido: avisos de helada, ola de calor y riego. */
-const Forecast = ({ result, f }) => {
-  const { t, i18n } = useTranslation();
+const ICONS = { AT: '☀️', BT: '❄️', NE: '🌨️', VI: '💨', TO: '⛈️', PR: '🌧️' };
+
+/** Avisos oficiales de AEMET y previsión del lugar elegido, leída para el cultivo: helada, ola de calor y riego. */
+const Forecast = ({ result, site, f }) => {
+  const { t } = useTranslation();
   const a = (key, o) => t(`agriculture.forecast.${key}`, o);
-  const [query, setQuery] = useState('');
-  const [places, setPlaces] = useState(null);
-  const [place, setPlace] = useState(null);
-  const [days, setDays] = useState(null);
-  const [status, setStatus] = useState('idle');
-
-  const run = async (job) => {
-    setStatus('loading');
-    try { await job(); setStatus('idle'); } catch { setStatus('error'); }
-  };
-  const open = async (p) => {
-    const list = await fetchForecast(p);
-    setDays(list); setPlace(p); setPlaces(null);
-  };
-  const search = (e) => {
-    e.preventDefault();
-    if (query.trim().length < 2) return;
-    run(async () => {
-      setPlaces(null);
-      const list = await searchPlaces(query, i18n.language.slice(0, 2));
-      if (list.length === 1) await open(list[0]); else setPlaces(list);
-    });
-  };
-
+  const { place, days, warnings, failed, loading } = site;
   const read = useMemo(() => (days ? readForecast(result, days) : null), [days, result]);
 
   return (
     <div className="ag-forecast">
       <h3>{a('title')}</h3>
-      <p>{a('text')}</p>
-      <form onSubmit={search}>
-        <label htmlFor="ag-place">{a('place')}</label>
-        <div>
-          <input id="ag-place" type="search" value={query} maxLength={80} onChange={(e) => setQuery(e.target.value)} placeholder={a('placeholder')} />
-          <button type="submit" disabled={status === 'loading'}>{status === 'loading' ? a('loading') : a('search')}</button>
+      {!place && <p>{a('text')} <a href="#ag-site">{a('choose')}</a></p>}
+      {loading && <p role="status">{a('loading')}</p>}
+      {!loading && place?.spain && (
+        <div className="ag-official">
+          <h4>{a('official', { place: place.name })}</h4>
+          {(!warnings || warnings.old) && <p>{a('officialFailed')}</p>}
+          {warnings && !warnings.old && warnings.list.length === 0 && <p>{a('officialNone')}</p>}
+          {warnings?.list.length > 0 && (
+            <ul className="ag-alerts">
+              {warnings.list.map((w) => (
+                <li key={`${w.code}${w.level}${w.from}${w.zone}`} className={`ag-alert ${w.rank > 1 ? 'ag-alert-bad' : 'ag-alert-warn'}`}>
+                  {ICONS[w.code] || '⚠️'} <strong>{a(`level.${w.rank}`)}</strong> <span lang="es">{w.name}{w.value && ` (${w.value})`}</span>. {a('officialWhen', { from: f.moment(w.from), to: f.moment(w.to), area: w.area })}
+                </li>
+              ))}
+            </ul>
+          )}
+          {warnings && !warnings.old && <p className="ag-note">{a(warnings.stale ? 'officialStale' : 'officialAt', { date: f.moment(warnings.updated) })}</p>}
+          <p className="ag-note"><a href="https://www.aemet.es/es/eltiempo/prediccion/avisos" target="_blank" rel="noopener noreferrer">{a('officialLink')}</a> © AEMET</p>
         </div>
-      </form>
-      {status === 'error' && <p className="ag-alert ag-alert-warn" role="alert">{a('error')}</p>}
-      {places && places.length === 0 && <p role="status">{a('none')}</p>}
-      {places && places.length > 0 && (
-        <ul className="ag-places">
-          {places.map((p) => <li key={p.id}><button type="button" onClick={() => run(() => open(p))}>{p.name}<small>{p.region}</small></button></li>)}
-        </ul>
       )}
+      {failed.includes('days') && <p className="ag-alert ag-alert-warn" role="alert">{a('error')}</p>}
       {read && (
         <div aria-live="polite">
           <h4>{place.name}<small>{place.region}</small></h4>
@@ -80,7 +65,7 @@ const Forecast = ({ result, f }) => {
           </div>
         </div>
       )}
-      <p className="ag-note">{a('credit')} <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a> (CC BY 4.0). {a('privacy')}</p>
+      <p className="ag-note">{a('credit')} <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a> (CC BY 4.0).</p>
     </div>
   );
 };
