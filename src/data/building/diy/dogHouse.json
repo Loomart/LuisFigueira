@@ -1,0 +1,178 @@
+{
+ "es": {
+  "tools": [
+   "Sierra circular y sierra de calar",
+   "Taladro atornillador",
+   "Lijadora",
+   "Cúter y martillo",
+   "Brocha",
+   "Metro y escuadra"
+  ],
+  "safety": [
+   "Mide a tu perro antes de empezar: tiene que poder entrar sin agacharse mucho, darse la vuelta y tumbarse estirado. Si duda entre dos tallas, elige por su tamaño de adulto.",
+   "Usa gafas y mascarilla al cortar tablero.",
+   "Lija todos los cantos de la puerta y no dejes puntas de tornillo por dentro."
+  ],
+  "steps": [
+   {
+    "title": "Corta el tablero y los listones",
+    "text": "Usa tablero contrachapado de exterior. Dibuja las piezas como en el plano y corta con la cara buena hacia abajo si usas sierra circular. La puerta se abre al final con la sierra de calar.",
+    "tip": "La puerta va a un lado, no en el centro: así queda un rincón resguardado del viento."
+   },
+   {
+    "title": "Monta la base",
+    "text": "Une los listones en forma de marco con travesaños. La base separa el suelo de la tierra mojada, y ese aire de debajo es lo que más alarga la vida de la caseta."
+   },
+   {
+    "title": "Atornilla el suelo",
+    "text": "Pon el suelo sobre el marco, comprueba la escuadra y atornilla cada 15 cm."
+   },
+   {
+    "title": "Levanta las paredes",
+    "text": "Atornilla un listón pequeño de pie en cada esquina interior y fija a él los costados, la trasera y el frente. Los costados bajan hacia atrás: esa es la pendiente del tejado. El borde de abajo de la puerta queda levantado para que no salga la manta ni entre agua."
+   },
+   {
+    "title": "Coloca el tejado",
+    "text": "Apoya el tejado con vuelo por los cuatro lados y únelo por detrás con dos bisagras. Así se abre para limpiar.",
+    "tip": "Pon un gancho por delante para que el viento no lo levante."
+   },
+   {
+    "title": "Impermeabiliza y pinta",
+    "text": "Clava la tela asfáltica sobre el tejado, doblándola por los bordes. Da dos manos de lasur al agua por fuera y deja ventilar varios días antes de que entre el perro. Coloca la caseta a la sombra y de espaldas al viento.",
+    "tip": "Dentro, mejor una colchoneta que se pueda lavar."
+   }
+  ]
+ },
+ "en": {
+  "tools": [
+   "Circular saw and jigsaw",
+   "Cordless drill driver",
+   "Sander",
+   "Utility knife and hammer",
+   "Brush",
+   "Tape measure and square"
+  ],
+  "safety": [
+   "Measure your dog first: it must get in without crouching much, turn round and lie stretched out. If in doubt between two sizes, go by its adult size.",
+   "Wear goggles and a mask when cutting sheet material.",
+   "Sand every edge of the doorway and leave no screw tips showing inside."
+  ],
+  "steps": [
+   {
+    "title": "Cut the sheet and battens",
+    "text": "Use exterior plywood. Draw the pieces as in the plan and cut with the good side down if you use a circular saw. Cut out the doorway last, with the jigsaw.",
+    "tip": "The door sits to one side, not in the centre, which leaves a corner sheltered from the wind."
+   },
+   {
+    "title": "Build the base",
+    "text": "Join the battens into a frame with crosspieces. The base keeps the floor off wet ground, and that air gap is what most extends the life of the kennel."
+   },
+   {
+    "title": "Screw down the floor",
+    "text": "Set the floor on the frame, check it is square and screw it every 15 cm."
+   },
+   {
+    "title": "Put up the walls",
+    "text": "Screw a small batten upright in each inside corner and fix the sides, back and front to it. The sides slope down to the back: that is the pitch of the roof. The bottom edge of the doorway is raised so the blanket stays in and water stays out."
+   },
+   {
+    "title": "Fit the roof",
+    "text": "Lay the roof with an overhang on all four sides and join it at the back with two hinges, so it opens for cleaning.",
+    "tip": "Add a hook at the front so the wind cannot lift it."
+   },
+   {
+    "title": "Waterproof and paint",
+    "text": "Nail the roofing felt over the roof, folding it at the edges. Give the outside two coats of water-based stain and let it air for several days before the dog goes in. Place the kennel in the shade with its back to the wind.",
+    "tip": "Inside, a washable mat works best."
+   }
+  ]
+ },
+ "pt": {
+  "tools": [
+   "Serra circular e serra tico-tico",
+   "Aparafusadora",
+   "Lixadora",
+   "X-ato e martelo",
+   "Pincel",
+   "Fita métrica e esquadro"
+  ],
+  "safety": [
+   "Mede o teu cão antes de começar: tem de conseguir entrar sem se baixar muito, dar a volta e deitar-se esticado. Em caso de dúvida entre dois tamanhos, escolhe pelo tamanho em adulto.",
+   "Usa óculos e máscara ao cortar as placas.",
+   "Lixa todas as arestas da porta e não deixes pontas de parafuso por dentro."
+  ],
+  "steps": [
+   {
+    "title": "Corta a placa e os barrotes",
+    "text": "Usa contraplacado de exterior. Desenha as peças como no plano e corta com a face boa para baixo se usares serra circular. A porta abre-se no fim, com a serra tico-tico.",
+    "tip": "A porta fica a um lado, não ao centro: assim sobra um canto abrigado do vento."
+   },
+   {
+    "title": "Monta a base",
+    "text": "Une os barrotes em forma de caixilho com travessas. A base afasta o chão da terra molhada, e esse ar por baixo é o que mais prolonga a vida da casota."
+   },
+   {
+    "title": "Aparafusa o chão",
+    "text": "Põe o chão sobre o caixilho, confirma a esquadria e aparafusa a cada 15 cm."
+   },
+   {
+    "title": "Levanta as paredes",
+    "text": "Aparafusa uma ripa pequena ao alto em cada canto interior e fixa nela os lados, as costas e a frente. Os lados descem para trás: é essa a inclinação do telhado. A borda de baixo da porta fica levantada para a manta não sair e a água não entrar."
+   },
+   {
+    "title": "Coloca o telhado",
+    "text": "Apoia o telhado com aba nos quatro lados e une-o atrás com duas dobradiças. Assim abre-se para limpar.",
+    "tip": "Põe um gancho à frente para o vento não o levantar."
+   },
+   {
+    "title": "Impermeabiliza e pinta",
+    "text": "Prega a tela asfáltica sobre o telhado, dobrando-a nas bordas. Dá duas demãos de velatura à base de água por fora e deixa arejar vários dias antes de o cão entrar. Coloca a casota à sombra e de costas para o vento.",
+    "tip": "Lá dentro, é melhor um colchão que se possa lavar."
+   }
+  ]
+ },
+ "fr": {
+  "tools": [
+   "Scie circulaire et scie sauteuse",
+   "Visseuse",
+   "Ponceuse",
+   "Cutter et marteau",
+   "Pinceau",
+   "Mètre et équerre"
+  ],
+  "safety": [
+   "Mesure ton chien avant de commencer : il doit entrer sans trop se baisser, se retourner et s’allonger de tout son long. En cas de doute entre deux tailles, choisis selon sa taille adulte.",
+   "Porte des lunettes et un masque pour couper les panneaux.",
+   "Ponce tous les bords de la porte et ne laisse aucune pointe de vis à l’intérieur."
+  ],
+  "steps": [
+   {
+    "title": "Coupe le panneau et les tasseaux",
+    "text": "Utilise du contreplaqué d’extérieur. Trace les pièces comme sur le plan et coupe avec la belle face en dessous si tu utilises une scie circulaire. Découpe la porte à la fin, à la scie sauteuse.",
+    "tip": "La porte est sur un côté, pas au centre : il reste un coin à l’abri du vent."
+   },
+   {
+    "title": "Monte la base",
+    "text": "Assemble les tasseaux en cadre avec des traverses. La base éloigne le plancher de la terre mouillée, et cet espace d’air est ce qui prolonge le plus la vie de la niche."
+   },
+   {
+    "title": "Visse le plancher",
+    "text": "Pose le plancher sur le cadre, vérifie l’équerre et visse tous les 15 cm."
+   },
+   {
+    "title": "Monte les murs",
+    "text": "Visse un petit tasseau debout dans chaque angle intérieur et fixes-y les côtés, le dos et la façade. Les côtés descendent vers l’arrière : c’est la pente du toit. Le bas de la porte est surélevé pour garder la couverture dedans et l’eau dehors."
+   },
+   {
+    "title": "Pose le toit",
+    "text": "Pose le toit avec un débord sur les quatre côtés et relie-le à l’arrière avec deux charnières. Il s’ouvre ainsi pour le nettoyage.",
+    "tip": "Ajoute un crochet devant pour que le vent ne le soulève pas."
+   },
+   {
+    "title": "Étanchéité et peinture",
+    "text": "Cloue le feutre bitumé sur le toit en le repliant sur les bords. Passe deux couches de lasure à l’eau à l’extérieur et laisse aérer plusieurs jours avant que le chien entre. Place la niche à l’ombre, dos au vent.",
+    "tip": "À l’intérieur, préfère un matelas lavable."
+   }
+  ]
+ }
+}

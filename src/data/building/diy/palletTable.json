@@ -1,0 +1,178 @@
+{
+ "es": {
+  "tools": [
+   "Lijadora eléctrica (o taco de lija)",
+   "Taladro atornillador",
+   "Martillo y alicates",
+   "Brocha",
+   "Metro"
+  ],
+  "safety": [
+   "Usa solo palets con la marca HT (tratamiento térmico). Descarta los que lleven MB (bromuro de metilo), los que no tengan marca y los manchados o con olor.",
+   "Lija con mascarilla y gafas: el polvo de palet arrastra suciedad y restos de clavos.",
+   "El cristal tiene que ser templado y con los cantos pulidos."
+  ],
+  "steps": [
+   {
+    "title": "Elige los palets",
+    "text": "Busca europalets de 120 × 80 cm en buen estado, con las tablas enteras y los tacos firmes. Mira la marca quemada en un taco: debe llevar el símbolo de la espiga y las letras HT.",
+    "tip": "Apílalos en la tienda: si cojean, están torcidos."
+   },
+   {
+    "title": "Limpia y lija",
+    "text": "Saca o remacha los clavos que asomen. Cepilla en seco, pasa un trapo húmedo y deja secar un día. Lija con grano 80 y remata con 120, sobre todo los cantos donde se apoyan manos y piernas.",
+    "tip": "Redondea un poco las esquinas: es lo que más se nota al tacto."
+   },
+   {
+    "title": "Apila y une los palets",
+    "text": "Coloca un palet encima del otro con los cantos a ras. Únelos por dentro con pletinas de acero, tres por cada lado largo, para que no se vean. Con un solo palet, salta este paso."
+   },
+   {
+    "title": "Pon las ruedas",
+    "text": "Da la vuelta a la mesa entre dos. Atornilla las cuatro ruedas a los tacos de las esquinas, nunca a las tablas finas: ahí no agarran.",
+    "tip": "Con dos ruedas con freno basta; ponlas en diagonal."
+   },
+   {
+    "title": "Barniza",
+    "text": "Da la primera mano fina de barniz al agua o lasur, lija suave con grano 180 cuando seque y da la segunda. Si la mesa va a estar fuera, usa un producto de exterior y da tres manos."
+   },
+   {
+    "title": "Coloca el cristal",
+    "text": "Pega ocho topes transparentes de silicona sobre las tablas y apoya el cristal encima entre dos personas. Sin cristal, la mesa ya está lista: usa bandejas para que los vasos no caigan por las ranuras.",
+    "tip": "Pide el cristal cuando tengas la mesa hecha y dale la medida real."
+   }
+  ]
+ },
+ "en": {
+  "tools": [
+   "Electric sander (or a sanding block)",
+   "Cordless drill driver",
+   "Hammer and pliers",
+   "Brush",
+   "Tape measure"
+  ],
+  "safety": [
+   "Only use pallets stamped HT (heat treated). Reject any stamped MB (methyl bromide), unmarked, stained or smelly.",
+   "Sand with a mask and goggles: pallet dust carries dirt and bits of nails.",
+   "The glass must be tempered, with polished edges."
+  ],
+  "steps": [
+   {
+    "title": "Choose the pallets",
+    "text": "Look for 120 × 80 cm Euro pallets in good condition, with whole boards and firm blocks. Check the mark burnt into a block: it should show the wheat-ear symbol and the letters HT.",
+    "tip": "Stack them before you buy: if they rock, they are twisted."
+   },
+   {
+    "title": "Clean and sand",
+    "text": "Pull out or hammer in any nail that sticks out. Brush them dry, wipe with a damp cloth and let them dry for a day. Sand with 80 grit and finish with 120, above all the edges that hands and legs touch.",
+    "tip": "Round the corners slightly: it is what you notice most by touch."
+   },
+   {
+    "title": "Stack and join the pallets",
+    "text": "Place one pallet on top of the other with flush edges. Join them from the inside with steel plates, three per long side, so they stay hidden. With a single pallet, skip this step."
+   },
+   {
+    "title": "Fit the casters",
+    "text": "Turn the table over with a helper. Screw the four casters to the corner blocks, never to the thin boards, which will not hold them.",
+    "tip": "Two casters with brakes are enough; put them on opposite corners."
+   },
+   {
+    "title": "Varnish",
+    "text": "Apply a thin first coat of water-based varnish or stain, sand lightly with 180 grit once dry and apply the second. If the table will live outdoors, use an exterior product and give it three coats."
+   },
+   {
+    "title": "Add the glass",
+    "text": "Stick eight clear silicone pads on the boards and lower the glass onto them with a helper. Without glass the table is ready: use trays so glasses do not tip into the gaps.",
+    "tip": "Order the glass once the table is finished, and give the real measurement."
+   }
+  ]
+ },
+ "pt": {
+  "tools": [
+   "Lixadora elétrica (ou taco de lixa)",
+   "Aparafusadora",
+   "Martelo e alicate",
+   "Pincel",
+   "Fita métrica"
+  ],
+  "safety": [
+   "Usa só paletes com a marca HT (tratamento térmico). Rejeita as que tenham MB (brometo de metilo), as que não tenham marca e as manchadas ou com cheiro.",
+   "Lixa com máscara e óculos: o pó das paletes traz sujidade e restos de pregos.",
+   "O vidro tem de ser temperado e com as arestas polidas."
+  ],
+  "steps": [
+   {
+    "title": "Escolhe as paletes",
+    "text": "Procura europaletes de 120 × 80 cm em bom estado, com as tábuas inteiras e os tacos firmes. Vê a marca gravada a fogo num taco: deve ter o símbolo da espiga e as letras HT.",
+    "tip": "Empilha-as antes de as levar: se abanarem, estão empenadas."
+   },
+   {
+    "title": "Limpa e lixa",
+    "text": "Tira ou bate os pregos que estejam de fora. Escova a seco, passa um pano húmido e deixa secar um dia. Lixa com grão 80 e acaba com 120, sobretudo as arestas onde tocam mãos e pernas.",
+    "tip": "Arredonda um pouco os cantos: é o que mais se nota ao toque."
+   },
+   {
+    "title": "Empilha e une as paletes",
+    "text": "Coloca uma palete em cima da outra com as bordas alinhadas. Une-as por dentro com chapas de aço, três por cada lado comprido, para não se verem. Com uma só palete, salta este passo."
+   },
+   {
+    "title": "Coloca as rodas",
+    "text": "Vira a mesa com a ajuda de alguém. Aparafusa as quatro rodas aos tacos dos cantos, nunca às tábuas finas, que não as seguram.",
+    "tip": "Bastam duas rodas com travão; põe-nas em diagonal."
+   },
+   {
+    "title": "Enverniza",
+    "text": "Dá uma primeira demão fina de verniz à base de água ou velatura, lixa ao de leve com grão 180 quando secar e dá a segunda. Se a mesa ficar na rua, usa um produto de exterior e dá três demãos."
+   },
+   {
+    "title": "Coloca o vidro",
+    "text": "Cola oito batentes transparentes de silicone nas tábuas e pousa o vidro com a ajuda de alguém. Sem vidro, a mesa já está pronta: usa tabuleiros para os copos não caírem nas ranhuras.",
+    "tip": "Encomenda o vidro com a mesa já feita e dá a medida real."
+   }
+  ]
+ },
+ "fr": {
+  "tools": [
+   "Ponceuse électrique (ou cale à poncer)",
+   "Visseuse",
+   "Marteau et pinces",
+   "Pinceau",
+   "Mètre"
+  ],
+  "safety": [
+   "N’utilise que des palettes marquées HT (traitement thermique). Écarte celles marquées MB (bromure de méthyle), sans marque, tachées ou qui sentent.",
+   "Ponce avec un masque et des lunettes : la poussière de palette contient des saletés et des restes de clous.",
+   "Le verre doit être trempé, avec des bords polis."
+  ],
+  "steps": [
+   {
+    "title": "Choisis les palettes",
+    "text": "Cherche des palettes Europe de 120 × 80 cm en bon état, avec des planches entières et des dés solides. Regarde la marque au fer sur un dé : elle doit porter le symbole de l’épi et les lettres HT.",
+    "tip": "Empile-les avant de les prendre : si elles boitent, elles sont voilées."
+   },
+   {
+    "title": "Nettoie et ponce",
+    "text": "Retire ou enfonce les clous qui dépassent. Brosse à sec, passe un chiffon humide et laisse sécher un jour. Ponce au grain 80 puis finis au 120, surtout les bords que touchent les mains et les jambes.",
+    "tip": "Arrondis un peu les coins : c’est ce qui se sent le plus au toucher."
+   },
+   {
+    "title": "Empile et assemble les palettes",
+    "text": "Pose une palette sur l’autre, bords alignés. Relie-les par l’intérieur avec des plaques d’acier, trois par grand côté, pour qu’elles ne se voient pas. Avec une seule palette, saute cette étape."
+   },
+   {
+    "title": "Fixe les roulettes",
+    "text": "Retourne la table à deux. Visse les quatre roulettes dans les dés des coins, jamais dans les planches fines, qui ne tiendraient pas.",
+    "tip": "Deux roulettes à frein suffisent ; place-les en diagonale."
+   },
+   {
+    "title": "Vernis",
+    "text": "Passe une première couche fine de vernis à l’eau ou de lasure, ponce légèrement au grain 180 une fois sec, puis passe la deuxième. Si la table reste dehors, prends un produit d’extérieur et passe trois couches."
+   },
+   {
+    "title": "Pose le verre",
+    "text": "Colle huit patins transparents en silicone sur les planches et pose le verre dessus à deux. Sans verre, la table est déjà prête : utilise des plateaux pour que les verres ne basculent pas dans les fentes.",
+    "tip": "Commande le verre une fois la table finie et donne la mesure réelle."
+   }
+  ]
+ }
+}

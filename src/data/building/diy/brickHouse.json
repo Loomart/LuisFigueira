@@ -1,0 +1,310 @@
+{
+ "es": {
+  "tools": [
+   "Hormigonera (se alquila)",
+   "Paleta, llana y llaguero",
+   "Nivel largo, plomada y cuerda",
+   "Regla de 2 m",
+   "Pala, pico y carretilla",
+   "Pisón o bandeja vibrante",
+   "Radial con disco de diamante",
+   "Taladro con percutor",
+   "Andamio bajo o borriquetas"
+  ],
+  "safety": [
+   "Pide permiso antes de empezar: una caseta de obra suele necesitar licencia o declaración responsable, y cada ayuntamiento fija la distancia a los linderos.",
+   "Es una caseta para herramientas, no una vivienda. Estas medidas son orientativas: que un técnico revise el cimiento y el tejado, sobre todo con terreno blando o en zonas de viento fuerte, nieve o terremotos.",
+   "Usa guantes, gafas y botas: el cemento húmedo quema la piel.",
+   "Corta ladrillo con agua o con mascarilla FFP3.",
+   "No trabajes solo al poner los dinteles y el tejado."
+  ],
+  "steps": [
+   {
+    "title": "Replantea y cava",
+    "text": "Marca el contorno con estacas y cuerda y comprueba que las dos diagonales miden lo mismo. Cava 25 cm de profundidad, quita toda la tierra vegetal y compacta el fondo.",
+    "tip": "Truco de la escuadra: un triángulo de 3, 4 y 5 palmos siempre da un ángulo recto."
+   },
+   {
+    "title": "Echa la grava",
+    "text": "Extiende 15 cm de grava en capas y compáctalas bien. Encima va una lámina de plástico grueso que corta la humedad del suelo."
+   },
+   {
+    "title": "Encofra y pon la malla",
+    "text": "Clava las tablas a nivel por todo el borde y coloca la malla de acero sobre separadores, para que quede dentro del hormigón y no apoyada en el plástico.",
+    "tip": "Deja ahora pasado un tubo si quieres llevar luz."
+   },
+   {
+    "title": "Prepara el hormigón",
+    "text": "Mezcla el cemento, la arena y la grava y añade agua hasta que quede una masa que se mueva pero no corra. Con más agua es más fácil de extender, pero queda más débil.",
+    "tip": "Es mucha cantidad: pregunta el precio de un camión pequeño o de los sacos de hormigón seco antes de decidir."
+   },
+   {
+    "title": "Vierte la solera",
+    "text": "Llena de una sola vez, pica con una barra para sacar el aire y pasa la regla sobre las tablas. Tapa con plástico y mójala unos días. Puedes pisarla a los dos días; espera una semana para cargar paredes."
+   },
+   {
+    "title": "Haz el mortero",
+    "text": "Mezcla en seco cemento y arena, añade agua poco a poco y prepara solo lo que gastes en hora y media. No le eches agua después para ablandarlo: pierde fuerza."
+   },
+   {
+    "title": "Coloca las primeras hiladas",
+    "text": "Pon la primera hilada en seco para repartir los ladrillos y dejar el hueco de la puerta. Luego asiéntala con mortero y sube primero las esquinas. De ella depende que todo lo demás quede recto.",
+    "tip": "Pon una lámina impermeable entre la primera y la segunda hilada para que no suba la humedad."
+   },
+   {
+    "title": "Sube los muros",
+    "text": "Tensa la cuerda de esquina a esquina, trabando los ladrillos a media pieza. Comprueba nivel y plomada en cada hilada. Recibe los marcos de la puerta y la ventana a medida que subes. No levantes más de 1,2 m al día: el mortero fresco cede.",
+    "tip": "Con 3 m de largo, la pared de atrás lleva un pilar por dentro que la refuerza."
+   },
+   {
+    "title": "Pon los dinteles y remata",
+    "text": "Apoya el dintel de la puerta 20 cm a cada lado y el de la ventana 15 cm, sobre mortero. Sube las últimas hiladas: la pared de delante queda más alta, y los costados se cortan en pendiente. Apuntala los dinteles una semana."
+   },
+   {
+    "title": "Coloca las vigas",
+    "text": "Apoya las vigas de madera sobre los dos muros y fíjalas con escuadras y anclajes. Cierra los huecos entre viga y viga con los tacos de madera.",
+    "tip": "Da lasur a las vigas antes de subirlas: después no llegarás a la cara de arriba."
+   },
+   {
+    "title": "Cubre el tejado",
+    "text": "Atornilla el panel a las vigas con tornillos de arandela de goma, desde abajo y dejando vuelo por los cuatro lados. Sube con dos personas y nunca con viento.",
+    "tip": "Sigue la pendiente mínima y los solapes que indique el fabricante del panel."
+   },
+   {
+    "title": "Puerta, ventana y acabado",
+    "text": "Coloca la puerta y la ventana, sella el contorno y cepilla el ladrillo. Puedes dejarlo visto o enfoscarlo y pintarlo. Deja una rejilla arriba y otra abajo para que se ventile."
+   }
+  ]
+ },
+ "en": {
+  "tools": [
+   "Concrete mixer (can be rented)",
+   "Trowel, float and jointing tool",
+   "Long spirit level, plumb line and string",
+   "2 m straightedge",
+   "Spade, pickaxe and wheelbarrow",
+   "Hand tamper or plate compactor",
+   "Angle grinder with a diamond disc",
+   "Hammer drill",
+   "Low scaffold or trestles"
+  ],
+  "safety": [
+   "Get permission first: a masonry outbuilding often needs a permit or a formal notice, and each council sets the distance to the boundaries.",
+   "This is a tool shed, not a home. The sizes are a guide: have a professional check the foundation and roof, above all on soft ground or where there is strong wind, snow or earthquakes.",
+   "Wear gloves, goggles and boots: wet cement burns the skin.",
+   "Cut brick with water or an FFP3 mask.",
+   "Do not work alone when fitting the lintels and the roof."
+  ],
+  "steps": [
+   {
+    "title": "Set out and dig",
+    "text": "Mark the outline with stakes and string and check that both diagonals match. Dig 25 cm deep, remove all the topsoil and compact the bottom.",
+    "tip": "Square-corner trick: a triangle with sides of 3, 4 and 5 equal lengths always gives a right angle."
+   },
+   {
+    "title": "Lay the gravel",
+    "text": "Spread 15 cm of gravel in layers and compact them well. A thick plastic sheet goes on top to stop damp rising from the ground."
+   },
+   {
+    "title": "Fit the formwork and mesh",
+    "text": "Fix the boards level all round the edge and set the steel mesh on spacers, so it ends up inside the concrete and not resting on the plastic.",
+    "tip": "If you want electricity, leave a conduit in place now."
+   },
+   {
+    "title": "Mix the concrete",
+    "text": "Mix the cement, sand and gravel, then add water until the mix moves but does not run. More water makes it easier to spread, but weaker.",
+    "tip": "It is a lot of concrete: ask the price of a small truck or dry-mix bags before you decide."
+   },
+   {
+    "title": "Pour the slab",
+    "text": "Fill it in one go, poke it with a rod to release the air and draw the straightedge along the boards. Cover it with plastic and keep it damp for a few days. You can walk on it after two days; wait a week before loading it with walls."
+   },
+   {
+    "title": "Mix the mortar",
+    "text": "Mix cement and sand dry, add water little by little and make only what you will use in an hour and a half. Do not add water later to soften it: it loses strength."
+   },
+   {
+    "title": "Lay the first courses",
+    "text": "Set out the first course dry to space the bricks and leave the door opening. Then bed it in mortar and build the corners first. Everything above depends on this course being straight.",
+    "tip": "Put a damp-proof strip between the first and second course to stop rising damp."
+   },
+   {
+    "title": "Build up the walls",
+    "text": "Stretch the string from corner to corner and overlap the bricks by half. Check level and plumb at every course. Build in the door and window frames as you go. Do not build more than 1.2 m a day: fresh mortar gives way.",
+    "tip": "At 3 m long, the back wall gets a pier on the inside to strengthen it."
+   },
+   {
+    "title": "Set the lintels and top courses",
+    "text": "Rest the door lintel 20 cm on each side and the window lintel 15 cm, on mortar. Lay the last courses: the front wall ends higher and the sides are cut to the slope. Prop the lintels for a week."
+   },
+   {
+    "title": "Fit the rafters",
+    "text": "Rest the timber rafters on both walls and fix them with brackets and anchors. Close the gaps between rafters with the timber blocks.",
+    "tip": "Stain the rafters before you lift them: you will not reach the top face afterwards."
+   },
+   {
+    "title": "Cover the roof",
+    "text": "Screw the panel to the rafters with rubber-washer screws, from the bottom up and with an overhang on all four sides. Lift it with two people and never in wind.",
+    "tip": "Follow the minimum slope and overlaps given by the panel maker."
+   },
+   {
+    "title": "Door, window and finish",
+    "text": "Fit the door and window, seal around them and brush the brickwork. Leave it exposed or render and paint it. Leave one vent high up and one low down so air can move."
+   }
+  ]
+ },
+ "pt": {
+  "tools": [
+   "Betoneira (aluga-se)",
+   "Colher de pedreiro, talocha e ferro de juntas",
+   "Nível comprido, prumo e cordel",
+   "Régua de 2 m",
+   "Pá, picareta e carrinho de mão",
+   "Maço ou placa vibratória",
+   "Rebarbadora com disco de diamante",
+   "Berbequim com percussão",
+   "Andaime baixo ou cavaletes"
+  ],
+  "safety": [
+   "Pede autorização antes de começar: um anexo de alvenaria costuma precisar de licença ou comunicação prévia, e cada câmara define a distância aos limites do terreno.",
+   "É uma arrecadação para ferramentas, não uma habitação. As medidas são indicativas: pede a um técnico que reveja a fundação e o telhado, sobretudo em terreno mole ou em zonas de vento forte, neve ou sismos.",
+   "Usa luvas, óculos e botas: o cimento húmido queima a pele.",
+   "Corta o tijolo com água ou com máscara FFP3.",
+   "Não trabalhes sozinho ao colocar os lintéis e o telhado."
+  ],
+  "steps": [
+   {
+    "title": "Marca e cava",
+    "text": "Marca o contorno com estacas e cordel e confirma que as duas diagonais medem o mesmo. Cava 25 cm de profundidade, tira toda a terra vegetal e compacta o fundo.",
+    "tip": "Truque da esquadria: um triângulo com lados de 3, 4 e 5 medidas iguais dá sempre um ângulo reto."
+   },
+   {
+    "title": "Deita a gravilha",
+    "text": "Espalha 15 cm de gravilha em camadas e compacta-as bem. Por cima vai um plástico grosso que corta a humidade do solo."
+   },
+   {
+    "title": "Cofra e põe a malha",
+    "text": "Fixa as tábuas de nível a toda a volta e coloca a malha de aço sobre espaçadores, para ficar dentro do betão e não pousada no plástico.",
+    "tip": "Deixa já um tubo passado se quiseres levar eletricidade."
+   },
+   {
+    "title": "Prepara o betão",
+    "text": "Mistura o cimento, a areia e a brita e junta água até ficar uma massa que se mexe mas não escorre. Com mais água é mais fácil de espalhar, mas fica mais fraco.",
+    "tip": "É muita quantidade: pergunta o preço de um camião pequeno ou de sacos de betão seco antes de decidir."
+   },
+   {
+    "title": "Betona a laje",
+    "text": "Enche de uma só vez, pica com uma vara para tirar o ar e passa a régua sobre as tábuas. Tapa com plástico e mantém-na húmida uns dias. Podes pisá-la ao fim de dois dias; espera uma semana para carregar paredes."
+   },
+   {
+    "title": "Faz a argamassa",
+    "text": "Mistura a seco cimento e areia, junta água aos poucos e prepara só o que gastas em hora e meia. Não lhe deites água depois para a amolecer: perde força."
+   },
+   {
+    "title": "Assenta as primeiras fiadas",
+    "text": "Põe a primeira fiada a seco para distribuir os tijolos e deixar o vão da porta. Depois assenta-a com argamassa e levanta primeiro os cantos. Dela depende que tudo o resto fique direito.",
+    "tip": "Põe uma tela impermeável entre a primeira e a segunda fiada para a humidade não subir."
+   },
+   {
+    "title": "Levanta as paredes",
+    "text": "Estica o cordel de canto a canto e desencontra os tijolos a meia peça. Confirma nível e prumo em cada fiada. Assenta os aros da porta e da janela à medida que sobes. Não levantes mais de 1,2 m por dia: a argamassa fresca cede.",
+    "tip": "Com 3 m de comprimento, a parede de trás leva um pilar por dentro que a reforça."
+   },
+   {
+    "title": "Coloca os lintéis e remata",
+    "text": "Apoia o lintel da porta 20 cm de cada lado e o da janela 15 cm, sobre argamassa. Levanta as últimas fiadas: a parede da frente fica mais alta e as laterais cortam-se em rampa. Escora os lintéis uma semana."
+   },
+   {
+    "title": "Coloca as vigas",
+    "text": "Apoia as vigas de madeira nas duas paredes e fixa-as com esquadros e buchas metálicas. Fecha os vãos entre vigas com os calços de madeira.",
+    "tip": "Aplica velatura nas vigas antes de as subir: depois não chegas à face de cima."
+   },
+   {
+    "title": "Cobre o telhado",
+    "text": "Aparafusa o painel às vigas com parafusos de anilha de borracha, de baixo para cima e com aba nos quatro lados. Sobe-o com duas pessoas e nunca com vento.",
+    "tip": "Segue a inclinação mínima e as sobreposições indicadas pelo fabricante do painel."
+   },
+   {
+    "title": "Porta, janela e acabamento",
+    "text": "Coloca a porta e a janela, veda o contorno e escova o tijolo. Podes deixá-lo à vista ou rebocar e pintar. Deixa uma grelha em cima e outra em baixo para arejar."
+   }
+  ]
+ },
+ "fr": {
+  "tools": [
+   "Bétonnière (en location)",
+   "Truelle, taloche et fer à joints",
+   "Grand niveau, fil à plomb et cordeau",
+   "Règle de 2 m",
+   "Pelle, pioche et brouette",
+   "Dame ou plaque vibrante",
+   "Meuleuse avec disque diamant",
+   "Perceuse à percussion",
+   "Échafaudage bas ou tréteaux"
+  ],
+  "safety": [
+   "Demande l’autorisation avant de commencer : un abri maçonné exige souvent un permis ou une déclaration, et chaque commune fixe la distance aux limites.",
+   "C’est un abri à outils, pas une habitation. Ces mesures sont indicatives : fais vérifier la fondation et le toit par un professionnel, surtout sur sol mou ou en zone de vent fort, de neige ou de séismes.",
+   "Porte des gants, des lunettes et des bottes : le ciment humide brûle la peau.",
+   "Coupe la brique à l’eau ou avec un masque FFP3.",
+   "Ne travaille pas seul pour poser les linteaux et le toit."
+  ],
+  "steps": [
+   {
+    "title": "Implante et creuse",
+    "text": "Marque le contour avec des piquets et un cordeau et vérifie que les deux diagonales sont égales. Creuse sur 25 cm, enlève toute la terre végétale et compacte le fond.",
+    "tip": "Astuce de l’équerre : un triangle de côtés 3, 4 et 5 dans la même unité donne toujours un angle droit."
+   },
+   {
+    "title": "Étale le gravier",
+    "text": "Étale 15 cm de gravier par couches et compacte-les bien. Par-dessus, un film plastique épais coupe l’humidité du sol."
+   },
+   {
+    "title": "Coffre et pose le treillis",
+    "text": "Fixe les planches de niveau sur tout le bord et pose le treillis d’acier sur des cales, pour qu’il soit dans le béton et non posé sur le plastique.",
+    "tip": "Passe une gaine dès maintenant si tu veux l’électricité."
+   },
+   {
+    "title": "Prépare le béton",
+    "text": "Mélange le ciment, le sable et le gravier, puis ajoute l’eau jusqu’à obtenir une pâte qui bouge sans couler. Avec plus d’eau il s’étale mieux, mais il est moins solide.",
+    "tip": "Cela fait beaucoup : demande le prix d’un petit camion ou de sacs de béton prêt à gâcher avant de décider."
+   },
+   {
+    "title": "Coule la dalle",
+    "text": "Remplis en une seule fois, pique avec une barre pour chasser l’air et tire la règle sur les planches. Couvre d’un plastique et garde-la humide quelques jours. Tu peux marcher dessus après deux jours ; attends une semaine avant d’y monter les murs."
+   },
+   {
+    "title": "Fais le mortier",
+    "text": "Mélange à sec le ciment et le sable, ajoute l’eau peu à peu et ne prépare que ce que tu utiliseras en une heure et demie. N’ajoute pas d’eau ensuite pour le ramollir : il perd sa force."
+   },
+   {
+    "title": "Pose les premiers rangs",
+    "text": "Pose le premier rang à sec pour répartir les briques et laisser la porte. Scelle-le ensuite au mortier et monte d’abord les angles. Tout le reste dépend de ce rang.",
+    "tip": "Mets une bande étanche entre le premier et le deuxième rang contre les remontées d’humidité."
+   },
+   {
+    "title": "Monte les murs",
+    "text": "Tends le cordeau d’angle en angle et décale les briques d’une demi-longueur. Vérifie niveau et aplomb à chaque rang. Scelle les cadres de la porte et de la fenêtre au fur et à mesure. Ne monte pas plus de 1,2 m par jour : le mortier frais cède.",
+    "tip": "À 3 m de long, le mur arrière reçoit un pilier intérieur qui le renforce."
+   },
+   {
+    "title": "Pose les linteaux et termine",
+    "text": "Appuie le linteau de la porte de 20 cm de chaque côté et celui de la fenêtre de 15 cm, sur du mortier. Monte les derniers rangs : le mur avant est plus haut et les côtés sont coupés en pente. Étaye les linteaux une semaine."
+   },
+   {
+    "title": "Pose les chevrons",
+    "text": "Pose les chevrons sur les deux murs et fixe-les avec des équerres et des chevilles métalliques. Ferme les vides entre chevrons avec les cales en bois.",
+    "tip": "Passe la lasure avant de les monter : ensuite tu n’atteindras plus la face du dessus."
+   },
+   {
+    "title": "Couvre le toit",
+    "text": "Visse le panneau sur les chevrons avec des vis à rondelle en caoutchouc, du bas vers le haut et avec un débord sur les quatre côtés. Monte-le à deux et jamais par grand vent.",
+    "tip": "Respecte la pente minimale et les recouvrements donnés par le fabricant du panneau."
+   },
+   {
+    "title": "Porte, fenêtre et finition",
+    "text": "Pose la porte et la fenêtre, fais l’étanchéité autour et brosse la brique. Laisse-la apparente ou enduis-la et peins-la. Laisse une grille en haut et une en bas pour ventiler."
+   }
+  ]
+ }
+}

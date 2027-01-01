@@ -1,0 +1,198 @@
+{
+ "es": {
+  "tools": [
+   "Pala, pico y carretilla",
+   "Pisón o bandeja vibrante (se alquila)",
+   "Regla de aluminio de 2 m",
+   "Nivel",
+   "Maza de goma",
+   "Estacas y cuerda",
+   "Radial con disco de diamante"
+  ],
+  "safety": [
+   "Antes de cavar, averigua por dónde pasan el riego, la luz y el gas.",
+   "Corta losas con agua o con mascarilla FFP3: el polvo de piedra y hormigón lleva sílice y daña los pulmones.",
+   "Levanta las losas doblando las rodillas, no la espalda."
+  ],
+  "steps": [
+   {
+    "title": "Traza el camino",
+    "text": "Marca los dos bordes con estacas y cuerda. El ancho sale de las losas enteras, así no tendrás que cortar. Decide hacia qué lado caerá el agua: siempre lejos de la casa.",
+    "tip": "Coloca unas losas sueltas sobre la hierba y camina por encima antes de cavar."
+   },
+   {
+    "title": "Cava la caja",
+    "text": "Retira la tierra hasta 18 cm de profundidad, quita las raíces y compacta el fondo. Da al fondo la misma caída que tendrá el camino: 1 a 2 cm por metro hacia un lado.",
+    "tip": "Guarda la tierra buena para el jardín y pide un saco o contenedor para el resto."
+   },
+   {
+    "title": "Echa la base de grava",
+    "text": "Extiende el geotextil y encima 10 cm de grava o zahorra en dos capas de 5 cm. Moja y compacta cada capa: si la base queda floja, las losas se hundirán."
+   },
+   {
+    "title": "Coloca los bordillos",
+    "text": "Asienta los bordillos sobre un poco de hormigón a los dos lados, siguiendo la cuerda. Sujetan la arena y evitan que las losas se abran con el tiempo."
+   },
+   {
+    "title": "Extiende la arena",
+    "text": "Echa 4 cm de arena y alísala arrastrando la regla sobre dos guías. No la pises después: trabaja siempre desde las losas ya puestas."
+   },
+   {
+    "title": "Pon las losas",
+    "text": "Baja cada losa recta, sin arrastrarla, y golpéala con la maza de goma hasta que quede a nivel con la vecina. Deja 1 cm de junta y comprueba la caída cada dos filas.",
+    "tip": "Si una baja demasiado, levántala y añade arena. No la calces con piedras."
+   },
+   {
+    "title": "Rellena las juntas",
+    "text": "Barre arena fina y seca sobre las losas hasta llenar las juntas, riega suave y repite al día siguiente. Ya se puede caminar por encima."
+   }
+  ]
+ },
+ "en": {
+  "tools": [
+   "Spade, pickaxe and wheelbarrow",
+   "Hand tamper or plate compactor (can be rented)",
+   "2 m aluminium straightedge",
+   "Spirit level",
+   "Rubber mallet",
+   "Stakes and string",
+   "Angle grinder with a diamond disc"
+  ],
+  "safety": [
+   "Before digging, find out where irrigation, electricity and gas lines run.",
+   "Cut slabs with water or an FFP3 mask: stone and concrete dust contains silica and damages the lungs.",
+   "Lift slabs by bending your knees, not your back."
+  ],
+  "steps": [
+   {
+    "title": "Mark out the path",
+    "text": "Mark both edges with stakes and string. The width is based on whole slabs, so you will not need to cut. Decide which way water will run: always away from the house.",
+    "tip": "Lay some loose slabs on the grass and walk on them before you dig."
+   },
+   {
+    "title": "Dig the trench",
+    "text": "Remove the soil to a depth of 18 cm, clear the roots and compact the bottom. Give the bottom the same fall the path will have: 1 to 2 cm per metre to one side.",
+    "tip": "Keep the good topsoil for the garden and order a bag or skip for the rest."
+   },
+   {
+    "title": "Lay the gravel base",
+    "text": "Spread the geotextile and then 10 cm of gravel or crushed stone in two 5 cm layers. Wet and compact each one: if the base is loose, the slabs will sink."
+   },
+   {
+    "title": "Set the edging",
+    "text": "Bed the kerbs on a little concrete along both sides, following the string. They hold the sand in and stop the slabs spreading over time."
+   },
+   {
+    "title": "Spread the sand",
+    "text": "Spread 4 cm of sand and smooth it by dragging the straightedge over two guide rails. Do not step on it afterwards: always work from the slabs already laid."
+   },
+   {
+    "title": "Lay the slabs",
+    "text": "Lower each slab straight down, without sliding it, and tap it with the rubber mallet until it is level with its neighbour. Leave a 1 cm joint and check the fall every two rows.",
+    "tip": "If one sinks too far, lift it and add sand. Do not prop it up with stones."
+   },
+   {
+    "title": "Fill the joints",
+    "text": "Brush fine dry sand over the slabs until the joints are full, water gently and repeat the next day. The path is ready to walk on."
+   }
+  ]
+ },
+ "pt": {
+  "tools": [
+   "Pá, picareta e carrinho de mão",
+   "Maço ou placa vibratória (aluga-se)",
+   "Régua de alumínio de 2 m",
+   "Nível",
+   "Maço de borracha",
+   "Estacas e cordel",
+   "Rebarbadora com disco de diamante"
+  ],
+  "safety": [
+   "Antes de cavar, descobre por onde passam a rega, a luz e o gás.",
+   "Corta as lajes com água ou com máscara FFP3: o pó de pedra e betão tem sílica e faz mal aos pulmões.",
+   "Levanta as lajes dobrando os joelhos, não as costas."
+  ],
+  "steps": [
+   {
+    "title": "Traça o caminho",
+    "text": "Marca as duas bordas com estacas e cordel. A largura sai de lajes inteiras, por isso não terás de cortar. Decide para que lado corre a água: sempre para longe da casa.",
+    "tip": "Põe umas lajes soltas na relva e anda por cima antes de cavar."
+   },
+   {
+    "title": "Cava a caixa",
+    "text": "Tira a terra até 18 cm de profundidade, retira as raízes e compacta o fundo. Dá ao fundo a mesma inclinação que o caminho vai ter: 1 a 2 cm por metro para um lado.",
+    "tip": "Guarda a terra boa para o jardim e pede um saco ou contentor para o resto."
+   },
+   {
+    "title": "Faz a base de gravilha",
+    "text": "Estende o geotêxtil e por cima 10 cm de gravilha ou tout-venant em duas camadas de 5 cm. Molha e compacta cada camada: se a base ficar solta, as lajes afundam."
+   },
+   {
+    "title": "Coloca os lancis",
+    "text": "Assenta os lancis sobre um pouco de betão dos dois lados, seguindo o cordel. Seguram a areia e evitam que as lajes se afastem com o tempo."
+   },
+   {
+    "title": "Espalha a areia",
+    "text": "Deita 4 cm de areia e alisa-a arrastando a régua sobre duas guias. Não a pises depois: trabalha sempre a partir das lajes já colocadas."
+   },
+   {
+    "title": "Assenta as lajes",
+    "text": "Baixa cada laje a direito, sem a arrastar, e bate-a com o maço de borracha até ficar ao nível da vizinha. Deixa 1 cm de junta e confirma a inclinação a cada duas filas.",
+    "tip": "Se uma baixar demais, levanta-a e junta areia. Não a calces com pedras."
+   },
+   {
+    "title": "Enche as juntas",
+    "text": "Varre areia fina e seca sobre as lajes até encher as juntas, rega devagar e repete no dia seguinte. Já se pode andar por cima."
+   }
+  ]
+ },
+ "fr": {
+  "tools": [
+   "Pelle, pioche et brouette",
+   "Dame ou plaque vibrante (en location)",
+   "Règle en aluminium de 2 m",
+   "Niveau",
+   "Maillet en caoutchouc",
+   "Piquets et cordeau",
+   "Meuleuse avec disque diamant"
+  ],
+  "safety": [
+   "Avant de creuser, renseigne-toi sur le passage de l’arrosage, de l’électricité et du gaz.",
+   "Coupe les dalles à l’eau ou avec un masque FFP3 : la poussière de pierre et de béton contient de la silice et abîme les poumons.",
+   "Soulève les dalles en pliant les genoux, pas le dos."
+  ],
+  "steps": [
+   {
+    "title": "Trace l’allée",
+    "text": "Marque les deux bords avec des piquets et un cordeau. La largeur correspond à des dalles entières, tu n’auras donc pas à couper. Décide de quel côté l’eau s’écoulera : toujours loin de la maison.",
+    "tip": "Pose quelques dalles sur l’herbe et marche dessus avant de creuser."
+   },
+   {
+    "title": "Creuse",
+    "text": "Enlève la terre sur 18 cm de profondeur, retire les racines et compacte le fond. Donne au fond la même pente que l’allée : 1 à 2 cm par mètre vers un côté.",
+    "tip": "Garde la bonne terre pour le jardin et commande un big bag ou une benne pour le reste."
+   },
+   {
+    "title": "Pose la base en gravier",
+    "text": "Étale le géotextile puis 10 cm de gravier ou de grave en deux couches de 5 cm. Mouille et compacte chaque couche : si la base est molle, les dalles s’enfonceront."
+   },
+   {
+    "title": "Pose les bordures",
+    "text": "Scelle les bordures sur un peu de béton des deux côtés, en suivant le cordeau. Elles retiennent le sable et empêchent les dalles de s’écarter avec le temps."
+   },
+   {
+    "title": "Étale le sable",
+    "text": "Étale 4 cm de sable et lisse-le en tirant la règle sur deux guides. Ne marche plus dessus : travaille toujours depuis les dalles déjà posées."
+   },
+   {
+    "title": "Pose les dalles",
+    "text": "Descends chaque dalle bien droit, sans la traîner, et tape-la au maillet jusqu’au niveau de sa voisine. Laisse 1 cm de joint et vérifie la pente tous les deux rangs.",
+    "tip": "Si une dalle descend trop, soulève-la et ajoute du sable. Ne la cale pas avec des pierres."
+   },
+   {
+    "title": "Remplis les joints",
+    "text": "Balaie du sable fin et sec sur les dalles jusqu’à remplir les joints, arrose doucement et recommence le lendemain. On peut déjà marcher dessus."
+   }
+  ]
+ }
+}

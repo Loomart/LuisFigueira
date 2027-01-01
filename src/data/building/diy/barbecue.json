@@ -1,0 +1,190 @@
+{
+ "es": {
+  "tools": [
+   "Paleta y llana",
+   "Nivel, plomada y cuerda",
+   "Cubo o hormigonera pequeña",
+   "Maceta y cortafríos (o radial)",
+   "Llaguero para las juntas",
+   "Regla de 2 m"
+  ],
+  "safety": [
+   "Elige un sitio abierto, al aire libre y a varios metros de la casa, setos, toldos y árboles.",
+   "Pregunta en tu ayuntamiento si necesitas permiso, y respeta las prohibiciones de hacer fuego en época de incendios.",
+   "Usa guantes y gafas: el cemento húmedo quema la piel.",
+   "Ten siempre un cubo de agua o un extintor a mano. Nunca uses gasolina ni alcohol para encender."
+  ],
+  "steps": [
+   {
+    "title": "Haz la solera",
+    "text": "Clava el encofrado a nivel sobre suelo firme, pon la malla levantada unos 4 cm con separadores y llena con 10 cm de hormigón. Alisa con la regla y tapa con plástico. Espera al menos una semana antes de levantar los muros.",
+    "tip": "Coloca los ladrillos en seco sobre la solera para ver cómo encajan antes de hacer mezcla."
+   },
+   {
+    "title": "Prepara el mortero",
+    "text": "Mezcla en seco el cemento y la arena hasta que el color sea igual y añade agua poco a poco. Está en su punto cuando se queda en la paleta al inclinarla y no suelta agua. Haz solo lo que vayas a gastar en una hora y media.",
+    "tip": "Moja los ladrillos un rato antes: si están secos se beben el agua del mortero."
+   },
+   {
+    "title": "Levanta las primeras hiladas",
+    "text": "Haz una U con cuatro hiladas, trabando cada ladrillo sobre la junta de los dos de abajo. Empieza por las esquinas, tensa una cuerda entre ellas y rellena el centro. Juntas de 1 cm.",
+    "tip": "Comprueba el nivel y la plomada en cada hilada, no al final."
+   },
+   {
+    "title": "Deja el apoyo de la bandeja",
+    "text": "Sube hasta la séptima hilada. En esa, pon tres ladrillos de cada costado atravesados, de modo que sobresalgan hacia dentro: ahí se apoyará la bandeja del carbón."
+   },
+   {
+    "title": "Apoyo de la parrilla y remate",
+    "text": "Repite los ladrillos atravesados dos hiladas más arriba, para la parrilla, y sigue hasta doce hiladas. Repasa las juntas con el llaguero cuando el mortero esté firme pero no duro, y cepilla los restos.",
+    "tip": "Mide la parrilla que hayas comprado antes de fijar los apoyos."
+   },
+   {
+    "title": "Coloca bandeja y parrilla",
+    "text": "Espera una semana como mínimo. Apoya la bandeja y la parrilla sin fijarlas, con 1 cm de holgura por lado, porque el metal se dilata con el calor. Haz un primer fuego pequeño y corto para que el mortero acabe de secar sin agrietarse.",
+    "tip": "Saca la ceniza cuando esté fría del todo: puede guardar brasas más de un día."
+   }
+  ]
+ },
+ "en": {
+  "tools": [
+   "Trowel and float",
+   "Spirit level, plumb line and string",
+   "Bucket or small mixer",
+   "Club hammer and bolster (or angle grinder)",
+   "Jointing tool",
+   "2 m straightedge"
+  ],
+  "safety": [
+   "Choose an open spot outdoors, several metres from the house, hedges, awnings and trees.",
+   "Ask your local council whether you need a permit, and respect fire bans in wildfire season.",
+   "Wear gloves and goggles: wet cement burns the skin.",
+   "Always keep a bucket of water or an extinguisher nearby. Never light it with petrol or alcohol."
+  ],
+  "steps": [
+   {
+    "title": "Pour the base",
+    "text": "Fix the formwork level on firm ground, raise the mesh about 4 cm on spacers and pour 10 cm of concrete. Level it with the straightedge and cover it with plastic. Wait at least a week before building the walls.",
+    "tip": "Lay the bricks dry on the base to see how they fit before you mix any mortar."
+   },
+   {
+    "title": "Mix the mortar",
+    "text": "Mix the cement and sand dry until the colour is even, then add water little by little. It is right when it stays on the tilted trowel and no water runs out. Mix only what you will use in an hour and a half.",
+    "tip": "Wet the bricks a while before: dry bricks drink the water from the mortar."
+   },
+   {
+    "title": "Lay the first courses",
+    "text": "Build a U shape four courses high, centring each brick over the joint of the two below. Start at the corners, stretch a string between them and fill in the middle. Keep 1 cm joints.",
+    "tip": "Check level and plumb at every course, not at the end."
+   },
+   {
+    "title": "Leave the ledge for the tray",
+    "text": "Build up to the seventh course. In that one, turn three bricks on each side crosswise so they stick out inwards: the charcoal tray will rest on them."
+   },
+   {
+    "title": "Grill ledge and top courses",
+    "text": "Repeat the crosswise bricks two courses higher for the grill, and carry on up to twelve courses. Finish the joints with the jointing tool when the mortar is firm but not hard, and brush off the crumbs.",
+    "tip": "Measure the grill you bought before you fix the ledges."
+   },
+   {
+    "title": "Fit the tray and grill",
+    "text": "Wait at least a week. Rest the tray and grill in place without fixing them, with 1 cm of play on each side, because metal expands with heat. Light a small, short first fire so the mortar finishes drying without cracking.",
+    "tip": "Remove the ash only when it is completely cold: it can hide embers for over a day."
+   }
+  ]
+ },
+ "pt": {
+  "tools": [
+   "Colher de pedreiro e talocha",
+   "Nível, prumo e cordel",
+   "Balde ou betoneira pequena",
+   "Maceta e escopro (ou rebarbadora)",
+   "Ferro de juntas",
+   "Régua de 2 m"
+  ],
+  "safety": [
+   "Escolhe um sítio aberto, ao ar livre e a vários metros da casa, sebes, toldos e árvores.",
+   "Pergunta na câmara municipal se precisas de licença e respeita as proibições de fazer fogo na época de incêndios.",
+   "Usa luvas e óculos: o cimento húmido queima a pele.",
+   "Tem sempre um balde de água ou um extintor à mão. Nunca uses gasolina nem álcool para acender."
+  ],
+  "steps": [
+   {
+    "title": "Faz a base de betão",
+    "text": "Fixa a cofragem de nível sobre chão firme, levanta a malha uns 4 cm com espaçadores e enche com 10 cm de betão. Alisa com a régua e tapa com plástico. Espera pelo menos uma semana antes de levantar os muros.",
+    "tip": "Põe os tijolos a seco sobre a base para ver como encaixam antes de fazer a massa."
+   },
+   {
+    "title": "Prepara a argamassa",
+    "text": "Mistura a seco o cimento e a areia até a cor ficar igual e junta água aos poucos. Está no ponto quando fica na colher inclinada e não larga água. Faz só o que vais gastar em hora e meia.",
+    "tip": "Molha os tijolos um pouco antes: se estiverem secos, bebem a água da argamassa."
+   },
+   {
+    "title": "Levanta as primeiras fiadas",
+    "text": "Faz um U com quatro fiadas, centrando cada tijolo sobre a junta dos dois de baixo. Começa pelos cantos, estica um cordel entre eles e preenche o meio. Juntas de 1 cm.",
+    "tip": "Confirma o nível e o prumo em cada fiada, não só no fim."
+   },
+   {
+    "title": "Deixa o apoio do tabuleiro",
+    "text": "Sobe até à sétima fiada. Nessa, põe três tijolos de cada lado atravessados, de modo a saírem para dentro: é aí que se apoia o tabuleiro do carvão."
+   },
+   {
+    "title": "Apoio da grelha e remate",
+    "text": "Repete os tijolos atravessados duas fiadas mais acima, para a grelha, e continua até às doze fiadas. Passa o ferro nas juntas quando a argamassa estiver firme mas não dura, e escova os restos.",
+    "tip": "Mede a grelha que compraste antes de fixar os apoios."
+   },
+   {
+    "title": "Coloca o tabuleiro e a grelha",
+    "text": "Espera no mínimo uma semana. Pousa o tabuleiro e a grelha sem os fixar, com 1 cm de folga de cada lado, porque o metal dilata com o calor. Faz um primeiro fogo pequeno e curto para a argamassa acabar de secar sem rachar.",
+    "tip": "Tira a cinza só quando estiver totalmente fria: pode guardar brasas mais de um dia."
+   }
+  ]
+ },
+ "fr": {
+  "tools": [
+   "Truelle et taloche",
+   "Niveau, fil à plomb et cordeau",
+   "Seau ou petite bétonnière",
+   "Massette et ciseau (ou meuleuse)",
+   "Fer à joints",
+   "Règle de 2 m"
+  ],
+  "safety": [
+   "Choisis un endroit dégagé, en plein air, à plusieurs mètres de la maison, des haies, des stores et des arbres.",
+   "Demande à ta mairie s’il faut une autorisation et respecte les interdictions de feu en période d’incendies.",
+   "Porte des gants et des lunettes : le ciment humide brûle la peau.",
+   "Garde toujours un seau d’eau ou un extincteur à portée de main. N’allume jamais avec de l’essence ou de l’alcool."
+  ],
+  "steps": [
+   {
+    "title": "Coule la dalle",
+    "text": "Fixe le coffrage de niveau sur un sol ferme, surélève le treillis d’environ 4 cm avec des cales et coule 10 cm de béton. Lisse à la règle et couvre d’un plastique. Attends au moins une semaine avant de monter les murs.",
+    "tip": "Pose les briques à sec sur la dalle pour voir comment elles tombent avant de gâcher le mortier."
+   },
+   {
+    "title": "Prépare le mortier",
+    "text": "Mélange à sec le ciment et le sable jusqu’à une couleur uniforme, puis ajoute l’eau peu à peu. Il est prêt quand il tient sur la truelle inclinée sans rendre d’eau. Ne fais que ce que tu utiliseras en une heure et demie.",
+    "tip": "Mouille les briques un peu avant : sèches, elles boivent l’eau du mortier."
+   },
+   {
+    "title": "Monte les premiers rangs",
+    "text": "Fais un U de quatre rangs, en centrant chaque brique sur le joint des deux du dessous. Commence par les angles, tends un cordeau entre eux et remplis le milieu. Joints de 1 cm.",
+    "tip": "Vérifie le niveau et l’aplomb à chaque rang, pas à la fin."
+   },
+   {
+    "title": "Prévois l’appui du bac",
+    "text": "Monte jusqu’au septième rang. À ce rang, tourne trois briques en travers de chaque côté pour qu’elles dépassent vers l’intérieur : le bac à charbon s’y posera."
+   },
+   {
+    "title": "Appui de la grille et finition",
+    "text": "Répète les briques en travers deux rangs plus haut, pour la grille, et continue jusqu’à douze rangs. Passe le fer à joints quand le mortier est ferme mais pas dur, puis brosse les restes.",
+    "tip": "Mesure la grille que tu as achetée avant de sceller les appuis."
+   },
+   {
+    "title": "Pose le bac et la grille",
+    "text": "Attends au moins une semaine. Pose le bac et la grille sans les fixer, avec 1 cm de jeu de chaque côté, car le métal se dilate à la chaleur. Fais un premier feu petit et court pour que le mortier finisse de sécher sans se fissurer.",
+    "tip": "Retire la cendre seulement quand elle est totalement froide : elle peut cacher des braises plus d’une journée."
+   }
+  ]
+ }
+}
