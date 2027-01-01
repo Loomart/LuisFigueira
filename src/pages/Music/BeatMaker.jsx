@@ -11,10 +11,14 @@ import { decode, loadSaved, MAX_FILE_BYTES, memory, projectFile, readProjectFile
 import { encodeWav } from '../../music/beatMaker/wav';
 import { PAD_KEYS } from './keys';
 import PadBoard from './PadBoard';
-import { ClipPanel, PadPanel, Slider } from './Panels';
+import { ClipPanel, PadPanel, Sheet, Slider } from './Panels';
 import { getBuffer, groupOf, nameOf, secsOf } from './soundInfo';
+import Icon from './Icon';
 import Timeline from './Timeline';
 
+const ZOOMS = [10, 20, 30, 40, 60, 90, 130, 180]; // píxeles por segundo
+// En tablets y móviles se abre ya ocupando toda la pantalla: tablero y línea de tiempo caben juntos.
+const TOUCH = '(pointer: coarse), (max-width: 900px)';
 const HISTORY = 50;
 const SAVE_MS = 600;
 // Pista que prefiere cada familia al añadir o grabar (si está ocupada se usa la primera libre).
@@ -46,6 +50,8 @@ const BeatMaker = () => {
   const [selectedPad, setSelectedPad] = useState(0);
   const [selectedClip, setSelectedClip] = useState(null);
   const [audio, setAudio] = useState({ playing: false, recording: false, loops: [] });
+  const [full, setFull] = useState(() => window.matchMedia(TOUCH).matches);
+  const [sheet, setSheet] = useState(null); // ventana abierta: song, save, item o el número de una pista
   const [snap, setSnap] = useState(0.25);
   const [zoom, setZoom] = useState(40);
   const [repeat, setRepeat] = useState(false);
@@ -144,6 +150,7 @@ const BeatMaker = () => {
 
   const press = useCallback((i) => {
     setSelectedPad(i);
+    setSelectedClip(null); // los ajustes que se ven son los de lo último tocado
     engine.current?.press(i);
     padRefs.current[i]?.animate?.([{ filter: 'brightness(1.5)', transform: 'scale(0.95)' }, { filter: 'none', transform: 'none' }], { duration: 180, easing: 'ease-out' });
   }, []);
@@ -347,10 +354,32 @@ const BeatMaker = () => {
     return () => window.removeEventListener('keydown', onKey);
   }, [undo, togglePlay, deleteClip, press]);
 
+  // A pantalla completa la página de detrás no se mueve.
+  useEffect(() => {
+    if (!full) return undefined;
+    const root = document.documentElement;
+    root.classList.add('bm-full');
+    return () => root.classList.remove('bm-full');
+  }, [full]);
+  useEffect(() => {
+    if (sheet === null) return undefined;
+    const close = (e) => { if (e.key === 'Escape') setSheet(null); };
+    window.addEventListener('keydown', close);
+    return () => window.removeEventListener('keydown', close);
+  }, [sheet]);
+  const zoomBy = (d) => setZoom((z) => ZOOMS[Math.min(ZOOMS.length - 1, Math.max(0, ZOOMS.indexOf(z) + d))]);
+  const changeTrack = (i, patch, tag) => update((p) => ({ ...p, tracks: p.tracks.map((x, k) => (k === i ? { ...x, ...patch } : x)) }), tag && `track${i}${tag}`);
+
   const end = songBeats(project);
   const hidden = project.clips.filter((c) => c.start >= end).length;
   const pad = project.pads[selectedPad];
   const empty = project.clips.length === 0;
+
+  const padPanel = <PadPanel pad={pad} samples={samples} onChange={changePad} onUpload={() => soundInput.current?.click()} onAdd={placeAtCursor} />;
+  const itemPanel = current
+    ? <ClipPanel clip={current} onChange={patchClip} onDuplicate={duplicate} onDelete={() => { deleteClip(current.id); setSheet(null); }} />
+    : padPanel;
+  const item = current || pad;
 
   return (
     <div className="bm" role="region" aria-labelledby="bm-title">
@@ -359,106 +388,138 @@ const BeatMaker = () => {
         <p>{t('musicPage.beat.text')}</p>
       </div>
 
-      {older && (
-        <div className="bm-notice" role="alert">
-          <span>{t('musicPage.save.older')}</span>
-          <button type="button" className="bm-btn" onClick={() => openOlder(true)}>{t('musicPage.save.olderOpen')}</button>
-          <button type="button" className="bm-btn" onClick={() => openOlder(false)}>{t('musicPage.save.olderDrop')}</button>
+      <div className={`bm-work ${full ? 'is-full' : ''}`} onContextMenu={(e) => { if (!e.target.closest('input, select')) e.preventDefault(); }}>
+        <div className="bm-bar" role="toolbar" aria-label={t('musicPage.transport.label')}>
+          <button type="button" className="bm-btn bm-play" onClick={togglePlay} title={t(audio.playing ? 'musicPage.transport.pause' : 'musicPage.transport.play')}>
+            <Icon name={audio.playing ? 'pause' : 'play'} /><span>{t(audio.playing ? 'musicPage.transport.pause' : 'musicPage.transport.play')}</span>
+          </button>
+          <button type="button" className="bm-btn" title={t('musicPage.transport.stop')} onClick={() => { engine.current?.stop(); engine.current?.stopLoops(); paint(); }}>
+            <Icon name="stop" /><span>{t('musicPage.transport.stop')}</span>
+          </button>
+          <button type="button" className={`bm-btn bm-rec ${audio.recording ? 'is-on' : ''}`} title={t('musicPage.transport.record')} aria-pressed={audio.recording} onClick={() => (audio.recording ? engine.current?.pause() : engine.current?.record())}>
+            <Icon name="record" /><span>{t('musicPage.transport.record')}</span>
+          </button>
+          <span className="bm-time"><span ref={timeRef}>0:00.0</span><span className="bm-total"> / {time(songSeconds(project))}</span></span>
+          <button type="button" className="bm-btn bm-undo" title={t('musicPage.transport.undo')} onClick={undo} disabled={!hist.past.length}>
+            <Icon name="undo" /><span>{t('musicPage.transport.undo')}</span>
+          </button>
+          <button type="button" className="bm-btn" title={t('musicPage.timeline.settings')} aria-expanded={sheet === 'song'} onClick={() => setSheet('song')}>
+            <Icon name="settings" /><span>{t('musicPage.timeline.settings')}</span>
+          </button>
+          <button type="button" className="bm-btn" title={t('musicPage.save.button')} aria-expanded={sheet === 'save'} onClick={() => setSheet('save')}>
+            <Icon name="save" /><span>{t('musicPage.save.button')}</span>
+          </button>
+          <button type="button" className="bm-btn bm-icon-only" title={t(full ? 'musicPage.transport.exitFull' : 'musicPage.transport.full')} onClick={() => setFull(!full)}>
+            <Icon name={full ? 'shrink' : 'expand'} /><span>{t(full ? 'musicPage.transport.exitFull' : 'musicPage.transport.full')}</span>
+          </button>
         </div>
-      )}
 
-      <div className="bm-transport" role="toolbar" aria-label={t('musicPage.transport.label')}>
-        <button type="button" className="bm-btn bm-play" onClick={togglePlay}>
-          <svg viewBox="0 0 24 24" aria-hidden="true">{audio.playing ? <path d="M7 5h4v14H7zM13 5h4v14h-4z" /> : <path d="M7 4l13 8-13 8z" />}</svg>
-          {t(audio.playing ? 'musicPage.transport.pause' : 'musicPage.transport.play')}
-        </button>
-        <button type="button" className="bm-btn" onClick={() => { engine.current?.stop(); engine.current?.stopLoops(); paint(); }}>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h12v12H6z" /></svg>
-          {t('musicPage.transport.stop')}
-        </button>
-        <button type="button" className={`bm-btn bm-rec ${audio.recording ? 'is-on' : ''}`} aria-pressed={audio.recording} onClick={() => (audio.recording ? engine.current?.pause() : engine.current?.record())}>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7" /></svg>
-          {t('musicPage.transport.record')}
-        </button>
-        <span className="bm-time"><span ref={timeRef}>0:00.0</span> / {time(songSeconds(project))}</span>
-        <button type="button" className="bm-btn bm-undo" onClick={undo} disabled={!hist.past.length}>{t('musicPage.transport.undo')}</button>
-      </div>
+        <div className="bm-tl-box">
+          <Timeline
+            project={project}
+            pxPerSec={zoom}
+            snap={snap}
+            selected={selectedClip}
+            onSelect={setSelectedClip}
+            onPlace={place}
+            onSeek={seek}
+            onZoom={zoomBy}
+            onClipChange={changeClip}
+            onClipDelete={deleteClip}
+            onTrack={changeTrack}
+            onTrackOpen={setSheet}
+            scrollRef={scrollRef}
+            headRef={headRef}
+            getPosition={() => engine.current?.position() || 0}
+          />
+          {empty && (
+            <p className="bm-empty">
+              <span>{t('musicPage.timeline.empty')}</span>
+              <button type="button" className="bm-btn" onClick={loadExample}>{t('musicPage.timeline.example')}</button>
+            </p>
+          )}
+        </div>
 
-      {notice && (
-        <p className={`bm-notice ${notice.ok ? 'is-ok' : ''}`} role="status">
-          <span>{t(`musicPage.notice.${notice.key}`, { files: notice.files })}</span>
-          <button type="button" className="bm-btn" onClick={() => setNotice(null)}>{t('musicPage.notice.close')}</button>
-        </p>
-      )}
-
-      <div className="bm-top">
         <PadBoard
           pads={project.pads}
-          selected={selectedPad}
+          selected={current ? -1 : selectedPad}
           loops={audio.loops}
           onPress={press}
           onUnlock={unlock}
           onDropFiles={upload}
           padRefs={padRefs}
         />
-        <PadPanel pad={pad} samples={samples} onChange={changePad} onUpload={() => soundInput.current?.click()} onAdd={placeAtCursor} />
-      </div>
-      <input ref={soundInput} type="file" accept="audio/*,.mp3,.wav,.ogg,.m4a,.aac,.flac" multiple hidden onChange={(e) => { upload(selectedPad, e.target.files); e.target.value = ''; }} />
+        <div className="bm-side">{itemPanel}</div>
 
-      <div className="bm-song" role="region" aria-labelledby="bm-song-title">
-        <h3 id="bm-song-title">{t('musicPage.timeline.title')}</h3>
-        <div className="bm-settings">
-          <Slider label={t('musicPage.timeline.duration')} min={MIN_SECONDS} max={MAX_SECONDS} step={5} value={project.seconds} text={`${project.seconds} s`} onChange={(seconds) => update((p) => ({ ...p, seconds }), 'seconds')} />
-          <Slider label={t('musicPage.timeline.tempo')} min={MIN_BPM} max={MAX_BPM} step={1} value={project.bpm} text={`${project.bpm} bpm`} onChange={(bpm) => update((p) => ({ ...p, bpm }), 'bpm')} />
-          <Slider label={t('musicPage.timeline.zoom')} min={10} max={160} step={5} value={zoom} text="" onChange={setZoom} />
-          <label className="bm-field">
-            <span>{t('musicPage.snap.label')}</span>
-            <select value={snap} onChange={(e) => setSnap(Number(e.target.value))}>
-              {SNAPS.map((n) => <option key={n} value={n}>{t(`musicPage.snap.b${String(n).replace('.', '_')}`)}</option>)}
-            </select>
-          </label>
-          <label className="bm-check"><input type="checkbox" checked={repeat} onChange={(e) => setRepeat(e.target.checked)} /> {t('musicPage.timeline.repeat')}</label>
-          <label className="bm-check"><input type="checkbox" checked={metronome} onChange={(e) => setMetronome(e.target.checked)} /> {t('musicPage.timeline.metronome')}</label>
+        {/* Pantallas pequeñas: lo imprescindible de lo último tocado; el resto, en «Ajustes». */}
+        <div className="bm-strip">
+          <strong className={`bm-tag bm-${groupOf(item.sound)}`}><span>{nameOf(item.sound, t)}</span></strong>
+          {current ? (
+            <>
+              <button type="button" className="bm-btn" onClick={duplicate}>{t('musicPage.clip.duplicate')}</button>
+              <button type="button" className="bm-btn" onClick={() => deleteClip(current.id)}>{t('musicPage.clip.delete')}</button>
+            </>
+          ) : (
+            <button type="button" className="bm-btn" aria-pressed={pad.mode === 'loop'} onClick={() => changePad({ mode: pad.mode === 'loop' ? 'shot' : 'loop' })}>{t('musicPage.pads.loop')}</button>
+          )}
+          <button type="button" className="bm-btn" onClick={() => setSheet('item')}>{t('musicPage.pads.settings')}</button>
         </div>
 
-        <p className="bm-note">
-          {t('musicPage.timeline.hint', { name: nameOf(pad.sound, t) })}
-          {empty && <> <button type="button" className="bm-link" onClick={loadExample}>{t('musicPage.timeline.example')}</button></>}
-        </p>
-        {hidden > 0 && <p className="bm-notice">{t('musicPage.timeline.hidden', { count: hidden })}</p>}
+        {(notice || older) && (
+          <div className={`bm-notice ${notice?.ok ? 'is-ok' : ''}`} role="status">
+            {older ? (
+              <>
+                <span>{t('musicPage.save.older')}</span>
+                <button type="button" className="bm-btn" onClick={() => openOlder(true)}>{t('musicPage.save.olderOpen')}</button>
+                <button type="button" className="bm-btn" onClick={() => openOlder(false)}>{t('musicPage.save.olderDrop')}</button>
+              </>
+            ) : (
+              <>
+                <span>{t(`musicPage.notice.${notice.key}`, { files: notice.files })}</span>
+                <button type="button" className="bm-btn" onClick={() => setNotice(null)}>{t('musicPage.notice.close')}</button>
+              </>
+            )}
+          </div>
+        )}
 
-        <Timeline
-          project={project}
-          pxPerSec={zoom}
-          snap={snap}
-          selected={selectedClip}
-          onSelect={setSelectedClip}
-          onPlace={place}
-          onSeek={seek}
-          onClipChange={changeClip}
-          onClipDelete={deleteClip}
-          onTrack={(i, patch, tag) => update((p) => ({ ...p, tracks: p.tracks.map((x, k) => (k === i ? { ...x, ...patch } : x)) }), tag && `track${i}${tag}`)}
-          scrollRef={scrollRef}
-          headRef={headRef}
-          getPosition={() => engine.current?.position() || 0}
-        />
-        {current
-          ? <ClipPanel clip={current} onChange={patchClip} onDuplicate={duplicate} onDelete={() => deleteClip(current.id)} />
-          : <p className="bm-clip-panel bm-note">{t('musicPage.clip.none')}</p>}
-      </div>
+        {sheet === 'song' && (
+          <Sheet title={t('musicPage.timeline.settings')} onClose={() => setSheet(null)}>
+            <Slider label={t('musicPage.timeline.duration')} min={MIN_SECONDS} max={MAX_SECONDS} step={5} value={project.seconds} text={`${project.seconds} s`} onChange={(seconds) => update((p) => ({ ...p, seconds }), 'seconds')} />
+            {hidden > 0 && <p className="bm-note" role="status">{t('musicPage.timeline.hidden', { count: hidden })}</p>}
+            <Slider label={t('musicPage.timeline.tempo')} min={MIN_BPM} max={MAX_BPM} step={1} value={project.bpm} text={`${project.bpm} bpm`} onChange={(bpm) => update((p) => ({ ...p, bpm }), 'bpm')} />
+            <label className="bm-field">
+              <span>{t('musicPage.snap.label')}</span>
+              <select value={snap} onChange={(e) => setSnap(Number(e.target.value))}>
+                {SNAPS.map((n) => <option key={n} value={n}>{t(`musicPage.snap.b${String(n).replace('.', '_')}`)}</option>)}
+              </select>
+            </label>
+            <label className="bm-check"><input type="checkbox" checked={repeat} onChange={(e) => setRepeat(e.target.checked)} /> {t('musicPage.timeline.repeat')}</label>
+            <label className="bm-check"><input type="checkbox" checked={metronome} onChange={(e) => setMetronome(e.target.checked)} /> {t('musicPage.timeline.metronome')}</label>
+            <p className="bm-note">{t('musicPage.timeline.hint')}</p>
+          </Sheet>
+        )}
+        {sheet === 'save' && (
+          <Sheet title={t('musicPage.save.title')} onClose={() => setSheet(null)}>
+            <button type="button" className="bm-btn bm-main" disabled={empty || !!busy} onClick={exportAudio}>{t(busy === 'export' ? 'musicPage.save.exporting' : 'musicPage.save.export')}</button>
+            <button type="button" className="bm-btn" onClick={saveProject}>{t('musicPage.save.project')}</button>
+            <button type="button" className="bm-btn" disabled={!!busy} onClick={() => projectInput.current?.click()}>{t('musicPage.save.open')}</button>
+            <button type="button" className="bm-btn" disabled={empty} onClick={() => { clear(); setSheet(null); }}>{t('musicPage.save.clear')}</button>
+            <p className="bm-note" role="status">{t(`musicPage.save.${!canPersist ? 'memory' : { true: 'auto', false: 'failed' }[saved] || 'ready'}`)}</p>
+          </Sheet>
+        )}
+        {sheet === 'item' && (
+          <Sheet title={t('musicPage.pads.settings')} onClose={() => setSheet(null)}>{itemPanel}</Sheet>
+        )}
+        {typeof sheet === 'number' && (
+          <Sheet title={t('musicPage.timeline.track', { n: sheet + 1 })} onClose={() => setSheet(null)}>
+            <Slider label={t('musicPage.volume')} value={project.tracks[sheet].vol} onChange={(vol) => changeTrack(sheet, { vol }, 'vol')} />
+            <label className="bm-check"><input type="checkbox" checked={project.tracks[sheet].mute} onChange={(e) => changeTrack(sheet, { mute: e.target.checked })} /> {t('musicPage.timeline.mute')}</label>
+            <label className="bm-check"><input type="checkbox" checked={project.tracks[sheet].solo} onChange={(e) => changeTrack(sheet, { solo: e.target.checked })} /> {t('musicPage.timeline.solo')}</label>
+          </Sheet>
+        )}
 
-      <div className="bm-save" role="region" aria-labelledby="bm-save-title">
-        <h3 id="bm-save-title">{t('musicPage.save.title')}</h3>
-        <div className="bm-actions">
-          <button type="button" className="bm-btn bm-main" disabled={empty || !!busy} onClick={exportAudio}>{t(busy === 'export' ? 'musicPage.save.exporting' : 'musicPage.save.export')}</button>
-          <button type="button" className="bm-btn" onClick={saveProject}>{t('musicPage.save.project')}</button>
-          <button type="button" className="bm-btn" disabled={!!busy} onClick={() => projectInput.current?.click()}>{t('musicPage.save.open')}</button>
-          <button type="button" className="bm-btn" disabled={empty} onClick={clear}>{t('musicPage.save.clear')}</button>
-        </div>
-        <input ref={projectInput} type="file" accept=".json,application/json" hidden onChange={(e) => { openProject(e.target.files[0]); e.target.value = ''; }} />
-        <p className="bm-note" role="status">
-          {t(`musicPage.save.${!canPersist ? 'memory' : { true: 'auto', false: 'failed' }[saved] || 'ready'}`)}
-        </p>
+        <input ref={soundInput} type="file" accept="audio/*,.mp3,.wav,.ogg,.m4a,.aac,.flac" multiple hidden onChange={(e) => { upload(selectedPad, e.target.files); e.target.value = ''; }} />
+        <input ref={projectInput} type="file" accept=".json,application/json" hidden onChange={(e) => { openProject(e.target.files[0]); e.target.value = ''; setSheet(null); }} />
       </div>
     </div>
   );
