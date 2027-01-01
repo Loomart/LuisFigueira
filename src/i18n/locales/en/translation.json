@@ -262,7 +262,9 @@
         "European Commission agri-food API (prices)",
         "AEMET CAP warnings (XML alert protocol)",
         "SIGPAC (OGC API, farm plots as GeoJSON)",
-        "Browser Geolocation API"
+        "Browser Geolocation API",
+        "Spanish Ministry fuel price API (MITECO)",
+        "DATEX II (DGT charging points in XML)"
       ]
     },
     "export": {
@@ -1298,6 +1300,154 @@
       "packed": "The farmer's price is an estimate: only the packed price leaving the warehouse is published, which is usually higher.",
       "last": "Latest figure: {{price}}/kg (week of {{date}}). Source: European Commission.",
       "lastOil": "It is worked out from virgin olive oil: 19 % yield and 5 cents per kilo for milling. Latest oil price: {{price}}/kg (week of {{date}}). Source: European Commission."
+    }
+  },
+  "fuel": {
+    "title": "Fuel stations",
+    "intro": "Choose your vehicle and see where to refuel or charge nearby, with official prices for Spain and directions to get there.",
+    "vehicle": "Your vehicle",
+    "vehicles": {
+      "petrol": "Petrol",
+      "diesel": "Diesel",
+      "hybrid": "Hybrid",
+      "phev": "Plug-in hybrid",
+      "electric": "Electric",
+      "lpg": "LPG (autogas)",
+      "gas": "Natural gas",
+      "hydrogen": "Hydrogen",
+      "farm": "Farm vehicle"
+    },
+    "fuels": {
+      "g95": "Petrol 95 (E5)",
+      "g95e10": "Petrol 95 (E10)",
+      "g95plus": "Premium petrol 95",
+      "g98": "Petrol 98",
+      "e85": "Bioethanol (E85)",
+      "diesel": "Diesel",
+      "dieselPlus": "Premium diesel",
+      "dieselRenewable": "Renewable diesel",
+      "biodiesel": "Biodiesel",
+      "dieselB": "Agricultural diesel (B)",
+      "adblue": "AdBlue",
+      "lpg": "LPG (autogas)",
+      "cng": "Compressed natural gas (CNG)",
+      "lng": "Liquefied natural gas (LNG)",
+      "hydrogen": "Hydrogen"
+    },
+    "plugs": {
+      "all": "All",
+      "t2": "Type 2 (Mennekes)",
+      "ccs": "CCS Combo",
+      "chademo": "CHAdeMO",
+      "schuko": "Household socket",
+      "other": "Other connector"
+    },
+    "place": {
+      "title": "Where to look",
+      "locate": "Use my location",
+      "locating": "Finding your location…",
+      "town": "Or type a town or city",
+      "placeholder": "Toledo",
+      "search": "Search",
+      "searching": "Searching…",
+      "denied": "Your location could not be read. Allow it in the browser or type a town.",
+      "error": "That place could not be searched. Try again in a moment.",
+      "none": "There is no place in Spain with that name.",
+      "mine": "Searching around your location. It never leaves your browser.",
+      "around": "Searching around {{place}}."
+    },
+    "filters": {
+      "fuel": "Fuel",
+      "plug": "Connector",
+      "power": "Power",
+      "any": "Any",
+      "from": "From {{kw}} kW",
+      "radius": "Maximum distance",
+      "sort": "Sort by",
+      "cheap": "Lowest price",
+      "near": "Nearest",
+      "fast": "Most power"
+    },
+    "results": {
+      "title": "Nearby fuel stations",
+      "titleEv": "Nearby charging points",
+      "view": "What to look for",
+      "fuel": "Refuel",
+      "electric": "Charge the battery",
+      "start": "Use your location or type a town to see the list.",
+      "outside": "There is only data for Spain, and this place is outside it.",
+      "loading": "Getting prices from the Ministry…",
+      "loadingEv": "Loading charging points…",
+      "error": "The Ministry is not responding. Its service only accepts connections from Spain and is sometimes down.",
+      "errorEv": "The charging points could not be loaded.",
+      "geoportal": "Open the official Geoportal",
+      "reve": "Open the official REVE map",
+      "retry": "Try again",
+      "partial": "Part of the area is missing: one of the downloads failed.",
+      "none": "Nothing matches these filters within {{km}} km. Try a longer distance.",
+      "count_one": "{{count}} station.",
+      "count_other": "{{count}} stations.",
+      "countEv_one": "{{count}} charging point.",
+      "countEv_other": "{{count}} charging points.",
+      "range": "The cheapest charges {{low}} €/{{unit}}; the usual price in the area is {{mid}}.",
+      "noName": "No name",
+      "noPower": "Power not stated",
+      "away": "{{km}} km away in a straight line",
+      "best": "Cheapest",
+      "howLong": "How long?",
+      "more": "Show more",
+      "updated": "Ministry prices as of {{date}} (Spanish time). Check the price at the pump.",
+      "updatedEv": "Official register copied on {{date}}. It does not include prices or whether a point is free."
+    },
+    "route": {
+      "label": "Directions to {{name}}",
+      "go": "Directions:",
+      "with": "Directions to {{name}} with {{app}}"
+    },
+    "charging": {
+      "title": "How long does charging take?",
+      "text": "Choose the charger’s power, at home or public, and set your car’s battery.",
+      "charger": "Charger power",
+      "presets": {
+        "2_3": "Household socket",
+        "3_7": "Home, 16 A",
+        "7_4": "Home, 32 A",
+        "11": "Three-phase, 16 A",
+        "22": "Three-phase, 32 A",
+        "50": "Public fast",
+        "150": "Public ultra-fast"
+      },
+      "kw": "Another power",
+      "kwHint": "It is written on the charger or its invoice.",
+      "battery": "Car battery",
+      "batteryHint": "Usable capacity, in the car’s specifications.",
+      "from": "Current charge",
+      "to": "Charge up to",
+      "more": "More about the car and electricity price",
+      "carAc": "Car’s maximum at home",
+      "carAcHint": "On-board charger (alternating current): usually 7.4 or 11 kW.",
+      "carDc": "Maximum when fast charging",
+      "carDcHint": "Direct current. Enter 0 if your car does not support it.",
+      "price": "Electricity price",
+      "priceHint": "From your tariff or the charging point.",
+      "use": "Car consumption",
+      "missing": "Check the details: battery and power must be above 0, and “charge up to” above the current charge (100% at most).",
+      "noDc": "Your car does not support fast charging. Choose a charger up to 22 kW or change its maximum under “More about the car”.",
+      "result": "to go from {{from}}% to {{to}}%",
+      "ready": "Plug it in now and it will be ready on {{time}}.",
+      "grid": "Energy from the grid",
+      "cost": "Approximate cost",
+      "range": "Range added",
+      "limitAc": "The car sets the limit here: its on-board charger tops out at {{kw}} kW, even if the point gives more.",
+      "limitDc": "The car sets the limit here: an average of {{kw}} kW is used, because it only reaches its maximum for a few minutes.",
+      "note": "This is an estimate: it counts 12% losses at home and 5% when fast charging, which slows down above 80%. Cold weather makes charging longer."
+    },
+    "sources": {
+      "title": "Where the data comes from",
+      "ministry": "Ministry fuel station Geoportal (MITECO)",
+      "ministryText": "Prices each station declares, requested live. Members-only stations are left out.",
+      "dgt": "Charging points from the National Access Point (DGT)",
+      "dgtText": "Official register, copied once a day."
     }
   },
   "contact": {
@@ -6600,7 +6750,8 @@
         "privacy": "Privacy",
         "other": "Other pages",
         "ai": "Artificial Intelligence",
-        "agriculture": "Farming"
+        "agriculture": "Farming",
+        "fuel": "Fuel stations"
       }
     },
     "sponsors": {
@@ -6665,7 +6816,8 @@
         "crypto": "Crypto",
         "genealogy": "Genealogy",
         "privacy": "Privacy",
-        "agriculture": "Farming"
+        "agriculture": "Farming",
+        "fuel": "Fuel stations"
       }
     }
   },
@@ -7141,7 +7293,7 @@
       {
         "title": "Services we use",
         "paragraphs": [
-          "Supabase stores the contact messages, accounts and scores, and handles sign-in. The site is hosted on GitHub Pages, whose servers see your IP address when they deliver the pages. If you choose a sign-in service, its own privacy policy applies to that step. The Crypto page loads prices and news directly from CoinGecko and cryptocurrency.cv, which also see your IP address. The Genealogy page sends what you search for (first name, last name and place) to our search service, hosted on Render, which passes it to WikiTree; neither stores it on our behalf and both see the IP address of whoever makes the request. The Farming page only looks up a place if you ask: the place you typed and its approximate coordinates go to Open-Meteo and, if you look up a plot or use your location, that exact position or the reference goes to SIGPAC (FEGA). Those services see your IP address. Prices and official warnings load from GitHub, which sees it too. If you accept preference cookies or are signed in, the climate of your last places is kept in your browser. Plot details stay in the page address and are not saved."
+          "Supabase stores the contact messages, accounts and scores, and handles sign-in. The site is hosted on GitHub Pages, whose servers see your IP address when they deliver the pages. If you choose a sign-in service, its own privacy policy applies to that step. The Crypto page loads prices and news directly from CoinGecko and cryptocurrency.cv, which also see your IP address. The Genealogy page sends what you search for (first name, last name and place) to our search service, hosted on Render, which passes it to WikiTree; neither stores it on our behalf and both see the IP address of whoever makes the request. The Farming page only looks up a place if you ask: the place you typed and its approximate coordinates go to Open-Meteo and, if you look up a plot or use your location, that exact position or the reference goes to SIGPAC (FEGA). Those services see your IP address. Prices and official warnings load from GitHub, which sees it too. If you accept preference cookies or are signed in, the climate of your last places is kept in your browser. Plot details stay in the page address and are not saved. The Fuel stations page asks the Spanish Ministry for the Ecological Transition for prices and GitHub for charging points: only the province or area is sent, never your exact position. If you type a town, that text goes to Open-Meteo. Those services see your IP address. If you open directions, Google Maps, Apple Maps or Waze receive the destination. If you accept preference cookies or are signed in, your vehicle type, filters and battery details are kept in your browser; the place is not saved."
         ]
       },
       {

@@ -9,6 +9,7 @@ export const STORAGE_KEYS = {
   CONSENT: 'consent.preferences',
   CONTACT_RATE: 'contact.rate',
   AGRO_CLIMATE: 'agriculture.climate', // clima de los últimos pueblos buscados en Agricultura, 30 días (solo con consentimiento de preferencias)
+  FUEL_PREFS: 'fuel.prefs', // Gasolineras: tipo de vehículo, filtros y datos de la batería, nunca el lugar (solo con consentimiento de preferencias)
   GAME_PREFS: 'game.polarGangsters.prefs', // volumen/tiempo del juego (solo con consentimiento de preferencias)
   SCOUT_BOY_PREFS: 'game.scoutBoy.prefs', // volumen de música y efectos y partida para «Continuar» (solo con consentimiento de preferencias)
   TAP_THE_FLY_PREFS: 'game.tapTheFly.prefs', // récord y silencio de "Atrapa la mosca" (solo con consentimiento de preferencias)
