@@ -264,7 +264,9 @@
         "SIGPAC (OGC API, parcelles agricoles en GeoJSON)",
         "API de géolocalisation du navigateur",
         "API des prix des carburants du ministère espagnol (MITECO)",
-        "DATEX II (bornes de recharge de la DGT en XML)"
+        "DATEX II (bornes de recharge de la DGT en XML)",
+        "API des prix de la DGEG du Portugal",
+        "Bornes de recharge de MOBI.E (DATEX II)"
       ]
     },
     "export": {
@@ -1304,7 +1306,7 @@
   },
   "fuel": {
     "title": "Stations-service",
-    "intro": "Choisissez votre véhicule et trouvez où faire le plein ou recharger à proximité, avec les prix officiels en Espagne et l’itinéraire.",
+    "intro": "Choisissez votre véhicule et trouvez où faire le plein ou recharger à proximité en Espagne et au Portugal, avec les prix officiels et l’itinéraire.",
     "vehicle": "Votre véhicule",
     "vehicles": {
       "petrol": "Essence",
@@ -1352,7 +1354,7 @@
       "searching": "Recherche…",
       "denied": "Impossible de lire votre position. Autorisez-la dans le navigateur ou saisissez une ville.",
       "error": "Impossible de chercher ce lieu. Réessayez dans un instant.",
-      "none": "Aucun lieu en Espagne ne porte ce nom.",
+      "none": "Aucun lieu en Espagne ou au Portugal ne porte ce nom.",
       "mine": "Recherche autour de votre position. Elle ne quitte pas votre navigateur.",
       "around": "Recherche autour de {{place}}."
     },
@@ -1375,15 +1377,15 @@
       "fuel": "Faire le plein",
       "electric": "Recharger la batterie",
       "start": "Utilisez votre position ou saisissez une ville pour voir la liste.",
-      "outside": "Les données ne couvrent que l’Espagne, et ce lieu est en dehors.",
-      "loading": "Récupération des prix auprès du ministère…",
+      "outside": "Les prix ne couvrent que l’Espagne et le Portugal continental, et ce lieu est en dehors.",
+      "loading": "Récupération des prix officiels…",
       "loadingEv": "Chargement des bornes de recharge…",
-      "error": "Le ministère ne répond pas. Son service n’accepte que les connexions depuis l’Espagne et tombe parfois en panne.",
+      "error": "Le service officiel des prix ne répond pas. Celui de l’Espagne n’accepte que les connexions depuis l’Espagne et tombe parfois en panne.",
       "errorEv": "Impossible de charger les bornes de recharge.",
-      "geoportal": "Ouvrir le Géoportail officiel",
+      "geoportal": "Géoportail d’Espagne",
       "reve": "Ouvrir la carte officielle REVE",
       "retry": "Réessayer",
-      "partial": "Une partie de la zone manque : un des téléchargements a échoué.",
+      "partial": "Une partie de la zone manque : un des services officiels ne répond pas. Celui de l’Espagne n’accepte que les connexions depuis l’Espagne.",
       "none": "Rien ne correspond à ces filtres à moins de {{km}} km. Essayez une distance plus grande.",
       "count_one": "{{count}} station.",
       "count_other": "{{count}} stations.",
@@ -1396,8 +1398,12 @@
       "best": "La moins chère",
       "howLong": "Combien de temps ?",
       "more": "Voir plus",
-      "updated": "Prix du ministère au {{date}} (heure d’Espagne). Vérifiez le prix à la pompe.",
-      "updatedEv": "Registre officiel copié le {{date}}. Il n’indique ni les prix ni si la borne est libre."
+      "updated": "Prix en Espagne au {{date}} (heure espagnole). Vérifiez le prix à la pompe.",
+      "updatedEv": "Registres officiels copiés le {{date}}. Ils n’indiquent ni le prix final ni si la borne est libre.",
+      "noPortugal": "La liste officielle du Portugal n’inclut pas « {{fuel}} » : près de la frontière, vous ne verrez que des stations espagnoles.",
+      "partialEv": "Une partie de la zone manque : un des téléchargements a échoué.",
+      "dgeg": "Prix du Portugal",
+      "priced": "prix du {{date}}"
     },
     "route": {
       "label": "Itinéraire vers {{name}}",
@@ -1443,6 +1449,10 @@
       "note": "C’est une estimation : elle compte 12 % de pertes à la maison et 5 % en charge rapide, qui ralentit au-delà de 80 %. Le froid allonge la recharge."
     },
     "sources": {
+      "dgeg": "Prix des carburants au Portugal (DGEG)",
+      "dgegText": "Prix déclarés par chaque station du Portugal continental, avec leur date, demandés en direct.",
+      "mobie": "Bornes de recharge du Portugal (MOBI.E, Point d’accès national)",
+      "mobieText": "Registre officiel, copié une fois par jour.",
       "title": "D’où viennent les données",
       "ministry": "Géoportail des stations du ministère (MITECO)",
       "ministryText": "Prix déclarés par chaque station, demandés en direct. Les stations réservées aux membres sont exclues.",
@@ -7304,7 +7314,7 @@
       {
         "title": "Services utilisés",
         "paragraphs": [
-          "Supabase stocke les messages de contact, les comptes et les scores, et gère la connexion. Le site est hébergé sur GitHub Pages, dont les serveurs voient ton adresse IP quand ils envoient les pages. Si tu choisis un service de connexion, sa propre politique de confidentialité s'applique à cette étape. La page Crypto charge les prix et les actualités directement depuis CoinGecko et cryptocurrency.cv, qui voient aussi ton adresse IP. La page Généalogie envoie ce que tu cherches (prénom, nom et lieu) à notre service de recherche, hébergé chez Render, qui le transmet à WikiTree ; aucun des deux ne l'enregistre pour notre compte et tous deux voient l'adresse IP de l'auteur de la requête. La page Agriculture ne cherche un lieu que si vous le demandez : le lieu saisi et ses coordonnées approximatives sont envoyés à Open-Meteo et, si vous cherchez une parcelle ou utilisez votre position, cette position exacte ou la référence au SIGPAC (FEGA). Ces services voient votre adresse IP. Les prix et alertes officielles sont chargés depuis GitHub, qui la voit aussi. Si vous acceptez les cookies de préférences ou êtes connecté, le climat de vos derniers lieux est conservé dans votre navigateur. Les données de la parcelle figurent dans l'adresse de la page et ne sont pas conservées. La page Stations-service demande les prix au ministère espagnol de la Transition écologique et les bornes à GitHub : seule la province ou la zone est envoyée, jamais votre position exacte. Si vous saisissez une ville, ce texte est envoyé à Open-Meteo. Ces services voient votre adresse IP. Si vous ouvrez l’itinéraire, Google Maps, Apple Maps ou Waze reçoivent la destination. Si vous acceptez les cookies de préférences ou êtes connecté, le type de véhicule, les filtres et les données de la batterie sont conservés dans votre navigateur ; le lieu ne l’est pas."
+          "Supabase stocke les messages de contact, les comptes et les scores, et gère la connexion. Le site est hébergé sur GitHub Pages, dont les serveurs voient ton adresse IP quand ils envoient les pages. Si tu choisis un service de connexion, sa propre politique de confidentialité s'applique à cette étape. La page Crypto charge les prix et les actualités directement depuis CoinGecko et cryptocurrency.cv, qui voient aussi ton adresse IP. La page Généalogie envoie ce que tu cherches (prénom, nom et lieu) à notre service de recherche, hébergé chez Render, qui le transmet à WikiTree ; aucun des deux ne l'enregistre pour notre compte et tous deux voient l'adresse IP de l'auteur de la requête. La page Agriculture ne cherche un lieu que si vous le demandez : le lieu saisi et ses coordonnées approximatives sont envoyés à Open-Meteo et, si vous cherchez une parcelle ou utilisez votre position, cette position exacte ou la référence au SIGPAC (FEGA). Ces services voient votre adresse IP. Les prix et alertes officielles sont chargés depuis GitHub, qui la voit aussi. Si vous acceptez les cookies de préférences ou êtes connecté, le climat de vos derniers lieux est conservé dans votre navigateur. Les données de la parcelle figurent dans l'adresse de la page et ne sont pas conservées. La page Stations-service demande les prix au ministère espagnol de la Transition écologique et à la DGEG portugaise, et les bornes à GitHub : seuls la province, le district ou la zone sont envoyés, jamais votre position exacte. Si vous saisissez une ville, ce texte est envoyé à Open-Meteo. Ces services voient votre adresse IP. Si vous ouvrez l’itinéraire, Google Maps, Apple Maps ou Waze reçoivent la destination. Si vous acceptez les cookies de préférences ou êtes connecté, le type de véhicule, les filtres et les données de la batterie sont conservés dans votre navigateur ; le lieu ne l’est pas."
         ]
       },
       {

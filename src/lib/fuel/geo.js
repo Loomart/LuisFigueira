@@ -1,4 +1,5 @@
 /** Distancias y zonas a pedir alrededor de un punto. El punto no sale del navegador: solo la zona. */
+import { DISTRICT_CELLS } from './districts.js';
 import { CELL, PROVINCE_CELLS } from './provinces.js';
 
 const RAD = Math.PI / 180;
@@ -23,11 +24,9 @@ export const cellsNear = (p, km, size) => {
   return out;
 };
 
-let byCell = null;
-const index = () => {
-  if (byCell) return byCell;
-  byCell = {};
-  for (const [code, rows] of Object.entries(PROVINCE_CELLS)) {
+const invert = (areas) => {
+  const byCell = {};
+  for (const [code, rows] of Object.entries(areas)) {
     for (const row of rows.split(' ')) {
       const [y, runs] = row.split(':');
       for (const run of runs.split(',')) {
@@ -38,8 +37,12 @@ const index = () => {
   }
   return byCell;
 };
-/** Códigos de las provincias que pueden tener algo a menos de `km` del punto. */
-export const provincesNear = (p, km) => [...new Set(cellsNear(p, km, CELL).flatMap(([y, x]) => index()[`${y},${x}`] || []))].sort();
+let provinces = null; let districts = null;
+const areasNear = (byCell, p, km) => [...new Set(cellsNear(p, km, CELL).flatMap(([y, x]) => byCell[`${y},${x}`] || []))].sort();
+/** Códigos de las provincias españolas que pueden tener algo a menos de `km` del punto. */
+export const provincesNear = (p, km) => areasNear(provinces ||= invert(PROVINCE_CELLS), p, km);
+/** Distritos portugueses. Solo se conocen las celdas con gasolineras: se mira 10 km más allá por si abre una nueva. */
+export const districtsNear = (p, km) => areasNear(districts ||= invert(DISTRICT_CELLS), p, km + 10);
 
 /** Casillas de 1° en las que se reparten los puntos de recarga. */
 export const tileOf = (p) => `${Math.floor(p.lat)}_${Math.floor(p.lon)}`;

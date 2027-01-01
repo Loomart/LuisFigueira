@@ -5,8 +5,9 @@
 import { readFileSync } from 'node:fs';
 import { PLUGS, nearbyChargers, readSite } from '../../src/lib/fuel/chargers.js';
 import { HOME_KW, PUBLIC_KW, chargePlan } from '../../src/lib/fuel/charging.js';
-import { distance, provincesNear, routesTo, tilesNear } from '../../src/lib/fuel/geo.js';
+import { distance, districtsNear, provincesNear, routesTo, tilesNear } from '../../src/lib/fuel/geo.js';
 import { PROVINCE_CELLS } from '../../src/lib/fuel/provinces.js';
+import { readPostos } from '../../src/lib/fuel/portugal.js';
 import { median, nearbyStations, readStations, tidy } from '../../src/lib/fuel/stations.js';
 import { FUELS, VEHICLES } from '../../src/lib/fuel/vehicles.js';
 import { groupTiles, readHours, readSiteXml, splitSites } from './data/parse.mjs';
@@ -41,6 +42,9 @@ for (const [p, code] of [[MADRID, '28'], [{ lat: 41.387, lon: 2.17 }, '08'], [{ 
 check(provincesNear(MADRID, 50).includes('45') && provincesNear(MADRID, 50).length <= 8, 'Madrid a 50 km: provincias raras');
 check(provincesNear({ lat: 48.85, lon: 2.35 }, 50).length === 0, 'París no es España');
 check(near(distance(MADRID, { lat: 41.387, lon: 2.17 }), 505, 5), 'distancia Madrid-Barcelona');
+const LISBON = { lat: 38.72, lon: -9.14 }; const BORDER = { lat: 37.215, lon: -7.405 }; // Ayamonte, junto al Guadiana
+for (const [p, d] of [[LISBON, '11'], [{ lat: 41.15, lon: -8.61 }, '13'], [{ lat: 37.02, lon: -7.93 }, '8'], [{ lat: 41.806, lon: -6.757 }, '4'], [BORDER, '8']]) check(districtsNear(p, 5).includes(d), `el distrito ${d} no sale en su capital`);
+check(provincesNear(BORDER, 10).includes('21') && provincesNear(LISBON, 25).length === 0 && districtsNear(MADRID, 50).length === 0, 'países mezclados');
 check(tilesNear({ lat: 40.99, lon: -3.5 }, 10).includes('41_-4'), 'falta la casilla de al lado');
 for (const url of Object.values(routesTo(MADRID))) check(new URL(url).protocol === 'https:' && url.includes('40.4168,-3.7038'), `ruta mal hecha: ${url}`);
 
@@ -62,6 +66,11 @@ check(median([3, 1, 2]) === 2 && median([1, 2, 3, 4]) === 2.5 && median([]) === 
 let broken = false; try { readStations({}); } catch { broken = true; }
 check(broken, 'una respuesta sin lista debe dar error');
 
+// Precios de la DGEG (ejemplo inventado con los nombres de campo reales).
+const posto = (o) => ({ Id: 1, Nome: 'POSTO EXEMPLO', Municipio: 'Lisboa', Preco: '1,699 €', Combustivel: 'Gasolina 98', DataAtualizacao: '2026-12-30 09:05', Distrito: 'Lisboa', Morada: 'Rua de Exemplo, 1', Localidade: 'Lisboa', Latitude: 38.72, Longitude: -9.14, ...o });
+const postos = readPostos({ status: true, resultado: [posto(), posto({ Preco: '1,659 €' }), posto({ Id: 2, Preco: '0,001 €' }), posto({ Id: 3, Latitude: 0 })] }, 'g98');
+check(postos.length === 1 && postos[0].prices.g98 === 1.659 && postos[0].date === '2026-12-30' && postos[0].name === 'Posto Exemplo', `postos mal leídos: ${JSON.stringify(postos)}`);
+
 // Registro DATEX II (ejemplo inventado).
 const plug = (type, w) => `<egi:connector><egi:connectorType>${type}</egi:connectorType><egi:maxPowerAtSocket>${w}</egi:maxPowerAtSocket></egi:connector>`;
 const site = (id, lat) => `<egi:energyInfrastructureSite xsi:type="x" id="${id}" version="1"><fac:name><com:values><com:value lang="es">PUNTO &amp; EJEMPLO</com:value></com:values></fac:name>
@@ -74,11 +83,13 @@ const xml = `<?xml version="1.0"?><d2:payload><egi:energyInfrastructureTable>${s
 const read = [];
 for await (const s of splitSites(xml.match(/[\s\S]{1,97}/g))) read.push(readSiteXml(s));
 check(read.length === 3 && read[2] === null, `puntos leídos: ${read.length}`);
-const expected = ['A', 'Punto & Ejemplo', 'Calle De Ejemplo, 2', 'Madrid', 40.42, -3.7, 'Operador de ejemplo', '24/7', [['ccs', 150, 1], ['chademo', 50, 1], ['t2', 22, 2]]];
+const expected = ['A', 'Punto & Ejemplo', 'Calle De Ejemplo, 2', 'Madrid', 40.42, -3.7, 'Operador de ejemplo', '24H', [['ccs', 150, 1], ['chademo', 50, 1], ['t2', 22, 2]]];
 check(JSON.stringify(read[0]) === JSON.stringify(expected), `punto mal leído: ${JSON.stringify(read[0])}`);
 const all7 = (h) => ['Martes', 'Lunes', 'Miercoles', 'Domingo', 'Sabado', 'Viernes', 'Jueves'].map((d) => `${d} (${h})`).join(' ');
 check(readHours(all7('00:00 - 23:59')) === '24H' && readHours(all7('00:00 - 00:00')) === '24H' && readHours('') === '', 'horario de todo el día');
 check(readHours(`Martes (08:30 - 17:30) Lunes (08:30 - 17:30) Sábado (00:00 - 00:00) Domingo (00:00 - 23:59)`) === 'L-M: 08:30-17:30; D: 24H', 'horario por días');
+const mobie = readSiteXml('<a:energyInfrastructureSite id="EXE-LSB-00001"><b:name><values><value>LSB-00001</value></values></b:name><b:operatingHours xsi:type="ns5:OpenAllHours"/><b:locationReference><c:address><c:city><values><value>Lisboa</value></values></c:city><c:addressLine order="0"><c:type>street</c:type><c:text><values><value>Rua de Exemplo, 2</value></values></c:text></c:addressLine></c:address><c:pointByCoordinates><c:pointCoordinates><c:latitude>38.7</c:latitude><c:longitude>-9.1</c:longitude></c:pointCoordinates></c:pointByCoordinates></b:locationReference><b:operator><b:name><values><value>Operador</value></values></b:name></b:operator><a:refillPoint><a:connector><a:connectorType>iec62196T2</a:connectorType><a:maxPowerAtSocket>22000.0</a:maxPowerAtSocket></a:connector></a:refillPoint></a:energyInfrastructureSite>');
+check(JSON.stringify(mobie) === JSON.stringify(['EXE-LSB-00001', 'Operador (LSB-00001)', 'Rua de Exemplo, 2', 'Lisboa', 38.7, -9.1, 'Operador', '24H', [['t2', 22, 1]]]), `punto de MOBI.E mal leído: ${JSON.stringify(mobie)}`);
 const tiles = groupTiles([read[0], read[1], read[1]]);
 check(Object.keys(tiles).join() === '40_-4' && tiles['40_-4'].length === 2, 'casillas mal repartidas');
 const chargers = tiles['40_-4'].map(readSite);
