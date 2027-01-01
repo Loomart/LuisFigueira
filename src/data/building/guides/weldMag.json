@@ -1,0 +1,58 @@
+{
+ "es": {
+  "tools": ["Máquina de hilo con antorcha", "Alicates de corte", "Boquillas de contacto de repuesto", "Careta, guantes y cepillo"],
+  "materials": ["Hilo macizo ER70S-6 de 0,8 mm", "Gas: argón con un 15-20 % de CO₂", "O hilo tubular sin gas, para trabajar en la calle"],
+  "safety": ["Lee antes el tutorial de preparación", "Ata la botella de gas de pie: si cae y rompe la válvula, sale disparada", "En un sitio cerrado el gas desplaza el oxígeno: ventila"],
+  "steps": [
+   { "title": "Monta hilo y gas", "text": "Coloca la bobina, pasa el hilo por el rodillo de su medida y saca la punta por la antorcha. Abre el gas a unos 8-12 litros por minuto.", "tip": "Con hilo sin gas casi siempre se cambia la polaridad: la antorcha va al negativo. Lo dice la bobina." },
+   { "title": "Ajusta a la chapa", "text": "Parte de unos 40 A por milímetro de acero: 3 mm piden alrededor de 115 A. En muchas máquinas se sube con la velocidad del hilo. El voltaje, según la tabla de la tapa." },
+   { "title": "Deja 10 mm de hilo", "text": "Mantén unos 10 mm entre la boquilla y la pieza. Corta la bolita de la punta antes de cada arranque: empieza mucho mejor." },
+   { "title": "Suelda y escucha", "text": "Inclina la antorcha 10 o 15° y avanza sin parar. Debe sonar como huevos friéndose. Si da golpes, baja el hilo o sube el voltaje; si chisporrotea suave y gotea, al revés." },
+   { "title": "Chapa fina, a tramos", "text": "Da tramos de 2 o 3 cm salteados y deja enfriar. Por debajo de 1 mm, puntos seguidos. Así no se agujerea ni se deforma." },
+   { "title": "Revisa los poros", "text": "Agujeros como de esponja: falta gas, hay viento o suciedad. Cordón montado encima sin unirse: faltan amperios. Esmerila y repite ese trozo." }
+  ],
+  "mistakes": ["Soldar con gas al aire libre y con viento", "Alejar la antorcha para ver mejor", "Fiarse de un cordón bonito sin comprobar que ha penetrado"]
+ },
+ "en": {
+  "tools": ["Wire welder with torch", "Side cutters", "Spare contact tips", "Helmet, gloves and brush"],
+  "materials": ["0.8 mm ER70S-6 solid wire", "Gas: argon with 15-20% CO₂", "Or gasless flux-cored wire for working outdoors"],
+  "safety": ["Read the preparation tutorial first", "Chain the gas bottle upright: if it falls and the valve breaks, it shoots off", "In a closed space the gas displaces oxygen: ventilate"],
+  "steps": [
+   { "title": "Fit the wire and gas", "text": "Mount the spool, run the wire through the roller of its size and out of the torch. Open the gas at about 8-12 litres per minute.", "tip": "Gasless wire almost always needs the polarity swapped: torch on negative. The spool says so." },
+   { "title": "Set it for the sheet", "text": "Start from about 40 A per millimetre of steel: 3 mm needs around 115 A. On many machines you raise it with the wire speed. Take the voltage from the chart inside the lid." },
+   { "title": "Leave 10 mm of wire", "text": "Keep about 10 mm between the tip and the part. Snip the little ball off the end before each start: it begins much better." },
+   { "title": "Weld and listen", "text": "Tilt the torch 10 or 15° and keep moving. It should sound like frying eggs. If it stutters, lower the wire or raise the voltage; if it hisses softly and drips, do the opposite." },
+   { "title": "Thin sheet in short runs", "text": "Make spaced runs of 2 or 3 cm and let it cool. Below 1 mm, a row of spots. That way it does not burn through or warp." },
+   { "title": "Check for holes", "text": "Sponge-like holes: not enough gas, wind or dirt. A bead sitting on top without joining: too few amps. Grind that part out and do it again." }
+  ],
+  "mistakes": ["Welding with gas outdoors in the wind", "Pulling the torch away to see better", "Trusting a pretty bead without checking it has penetrated"]
+ },
+ "pt": {
+  "tools": ["Máquina de fio com tocha", "Alicate de corte", "Bicos de contacto de reserva", "Máscara, luvas e escova"],
+  "materials": ["Fio maciço ER70S-6 de 0,8 mm", "Gás: árgon com 15-20 % de CO₂", "Ou fio fluxado sem gás, para trabalhar na rua"],
+  "safety": ["Leia antes o tutorial de preparação", "Prenda a garrafa de gás de pé: se cair e partir a válvula, sai disparada", "Num sítio fechado o gás desloca o oxigénio: ventile"],
+  "steps": [
+   { "title": "Monte o fio e o gás", "text": "Coloque a bobina, passe o fio pelo rolo da sua medida e faça sair a ponta pela tocha. Abra o gás a cerca de 8-12 litros por minuto.", "tip": "Com fio sem gás troca-se quase sempre a polaridade: a tocha vai ao negativo. A bobina diz." },
+   { "title": "Ajuste à chapa", "text": "Parta de cerca de 40 A por milímetro de aço: 3 mm pedem à volta de 115 A. Em muitas máquinas sobe-se com a velocidade do fio. A tensão, pela tabela da tampa." },
+   { "title": "Deixe 10 mm de fio", "text": "Mantenha cerca de 10 mm entre o bico e a peça. Corte a bolinha da ponta antes de cada arranque: começa muito melhor." },
+   { "title": "Solde e ouça", "text": "Incline a tocha 10 ou 15° e avance sem parar. Deve soar a ovos a fritar. Se dá pancadas, baixe o fio ou suba a tensão; se chia baixinho e pinga, ao contrário." },
+   { "title": "Chapa fina, por troços", "text": "Faça troços alternados de 2 ou 3 cm e deixe arrefecer. Abaixo de 1 mm, pontos seguidos. Assim não fura nem deforma." },
+   { "title": "Procure poros", "text": "Buracos como os de uma esponja: falta gás, há vento ou sujidade. Cordão pousado em cima sem unir: faltam amperes. Esmerile e repita esse pedaço." }
+  ],
+  "mistakes": ["Soldar com gás ao ar livre e com vento", "Afastar a tocha para ver melhor", "Confiar num cordão bonito sem ver se penetrou"]
+ },
+ "fr": {
+  "tools": ["Poste à fil avec torche", "Pince coupante", "Tubes contact de rechange", "Masque, gants et brosse"],
+  "materials": ["Fil plein ER70S-6 de 0,8 mm", "Gaz : argon avec 15-20 % de CO₂", "Ou fil fourré sans gaz, pour travailler dehors"],
+  "safety": ["Lisez d’abord le tutoriel de préparation", "Attachez la bouteille de gaz debout : si elle tombe et que le robinet casse, elle part comme une fusée", "Dans un lieu fermé, le gaz chasse l’oxygène : aérez"],
+  "steps": [
+   { "title": "Montez le fil et le gaz", "text": "Placez la bobine, passez le fil dans le galet de sa taille et faites sortir le bout par la torche. Ouvrez le gaz à environ 8-12 litres par minute.", "tip": "Avec le fil sans gaz, on inverse presque toujours la polarité : torche au négatif. C’est écrit sur la bobine." },
+   { "title": "Réglez selon la tôle", "text": "Partez d’environ 40 A par millimètre d’acier : 3 mm demandent autour de 115 A. Sur beaucoup de postes, on l’augmente avec la vitesse du fil. Pour la tension, suivez le tableau du capot." },
+   { "title": "Laissez 10 mm de fil", "text": "Gardez environ 10 mm entre le tube contact et la pièce. Coupez la petite boule du bout avant chaque départ : l’amorçage est bien meilleur." },
+   { "title": "Soudez et écoutez", "text": "Inclinez la torche de 10 ou 15° et avancez sans arrêt. Le bruit doit rappeler des œufs qui frient. S’il y a des à-coups, baissez le fil ou montez la tension ; si cela siffle et goutte, faites l’inverse." },
+   { "title": "Tôle fine, par tronçons", "text": "Faites des tronçons espacés de 2 ou 3 cm et laissez refroidir. Sous 1 mm, une suite de points. La tôle ne se perce pas et ne se déforme pas." },
+   { "title": "Cherchez les trous", "text": "Trous comme dans une éponge : manque de gaz, vent ou saleté. Cordon posé dessus sans liaison : pas assez d’ampères. Meulez et refaites ce morceau." }
+  ],
+  "mistakes": ["Souder avec gaz dehors par temps venteux", "Éloigner la torche pour mieux voir", "Se fier à un joli cordon sans vérifier la pénétration"]
+ }
+}

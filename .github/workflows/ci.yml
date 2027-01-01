@@ -84,5 +84,8 @@ jobs:
       - name: Fuel stations (prices, charging points, charging time, texts)
         run: npm run verify:fuel
 
+      - name: Building work (mixes, materials, welding, tutorials, texts)
+        run: npm run verify:building
+
       - name: Voice phrase list is up to date
         run: npm run voice:check
